@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Email en Java: División y fusión de archivos PST para una gestión eficiente del correo electrónico
 
 ## Introducción
@@ -225,11 +220,3 @@ Explore funciones más avanzadas de Aspose.Email y considere integrarlo con otro
 ## Sección de preguntas frecuentes
 **P1: ¿Cómo puedo asegurarme de que el PST fusionado no esté dañado?**
 A1: Valide siempre los archivos PST de origen antes de fusionarlos. Utilice las herramientas de validación de Aspose.Email para comprobar si hay errores o corrupción.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

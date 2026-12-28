@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo enviar correos electrónicos a una lista de distribución privada usando Aspose.Email para .NET
 
 ## Introducción
@@ -118,11 +113,3 @@ Seleccione una lista de distribución y prepare su mensaje de correo electrónic
 MailAddress distributionListAddress = distributionLists[0].ToMailAddress();
 MailMessage message = new MailMessage("from@host.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

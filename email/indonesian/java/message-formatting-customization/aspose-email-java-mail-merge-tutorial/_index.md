@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Mail Merge di Java: Buat Email yang Dipersonalisasi dengan Aspose.Email
 
 ## Perkenalan
@@ -225,11 +220,3 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara menyiapkan Aspose.Ema
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Ambil langkah berikutnya dan mulai menerapkan solusi email yang dipersonalisasi dengan Aspose.Email untuk Java hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

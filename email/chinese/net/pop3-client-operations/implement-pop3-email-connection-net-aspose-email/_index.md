@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email 在 .NET 中实现 POP3 电子邮件连接
 
 ## 介绍
@@ -156,11 +151,3 @@ SecurityOptions securityOptions = SecurityOptions.Auto;
 - [免费试用](https://releases.aspose.com/email/net/)
 - [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

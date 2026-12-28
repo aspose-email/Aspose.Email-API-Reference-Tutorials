@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 일정 항목의 확장 속성을 검색하는 방법 | EWS 통합 가이드
 
 ## 소개
@@ -154,11 +149,3 @@ Exchange 통합을 한 단계 더 발전시킬 준비가 되셨나요? 지금 �
 - **지원 포럼:** https://forum.aspose.com/c/email/10
 
 Aspose.Email과 그 기능에 대한 이해를 높이기 위해 다음 리소스를 살펴보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

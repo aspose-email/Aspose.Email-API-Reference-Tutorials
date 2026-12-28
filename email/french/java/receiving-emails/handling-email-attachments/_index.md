@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion des pièces jointes dans Aspose.Email
-
 
 Si vous utilisez des e-mails en Java, une gestion efficace des pièces jointes est essentielle. Aspose.Email pour Java offre des outils performants pour gérer les pièces jointes de manière fluide. Dans ce guide, nous vous expliquerons étape par étape la gestion des pièces jointes, avec des exemples de code source et une FAQ pour vous aider à bien comprendre le concept.
 
@@ -100,11 +93,3 @@ Les limites de taille des pièces jointes dépendent de votre serveur et de votr
 Gérer efficacement les pièces jointes aux e-mails est essentiel pour de nombreuses applications. Aspose.Email pour Java simplifie cette tâche et offre un large éventail de fonctionnalités pour la gestion des pièces jointes. Grâce à ce guide, vous pourrez gérer les pièces jointes en toute confiance dans vos projets Java.
 
 En conclusion, maîtriser la gestion des pièces jointes dans Aspose.Email pour Java ouvre un monde de possibilités pour vos besoins de traitement des e-mails. Intégrez ces fonctionnalités à vos projets et profitez d'une gestion fluide des pièces jointes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

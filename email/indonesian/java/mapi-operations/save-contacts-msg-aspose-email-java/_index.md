@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyimpan Informasi Kontak sebagai File MSG Menggunakan Aspose.Email untuk Java (Operasi MAPI)
 
 ## Perkenalan
@@ -158,11 +153,3 @@ Siap untuk membawa proyek Anda ke tingkat berikutnya? Cobalah menerapkan langkah
 - **Uji Coba Gratis**: [Mulai Uji Coba Gratis Anda](https://releases.aspose.com/email/java/)
 - **Lisensi Sementara**: [Dapatkan Akses Sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan**: [Dukungan Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

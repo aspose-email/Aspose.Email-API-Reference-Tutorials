@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Jurnal MAPI di .NET Menggunakan Aspose.Email: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -170,11 +165,3 @@ Dalam tutorial ini, Anda telah mempelajari cara membuat dan menambahkan jurnal M
 - **Forum Dukungan:** [Ajukan Pertanyaan](https://forum.aspose.com/c/email/10)
 
 Dengan mengikuti panduan ini, Anda kini siap mengelola jurnal MAPI dalam aplikasi .NET secara efektif. Pelajari sumber daya yang disediakan untuk pembelajaran dan eksplorasi lebih lanjut!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

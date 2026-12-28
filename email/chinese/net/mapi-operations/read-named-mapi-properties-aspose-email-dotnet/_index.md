@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 读取命名 MAPI 属性
 
 ## 介绍
@@ -158,11 +153,3 @@ emailLicense.SetLicense("Aspose.Total.lic");
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 通过掌握读取命名 MAPI 属性的技术，您现在能够高效地处理复杂的电子邮件处理任务了。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

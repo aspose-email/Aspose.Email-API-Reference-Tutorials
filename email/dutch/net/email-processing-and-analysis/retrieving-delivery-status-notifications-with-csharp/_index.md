@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Het ophalen van bezorgstatusmeldingen met C#
-
 
 In de snelle wereld van e-mailcommunicatie is het cruciaal om ervoor te zorgen dat uw verzonden e-mails succesvol worden afgeleverd. Een manier om de bezorgstatus van uw e-mails bij te houden, is door Aspose.Email voor C# te gebruiken. In deze uitgebreide handleiding leiden we u door het proces van het ophalen van bezorgstatusmeldingen (DSN's) met C#, met behulp van de krachtige Aspose.Email-bibliotheek.
 
@@ -54,7 +47,6 @@ var message = new MailMessage("sender@example.com", "recipient@example.com", "Su
 message.DeliveryNotificationOptions = DeliveryNotificationOptions.OnSuccess | DeliveryNotificationOptions.OnFailure;
 ```
 
-
 ## 8. DSN-verwerking aanpassen
 
 Met Aspose.Email kunt u DSN-verwerking aanpassen aan de behoeften van uw applicatie. U kunt gedetailleerde informatie uit DSN's halen en de juiste acties ondernemen.
@@ -79,11 +71,3 @@ A5: Bezoek de [Aspose.Email voor C# API-documentatie](https://reference.aspose.c
 ### 10. Conclusie
 
 In deze handleiding hebben we besproken hoe je meldingen over de bezorgstatus kunt ophalen met C# met behulp van Aspose.Email voor C#. Het bijhouden van je e-mailbezorgingen is essentieel voor effectieve communicatie, en Aspose.Email vereenvoudigt dit proces.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как отправить электронное письмо с помощью Aspose.Email .NET: полное руководство
 
 ## Введение
@@ -174,11 +169,3 @@ private static void ItemSentHandler(object sender, SentItemEventArgs e)
 - **Бесплатная пробная версия:** [Попробуйте Aspose Email .NET](https://releases.aspose.com/email/net/)
 - **Временная лицензия:** [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** [Форум электронной почты Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

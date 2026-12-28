@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET meistern: Mit Exchange Server verbinden und benutzerdefinierte E-Mail-Attribute verwalten
 
 ## Einführung
@@ -182,11 +177,3 @@ Verwenden Sie eindeutige Namen und setzen Sie diese in geeignete `KnownPropertyS
 - **Kostenlose Testversion:** [Kostenlose Testversion starten](https://releases.aspose.com/email/net/)
 - **Temporäre Lizenz:** [Beantragen Sie eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose E-Mail-Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

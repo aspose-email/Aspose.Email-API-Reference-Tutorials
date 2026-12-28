@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementando Aspose.Email com EWSClient e Representação em .NET para Integração com o Exchange Server
 
 ## Introdução
@@ -197,11 +192,3 @@ Os próximos passos incluem explorar recursos avançados da biblioteca Aspose.Em
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Com este guia, você estará bem equipado para começar a utilizar o Aspose.Email para .NET em seus projetos. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

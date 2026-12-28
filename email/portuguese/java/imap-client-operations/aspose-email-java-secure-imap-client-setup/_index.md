@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como configurar um cliente IMAP seguro com Aspose.Email para Java
 
 ## Introdução
@@ -185,11 +180,3 @@ Como próximos passos, considere explorar mais recursos da biblioteca Aspose.Ema
 ## Recursos
 Para obter mais assistência e informações mais detalhadas:
 - **Documentação**: [Documentação Java do Aspose.Email](https://reference.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

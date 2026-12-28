@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guia completo para configurar um cliente SMTP e encaminhar e-mails com Aspose.Email para Java
 
 ## Introdução
@@ -165,11 +160,3 @@ Pronto para implementar essas soluções? Comece configurando seu ambiente e exp
 - **Teste grátis**: [Teste gratuito de 30 dias](https://releases.aspose.com/email/java/)
 - **Licença Temporária**: [Solicitar uma Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de Suporte**: [Suporte por e-mail Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

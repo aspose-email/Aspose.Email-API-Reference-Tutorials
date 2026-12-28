@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn toàn diện về quản lý IMAP MailMessage trong Java với Aspose.Email
 
 Trong môi trường kỹ thuật số ngày nay, việc quản lý email hiệu quả thông qua lập trình là điều cần thiết đối với cả nhà phát triển và doanh nghiệp. Tự động hóa quy trình làm việc email hoặc tích hợp chức năng email vào ứng dụng đòi hỏi các công cụ mạnh mẽ. Hướng dẫn này cung cấp hướng dẫn chi tiết về cách sử dụng Aspose.Email for Java để tạo, quản lý và tương tác với các thư mục IMAP.
@@ -216,11 +211,3 @@ Hướng dẫn này khám phá cách sử dụng Aspose.Email for Java để qu�
    - Triển khai xử lý hàng loạt và tối ưu hóa việc tái sử dụng kết nối.
 5. **Aspose.Email có phù hợp với các ứng dụng doanh nghiệp không?**
    - Có, nó được thiết kế để phù hợp với nhu cầu kinh doanh và hỗ trợ nhiều tính năng nâng cao.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

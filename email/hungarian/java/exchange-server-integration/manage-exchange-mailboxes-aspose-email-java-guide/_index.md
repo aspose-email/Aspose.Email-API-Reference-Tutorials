@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange postafiókok hatékony kezelése az Aspose.Email for Java használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -201,11 +196,3 @@ A5: Importálja az Aspose.Email fájlt függőségként, konfigurálja a licenc�
 - **Vásárlás:** [Vásárolja meg az Aspose.Email-t](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió:** [Aspose e-mail ingyenes próbaverziók](https://releases.aspose.com/email/java/)
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

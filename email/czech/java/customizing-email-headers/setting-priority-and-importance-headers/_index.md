@@ -38,12 +38,6 @@ url: /cs/java/customizing-email-headers/setting-priority-and-importance-headers/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak nastavit hlavičky priority a důležitosti pomocí Aspose.Email
 
 V tomto komplexním tutoriálu **se naučíte, jak nastavit priority** a hlavičky důležitosti ve svých Java e‑mailových zprávách pomocí Aspose.Email. Ať už potřebujete **odeslat e‑mail s vysokou prioritou** pro časově kritické obchodní nabídky, nebo jen chcete označit zprávu jako důležitou, níže uvedené kroky vás provedou celým procesem – od nastavení projektu až po odeslání finální zprávy.
@@ -157,12 +151,3 @@ A: Použijte `mailMessage.getAttachments().add(new Attachment("filePath"))`. Kni
 - [Mistrovské přizpůsobení hlaviček e‑mailu v Javě s Aspose.Email: Kompletní průvodce](/email/java/message-formatting-customization/customize-email-headers-java-aspose-email/)
 - [Mistrovství Aspose.Email Java: Nastavení vlastních hlaviček e‑mailu a odesílání e‑mailů pomocí SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [Aspose.Email pro Java: Komplexní průvodce tvorbou a odesíláním e‑mailů přes SMTP](/email/java/smtp-client-operations/aspose-email-java-create-send-emails/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

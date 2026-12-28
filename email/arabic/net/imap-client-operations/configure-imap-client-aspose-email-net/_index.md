@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تكوين عميل IMAP باستخدام Aspose.Email لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -168,11 +163,3 @@ foreach (ImapMessageInfo message in messages)
 - **نسخة تجريبية مجانية**: [جرب Aspose.Email](https://releases.aspose.com/email/net/)
 - **رخصة مؤقتة**: [تقدم هنا](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

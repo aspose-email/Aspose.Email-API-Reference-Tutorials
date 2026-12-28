@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET ile Exchange E-posta Yönetiminde Ustalaşma
 
 ## giriiş
@@ -196,11 +191,3 @@ A5: Ziyaret [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) ge
 
 ## Kaynaklar
 - **Belgeler:** Aspose.Email'i Exchange ile kullanma hakkında ayrıntılı kılavuz için resmi [Aspose Belgeleri](https://docs.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET をマスターする: 年間定期タスクの作成
 
 Aspose.Email for .NET を使用した年間定期タスク作成に関する包括的なガイドへようこそ。このチュートリアルは、経験豊富な開発者と初心者の両方を対象としており、明確な手順とコード例を提供することで、アプリケーションに定期タスクを実装するのに役立ちます。
@@ -168,11 +163,3 @@ Aspose.Email for .NET を使って、毎年定期的に発生するタスクを�
 - **一時ライセンス**こちらからリクエスト [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Email for .NET のパワーを活用して、タスク管理プロセスを効率化し、アプリケーションの生産性を向上させましょう。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

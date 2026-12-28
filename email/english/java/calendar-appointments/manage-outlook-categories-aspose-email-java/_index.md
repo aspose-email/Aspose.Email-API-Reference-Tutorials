@@ -10,11 +10,6 @@ keywords:
 - retrieve Outlook email categories
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Managing Outlook Categories with Aspose.Email for Java
 
 ## Introduction
@@ -212,11 +207,3 @@ A: You can retrieve the default category list via the `FollowUpManager.getAllCat
 **Last Updated:** 2026-03-28  
 **Tested With:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

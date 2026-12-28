@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการส่งอีเมลไปยังรายชื่อการแจกจ่ายส่วนตัวโดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -118,11 +113,3 @@ ExchangeDistributionList[] distributionLists = client.ListDistributionLists();
 MailAddress distributionListAddress = distributionLists[0].ToMailAddress();
 MailMessage message = new MailMessage("from@host.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

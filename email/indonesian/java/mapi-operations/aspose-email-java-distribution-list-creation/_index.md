@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat Daftar Distribusi dengan Aspose.Email untuk Java
 
 ## Perkenalan
@@ -156,11 +151,3 @@ Anda sekarang harus memahami cara membuat dan menyimpan daftar distribusi menggu
 - **Pembelian**:Pertimbangkan untuk membeli lisensi penuh untuk penggunaan komersial di [Halaman Pembelian Aspose](https://purchase.aspose.com/buy).
 - **Uji Coba Gratis & Lisensi Sementara**: Cobalah dengan lisensi gratis atau sementara yang tersedia dari tautannya masing-masing.
 - **Mendukung**: Bergabunglah dengan komunitas dan dapatkan dukungan di [Forum Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การเชื่อมต่อ Exchange Server และการจัดการโฟลเดอร์ด้วย Aspose.Email .NET
 
 ## การแนะนำ
@@ -211,11 +206,3 @@ foreach (ExchangeFolderInfo folderInfo in folderInfoCol)
 - **ดาวน์โหลด**- [การเปิดตัวอีเมล Aspose](https://releases.aspose.com/email/net/)
 - **ซื้อ**- [ซื้อ Aspose.อีเมล](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**- [Aspose.Email ทดลองใช้งานฟรี](https://www.aspose.com/purchase/pricing.aspx?id=119)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

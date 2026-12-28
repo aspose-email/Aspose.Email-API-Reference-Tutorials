@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ MailMessage बनाना और कॉन्फ़िगर करना
 
 बनाने और कॉन्फ़िगर करने पर इस व्यापक गाइड में आपका स्वागत है `MailMessage` शक्तिशाली Aspose.Email for .NET लाइब्रेरी का उपयोग करना। चाहे आप ईमेल संचार को प्रोग्रामेटिक रूप से प्रबंधित कर रहे हों या अपने अनुप्रयोगों में ईमेल कार्यक्षमताओं को एकीकृत कर रहे हों, ईमेल को कुशलतापूर्वक कॉन्फ़िगर करने का तरीका सीखना महत्वपूर्ण है। यह ट्यूटोरियल आपको प्राप्तकर्ताओं, CC और BCC के साथ एक मेल संदेश सेट करने के बारे में बताएगा, यह सुनिश्चित करते हुए कि आपका संचार प्रवाह सुचारू और व्यवस्थित है।
@@ -182,11 +177,3 @@ Aspose.Email का उपयोग करते समय इष्टतम �
 - **सहयता मंच**: [Aspose.ईमेल समर्थन](https://forum.aspose.com/c/email/10)
 
 यदि आपके पास और प्रश्न हों तो बेझिझक सहायता के लिए संपर्क करें या Aspose समुदाय चर्चाओं में शामिल हों। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تعديل البريد الإلكتروني باستخدام Aspose.Email لـ Java
 
 ## مقدمة
@@ -199,11 +194,3 @@ license.setLicense("path/to/your/license.lic");
 - **نسخة تجريبية مجانية:** [ابدأ التجربة المجانية](https://releases.aspose.com/email/java/)
 - **رخصة مؤقتة:** [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتدى دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

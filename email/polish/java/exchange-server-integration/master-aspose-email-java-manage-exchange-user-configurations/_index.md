@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Email Java: Zarządzanie konfiguracjami użytkowników w Exchange
 
 Zarządzanie konfiguracjami użytkowników w Microsoft Exchange może być trudne, ale Aspose.Email for Java znacznie upraszcza ten proces. Ten samouczek przeprowadzi Cię przez zarządzanie konfiguracjami użytkowników na serwerze Exchange przy użyciu Aspose.Email for Java, obejmując odczytywanie, tworzenie, aktualizowanie i usuwanie konfiguracji.
@@ -183,11 +178,3 @@ Więcej informacji i zasobów:
 - **Zakup**: Odwiedzać [Strona zakupu Aspose](https://purchase.aspose.com/buy) w celu uzyskania licencji.
 - **Bezpłatna wersja próbna**:Testuj funkcje bez zobowiązań [strona pobierania wersji próbnej](https://releases.aspose.com/email/java/).
 - **Licencja tymczasowa**:Uzyskaj tymczasową licencję za pośrednictwem [ten link](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

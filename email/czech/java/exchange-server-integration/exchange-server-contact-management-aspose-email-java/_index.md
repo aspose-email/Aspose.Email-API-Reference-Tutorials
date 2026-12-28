@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Správa kontaktů Exchange Serveru pomocí Aspose.Email pro Javu
 
 Chcete vylepšit správu e-mailů bezproblémovým připojením a správou kontaktů na serveru Exchange pomocí Javy? Tato komplexní příručka vás provede využitím výkonné knihovny Aspose.Email k efektivnímu plnění těchto úkolů.
@@ -29,7 +24,6 @@ Než se pustíte do implementace, ujistěte se, že máte:
 ### Požadované knihovny a verze
 - **Aspose.Email pro Javu** knihovna verze 25.4 (nebo novější).
   
-
 ### Nastavení prostředí
 - Ujistěte se, že je nainstalována sada pro vývojáře v Javě (JDK), nejlépe JDK16, aby odpovídala naší konfiguraci závislostí.
 - Nastavte si projekt Maven ve vámi preferovaném IDE.
@@ -65,11 +59,3 @@ public class Main {
         IEWSClient client = EWSClient.getEWSClient(
             "https://exchange.domain.com/exchangeews/Exchange.asmx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

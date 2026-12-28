@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 从 MapiMessage 中提取投票按钮
 
 ## 介绍
@@ -197,11 +192,3 @@ catch (IOException e)
 - **支持**： [Aspose 电子邮件支持论坛](https://forum.aspose.com/c/email/10)
 
 通过利用这些资源，您将拥有掌握 Aspose.Email for .NET 所需的一切，并增强您的电子邮件处理工作流程。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

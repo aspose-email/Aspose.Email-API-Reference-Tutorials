@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ربط رسائل البريد الإلكتروني وإدراجها باستخدام Aspose.Email لـ .NET: دليل شامل
 
 ## مقدمة
@@ -153,11 +148,3 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
 
 ابدأ رحلتك نحو أتمتة إدارة البريد الإلكتروني في تطبيقات .NET اليوم من خلال الاستفادة من مكتبة Aspose.Email القوية!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

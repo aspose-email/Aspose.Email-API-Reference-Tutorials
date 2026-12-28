@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การกรองอีเมล EWS ขั้นสูงด้วย Aspose.Email .NET
 
 ## การแนะนำ
@@ -249,11 +244,3 @@ catch (Exception ex)
 
 ## บทสรุป
 บทช่วยสอนนี้ครอบคลุมเทคนิคการกรองอีเมลขั้นสูงโดยใช้ Aspose.Email สำหรับ .NET พร้อม EWS โดยการเชี่ยวชาญทักษะเหล่านี้ คุณจะสามารถจัดการกล่องจดหมายได้อย่างมีประสิทธิภาพ เพิ่มประสิทธิภาพในการจัดการอีเมลจำนวนมาก
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

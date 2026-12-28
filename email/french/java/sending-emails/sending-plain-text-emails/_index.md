@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Envoi d'e-mails en texte brut avec Aspose.Email
-
 
 ## Introduction
 
@@ -117,11 +110,3 @@ public class PlainTextEmail {
 
 ### 6. Existe-t-il des limitations lors de l'envoi d'e-mails en texte brut avec Aspose.Email pour Java ?
    - Les limitations peuvent dépendre de votre fournisseur de messagerie et de votre serveur SMTP. Assurez-vous de respecter les limites et les politiques d'envoi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

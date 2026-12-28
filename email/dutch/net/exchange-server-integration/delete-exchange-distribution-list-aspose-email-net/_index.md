@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange-distributielijsten verwijderen met Aspose.Email voor .NET
 
 ## Invoering
@@ -162,11 +157,3 @@ Klaar om deze oplossing te implementeren? Probeer het vandaag nog en stroomlijn 
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Ontdek deze bronnen voor meer gedetailleerde informatie en ondersteuning bij het gebruik **Aspose.Email .NET** effectief.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

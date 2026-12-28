@@ -47,11 +47,6 @@ url: /th/java/email-message-operations/master-email-processing-java-aspose-email
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # อ่านไฟล์ EML ด้วย Java – การประมวลผลอีเมลขั้นสูงด้วย Aspose.Email
 
 ## บทนำ
@@ -204,11 +199,3 @@ A: เยี่ยมชม [Aspose documentation](https://reference.aspose.com/
 - [อ่านไฟล์ eml ด้วย Java และตรวจสอบไฟล์แนบด้วย Aspose.Email](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
 - [โหลดและแสดงอีเมล EML อย่างมีประสิทธิภาพด้วย Aspose.Email สำหรับ Java](/email/java/email-message-operations/load-display-eml-emails-aspose-java/)
 - [เชี่ยวชาญการจัดการไฟล์อีเมลใน Java: แปลง EML เป็น MapiMessage ด้วย Aspose.Email](/email/java/email-message-operations/master-email-file-handling-java-aspose-email/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -12,11 +12,6 @@ url: /vi/java/calendar-appointments/manage-outlook-categories-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý Danh mục Outlook với Aspose.Email cho Java
 
 ## Giới thiệu
@@ -214,11 +209,3 @@ A: Bạn có thể lấy danh sách danh mục mặc định qua phương thức
 **Cập nhật lần cuối:** 2026-03-28  
 **Kiểm tra với:** Aspose.Email cho Java 25.4 (JDK 16 classifier)  
 **Tác giả:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

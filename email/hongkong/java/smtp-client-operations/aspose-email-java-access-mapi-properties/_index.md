@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握電子郵件自動化：使用 Aspose.Email Java 存取和操作 Outlook MAPI 屬性
 
 ## 介紹
@@ -204,11 +199,3 @@ System.out.println("Reloaded = " + mapi2.getAttachments().get_Item(mapi2.getAtta
    - Aspose.Email 主要專注於 Microsoft Outlook MSG 檔案。
 5. **我如何將其整合到現有系統中？**
    - 使用 API 連接 CRM 或其他平台，利用 Java 的整合功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

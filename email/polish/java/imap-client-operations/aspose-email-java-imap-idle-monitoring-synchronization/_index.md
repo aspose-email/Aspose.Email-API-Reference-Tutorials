@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie monitorowania bezczynności protokołu IMAP w Javie za pomocą Aspose.Email
 
 ## Wstęp
@@ -186,11 +181,3 @@ Opanowałeś już konfigurowanie monitorowania bezczynności IMAP i synchronizac
 - Rozważ możliwości integracji z innymi systemami lub usługami.
 
 Gotowy, aby przenieść swoje aplikacje Java na wyższy poziom? Wdróż te rozwiązania już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

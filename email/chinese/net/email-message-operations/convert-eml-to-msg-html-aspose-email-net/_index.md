@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 将 EML 转换为带有 HTML 主体的 MSG：综合指南
 
 ## 介绍
@@ -137,11 +132,3 @@ mapiMessage.Save(dataDir + "TestAppointment_out.msg");
 - **支持**： [Aspose 电子邮件论坛](https://forum.aspose.com/c/email/10)
 
 立即使用 Aspose.Email for .NET 踏上您的电子邮件转换之旅！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

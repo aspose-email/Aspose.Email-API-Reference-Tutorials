@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI üzenetek betöltése és mentése MHTML formátumban az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -172,11 +167,3 @@ Ebben az oktatóanyagban megtanultad, hogyan tölthetsz be MAPI üzeneteket fáj
    - Használjon memóriahatékony technikákat, például streamelést nagy fájlok olvasásához/írásához.
 4. **Integrálhatom ezt a funkciót egy webes alkalmazásba?**
    - Abszolút! Ez a funkció ideális olyan webes alkalmazásokhoz, amelyek e-mail-kezelési funkciókat igényelnek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 创建具有嵌套文件夹层次结构的 PST 文件
 
 ## 介绍
@@ -152,11 +147,3 @@ personalStorage.getRootFolder().addSubFolder("Inbox\\Folder1\\Folder2");
 - [免费试用](https://releases.aspose.com/email/java/)
 - [获取临时许可证](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

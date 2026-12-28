@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して毎年定期的に実行される MAPI タスクを作成する
 
 ## 導入
@@ -137,11 +132,3 @@ Aspose.Email for .NET を使用して、年間繰り返しの MAPI タスクを�
    - もう一度確認してください `DayOfMonth` そして `MonthOfYear` 設定を確認して、意図したスケジュールと一致するようにします。
 5. **MapiTasks に関するその他のリソースはどこで見つかりますか?**
    - 訪問 [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/) 包括的なガイドと API リファレンスについては、こちらをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

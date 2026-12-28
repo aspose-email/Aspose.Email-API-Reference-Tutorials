@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 다중 연결 이메일 전송을 위한 SMTP 클라이언트를 구성하는 방법
 
 ## 소개
@@ -189,11 +184,3 @@ CRM 시스템이나 마케팅 자동화 도구와 통합하면 대규모 사용�
    - 여러 연결을 통해 동시에 이메일을 발송할 수 있으므로, 많은 양의 이메일을 보내는 데 필요한 시간을 줄일 수 있습니다.
 2. **.NET 이외의 애플리케이션에도 Aspose.Email을 사용할 수 있나요?**
    - 네, Aspose는 Java, C++ 및 기타 플랫폼을 위한 라이브러리를 제공하며, 각각 유사한 기능을 갖추고 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

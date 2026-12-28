@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheer MAPI-taken in PST met Aspose.Email voor Java
 
 Het efficiënt beheren van Microsoft Outlook MAPI-taken is cruciaal voor zowel persoonlijke productiviteit als het succes van bedrijfsprojecten. Deze uitgebreide handleiding begeleidt u bij het maken en beheren van MAPI-taken met behulp van de krachtige Aspose.Email voor Java-bibliotheek.
@@ -178,11 +173,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u MAPI-taken in een PST-best
 - [Gratis proefperiode](https://releases.aspose.com/email/java/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

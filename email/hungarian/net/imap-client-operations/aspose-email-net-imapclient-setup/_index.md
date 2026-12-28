@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az ImapClient konfigurálása az Aspose.Email segítségével .NET-hez: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -185,11 +180,3 @@ Fedezzen fel többet a következővel: [Az Aspose ingyenes próbaverziója](http
 - **Ingyenes próbaverzió**Kezdje utazását egy ingyenes próbaverzióval a következő címen: [Aspose ingyenes próbaverziók](https://releases.aspose.com/email/net/)
 
 Ezen lépések végrehajtása szilárd alapot biztosít az e-mailek .NET alkalmazásokban történő kezeléséhez az Aspose.Email használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

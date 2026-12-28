@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como enviar e-mails com notificações de entrega usando Aspose.Email .NET
 
 ## Introdução
@@ -192,11 +187,3 @@ R5: Não há limite inerente dentro da biblioteca, mas esteja atento aos limites
 - **Apoiar**: [Fórum de e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Esperamos que este tutorial tenha sido esclarecedor. Boa programação e não hesite em explorar outras funcionalidades oferecidas pelo Aspose.Email .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

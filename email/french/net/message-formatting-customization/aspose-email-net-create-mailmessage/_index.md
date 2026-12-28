@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer et configurer un message électronique avec Aspose.Email pour .NET
 
 Bienvenue dans ce guide complet sur la création et la configuration d'un `MailMessage` Grâce à la puissante bibliothèque Aspose.Email pour .NET. Que vous gériez vos communications par e-mail par programmation ou que vous intégriez des fonctionnalités de messagerie à vos applications, maîtriser la configuration efficace des e-mails est crucial. Ce tutoriel vous guidera dans la configuration d'un message électronique avec destinataires, copies en copie conforme et copies en copie cachée, garantissant ainsi une communication fluide et organisée.
@@ -182,11 +177,3 @@ Pour une exploration plus approfondie :
 - **Forum d'assistance**: [Assistance par e-mail Aspose.](https://forum.aspose.com/c/email/10)
 
 N'hésitez pas à nous contacter pour obtenir de l'aide ou à rejoindre les discussions de la communauté Aspose si vous avez d'autres questions. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

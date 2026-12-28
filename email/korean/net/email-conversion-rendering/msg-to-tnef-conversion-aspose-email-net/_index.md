@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 MSG를 TNEF로 변환: 포괄적인 가이드
 
 ## 소개
@@ -151,11 +146,3 @@ Aspose.Email을 사용할 때:
 - **선적 서류 비치:** 자세한 가이드를 살펴보세요 [Aspose.Email 문서](https://reference.aspose.com/email/net/).
 - **다운로드:** 최신 버전을 받으세요 [Aspose 릴리스](https://releases.aspose.com/email/net/).
 - **구매 및 체험:** 라이선스 옵션에 대해 자세히 알아보세요. [Aspose 구매](https://purchase.aspose.com/buy) 그리고 [무료 체험판](https://releases.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

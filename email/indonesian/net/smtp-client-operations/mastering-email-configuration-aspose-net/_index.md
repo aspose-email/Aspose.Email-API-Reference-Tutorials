@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kuasai Aspose.Email untuk .NET: Konfigurasikan Properti Email dengan Mudah
 
 ## Perkenalan
@@ -213,11 +208,3 @@ Anda dapat mengatur prioritas email dengan menetapkan `MailPriority.High`Bahasa 
 
 ### Dapatkah saya mengonfigurasi pemberitahuan pengiriman untuk email?
 Ya, Anda dapat mengaktifkan opsi pemberitahuan pengiriman seperti `OnSuccess` Dan `OnError` menggunakan `DeliveryNotificationOptions` milik.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

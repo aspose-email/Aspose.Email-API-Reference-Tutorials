@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java onder de knie krijgen: OLM-bestanden lezen met Aspose.Email - Een uitgebreide handleiding
 
 ## Invoering
@@ -190,11 +185,3 @@ Ontdek verdere functionaliteiten van de Aspose.Email-bibliotheek door hun te bez
    - Zorg voor een correcte afhandeling en gebruik van uitzonderingen `try-finally` blokken om middelen effectief te beheren.
 5. **Hoe werk ik de bibliotheekversie in Maven bij?**
    - Wijzig de `<version>` tag in je `pom.xml` bestand met het laatst beschikbare versienummer van Aspose [Maven-repository](https://repository.aspose.com/webapp/#/artifacts/browse/tree/General/repo/com/aspose).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

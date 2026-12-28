@@ -65,10 +65,6 @@ url: /nl/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Behoud TNEF-bijlagen in EML met Maven Aspose Email
 
 ## Introductie
@@ -242,10 +238,3 @@ A: Absoluut. Zodra u het `MailMessage`‑object heeft, kunt u elke API van Aspos
 - [Aspose Email Java Tnef Bijlagen Gids](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
 - [EML opslaan met TNEF met Aspose.Email voor Java – Volledige tutorial](/email/java/attachments-handling/aspose-email-java-eml-tnef-handling/)
 - [E‑mailbijlagen extraheren Java met Aspose.Email – Complete gids](/email/java/attachments-handling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menerapkan Akses Token Penyegaran di .NET dengan Aspose.Email
 
 ## Perkenalan
@@ -210,11 +205,3 @@ Pastikan Anda menangkap pengecualian saat membuat permintaan HTTP. Terapkan logi
 
 ### Bisakah Aspose.Email digunakan untuk mengirim dan menerima email?
 Ya! Mendukung berbagai protokol termasuk SMTP, IMAP, dan POP3.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

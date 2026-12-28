@@ -76,10 +76,6 @@ url: /th/java/configuring-smtp-servers/customizing-smtp-headers-and-footers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีเพิ่มส่วนท้ายและปรับแต่งหัวข้อ SMTP ใน Java
 
 ## บทนำ
@@ -217,11 +213,3 @@ client.send(message);
 - [วิธีเพิ่มหัวข้อในอีเมล Java ด้วย Aspose.Email](/email/java/customizing-email-headers/)
 - [วิธีส่งอีเมลโดยใช้ Aspose.Email ใน Java: คู่มือครบถ้วนสำหรับการดำเนินการของไคลเอนต์ SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [สร้างและกำหนดค่า Mail Message ด้วย Aspose Email Java](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中從 MSG 產生 TNEF EML
-
 
 ## 介紹
 
@@ -105,11 +98,3 @@ Aspose.Email for .NET 支援 .NET Framework 以及 .NET Core 和 .NET 5/6。
 
 ### 5. 在哪裡可以找到更多文件？
 您可以在 Aspose.Email for .NET 上找到詳細的 API 文檔 [這裡](https://reference。aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

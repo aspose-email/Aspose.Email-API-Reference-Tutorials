@@ -67,10 +67,6 @@ url: /java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preserve TNEF attachments in EML with Maven Aspose Email
 
 ## Introduction
@@ -244,11 +240,3 @@ A: Absolutely. Once you have the `MailMessage` object, you can use any of Aspose
 - [Aspose Email Java Tnef Attachments Guide](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
 - [Save EML with TNEF using Aspose.Email for Java – Full Tutorial](/email/java/attachments-handling/aspose-email-java-eml-tnef-handling/)
 - [Extract Email Attachments Java with Aspose.Email – Complete Guide](/email/java/attachments-handling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

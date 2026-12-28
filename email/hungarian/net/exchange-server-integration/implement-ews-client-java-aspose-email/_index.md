@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Web Services (EWS) kliens implementálása Java nyelven az Aspose.Email használatával
 
 ## Bevezetés
@@ -226,11 +221,3 @@ A5: Látogatás [Az Aspose ideiglenes engedély oldala](https://purchase.aspose.
 - **Dokumentáció:** [Aspose.Email .NET dokumentáció](https://reference.aspose.com/email/net/)
 - **Letöltés:** [Aspose.Email kiadások](https://releases.aspose.com/email/net/)
 - **Vásárlás:** [Aspose Email for .NET licenc vásárlása](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

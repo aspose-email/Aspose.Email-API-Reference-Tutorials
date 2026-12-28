@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obsługa plików EML — operacje ładowania i zapisywania w języku C#
-
 
 ## Wprowadzenie do plików EML
 
@@ -158,11 +151,3 @@ Tak, Aspose.Email pozwala na ładowanie wielu plików EML w partiach, co ułatwi
 ### Czy Aspose.Email nadaje się do projektów komercyjnych?
 
 Tak, Aspose.Email to wszechstronna biblioteka, która sprawdzi się zarówno w projektach prywatnych, jak i komercyjnych. Oferuje ona zaawansowane funkcje do obsługi wiadomości e-mail.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

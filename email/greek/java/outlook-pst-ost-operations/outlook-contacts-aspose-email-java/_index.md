@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μάθετε για τη δημιουργία και τη διαχείριση επαφών του Outlook με το Aspose.Email για Java: Ένας ολοκληρωμένος οδηγός
 
 ## Εισαγωγή
@@ -165,11 +160,3 @@ contact.save(dataDir + "V30.vcf", opt);
    - Βεβαιωθείτε ότι η διαδρομή του αρχείου άδειας χρήσης είναι σωστή και ότι έχει εφαρμοστεί πριν δημιουργήσετε οποιαδήποτε αντικείμενα.
 4. **Πώς μπορώ να χειριστώ τις εξαιρέσεις κατά την αποθήκευση επαφών;**
    - Τυλίξτε τη λειτουργία αποθήκευσης σε ένα μπλοκ try-catch για διαχείριση `IOException` ή άλλες σχετικές εξαιρέσεις.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

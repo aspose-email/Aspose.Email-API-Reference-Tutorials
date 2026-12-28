@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailtelling ophalen met Aspose.Email .NET met behulp van POP3: een uitgebreide handleiding
 
 ## Invoering
@@ -78,11 +73,3 @@ Maak een exemplaar van `Pop3Client` met uw POP3-servergegevens:
 ```csharp
 Pop3Client client = new Pop3Client("pop3.server.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как реализовать предварительную выборку размеров сообщений .NET с помощью Aspose.Email
 
 ## Введение
@@ -148,11 +143,3 @@ A5: Да, он предназначен для эффективной обраб
 - **Бесплатная пробная версия**: [Попробуйте бесплатно](https://releases.aspose.com/email/net/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум электронной почты Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

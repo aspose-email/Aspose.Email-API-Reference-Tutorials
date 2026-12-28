@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP kliensek elsajátítása Java nyelven az Aspose.Email segítségével
 
 ## Bevezetés
@@ -206,11 +201,3 @@ Készen állsz arra, hogy a Java e-mail automatizálásodat a következő szintr
 
 3. **Használhatom ezt a beállítást Gmail-fiókokhoz?**
    Igen, de győződjön meg róla, hogy engedélyezve van a „Kevésbé biztonságos alkalmazások engedélyezése” a Google-fiók beállításaiban, vagy OAuth 2.0 hitelesítést használ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

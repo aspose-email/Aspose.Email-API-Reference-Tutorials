@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và lưu danh bạ VCard bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -208,11 +203,3 @@ Trong suốt hướng dẫn này, chúng tôi đã khám phá cách tạo và l�
 
 5. **Tôi phải làm gì nếu gặp lỗi trong quá trình thiết lập?**
    - Đảm bảo bạn đã cài đặt đúng phiên bản .NET và Aspose.Email đã được thêm đúng vào các phụ thuộc của dự án.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

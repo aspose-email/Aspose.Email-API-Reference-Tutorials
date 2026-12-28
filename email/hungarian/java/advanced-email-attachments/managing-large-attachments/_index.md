@@ -49,10 +49,6 @@ url: /hu/java/advanced-email-attachments/managing-large-attachments/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E‑mail melléklet méretkorlát kezelése az Aspose.Email segítségével
 
 A **e‑mail melléklet méretkorlát** kezelése nehézkes lehet, különösen akkor, amikor nagy fájlok küldésére vagy fogadására van szükség Java‑alkalmazásokban. Ebben az útmutatóban végigvezetünk a nagy e‑mail mellékletek létrehozásán, küldésén és letöltésén az Aspose.Email for Java segítségével, miközben a melléklet méretét kontroll alatt tartjuk. A végére megtanulja, hogyan **hozzon létre email attachment java** objektumokat, hogyan streamelje hatékonyan a nagy fájlokat, és hogyan **töltsön le email attachment java** fájlokat anélkül, hogy a memória kimerülne.
@@ -239,10 +235,3 @@ public class DownloadAttachmentFromEmail {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

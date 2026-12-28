@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้าง TNEF EML จาก MSG ใน C#
-
 
 ## การแนะนำ
 
@@ -105,11 +98,3 @@ Aspose.Email สำหรับ .NET รองรับ .NET Framework เช่
 
 ### 5. ฉันสามารถหาเอกสารเพิ่มเติมได้ที่ไหน
 คุณสามารถค้นหาเอกสาร API โดยละเอียดได้ที่ Aspose.Email สำหรับ .NET [ที่นี่](https://reference-aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 IMAP 백업을 구현하는 방법: 개발자 가이드
 
 ## 소개
@@ -218,11 +213,3 @@ Aspose.Email을 사용할 때 성능을 최적화하려면:
 - **지원 포럼:** [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
 
 오늘부터 .NET 애플리케이션에 강력한 이메일 관리 기능을 구현해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

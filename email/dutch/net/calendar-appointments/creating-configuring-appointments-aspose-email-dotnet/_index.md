@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Afspraken maken en configureren met Aspose.Email .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -154,11 +149,3 @@ Deze handleiding heeft u de kennis bijgebracht om afspraken te maken en te confi
 - **Ondersteuningsforum:** [Aspose E-mailondersteuning](https://forum.aspose.com/c/email/10)
 
 Met deze uitgebreide handleiding bent u klaar om de kracht van Aspose.Email voor .NET in uw applicaties te benutten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

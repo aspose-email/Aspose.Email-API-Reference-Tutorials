@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Διαχειριστείτε αποτελεσματικά τα email bounces με το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -172,11 +167,3 @@ string originalMessageToAddress1 = result.OriginalMessage.To[0].Address;
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/email/10)
 
 Ελπίζουμε να βρήκατε αυτό το σεμινάριο χρήσιμο. Ξεκινήστε την υλοποίηση του Aspose.Email για .NET σήμερα και αναλάβετε τον έλεγχο της διαδικασίας διαχείρισης email σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailek küldése EML-en keresztül az Aspose.Email for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -180,11 +175,3 @@ Készen állsz arra, hogy ezt a megoldást megvalósítsd a projektedben? Kezdj 
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Fedezze fel ezeket az erőforrásokat, hogy a legtöbbet hozhassa ki az Aspose.Email for .NET-ből, és fejlessze alkalmazása e-mail-képességeit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

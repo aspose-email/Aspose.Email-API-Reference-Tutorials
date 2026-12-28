@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Integracja dostępu do poczty Gmail i zarządzania kontaktami OAuth z Aspose.Email dla .NET
 
 ## Wstęp
@@ -176,11 +171,3 @@ Postępując zgodnie z tym przewodnikiem, uzyskałeś wiedzę, aby zintegrować 
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Zacznij wdrażać te techniki w swoich projektach już dziś i rozszerz funkcjonalność swoich aplikacji .NET dzięki bezpiecznemu i wydajnemu zarządzaniu pocztą e-mail!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET ImapClient を使用してフォルダーを実装および名前変更する方法
 
 ## 導入
@@ -152,11 +147,3 @@ Aspose.Email for .NET を使用する場合は、最適なパフォーマンス�
 - [無料トライアルダウンロード](https://releases.aspose.com/email/net/)
 - [臨時免許申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

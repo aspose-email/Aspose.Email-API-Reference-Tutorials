@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีตั้งค่าเนื้อหา HTML ในอีเมลโดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -168,11 +163,3 @@ A: ใช่ สามารถจัดการการดำเนินก�
 - **ทดลองใช้งานฟรี**- [ทดลองใช้อีเมล Aspose ฟรี](https://releases.aspose.com/email/net/)
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [การสนับสนุนฟอรั่ม Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

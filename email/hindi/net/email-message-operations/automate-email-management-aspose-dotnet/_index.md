@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email के साथ .NET में ईमेल प्रबंधन को स्वचालित करें: Exchange Server एकीकरण के लिए एक व्यापक मार्गदर्शिका
 
 ## परिचय
@@ -194,11 +189,3 @@ Aspose.Email की कार्यक्षमताओं को गहरा�
 - **डाउनलोड करना**: नवीनतम संस्करण प्राप्त करें [Aspose डाउनलोड](https://releases.aspose.com/email/net/)
 - **खरीदना**: लाइसेंस खरीदने पर विचार करें [Aspose खरीद पृष्ठ](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण**: [Aspose Free Release](https://releases.aspose.com/email/ne के माध्यम से निःशुल्क परीक्षण के साथ शुरुआत करें
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εφαρμόσετε την προανάκτηση μεγεθών μηνυμάτων .NET χρησιμοποιώντας το Aspose.Email
 
 ## Εισαγωγή
@@ -148,11 +143,3 @@ A5: Ναι, έχει σχεδιαστεί για να χειρίζεται απ�
 - **Δωρεάν δοκιμή**: [Δοκιμάστε δωρεάν](https://releases.aspose.com/email/net/)
 - **Προσωρινή Άδεια**: [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ ηλεκτρονικού ταχυδρομείου Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

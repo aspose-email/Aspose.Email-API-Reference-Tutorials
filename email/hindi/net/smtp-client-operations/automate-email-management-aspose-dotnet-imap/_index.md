@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET के साथ ईमेल प्रबंधन को स्वचालित करें: IMAP सर्वर को कुशलतापूर्वक कनेक्ट करें और खोजें
 
 ## परिचय
@@ -154,11 +149,3 @@ Aspose.Email OAuth2 का समर्थन करता है। OAuth ट�
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
 
 .NET के लिए Aspose.Email के साथ आज ही अपने ईमेल प्रबंधन कार्यों को स्वचालित करना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

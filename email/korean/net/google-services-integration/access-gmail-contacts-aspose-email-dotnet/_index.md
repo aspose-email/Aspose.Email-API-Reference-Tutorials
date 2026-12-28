@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Gmail 연락처에 액세스: 종합 가이드
 
 ## 소개
@@ -168,11 +163,3 @@ if (group != null)
 - **지원 및 커뮤니티 포럼:** [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
 
 이 가이드는 Aspose.Email을 사용하여 .NET 애플리케이션에서 Gmail 연락처를 효과적으로 관리할 수 있도록 돕는 포괄적인 자료를 제공합니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

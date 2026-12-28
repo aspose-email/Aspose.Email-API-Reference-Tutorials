@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak se připojit a spravovat e-maily na Exchange Serveru pomocí Aspose.Email pro .NET
 
 V dnešním rychle se měnícím digitálním světě je efektivní správa e-mailů klíčová pro firmy i jednotlivce. S rostoucí potřebou automatizovat úlohy správy e-mailů na serverech Microsoft Exchange se vývojáři často potýkají s problémy s programovým připojením k těmto serverům. Tato komplexní příručka vám ukáže, jak se bezproblémově integrovat s Exchange Serverem pomocí Aspose.Email pro .NET – výkonné knihovny určené ke zjednodušení e-mailových operací.
@@ -192,11 +187,3 @@ Jako další kroky zvažte prozkoumání dalších funkcí, jako je filtrování
    - Kromě EML podporuje Aspose.Email různé formáty, jako je MSG, MHTML atd.
 4. **Existuje podpora pro různé verze Exchange Serveru?**
    - Ano, Aspose.Email je kompatibilní s více verzemi Microsoft Exchange Serveru.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

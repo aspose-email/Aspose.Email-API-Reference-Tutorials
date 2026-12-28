@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية الاستعلام عن المجلدات التي أنشأها المستخدم وعرضها في Outlook PST باستخدام Aspose.Email لـ Java
 
 ## مقدمة
@@ -179,11 +174,3 @@ finally {
 - نسخة تجريبية مجانية: [تنزيل النسخة التجريبية](https://releases.aspose.com/email/java/)
 
 من خلال اتباع هذا الدليل، يمكنك الاستفادة من قوة Aspose.Email لـ Java لإدارة ملفات Outlook PST الخاصة بك بشكل أكثر فعالية!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

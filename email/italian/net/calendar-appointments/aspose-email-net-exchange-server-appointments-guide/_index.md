@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Email .NET per la gestione degli appuntamenti di Exchange Server
 
 Gestire gli appuntamenti in un server Exchange può spesso essere complicato, soprattutto quando si gestiscono grandi volumi di dati. Questa guida completa ti guiderà nell'utilizzo di **Aspose.Email per .NET** per connettersi senza problemi a un server Exchange, creare più appuntamenti, elencarli con il supporto di paging e ottimizzare le prestazioni.
@@ -195,11 +190,3 @@ R: Il paging viene utilizzato principalmente per elencare gli appuntamenti. Altr
 
 **D: Come posso gestire le licenze quando distribuisco la mia applicazione?**
 A: Conservare il file di licenza in modo sicuro e caricarlo durante l'esecuzione per evitare di esporre informazioni sensibili.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

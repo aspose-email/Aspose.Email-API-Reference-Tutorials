@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menerima Email dengan Aspose.Email untuk Java
-
 
 ## Terima Email dengan Mudah
 
@@ -37,11 +30,3 @@ Mulailah menguasai seni menerima email dalam Java dengan Aspose.Email untuk Tuto
 Pelajari cara bekerja dengan protokol IMAP di Aspose.Email untuk Java untuk mengelola komunikasi email Anda secara efisien.
 ### [Menangani Lampiran Email di Aspose.Email](./handling-email-attachments/)
 Pelajari cara menangani lampiran email di Aspose.Email untuk Java. Panduan langkah demi langkah dengan kode sumber dan Tanya Jawab Umum untuk pengelolaan lampiran email yang efisien.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

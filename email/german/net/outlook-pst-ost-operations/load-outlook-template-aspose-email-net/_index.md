@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial: So laden Sie eine Outlook-Vorlagendatei in .NET mit Aspose.Email
 
 ## Einführung
@@ -148,11 +143,3 @@ Entdecken Sie weitere Funktionen von Aspose.Email für .NET, um die Möglichkeit
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Mit diesem Wissen sind Sie nun in der Lage, Outlook-Vorlagen mit Aspose.Email effizient in Ihre .NET-Anwendungen zu laden und zu verwalten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

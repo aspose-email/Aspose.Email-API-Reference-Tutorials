@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة معلومات صندوق بريد EWS باستخدام Aspose.Email لـ Java
 
 ## مقدمة
@@ -151,11 +146,3 @@ System.out.println("Drafts URI: " + draftsUri);
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 باتباع هذا الدليل، ستكون جاهزًا تمامًا للاستفادة من قوة Aspose.Email لجافا في إدارة سير عمل بريدك الإلكتروني وأتمتته بكفاءة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

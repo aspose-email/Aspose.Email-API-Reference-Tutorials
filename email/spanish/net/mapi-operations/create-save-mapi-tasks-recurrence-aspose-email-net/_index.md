@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guía para crear y guardar tareas MAPI con recurrencia mediante Aspose.Email .NET
 
 ## Introducción
@@ -182,11 +177,3 @@ A5: Sí, visite el foro de Aspose para obtener ayuda o consulte su documentació
 - **Compra**: [Comprar ahora](https://purchase.aspose.com/buy)
 - **Prueba gratuita**: [Pruebe Aspose.Email](https://releases.aspose.com/email/net/)
 - **Licencia temporal**: [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

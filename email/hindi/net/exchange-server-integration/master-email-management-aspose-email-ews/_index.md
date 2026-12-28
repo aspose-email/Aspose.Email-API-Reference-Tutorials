@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ईमेल प्रबंधन में महारत हासिल करें: .NET के लिए Aspose.Email के साथ Exchange वेब सेवाओं से कनेक्ट करें
 
 क्या आप अपने उद्यम परिवेश में ईमेल प्रबंधन को सुव्यवस्थित करना चाहते हैं? चाहे आप कार्यों को स्वचालित करने का लक्ष्य रखने वाले डेवलपर हों या संचार वर्कफ़्लो को बढ़ाने वाले IT पेशेवर हों, .NET के लिए Aspose.Email का उपयोग करके Exchange Web Services (EWS) से कनेक्ट करना आवश्यक है। यह ट्यूटोरियल आपको कनेक्शन सेट अप करने और वितरण सूचियों को कुशलतापूर्वक प्रबंधित करने के बारे में मार्गदर्शन करेगा।
@@ -175,11 +170,3 @@ Aspose.Email क्या पेशकश करता है, यह जान�
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/email/10)
 
 इन संसाधनों के साथ, आप .NET के लिए Aspose.Email का उपयोग करके ईमेल वितरण सूचियों को कुशलतापूर्वक प्रबंधित करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

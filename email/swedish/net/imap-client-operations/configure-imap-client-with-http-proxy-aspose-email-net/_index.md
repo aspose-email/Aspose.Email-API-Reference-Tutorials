@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här konfigurerar du en IMAP-klient med HTTP-proxy med Aspose.Email för .NET: En komplett guide
 
 ## Introduktion
@@ -153,11 +148,3 @@ Redo att tillämpa denna kunskap? Implementera dessa lösningar i dina projekt o
 - **Supportforum**: [Aspose e-postsupport](https://forum.aspose.com/c/email/10)
 
 Fördjupa dig i dina e-postprojekt med självförtroende och utnyttja Aspose.Email för .NET för att effektivisera arbetsflöden och förbättra säkerheten. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

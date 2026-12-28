@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET: Освоение манипуляции свойствами MAPI для улучшенного управления электронной почтой
 
 В динамичном мире электронной почты эффективное управление и настройка свойств сообщений имеет решающее значение для оптимизации рабочих процессов и повышения совместимости данных. **Aspose.Email для .NET**, разработчики могут устанавливать несколько свойств значений в сообщениях MAPI для удовлетворения различных бизнес-потребностей. В этом руководстве рассматривается реализация этих возможностей с использованием Aspose.Email, что гарантирует вам использование всего его потенциала.
@@ -231,11 +226,3 @@ newMsg.SetProperty(newMapiProperty);
 - «Aspose.Email .NET»
 - «Манипуляция свойствами MAPI»
 - «Оптимизация управления электронной почтой»
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

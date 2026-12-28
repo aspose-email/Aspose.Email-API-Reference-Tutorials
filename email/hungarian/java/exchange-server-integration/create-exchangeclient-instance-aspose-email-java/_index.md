@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ExchangeClient példány létrehozása Aspose.Email használatával Java-ban: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -165,11 +160,3 @@ Készen áll a megoldás bevezetésére? Próbálja ki, és nézze meg, hogyan e
 - **Ingyenes próbaverzió:** [Próbáld ki az Aspose.Email-t Java-ban](https://releases.aspose.com/email/java/)
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

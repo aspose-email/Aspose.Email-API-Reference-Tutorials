@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κύριος χειρισμός email: Φόρτωση και αποθήκευση email με το Aspose.Email .NET
 
 ## Εισαγωγή
@@ -180,11 +175,3 @@ A5: Επαληθεύστε τις εκδόσεις πακέτων, βεβαιω�
 - **Υποστήριξη:** [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/email/10)
 
 Ελπίζουμε ότι αυτός ο οδηγός θα σας βοηθήσει να κατανοήσετε τον χειρισμό email με το Aspose.Email για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

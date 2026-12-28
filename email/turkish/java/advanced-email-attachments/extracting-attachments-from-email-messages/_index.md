@@ -74,10 +74,6 @@ url: /tr/java/advanced-email-attachments/extracting-attachments-from-email-messa
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Email for Java ile e-posta eklerini kaydetme
 
 MSG veya EML dosyalarından **e-posta eklerini** kaydetmeniz gerektiğinde, Aspose Email for Java bu görevi zahmetsiz hâle getirir. Bu **Aspose e-posta öğreticisinde** bir MSG veya EML dosyasından **e-posta eklerini çıkarmak ve kaydetmek** için bilmeniz gereken her şeyi adım adım anlatacağız. Kılavuzun sonunda, bir mesajdaki tüm ekleri alıp diske kaydeden, çalıştırmaya hazır bir Java programına sahip olacaksınız.
@@ -180,11 +176,3 @@ E-posta eklerini kaydetmek, e-posta işleme uygulamalarında yaygın bir görevd
 - [Aspose.Email ile Java'da E-posta Eklerini Çıkarma – Tam Kılavuz](/email/java/attachments-handling/)
 - [Java Aspose Email ile Msg Dosyalarındaki Satır İçi Ekleri Çıkarma](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Aspose Email Java Master Msg Ekleri Ayrıştırma](/email/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

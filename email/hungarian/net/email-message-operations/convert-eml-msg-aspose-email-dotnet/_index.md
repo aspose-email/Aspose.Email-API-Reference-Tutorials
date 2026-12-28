@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # EML egyszerű konvertálása MSG-vé az Aspose.Email for .NET segítségével: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -171,11 +166,3 @@ Készen áll a megoldás bevezetésére? Kezdje el magabiztosan konvertálni az 
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Ezzel az útmutatóval felkészülhetsz az e-mail fájlok hatékony kezelésére és konvertálására az Aspose.Email for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

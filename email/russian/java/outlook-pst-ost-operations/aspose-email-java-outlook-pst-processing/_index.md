@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Эффективная загрузка и обработка файлов Outlook PST с помощью Aspose.Email для Java
 
 ## Введение
@@ -230,11 +225,3 @@ A5: Могут возникнуть такие проблемы, как повр
 - **Бесплатная пробная версия:** [Бесплатные пробные версии Aspose Email](https://releases.aspose.com/email/java/)
 - **Временная лицензия:** [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки:** [Поддержка сообщества Aspose](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

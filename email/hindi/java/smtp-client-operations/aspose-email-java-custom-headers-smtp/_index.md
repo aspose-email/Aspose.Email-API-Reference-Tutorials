@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java में महारत हासिल करना: कस्टम ईमेल हेडर सेट करना और SMTP के माध्यम से ईमेल भेजना
 
 ## परिचय
@@ -102,11 +97,3 @@ message.setSubject("test mail");
 // कस्टम हेडर जोड़ें
 message.getHeaders().add("secret-header\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

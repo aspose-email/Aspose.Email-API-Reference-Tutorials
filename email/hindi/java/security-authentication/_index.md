@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java के लिए ईमेल सुरक्षा और प्रमाणीकरण ट्यूटोरियल
 
 हमारे सुरक्षा और प्रमाणीकरण ट्यूटोरियल प्रदर्शित करते हैं कि जावा के लिए Aspose.Email का उपयोग करके ईमेल संचार की सुरक्षा कैसे करें। ये व्यावहारिक मार्गदर्शिकाएँ ईमेल एन्क्रिप्शन को लागू करने, डिजिटल हस्ताक्षर जोड़ने, DKIM हस्ताक्षर को कॉन्फ़िगर करने, सुरक्षित प्रमाणीकरण सेट करने और SSL/TLS कनेक्शन को प्रोग्रामेटिक रूप से प्रबंधित करने को कवर करती हैं। प्रत्येक ट्यूटोरियल में सामान्य सुरक्षा परिदृश्यों के लिए विस्तृत जावा कोड उदाहरण शामिल हैं, जो आपको ऐसे एप्लिकेशन बनाने में मदद करते हैं जो उचित प्रेषक प्रमाणीकरण सुनिश्चित करते हुए ईमेल गोपनीयता और अखंडता बनाए रखते हैं।
@@ -33,11 +28,3 @@ Java के लिए Aspose.Email का उपयोग करके DKIM-ह�
 - [Aspose.ईमेल फोरम](https://forum.aspose.com/c/email)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

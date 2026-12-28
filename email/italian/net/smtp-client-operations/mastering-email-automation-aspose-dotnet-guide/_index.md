@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare l'automazione delle e-mail con Aspose.Email per .NET
 
 ## Introduzione
@@ -161,11 +156,3 @@ Ora hai imparato a creare e inviare email con notifiche di recapito utilizzando 
 - **Prova gratuita**: [Prova Aspose.Email](https://releases.aspose.com/email/net/)
 - **Licenza temporanea**: [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto**: [Comunità di posta elettronica Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

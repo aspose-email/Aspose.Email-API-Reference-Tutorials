@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용하여 Exchange 폴더 권한을 관리하는 포괄적인 가이드
 
 ## 소개
@@ -68,11 +63,3 @@ import com.aspose.email.IEWSClient;
 IEWSClient client = EWSClient.getEWSClient(
     "https://outlook.office365.com/exchangeews/exchange.asmx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

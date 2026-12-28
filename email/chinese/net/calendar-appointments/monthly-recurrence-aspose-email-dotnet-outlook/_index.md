@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email .NET 在 Outlook 任务中设置每月重复模式
 
 ## 介绍
@@ -193,11 +188,3 @@ public static uint CalculateOccurrences(DateTime start, DateTime endBy, string r
 - **支持论坛：** [加入社区获取帮助和提示](https://forum.aspose.com/c/email/10)
 
 本教程为使用 Aspose.Email .NET 在 Outlook 任务中实现每月重复模式奠定了坚实的基础。深入了解文档，探索更多功能，增强应用程序的调度能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

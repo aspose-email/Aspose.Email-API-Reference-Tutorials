@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment connecter un serveur Exchange avec Aspose.Email pour .NET
 
 ## Introduction
@@ -184,11 +179,3 @@ Essayez d’implémenter cette connexion dans votre projet dès aujourd’hui et
 - **Soutien:** [Forum de messagerie Aspose](https://forum.aspose.com/c/email/10)
 
 Ce tutoriel est conçu pour vous aider à démarrer efficacement. Cependant, consultez toujours la documentation officielle pour des conseils plus détaillés et des mises à jour. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

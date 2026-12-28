@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email Java 的 SMTP 電子郵件發送教學課程
 
 我們的 SMTP 用戶端教學將向您展示如何使用 Java 中的 Aspose.Email 以程式設計方式傳送電子郵件。這些逐步指南涵蓋了發送簡單和複雜郵件、配置 SMTP 伺服器、實現安全連接、處理送達通知以及建立大量電子郵件操作。每個教程都包含常見電子郵件發送場景的實用 Java 程式碼範例，可協助您建立能夠可靠地發送電子郵件的應用程序，並具備專業的功能和合理的伺服器配置。
@@ -81,11 +76,3 @@
 - [Aspose.Email論壇](https://forum.aspose.com/c/email)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

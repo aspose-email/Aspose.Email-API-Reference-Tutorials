@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET Kullanarak C#'ta Ekli MAPI Günlük Girişleri Nasıl Oluşturulur
 
 ## giriiş
@@ -145,11 +140,3 @@ Bu öğreticiyi takip ederek, Aspose.Email .NET kullanarak bir MAPI Günlüğü 
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Aspose.Email .NET'te ustalaşarak, gelişmiş otomasyon ve organizasyonla e-postayla ilgili iş akışlarınızı kolaylaştırmaya hazırsınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

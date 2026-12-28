@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как шифровать и расшифровывать электронные письма с помощью Aspose.Email для Java
 
 ## Введение
@@ -228,11 +223,3 @@ if (dMsg != null && !dMsg.isEncrypted()) {
 В этом руководстве вы узнали, как шифровать и расшифровывать сообщения электронной почты с помощью Aspose.Email для Java. Вы изучили процесс настройки, подробные шаги внедрения, практические приложения и соображения производительности. 
 
 Чтобы еще больше улучшить свои навыки, попробуйте интегрировать эти функции в реальное приложение или изучите дополнительные возможности, предоставляемые Aspose.Email для Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

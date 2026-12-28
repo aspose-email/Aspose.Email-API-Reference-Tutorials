@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用した IMAP サーバーへの接続とクエリ
 
 ## 導入
@@ -238,11 +233,3 @@ Aspose.Email を使用する際に最適なパフォーマンスを確保する�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 このチュートリアルに従うことで、Aspose.Email を使用して IMAP 機能を .NET アプリケーションに統合する準備が整います。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

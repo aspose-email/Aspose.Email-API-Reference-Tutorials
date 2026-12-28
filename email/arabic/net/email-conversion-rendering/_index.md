@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تحويل البريد الإلكتروني وعرضه باستخدام Aspose.Email Java
 
 أتقن عمليات تحويل البريد الإلكتروني مع دروسنا التعليمية المفصلة Aspose.Email لمطوري جافا. توضح هذه الأدلة العملية كيفية التحويل بين صيغ البريد الإلكتروني (EML، MSG، MHTML، HTML)، وعرض الرسائل بتنسيق صحيح، وتخصيص خيارات التحويل، والحفاظ على دقة العرض برمجيًا. يوفر كل درس أمثلة عملية لأكواد جافا لحالات التحويل الشائعة، مما يساعدك على بناء تطبيقات تُحوّل محتوى البريد الإلكتروني مع الحفاظ على التنسيق والمرفقات وعناصر الرسالة المهمة الأخرى.
@@ -60,11 +55,3 @@
 - [منتدى Aspose.Email](https://forum.aspose.com/c/email)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

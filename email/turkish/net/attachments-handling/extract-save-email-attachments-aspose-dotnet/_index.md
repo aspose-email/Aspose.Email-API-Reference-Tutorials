@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak E-posta Eklerini Nasıl Çıkarır ve Kaydedersiniz: Adım Adım Kılavuz
 
 ## giriiş
@@ -200,11 +195,3 @@ A5: Ziyaret [Aspose'un lisanslama sayfası](https://purchase.aspose.com/buy) Det
 - **Destek:** [Aspose E-posta Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kılavuzu takip ederek, e-posta eklerini etkili bir şekilde yönetmek için Aspose.Email for .NET'in gücünden yararlanabilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

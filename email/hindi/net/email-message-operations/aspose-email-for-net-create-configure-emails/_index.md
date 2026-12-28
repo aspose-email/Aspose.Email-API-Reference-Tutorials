@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ ईमेल संदेश कैसे बनाएं और कॉन्फ़िगर करें: एक डेवलपर गाइड
 
 ## परिचय
@@ -165,11 +160,3 @@ A5: ऑब्जेक्ट्स का सही तरीके से न�
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
 
 यह व्यापक गाइड .NET के लिए Aspose.Email का प्रभावी ढंग से उपयोग करने के लिए आवश्यक सभी उपकरण प्रदान करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用してカスタムメールヘッダーを設定する方法: 完全ガイド
 
 ## 導入
@@ -172,11 +167,3 @@ A: もちろんです！添付ファイルは `Attachments.Add()` あなたの�
 - **サポート**： [Aspose メールフォーラム](https://forum.aspose.com/c/email/10)
 
 このガイドを読めば、Aspose.Email for .NET を使用してカスタムメールヘッダーを処理できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

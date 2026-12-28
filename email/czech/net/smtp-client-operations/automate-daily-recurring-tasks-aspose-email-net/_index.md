@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizujte denně opakující se úlohy s Aspose.Email pro .NET
 
 ## Zavedení
@@ -205,11 +200,3 @@ Jste připraveni to uvést do praxe? Zkuste ve svém dalším projektu implement
 
 4. **Co mám dělat, když se mi úkoly v Outlooku neukládají správně?**
    Ujistěte se, že váš klient Outlooku podporuje úlohy MAPI, a při ukládání ověřte, zda je cesta k souboru správná.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man sammanfogar PST-mappar med Aspose.Email för .NET: En omfattande guide
 
 ## Introduktion
@@ -166,11 +161,3 @@ Se till att både käll- och destinations-PST-filerna är tillgängliga och inte
 - **Supportforum**: [Aspose-gemenskapen](https://forum.aspose.com/c/email/10)
 
 Vi hoppas att den här guiden ger dig möjlighet att effektivt hantera dina PST-filer med Aspose.Email för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

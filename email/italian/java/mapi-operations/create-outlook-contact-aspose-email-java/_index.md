@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare un contatto di Outlook utilizzando Aspose.Email per Java: una guida completa
 
 ## Introduzione
@@ -160,11 +155,3 @@ A5: Utilizza le dipendenze di Maven o Gradle per includere Aspose.Email nel tuo 
 - **Acquistare**: Per acquistare una licenza, visita [Pagina di acquisto Aspose](https://purchase.aspose.com/buy).
 - **Prova gratuita e licenza temporanea**: Prova le funzionalità con funzionalità limitata tramite [Prova gratuita](https://releases.aspose.com/email/java/) o ottenere una licenza temporanea presso [Licenza temporanea](https://purchase.aspose.com/temporary-license/).
 - **Supporto**: Per qualsiasi domanda, visita il [Forum di supporto Aspose](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

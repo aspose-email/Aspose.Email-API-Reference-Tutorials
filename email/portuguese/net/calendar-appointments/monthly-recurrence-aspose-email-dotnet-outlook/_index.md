@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como configurar padrões de recorrência mensal em tarefas do Outlook usando Aspose.Email .NET
 
 ## Introdução
@@ -193,11 +188,3 @@ Explore recursos adicionais do Aspose.Email ou experimente diferentes regras de 
 - **Fórum de suporte:** [Junte-se à comunidade para obter ajuda e dicas](https://forum.aspose.com/c/email/10)
 
 Este tutorial fornece uma base sólida para implementar padrões de recorrência mensal em tarefas do Outlook usando o Aspose.Email .NET. Explore a documentação com mais detalhes para explorar mais recursos e aprimorar os recursos de agendamento do seu aplicativo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้ Aspose.Email Java: ตั้งค่าส่วนหัวอีเมลแบบกำหนดเองและส่งอีเมลผ่าน SMTP
 
 ## การแนะนำ
@@ -102,11 +97,3 @@ message.setSubject("test mail");
 // เพิ่มส่วนหัวที่กำหนดเอง
 message.getHeaders().add("secret-header\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

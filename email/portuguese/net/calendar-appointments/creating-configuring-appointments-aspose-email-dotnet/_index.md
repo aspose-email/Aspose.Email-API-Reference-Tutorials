@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Criação e configuração de compromissos com Aspose.Email .NET: um guia passo a passo
 
 ## Introdução
@@ -154,11 +149,3 @@ Este guia equipou você com o conhecimento necessário para criar e configurar c
 - **Fórum de suporte:** [Suporte por e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Com este guia completo, você está pronto para aproveitar o poder do Aspose.Email para .NET em seus aplicativos. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

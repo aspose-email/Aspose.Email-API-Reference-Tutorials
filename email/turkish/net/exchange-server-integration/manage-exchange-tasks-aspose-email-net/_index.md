@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile Exchange Görevlerini Yönetmeye Yönelik Kapsamlı Kılavuz
 
 ## giriiş
@@ -165,11 +160,3 @@ Yeteneklerinizi daha da artırmak için Aspose.Email'in sunduğu daha gelişmiş
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bugün Aspose.Email for .NET ile Exchange görev yönetiminde ustalaşma yolculuğunuza başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

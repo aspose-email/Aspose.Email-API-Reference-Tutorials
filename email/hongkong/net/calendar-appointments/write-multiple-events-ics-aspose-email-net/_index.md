@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 將多個事件寫入 ICS 文件
 
 ## 介紹
@@ -151,11 +146,3 @@ using (CalendarWriter writer = new CalendarWriter(dataDir, saveOptions))
 - **支援論壇：** [Aspose 支持社區](https://forum.aspose.com/c/email/10)
 
 有了這份全面的指南，您就能在專案中充分運用 Aspose.Email for .NET 了。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

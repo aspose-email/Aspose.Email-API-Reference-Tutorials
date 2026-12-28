@@ -47,11 +47,6 @@ url: /pl/java/exchange-server-integration/aspose-email-java-ews-filtering-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie filtrowania e‑maili przy użyciu Aspose.Email Java i EWS: Kompletny przewodnik
 
 ## Wprowadzenie
@@ -229,15 +224,6 @@ A: Tak — przekaż `SortDirection` oraz właściwość, po której chcesz sorto
 - [Jak utworzyć instancję EWSClient przy użyciu Aspose.Email for Java: przewodnik integracji serwera Exchange](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Jak pobrać e‑maile z serwera Exchange przy użyciu Aspose.Email Java](/email/java/exchange-server-integration/aspose-email-java-exchange-server-download/)
 - [Zarządzanie informacjami skrzynki EWS przy użyciu Aspose.Email for Java: kompleksowy przewodnik](/email/java/exchange-server-integration/manage-ews-mailbox-info-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.email.MailQueryBuilder;

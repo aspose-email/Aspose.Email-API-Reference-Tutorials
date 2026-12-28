@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で MAPI メッセージをマスターする
 
 今日のデジタル時代において、効果的なメール管理は、ビジネスでもプライベートでも、円滑なコミュニケーションに不可欠です。特定のフォローアップオプションや投票ボタンを含むメールをプログラムで作成する必要があったことはありませんか？このチュートリアルでは、強力な **Aspose.Email** まさにそれを実現する .NET のライブラリです。
@@ -192,11 +187,3 @@ MAPIメッセージの作成と管理方法について学習しました。 **A
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 今すぐ Aspose.Email for .NET で電子メール処理機能を強化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

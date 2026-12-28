@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie funkcji korespondencji seryjnej w Javie: tworzenie spersonalizowanych wiadomości e-mail za pomocą Aspose.Email
 
 ## Wstęp
@@ -225,11 +220,3 @@ Postępując zgodnie z tym samouczkiem, nauczyłeś się, jak skonfigurować Asp
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
 
 Zrób kolejny krok i zacznij wdrażać spersonalizowane rozwiązania poczty e-mail dzięki Aspose.Email for Java już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

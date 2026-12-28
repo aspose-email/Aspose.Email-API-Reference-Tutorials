@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การผสานจดหมายใน Java: สร้างอีเมลส่วนตัวด้วย Aspose.Email
 
 ## การแนะนำ
@@ -225,11 +220,3 @@ try {
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/email/10)
 
 ก้าวไปสู่ขั้นตอนถัดไปและเริ่มนำโซลูชันอีเมลส่วนบุคคลไปใช้งานด้วย Aspose.Email สำหรับ Java วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

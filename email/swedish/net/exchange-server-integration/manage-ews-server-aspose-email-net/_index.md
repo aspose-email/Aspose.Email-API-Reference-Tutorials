@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra EWS-hantering med Aspose.Email för .NET: Anslut och hantera distributionslistor
 
 **Introduktion**
@@ -197,11 +192,3 @@ Nästa steg inkluderar att utforska mer avancerade funktioner i Aspose.Email ell
 - [Gratis provversion nedladdning](https://releases.aspose.com/email/net/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

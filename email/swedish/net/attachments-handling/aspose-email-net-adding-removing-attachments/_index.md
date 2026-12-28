@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Email .NET: Lägga till och ta bort e-postbilagor
 
 ## Introduktion
@@ -184,11 +179,3 @@ A5: Ja, det kan distribueras på alla plattformar som stöder .NET-applikationer
 - **Gratis provperiod:** [Börja med gratis provperiod](https://releases.aspose.com/email/net/)
 - **Tillfällig licens:** [Begär här](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Aspose Community Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

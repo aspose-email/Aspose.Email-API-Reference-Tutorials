@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Öka e-posthämtningshastigheten: Aspose.Email .NETs POP3-multianslutningsläge
 
 ## Introduktion
@@ -154,11 +149,3 @@ Nästa steg inkluderar att fördjupa sig i avancerade funktioner i Aspose.Email 
    
 2. **Hur installerar jag Aspose.Email för .NET?**
    - Använd de medföljande installationskommandona via .NET CLI eller pakethanteraren för att lägga till Aspose.Email i ditt projekt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

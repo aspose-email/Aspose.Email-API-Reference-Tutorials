@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Veilige IMAP-clientconfiguratie in Java met Aspose.Email
 
 ## Invoering
@@ -161,11 +156,3 @@ Probeer deze oplossingen vandaag nog in uw project te implementeren!
 - **Gratis proefperiode**: [Aspose gratis proefperiode](https://releases.aspose.com/email/java/)
 - **Tijdelijke licentie**: [Tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose E-mail Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

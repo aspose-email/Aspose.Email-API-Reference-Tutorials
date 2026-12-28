@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestione efficiente della posta elettronica con Aspose.Email .NET: carica e visualizza allegati EML
 
 ## Introduzione
@@ -158,11 +153,3 @@ In questo tutorial, hai imparato come caricare e gestire in modo efficiente gli 
 - **Prova gratuita**: Inizia con una prova gratuita su [Pagina di prova gratuita di Aspose](https://releases.aspose.com/email/net/).
 - **Licenza temporanea**: Ottieni l'accesso temporaneo per tutte le funzionalità tramite [Pagina della licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/).
 - **Forum di supporto**: Unisciti alla comunità su [Forum di supporto e-mail di Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

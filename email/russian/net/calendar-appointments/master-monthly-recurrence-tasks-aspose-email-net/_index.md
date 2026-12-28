@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Email .NET: реализация ежемесячных повторяющихся задач
 
 ## Введение
@@ -160,11 +155,3 @@ A5: Проверьте журналы и убедитесь, что расчет
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/email/10)
 
 Это подробное руководство расширяет возможности ваших приложений с помощью расширенных возможностей планирования с помощью Aspose.Email для .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

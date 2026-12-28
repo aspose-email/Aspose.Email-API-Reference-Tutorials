@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Invio di e-mail in blocco con Aspose.Email
-
 
 ## Introduzione
 
@@ -123,7 +116,6 @@ public class BulkEmailSender {
 
 In questa guida, hai imparato come inviare email in blocco utilizzando Aspose.Email per Java. Puoi personalizzare i tuoi messaggi email, aggiungere destinatari e inviarli in modo efficiente a più destinatari, rendendolo uno strumento prezioso per l'email marketing e la comunicazione.
 
-
 ## FAQ (Domande frequenti)
 
 ### Posso inviare email a un gran numero di destinatari utilizzando Aspose.Email per Java?
@@ -140,11 +132,3 @@ In questa guida, hai imparato come inviare email in blocco utilizzando Aspose.Em
 
 ### Come posso gestire le email respinte o non andate a buon fine durante l'invio in blocco?
    Aspose.Email offre funzionalità per la gestione delle notifiche sullo stato di recapito (DSN) e il monitoraggio dello stato di recapito delle email. È possibile implementare la logica per elaborare le email respinte o non recapitate, a seconda delle esigenze.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come salvare un elemento del calendario come file MSG utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -160,11 +155,3 @@ Pronti a implementarlo nei vostri progetti? Sperimentatelo e scoprite come può 
 - [Accesso di prova gratuito](https://releases.aspose.com/email/net/)
 - [Domanda di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

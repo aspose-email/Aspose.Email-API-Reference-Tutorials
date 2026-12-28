@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo cargar y guardar mensajes de correo electrónico como MHTML con Aspose.Email para .NET
 
 ## Introducción
@@ -181,11 +176,3 @@ Para ampliar aún más sus conocimientos, explore las funciones adicionales que 
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
 
 Explora estos recursos para profundizar tu comprensión y mejorar tu implementación de Aspose.Email para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

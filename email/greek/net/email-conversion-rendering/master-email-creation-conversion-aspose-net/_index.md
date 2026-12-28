@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατανόηση της δημιουργίας και μετατροπής email χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -124,11 +119,3 @@ email.Save(Path.Combine(outputDirectory, "email.msg"), SaveOptions.DefaultMsgUni
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/email/10)
 
 Ελπίζουμε ότι αυτός ο οδηγός ήταν χρήσιμος και ότι θα βρείτε το Aspose.Email για .NET ένα απαραίτητο εργαλείο στην εργαλειοθήκη ανάπτυξης. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

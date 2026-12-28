@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 连接到 Exchange 服务器并检索邮件提示
 
 在当今快节奏的商业环境中，高效管理电子邮件通信至关重要。许多组织在处理大量电子邮件并确保邮件顺利送达方面面临挑战。连接到 Exchange 服务器可以自动执行检索邮件提示等任务，从而简化这些流程，这些任务可以提供有关电子邮件状态的宝贵见解。在本教程中，我们将探索如何利用 Aspose.Email for Java 连接到 Exchange 服务器并高效地检索邮件提示。
@@ -187,11 +182,3 @@
 ## 资源
 - **文档**：有关详细的 API 参考和指南，请访问 [Aspose 电子邮件文档](https://reference。aspose.com/email/java/).
 - **下载**：从以下位置获取最新版本的 Aspose.Email for Java [Aspose 下载](https://releases.aspose.com/email/java/) 或通过 Maven。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

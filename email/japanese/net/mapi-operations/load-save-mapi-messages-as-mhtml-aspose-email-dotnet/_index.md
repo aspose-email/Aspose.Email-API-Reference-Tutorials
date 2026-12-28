@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して MAPI メッセージを MHTML として読み込み、保存する方法
 
 ## 導入
@@ -172,11 +167,3 @@ dynamic msg.Save(outputFile, opt);
    - 大きなファイルの読み取り/書き込みには、ストリーミングなどのメモリ効率の高い手法を使用します。
 4. **この機能を Web アプリケーションに統合できますか?**
    - もちろんです！この機能は、電子メール管理機能を必要とする Web アプリケーションに最適です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

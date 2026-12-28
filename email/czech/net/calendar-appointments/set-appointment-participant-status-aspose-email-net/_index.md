@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nastavení stavu účastníka schůzky pomocí Aspose.Email pro .NET
 ## Jak spravovat stav účastníků schůzek pomocí Aspose.Email pro .NET
 dnešním rychle se měnícím obchodním prostředí je efektivní organizace a řízení schůzek klíčové. Nastavení stavů účastníků, jako je „Přijato“ nebo „Odmítnuto“, může výrazně zefektivnit proces plánování schůzek. Tato příručka vás provede implementací této funkce pomocí Aspose.Email pro .NET.
@@ -160,11 +155,3 @@ A: Ano, Aspose.Email podporuje více platforem včetně Javy a Pythonu. Průvodc
 - **Fórum podpory**: [Podpora e-mailem od Aspose](https://forum.aspose.com/c/email/10)
 
 Vyzkoušejte implementovat tato řešení ve svých projektech a zažijte efektivní výkon Aspose.Email pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

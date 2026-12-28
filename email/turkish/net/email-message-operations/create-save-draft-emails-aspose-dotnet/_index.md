@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Taslak E-postalar Oluşturun ve Kaydedin: Adım Adım Kılavuz
 
 ## giriiş
@@ -152,11 +147,3 @@ C: Evet, mesajları taslak olarak dönüştürmeden ve kaydetmeden önce mesaj �
 - **Destek:** [Aspose E-posta Forumu](https://forum.aspose.com/c/email/10)
 
 Bugün bir sonraki adımı atın ve bu güçlü e-posta yönetim çözümünü .NET uygulamalarınızda uygulamaya başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

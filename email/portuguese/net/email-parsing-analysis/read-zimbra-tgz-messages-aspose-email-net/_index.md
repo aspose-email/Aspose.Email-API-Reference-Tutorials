@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Leitura eficiente de e-mails Zimbra TGZ com Aspose.Email para .NET
 
 ## Introdução
@@ -169,11 +164,3 @@ Pronto para implementar? Comece a aprimorar suas soluções de gerenciamento de 
 - **Teste gratuito e licença temporária**: Acesse versões de teste em [Lançamentos Aspose](https://releases.aspose.com/email/net/)
 
 Mergulhe no mundo do gerenciamento de e-mail com o Aspose.Email para .NET e transforme suas capacidades de tratamento de dados!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

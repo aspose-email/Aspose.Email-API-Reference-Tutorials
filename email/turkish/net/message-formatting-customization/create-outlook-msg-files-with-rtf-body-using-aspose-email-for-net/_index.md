@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak RTF Gövdeli Outlook MSG Dosyaları Nasıl Oluşturulur
 ## giriiş
 HTML e-postalarından Outlook ileti (MSG) dosyaları oluşturmak doğru araçlar olmadan karmaşık bir görev olabilir. Aspose.Email for .NET ile bu süreç sorunsuz hale gelir ve HTML tabanlı e-postalarınızı Outlook uyumlu MSG formatına verimli bir şekilde dönüştürmenize olanak tanır.
@@ -132,11 +127,3 @@ E-posta işleme süreçlerinizi kolaylaştırmak için bu çözümü projelerini
 - [Geçici Lisans Başvurusu](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
 Aspose.Email'in yeteneklerini daha iyi anlamak için bu kaynakları inceleyin ve bugün güçlü e-posta çözümleri oluşturmaya başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

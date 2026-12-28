@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเปลี่ยนคลาสคอนเทนเนอร์ของโฟลเดอร์ Outlook PST โดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -156,11 +151,3 @@ A: ประมวลผลข้อมูลในส่วนที่จั�
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/email/10)
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.Email สำหรับ .NET วันนี้ และเปลี่ยนแปลงวิธีการจัดการไฟล์ PST ของ Outlook ของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

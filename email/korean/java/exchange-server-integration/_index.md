@@ -38,11 +38,6 @@ url: /ko/java/exchange-server-integration/
 weight: 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Web Services Java 통합 튜토리얼 for Aspose.Email
 
 **exchange web services java**를 애플리케이션에 통합하면 Microsoft Exchange Server와 직접 통신할 수 있어 사서함, 폴더, 약속 및 연락처를 프로그래밍 방식으로 제어할 수 있습니다. 이 허브에서는 Aspose.Email for Java를 사용하여 견고하고 엔터프라이즈급 이메일 솔루션을 구축하는 방법을 단계별 튜토리얼로 모아 제공합니다. 이메일 이동, 폴더 백업, 캘린더 이벤트 자동화 등 일반적인 시나리오를 모두 다루며 바로 실행 가능한 Java 코드를 제공합니다.
@@ -270,11 +265,3 @@ A: Java 8 이상; 라이브러리는 Java 11, 17 및 최신 LTS 릴리스와
 - [Aspose.Email for Java로 Exchange Server에 연결하기&#58; 포괄적인 가이드](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-java/)
 - [Java에서 Aspose.Email을 사용하여 Exchange 사서함에 액세스하기&#58; 포괄적인 가이드](/email/java/exchange-server-integration/aspose-email-exchange-mailbox-java/)
 - [Aspose.Email for Java로 Exchange 폴더를 손쉽게 백업하기&#58; 포괄적인 가이드](/email/java/exchange-server-integration/backup-exchange-folders-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

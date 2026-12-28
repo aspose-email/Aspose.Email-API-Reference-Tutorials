@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تنفيذ النسخ الاحتياطي لـ IMAP باستخدام Aspose.Email لـ .NET: دليل المطور
 
 ## مقدمة
@@ -218,11 +213,3 @@ imapClient.Backup(folderInfos, dataDir + "/YOUR_OUTPUT_DIRECTORY/ImapBackup.pst"
 - **منتدى الدعم:** [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
 
 ابدأ بتنفيذ إمكانيات إدارة البريد الإلكتروني القوية هذه في تطبيقات .NET الخاصة بك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

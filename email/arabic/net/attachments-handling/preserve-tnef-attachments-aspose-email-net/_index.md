@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # حفظ مرفقات TNEF باستخدام Aspose.Email لـ .NET: دليل كامل
 
 هل تواجه تحديات في الحفاظ على سلامة مرفقات TNEF أثناء تحويل البريد الإلكتروني؟ يواجه العديد من المطورين صعوبة في التعامل مع الملفات التالفة أو غير المكتملة بسبب فقدان الحدود الأصلية. سيوضح لك هذا الدليل كيفية استخدام Aspose.Email لـ .NET للحفاظ على حدود المرفقات المهمة بسلاسة.
@@ -147,11 +142,3 @@ message.Save(emlFilePath, Aspose.Email.SaveOptions.DefaultEml);
 - **يدعم**: [منتدى البريد الإلكتروني Aspose](https://forum.aspose.com/c/email/10)
 
 نأمل أن يُمكّنك هذا الدليل من إدارة مرفقات TNEF بفعالية في مشاريع .NET الخاصة بك باستخدام Aspose.Email. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

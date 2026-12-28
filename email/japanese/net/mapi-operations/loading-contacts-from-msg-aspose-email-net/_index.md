@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して MSG ファイルから連絡先を読み込む方法
 
 ## 導入
@@ -141,11 +136,3 @@ MSG ファイルから連絡先を読み込む方法を理解すると、さま�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 この包括的なガイドに従うことで、Aspose.Email for .NET をアプリケーションに統合し、その強力な機能を最大限に活用できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

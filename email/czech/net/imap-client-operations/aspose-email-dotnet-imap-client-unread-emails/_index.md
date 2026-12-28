@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Email .NET: Efektivní načítání nepřečtených e-mailů přes IMAP
 
 ## Zavedení
@@ -205,11 +200,3 @@ Chcete-li si dále vylepšit dovednosti, zvažte prozkoumání dalších funkcí
 
 4. **Je možné stahovat přílohy pomocí Aspose.Email .NET?**
    - Rozhodně! Přílohy e-mailů můžete načítat a ukládat pomocí API Aspose.Email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

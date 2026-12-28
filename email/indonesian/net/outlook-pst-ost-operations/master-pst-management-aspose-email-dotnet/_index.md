@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manajemen PST: Memindahkan Subfolder dan Pesan Outlook Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -217,11 +212,3 @@ Menguasai pergerakan subfolder dan pesan dalam file PST Outlook menggunakan Aspo
 
 **Q1: Apa keuntungan utama menggunakan Aspose.Email untuk .NET?**
 A1: Menyediakan fungsionalitas yang kuat untuk mengelola data email secara terprogram, menawarkan fleksibilitas dan efisiensi dalam menangani file Outlook PST.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

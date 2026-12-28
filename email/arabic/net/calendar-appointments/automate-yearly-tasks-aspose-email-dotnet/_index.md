@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة المهام المتكررة سنويًا باستخدام Aspose.Email لـ .NET
 
 أتمتة المهام السنوية توفر الوقت وتمنع تفويت المواعيد النهائية. في هذا البرنامج التعليمي، ستتعلم كيفية إعداد مهمة سنوية متكررة باستخدام Aspose.Email لـ .NET.
@@ -169,11 +164,3 @@ task.Save("YOUR_OUTPUT_DIRECTORY\SetYearlyNeverEndRecurrence_out.msg", TaskSaveF
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 سيساعدك هذا الدليل الشامل على إعداد مهمة سنوية متكررة باستخدام Aspose.Email لـ .NET بكفاءة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

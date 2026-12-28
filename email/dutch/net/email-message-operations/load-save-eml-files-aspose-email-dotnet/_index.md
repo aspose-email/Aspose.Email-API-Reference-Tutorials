@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master laden en opslaan van EML-bestanden met Aspose.Email voor .NET
 
 ## Invoering
@@ -32,7 +27,6 @@ Voordat we beginnen, zorg ervoor dat u het volgende heeft:
 ### Vereiste bibliotheken, versies en afhankelijkheden
 - **Aspose.Email voor .NET**: Essentieel voor het verwerken van e-mailbewerkingen. Zorg voor compatibiliteit met uw projectinstellingen.
   
-
 ### Vereisten voor omgevingsinstellingen
 - Een ontwikkelomgeving ingericht met .NET (bij voorkeur .NET Core of .NET Framework).
 - Basiskennis van C# en vertrouwdheid met bestands-I/O-bewerkingen.
@@ -130,11 +124,3 @@ Gebruik `MailMessage.Save` met `SaveOptions.DefaultEml` om terug te schrijven na
 // Sla het geladen MailMessage-bericht op in een EML-bestand in de standaardindeling
 mailMessage.Save(outputDir + "/LoadAndSaveFileAsEML_out.eml\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

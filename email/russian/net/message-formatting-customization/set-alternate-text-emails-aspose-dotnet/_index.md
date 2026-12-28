@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как задать альтернативный текст в электронных письмах с помощью Aspose.Email для .NET
 
 ## Введение
@@ -143,11 +138,3 @@ message.AlternateViews.Add(alternate);
 - **Бесплатная пробная версия**: [Попробуйте Aspose.Email бесплатно](https://releases.aspose.com/email/net/)
 - **Временная лицензия**: [Подать заявку на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

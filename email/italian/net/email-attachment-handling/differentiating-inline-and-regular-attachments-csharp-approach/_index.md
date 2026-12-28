@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Differenziazione degli allegati in linea e regolari - Approccio C#
-
 
 ## Introduzione alla differenziazione degli allegati inline e regolari - Approccio C#
 
@@ -115,11 +108,3 @@ Sì, Aspose.Email fornisce librerie per vari linguaggi di programmazione, renden
 ### Posso salvare gli allegati regolari in una posizione specifica sul disco?
 
 Assolutamente! Puoi salvare gli allegati regolari in una posizione specifica sul disco utilizzando il `Save` metodo dell'oggetto allegato e fornendo il percorso del file desiderato.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

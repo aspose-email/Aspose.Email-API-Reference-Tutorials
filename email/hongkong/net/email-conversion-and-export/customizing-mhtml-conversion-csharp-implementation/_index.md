@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 自訂 MHTML 轉換 - C# 實現
-
 
 ## 自訂 MHTML 轉換簡介
 
@@ -75,11 +68,3 @@ Aspose.Email for .NET 提供了一套全面的類別和方法，使開發人員�
 ### Aspose.Email for .NET 是否適合小型和大型專案？
 
 是的，Aspose.Email for .NET 的設計具有可擴充性，適用於各種規模的專案。它廣泛應用於小型應用程式和大型企業級解決方案。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

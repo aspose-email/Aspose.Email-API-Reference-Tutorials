@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MBOX Dosyaları için Aspose.Email Java'da Ustalaşma: Uygulamalarınızda Verimli Bir Şekilde Okuyun ve Yazın
 
 ## giriiş
@@ -201,11 +196,3 @@ Java e-posta işleme becerilerinizi bir üst seviyeye taşımaya hazır mısın�
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Aspose.Email ile Java e-posta işleme yeteneklerinizi derinleştirmek ve geliştirmek için bu kaynakları inceleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

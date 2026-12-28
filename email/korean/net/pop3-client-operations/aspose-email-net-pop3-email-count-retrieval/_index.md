@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # POP3를 사용하여 Aspose.Email .NET으로 이메일 개수 검색: 종합 가이드
 
 ## 소개
@@ -78,11 +73,3 @@ using Aspose.Email.Clients.Pop3;
 ```csharp
 Pop3Client client = new Pop3Client("pop3.server.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

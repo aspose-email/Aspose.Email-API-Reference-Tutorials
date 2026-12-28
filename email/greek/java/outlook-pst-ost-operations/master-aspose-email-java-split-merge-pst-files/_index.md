@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το Aspose.Email Java: Διαχωρισμός και συγχώνευση αρχείων PST για αποτελεσματική διαχείριση email
 
 ## Εισαγωγή
@@ -225,11 +220,3 @@ destFolder.mergeWith(sourceFolder);
 ## Ενότητα Συχνών Ερωτήσεων
 **Ε1: Πώς μπορώ να διασφαλίσω ότι το συγχωνευμένο αρχείο PST δεν είναι κατεστραμμένο;**
 A1: Να επικυρώνετε πάντα τα αρχεία PST προέλευσης πριν από τη συγχώνευση. Χρησιμοποιήστε τα εργαλεία επικύρωσης του Aspose.Email για να ελέγξετε για σφάλματα ή αλλοιώσεις.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

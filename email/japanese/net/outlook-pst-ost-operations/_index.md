@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java の Outlook PST および OST ファイル操作チュートリアル
 
 Aspose.Email の包括的な Java チュートリアルを使って、Microsoft Outlook のストレージファイルの操作方法を習得しましょう。これらの詳細なガイドでは、PST ファイルと OST ファイルの作成、読み込み、操作、メッセージの抽出と保存、フォルダーとサブフォルダーの管理、そして Outlook データストアに対する高度な操作をプログラムで実行する方法を説明します。各チュートリアルには、一般的な PST/OST シナリオに対応した実用的な Java コード例が含まれており、Outlook の個人用ストレージファイルを効果的に処理および管理できるアプリケーションの構築に役立ちます。
@@ -165,11 +160,3 @@ Aspose.Email for .NET を使用して Outlook PST ファイルを読み込み、
 - [Aspose.Email フォーラム](https://forum.aspose.com/c/email)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

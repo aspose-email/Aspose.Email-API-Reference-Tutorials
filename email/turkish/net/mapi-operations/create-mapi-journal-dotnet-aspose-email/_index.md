@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Kullanarak .NET'te MAPI Günlüğü Nasıl Oluşturulur: Adım Adım Kılavuz
 
 ## giriiş
@@ -170,11 +165,3 @@ Bu eğitimde, Aspose.Email for .NET kullanarak bir PST dosyasına MAPI günlükl
 - **Destek Forumu:** [Sorular Sorun](https://forum.aspose.com/c/email/10)
 
 Bu kılavuzu takip ederek, artık .NET uygulamaları içinde MAPI günlüklerini etkili bir şekilde yönetmeye hazırsınız. Daha fazla öğrenme ve keşif için sağlanan kaynaklara dalın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 连接 Exchange 服务器
 
 ## 介绍
@@ -184,11 +179,3 @@ ExchangeClient client = new ExchangeClient(serverUrl, username, await password);
 - **支持：** [Aspose 电子邮件论坛](https://forum.aspose.com/c/email/10)
 
 本教程旨在帮助您高效入门，但请务必参考官方文档以获取更详细的指导和更新。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

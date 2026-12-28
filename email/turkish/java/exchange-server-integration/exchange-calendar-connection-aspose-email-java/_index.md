@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email Kullanarak Bir Exchange Takvimini Nasıl Bağlarsınız
 
 ## giriiş
@@ -213,11 +208,3 @@ Büyük miktarda takvim verisiyle çalışırken verimli performans sağlamak i�
 
 ## Çözüm
 Bu eğitim boyunca, bir Exchange sunucusuna nasıl bağlanacağınızı ve Aspose.Email for Java kullanarak takvim öğelerini nasıl yöneteceğinizi inceledik. Bu adımları izleyerek, Exchange takvim işlevlerini Java uygulamalarınıza etkili bir şekilde entegre edebilir, üretkenliği ve otomasyon yeteneklerini artırabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

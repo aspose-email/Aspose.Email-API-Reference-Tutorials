@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook PST üzenetek kinyerése az Aspose.Email for Java használatával: Teljes útmutató
 
 ## Bevezetés
@@ -180,11 +175,3 @@ V: A lehetőségek közé tartozik az ingyenes próbalicenc, az ideiglenes licen
 - **Dokumentáció**: [Referencia útmutató](https://reference.aspose.com/email/java/)
 - **Letöltés**: [Legújabb kiadások](https://releases.aspose.com/email/java/)
 - **Vásárlás**: [Vásároljon most](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PST fájlkezelés elsajátítása az Aspose.Email for .NET segítségével
 
 ## Bevezetés
@@ -148,11 +143,3 @@ V5: Bár léteznek más könyvtárak is, az Aspose.Email átfogó funkciókat é
 - **Támogatás**: [Aspose Közösségi Fórum](https://forum.aspose.com/c/email/10)
 
 Ez az oktatóanyag felvértezi Önt az OST/PST fájlok hatékony kezeléséhez szükséges ismeretekkel és eszközökkel az Aspose.Email for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

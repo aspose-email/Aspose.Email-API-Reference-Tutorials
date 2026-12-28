@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aszinkron POP3 e-mail lekérdezések megvalósítása az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -174,11 +169,3 @@ Készségeid további fejlesztéséhez érdemes lehet ezt a megoldást más rend
 - **Ingyenes próbaverzió**: [Próbálja ki az Aspose.Email ingyenes verzióját](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose e-mail támogatási fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

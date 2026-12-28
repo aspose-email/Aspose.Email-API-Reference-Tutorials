@@ -67,11 +67,6 @@ url: /nl/java/calendar-appointments/create-save-calendar-items-aspose-email-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe een agenda-item in Java maken met Aspose.Email
 
 In moderne bedrijfsapplicaties bespaart het automatiseren van vergaderuitnodigingen en agenda‑vermeldingen talloze uren. Deze tutorial laat **how to create calendar item java** zien met Aspose.Email, en behandelt alles van objectinitialisatie tot het opslaan van een afspraak als een *.ics*‑bestand, het toevoegen van visuele en audio‑herinneringen, en het extraheren van ontvangerstatussen uit MAPI‑berichten. Aan het einde kun je volledig uitgeruste agenda‑functionaliteit direct in je Java‑services integreren.
@@ -219,12 +214,3 @@ A: Tot **2 GB** per bestand zonder prestatie‑degradatie, dankzij streaming�
 - [Agenda‑deling beheren - Aspose.Email voor Java‑gids](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [Hoe Outlook‑agenda‑items naar ICS te extraheren met Aspose.Email voor Java](/email/java/calendar-appointments/extract-outlook-calendar-to-ics-aspose-email-java/)
 - [Hoe meerdere agenda‑gebeurtenissen uit een ICS‑bestand te lezen met Aspose.Email in Java](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,11 +58,6 @@ url: /hi/java/exchange-server-integration/aspose-email-exchange-mailbox-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा में Aspose.Email का उपयोग करके एक्सचेंज मेलबॉक्स तक पहुँच
 
 ## परिचय
@@ -281,12 +276,3 @@ Aspose.Email for Java **50+** इनपुट और आउटपुट फॉ�
 - [Aspose.Email for Java का उपयोग करके EWSClient इंस्टेंस कैसे बनाएं: एक्सचेंज सर्वर इंटीग्रेशन गाइड](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [जावा में Aspose.Email का उपयोग करके एक्सचेंज सर्वर से कनेक्ट कैसे करें: चरण‑दर‑चरण गाइड](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Aspose.Email for Java का उपयोग करके साझा मेलबॉक्स तक कैसे पहुँचें: एक पूर्ण गाइड](/email/java/exchange-server-integration/aspose-email-java-access-shared-mailbox/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

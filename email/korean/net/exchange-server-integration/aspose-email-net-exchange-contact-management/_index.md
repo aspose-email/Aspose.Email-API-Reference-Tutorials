@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 튜토리얼: Aspose.Email for .NET을 활용한 효율적인 Exchange 연락처 관리
 
 ## 소개
@@ -199,11 +194,3 @@ Aspose.Email을 사용하는 동안 최적의 성능을 보장하려면:
 - [무료 체험](https://releases.aspose.com/email/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET Exchange Client と Aspose.Email の統合: 開発者向け総合ガイド
 
 ## 導入
@@ -197,11 +192,3 @@ A5: フォルダーの権限を確認し、指定された URI が正しいこ�
 - **サポートフォーラム**： [Aspose サポート](https://forum.aspose.com/c/email/10)
 
 この包括的なガイドを読めば、Aspose.Email for .NET を使ってメールを効果的に統合・管理するための知識が身に付くはずです。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

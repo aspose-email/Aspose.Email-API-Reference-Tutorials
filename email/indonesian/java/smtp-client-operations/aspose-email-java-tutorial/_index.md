@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Otomatisasi Email dengan Aspose.Email untuk Java: Tutorial Mengirim Email yang Komprehensif
 
 ## Perkenalan
@@ -187,11 +182,3 @@ Mematuhi praktik terbaik memastikan aplikasi Anda tetap responsif dan efisien.
 
 ## Kesimpulan
 Anda kini telah menguasai dasar-dasar pengiriman email menggunakan Aspose.Email untuk Java. Dengan pengetahuan ini, Anda dapat mengotomatiskan berbagai tugas yang melibatkan komunikasi email dalam aplikasi Anda. Bereksperimenlah lebih jauh dengan menjelajahi fitur-fitur lanjutan seperti lampiran atau integrasi dengan layanan lain.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

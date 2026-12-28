@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके PST फ़ाइलें बनाएँ और प्रबंधित करें: एक व्यापक गाइड
 
 ## परिचय
@@ -185,11 +180,3 @@ personalStorage.RootFolder.AddSubFolder("SentItems");
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
 
 यह गाइड .NET के लिए Aspose.Email का उपयोग करके PST फ़ाइलों को प्रबंधित करने के लिए आपके व्यापक परिचय के रूप में काम करेगी। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

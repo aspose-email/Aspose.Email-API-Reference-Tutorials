@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wykrywanie załącznika lub osadzonej wiadomości — przewodnik po C#
-
 
 ## Wprowadzenie do wykrywania załączników lub osadzonych wiadomości — przewodnik po języku C#
 
@@ -114,11 +107,3 @@ Należy wdrożyć odpowiednie mechanizmy obsługi błędów, wykorzystując blok
 ### Czy mogę dostosować przetwarzanie załączników i osadzonych wiadomości?
 
 Oczywiście, możesz dostosować przetwarzanie załączników i osadzonych wiadomości do potrzeb konkretnej aplikacji. Aspose.Email zapewnia elastyczne API w tym celu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

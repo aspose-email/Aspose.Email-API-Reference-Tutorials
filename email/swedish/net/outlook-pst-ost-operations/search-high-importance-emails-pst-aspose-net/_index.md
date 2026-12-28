@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här söker du effektivt i PST-filer efter viktiga meddelanden med hjälp av Aspose.Email .NET
 
 ## Introduktion
@@ -155,11 +150,3 @@ A: Kontrollera om det finns några ohanterade undantag och se till att alla resu
 - **Stöd**För ytterligare hjälp, kontakta gemenskapen på [Aspose Supportforum](https://forum.aspose.com/c/email/10). 
 
 Genom att använda Aspose.Email för .NET kan du avsevärt förbättra din förmåga att hantera och söka igenom PST-filer effektivt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

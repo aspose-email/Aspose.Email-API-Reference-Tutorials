@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как установить флаги последующих действий в черновиках MapiMessage с помощью Aspose.Email для .NET
 
 ## Введение
@@ -162,11 +157,3 @@ A5: Обычно подразумевает использование API Aspos
 - **Лицензия на покупку:** [Купить Aspose.Email](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия:** [Начать бесплатно](https://releases.aspose.com/email/net/)
 - **Временная лицензия:** [Запросить временный доступ](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

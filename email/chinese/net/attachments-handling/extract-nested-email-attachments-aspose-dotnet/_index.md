@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 提取嵌套电子邮件附件
 
 ## 介绍
@@ -188,11 +183,3 @@ mailMessage.Save(outputDir + "NestedMailMessageAttachments_out.eml");
 
 5. **使用此方法处理的电子邮件大小有限制吗？**
    - 虽然 Aspose.Email 非常强大，但非常大的电子邮件可能需要额外的内存管理策略。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

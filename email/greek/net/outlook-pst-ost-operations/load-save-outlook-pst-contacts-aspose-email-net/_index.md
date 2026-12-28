@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να φορτώσετε και να αποθηκεύσετε επαφές PST του Outlook χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -193,11 +188,3 @@ foreach (MessageInfo messageInfo in messageInfoCollection)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/email/10)
 
 Αυτό το σεμινάριο χρησιμεύει ως πύλη για την αποτελεσματική διαχείριση επαφών email με το Aspose.Email για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

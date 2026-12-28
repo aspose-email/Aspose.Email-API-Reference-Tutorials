@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET का उपयोग करके एकीकृत मैसेजिंग कॉन्फ़िगरेशन को कैसे आरंभ करें और पुनर्प्राप्त करें
 
 ## परिचय
@@ -169,11 +164,3 @@ Aspose.Email क्या प्रदान करता है, इसके �
 - **सहायता**: [Aspose ईमेल फोरम](https://forum.aspose.com/c/email/10)
 
 आज ही इन सुविधाओं को लागू करना शुरू करें, और अपने अनुप्रयोगों में ईमेल एकीकरण की पूरी क्षमता को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 효율적인 이메일 이벤트 및 일정 처리
-
 
 ## 소개
 
@@ -40,11 +33,3 @@ C#과 Aspose.Email for .NET을 사용하여 약속 참석자의 상태를 관리
 Aspose.Email for .NET을 사용하여 C#으로 임시 약속 요청 이메일을 만드는 방법을 알아보세요. 비즈니스 커뮤니케이션과 효율성을 향상시켜 보세요.
 ### [C#을 사용하여 ICS 파일의 ProdID 변경](./altering-prodid-in-ics-files-with-csharp/)
 C# 및 Aspose.Email for .NET을 사용하여 ICS 파일의 ProdID를 변경하는 방법을 알아보세요. 단계별 가이드와 코드를 제공하며, 데이터 무결성과 호환성을 보장합니다. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

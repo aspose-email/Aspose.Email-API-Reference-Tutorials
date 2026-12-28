@@ -64,10 +64,6 @@ url: /id/java/exchange-server-integration/aspose-email-java-exchange-appointment
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kelola janji Exchange Java dengan Aspose.Email
 
 ## Pendahuluan
@@ -279,11 +275,3 @@ Panduan ini menunjukkan cara **manage exchange appointments java** menggunakan A
 - [Panduan Menghubungkan Kalender Exchange dengan Aspose.Email untuk Java | Integrasi Server Exchange](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Aspose Email Java Memfilter Janji Exchange Berdasarkan Tanggal](/email/java/calendar-appointments/aspose-email-java-filter-exchange-appointments-by-date/)
 - [Cara Membuat Instance EWSClient Menggunakan Aspose.Email untuk Java: Panduan Integrasi Server Exchange](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

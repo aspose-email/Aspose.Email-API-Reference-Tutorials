@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hantera Exchange-postlådor effektivt med Aspose.Email för Java: En omfattande guide
 
 ## Introduktion
@@ -201,11 +196,3 @@ A5: Importera Aspose.Email som ett beroende, konfigurera det med din licens och 
 - **Köpa:** [Köp Aspose.Email](https://purchase.aspose.com/buy)
 - **Gratis provperiod:** [Aspose Email Gratis Testperioder](https://releases.aspose.com/email/java/)
 - **Tillfällig licens:** [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET でメールのバウンスを効率的に管理
 
 ## 導入
@@ -172,11 +167,3 @@ A: はい、Aspose.Email をシステムに統合し、その API を使用し�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 このチュートリアルがお役に立てば幸いです。今すぐAspose.Email for .NETを導入して、メール管理プロセスをコントロールしましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

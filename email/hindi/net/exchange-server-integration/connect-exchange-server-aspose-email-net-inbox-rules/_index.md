@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ईमेल प्रबंधन को स्वचालित करें: .NET के लिए Aspose.Email के साथ Exchange सर्वर से कनेक्ट करें
 
 **.NET के लिए Aspose.Email का उपयोग करके अपने Exchange सर्वर पर ईमेल कार्यों को सहजता से स्वचालित करें और उत्पादकता बढ़ाने के लिए इनबॉक्स नियम बनाएं।**
@@ -171,11 +166,3 @@ Aspose.Email का उपयोग करते समय प्रदर्श
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
 
 .NET के लिए Aspose.Email का लाभ उठाने से आपके Exchange सर्वर के प्रबंधन का तरीका बदल सकता है, जिससे यह आपके विकास शस्त्रागार में एक शक्तिशाली उपकरण बन सकता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

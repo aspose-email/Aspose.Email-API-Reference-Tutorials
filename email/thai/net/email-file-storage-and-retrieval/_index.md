@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดเก็บและดึงข้อมูลไฟล์อีเมลอย่างมีประสิทธิภาพ
-
 
 ## การแนะนำ
 
@@ -35,11 +28,3 @@
 เรียนรู้วิธีอ่านข้อความจัดเก็บ NSF โดยใช้ C# และ Aspose.Email สำหรับ .NET คำแนะนำทีละขั้นตอนพร้อมตัวอย่างโค้ด
 ### [การบันทึกข้อความจาก Zimbra TGZ Storage ด้วย C#](./saving-messages-from-zimbra-tgz-storage-with-csharp/)
 เรียนรู้วิธีแยกอีเมล Zimbra TGZ โดยใช้ Aspose.Email สำหรับ .NET คำแนะนำทีละขั้นตอนพร้อมโค้ดต้นฉบับสำหรับการจัดการอีเมลอย่างมีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

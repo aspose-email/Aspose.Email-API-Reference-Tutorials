@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 EWS 和 Aspose.Email for .NET 連線到 Exchange Server
 
 ## 介紹
@@ -179,11 +174,3 @@ client.Dispose(); // 透過處置客戶端來釋放資源
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
 
 透過遵循這份全面的指南，您現在就可以充分利用 Aspose.Email for .NET 的強大功能來管理 Exchange 伺服器通訊。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

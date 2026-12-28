@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les connexions Exchange Server et la gestion des dossiers avec Aspose.Email .NET
 
 ## Introduction
@@ -211,11 +206,3 @@ Prêt à passer à l'étape suivante ? Essayez cette solution dans votre enviro
 - **Télécharger**: [Communiqués de presse d'Aspose.Email](https://releases.aspose.com/email/net/)
 - **Achat**: [Acheter Aspose.Email](https://purchase.aspose.com/buy)
 - **Essai gratuit**: [Essai gratuit d'Aspose.Email](https://www.aspose.com/purchase/pricing.aspx?id=119)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

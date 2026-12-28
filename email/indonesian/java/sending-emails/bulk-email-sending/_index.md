@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pengiriman Email Massal dengan Aspose.Email
-
 
 ## Perkenalan
 
@@ -123,7 +116,6 @@ public class BulkEmailSender {
 
 Dalam panduan ini, Anda telah mempelajari cara mengirim email massal menggunakan Aspose.Email untuk Java. Anda dapat menyesuaikan pesan email, menambahkan penerima, dan mengirimkannya secara efisien ke banyak penerima, menjadikannya alat yang berharga untuk pemasaran dan komunikasi email.
 
-
 ## FAQ (Pertanyaan yang Sering Diajukan)
 
 ### Bisakah saya mengirim email ke sejumlah besar penerima menggunakan Aspose.Email untuk Java?
@@ -140,11 +132,3 @@ Dalam panduan ini, Anda telah mempelajari cara mengirim email massal menggunakan
 
 ### Bagaimana cara menangani email yang gagal atau tidak terkirim saat pengiriman massal?
    Aspose.Email menyediakan fitur untuk menangani pemberitahuan status pengiriman (DSN) dan melacak status pengiriman email. Anda dapat menerapkan logika untuk memproses email yang gagal atau tidak terkirim sesuai kebutuhan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

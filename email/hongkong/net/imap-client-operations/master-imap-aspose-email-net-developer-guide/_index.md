@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 IMAP 用戶端操作：開發人員指南
 
 ## 介紹
@@ -234,11 +229,3 @@ public class SaveIMAPMessageLocally
 1. **自動電子郵件歸檔**：將重要電子郵件保存在本機作為備份策略的一部分。
 2. **電子郵件管理系統**：開發有效管理大量電子郵件的工具。
 3. **數據分析和報告**：提取和分析電子郵件資料以用於商業智慧目的。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

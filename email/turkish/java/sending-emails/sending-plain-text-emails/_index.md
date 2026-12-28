@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email ile Düz Metin E-postaları Gönderme
-
 
 ## giriiş
 
@@ -117,11 +110,3 @@ public class PlainTextEmail {
 
 ### 6. Aspose.Email for Java ile düz metin e-postaları gönderirken herhangi bir sınırlama var mı?
    - Sınırlamalar e-posta servis sağlayıcınıza ve SMTP sunucunuza bağlı olabilir. Herhangi bir gönderme sınırına ve e-posta gönderme politikasına uyduğunuzdan emin olun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

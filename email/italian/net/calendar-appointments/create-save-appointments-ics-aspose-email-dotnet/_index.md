@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creazione e salvataggio di appuntamenti in formato ICS con Aspose.Email per .NET
 
 ## Introduzione
@@ -163,11 +158,3 @@ Pronti ad approfondire? Implementate questa soluzione nel vostro progetto oggi s
 - **Prova gratuita:** [Prova Aspose.Email](https://releases.aspose.com/email/net/)
 - **Licenza temporanea:** [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum di posta elettronica Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

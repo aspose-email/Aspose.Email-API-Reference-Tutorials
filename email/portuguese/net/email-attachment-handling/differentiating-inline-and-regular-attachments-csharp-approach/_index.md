@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diferenciando anexos em linha e regulares - Abordagem C#
-
 
 ## Introdução à diferenciação de anexos regulares e em linha - Abordagem C#
 
@@ -115,11 +108,3 @@ Você pode acessar o conteúdo de um anexo embutido usando as propriedades aprop
 ### Posso salvar anexos regulares em um local específico no disco?
 
 Com certeza! Você pode salvar anexos regulares em um local específico no disco utilizando o `Save` método do objeto de anexo e fornecendo o caminho do arquivo desejado.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

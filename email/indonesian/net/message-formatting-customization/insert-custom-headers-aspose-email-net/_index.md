@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memasukkan Header Kustom ke Email Menggunakan Aspose.Email untuk .NET: Tutorial Lengkap
 
 ## Perkenalan
@@ -176,11 +171,3 @@ Siap menerapkan solusi ini? Cobalah hari ini!
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Panduan ini akan memberi Anda semua alat dan pengetahuan yang dibutuhkan untuk mengelola header khusus di email Anda secara efektif menggunakan Aspose.Email for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

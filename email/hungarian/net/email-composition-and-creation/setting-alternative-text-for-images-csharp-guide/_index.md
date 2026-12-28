@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Képek alternatív szövegének beállítása - C# útmutató
-
 
 Ez az útmutató végigvezeti Önt az e-mailekben található képek alternatív szövegének beállításán az Aspose.Email for .NET használatával. Az alternatív szöveg, más néven „alt szöveg”, egy kép szöveges leírását adja meg abban az esetben, ha a kép nem jeleníthető meg. Az Aspose.Email for .NET egy hatékony függvénykönyvtár, amely lehetővé teszi az e-mailek és mellékletek különböző formátumokban történő kezelését. Ebben az útmutatóban a képek alternatív szövegének beállítására fogunk összpontosítani e-mail üzenetekben a C# használatával.
 
@@ -89,11 +82,3 @@ Ha képeket szeretne csatolt erőforrásként hozzáadni egy e-mailhez, használ
 ### Hol találok további dokumentációt az Aspose.Email for .NET-ről?
 
 Részletesebb dokumentációt, oktatóanyagokat és példákat az Aspose.Email for .NET használatáról a következő helyen talál: [API-referencia](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

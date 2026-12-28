@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email .NET 讀取和儲存 EML/MSG 格式的 Thunderbird 電子郵件
 
 ## 介紹
@@ -189,11 +184,3 @@ while (message != null)
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 立即開始將 Aspose.Email for .NET 整合到您的專案中，以增強您的電子郵件處理工作流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

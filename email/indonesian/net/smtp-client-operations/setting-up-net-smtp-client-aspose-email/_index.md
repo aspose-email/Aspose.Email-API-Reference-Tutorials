@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyiapkan Klien SMTP .NET dengan Aspose.Email: Panduan Lengkap
 
 ## Perkenalan
@@ -167,11 +162,3 @@ A: Gunakan `MailMessage.Attachments` koleksi untuk menambahkan file sebelum meng
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Sekarang Anda telah dilengkapi dengan pengetahuan dan alat, mulailah menerapkan Aspose.Email dalam proyek .NET Anda untuk integrasi email yang lancar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

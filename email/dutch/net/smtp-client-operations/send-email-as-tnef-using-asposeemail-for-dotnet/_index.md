@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mails verzenden als TNEF met Aspose.Email voor .NET: een handleiding voor ontwikkelaars
 
 ## Invoering
@@ -184,11 +179,3 @@ Je beheerst nu het verzenden van e-mails als TNEF met Aspose.Email voor .NET. De
 - **Tijdelijke licentie**: Verkrijg een tijdelijke licentie via [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temporary-license/)
 
 Klaar om het uit te proberen? Door deze oplossing in uw projecten te implementeren, verbetert u de manier waarop u e-mailcommunicatie verwerkt en zorgt u ervoor dat rijke content nauwkeurig en effectief wordt geleverd.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

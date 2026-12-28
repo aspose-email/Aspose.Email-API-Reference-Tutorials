@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 从 Exchange Server 获取私人通讯组列表：综合指南
 
 ## 介绍
@@ -69,11 +64,3 @@ Install-Package Aspose.Email
 ```csharp
 IEWSClient client = EWSClient.GetEwsClient("https://outlook.office365.com/ews/exchange.asmx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

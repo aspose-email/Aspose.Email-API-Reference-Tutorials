@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して HTTP プロキシ経由で POP3 メールボックスにアクセスする: ステップバイステップ ガイド
 
 ## 導入
@@ -164,11 +159,3 @@ HTTP プロキシ経由で POP3 メールボックスにアクセスすると、
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 このガイドの洞察とコードスニペットを統合することで、.NETアプリケーションにHTTPプロキシ経由のPOP3アクセスを効果的に実装できます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

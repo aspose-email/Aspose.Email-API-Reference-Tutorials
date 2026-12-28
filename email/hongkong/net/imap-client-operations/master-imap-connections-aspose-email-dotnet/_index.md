@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 IMAP 連線與查詢
 
 ## 介紹
@@ -233,11 +228,3 @@ A：初始化時使用逾時參數 `ImapClient` 指定等待回應的時間。
 - **下載庫**： [Aspose Email 發布](https://releases.aspose.com/email/net/)
 - **購買許可證**： [購買 Aspose.Email](https://purchase.aspose.com/buy)
 - **免費試用和臨時許可**： [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email cho .NET: Làm chủ HTML, MHTML & Thao tác Thuộc tính Email
 
 ## Giới thiệu
@@ -192,11 +187,3 @@ Bây giờ bạn đã hiểu rõ cách sử dụng Aspose.Email cho .NET để q
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

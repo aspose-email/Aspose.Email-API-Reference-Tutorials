@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Removendo anexos de e-mails - Implementação em C#
-
 
 ## Introdução à remoção de anexos de e-mails
 
@@ -105,11 +98,3 @@ Para obter informações mais detalhadas e documentação sobre Aspose.Email par
 ### Posso testar a biblioteca Aspose.Email antes de integrá-la ao meu projeto?
 
 Sim, a Aspose oferece versões de teste de suas bibliotecas que você pode baixar e testar antes de decidir comprar. Visite o site para mais informações.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

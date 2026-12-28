@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как удалить и отменить удаление писем POP3 с помощью Aspose.Email для .NET
 
 В сегодняшнюю цифровую эпоху эффективное управление электронной почтой имеет решающее значение для поддержания производительности и безопасности. Управление электронной почтой может быть сложным, особенно когда оно подразумевает удаление и восстановление важных сообщений. Это руководство проведет вас через подключение к серверу POP3 с помощью Aspose.Email для .NET, удаление писем и последующую отмену этих удалений. К концу этой статьи вы узнаете, как реализовать эти функции без проблем.
@@ -86,11 +81,3 @@ using Aspose.Email.Clients.Pop3;
 
 Pop3Client client = new Pop3Client("mail.aspose.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

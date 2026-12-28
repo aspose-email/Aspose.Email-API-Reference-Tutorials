@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET ve POP3 Kullanarak E-posta Alımında Ustalaşın: Geliştiricinin Kılavuzu
 
 ## giriiş
@@ -200,11 +195,3 @@ Bu çözümü uygulamaya hazır mısınız? Bugün kodlamaya başlayın!
 - **Ücretsiz Deneme:** [Aspose.Email'i deneyin](https://releases.aspose.com/email/net/)
 - **Geçici Lisans:** [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu:** [Aspose Desteği](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استرداد إمكانيات خادم SMTP باستخدام Aspose.Email لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -187,11 +182,3 @@ catch (Exception ex)
 - **التوثيق**:استكشف الأدلة الشاملة ومراجع واجهة برمجة التطبيقات على [توثيق Aspose.Email](https://reference.aspose.com/email/net/).
 - **تنزيل Aspose.Email لـ .NET**:الوصول إلى أحدث إصدار من [صفحة الإصدارات](https://releases.aspose.com/email/net/).
 - **شراء ترخيص**:احصل على ترخيصك من خلال [بوابة شراء Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

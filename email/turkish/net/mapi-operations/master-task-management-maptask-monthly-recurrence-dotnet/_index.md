@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET'te Görev Yönetiminde Ustalaşın: Aspose.Email Kullanarak Aylık Tekrarlama ile MapiTask Oluşturun
 
 ## giriiş
@@ -187,11 +182,3 @@ Bu öğreticiyi takip ederek, Aspose.Email for .NET'i kullanarak doğru tarih ay
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET'i projenize entegre ederek görev yönetimi süreçlerini verimli bir şekilde düzenleyebilirsiniz. Avantajlarını ilk elden görmek için bu özellikleri bugün uygulamaya çalışın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

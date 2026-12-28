@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail tulajdonságok betöltése és megjelenítése az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -157,11 +152,3 @@ V5: Teljesen biztos! Az Aspose.Email hatékonyan képes kezelni a kötegelt műv
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Nyugodtan fedezd fel ezeket az erőforrásokat, miközben folytatod az Aspose.Email for .NET használatának utad!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

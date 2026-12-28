@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εκπαιδευτικά βίντεο ενσωμάτωσης υπηρεσίας ηλεκτρονικού ταχυδρομείου Google για το Aspose.Email Java
 
 Μάθετε να ενσωματώνεστε με τις υπηρεσίες email της Google χρησιμοποιώντας τα εκπαιδευτικά μας σεμινάρια Aspose.Email για Java. Αυτοί οι ολοκληρωμένοι οδηγοί σας καθοδηγούν στη σύνδεση με το Gmail, το Ημερολόγιο Google, τις Επαφές Google και άλλες υπηρεσίες της Google, στην εφαρμογή ελέγχου ταυτότητας OAuth, στην πρόσβαση σε εξειδικευμένες λειτουργίες API και στον προγραμματισμό απαιτήσεων για συγκεκριμένες υπηρεσίες. Κάθε σεμινάριο περιλαμβάνει λειτουργικά παραδείγματα κώδικα Java για σενάρια ενσωμάτωσης υπηρεσιών, βοηθώντας σας να δημιουργήσετε εφαρμογές που συνδέονται άψογα με πλατφόρμες Google, διατηρώντας παράλληλα τον σωστό έλεγχο ταυτότητας και τη συμμόρφωση με το API.
@@ -72,11 +67,3 @@
 - [Φόρουμ Aspose.Email](https://forum.aspose.com/c/email)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

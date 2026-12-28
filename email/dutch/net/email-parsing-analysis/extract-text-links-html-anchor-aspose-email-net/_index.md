@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tekst en links uit HTML-ankertags extraheren met Aspose.Email voor .NET
 
 ## Invoering
@@ -182,11 +177,3 @@ Experimenteer met verschillende HTML-structuren of breid de functionaliteit uit 
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Door deze handleiding te volgen, beschikt u over de kennis om efficiënt hyperlinkgegevens in .NET-toepassingen te extraheren en te beheren met Aspose.Email voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

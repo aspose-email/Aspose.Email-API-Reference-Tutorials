@@ -74,11 +74,6 @@ url: /hu/java/attachments-handling/build-send-emails-attachments-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # HTML e-mail küldése Java-val mellékletekkel az Aspose.Email segítségével
 
 ## Bevezetés
@@ -287,11 +282,3 @@ Most már rendelkezik egy teljes, termelésre kész munkafolyammal a **HTML e-ma
 - [Hogyan küldjünk e-maileket az Aspose.Email Java-ban: Átfogó útmutató az SMTP kliens műveletekhez](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [Az Aspose.Email Java mesterfokon: Egyéni e-mail fejlécek beállítása és e-mailek küldése SMTP használatával](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [Hogyan nyerjünk ki e-mail mellékleteket e-mail üzenetekből az Aspose.Email for Java segítségével](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

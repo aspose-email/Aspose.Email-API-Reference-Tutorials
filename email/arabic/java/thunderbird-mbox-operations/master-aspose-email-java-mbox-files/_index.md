@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان استخدام Aspose.Email Java لملفات MBOX: القراءة والكتابة بكفاءة في تطبيقاتك
 
 ## مقدمة
@@ -201,11 +196,3 @@ license.setLicense("path_to_your_license_file");
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 استكشف هذه الموارد لتعميق فهمك وتعزيز قدراتك في التعامل مع البريد الإلكتروني في Java باستخدام Aspose.Email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

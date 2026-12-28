@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して電子メールのプロパティを読み込み、表示する方法
 
 ## 導入
@@ -157,11 +152,3 @@ A5: もちろんです! Aspose.Email はバッチ操作を効率的に処理で�
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET を使い続ける際には、ぜひこれらのリソースをご活用ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

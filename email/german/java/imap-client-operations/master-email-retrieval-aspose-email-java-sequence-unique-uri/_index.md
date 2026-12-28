@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meistern Sie den E-Mail-Abruf mit Aspose.Email Java: Verwenden von Sequenznummern und eindeutigen URIs
 
 ## Einführung
@@ -172,11 +167,3 @@ Die Implementierung des E-Mail-Abrufs mit Aspose.Email Java bietet mehrere prakt
 2. **Datenmigration**Übertragen Sie E-Mails zwischen Servern oder Plattformen und bewahren Sie dabei ihre Struktur und Metadaten.
 3. **Spam-Filtersysteme**: Verarbeiten Sie E-Mails vorab, um unerwünschte Nachrichten zu identifizieren und herauszufiltern, bevor sie die Benutzer erreichen.
 4. **Automatisierung des Kundensupports**: Extrahieren Sie die erforderlichen Daten aus E-Mails für optimierte Kundensupportprozesse.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

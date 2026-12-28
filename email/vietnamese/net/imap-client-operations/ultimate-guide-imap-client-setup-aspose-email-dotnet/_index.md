@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn đầy đủ: Thiết lập máy khách IMAP với Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -198,11 +193,3 @@ A5: Có, nó hỗ trợ nhiều giao thức khác nhau có thể tương tác v�
 - **Diễn đàn hỗ trợ**: [Đặt câu hỏi](https://forum.aspose.com/c/email/10)
 
 Chúng tôi hy vọng hướng dẫn này giúp bạn triển khai và quản lý email hiệu quả bằng Aspose.Email cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

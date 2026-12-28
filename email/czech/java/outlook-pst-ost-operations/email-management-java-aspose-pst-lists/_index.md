@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Správa e-mailů v Javě: Vytváření PST souborů a správa distribučních seznamů pomocí Aspose.Email
 
 Programová správa e-mailů může být pro firmy a vývojáře zásadní, zejména při zpracování velkých objemů dat nebo automatizaci úkolů, jako je vytváření osobních úložných tabulek (PST) a distribučních seznamů. **Aspose.Email pro Javu**, jste vybaveni k efektivnímu řešení těchto výzev. Tento komplexní tutoriál vás provede používáním Aspose.Email pro Javu k vytváření souborů PST a správě kontaktů v nich.
@@ -75,11 +70,3 @@ Po nastavení inicializujte projekt importem potřebných tříd a konfigurací 
            // Vytvořte nový soubor PST ve formátu Unicode
            PersonalStorage personalStorage = PersonalStorage.create("YOUR_OUTPUT_DIRECTORY/testDL.pst\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

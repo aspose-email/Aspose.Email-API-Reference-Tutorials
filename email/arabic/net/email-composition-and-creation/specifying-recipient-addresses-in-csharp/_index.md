@@ -7,15 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد عناوين المستلمين في C#
-
-
 
 سيشرح لك هذا الدليل عملية تحديد عناوين المستلمين بلغة C# باستخدام مكتبة Aspose.Email لـ .NET. Aspose.Email هي واجهة برمجة تطبيقات فعّالة لـ .NET، تتيح لك التعامل مع رسائل البريد الإلكتروني ومختلف المهام المتعلقة به. في هذا البرنامج التعليمي، سنتناول كيفية إضافة عناوين المستلمين إلى رسالة بريد إلكتروني باستخدام المكتبة.
 
@@ -127,11 +119,3 @@ catch (Exception ex)
 لمزيد من المعلومات والميزات المتقدمة لـ Aspose.Email لـ .NET، راجع [مراجع واجهة برمجة التطبيقات Aspose](https://reference.aspose.com/email/net/).
 
 بهذا نختتم دليل تحديد عناوين المستلمين بلغة C# باستخدام Aspose.Email لـ .NET. لقد تعلمت كيفية إنشاء رسالة بريد إلكتروني، وإضافة عناوين المستلمين، وإرسالها باستخدام ميزات المكتبة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

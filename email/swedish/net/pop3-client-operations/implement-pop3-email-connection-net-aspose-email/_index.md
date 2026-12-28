@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man implementerar en POP3-e-postanslutning i .NET med hjälp av Aspose.Email
 
 ## Introduktion
@@ -156,11 +151,3 @@ Du har nu lärt dig hur du ansluter till en POP3-server med Aspose.Email för .N
 - [Gratis provperiod](https://releases.aspose.com/email/net/)
 - [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

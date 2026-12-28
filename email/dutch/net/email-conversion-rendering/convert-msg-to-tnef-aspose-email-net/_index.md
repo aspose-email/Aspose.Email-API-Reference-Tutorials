@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u MSG naar TNEF-multipart-e-mail converteert met Aspose.Email .NET
 
 ## Invoering
@@ -163,11 +158,3 @@ Klaar om te implementeren? Duik dieper in de [Aspose.Email-documentatie](https:/
 - **Tijdelijke licentie**: [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 
 Begin vandaag nog met het beheersen van e-mailconversies en verbeter de interoperabiliteit van uw systeem!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

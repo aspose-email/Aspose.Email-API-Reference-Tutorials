@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo configurar y utilizar Aspose.Email para Java con Microsoft Exchange Server
 
 ## Introducción
@@ -199,11 +194,3 @@ Ha configurado correctamente Aspose.Email para Java, se ha conectado a un servid
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
 
 ¡Embárquese hoy mismo en su viaje hacia el dominio de la automatización del correo electrónico con Aspose.Email para Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

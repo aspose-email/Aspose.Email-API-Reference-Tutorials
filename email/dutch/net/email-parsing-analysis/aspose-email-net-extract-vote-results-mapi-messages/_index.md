@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Stemresultaten uit MAPI-berichten extraheren met Aspose.Email voor .NET
 
 Wilt u het proces van het direct lezen van stemresultaten uit e-mailberichten stroomlijnen? In het huidige digitale communicatielandschap kan het efficiënt beheren en analyseren van reacties een gamechanger zijn. Deze uitgebreide handleiding begeleidt u bij het gebruik van Aspose.Email voor .NET om moeiteloos steminformatie uit MAPI-berichten te halen.
@@ -140,11 +135,3 @@ Als volgende stap kunt u overwegen om andere functionaliteiten van Aspose.Email 
 - **Gratis proefperiode**: [Aspose E-mail Gratis Proefperiode](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Community Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

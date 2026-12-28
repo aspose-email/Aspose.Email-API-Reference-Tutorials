@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zachování příloh TNEF pomocí Aspose.Email pro .NET: Kompletní průvodce
 
 Máte potíže se zachováním integrity příloh TNEF během konverze e-mailů? Mnoho vývojářů se potýká s poškozenými nebo neúplnými soubory kvůli ztrátě původních hranic. Tato příručka vám ukáže, jak pomocí Aspose.Email pro .NET bezproblémově zachovat tyto klíčové hranice příloh.
@@ -147,11 +142,3 @@ Jste připraveni to uvést do praxe? Vyzkoušejte implementovat tato řešení a
 - **Podpora**: [E-mailové fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Doufáme, že vám tento průvodce pomůže efektivně spravovat přílohy TNEF ve vašich .NET projektech pomocí Aspose.Email. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

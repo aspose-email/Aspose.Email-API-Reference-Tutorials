@@ -51,11 +51,6 @@ url: /zh-hant/java/email-parsing-analysis/java-email-management-aspose-email-tut
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose Email Maven：在 Java 中載入與解析電子郵件
 
 **Category**: 電子郵件解析與分析  
@@ -233,10 +228,3 @@ A: 可以，使用 `MailMessage.save("output.pdf", SaveOptions.createSaveOptions
 - [如何使用 Aspose.Email for Java 載入 EML：最佳實務](/email/java/email-message-operations/aspose-email-java-load-emails/)
 - [使用 Aspose.Email for Java 擷取電子郵件附件](/email/java/advanced-email-attachments/)
 - [Aspose.Email Java 電子郵件解析與分析教學](/email/java/email-parsing-analysis/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

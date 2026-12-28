@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit týdenní opakující se MapiTasks v .NET pomocí Aspose.Email
 
 ## Zavedení
@@ -190,11 +185,3 @@ A: MapiTask představuje úkol aplikace Outlook s vlastnostmi, jako je předmět
 
 **Otázka: Mohu si vzory opakování dále přizpůsobit?**
 A: Ano, můžete použít různé typy opakování, například denní nebo měsíční, úpravou `PatternType` majetek `MapiCalendarRecurrencePattern`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

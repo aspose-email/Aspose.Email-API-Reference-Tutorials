@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Usuwanie list dystrybucyjnych programu Exchange za pomocą Aspose.Email dla platformy .NET
 
 ## Wstęp
@@ -162,11 +157,3 @@ Gotowy do wdrożenia tego rozwiązania? Wypróbuj je już dziś i usprawnij swoj
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Aby uzyskać bardziej szczegółowe informacje i pomoc dotyczącą korzystania z tych zasobów, zapoznaj się z tymi zasobami **Aspose.Email .NET** faktycznie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

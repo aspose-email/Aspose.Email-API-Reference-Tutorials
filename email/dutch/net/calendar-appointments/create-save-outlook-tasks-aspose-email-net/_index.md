@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook-taken maken en opslaan met Aspose.Email voor .NET
 
 ## Invoering
@@ -172,11 +167,3 @@ In deze handleiding hebben we besproken hoe u Outlook-taken kunt maken en opslaa
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Met deze bronnen bent u helemaal klaar om de kracht van Aspose.Email voor .NET te benutten in uw taakbeheerworkflows!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

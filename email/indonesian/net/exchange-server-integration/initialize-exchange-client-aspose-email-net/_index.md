@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menginisialisasi ExchangeClient dengan Aspose.Email untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -178,11 +173,3 @@ Siap untuk membawa kemampuan email aplikasi Anda ke tingkat berikutnya? Mulailah
 - **Pembelian**: Pertimbangkan untuk membeli lisensi untuk akses fitur lengkap melalui [Pembelian](https://purchase.aspose.com/buy).
 - **Uji Coba Gratis & Lisensi Sementara**: Uji fitur dengan [Uji Coba Gratis](https://releases.aspose.com/email/net/) atau memperoleh lisensi sementara.
 - **Mendukung**: Butuh bantuan? Kunjungi [Forum Aspose](https://forum)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

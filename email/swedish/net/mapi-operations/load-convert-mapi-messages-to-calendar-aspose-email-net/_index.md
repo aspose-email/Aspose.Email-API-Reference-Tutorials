@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konvertera MAPI-meddelanden till kalenderhändelser med Aspose.Email för .NET
 
 ## Introduktion
@@ -165,11 +160,3 @@ A: Den [Aspose-forum](https://forum.aspose.com/c/email/10) är ett bra ställe a
 - **Gratis provperiod**Ladda ner en testversion från [Aspose Gratis Testperioder](https://releases.aspose.com/email/net/).
 - **Tillfällig licens**Begär en via [Sida för tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Supportforum**: Engagera dig med samhället på [Aspose-forum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

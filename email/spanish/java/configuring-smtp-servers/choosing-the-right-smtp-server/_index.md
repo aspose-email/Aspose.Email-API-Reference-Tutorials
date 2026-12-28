@@ -10,12 +10,6 @@ url: /es/java/configuring-smtp-servers/choosing-the-right-smtp-server/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enviar correo electrónico Java: elija el servidor SMTP adecuado con Aspose.Email
 
 ## Introducción
@@ -163,11 +157,3 @@ Elegir el servidor SMTP adecuado es la piedra angular de una implementación fia
 **Last Updated:** 2026-03-31  
 **Tested With:** Aspose.Email for Java 24.11 (latest)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تنزيل رسائل البريد الإلكتروني من Exchange Server باستخدام Aspose.Email Java
 
 ## مقدمة
@@ -177,11 +172,3 @@ void createDirectory(String directoryName) {
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 قم بتنفيذ هذا الحل اليوم وقم بتبسيط سير عمل إدارة البريد الإلكتروني الخاص بك بكل سهولة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

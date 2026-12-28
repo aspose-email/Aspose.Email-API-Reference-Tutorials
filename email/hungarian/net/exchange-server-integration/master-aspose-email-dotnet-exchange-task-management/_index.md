@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET elsajátítása: Exchange-feladatok egyszerű csatlakoztatása és kezelése
 
 ## Bevezetés
@@ -227,11 +222,3 @@ A teljesítmény optimalizálása kulcsfontosságú nagy mennyiségű e-mail ada
 - Figyelje a hálózati késleltetést és a szerver terhelését a válaszidők optimalizálása érdekében.
 
 Alkalmazza ezeket a gyakorlatokat a feladatkezelési megoldások skálázhatóságának és megbízhatóságának javítása érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

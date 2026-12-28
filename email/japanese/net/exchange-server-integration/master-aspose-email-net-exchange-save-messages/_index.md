@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET を使用して Exchange メールを MSG として保存する方法: 完全ガイド
 
 ## 導入
@@ -167,11 +162,3 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 - **購入**ライセンスを直接購入する [Aspose 購入ページ](https://purchase.aspose.com/buy)
 - **無料トライアル**無料トライアルから始めましょう [Aspose 無料トライアル](https://releases.aspose.com/email/net/)
 - **サポート**助けを求め、洞察を共有する [Asposeフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

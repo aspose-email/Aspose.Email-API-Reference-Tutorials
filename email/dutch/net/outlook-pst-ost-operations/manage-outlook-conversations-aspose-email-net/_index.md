@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u Outlook-gesprekken kunt verbinden en beheren met Aspose.Email .NET
 
 ## Invoering
@@ -178,11 +173,3 @@ Overweeg als volgende stap om aanvullende functies van Aspose.Email voor .NET te
 - **Gratis proefperiode:** [Aspose gratis proefperiode](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie:** [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

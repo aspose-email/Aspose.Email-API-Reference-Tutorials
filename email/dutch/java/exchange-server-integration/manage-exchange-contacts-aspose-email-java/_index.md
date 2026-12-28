@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u Exchange-contacten kunt verbinden en beheren met Aspose.Email voor Java
 
 ## Invoering
@@ -163,11 +158,3 @@ Gefeliciteerd! Je hebt geleerd hoe je verbinding kunt maken met een Exchange Ser
 - **Steun:** [Aspose Forums](https://forum.aspose.com/c/email/10)
 
 Ontdek deze bronnen om je kennis en vaardigheden met Aspose.Email voor Java te vergroten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إضافة أزرار التصويت إلى رسائل البريد الإلكتروني في Outlook باستخدام Aspose.Email .NET
 
 ## مقدمة
@@ -165,11 +160,3 @@ mapi.Save(dataDir + "/UpdatedMessage_out.msg");
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 بفضل هذه الموارد ومهاراتك الجديدة، ستكون جاهزًا تمامًا لتحسين تواصلك عبر البريد الإلكتروني باستخدام Aspose.Email لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

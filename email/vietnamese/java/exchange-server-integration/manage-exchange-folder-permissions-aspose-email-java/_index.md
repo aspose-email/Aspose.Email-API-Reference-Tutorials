@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn toàn diện về quản lý quyền thư mục Exchange với Aspose.Email cho Java
 
 ## Giới thiệu
@@ -68,11 +63,3 @@ import com.aspose.email.IEWSClient;
 IEWSClient client = EWSClient.getEWSClient(
     "https://triển vọng.office365.com/exchangeews/exchange.asmx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

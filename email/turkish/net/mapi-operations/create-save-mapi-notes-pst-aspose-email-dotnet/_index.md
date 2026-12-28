@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak MAPI Notlarını PST Dosyalarına Oluşturma ve Kaydetme: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -172,11 +167,3 @@ Becerilerinizi daha da ileriye taşımaya hazır mısınız? Bu çözümü küç
 - **Destek Forumu**: [Tartışmaya Katılın](https://forum.aspose.com/c/email/10)
 
 Artık, PST dosyalarındaki MAPI notlarını yönetmek için Aspose.Email for .NET'i kullanma bilgisine sahipsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

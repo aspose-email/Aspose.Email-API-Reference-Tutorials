@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menjelajahi Konversi dan Ekspor Email
-
 
 ## Perkenalan
 
@@ -47,11 +40,3 @@ Pelajari cara mengimplementasikan penanganan draf email di C# menggunakan Aspose
 Pelajari cara membuat file email HTML menggunakan C# dan Aspose.Email untuk .NET. Panduan langkah demi langkah dengan kode sumber untuk kustomisasi email yang mudah.
 ### [Membuat File OFT dari Pesan - Tutorial C#](./generating-oft-files-from-messages-csharp-tutorial/)
 Pelajari cara membuat file OFT dari pesan menggunakan Aspose.Email untuk .NET. Panduan langkah demi langkah dengan kode sumber untuk pembuatan templat email yang efisien.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

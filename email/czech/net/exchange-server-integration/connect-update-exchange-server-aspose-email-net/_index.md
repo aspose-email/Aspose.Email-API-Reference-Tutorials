@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak se připojit a aktualizovat konfiguraci Exchange Serveru pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -73,11 +68,3 @@ using Aspose.Email.Clients.Exchange.WebService;
 
 // Inicializace síťových přihlašovacích údajů\NetworkCredential credentials = new NetworkCredential("username@domain.com\"
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

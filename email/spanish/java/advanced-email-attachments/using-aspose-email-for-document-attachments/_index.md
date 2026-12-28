@@ -51,12 +51,6 @@ url: /es/java/advanced-email-attachments/using-aspose-email-for-document-attachm
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo enviar correo electrónico Java con archivos adjuntos usando Aspose.Email
 
 En este tutorial aprenderá **cómo enviar correo electrónico java** con uno o más archivos adjuntos de documentos utilizando la poderosa biblioteca Aspose.Email for Java. Ya sea que esté construyendo un sistema de notificaciones automatizado, una herramienta de envío masivo de correos o un servicio de generación de informes, el manejo de archivos adjuntos es un requisito frecuente, y Aspose.Email lo hace sencillo y confiable.
@@ -190,11 +184,3 @@ public class ExtractAttachments {
 - [Cómo enviar correo electrónico con archivos adjuntos usando Aspose.Email para Java](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
 - [Extraer archivos adjuntos del correo electrónico usando Aspose.Email para Java](/email/java/advanced-email-attachments/)
 - [Domine la gestión de correo electrónico en Java con Aspose.Email: cree y guarde correos sin esfuerzo](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -88,10 +88,6 @@ url: /id/java/calendar-appointments/aspose-email-java-task-management/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menampilkan tugas dengan Aspose.Email untuk Java
 
 ## Pendahuluan
@@ -293,11 +289,3 @@ Manfaatkan kekuatan Aspose.Email untuk Java dan permudah manajemen tugas Exchang
 - [Buat Tugas di Microsoft Exchange Menggunakan Aspose.Email untuk Java: Panduan Lengkap](/email/java/exchange-server-integration/create-tasks-exchange-aspose-email-java/)
 - [Cara Menghubungkan ke Server Exchange menggunakan Aspose.Email di Java: Panduan Langkah demi Langkah](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Kelola Janjian Exchange dengan Aspose.Email untuk Java: Panduan Komprehensif](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

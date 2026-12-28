@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 掌握 .NET 中的 IMAP 連線和查詢
 
 ## 介紹
@@ -185,11 +180,3 @@ MailQuery query = builder.GetQuery();
 - **支持：** [Aspose 論壇支持](https://forum.aspose.com/c/email/10)
 
 透過探索這些資源，您可以加深對 Aspose.Email for .NET 的理解，並增強您的應用程式。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 發送電子郵件：完整指南
 
 ## 介紹
@@ -178,11 +173,3 @@ A5：是的，請訪問 [Aspose 論壇](https://forum.aspose.com/c/email/10) 尋
 - **免費試用：** [嘗試 Aspose Email](https://releases.aspose.com/email/net/)
 - **臨時執照：** [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

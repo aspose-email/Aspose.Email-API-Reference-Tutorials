@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して PST メッセージをストリームとファイルに保存する
 
 ## 導入
@@ -209,11 +204,3 @@ Aspose.Email for Java を使用して PST メッセージを論理セクショ�
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 今すぐ Aspose.Email for Java を導入して、電子メール管理プロセスを効率化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

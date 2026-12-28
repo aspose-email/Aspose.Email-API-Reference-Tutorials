@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Menyimpan Daftar Distribusi Email Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -156,11 +151,3 @@ Untuk lebih meningkatkan keterampilan Anda, jelajahi fitur tambahan Aspose.Email
 - **Uji Coba Gratis**: [Mulailah dengan uji coba gratis](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara**: [Ajukan permohonan lisensi sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan**: [Diskusikan masalah dan solusinya di sini](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

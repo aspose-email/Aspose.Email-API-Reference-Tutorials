@@ -56,10 +56,6 @@ url: /ja/java/exchange-server-integration/aspose-email-java-exchange-management/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email を使用した Java から Exchange サーバーへの接続
 
 ## はじめに
@@ -145,14 +141,6 @@ A: ライブラリは 10 GB を超えるメールボックスでも動作し�
 **テスト環境:** Aspose.Email for Java 25.4（jdk16 classifier）  
 **作者:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 // Import Aspose.Email classes
 import com.aspose.email.*;
@@ -173,11 +161,3 @@ public class ExchangeServerSetup {
 - [Aspose.Email for Java を使用した Exchange メッセージの効率的な接続と一覧表示：包括的ガイド](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Aspose.Email for Java を使用して EWSClient インスタンスを作成する方法：Exchange Server 統合ガイド](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Aspose.Email for Java を使用した Exchange Server フォルダーの接続と一覧表示方法](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

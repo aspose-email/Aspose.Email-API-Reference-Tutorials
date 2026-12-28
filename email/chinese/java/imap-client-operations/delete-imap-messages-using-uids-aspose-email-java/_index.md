@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 的 UID 高效删除 IMAP 邮件
 
 ## 介绍
@@ -211,11 +206,3 @@ client.commitDeletes();
 - [免费试用和临时许可证](https://releases.aspose.com/email/java/)
 
 如需进一步帮助，请访问 [Aspose 论坛](https://forum.aspose.com/c/email/10) 与其他用户和专家交流。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

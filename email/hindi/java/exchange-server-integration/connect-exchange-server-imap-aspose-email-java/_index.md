@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Email का उपयोग करके Exchange सर्वर को IMAP से कनेक्ट करना
 
 ## परिचय
@@ -203,11 +198,3 @@ try {
 - [निःशुल्क परीक्षण पहुँच](https://releases.aspose.com/email/java/)
 - [अस्थायी लाइसेंस आवेदन](https://purchase.aspose.com/temporary-license/)
 - [सामुदायिक सहायता मंच](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách viết email cho Thunderbird bằng Aspose.Email cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -172,11 +167,3 @@ Các bước tiếp theo bao gồm khám phá thêm nhiều tính năng của As
 - **Ủng hộ:** [Diễn đàn Email Aspose](https://forum.aspose.com/c/email/10)
 
 Khám phá các tài nguyên này để hiểu sâu hơn và nâng cao dự án của bạn với Aspose.Email cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

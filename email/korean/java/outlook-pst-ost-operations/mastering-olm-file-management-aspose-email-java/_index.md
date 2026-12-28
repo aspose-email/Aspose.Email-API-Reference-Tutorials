@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email을 활용한 OLM 파일 관리 마스터하기: 종합 가이드
 
 Java 애플리케이션에서 이메일을 관리하는 강력한 도구인 Aspose.Email for Java를 사용하여 Outlook의 오프라인 저장소 파일(OLM)을 관리하는 원활한 프로세스를 알아보세요.
@@ -193,11 +188,3 @@ Aspose.Email Java를 사용하여 OLM 저장소에서 폴더 계층 구조를 �
 - [무료 체험판](https://releases.aspose.com/email/java/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

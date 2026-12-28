@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Benoemde MAPI-eigenschappen lezen met Aspose.Email voor .NET
 
 ## Invoering
@@ -158,11 +153,3 @@ Klaar om deze vaardigheden in de praktijk te brengen? Probeer deze oplossing een
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Nu u de techniek van het lezen van benoemde MAPI-eigenschappen onder de knie hebt, bent u in staat om complexe e-mailverwerkingstaken efficiënt uit te voeren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

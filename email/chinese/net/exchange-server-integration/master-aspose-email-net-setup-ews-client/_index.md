@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email for .NET：设置用于 Exchange Server 集成的 EWS 客户端
 
 ## 介绍
@@ -205,11 +200,3 @@ IEWSClient client = EWSClient.GetEWSClient("https://您的 Exchange 服务器/ew
 - [免费试用版下载](https://releases.aspose.com/email/net/)
 - [获取临时许可证](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การส่งต่ออีเมล SMTP โดยใช้ Aspose.Email สำหรับ Java: คู่มือฉบับสมบูรณ์
 
 ในยุคดิจิทัล การจัดการอีเมลด้วยโปรแกรมถือเป็นสิ่งสำคัญสำหรับนักพัฒนาที่ทำงานในระบบการสื่อสารขององค์กรหรือลูกค้า คู่มือนี้ให้คำแนะนำโดยละเอียดเกี่ยวกับการตั้งค่าไคลเอนต์ SMTP ด้วย Aspose.Email สำหรับ Java เพื่อส่งต่ออีเมลอย่างมีประสิทธิภาพโดยไม่ต้องใช้ `MailMessage`มาสำรวจกันว่าเครื่องมืออันทรงพลังนี้สามารถตอบสนองความต้องการการจัดการอัตโนมัติอีเมลของคุณได้อย่างไร
@@ -128,11 +123,3 @@ try {
     // ส่งต่ออีเมลโดยใช้อินสแตนซ์ SmtpClient และคอลเลกชันผู้รับ
     client.forward("Sender@domain.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

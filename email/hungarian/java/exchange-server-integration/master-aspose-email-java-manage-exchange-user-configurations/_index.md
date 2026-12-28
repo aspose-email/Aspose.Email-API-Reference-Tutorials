@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java elsajátítása: Felhasználói konfigurációk kezelése Exchange-ben
 
 A felhasználói konfigurációk kezelése a Microsoft Exchange-en kihívást jelenthet, de az Aspose.Email for Java jelentősen leegyszerűsíti ezt a folyamatot. Ez az oktatóanyag végigvezeti Önt a felhasználói konfigurációk kezelésén egy Exchange-kiszolgálón az Aspose.Email for Java használatával, beleértve a konfigurációk olvasását, létrehozását, frissítését és törlését.
@@ -183,11 +178,3 @@ További információkért és forrásokért:
 - **Vásárlás**Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) engedélyezésért.
 - **Ingyenes próbaverzió**: Tesztelje a funkciókat kötelezettségvállalás nélkül [próbaverzió letöltési oldal](https://releases.aspose.com/email/java/).
 - **Ideiglenes engedély**: Ideiglenes jogosítvány beszerzése a következőn keresztül: [ezt a linket](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

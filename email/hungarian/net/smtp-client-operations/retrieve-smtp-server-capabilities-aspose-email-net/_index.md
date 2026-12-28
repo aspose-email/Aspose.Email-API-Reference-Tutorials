@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SMTP szerver képességeinek lekérése az Aspose.Email for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -187,11 +182,3 @@ Készen áll az alkalmazása fejlesztésére? Próbálja ki ezt a megoldást mé
 - **Dokumentáció**Átfogó útmutatókat és API-referenciákat itt tekinthet meg: [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/).
 - **Aspose.Email letöltése .NET-hez**: A legújabb verzió elérése innen: [Kiadások oldala](https://releases.aspose.com/email/net/).
 - **Licenc vásárlása**Szerezd meg a jogosítványodat a következő címen: [Aspose Vásárlási Portál](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

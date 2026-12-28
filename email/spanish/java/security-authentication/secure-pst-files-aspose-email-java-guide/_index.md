@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Proteger archivos PST con Aspose.Email para Java: Guía para desarrolladores
 
 ## Introducción
@@ -214,11 +209,3 @@ A continuación se presentan algunos escenarios del mundo real en los que se pue
 3. **Privacidad del usuario**:Permitir a los usuarios establecer contraseñas en sus archivos PST personales mejora la privacidad y la seguridad contra el acceso no autorizado.
 
 Esta guía le proporciona las herramientas necesarias para administrar la seguridad de los archivos PST utilizando Aspose.Email para Java de manera efectiva.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

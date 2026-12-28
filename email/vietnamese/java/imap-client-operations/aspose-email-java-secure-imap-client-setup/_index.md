@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập máy khách IMAP an toàn với Aspose.Email cho Java
 
 ## Giới thiệu
@@ -185,11 +180,3 @@ Bước tiếp theo, hãy cân nhắc khám phá thêm các tính năng của th
 ## Tài nguyên
 Để được hỗ trợ thêm và biết thêm thông tin chi tiết:
 - **Tài liệu**: [Tài liệu Java Aspose.Email](https://reference.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

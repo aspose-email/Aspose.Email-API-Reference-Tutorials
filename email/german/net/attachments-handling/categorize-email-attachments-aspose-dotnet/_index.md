@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-Mail-Anhänge mit Aspose.Email .NET kategorisieren: Inline- und reguläre Anhänge identifizieren
 
 ## Einführung
@@ -146,11 +141,3 @@ Um die Funktionen von Aspose.Email noch weiter zu erkunden, können Sie tiefer i
 - [Kostenlose Testversion](https://releases.aspose.com/email/net/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email 在 .NET 中建立每週重複的 MapiTasks
 
 ## 介紹
@@ -190,11 +185,3 @@ task.Save(dataDir + "/SetWeeklyEndAfterDateMultipleDaysRecurrence_out.msg", Task
 
 **Q：我可以進一步自訂重複模式嗎？**
 答：是的，您可以透過調整 `PatternType` 的財產 `MapiCalendarRecurrencePattern`。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

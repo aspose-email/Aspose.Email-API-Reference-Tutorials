@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία ετήσιων επαναλαμβανόμενων εργασιών MAPI χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -137,11 +132,3 @@ task.Save(filePath, TaskSaveFormat.Msg);
    - Ελέγξτε ξανά το `DayOfMonth` και `MonthOfYear` ρυθμίσεις για να διασφαλίσετε ότι ταιριάζουν με το προβλεπόμενο πρόγραμμά σας.
 5. **Πού μπορώ να βρω περισσότερους πόρους στο MapiTasks;**
    - Επισκεφθείτε το [Τεκμηρίωση Aspose.Email](https://reference.aspose.com/email/net/) για ολοκληρωμένους οδηγούς και αναφορές API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So führen Sie mit Aspose.Email für .NET mehrere PST-Dateien zu einer zusammen
 
 ## Einführung
@@ -195,11 +190,3 @@ Stellen Sie sicher, dass die Pfade korrekt sind, überprüfen Sie die Gültigkei
 - **Support-Forum:** [Aspose E-Mail-Support](https://forum.aspose.com/c/email/10)
 
 Entdecken Sie diese Ressourcen, um Ihr Verständnis zu vertiefen und Ihre Implementierung von Aspose.Email für .NET zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

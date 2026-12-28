@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การจัดการอีเมลอัตโนมัติ: เชื่อมต่อกับ Exchange Server ด้วย Aspose.Email สำหรับ .NET
 
 **สร้างงานอีเมลอัตโนมัติได้อย่างราบรื่นบนเซิร์ฟเวอร์ Exchange ของคุณโดยใช้ Aspose.Email สำหรับ .NET และสร้างกฎกล่องจดหมายเพื่อเพิ่มประสิทธิภาพการทำงาน**
@@ -171,11 +166,3 @@ client.CreateInboxRule(rule);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 การใช้ Aspose.Email สำหรับ .NET จะช่วยเปลี่ยนแปลงวิธีจัดการเซิร์ฟเวอร์ Exchange ของคุณ ทำให้กลายเป็นเครื่องมืออันทรงพลังในคลังอาวุธการพัฒนาของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aangepaste hyperlinkweergave in Java-e-mails met Aspose.Email
 
 ## Invoering
@@ -179,11 +174,3 @@ Klaar om je vaardigheden verder te ontwikkelen? Ontdek de extra functies van Asp
 - **Gratis proefperiode**: [Aspose E-mail Gratis Proefversies](https://releases.aspose.com/email/java/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: [Aspose E-mail Community](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

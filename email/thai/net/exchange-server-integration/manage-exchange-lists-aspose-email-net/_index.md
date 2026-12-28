@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการจัดการรายชื่อการแจกจ่าย Exchange ด้วย Aspose.Email สำหรับ .NET
 
 ในโลกดิจิทัลที่เปลี่ยนแปลงอย่างรวดเร็วในปัจจุบัน การจัดการรายชื่อผู้รับอีเมลอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับองค์กรที่ใช้เครื่องมือสื่อสาร เช่น Microsoft Exchange Server ไม่ว่าคุณจะเป็นผู้เชี่ยวชาญด้านไอทีหรือผู้พัฒนาที่ต้องการปรับปรุงเวิร์กโฟลว์ของคุณ การผสานรวม Aspose.Email สำหรับ .NET จะทำให้กระบวนการนี้ง่ายขึ้นอย่างมาก คู่มือฉบับสมบูรณ์นี้จะแนะนำคุณเกี่ยวกับการเชื่อมต่อกับเซิร์ฟเวอร์ Exchange การสร้างและกำหนดค่ารายชื่อผู้รับอีเมล และการจัดการสมาชิกโดยใช้ Aspose.Email สำหรับ .NET
@@ -187,11 +182,3 @@ client.DeleteFromDistributionList(distributionList, membersToDelete);
 - **ซื้อ**:ควรพิจารณาซื้อใบอนุญาตเพื่อใช้งานระยะยาวได้ที่ [การซื้อ Aspose](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ 30 วันจาก [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/email/net/)
 - **ใบอนุญาตชั่วคราว**:ขอใบอนุญาตชั่วคราวได้ที่ [ใบอนุญาตชั่วคราว Aspose](https://purchase.aspose.com/temporary-license/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

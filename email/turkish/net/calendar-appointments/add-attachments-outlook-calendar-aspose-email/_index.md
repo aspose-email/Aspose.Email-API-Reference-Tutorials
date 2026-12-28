@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Outlook Takvim Etkinliklerine Ekler Nasıl Eklenir
 
 ## giriiş
@@ -168,11 +163,3 @@ Aspose.Email çeşitli e-posta istemcilerini destekler, ancak belirli işlevler 
 - **Destek**: [Aspose E-posta Forumu](https://forum.aspose.com/c/email/10)
 
 Bu çözümü uygulamalarınızda uygularken ek destek ve bilgi için bu kaynakları inceleyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

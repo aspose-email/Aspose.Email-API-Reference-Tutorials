@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come estrarre testo e link dai tag di ancoraggio HTML utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -182,11 +177,3 @@ Sperimenta diverse strutture HTML o estendi la funzionalità integrando ulterior
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
 
 Seguendo questa guida, avrai acquisito le conoscenze necessarie per estrarre e gestire in modo efficiente i dati dei collegamenti ipertestuali nelle applicazioni .NET utilizzando Aspose.Email per .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

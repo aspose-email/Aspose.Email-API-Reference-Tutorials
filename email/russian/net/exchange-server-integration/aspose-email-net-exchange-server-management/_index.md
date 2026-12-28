@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления сервером Exchange с помощью Aspose.Email .NET
 
 ## Введение
@@ -151,11 +146,3 @@ client.DeleteFromDistributionList(distributionLists[0], membersToDelete);
 - **Форум поддержки**: [Форум электронной почты Aspose](https://forum.aspose.com/c/email/10)
 
 Изучите эти ресурсы, чтобы улучшить свое понимание и применение Aspose.Email .NET для управления списками рассылки Exchange Server.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

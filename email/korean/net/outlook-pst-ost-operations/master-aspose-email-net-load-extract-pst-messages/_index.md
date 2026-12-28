@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET 마스터하기: PST 파일에서 이메일 로드 및 추출
 
 ## 소개
@@ -152,11 +147,3 @@ A: 물론입니다! 폴더 경로를 수정하세요. `GetSubFolder` 필요에 �
 - **지원하다:** [Aspose 포럼 지원](https://forum.aspose.com/c/email/10)
 
 지금 당장 Aspose.Email for .NET으로 이메일 관리를 마스터하는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

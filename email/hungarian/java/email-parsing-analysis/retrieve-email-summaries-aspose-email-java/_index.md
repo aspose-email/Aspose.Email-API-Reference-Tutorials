@@ -53,11 +53,6 @@ url: /hu/java/email-parsing-analysis/retrieve-email-summaries-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose Email Java oktató: e‑mail összefoglalók lekérése
 
 ## Bevezetés
@@ -210,11 +205,3 @@ A: Figyelje a teljesítménymutatókat, engedélyezze a kapcsolat‑poolingot, �
 - [E‑mail lekérdezés mestersége Aspose.Email Java-val: Sorozatszámok és egyedi URI-k használata](/email/java/imap-client-operations/master-email-retrieval-aspose-email-java-sequence-unique-uri/)
 - [Hogyan állítsunk be POP3 klienst Java-ban az Aspose.Email könyvtár használatával](/email/java/pop3-client-operations/setup-pop3-client-aspose-email-java/)
 - [E‑mail üzenet műveletek oktatója Aspose.Email for Java-val](/email/java/email-message-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

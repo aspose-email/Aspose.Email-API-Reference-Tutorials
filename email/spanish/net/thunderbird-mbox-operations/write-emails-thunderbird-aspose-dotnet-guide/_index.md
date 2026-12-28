@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo escribir correos electrónicos a Thunderbird con Aspose.Email para .NET: guía paso a paso
 
 ## Introducción
@@ -172,11 +167,3 @@ Para más lecturas y recursos:
 - **Apoyo:** [Foro de correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
 
 Explora estos recursos para profundizar tus conocimientos y optimizar tus proyectos con Aspose.Email para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

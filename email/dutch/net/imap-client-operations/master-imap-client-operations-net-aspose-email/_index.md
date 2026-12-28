@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP-clientbewerkingen in .NET onder de knie krijgen met Aspose.Email
 
 ## Invoering
@@ -207,11 +202,3 @@ U hebt nu geleerd hoe u mappen kunt verbinden, verwijderen en hernoemen met behu
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Door deze handleiding te volgen, bent u nu in staat om IMAP-clientbewerkingen vol vertrouwen uit te voeren met Aspose.Email voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

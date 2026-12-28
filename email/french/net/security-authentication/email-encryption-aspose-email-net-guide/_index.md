@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chiffrement des e-mails dans .NET avec Aspose.Email : Guide complet du développeur
 
 ## Introduction
@@ -171,11 +166,3 @@ Prêt à sécuriser vos e-mails ? Essayez la solution dès aujourd'hui et assur
 - **Essai gratuit :** [Essai gratuit d'Aspose](https://releases.aspose.com/email/net/)
 - **Licence temporaire :** [Demande de permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** [Assistance par e-mail Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

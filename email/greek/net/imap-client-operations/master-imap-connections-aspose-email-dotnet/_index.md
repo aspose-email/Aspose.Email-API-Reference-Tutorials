@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κύριος έλεγχος συνδέσεων και ερωτημάτων IMAP με το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -233,11 +228,3 @@ query = builder.GetQuery();
 - **Λήψη βιβλιοθήκης**: [Δελτία ηλεκτρονικού ταχυδρομείου Aspose](https://releases.aspose.com/email/net/)
 - **Αγορά Άδειας Χρήσης**: [Αγοράστε το Aspose.Email](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή και προσωρινή άδεια χρήσης**: [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

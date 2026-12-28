@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wyodrębnić tekst i linki z tagów zakotwiczenia HTML za pomocą Aspose.Email dla .NET
 
 ## Wstęp
@@ -182,11 +177,3 @@ Eksperymentuj z różnymi strukturami HTML lub rozszerz funkcjonalność poprzez
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Dzięki temu przewodnikowi zyskasz wiedzę, jak skutecznie wyodrębniać i zarządzać danymi hiperłączy w aplikacjach .NET przy użyciu Aspose.Email dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

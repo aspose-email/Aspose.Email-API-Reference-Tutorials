@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan hozhat létre és menthet el ismétlődő feladatokat az Aspose.Email for .NET használatával?
 
 ## Bevezetés
@@ -197,11 +192,3 @@ A következő lépések magukban foglalhatják a fejlettebb funkciók felfedezé
 - **Támogatási fórum**: [Aspose Közösség](https://forum.aspose.com/c/email/10)
 
 Nyugodtan kísérletezz a kóddal, és szabd testre a saját igényeidnek megfelelően. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

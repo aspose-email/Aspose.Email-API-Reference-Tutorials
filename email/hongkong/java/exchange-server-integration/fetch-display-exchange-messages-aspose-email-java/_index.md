@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 整合和顯示 Exchange 訊息
 
 ## 介紹
@@ -172,11 +167,3 @@ A5：透過有效管理資源來最佳化程式碼，例如關閉流和最佳化
 - **免費試用：** [Aspose Email 下載](https://releases.aspose.com/email/java/)
 - **臨時執照：** [申請臨時執照](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

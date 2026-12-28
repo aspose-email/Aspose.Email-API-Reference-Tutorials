@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการนำ Aspose.Email สำหรับ Java มาใช้เพื่อลบอีเมลจากไฟล์ PST ของ Outlook
 
 ## การแนะนำ
@@ -156,11 +151,3 @@ A: มันเป็นไลบรารีที่ช่วยให้น�
 - **ทดลองใช้งานฟรี:** [ทดลองใช้ Aspose Email ฟรี](https://releases.aspose.com/email/java/)
 - **ใบอนุญาตชั่วคราว:** [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

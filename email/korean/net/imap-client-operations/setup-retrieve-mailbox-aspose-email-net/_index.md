@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP 클라이언트용 Aspose.Email .NET을 사용하여 사서함 정보를 설정하고 검색하는 방법
 
 ## 소개
@@ -174,11 +169,3 @@ A5: 앞서 설명한 .NET CLI 또는 패키지 관리자 콘솔 명령을 사용
 - **무료 체험:** [Aspose.Email을 사용해 보세요](https://releases.aspose.com/email/net/)
 - **임시 면허:** [여기에서 요청하세요](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼:** [Aspose 지원](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

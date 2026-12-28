@@ -59,11 +59,6 @@ url: /el/java/email-parsing-analysis/master-email-filtering-java-aspose-email-gu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να Φιλτράρετε Emails σε Java με Aspere.Email – Ένας Οδηγός για Προγραμματιστές
 
 ## Εισαγωγή
@@ -357,12 +352,3 @@ queryBuilder.hasNoFlags(ImapMessageFlags.keyword("custom2"));
 - [Fetch Emails from IMAP Server Using Aspose.Email for Java: A Step-by-Step Guide](/email/java/imap-client-operations/fetch-emails-imap-aspose-java/)
 - [Master IMAP Client Initialization in Java with Aspose.Email: A Comprehensive Guide](/email/java/imap-client-operations/imap-client-initialization-java-aspose-email/)
 - [How to Backup IMAP Emails with Aspose.Email for Java: A Step-by-Step Guide](/email/java/imap-client-operations/imap-backup-aspose-email-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

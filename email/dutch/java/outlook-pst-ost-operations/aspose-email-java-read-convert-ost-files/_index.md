@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java onder de knie krijgen: OST-bestanden lezen en converteren
 
 ## Invoering
@@ -210,11 +205,3 @@ A2: Zorg ervoor dat JDK 16 of hoger is geïnstalleerd, samen met een compatibele
 
 **V3: Hoe kan ik grote OST-bestanden efficiënt verwerken?**
 A3: Verwerk in batches, beheer het geheugengebruik zorgvuldig en overweeg asynchrone bewerkingen waar mogelijk.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen und verwalten Sie MAPI-Journaleinträge mit Aspose.Email für Java
 
 Die programmgesteuerte Verwaltung von E-Mail-bezogenen Aufgaben kann eine Herausforderung sein, insbesondere bei komplexen Funktionen wie dem Erstellen und Verwalten von Journaleinträgen in einer PST-Datei. Dieses Tutorial führt Sie durch die Verwendung der Aspose.Email-Bibliothek in Java zum effizienten Erstellen und Verwalten von MAPI-Journaleinträgen und -Anhängen. Mit Aspose.Email für Java optimieren Sie Ihre E-Mail-Verwaltungsprozesse.
@@ -195,11 +190,3 @@ Erwägen Sie, andere Funktionen von Aspose.Email zu erkunden, z. B. die Bearbeit
 - **Lizenz erwerben**: [Aspose.Email kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion**: [Temporäre Lizenz zur Evaluierung](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose E-Mail-Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

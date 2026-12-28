@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come connettersi e recuperare le funzionalità del server POP3 utilizzando Aspose.Email per .NET in C#
 
 ## Introduzione
@@ -82,11 +77,3 @@ using Aspose.Email.Clients.Pop3;
 // Crea un'istanza della classe Pop3Client
 Pop3Client client = new Pop3Client("pop.gmail.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

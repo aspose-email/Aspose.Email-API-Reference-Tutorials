@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando las conexiones y consultas IMAP en .NET con Aspose.Email
 
 ## Introducción
@@ -185,11 +180,3 @@ A: Verifique todos los parámetros de conexión, incluyendo la dirección del ho
 - **Apoyo:** [Soporte del foro de Aspose](https://forum.aspose.com/c/email/10)
 
 Al explorar estos recursos, podrá profundizar su comprensión y optimizar sus aplicaciones con Aspose.Email para .NET. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

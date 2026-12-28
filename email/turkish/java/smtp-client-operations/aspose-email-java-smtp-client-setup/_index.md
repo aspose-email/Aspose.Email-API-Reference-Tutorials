@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java ile SMTP İstemcisi Nasıl Kurulur: Adım Adım Kılavuz
 
 Günümüzün dijital ortamında, müşteri bildirimleri ve otomatik raporlama sistemleri gibi çeşitli uygulamalar için e-postaları programatik olarak gönderme yeteneği esastır. Bu kılavuz, Aspose.Email for Java kullanarak güvenilir ve güvenli bir e-posta istemcisi kurmayı basitleştirir.
@@ -196,11 +191,3 @@ Ziyaret edin [Aspose Belgeleri](https://reference.aspose.com/email/java/) Ayrın
 - **Ücretsiz Deneme**: Ücretsiz denemenize buradan başlayın: [Aspose Ücretsiz Deneme](https://releases.aspose.com/email/java/)
 - **Geçici Lisans**: Geçici bir lisans talep edin [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: Tartışmalara katılın [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

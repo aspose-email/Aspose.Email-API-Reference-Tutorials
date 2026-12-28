@@ -58,11 +58,6 @@ url: /id/java/exchange-server-integration/aspose-email-exchange-mailbox-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Akses Kotak Surat Exchange di Java Menggunakan Aspose.Email
 
 ## Pendahuluan
@@ -281,12 +276,3 @@ Dengan mengikuti panduan ini Anda kini memiliki dasar yang kuat untuk **asp emai
 - [Cara Membuat Instance EWSClient Menggunakan Aspose.Email untuk Java: Panduan Integrasi Server Exchange](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Cara Menghubungkan ke Server Exchange menggunakan Aspose.Email di Java: Panduan Langkah demi Langkah](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Cara Mengakses Kotak Surat Bersama Menggunakan Aspose.Email untuk Java: Panduan Lengkap](/email/java/exchange-server-integration/aspose-email-java-access-shared-mailbox/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

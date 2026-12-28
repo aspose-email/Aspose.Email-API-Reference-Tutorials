@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 将 PST 邮件保存到流和文件
 
 ## 介绍
@@ -209,11 +204,3 @@ license.setLicense("path/to/your/license.lic");
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 立即开始使用 Aspose.Email for Java 之旅并简化您的电子邮件管理流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

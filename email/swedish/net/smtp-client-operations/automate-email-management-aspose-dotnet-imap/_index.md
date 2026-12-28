@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisera e-posthantering med Aspose.Email .NET: Anslut och sök effektivt efter IMAP-servrar
 
 ## Introduktion
@@ -154,11 +149,3 @@ Använd batchhantering och optimera dina frågor för att bearbeta e-postmeddela
 - [Supportforum](https://forum.aspose.com/c/email/10)
 
 Börja automatisera dina e-posthanteringsuppgifter idag med Aspose.Email för .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

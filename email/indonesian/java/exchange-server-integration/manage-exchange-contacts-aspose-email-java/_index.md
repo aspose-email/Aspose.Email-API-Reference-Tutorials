@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghubungkan dan Mengelola Kontak Exchange Menggunakan Aspose.Email untuk Java
 
 ## Perkenalan
@@ -163,11 +158,3 @@ Selamat! Anda telah mempelajari cara terhubung ke Exchange Server, membuat subfo
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Jelajahi sumber daya ini untuk memperluas pemahaman dan kemampuan Anda dengan Aspose.Email untuk Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

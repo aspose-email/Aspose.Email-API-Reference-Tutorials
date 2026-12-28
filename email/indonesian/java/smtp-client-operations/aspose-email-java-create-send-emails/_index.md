@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Panduan Lengkap untuk Membuat dan Mengirim Email Menggunakan Aspose.Email untuk Java
 ## Perkenalan
 Mengirim email secara terprogram dari aplikasi Java sangat penting untuk berbagai tugas seperti mengelola kampanye pemasaran atau mengotomatiskan komunikasi pelanggan. Tutorial ini mencakup penggunaan **Aspose.Email untuk Java** untuk membuat dan mengirim pesan email melalui SMTP, memungkinkan Anda mengatur lingkungan, mengonfigurasi properti pesan, dan menangani operasi pengiriman secara efisien.
@@ -170,11 +165,3 @@ Sepanjang panduan ini, Anda telah mempelajari cara membuat dan mengirim email me
 - **Uji Coba Gratis:** [Uji Coba Gratis](https://releases.aspose.com/email/java/)
 - **Lisensi Sementara:** [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung:** [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Kullanarak Java'da Exchange Web Hizmetleri (EWS) İstemcisini Uygulama
 
 ## giriiş
@@ -226,11 +221,3 @@ A5: Ziyaret [Aspose'nin Geçici Lisans sayfası](https://purchase.aspose.com/tem
 - **Belgeler:** [Aspose.Email .NET Belgeleri](https://reference.aspose.com/email/net/)
 - **İndirmek:** [Aspose.E-posta Bültenleri](https://releases.aspose.com/email/net/)
 - **Satın almak:** [.NET Lisansı için Aspose E-posta Satın Alın](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

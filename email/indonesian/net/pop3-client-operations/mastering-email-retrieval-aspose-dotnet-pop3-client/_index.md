@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Pengambilan Email Utama Menggunakan Aspose.Email .NET & POP3: Panduan Pengembang
 
 ## Perkenalan
@@ -200,11 +195,3 @@ Siap menerapkan solusi ini? Mulailah membuat kode hari ini!
 - **Uji Coba Gratis:** [Coba Aspose.Email](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara:** [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan:** [Dukungan Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

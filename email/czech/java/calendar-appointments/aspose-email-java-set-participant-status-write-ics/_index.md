@@ -72,10 +72,6 @@ url: /cs/java/calendar-appointments/aspose-email-java-set-participant-status-wri
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vytvořit iCalendar soubor v Javě – exportovat ICS pomocí Aspose.Email
 
 Správa plánů schůzek napříč časovými pásmy může být bolestí hlavy, zejména když potřebujete sdílet pozvánky s desítkami účastníků. V tomto tutoriálu se naučíte **jak vytvořit iCalendar soubor v Javě** pomocí Aspose.Email pro Java, nastavit stav účastníka a zapsat více kalendářových událostí do jediného souboru `.ics`. Krok‑za‑krokem připravené úryvky kódu můžete zkopírovat do svého projektu a vysvětlení ukazují, proč je každá část důležitá.
@@ -296,11 +292,3 @@ Nyní víte **jak vytvořit iCalendar soubor v Javě**, nastavit stav účastní
 - [Generovat .ics soubor v Javě – Vytvořit kalendářovou pozvánku pomocí Aspose.Email pro Java – Kompletní tutoriál](/email/java/)
 - [Analyzovat .ics soubor v Javě – Číst kalendářové události pomocí Aspose.Email](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [Vytvořit pozvánku ke sdílení kalendáře pomocí Aspose.Email pro Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

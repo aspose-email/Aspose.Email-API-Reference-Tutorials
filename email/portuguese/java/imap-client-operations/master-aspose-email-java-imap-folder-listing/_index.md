@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Aspose.Email para Java: Conexões IMAP e Listagens de Pastas
 
 **Libere todo o potencial do gerenciamento de e-mail com o Aspose.Email para Java**
@@ -180,11 +175,3 @@ Pronto para encarar o desafio? Comece a implementar hoje mesmo!
 - [Teste grátis](https://releases.aspose.com/email/java/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

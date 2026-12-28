@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo extraer archivos adjuntos en línea de archivos MSG con Aspose.Email para .NET
 
 ## Introducción
@@ -179,11 +174,3 @@ R: Considere utilizar métodos asincrónicos y optimizar su lógica de manejo de
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
 
 Al seguir este tutorial, has descubierto una potente herramienta para gestionar datos de correo electrónico en tus aplicaciones .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

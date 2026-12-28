@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET で Exchange Server に接続し、会話を検索する: ステップバイステップガイド
 
 ## 導入
@@ -173,11 +168,3 @@ Aspose.Email for .NET は、電子メール管理タスク用のさまざまな�
 - [無料トライアルダウンロード](https://releases.aspose.com/email/net/)
 - [一時ライセンスの取得](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET：掌握 MAPI 属性操作以增强电子邮件管理
 
 在动态的电子邮件通信世界中，有效地管理和自定义消息属性对于简化工作流程和增强数据互操作性至关重要。 **Aspose.Email for .NET**开发人员可以在 MAPI 消息上设置多个值属性，以满足不同的业务需求。本教程将深入探讨如何使用 Aspose.Email 实现这些功能，确保您充分发挥其潜力。
@@ -231,11 +226,3 @@ Aspose.Email的属性操作功能有多种应用：
 - “Aspose.Email .NET”
 - “MAPI 属性操作”
 - “邮件管理优化”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

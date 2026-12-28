@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Exchange 웹 서비스(EWS)에서 약속 필터링 마스터하기
 
 ## 소개
@@ -178,11 +173,3 @@ Aspose.Email의 기능을 최대한 활용하려면 무료 체험판을 이용�
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 이러한 리소스와 지식을 활용하면 Aspose.Email for .NET을 사용하여 효율적인 약속 필터링 솔루션을 구현할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

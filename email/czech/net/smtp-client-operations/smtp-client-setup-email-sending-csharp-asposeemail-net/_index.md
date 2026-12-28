@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nastavit SMTP klienta a odesílat e-maily v C# pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -186,11 +181,3 @@ Experimentujte s dalšími funkcemi Aspose.Email, jako jsou přílohy, HTML obsa
 - **Fórum podpory**: [Podpora e-mailem od Aspose](https://forum.aspose.com/c/email/10)
 
 Dodržováním tohoto návodu jste na dobré cestě k implementaci efektivních e-mailových řešení ve vašich .NET aplikacích s Aspose.Email. Hodně štěstí při programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

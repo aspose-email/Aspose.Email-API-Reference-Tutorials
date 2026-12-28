@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lấy email từ máy chủ IMAP bằng Aspose.Email cho Java: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -168,11 +163,3 @@ Hãy cân nhắc khám phá các tính năng nâng cao hơn của Aspose.Email, 
 - [Dùng thử miễn phí](https://releases.aspose.com/email/java/)
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

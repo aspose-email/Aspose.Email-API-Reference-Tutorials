@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Email .NET : Implémenter des tâches récurrentes mensuelles
 
 ## Introduction
@@ -160,11 +155,3 @@ A5 : Vérifiez les journaux et assurez-vous que les calculs de date sont exacts
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Ce guide complet offre à vos applications des fonctionnalités de planification avancées à l'aide d'Aspose.Email pour .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

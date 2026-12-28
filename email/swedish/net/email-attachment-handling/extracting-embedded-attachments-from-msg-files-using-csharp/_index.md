@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera inbäddade bilagor från MSG-filer med C#
-
 
 ## Introduktion till inbäddade bilagor
 
@@ -111,11 +104,3 @@ Ja, Aspose.Email är ett kommersiellt bibliotek. Du hittar detaljerad licensinfo
 ### Var kan jag hitta fler exempel och dokumentation?
 
 Du hittar detaljerade exempel och dokumentation om hur du använder Aspose.Email för .NET i [dokumentation](https://reference.aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

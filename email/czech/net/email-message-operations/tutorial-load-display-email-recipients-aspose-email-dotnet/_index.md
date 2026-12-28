@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Načtení a zobrazení příjemců e-mailů pomocí Aspose.Email pro .NET
 ## Zavedení
 dnešním digitálním světě je efektivní správa e-mailových dat nezbytná pro firmy i vývojáře. Ať už vyvíjíte interní nástroj nebo automatizujete e-mailové pracovní postupy, extrakce a zobrazení informací o příjemcích z e-mailů může zvýšit produktivitu. Tato komplexní příručka vás provede používáním Aspose.Email pro .NET k načtení e-mailové zprávy a zobrazení údajů o jejích příjemcích.
@@ -131,11 +126,3 @@ Jako další kroky zvažte prozkoumání dalších funkcí knihovny Aspose.Email
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Podpora e-mailem od Aspose](https://forum.aspose.com/c/email/10)
 Doufáme, že vám tento průvodce pomohl s demonstrací používání Aspose.Email pro .NET ke správě informací o příjemcích e-mailů. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

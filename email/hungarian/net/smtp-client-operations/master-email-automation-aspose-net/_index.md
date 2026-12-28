@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail automatizálás elsajátítása az Aspose.Email for .NET segítségével
 
 ## Bevezetés
@@ -188,11 +183,3 @@ Készen állsz arra, hogy e-mail automatizálási készségeidet a következő s
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Ezzel az útmutatóval minden szükséges eszközzel felvértezve fejlesztheti e-mail automatizálási folyamatait az Aspose.Email for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

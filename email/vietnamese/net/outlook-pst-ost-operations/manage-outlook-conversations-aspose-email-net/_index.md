@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kết nối và quản lý các cuộc hội thoại Outlook với Aspose.Email .NET
 
 ## Giới thiệu
@@ -178,11 +173,3 @@ Bước tiếp theo, hãy cân nhắc khám phá các tính năng bổ sung củ
 - **Dùng thử miễn phí:** [Dùng thử miễn phí Aspose](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời:** [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้งาน Aspose.Email .NET: ใช้งานกิจกรรมที่เกิดขึ้นซ้ำรายเดือน
 
 ## การแนะนำ
@@ -160,11 +155,3 @@ A5: ตรวจสอบบันทึกและให้แน่ใจว�
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/email/10)
 
 คู่มือที่ครอบคลุมนี้ช่วยเพิ่มศักยภาพให้แอปพลิเคชันของคุณด้วยความสามารถในการกำหนดตารางเวลาขั้นสูงโดยใช้ Aspose.Email สำหรับ .NET
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

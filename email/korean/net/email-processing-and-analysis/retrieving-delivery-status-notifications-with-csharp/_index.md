@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#을 사용하여 배달 상태 알림 검색
-
 
 빠르게 변화하는 이메일 커뮤니케이션 환경에서는 발송된 이메일이 성공적으로 전달되었는지 확인하는 것이 매우 중요합니다. 이메일 전달 상태를 추적하는 한 가지 방법은 C#용 Aspose.Email을 사용하는 것입니다. 이 포괄적인 가이드에서는 강력한 Aspose.Email 라이브러리를 사용하여 C#에서 전달 상태 알림(DSN)을 가져오는 과정을 안내합니다.
 
@@ -54,7 +47,6 @@ var message = new MailMessage("sender@example.com", "recipient@example.com", "Su
 message.DeliveryNotificationOptions = DeliveryNotificationOptions.OnSuccess | DeliveryNotificationOptions.OnFailure;
 ```
 
-
 ## 8. DSN 처리 사용자 지정
 
 Aspose.Email을 사용하면 애플리케이션의 필요에 맞게 DSN 처리를 사용자 지정할 수 있습니다. DSN에서 자세한 정보를 추출하고 적절한 조치를 취할 수 있습니다.
@@ -79,11 +71,3 @@ A5: 방문하세요 [C# API 문서용 Aspose.Email](https://reference.aspose.com
 ### 10. 결론
 
 이 가이드에서는 C#용 Aspose.Email을 사용하여 C#에서 배달 상태 알림을 가져오는 방법을 살펴보았습니다. 이메일 배달을 추적하는 것은 효과적인 소통에 필수적이며, Aspose.Email은 이 과정을 간소화합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

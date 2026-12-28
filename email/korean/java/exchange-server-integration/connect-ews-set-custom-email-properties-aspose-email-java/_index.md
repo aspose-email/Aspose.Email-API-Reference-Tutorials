@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용하여 EWS에 연결하고 사용자 지정 이메일 속성을 설정하는 방법
 
 ## 소개
@@ -186,11 +181,3 @@ EWS 서버에 연결하면 이메일 메시지를 프로그래밍 방식으로 �
 ## 자원
 - [선적 서류 비치](https://reference.aspose.com/email/java/)
 - [Java용 Aspose.Email 다운로드](https://releases.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

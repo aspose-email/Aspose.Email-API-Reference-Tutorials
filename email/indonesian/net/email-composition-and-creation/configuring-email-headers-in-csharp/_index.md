@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonfigurasi Header Email di C#
-
 
 Komunikasi email telah menjadi bagian integral dari interaksi bisnis dan pribadi modern. Meskipun konten email sangat penting, tajuk yang menyertai email juga sama pentingnya. Tajuk email memberikan informasi berharga tentang pesan, pengirim, penerima, dan banyak lagi. Mengonfigurasi tajuk email dalam C# menggunakan Aspose.Email untuk .NET menawarkan cara yang hebat untuk menyesuaikan dan mengendalikan informasi yang tertanam dalam pesan email. Dalam artikel ini, kita akan membahas cara mengonfigurasi tajuk email langkah demi langkah menggunakan pustaka Aspose.Email untuk .NET.
 
@@ -141,11 +134,3 @@ Aspose.Email menawarkan fitur validasi untuk memastikan bahwa tajuk email diform
 ### Apakah tajuk email peka huruf besar/kecil?
 
 Ya, header email tidak peka huruf besar/kecil. Namun, sebaiknya gunakan kapitalisasi yang konsisten untuk kompatibilitas yang lebih baik.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een aangepaste TestUser-klasse maken in .NET met Aspose.Email voor MAPI-bewerkingen
 
 ## Invoering
@@ -211,11 +206,3 @@ Door deze tutorial te volgen, heb je geleerd hoe je een op maat gemaakt `TestUse
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Door deze stappen te implementeren, kunt u op effectieve wijze aangepaste gebruikersklassen in .NET maken en beheren en tegelijkertijd de krachtige functies van Aspose.Email benutten voor verbeterde e-mailbewerkingen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

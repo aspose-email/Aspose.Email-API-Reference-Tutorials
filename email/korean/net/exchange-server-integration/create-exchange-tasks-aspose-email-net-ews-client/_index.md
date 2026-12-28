@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET 및 EWS 클라이언트를 사용하여 Exchange 작업을 만드는 방법
 
 ## 소개
@@ -166,11 +161,3 @@ Exchange 작업을 프로그래밍 방식으로 만드는 것이 유익한 실�
 - [무료 체험판](https://releases.aspose.com/email/net/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [커뮤니티 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

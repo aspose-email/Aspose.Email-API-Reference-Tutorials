@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления электронной почтой Exchange с помощью Aspose.Email .NET
 
 ## Введение
@@ -151,11 +146,3 @@ Aspose.Email можно интегрировать в различные реа�
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/email/net/)
 
 Имея эти ресурсы под рукой, вы полностью готовы использовать весь потенциал Aspose.Email для .NET в управлении электронной почтой на серверах Exchange. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

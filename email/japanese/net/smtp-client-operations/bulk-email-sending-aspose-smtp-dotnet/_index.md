@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # C#でAspose.EmailとSMTPを使用して一括メールを送信する方法
 
 一括メールを効率的に送信することは、企業、マーケティング担当者、そして開発者にとって、画期的な出来事となる可能性があります。顧客へのリーチ、ニュースレターの送信、あるいは大規模なコミュニケーション管理など、どのような場合でも、適切なツールを選ぶことが大きな違いを生みます。このチュートリアルでは、Aspose.Email for .NET を使用して、SMTPクライアントから複数のメールを一括送信する方法を説明します。
@@ -199,11 +194,3 @@ catch ブロック内に再試行メカニズムを実装し、さらなる分�
 - **サポートフォーラム**： [Aspose メールサポート](https://forum.aspose.com/c/email/10)
 
 このチュートリアルに従うことで、Aspose.Email for .NET を使用した堅牢な一括メールソリューションを実装できるようになります。メール送信を楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

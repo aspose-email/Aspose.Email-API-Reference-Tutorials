@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-posta Veri İşleme için Aspose.Email .NET Kullanarak HTML Gövde Metnini Düz Metin Olarak Çıkarma
 
 ## giriiş
@@ -149,11 +144,3 @@ Projenizi daha ileriye taşımaya hazır mısınız? Daha fazla özelliği keşf
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Aspose.Email .NET ile yolculuğunuza bugün başlayın ve e-posta işleme görevlerinizi kolaylaştırın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

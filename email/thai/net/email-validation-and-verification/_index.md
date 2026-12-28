@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตรวจสอบและยืนยันอีเมล
-
 
 ## การแนะนำ
 
@@ -31,11 +24,3 @@
 ## บทช่วยสอนการตรวจสอบและยืนยันอีเมล
 ### [เทคนิคการตรวจสอบอีเมลในโค้ด C#](./email-validation-techniques-in-csharp-code/)
 เรียนรู้วิธีการตรวจสอบที่อยู่อีเมลอย่างมีประสิทธิภาพใน C# โดยใช้ Aspose.Email สำหรับ .NET คำแนะนำทีละขั้นตอนพร้อมโค้ดต้นฉบับ เพิ่มความแม่นยำของข้อมูลและประสบการณ์ของผู้ใช้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

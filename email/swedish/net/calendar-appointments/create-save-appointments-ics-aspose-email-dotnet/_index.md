@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa och spara möten i ICS-format med Aspose.Email för .NET
 
 ## Introduktion
@@ -163,11 +158,3 @@ Redo att dyka djupare? Implementera den här lösningen i ditt projekt idag!
 - **Gratis provperiod:** [Prova Aspose.Email](https://releases.aspose.com/email/net/)
 - **Tillfällig licens:** [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Aspose e-postforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

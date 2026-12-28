@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verbinding maken met Exchange Web Service met Aspose.Email voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -194,11 +189,3 @@ Klaar om deze concepten te implementeren? Probeer het uit en ontdek hoe Aspose.E
    - Maak gebruik van batchverwerking en asynchrone bewerkingen.
 3. **Kan ik verbinding maken met verschillende versies van Exchange Server?**
    - Ja, Aspose.Email ondersteunt verschillende Exchange-serverversies via EWS.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

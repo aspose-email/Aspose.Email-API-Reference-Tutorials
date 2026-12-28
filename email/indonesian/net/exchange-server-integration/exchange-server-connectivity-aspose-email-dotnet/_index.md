@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Konektivitas Exchange Server dengan Aspose.Email untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -78,11 +73,3 @@ public static void ConnectToExchangeServer()
     // Buat instance ExchangeClient dengan kredensial dan URI
     ExchangeClient client = new ExchangeClient("http://ex07sp1/pertukaran/Administrator\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

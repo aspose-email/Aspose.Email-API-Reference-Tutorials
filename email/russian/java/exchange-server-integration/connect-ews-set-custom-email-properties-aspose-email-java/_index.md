@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как подключиться к EWS и настроить пользовательские свойства электронной почты с помощью Aspose.Email для Java
 
 ## Введение
@@ -186,11 +181,3 @@ The `fetchItem` Метод извлекает сообщение, использ
 ## Ресурсы
 - [Документация](https://reference.aspose.com/email/java/)
 - [Загрузить Aspose.Email для Java](https://releases.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

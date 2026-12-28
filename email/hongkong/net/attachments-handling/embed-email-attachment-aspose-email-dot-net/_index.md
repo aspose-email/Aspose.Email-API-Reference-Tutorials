@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 將電子郵件嵌入為附件
 
 ## 介紹
@@ -167,11 +162,3 @@ mainMessage.Attachments.Add(embedMessage);
 探索這些資源以加深您的理解並充分利用 **Aspose.Email for .NET**。如果您還有其他問題，請訪問 [Aspose 支援論壇](https://forum.aspose.com/c/email/10) 尋求幫助。
 
 遵循這份全面的指南，您將能夠在應用程式中有效地實現電子郵件嵌入功能。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email Kullanarak EWSClient Örneği Nasıl Oluşturulur
 ## giriiş
 E-posta otomasyonu dünyasında gezinmek, özellikle Exchange Web Hizmetleri (EWS) ile uğraşırken zorlu olabilir. İster büyük bir kuruluşun e-postalarını yönetiyor olun, ister üçüncü taraf hizmetleri entegre ediyor olun, sağlam bir bağlantı oluşturmak çok önemlidir. Bu eğitim, Aspose.Email for Java kullanarak bir EWSClient örneği kurmanıza rehberlik edecek, sorunsuz entegrasyon ve gelişmiş işlevsellik sağlayacaktır.
@@ -105,11 +100,3 @@ Takvim etkinliklerini yönetme veya ekleri işleme gibi Aspose.Email kitaplığ�
 - [Ücretsiz Deneme Teklifi](https://releases.aspose.com/email/java/)
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Aspose Topluluk Desteği](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

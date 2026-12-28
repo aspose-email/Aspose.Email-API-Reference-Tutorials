@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Détection de messages TNEF en C# : explications
-
 
 Ce guide vous explique en détail, étape par étape, comment détecter les messages TNEF (Transport Neutral Encapsulation Format) à l'aide de la bibliothèque Aspose.Email pour .NET. TNEF est un format utilisé par Microsoft Outlook pour encapsuler du texte enrichi et des pièces jointes dans les e-mails. Aspose.Email pour .NET propose un ensemble puissant d'API pour gérer les e-mails et les pièces jointes, y compris les messages TNEF.
 
@@ -123,14 +116,3 @@ Pour des informations plus détaillées et des références API, reportez-vous �
 ## Conclusion
 
 Dans ce guide, vous avez appris à détecter les messages TNEF (Transport Neutral Encapsulation Format) à l'aide de la bibliothèque Aspose.Email pour .NET. Les messages TNEF, souvent utilisés par Microsoft Outlook, encapsulent du texte enrichi et des pièces jointes dans les e-mails. En suivant les étapes décrites dans ce guide, vous pourrez identifier efficacement les messages TNEF et extraire leurs pièces jointes pour un traitement ultérieur.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

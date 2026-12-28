@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET में महारत हासिल करना: वार्षिक आवर्ती कार्य बनाना
 
 .NET के लिए Aspose.Email का उपयोग करके वार्षिक आवर्ती कार्य बनाने पर व्यापक गाइड में आपका स्वागत है। यह ट्यूटोरियल अनुभवी डेवलपर्स और शुरुआती दोनों के लिए डिज़ाइन किया गया है, जो आपके अनुप्रयोगों में आवर्ती कार्यों को लागू करने में आपकी मदद करने के लिए स्पष्ट निर्देश और कोड उदाहरण प्रदान करता है।
@@ -168,11 +163,3 @@ Aspose.Email का उपयोग करते समय प्रदर्श
 - **अस्थायी लाइसेंस**: यहां अनुरोध करें [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 
 अपने कार्य प्रबंधन प्रक्रियाओं को सुव्यवस्थित करने और अपने अनुप्रयोगों में उत्पादकता बढ़ाने के लिए .NET के लिए Aspose.Email की शक्ति को अपनाएँ। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

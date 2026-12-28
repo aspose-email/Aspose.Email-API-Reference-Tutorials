@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar e gerenciar pastas do Exchange com Aspose.Email para Java
 
 ### Introdução
@@ -171,11 +166,3 @@ Ao longo deste tutorial, você aprendeu a utilizar o Aspose.Email para Java para
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Este guia abrangente visa capacitá-lo com as ferramentas e o conhecimento necessários para gerenciar pastas do Exchange com eficiência usando o Aspose.Email para Java. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Procesamiento y análisis eficiente de correo electrónico con Aspose.Email para .NET
-
 
 ## Introducción
 
@@ -51,11 +44,3 @@ Aprenda a recuperar notificaciones de estado de entrega de correo electrónico u
 Aprende a convertir fácilmente el contenido de correos electrónicos HTML a texto plano con Aspose.Email para .NET. Guía y código detallados. ¡Explora ahora!
 ### [Preservación de límites originales mediante código C#](./preserving-original-boundaries-using-csharp-code/)
 Aprenda a conservar los límites originales de los archivos adjuntos de correo electrónico con C# y Aspose.Email para .NET. Guía paso a paso con código fuente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

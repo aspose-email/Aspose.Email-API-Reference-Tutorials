@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email per .NET: Connetti e monitora il server IMAP - Guida completa
 
 ## Introduzione
@@ -213,11 +208,3 @@ Per ulteriori informazioni e risorse su Aspose.Email per .NET:
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
 
 Fai il passo successivo e inizia subito a creare potenti soluzioni di posta elettronica con Aspose.Email per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

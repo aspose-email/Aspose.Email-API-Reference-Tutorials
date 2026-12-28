@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment envoyer un e-mail avec Aspose.Email .NET : guide complet
 
 ## Introduction
@@ -174,11 +169,3 @@ Dans une prochaine étape, envisagez d’explorer des fonctionnalités plus avan
 - **Essai gratuit :** [Essayez Aspose Email .NET](https://releases.aspose.com/email/net/)
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum de messagerie Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

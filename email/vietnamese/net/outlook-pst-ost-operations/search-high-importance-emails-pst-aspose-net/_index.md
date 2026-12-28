@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tìm kiếm hiệu quả các tệp PST cho các tin nhắn quan trọng bằng Aspose.Email .NET
 
 ## Giới thiệu
@@ -155,11 +150,3 @@ A: Kiểm tra bất kỳ ngoại lệ nào chưa được xử lý và đảm b�
 - **Ủng hộ**: Để được trợ giúp thêm, hãy tham gia cộng đồng trên [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10). 
 
 Bằng cách sử dụng Aspose.Email cho .NET, bạn có thể cải thiện đáng kể khả năng quản lý và tìm kiếm hiệu quả qua các tệp PST. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java Kullanarak MBOX Dosyasındaki Mesajları Sayma: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -145,11 +140,3 @@ A5: Tarafından sağlanan ek yöntemleri keşfedin `MboxrdStorageReader` Mesaj i
 - **Ücretsiz Deneme**: [Aspose E-posta Ücretsiz Deneme](https://releases.aspose.com/email/java/)
 - **Geçici Lisans**: [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Forum Desteği](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

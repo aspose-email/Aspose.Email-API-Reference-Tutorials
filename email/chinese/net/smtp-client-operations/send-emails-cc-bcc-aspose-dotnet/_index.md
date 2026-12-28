@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 发送带 CC/BCC 功能的电子邮件
 
 在当今互联互通的世界里，高效地管理电子邮件通信至关重要。无论是协调项目还是分发新闻通讯，电子邮件都需要无缝地到达多个收件人。借助 Aspose.Email for .NET 的强大功能，您可以通过发送带有抄送和密送选项的个性化消息来简化此流程，确保您的电子邮件安全可靠地发送。本教程将指导您使用 Aspose.Email for .NET 设置电子邮件消息并配置 SMTP 客户端。
@@ -179,11 +174,3 @@ catch (Exception ex)
 - **支持论坛**： [Aspose 电子邮件支持](https://forum.aspose.com/c/email/10)
 
 现在，轮到您实现此解决方案并探索 Aspose.Email for .NET 的强大功能了。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

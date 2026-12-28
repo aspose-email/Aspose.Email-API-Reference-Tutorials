@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementazione di query e-mail POP3 asincrone utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -174,11 +169,3 @@ Per migliorare ulteriormente le tue competenze, prova a integrare questa soluzio
 - **Prova gratuita**: [Prova Aspose.Email gratuitamente](https://releases.aspose.com/email/net/)
 - **Licenza temporanea**: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum di supporto e-mail di Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

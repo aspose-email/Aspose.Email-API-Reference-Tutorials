@@ -78,10 +78,6 @@ url: /th/java/attachments-handling/aspose-email-java-tnef-attachments-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เชี่ยวชาญการเพิ่มไฟล์แนบลงใน eml และแปลง msg เป็น eml ด้วย Java ด้วย Aspose.Email Java: การจัดการ TNEF และไฟล์แนบอีเมล  
 
 ในแอปพลิเคชันที่เน้นอีเมลสมัยใหม่ คุณมักต้อง **add attachment to eml**, **convert msg to eml java**, และรักษารูปแบบพิเศษเช่น TNEF ไม่ให้เสียหาย ไม่ว่าคุณจะสร้างบริการจัดเก็บข้อมูล, เครื่องมือย้ายข้อมูล, หรือโปรแกรมดูเมลฝั่งไคลเอนต์ Aspose.Email for Java จะมอบวิธีการที่สะอาดและโปรแกรมเมติกให้คุณทำได้อย่างง่ายดาย ในบทแนะนำนี้คุณจะได้เห็นวิธี **add attachment to eml**, **convert msg to eml java**, การทำงานกับสถานการณ์ batch msg to eml, และการจัดการข้อมูล TNEF ด้วยไลบรารี Aspose.Email Java
@@ -271,13 +267,6 @@ A: มีแน่นอน. วนลูปผ่านไฟล์, ใช้�
 - [How to Add Aspose.Email Maven Dependency and Retrieve Email Attachment Content Descriptions (Java)](/email/java/attachments-handling/retrieve-email-attachment-content-descriptions-aspose-email-java/)
 - [Extract Email Attachments Java with Aspose.Email – Complete Guide](/email/java/attachments-handling/)
 
-
-
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -286,10 +275,3 @@ A: มีแน่นอน. วนลูปผ่านไฟล์, ใช้�
     <classifier>jdk16</classifier>
 </dependency>
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

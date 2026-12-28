@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 列出 Exchange Server 訊息
 
 ## 介紹
@@ -191,11 +186,3 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 - [免費試用](https://releases.aspose.com/email/net/)
 - [臨時執照申請](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

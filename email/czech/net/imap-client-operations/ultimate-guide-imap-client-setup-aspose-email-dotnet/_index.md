@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kompletní průvodce: Nastavení klienta IMAP s Aspose.Email pro .NET
 
 ## Zavedení
@@ -198,11 +193,3 @@ A5: Ano, podporuje různé protokoly, které mohou komunikovat s více poskytova
 - **Fórum podpory**: [Ptejte se](https://forum.aspose.com/c/email/10)
 
 Doufáme, že vám tento průvodce pomůže efektivně implementovat a spravovat e-maily pomocí Aspose.Email pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

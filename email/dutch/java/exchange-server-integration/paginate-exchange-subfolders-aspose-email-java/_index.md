@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Paginering van Exchange-submappen met Aspose.Email Java
 
 Efficiënt e-mailbeheer is cruciaal in de huidige, snelle zakelijke omgeving. Als u uw e-mailworkflows wilt stroomlijnen en de productiviteit wilt verbeteren door naadloos door Exchange-submappen te navigeren, is deze tutorial over... **Submappen pagineren in Exchange met Aspose.Email voor Java** zal uw gids zijn.
@@ -169,11 +164,3 @@ Volgende stappen? Overweeg deze mogelijkheden te integreren in grotere applicati
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Begin vandaag nog met het verbeteren van uw e-mailbeheer met Aspose.Email voor Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

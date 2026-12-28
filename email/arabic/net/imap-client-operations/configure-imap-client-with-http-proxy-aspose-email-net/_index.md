@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تكوين عميل IMAP مع وكيل HTTP باستخدام Aspose.Email لـ .NET: دليل كامل
 
 ## مقدمة
@@ -153,11 +148,3 @@ using (ImapClient client = new ImapClient("imap.domain.com", "username", "passwo
 - **منتدى الدعم**: [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
 
 انغمس في مشاريع البريد الإلكتروني الخاصة بك بثقة، مستفيدًا من Aspose.Email لـ .NET لتبسيط سير العمل وتعزيز الأمان. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

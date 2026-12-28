@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET のマスター: Exchange Server の会話の接続と管理
 
 ## 導入
@@ -160,11 +155,3 @@ Exchange の会話を接続および管理すると役立つ実際のシナリ�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 このチュートリアルでは、Aspose.Email for .NET を使用してメール管理プロセスを強化できるようになりました。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SMTP क्लाइंट को कॉन्फ़िगर करने और Java के लिए Aspose.Email के साथ ईमेल अग्रेषित करने के लिए व्यापक गाइड
 
 ## परिचय
@@ -165,11 +160,3 @@ client.forward("Recipient1@domain.com", "Recipient2@domain.com", msg);
 - **मुफ्त परीक्षण**: [30-दिन का निःशुल्क परीक्षण](https://releases.aspose.com/email/java/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच**: [Aspose ईमेल समर्थन](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

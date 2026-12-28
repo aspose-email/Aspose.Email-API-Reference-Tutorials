@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare l'autenticazione Google OAuth e gestire i calendari Gmail con Aspose.Email per .NET
 
 ## Introduzione
@@ -176,11 +171,3 @@ Cosa succederà ora? Esplora ulteriori funzionalità in [Documentazione di Aspos
 - **Supporto**: [Forum di posta elettronica Aspose](https://forum.aspose.com/c/email/10)
 
 Con queste conoscenze, ora sei pronto a sfruttare al massimo Aspose.Email per .NET nei tuoi progetti. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wyszukiwać i wyświetlać foldery utworzone przez użytkownika w Outlook PST przy użyciu Aspose.Email dla Java
 
 ## Wstęp
@@ -179,11 +174,3 @@ Aby lepiej poznać możliwości Aspose.Email, rozważ zajrzenie do ich obszernej
 - Bezpłatna wersja próbna: [Pobierz wersję próbną](https://releases.aspose.com/email/java/)
 
 Dzięki temu przewodnikowi możesz wykorzystać potencjał Aspose.Email for Java do skuteczniejszego zarządzania plikami PST programu Outlook!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

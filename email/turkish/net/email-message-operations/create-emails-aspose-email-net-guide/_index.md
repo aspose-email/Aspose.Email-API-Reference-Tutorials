@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak E-posta Nasıl Oluşturulur: Adım Adım Kılavuz
 
 ## giriiş
@@ -174,11 +169,3 @@ Daha fazla yardım ve ayrıntılı bilgi için şu kaynakları ziyaret edin:
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET ile e-posta yönetim çözümlerinizi bugün oluşturmaya başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

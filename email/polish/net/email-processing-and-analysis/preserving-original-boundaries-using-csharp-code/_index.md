@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zachowywanie oryginalnych granic za pomocą kodu C#
-
 
 ## Wprowadzenie do zachowania pierwotnych granic
 
@@ -115,11 +108,3 @@ Za pomocą biblioteki Aspose.Email można ładować i manipulować załącznikam
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.Email dla .NET?
 
 Pełną dokumentację i przykłady można znaleźć na stronie [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/) strona.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

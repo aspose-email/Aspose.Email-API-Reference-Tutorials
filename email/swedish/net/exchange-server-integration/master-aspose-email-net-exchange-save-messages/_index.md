@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man sparar Exchange-e-postmeddelanden som MSG med Aspose.Email .NET: En komplett guide
 
 ## Introduktion
@@ -167,11 +162,3 @@ Redo att ta dina kunskaper om e-postautomation till nästa nivå? Försök att i
 - **Köpa**Köp licenser direkt via [Aspose köpsida](https://purchase.aspose.com/buy)
 - **Gratis provperiod**Börja med en gratis provperiod på [Aspose Gratis Provperiod](https://releases.aspose.com/email/net/)
 - **Stöd**Sök hjälp och dela insikter om [Aspose-forumet](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

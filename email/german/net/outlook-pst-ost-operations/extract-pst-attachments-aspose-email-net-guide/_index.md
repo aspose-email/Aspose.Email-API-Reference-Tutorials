@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So extrahieren Sie Anhänge aus Outlook-PST-Dateien mit Aspose.Email .NET: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -173,11 +168,3 @@ Entdecken Sie die [Aspose-Dokumentation](https://reference.aspose.com/email/net/
 - **Unterstützung**: Besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/email/10) für Support und Community-Diskussionen.
 
 Mit dieser umfassenden Anleitung sind Sie nun in der Lage, Anhänge aus PST-Dateien mit Aspose.Email .NET effizient zu extrahieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

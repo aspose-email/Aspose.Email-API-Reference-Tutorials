@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo guardar correos electrónicos en el disco sin analizarlos usando Aspose.Email .NET y Pop3Client
 
 ## Introducción
@@ -162,11 +157,3 @@ En este tutorial, aprendió a guardar correos electrónicos directamente en el d
 - [Versión de prueba gratuita](https://releases.aspose.com/email/net/)
 - [Solicitud de licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

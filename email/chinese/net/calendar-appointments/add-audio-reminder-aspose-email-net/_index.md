@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email .NET 向日历事件添加音频提醒
 
 您是否因为数字日历不够有效而错过了重要的会议或截止日期？随着远程办公和数字化日程安排的兴起，如果没有适当的提醒，很容易忽略重要事件。本教程将向您展示如何使用 Aspose.Email for .NET 为您的日历事件添加音频提醒功能。
@@ -166,11 +161,3 @@ calendar.Save(savedFile, AppointmentSaveFormat.Ics); // 以 ICS 格式保存
 - **支持论坛**： [Aspose 电子邮件支持](https://forum.aspose.com/c/email/10)
 
 通过遵循本指南，您将掌握使用 Aspose.Email for .NET 在日历事件中实现音频提醒的知识。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

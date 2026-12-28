@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sécurité des e-mails : chiffrer et déchiffrer les e-mails avec Aspose.Email .NET
 
 ## Maîtriser la sécurité des e-mails : guide complet pour chiffrer et déchiffrer les e-mails avec Aspose.Email pour .NET
@@ -177,11 +172,3 @@ Vous devriez maintenant maîtriser parfaitement le chargement, le chiffrement et
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 En suivant ce guide, vous pouvez garantir la sécurité de vos communications par e-mail et leur conformité aux normes les plus strictes en matière de protection des données. Commencez dès maintenant à chiffrer et déchiffrer vos échanges numériques !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Email .NET: łatwe łączenie i zarządzanie zadaniami Exchange
 
 ## Wstęp
@@ -227,11 +222,3 @@ Optymalizacja wydajności jest kluczowa przy przetwarzaniu dużych ilości danyc
 - Monitoruj opóźnienia sieciowe i obciążenie serwera, aby zoptymalizować czas reakcji.
 
 Wdróż te praktyki, aby zwiększyć skalowalność i niezawodność rozwiązań do zarządzania zadaniami.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

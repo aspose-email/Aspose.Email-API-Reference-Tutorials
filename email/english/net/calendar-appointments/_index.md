@@ -5,11 +5,6 @@ weight: 5
 url: "/net/calendar-appointments/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Email Calendar and Appointments Tutorials with Aspose.Email for Java
 
 Discover how to manage calendar functionality in your applications with our comprehensive Aspose.Email Java tutorials. These step-by-step guides teach you how to create and manipulate calendar items, generate meeting requests, process appointment responses, and work with ICS calendar files. Each tutorial provides practical Java code examples for common calendar operations, helping you build more efficient applications that can handle scheduling and appointment management with professional results.
@@ -144,11 +139,3 @@ Learn how to create a robust weekly task scheduler using Aspose.Email for .NET. 
 - [Aspose.Email Forum](https://forum.aspose.com/c/email)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

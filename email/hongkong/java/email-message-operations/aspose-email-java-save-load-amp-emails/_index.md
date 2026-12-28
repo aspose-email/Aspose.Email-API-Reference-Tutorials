@@ -61,11 +61,6 @@ url: /zh-hant/java/email-message-operations/aspose-email-java-save-load-amp-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 建立互動式 amp 電子郵件：主控電子郵件管理 – 使用 Aspose.Email for Java 儲存與載入 amp 電子郵件
 
 ## 介紹
@@ -209,12 +204,3 @@ A: 在 Maven `<dependency>` 標籤中更改版本號至最新發行版，重新�
 - [在 Java 中使用 Aspose.Email 主控電子郵件管理：輕鬆建立與儲存電子郵件](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
 - [如何使用 Aspose.Email for Java 載入電子郵件訊息：逐步指南](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [如何使用 Aspose.Email Java 與 MAPI 訊息在電子郵件中建立互動式投票](/email/java/message-formatting-customization/create-polls-aspose-email-java-mapi-messages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pembuatan Hyperlink Kustom di C#
-
 
 Dalam dunia komunikasi email, membuat hyperlink menonjol dan menarik sangat penting untuk menarik perhatian pembaca. Sebagai penulis SEO yang ahli, saya akan memandu Anda melalui proses rendering hyperlink khusus dalam C# menggunakan Aspose.Email untuk .NET. Kita akan membahas cara meningkatkan tampilan hyperlink dalam pesan email Anda, membuatnya lebih menarik bagi penerima Anda.
 
@@ -126,11 +119,3 @@ Untuk informasi lebih lanjut dan akses ke kode sumber, kunjungi dokumentasi API 
 ---
 
 Dalam panduan lengkap ini, kami telah menjelajahi perenderan hyperlink khusus dalam C# menggunakan Aspose.Email untuk .NET, yang memungkinkan Anda membuat pesan email yang menarik dengan hyperlink yang ditata dengan indah. Jangan lewatkan kesempatan untuk meningkatkan komunikasi email Anda dan membuat pesan Anda menonjol. Akses tautan yang disediakan untuk memulai perjalanan Anda menuju email yang lebih menarik.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

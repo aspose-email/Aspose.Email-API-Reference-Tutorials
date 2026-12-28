@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email per .NET: padroneggia HTML, MHTML e la manipolazione delle proprietà di posta elettronica
 
 ## Introduzione
@@ -192,11 +187,3 @@ Ora hai una solida conoscenza di come utilizzare Aspose.Email per .NET per gesti
 - [Versione di prova gratuita](https://releases.aspose.com/email/net/)
 - [Richiesta di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

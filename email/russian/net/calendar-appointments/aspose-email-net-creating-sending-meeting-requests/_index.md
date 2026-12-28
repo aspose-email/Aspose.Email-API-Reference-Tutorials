@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создавать и отправлять запросы на собрания с помощью Aspose.Email для .NET: пошаговое руководство
 
 ## Введение
@@ -206,11 +201,3 @@ catch (Exception ex)
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/email/10) 
 
 Начните изучать Aspose.Email сегодня, чтобы кардинально изменить способ управления встречами и коммуникациями в ваших приложениях!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

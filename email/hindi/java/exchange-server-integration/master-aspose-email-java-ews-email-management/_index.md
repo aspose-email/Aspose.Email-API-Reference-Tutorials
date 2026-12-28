@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java में महारत हासिल करना: EWS के साथ कुशल ईमेल प्रबंधन
 
 ## परिचय
@@ -184,11 +179,3 @@ Aspose.Email Java के साथ काम करते समय प्रद
 - मुफ्त परीक्षण: [अस्थायी लाइसेंस और परीक्षण](https://releases.aspose.com/email/java/)
 - अस्थायी लाइसेंस: [अस्थायी लाइसेंस के लिए आवेदन करें](https://purchase.aspose.com/temporary-license/)
 - सहायता: [एस्पोज फोरम](https://forum.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

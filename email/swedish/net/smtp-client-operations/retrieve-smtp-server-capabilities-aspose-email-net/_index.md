@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här hämtar du SMTP-serverfunktioner med Aspose.Email för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -187,11 +182,3 @@ Redo att förbättra din applikation? Testa att implementera den här lösningen
 - **Dokumentation**Utforska omfattande guider och API-referenser på [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/).
 - **Ladda ner Aspose.Email för .NET**Få åtkomst till den senaste versionen från [Sida med utgåvor](https://releases.aspose.com/email/net/).
 - **Köp en licens**Skaffa din licens genom [Aspose köpportal](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

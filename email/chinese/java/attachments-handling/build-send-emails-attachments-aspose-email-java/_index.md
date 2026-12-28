@@ -72,11 +72,6 @@ url: /zh/java/attachments-handling/build-send-emails-attachments-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 发送带附件的 HTML 邮件（Java）
 
 ## 介绍
@@ -288,12 +283,3 @@ Aspose.Email for Java 在众多真实业务中表现出色：
 - [如何使用 Aspose.Email 在 Java 中发送邮件：SMTP 客户端操作完整指南](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [精通 Aspose.Email Java：设置自定义邮件头并通过 SMTP 发送邮件](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [使用 Aspose.Email for Java 提取邮件附件的完整教程](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

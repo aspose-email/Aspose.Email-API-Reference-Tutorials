@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία TNEF EML από MSG σε C#
-
 
 ## Εισαγωγή
 
@@ -105,11 +98,3 @@ eml.Save("path/to/save/tnef.eml", SaveOptions.DefaultEml);
 
 ### 5. Πού μπορώ να βρω περισσότερη τεκμηρίωση;
 Μπορείτε να βρείτε λεπτομερή τεκμηρίωση API στο Aspose.Email για .NET [εδώ](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

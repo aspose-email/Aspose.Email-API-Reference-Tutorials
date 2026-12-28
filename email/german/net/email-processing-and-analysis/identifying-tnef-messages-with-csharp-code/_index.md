@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identifizieren von TNEF-Nachrichten mit C#-Code
-
 
 Aspose.Email für .NET ist eine leistungsstarke Bibliothek, die umfassende Unterstützung für die Arbeit mit verschiedenen E-Mail-Formaten und -Protokollen in C# bietet. In dieser Schritt-für-Schritt-Anleitung erfahren Sie, wie Sie TNEF-Nachrichten (Transport Neutral Encapsulation Format) mithilfe von C#-Code und der Aspose.Email-Bibliothek identifizieren. TNEF ist ein proprietäres E-Mail-Format, das von Microsoft Outlook zum Einbetten von Rich Text und Anhängen in E-Mail-Nachrichten verwendet wird.
 
@@ -56,7 +49,6 @@ else
 }
 ```
 
-
 ## Verarbeiten von Anhängen in TNEF-Nachrichten
 
 TNEF-Nachrichten enthalten häufig Anhänge. Um diese Anhänge zu extrahieren und zu speichern, können Sie den folgenden Code verwenden:
@@ -94,7 +86,6 @@ if (message.IsTnef)
 
 In dieser Anleitung haben wir untersucht, wie man TNEF-Nachrichten mithilfe von C#-Code und der Aspose.Email für .NET-Bibliothek identifiziert. Wir haben gelernt, wie man E-Mail-Nachrichten lädt, feststellt, ob es sich um TNEF-Nachrichten handelt, Text und Anhänge extrahiert und TNEF sogar in Standardformate konvertiert. Mit diesen Schritten können Sie effektiv mit TNEF-Nachrichten arbeiten und die Kompatibilität zwischen verschiedenen E-Mail-Clients sicherstellen.
 
-
 ## FAQs
 
 ### Wie kann ich die Aspose.Email-Bibliothek für .NET installieren?
@@ -112,11 +103,3 @@ Ja, Sie finden detaillierte Dokumentationen und Codebeispiele zur Verwendung von
 ### Kann Aspose.Email die E-Mail-Verarbeitung auf verschiedenen Plattformen übernehmen?
 
 Absolut, Aspose.Email ist eine plattformübergreifende Bibliothek, die zum Entwickeln von Anwendungen auf verschiedenen Plattformen verwendet werden kann, darunter Windows, macOS und Linux.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server felügyelet elsajátítása Aspose.Email for Java segítségével
 ## Bevezetés
 A mai gyors tempójú üzleti környezetben a hatékony e-mail-kezelés kulcsfontosságú. Akár vállalati informatikai szakember, akár fejlesztő, aki automatizálni szeretné a munkafolyamatokat, az Exchange szerverhez való csatlakozás jelentősen leegyszerűsítheti a működést. Ez az átfogó útmutató végigvezeti Önt az Aspose.Email for Java használatán a Microsoft Exchange Server csatlakoztatásához és kezeléséhez.
@@ -180,11 +175,3 @@ A következő lépések közé tartozik az Aspose.Email könyvtár fejlettebb fu
    - korlátozások nélküli teljes funkcionalitáshoz érvényes vásárlási vagy ideiglenes licenc szükséges.
 4. **Szigorú követelmény a Java 16?**
    - Bár ajánlott, ellenőrizze a kompatibilitást a JDK verziójával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

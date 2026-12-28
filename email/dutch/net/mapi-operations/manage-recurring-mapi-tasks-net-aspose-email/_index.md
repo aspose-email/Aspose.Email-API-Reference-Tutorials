@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u terugkerende MAPI-taken in .NET implementeert en beheert met Aspose.Email
 
 ## Invoering
@@ -223,11 +218,3 @@ Je beheerst nu het maken van MAPI-taken met verschillende herhalingspatronen met
 ### Volgende stappen
 - Experimenteer met verschillende herhalingsconfiguraties.
 - Ontdek de uitgebreide documentatie van Aspose.Email voor meer geavanceerde functies.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

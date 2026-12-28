@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Java: Lendo arquivos OLM com Aspose.Email - Um guia completo
 
 ## Introdução
@@ -190,11 +185,3 @@ Explore outras funcionalidades da biblioteca Aspose.Email visitando seu [documen
    - Garantir o tratamento e uso adequados de exceções `try-finally` blocos para gerenciar recursos de forma eficaz.
 5. **Como atualizo a versão da biblioteca no Maven?**
    - Modificar o `<version>` etiqueta em seu `pom.xml` arquivo com o último número de versão disponível do Aspose [Repositório Maven](https://repository.aspose.com/webapp/#/artifacts/browse/tree/General/repo/com/aspose).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

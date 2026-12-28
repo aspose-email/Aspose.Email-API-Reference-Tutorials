@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で電子メール メッセージを作成および構成する方法: 開発者ガイド
 
 ## 導入
@@ -165,11 +160,3 @@ A5: オブジェクトを適切に破棄してメモリ使用量を最適化し�
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 この包括的なガイドでは、Aspose.Email for .NET を効果的に活用するために必要なすべてのツールが提供されます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

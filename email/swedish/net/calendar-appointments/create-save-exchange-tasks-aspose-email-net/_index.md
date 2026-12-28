@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och sparar en Exchange-uppgift med Aspose.Email för .NET
 
 ## Introduktion
@@ -172,11 +167,3 @@ Genom att följa den här guiden har du lärt dig hur du skapar och sparar Excha
 - [Gratis provperiod](https://releases.aspose.com/email/net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

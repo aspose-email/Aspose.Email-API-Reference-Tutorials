@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automate Daily Recurring Tasks with Aspose.Email for .NET
 
 ## Introduction
@@ -210,11 +205,3 @@ Ready to put this into practice? Try implementing a daily recurring task in your
 
 4. **What should I do if my tasks aren't saving correctly in Outlook?**
    Ensure that your Outlook client supports MAPI tasks and verify that the file path is correct when saving.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

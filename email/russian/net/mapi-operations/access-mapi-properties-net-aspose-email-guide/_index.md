@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Доступ к свойствам MAPI в .NET с помощью Aspose.Email: подробное руководство
 
 ## Введение
@@ -195,11 +190,3 @@ Aspose.Email для .NET упрощает задачи обработки эле
 ## Ресурсы
 - **Документация**: [Документация Aspose.Email для .NET](https://reference.aspose.com/email/net/)
 - **Скачать**: [Релизы Aspose.Email](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

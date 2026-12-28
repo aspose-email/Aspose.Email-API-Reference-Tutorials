@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Эффективная обработка событий электронной почты и календаря
-
 
 ## Введение
 
@@ -40,11 +33,3 @@
 Узнайте, как использовать Aspose.Email для .NET для создания черновиков писем с запросами на встречу в C#. Улучшите деловую коммуникацию и эффективность.
 ### [Изменение ProdID в файлах ICS с помощью C#](./altering-prodid-in-ics-files-with-csharp/)
 Узнайте, как изменить ProdID в файлах ICS с помощью C# и Aspose.Email для .NET. Пошаговое руководство и код. Обеспечьте целостность и совместимость данных. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

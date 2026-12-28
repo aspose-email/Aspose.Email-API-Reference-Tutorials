@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć interaktywne ankiety w wiadomościach e-mail przy użyciu Aspose.Email Java i komunikatów MAPI
 
 ## Wstęp
@@ -184,11 +179,3 @@ Gotowy na ulepszenie swoich wiadomości e-mail? Zacznij wdrażać te potężne f
 - **Forum wsparcia i społeczności**: [Wsparcie e-mailowe Aspose](https://forum.aspose.com/c/email/10)
 
 Wykorzystując Aspose.Email dla Java, możesz tworzyć interaktywne i angażujące komunikaty e-mail, które przynoszą rezultaty. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

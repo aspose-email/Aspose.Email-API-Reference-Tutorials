@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#을 사용하여 이메일 첨부 파일 추가
-
 
 ## 이메일 첨부 파일 및 .NET용 Aspose.Email 소개
 
@@ -100,11 +93,3 @@ Aspose.Releases에서 Aspose.Email for .NET 라이브러리를 다운로드할 �
 ### Aspose.Email for .NET의 무료 평가판이 있나요?
 
 네, Aspose.Email for .NET의 무료 평가판 버전을 다운로드하여 구매하기 전에 기능을 살펴볼 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

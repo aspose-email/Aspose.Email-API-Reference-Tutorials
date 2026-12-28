@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ladda och komma åt Outlook PST-filer med hjälp av Java med Aspose.Email
 
 ## Introduktion
@@ -147,11 +142,3 @@ I den här handledningen har du lärt dig hur du laddar och öppnar Outlook PST-
    - Ja, hantera flera PST-filer genom att skapa separata `PersonalStorage` instanser för varje fil och bearbeta dem oberoende av varandra.
 3. **Hur hanterar jag stora PST-filer utan att minnet tar slut?**
    - Implementera strategier för lata laddningar och optimera din kod för att bearbeta data i mindre bitar istället för att ladda allt i minnet på en gång.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

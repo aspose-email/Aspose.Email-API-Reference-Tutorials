@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Загрузка EML в MailMessage с помощью Aspose.Email для .NET: пошаговое руководство
 
 ## Введение
@@ -99,11 +94,3 @@ public class LoadEmailMessage
         // Определите путь к каталогу ваших документов.
         string dataDir = Path.Combine(@"YOUR_DOCUMENT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrahera röstresultat från MAPI-meddelanden med Aspose.Email för .NET
 
 Vill du effektivisera processen att läsa röstresultat direkt från e-postmeddelanden? I dagens digitala kommunikationslandskap kan det vara revolutionerande att hantera och analysera svar effektivt. Den här omfattande guiden guidar dig genom hur du använder Aspose.Email för .NET för att enkelt extrahera röstningsinformation från MAPI-meddelanden.
@@ -140,11 +135,3 @@ Som nästa steg, överväg att utforska andra funktioner i Aspose.Email, som att
 - **Gratis provperiod**: [Aspose Email Gratis provperiod](https://releases.aspose.com/email/net/)
 - **Tillfällig licens**: [Ansök om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose Community Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

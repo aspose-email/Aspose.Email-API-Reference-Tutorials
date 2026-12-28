@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manipuler des fichiers PST avec Aspose.Email pour Java
 
 ## Introduction
@@ -177,11 +172,3 @@ A : Traitez-les en lots plus petits et assurez une gestion appropriée des resso
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Grâce à la bibliothèque Aspose.Email, gérez efficacement vos fichiers PST en Java. Expérimentez et intégrez ces puissantes fonctionnalités à vos applications dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

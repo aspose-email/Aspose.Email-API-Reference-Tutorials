@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ορίσετε εναλλακτικό κείμενο σε email με το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -143,11 +138,3 @@ message.AlternateViews.Add(alternate);
 - **Δωρεάν δοκιμή**: [Δοκιμάστε το Aspose.Email δωρεάν.](https://releases.aspose.com/email/net/)
 - **Προσωρινή Άδεια**: [Αίτηση για προσωρινή άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

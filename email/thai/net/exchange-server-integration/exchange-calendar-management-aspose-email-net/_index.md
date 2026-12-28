@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การจัดการปฏิทิน Exchange ด้วย Aspose.Email .NET: คู่มือฉบับสมบูรณ์
 
 การจัดการปฏิทินอย่างมีประสิทธิภาพในแวดวงธุรกิจถือเป็นสิ่งสำคัญ โดยเฉพาะอย่างยิ่งเมื่อใช้เครื่องมืออย่าง Exchange Server ของ Microsoft คู่มือนี้จะแนะนำคุณเกี่ยวกับการใช้ไลบรารี Aspose.Email .NET เพื่อจัดการการนัดหมายในปฏิทินบนเซิร์ฟเวอร์ Exchange ได้อย่างราบรื่น
@@ -157,11 +152,3 @@ A: ใช่ Aspose.Email รองรับการสร้างและจ
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/email/10)
 
 ดำดิ่งสู่โลกแห่งการจัดการปฏิทินด้วย Aspose.Email สำหรับ .NET และปรับปรุงกระบวนการทางธุรกิจของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

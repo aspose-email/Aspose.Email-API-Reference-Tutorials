@@ -67,11 +67,6 @@ url: /fr/java/calendar-appointments/create-save-calendar-items-aspose-email-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer un élément de calendrier Java avec Aspose.Email
 
 Dans les applications d’entreprise modernes, l’automatisation des invitations de réunion et des entrées de calendrier fait gagner d’innombrables heures. Ce tutoriel montre **comment créer un élément de calendrier java** avec Aspose.Email, couvrant tout, de l’initialisation des objets à l’enregistrement d’un rendez‑vous sous forme de fichier *.ics*, l’ajout de rappels visuels et audio, et l’extraction des statuts des destinataires à partir de messages MAPI. À la fin, vous pourrez intégrer une fonctionnalité de calendrier complète directement dans vos services Java.
@@ -219,12 +214,3 @@ R : Jusqu’à **2 GB** par fichier sans dégradation des performances, grâ
 - [Gestion du partage de calendrier - Guide Aspose.Email pour Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [Comment extraire des éléments de calendrier Outlook vers ICS avec Aspose.Email pour Java](/email/java/calendar-appointments/extract-outlook-calendar-to-ics-aspose-email-java/)
 - [Comment lire plusieurs événements de calendrier à partir d’un fichier ICS avec Aspose.Email en Java](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления электронной почтой Exchange с помощью Aspose.Email для .NET: руководство по интеграции EWS
 
 Управление электронной почтой в среде Exchange может быть сложной задачей, особенно когда требуются бесшовная интеграция и автоматизация. Независимо от того, являетесь ли вы разработчиком, стремящимся оптимизировать обработку электронной почты, или ИТ-специалистом, управляющим корпоративными решениями, эффективное подключение к серверу Exchange имеет решающее значение. Это руководство проведет вас через использование Aspose.Email для .NET для управления электронной почтой через протокол Exchange Web Services (EWS).
@@ -171,11 +166,3 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 С этим всеобъемлющим руководством вы будете готовы начать подключать и управлять электронной почтой в вашей среде Exchange с помощью Aspose.Email для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

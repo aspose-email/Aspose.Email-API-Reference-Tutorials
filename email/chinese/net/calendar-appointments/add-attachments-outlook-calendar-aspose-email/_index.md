@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 将附件添加到 Outlook 日历事件
 
 ## 介绍
@@ -168,11 +163,3 @@ Aspose.Email 支持各种电子邮件客户端，但具体功能可能有所不�
 - **支持**： [Aspose 电子邮件论坛](https://forum.aspose.com/c/email/10)
 
 当您在应用程序中实施此解决方案时，请探索这些资源以获取更多支持和信息！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

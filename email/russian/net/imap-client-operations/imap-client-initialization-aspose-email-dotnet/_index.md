@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение инициализации и настройки клиента IMAP с помощью Aspose.Email .NET
 
 ## Введение
@@ -35,7 +30,6 @@
 - Работающий экземпляр сервера IMAP (например, Gmail, Outlook).
 - Правильные учетные данные для доступа к учетной записи электронной почты, которую вы будете использовать с Aspose.Email.
   
-
 ### Необходимые знания
 - Базовые знания программирования на C# и .NET.
 - Знакомство с протоколами электронной почты, в частности IMAP.
@@ -158,11 +152,3 @@ A5: К распространенным вариантам использова�
 - **Бесплатная пробная версия**: [Начать бесплатную пробную версию](https://releases.aspose.com/email/net/)
 - **Временная лицензия**: [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

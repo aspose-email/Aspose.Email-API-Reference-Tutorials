@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment configurer un client SMTP pour l'envoi d'e-mails multi-connexions avec Aspose.Email pour .NET
 
 ## Introduction
@@ -189,11 +184,3 @@ Prêt à mettre vos nouvelles connaissances en pratique ? Explorez des scénari
    - Les connexions multiples peuvent réduire le temps nécessaire à l'envoi de gros volumes d'e-mails en autorisant les envois simultanés.
 2. **Puis-je utiliser Aspose.Email pour des applications au-delà de .NET ?**
    - Oui, Aspose propose des bibliothèques pour Java, C++ et d'autres plates-formes, chacune avec des fonctionnalités similaires.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

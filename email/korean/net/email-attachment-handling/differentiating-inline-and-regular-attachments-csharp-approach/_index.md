@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 인라인 첨부 파일과 일반 첨부 파일 구분 - C# 접근 방식
-
 
 ## 인라인 첨부 파일과 일반 첨부 파일 구분 소개 - C# 접근 방식
 
@@ -115,11 +108,3 @@ Aspose.Email 라이브러리에서 제공하는 적절한 속성을 사용하여
 ### 정기적으로 첨부하는 파일을 디스크의 특정 위치에 저장할 수 있나요?
 
 물론입니다! 다음을 사용하여 정기적으로 첨부 파일을 디스크의 특정 위치에 저장할 수 있습니다. `Save` 첨부 파일 개체의 메서드와 원하는 파일 경로를 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

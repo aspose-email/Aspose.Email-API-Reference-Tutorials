@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập mẫu lặp lại hàng tháng trong Outlook Tasks bằng Aspose.Email .NET
 
 ## Giới thiệu
@@ -193,11 +188,3 @@ Khám phá các tính năng bổ sung của Aspose.Email hoặc thử nghiệm c
 - **Diễn đàn hỗ trợ:** [Tham gia cộng đồng để được trợ giúp và lời khuyên](https://forum.aspose.com/c/email/10)
 
 Hướng dẫn này cung cấp nền tảng vững chắc để triển khai các mẫu lặp lại hàng tháng trong các tác vụ Outlook bằng Aspose.Email .NET. Tìm hiểu sâu hơn về tài liệu để khám phá thêm nhiều tính năng và nâng cao khả năng lập lịch của ứng dụng!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

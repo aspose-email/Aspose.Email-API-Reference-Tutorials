@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Postafiók-információk elérése és lekérése az Aspose.Email .NET használatával
 
 ## Bevezetés
@@ -156,11 +151,3 @@ További felfedezéshez érdemes lehet megfontolni az Aspose.Email által kíná
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Kezdje el e-mail-kezelési megoldásainak megvalósítását még ma az Aspose.Email .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

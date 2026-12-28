@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulacja nagłówkiem wiadomości e-mail
-
 
 ## Wstęp
 
@@ -41,11 +34,3 @@ Dowiedz się, jak dostosować kolejność MHTML za pomocą C# i Aspose.Email dla
 Dowiedz się, jak wyodrębnić nagłówki wiadomości e-mail w języku C# przy użyciu Aspose.Email dla .NET. Przewodnik krok po kroku z kodem źródłowym do wydajnej analizy wiadomości e-mail. 
 ### [Określanie niestandardowych nagłówków w języku C#](./specifying-custom-headers-in-csharp/)
 Dowiedz się, jak określić niestandardowe nagłówki w języku C# przy użyciu Aspose.Email dla .NET, aby ulepszyć komunikację e-mailową. Ten przewodnik krok po kroku zawiera informacje na temat tworzenia spersonalizowanych nagłówków e-mail w celu zwiększenia zaangażowania.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

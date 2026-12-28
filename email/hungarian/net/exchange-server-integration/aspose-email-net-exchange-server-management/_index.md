@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server felügyelet elsajátítása Aspose.Email .NET segítségével
 
 ## Bevezetés
@@ -151,11 +146,3 @@ További olvasmányokért és eszközökért tekintse meg az alábbi linkeket:
 - **Támogatási fórum**: [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
 
 Tekintse meg ezeket az erőforrásokat, hogy jobban megértse és alkalmazza az Aspose.Email .NET-et az Exchange Server terjesztési listáinak kezelésében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

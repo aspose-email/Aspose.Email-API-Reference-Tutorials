@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이메일 헤더 조작
-
 
 ## 소개
 
@@ -41,11 +34,3 @@ C#과 Aspose.Email for .NET을 사용하여 MHTML 순서를 사용자 지정하�
 Aspose.Email for .NET을 사용하여 C#에서 이메일 헤더를 추출하는 방법을 알아보세요. 효율적인 이메일 분석을 위한 소스 코드가 포함된 단계별 가이드입니다. 
 ### [C#에서 사용자 정의 헤더 지정](./specifying-custom-headers-in-csharp/)
 Aspose.Email for .NET을 사용하여 C#에서 사용자 지정 헤더를 지정하여 이메일 커뮤니케이션을 개선하는 방법을 알아보세요. 이 단계별 가이드는 참여도 향상을 위한 개인화된 이메일 헤더 작성 방법을 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

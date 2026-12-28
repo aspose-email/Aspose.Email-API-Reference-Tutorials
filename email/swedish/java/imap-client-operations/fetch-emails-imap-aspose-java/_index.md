@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hämta e-postmeddelanden från IMAP-servern med Aspose.Email för Java: En steg-för-steg-guide
 
 ## Introduktion
@@ -168,11 +163,3 @@ I den här handledningen utforskade vi hur man ansluter till en IMAP-server och 
 - [Gratis provperiod](https://releases.aspose.com/email/java/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

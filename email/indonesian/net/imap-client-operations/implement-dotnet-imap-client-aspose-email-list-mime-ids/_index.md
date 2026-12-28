@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Klien IMAP .NET dengan Aspose.Email untuk Mencantumkan ID Pesan MIME
 
 ## Perkenalan
@@ -184,11 +179,3 @@ Cobalah menerapkan solusi ini hari ini untuk menyederhanakan proses manajemen em
 - [Akses Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Informasi Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

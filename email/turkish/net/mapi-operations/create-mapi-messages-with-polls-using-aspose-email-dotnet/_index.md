@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET için Aspose.Email Kullanarak Anketlerle Etkileşimli MAPI Mesajları Oluşturun
 
 Anketler gibi etkileşimli özelliklerle profesyonel e-postalar oluşturmak, kurumsal iletişimi önemli ölçüde geliştirebilir. Bu kapsamlı kılavuzda, Aspose.Email for .NET kullanarak gömülü anket seçenekleriyle MAPI mesajlarının nasıl oluşturulacağını ve kaydedileceğini inceleyeceğiz. Bu özellik, alıcıların e-postanın içinde belirli konulara doğrudan oy vermelerine izin vererek onları harekete geçirir.
@@ -170,11 +165,3 @@ C5: Evet, MAPI mesajları gelişmiş işlevsellik için CRM veya proje yönetim 
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Bu kılavuzun faydalı olduğunu umuyoruz. Herhangi bir sorunuz varsa veya daha fazla yardıma ihtiyacınız varsa, Aspose topluluk forumlarında bize ulaşmaktan çekinmeyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

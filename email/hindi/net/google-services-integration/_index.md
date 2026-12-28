@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java के लिए Google ईमेल सेवा एकीकरण ट्यूटोरियल
 
 जावा के लिए हमारे Aspose.Email ट्यूटोरियल का उपयोग करके Google ईमेल सेवाओं के साथ एकीकृत करना सीखें। ये व्यापक गाइड आपको Gmail, Google कैलेंडर, Google संपर्क और अन्य Google सेवाओं से कनेक्ट करने, OAuth प्रमाणीकरण को लागू करने, विशेष API सुविधाओं तक पहुँचने और सेवा-विशिष्ट आवश्यकताओं को प्रोग्रामेटिक रूप से संभालने में मार्गदर्शन करते हैं। प्रत्येक ट्यूटोरियल में सेवा एकीकरण परिदृश्यों के लिए कार्यशील Java कोड उदाहरण शामिल हैं, जो आपको ऐसे एप्लिकेशन बनाने में मदद करते हैं जो उचित प्रमाणीकरण और API अनुपालन बनाए रखते हुए Google प्लेटफ़ॉर्म से सहजता से जुड़ते हैं।
@@ -72,11 +67,3 @@ Google OAuth के साथ Aspose.Email का उपयोग करके �
 - [Aspose.ईमेल फोरम](https://forum.aspose.com/c/email)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

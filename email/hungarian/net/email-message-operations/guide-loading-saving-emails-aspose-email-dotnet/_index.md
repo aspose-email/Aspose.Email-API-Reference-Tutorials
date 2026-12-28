@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail-kezelés mesteri szintje: E-mailek betöltése és mentése az Aspose.Email .NET segítségével
 
 ## Bevezetés
@@ -180,11 +175,3 @@ V5: Ellenőrizze a csomagok verzióit, gondoskodjon a helyes projekthivatkozáso
 - **Támogatás:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Reméljük, hogy ez az útmutató segít elsajátítani az Aspose.Email for .NET e-mail-kezelését. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

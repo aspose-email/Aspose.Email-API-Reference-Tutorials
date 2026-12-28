@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail-kezelés automatizálása: Kapcsolódás az Exchange Serverhez az Aspose.Email for .NET segítségével
 
 **Automatizálja zökkenőmentesen az e-mail feladatokat az Exchange-kiszolgálón az Aspose.Email for .NET segítségével, és hozzon létre beérkező levelek szabályait a termelékenység növelése érdekében.**
@@ -171,11 +166,3 @@ Fedezze fel a további lehetőségeket a szabályok testreszabásával összetet
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Az Aspose.Email .NET-hez való felhasználása átalakíthatja az Exchange-kiszolgáló kezelését, és hatékony eszközzé teheti a fejlesztői arzenálban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come interrogare e visualizzare le cartelle create dall'utente in Outlook PST utilizzando Aspose.Email per Java
 
 ## Introduzione
@@ -179,11 +174,3 @@ Per esplorare ulteriormente le potenzialità di Aspose.Email, ti consigliamo di 
 - Prova gratuita: [Scarica la versione di prova](https://releases.aspose.com/email/java/)
 
 Seguendo questa guida, potrai sfruttare la potenza di Aspose.Email per Java per gestire i tuoi file PST di Outlook in modo più efficace!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

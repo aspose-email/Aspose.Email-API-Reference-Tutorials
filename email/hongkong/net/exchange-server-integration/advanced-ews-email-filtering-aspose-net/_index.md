@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 掌握進階 EWS 電子郵件過濾
 
 ## 介紹
@@ -249,11 +244,3 @@ catch (Exception ex)
 
 ## 結論
 本教學涵蓋了使用 Aspose.Email for .NET 和 EWS 進行進階電子郵件過濾的技術。掌握這些技能後，您可以有效率地管理收件箱，提高處理大量電子郵件的效率。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

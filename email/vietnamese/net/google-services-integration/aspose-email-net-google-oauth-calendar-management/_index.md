@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn toàn diện về việc triển khai Aspose.Email cho .NET: Quản lý Google Calendars bằng OAuth
 
 ## Giới thiệu
@@ -185,11 +180,3 @@ Tiếp theo, hãy cân nhắc khám phá các tính năng bổ sung của Aspose
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí [đây](https://releases.aspose.com/email/net/).
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Truy cập diễn đàn Aspose để được hỗ trợ tại [liên kết này](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

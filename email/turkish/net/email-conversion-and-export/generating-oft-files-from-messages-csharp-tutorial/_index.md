@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mesajlardan OFT Dosyaları Oluşturma - C# Eğitimi
-
 
 ## OFT Dosyalarının Oluşturulmasına Giriş
 
@@ -122,11 +115,3 @@ Kesinlikle! Şablonda kendi yer tutucularınızı tanımlayabilir ve bunları C#
 ### Oluşturduğum e-postaların alıcının spam klasörüne gitmemesini nasıl sağlayabilirim?
 
 E-postaların spam olarak işaretlenmesini önlemek için e-posta teslim edilebilirliği için en iyi uygulamaları takip ettiğinizden emin olun. Meşru gönderim uygulamalarını kullanın, aşırı bağlantılardan kaçının ve uygun gönderici bilgilerini ekleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET'te Aspose.Email ile Varsayılan Metin Kodlamasını Ayarlama: Eksiksiz Kılavuzunuz
 
 ## giriiş
@@ -180,11 +175,3 @@ Seçtiğiniz kodlamanın içeriğinizdeki tüm karakterleri desteklediğinden em
 - **Geçici Lisans:** [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 
 Bu kılavuzu takip ederek, artık Aspose.Email for .NET kullanarak e-posta uygulamalarınızda metin kodlamasını uygulamak ve optimize etmek için iyi bir donanıma sahipsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

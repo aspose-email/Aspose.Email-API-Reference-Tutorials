@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email के साथ .NET में आवर्ती MAPI कार्यों को कैसे कार्यान्वित और प्रबंधित करें
 
 ## परिचय
@@ -223,11 +218,3 @@ Aspose.Email का उपयोग करते समय इष्टतम �
 ### अगले कदम
 - विभिन्न पुनरावृत्ति विन्यासों के साथ प्रयोग करें।
 - अधिक उन्नत सुविधाओं के लिए Aspose.Email के विस्तृत दस्तावेज़ देखें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

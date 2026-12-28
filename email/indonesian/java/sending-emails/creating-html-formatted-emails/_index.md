@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Email Berformat HTML dengan Aspose.Email
-
 
 ## Perkenalan
 
@@ -128,13 +121,3 @@ Ya, Aspose.Email untuk Java cocok untuk membuat email HTML sederhana dan komplek
 Aspose.Email untuk Java menawarkan fitur untuk menangani pemberitahuan status pengiriman email (DSN) dan melacak pengiriman email. Anda dapat menerapkan logika untuk melacak email yang dibuka, email yang tidak terkirim, dan kejadian terkait pengiriman lainnya.
 ### Di mana saya dapat menemukan sumber daya dan dokumentasi tambahan untuk Aspose.Email untuk Java?
 Anda dapat menemukan dokumentasi, tutorial, dan contoh yang lengkap di halaman dokumentasi API Aspose.Email untuk Java: [Dokumentasi API Aspose.Email untuk Java](https://reference.aspose.com/email/java/)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

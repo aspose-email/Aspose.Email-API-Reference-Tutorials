@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak se připojit a spravovat poštovní schránky Exchange pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -195,11 +190,3 @@ A5: Bezplatná zkušební verze umožňuje omezené funkce. Chcete-li odemknout 
 - **Stáhnout**: [Nejnovější verze na GitHubu](https://releases.aspose.com/email/net/)
 - **Nákup**: [Koupit licenci](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**: [Vyzkoušejte Aspose.Email](https://downloads.aspose.com/email-net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

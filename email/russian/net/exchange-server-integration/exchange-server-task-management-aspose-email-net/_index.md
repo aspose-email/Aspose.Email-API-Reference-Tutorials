@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Управление основными задачами на сервере Exchange с использованием Aspose.Email для .NET
 
 Эффективное управление задачами необходимо в любой деловой обстановке, особенно при работе с обширной электронной почтой и планированием. Это всеобъемлющее руководство покажет, как использовать Aspose.Email для .NET для оптимизации управления задачами на сервере Exchange.
@@ -176,11 +171,3 @@ Install-Package Aspose.Email
 - **Бесплатная пробная версия**Начните с бесплатной пробной версии, чтобы оценить возможности [эта ссылка](https://releases.aspose.com/email/net/).
 - **Временная лицензия**: Получите временную лицензию для расширенного тестирования от [здесь](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Нужна помощь? Присоединяйтесь к форумам сообщества Aspose или свяжитесь со службой поддержки напрямую.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

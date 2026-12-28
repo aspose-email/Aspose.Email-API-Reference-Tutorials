@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beágyazott mellékletek kinyerése MSG fájlokból C# használatával
-
 
 ## Bevezetés a beágyazott mellékletekbe
 
@@ -111,11 +104,3 @@ Igen, az Aspose.Email egy kereskedelmi célú könyvtár. Részletes licencelés
 ### Hol találok további példákat és dokumentációt?
 
 Részletes példákat és dokumentációt talál az Aspose.Email .NET-hez való használatáról a következő helyen: [dokumentáció](https://reference.aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email के साथ HTML-स्वरूपित ईमेल बनाना
-
 
 ## परिचय
 
@@ -128,13 +121,3 @@ Aspose.Email for Java SMTP के ज़रिए ईमेल भेजने �
 Aspose.Email for Java ईमेल डिलीवरी स्टेटस नोटिफिकेशन (DSN) को संभालने और ईमेल डिलीवरी को ट्रैक करने के लिए सुविधाएँ प्रदान करता है। आप ईमेल ओपन, बाउंस और अन्य डिलीवरी-संबंधित घटनाओं को ट्रैक करने के लिए तर्क लागू कर सकते हैं।
 ### मैं Java के लिए Aspose.Email के लिए अतिरिक्त संसाधन और दस्तावेज़ कहां पा सकता हूं?
 आप Aspose.Email for Java API प्रलेखन पृष्ठ पर व्यापक प्रलेखन, ट्यूटोरियल और उदाहरण पा सकते हैं: [Aspose.Email for Java API दस्तावेज़ीकरण](https://reference.aspose.com/email/java/)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

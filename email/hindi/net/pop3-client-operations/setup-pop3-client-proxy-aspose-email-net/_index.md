@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके प्रॉक्सी के साथ POP3 क्लाइंट कैसे सेट करें
 
 ## परिचय
@@ -157,11 +152,3 @@ A5: POP3 इंटरैक्शन का अनुकरण करने क�
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस](https://releases.aspose.com/email/net/)
 
 आज ही Aspose.Email के साथ अपनी यात्रा शुरू करें, और .NET अनुप्रयोगों के भीतर ईमेल संचार की पूरी क्षमता को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

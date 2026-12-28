@@ -62,11 +62,6 @@ url: /tr/java/email-conversion-rendering/convert-vcf-mhtml-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # VCF Kişileri MHTML'ye Aspose.Email for Java Kullanarak Nasıl Dönüştürülür
 
 ## Giriş
@@ -222,15 +217,6 @@ MailMessage eml = msg.toMailMessage(op);
 - [EML'yi MHT/MHTML'ye Aspose.Email for Java Kullanarak Dönüştürme: Kapsamlı Rehber](/email/java/email-conversion-rendering/email-conversion-eml-to-mht-aspose-email-java/)
 - [E-postaları MHTML Olarak Yükleme ve Kaydetme Aspose.Email for Java Kullanarak: Kapsamlı Rehber](/email/java/email-message-operations/load-save-emails-mhtml-aspose-java/)
 - [Exchange Server Kişilerini Aspose.Email for Java ile Yönetme: Tam Rehber](/email/java/exchange-server-integration/exchange-server-contact-management-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 MhtSaveOptions mhtSaveOptions = new MhtSaveOptions();

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ekstrak Properti MAPI dari File MSG Menggunakan Aspose.Email untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -138,11 +133,3 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara mengam
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Siap menerapkan solusi ini dalam proyek Anda? Pelajari dokumentasinya dan mulai membuat kode hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

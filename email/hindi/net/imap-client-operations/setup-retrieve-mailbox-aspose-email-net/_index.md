@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP क्लाइंट के लिए Aspose.Email .NET का उपयोग करके मेलबॉक्स जानकारी कैसे सेट करें और प्राप्त करें
 
 ## परिचय
@@ -174,11 +169,3 @@ A5: पहले दिखाए गए .NET CLI या पैकेज मै�
 - **मुफ्त परीक्षण:** [Aspose.Email आज़माएँ](https://releases.aspose.com/email/net/)
 - **अस्थायी लाइसेंस:** [यहां अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच:** [Aspose समर्थन](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

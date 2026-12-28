@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#テクニック - HTML本文をプレーンテキストに変換する
-
 
 今日のデジタル時代において、電子メールによるコミュニケーションは、私たちの個人生活と仕事生活において重要な役割を果たしています。多くの場合、電子メールは見栄えを良くするためにHTML形式のコンテンツを含んでいます。しかし、メールのHTML本文からプレーンテキストを抽出しなければならない状況もあります。この記事では、C#、Aspose.Email、Aspose.Words for .NETを使用して、このタスクを効率的に実現する手順を説明します。
 
@@ -83,11 +76,3 @@ A4: はい、Aspose.Email は電子メール自動化のための広範な機能
 A5: APIドキュメントとリソースはAsposeのウェブサイトでご覧いただけます。 [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/) そして [https://reference.aspose.com/words/net/](https://reference。aspose.com/words/net/).
 
 HTMLメールの内容をプレーンテキストに変換する技術を習得したら、C#でメール処理機能を強化できます。コーディングを楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

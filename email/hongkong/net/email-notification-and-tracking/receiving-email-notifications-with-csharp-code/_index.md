@@ -7,15 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 程式碼接收電子郵件通知
-
-
 
 在數位時代，溝通至關重要，而電子郵件仍然是最受歡迎的訊息交換方式之一。作為開發人員，您可能需要在應用程式中發送和接收電子郵件通知。在本逐步教學中，我們將探索如何使用 Aspose.Email for .NET 在 C# 中接收電子郵件通知。
 
@@ -96,11 +88,3 @@ client.Send(msg);
    Aspose.Email 對您可以發送或接收的電子郵件數量沒有嚴格的限制，但可能會受到您的電子郵件伺服器的限制。
 
 以上就是我們關於使用 Aspose.Email for .NET 在 C# 中接收電子郵件通知的教學。希望本指南能夠幫助您在應用程式中實現電子郵件通知。 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

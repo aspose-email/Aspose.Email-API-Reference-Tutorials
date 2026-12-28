@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email을 사용하여 배포 목록 만들기
 
 ## 소개
@@ -156,11 +151,3 @@ dlist.save(outputDir + "/distlist_out.msg");
 - **구입**: 상업적 사용을 위해 전체 라이센스를 구매하는 것을 고려하세요. [Aspose 구매 페이지](https://purchase.aspose.com/buy).
 - **무료 체험판 및 임시 라이센스**: 각 링크에서 제공되는 무료 또는 임시 라이센스로 사용해 보세요.
 - **지원하다**: 커뮤니티에 가입하여 지원을 받으세요 [Aspose 포럼](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

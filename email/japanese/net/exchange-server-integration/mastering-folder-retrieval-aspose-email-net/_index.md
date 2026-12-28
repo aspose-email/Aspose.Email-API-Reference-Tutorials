@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用した Exchange Server からの効率的なフォルダー取得
 ## 導入
 .NET を使用して Exchange Server のフォルダー情報を効率的に管理および取得したいとお考えですか？エンタープライズレベルのメールソリューションを開発されている方でも、システムパフォーマンスの最適化を目指す方でも、ページングサポートを使用してフォルダー情報を取得することでワークフローを効率化できます。このガイドでは、Aspose.Email for .NET が Microsoft Exchange Server とのシームレスな連携を実現する仕組みを詳しく説明し、フォルダー情報の効率的な取得に焦点を当てます。
@@ -126,11 +121,3 @@ Aspose.Email を使用する場合は、パフォーマンスの最適化を考�
 - [無料トライアル](https://releases.aspose.com/email/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

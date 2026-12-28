@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man konfigurerar en HTTP-proxy för SMTP i .NET med hjälp av Aspose.Email
 ## Introduktion
 Att skicka e-post programmatiskt är viktigt för företag och utvecklare, särskilt när nätverksrestriktioner kräver användning av proxyservrar. Den här guiden guidar dig genom hur du konfigurerar en HTTP-proxy med Aspose.Email-biblioteket i dina .NET-applikationer, vilket säkerställer sömlös e-postkommunikation även bakom restriktiva nätverk.
@@ -148,11 +143,3 @@ För att ytterligare förbättra dina färdigheter kan du överväga att utforsk
 - [Gratis provperiod](https://releases.aspose.com/email/net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Samhällsstöd](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

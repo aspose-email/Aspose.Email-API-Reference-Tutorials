@@ -37,12 +37,6 @@ url: /tr/java/customizing-email-headers/setting-priority-and-importance-headers/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email ile Öncelik ve Önem Başlıklarını Nasıl Ayarlarsınız
 
 Bu kapsamlı öğreticide, Aspose.Email kullanarak Java e-posta mesajlarınızda öncelik ve önem başlıklarını **nasıl ayarlayacağınızı öğreneceksiniz**. Zaman açısından kritik iş teklifleri için **yüksek öncelikli e-posta göndermeniz** gerekebilir ya da sadece bir mesajı önemli olarak işaretlemek isteyebilirsiniz, aşağıdaki adımlar sizi tüm süreçten—proje kurulumundan son mesajın gönderilmesine kadar—geçirir.
@@ -156,11 +150,3 @@ C: `mailMessage.getAttachments().add(new Attachment("filePath"))` metodunu kulla
 - [Java'da Aspose.Email ile E-posta Başlıklarını Özelleştirme: Tam Kılavuz](/email/java/message-formatting-customization/customize-email-headers-java-aspose-email/)
 - [Aspose.Email Java'da Uzmanlaşma: Özel E-posta Başlıkları Ayarlama ve SMTP ile E-posta Gönderme](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [Aspose.Email for Java: SMTP ile E-posta Oluşturma ve Gönderme Kapsamlı Kılavuzu](/email/java/smtp-client-operations/aspose-email-java-create-send-emails/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

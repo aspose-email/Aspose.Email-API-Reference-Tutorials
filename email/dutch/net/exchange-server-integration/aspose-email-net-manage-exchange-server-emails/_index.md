@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mails beheren op Exchange Server met Aspose.Email .NET
 
 ## Invoering
@@ -172,11 +167,3 @@ Ontdek de extra functies van Aspose.Email, zoals agenda-integratie of contactbeh
 - **Licenties kopen:** Verkrijg een permanente licentie via [Aankooppagina](https://purchase.aspose.com/buy).
 - **Gratis proefperiode:** Begin met een gratis proefperiode om de functies te evalueren [Gratis proefperiodes](https://releases.aspose.com/email/net/).
 - **Tijdelijke licentie:** Vraag een tijdelijke licentie aan voor volledige toegang tijdens de evaluatie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

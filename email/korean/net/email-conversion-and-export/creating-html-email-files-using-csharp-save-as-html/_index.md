@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#을 사용하여 HTML 이메일 파일 만들기 - HTML로 저장
-
 
 ## HTML 이메일 파일 생성 소개
 
@@ -121,11 +114,3 @@ C#과 Aspose.Email for .NET을 사용하여 HTML 이메일 파일을 만들면 �
 ### 더 많은 예와 문서는 어디에서 찾을 수 있나요?
 
 포괄적인 예제와 자세한 설명서를 탐색할 수 있습니다. [Aspose.Email 문서](https://reference.aspose.com/email/net) 페이지.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

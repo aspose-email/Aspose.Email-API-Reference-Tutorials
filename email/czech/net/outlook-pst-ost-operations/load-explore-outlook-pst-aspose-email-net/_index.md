@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládání souborů PST aplikace Outlook pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -204,11 +199,3 @@ A5: Aspose.Email podporuje soubory PST s ANSI i Unicode, ale pokud narazíte na 
 - **Bezplatná zkušební verze:** [Bezplatná zkušební verze e-mailu Aspose](https://releases.aspose.com/email/net/)
 - **Dočasná licence:** [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [Fórum Aspose - Podpora a diskuse komunity](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

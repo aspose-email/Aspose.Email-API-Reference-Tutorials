@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo validar direcciones de correo electrónico con Aspose.Email para .NET: una guía completa
 
 ## Introducción
@@ -162,11 +157,3 @@ Los próximos pasos incluyen explorar funcionalidades adicionales de la API de A
 - **Apoyo**: [Foro de correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
 
 Esta guía le proporciona las herramientas para implementar y aprovechar eficazmente la validación de correo electrónico en sus aplicaciones .NET con Aspose.Email. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

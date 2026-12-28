@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ajouter des messages MAPI en masse à des fichiers PST avec Aspose.Email pour .NET : guide complet
 
 ## Introduction
@@ -210,11 +205,3 @@ En suivant ce guide, vous avez appris à gérer et traiter efficacement de grand
 - **Essai gratuit**: [Commencez avec un essai gratuit](https://releases.aspose.com/email/net/)
 - **Licence temporaire**: [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum de messagerie Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

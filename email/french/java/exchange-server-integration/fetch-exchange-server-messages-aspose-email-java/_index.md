@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment récupérer et énumérer les messages d'un serveur Exchange à l'aide d'Aspose.Email pour Java
 
 ## Introduction
@@ -183,11 +178,3 @@ Les prochaines étapes incluent l'exploration d'autres fonctionnalités d'Aspose
 - **Essai gratuit :** [Commencez avec un essai gratuit](https://releases.aspose.com/email/java/)
 - **Licence temporaire :** [Demandez ici](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** [Posez des questions et partagez vos connaissances](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

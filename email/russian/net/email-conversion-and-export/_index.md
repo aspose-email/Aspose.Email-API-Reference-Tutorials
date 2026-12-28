@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Изучение преобразования и экспорта электронной почты
-
 
 ## Введение
 
@@ -47,11 +40,3 @@
 Узнайте, как создавать файлы электронной почты HTML с помощью C# и Aspose.Email для .NET. Пошаговое руководство с исходным кодом для бесшовной настройки электронной почты.
 ### [Создание файлов OFT из сообщений — учебник по C#](./generating-oft-files-from-messages-csharp-tutorial/)
 Узнайте, как создавать файлы OFT из сообщений с помощью Aspose.Email для .NET. Пошаговое руководство с исходным кодом для эффективного создания шаблонов электронной почты.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan küldjünk e-maileket SMTP-n keresztül az Aspose.Email for Java használatával
 
 ## Bevezetés
@@ -174,11 +169,3 @@ következő lépéshez fedezze fel az Aspose.Email for Java által kínált tov�
 - [Ingyenes próbaverzió letöltése](https://releases.aspose.com/email/java/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Közösségi Támogatási Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wydajny system poczty e-mail w Javie przy użyciu Aspose.Email
 ## Operacje klienta SMTP
 **Aktualny adres URL SEO:** wydajny-system-pocztowy-java-aspose-konfiguracja-poczty-smtp
@@ -161,11 +156,3 @@ A: Oprócz protokołu TLS można skonfigurować klienta dla protokołu SSL lub n
 - **Wsparcie:** [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
 
 Teraz, gdy dysponujesz wiedzą i narzędziami, możesz już dziś rozpocząć optymalizację procesu wysyłania wiadomości e-mail w języku Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

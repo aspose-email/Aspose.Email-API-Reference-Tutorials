@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak MapiTasks Oluşturun ve Yapılandırın
 
 ## giriiş
@@ -144,11 +139,3 @@ Daha fazla bilgi ve destek için:
 - **Destek Forumu:** [Aspose E-posta Topluluğuna Katılın](https://forum.aspose.com/c/email/10)
 
 Görevleri Aspose.Email for .NET ile uygulamak üretkenlik çözümlerinizi yükseltebilir. Bu güçlü araca dalın ve bugün tüm potansiyelini keşfedin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

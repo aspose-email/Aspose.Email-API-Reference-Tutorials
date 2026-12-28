@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestione efficiente della posta elettronica IMAP in Java utilizzando Aspose.Email: una guida al recupero e alla visualizzazione paginati
 
 ## Introduzione
@@ -166,11 +161,3 @@ Pronti a provarlo? Implementate ciò che avete imparato oggi in un progetto di p
 - **Prova gratuita**: [Prove gratuite di Aspose](https://releases.aspose.com/email/java/)
 - **Licenza temporanea**: [Acquisire la licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum Aspose per il supporto](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

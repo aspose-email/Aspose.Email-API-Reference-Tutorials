@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 电子邮件安全：使用 Aspose.Email .NET 加密和解密电子邮件
 
 ## 掌握电子邮件安全：使用 Aspose.Email for .NET 加密和解密电子邮件的综合指南
@@ -177,11 +172,3 @@ Aspose.Email 的功能远不止本基础教程。以下是一些实际应用：
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 遵循本指南，您可以确保您的电子邮件通信安全无虞，并符合最高的数据保护标准。立即开始加密和解密，保护您的数字通信！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

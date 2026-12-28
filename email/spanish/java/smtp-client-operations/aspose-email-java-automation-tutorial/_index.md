@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la automatización del correo electrónico con Aspose.Email para Java: Envío y sincronización de mensajes
 
 ## Introducción
@@ -163,11 +158,3 @@ A estas alturas, ya deberías tener un conocimiento sólido de cómo usar Aspose
 - [Prueba gratuita y licencia temporal](https://releases.aspose.com/email/java/)
 
 Siguiendo esta guía, podrá aprovechar al máximo el potencial de Aspose.Email Java para automatizar sus procesos de correo electrónico de forma eficiente. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

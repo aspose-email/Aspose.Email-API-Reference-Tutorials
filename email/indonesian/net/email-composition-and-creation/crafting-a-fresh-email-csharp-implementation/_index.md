@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Email Baru - Implementasi C#
 
-
 Dalam dunia komunikasi modern, email tetap menjadi metode korespondensi yang utama. Menyusun dan mengirim email secara terprogram dapat sangat menyederhanakan berbagai proses bisnis, seperti mengirim pemberitahuan transaksional, kampanye pemasaran, dan banyak lagi. Dalam artikel ini, kita akan membahas cara membuat email baru menggunakan C# dengan bantuan pustaka Aspose.Email for .NET. Kita akan membahas semuanya langkah demi langkah, mulai dari menyiapkan lingkungan hingga mengirim email, lengkap dengan contoh kode sumber.
-
 
 ## Prasyarat
 
@@ -114,11 +106,3 @@ Tentu saja! Aspose.Email bersifat serbaguna dan dapat digunakan untuk kebutuhan 
 ### Bisakah saya mengirim email berformat HTML menggunakan Aspose.Email?
 
 Tentu saja! Anda dapat membuat dan mengirim email berformat HTML menggunakan `HtmlBody` milik `MailMessage` kelas. Ini memungkinkan Anda untuk menyertakan konten dan gaya yang kaya dalam email Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

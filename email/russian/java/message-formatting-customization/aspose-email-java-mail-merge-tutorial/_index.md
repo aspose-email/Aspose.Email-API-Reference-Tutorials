@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение почтовых рассылок на Java: создание персонализированных писем с помощью Aspose.Email
 
 ## Введение
@@ -225,11 +220,3 @@ try {
 - [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
 
 Сделайте следующий шаг и начните внедрять персонализированные решения для электронной почты с помощью Aspose.Email для Java уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit e-mail pomocí Aspose.Email pro .NET: Podrobný návod
 
 ## Zavedení
@@ -174,11 +169,3 @@ Pro další pomoc a podrobné informace navštivte tyto zdroje:
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
 
 Začněte s tvorbou vlastních řešení pro správu e-mailů ještě dnes s Aspose.Email pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

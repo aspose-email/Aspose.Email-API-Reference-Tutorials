@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email을 사용하여 Exchange Server 연락처 관리: 완전한 가이드
 
 오늘날 상호 연결된 세상에서 연락처를 효율적으로 관리하는 것은 기업과 개인 모두에게 필수적입니다. 이메일 중심 커뮤니케이션을 위해서는 Exchange 서버에서 원활한 연락처 관리가 필수적입니다. 이 가이드에서는 Aspose.Email for Java를 사용하여 Exchange 서버에 연결하고, 새 연락처를 생성하고, 전화번호, 관련 인물, URL, 이메일 등 포괄적인 정보를 입력하는 방법을 안내합니다.
@@ -262,11 +257,3 @@ Exchange 서버와 함께 Aspose.Email for Java를 사용하면 다양한 실제
 - "Exchange Server 연락처 관리"
 - "Aspose.Email Java 라이브러리"
 - "Exchange 서버 통합"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

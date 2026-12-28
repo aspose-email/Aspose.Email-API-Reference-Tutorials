@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine o gerenciamento de e-mail com Aspose.Email .NET: crie, adicione e gerencie sinalizadores personalizados em caixas de correio IMAP
 
 No mundo digital acelerado de hoje, gerenciar e-mails com eficiência por meio de um servidor IMAP é crucial tanto para pessoas físicas quanto jurídicas. Este tutorial orienta você a aproveitar o poder do Aspose.Email para .NET para criar, anexar e gerenciar sinalizadores personalizados em mensagens de e-mail em uma caixa de correio IMAP. Seja para automatizar seu fluxo de trabalho de e-mail ou garantir uma comunicação fluida, este guia fornece etapas abrangentes com exemplos práticos.
@@ -206,11 +201,3 @@ A5: Visite o [Documentação do Aspose.Email .NET](https://reference.aspose.com/
 - **Fórum de Suporte**: [Suporte por e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Embarque em sua jornada para dominar o gerenciamento de e-mail com o Aspose.Email para .NET e transforme a maneira como você lida com e-mails em sua organização.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

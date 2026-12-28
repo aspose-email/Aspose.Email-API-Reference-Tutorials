@@ -85,10 +85,6 @@ url: /zh-hant/java/calendar-appointments/aspose-email-java-task-management/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Email for Java 列出任務
 
 ## 介紹
@@ -291,11 +287,3 @@ for (int i = 0; i < iTasksCount; i++) {
 - [使用 Aspose.Email for Java 在 Microsoft Exchange 中建立任務：完整指南](/email/java/exchange-server-integration/create-tasks-exchange-aspose-email-java/)
 - [如何在 Java 中使用 Aspose.Email 連接 Exchange 伺服器：逐步指南](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [使用 Aspose.Email for Java 管理 Exchange 約會：完整指南](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

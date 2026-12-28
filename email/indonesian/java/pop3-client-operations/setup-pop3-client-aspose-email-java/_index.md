@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyiapkan Klien POP3 di Java Menggunakan Pustaka Aspose.Email
 
 ## Perkenalan
@@ -160,11 +155,3 @@ Cobalah menerapkan solusi ini dalam proyek Anda hari ini, dan jelajahi potensi p
 - **Lisensi Sementara**: [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 
 Dengan sumber daya ini, Anda siap untuk mulai mengintegrasikan dan mengoptimalkan penanganan email di aplikasi Java Anda menggunakan Aspose.Email. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

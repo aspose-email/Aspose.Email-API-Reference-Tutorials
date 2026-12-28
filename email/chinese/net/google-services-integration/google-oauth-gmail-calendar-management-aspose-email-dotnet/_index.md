@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Google OAuth 身份验证并使用 Aspose.Email for .NET 管理 Gmail 日历
 
 ## 介绍
@@ -176,11 +171,3 @@ Appointment app4 = client.UpdateAppointment(calendarId, app3);
 - **支持**： [Aspose 电子邮件论坛](https://forum.aspose.com/c/email/10)
 
 掌握这些知识后，您现在就可以在项目中充分发挥 Aspose.Email for .NET 的潜力了。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

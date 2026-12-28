@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efficiënt e-mailbeheer: berichten opsommen met paginering in EWS met Aspose.Email voor .NET
 
 ## Invoering
@@ -147,11 +142,3 @@ Werk uw `IEWSClient` instantie met de nieuwe URL om de connectiviteit te behoude
 - **Steun**: Bezoek de [Aspose Forum voor e-mail](https://forum.aspose.com/c/email/10)
 
 Ga aan de slag met het beheersen van e-mailbeheer met Aspose.Email voor .NET en transformeer de manier waarop u grote datasets in uw toepassingen verwerkt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

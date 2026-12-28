@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man extraherar "Content-Description" från e-postbilagor med hjälp av Aspose.Email för .NET
 
 ## Introduktion
@@ -131,11 +126,3 @@ Den här handledningen guidade dig genom hur du extraherar rubriken 'Content-Des
 - **Gratis provperiod**: [Testa Aspose.Email gratis](https://releases.aspose.com/email/net/)
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose e-postsupportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

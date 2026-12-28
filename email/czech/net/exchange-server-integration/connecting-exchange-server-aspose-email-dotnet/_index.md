@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Připojení k serveru Microsoft Exchange pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -178,11 +173,3 @@ A5: Ano, Aspose.Email podporuje více protokolů, jako jsou IMAP, POP3 a SMTP, p
 - **Bezplatná zkušební verze**: [Bezplatné zkušební verze e-mailů Aspose](https://releases.aspose.com/email/net/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum Aspose - e-mailová sekce](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

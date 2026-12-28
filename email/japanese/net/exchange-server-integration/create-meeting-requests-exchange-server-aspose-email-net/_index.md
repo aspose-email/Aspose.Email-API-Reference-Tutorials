@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して Exchange Server 経由で会議出席依頼を作成し送信する方法
 
 今日のめまぐるしく変化するビジネス環境において、効率的なコミュニケーションは不可欠です。Exchangeサーバーを介して会議を管理することで、ワークフローを大幅に効率化できます。このチュートリアルでは、WebDAVプロトコルを使用してExchangeサーバーに接続し、Aspose.Email for .NETを使用して会議出席依頼を作成・送信する方法を説明します。
@@ -208,11 +203,3 @@ WebDAVを使用してExchangeサーバーに接続し、会議出席依頼を作
 - [サポート](https://forum.aspose.com/c/email/10)
 
 これらのリソースを活用することで、Aspose.Email の機能をさらに深く理解し、プロジェクトに実装することができます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

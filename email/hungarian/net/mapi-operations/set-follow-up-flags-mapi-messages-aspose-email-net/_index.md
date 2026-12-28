@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan állítsunk be követő jelzőket MAPI üzenetekhez az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -172,11 +167,3 @@ A4: Az ütemezési problémák elkerülése érdekében győződjön meg arról,
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Ezt az útmutatót követve hatékony nyomonkövetési lehetőségekkel bővítheti e-mail alkalmazásait az Aspose.Email for .NET segítségével. Próbálja ki ezeket a lépéseket a következő projektjében, hogy első kézből tapasztalja meg az előnyöket!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

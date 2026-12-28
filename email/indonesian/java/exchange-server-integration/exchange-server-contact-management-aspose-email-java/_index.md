@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kelola Kontak Exchange Server dengan Aspose.Email untuk Java
 
 Ingin meningkatkan pengelolaan email Anda dengan menghubungkan dan mengelola kontak secara lancar di server Exchange menggunakan Java? Panduan lengkap ini akan memandu Anda memanfaatkan pustaka Aspose.Email yang canggih untuk menyelesaikan tugas-tugas ini secara efektif.
@@ -29,7 +24,6 @@ Sebelum terjun ke implementasi, pastikan Anda memiliki:
 ### Pustaka dan Versi yang Diperlukan
 - **Aspose.Email untuk Java** versi pustaka 25.4 (atau yang lebih baru).
   
-
 ### Pengaturan Lingkungan
 - Pastikan Java Development Kit (JDK) terinstal, sebaiknya JDK16 agar sesuai dengan konfigurasi dependensi kita.
 - Siapkan proyek Maven di IDE pilihan Anda.
@@ -65,11 +59,3 @@ public class Main {
         IEWSClient client = EWSClient.getEWSClient(
             "https://pertukaran.domain.com/exchangeews/Exchange.asmx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

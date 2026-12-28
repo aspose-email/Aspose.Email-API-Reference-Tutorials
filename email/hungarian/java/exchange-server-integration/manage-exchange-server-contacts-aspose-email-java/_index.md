@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server-kapcsolatok kezelése az Aspose.Email for Java használatával: Teljes körű útmutató
 
 A mai összekapcsolódó világban a névjegyek hatékony kezelése elengedhetetlen mind a vállalkozások, mind a magánszemélyek számára. Az e-mail-központú kommunikáció zökkenőmentes névjegykezelést tesz szükségessé egy Exchange-kiszolgálón. Ez az útmutató végigvezeti Önt az Aspose.Email for Java használatán, amellyel csatlakozhat egy Exchange-kiszolgálóhoz, új névjegyeket hozhat létre, és feltöltheti őket átfogó adatokkal, például telefonszámokkal, kapcsolódó személyekkel, URL-címekkel és e-mail-címekkel.
@@ -262,11 +257,3 @@ Ezután érdemes lehet az Aspose.Email fejlettebb funkcióit is megvizsgálni, v
 - "Exchange Server-kapcsolatok kezelése"
 - "Aspose.Email Java könyvtár"
 - "Exchange Server integráció"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Accéder et lire les fichiers OLM avec Aspose.Email .NET : Guide complet pour les développeurs
 
 ## Introduction
@@ -161,11 +156,3 @@ A5 : Utilisez le gestionnaire de packages NuGet dans votre IDE ou exécutez `do
 - **Essai gratuit**: [Essayez Aspose Email gratuitement](https://releases.aspose.com/email/net/)
 - **Demande de licence temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Soutien communautaire Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

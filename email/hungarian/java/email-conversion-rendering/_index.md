@@ -14,11 +14,6 @@ url: /hu/java/email-conversion-rendering/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E‑mail átalakítási és megjelenítési útmutatók az Aspose.Email Java számára
 
 Ha gyorsan szeretné **convert EML to MSG** elvégezni, és megőrizni minden mellékletet, formázási részletet és metaadatot, jó helyen jár. Ebben az útmutatóban áttekintjük a **Aspose.Email conversion** leggyakoribb forgatókönyveit, elmagyarázzuk, miért választják a fejlesztők ezt a könyvtárat, és megmutatjuk, hogyan lehet az e‑mail üzeneteket HTML‑re vagy MHTML‑re renderelni, ha szükséges. A végére képes lesz megbízható e‑mail átalakítást integrálni bármely Java alkalmazásba.
@@ -114,11 +109,3 @@ A: Az API minden melléklet streamet átmásolja a célformátum mellékletgyűj
 **Legutóbb frissítve:** 2026-04-11  
 **Tesztelve:** Aspose.Email for Java 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

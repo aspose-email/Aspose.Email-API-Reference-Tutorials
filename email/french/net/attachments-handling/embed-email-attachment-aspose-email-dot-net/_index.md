@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment intégrer un e-mail en pièce jointe avec Aspose.Email pour .NET
 
 ## Introduction
@@ -167,11 +162,3 @@ Inspiré(e) ? Essayez dès aujourd'hui d'appliquer ces solutions à vos projets 
 Explorez ces ressources pour approfondir votre compréhension et tirer le meilleur parti de **Aspose.Email pour .NET**. Si vous avez d'autres questions, visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10) pour obtenir de l'aide.
 
 En suivant ce guide complet, vous serez parfaitement équipé pour implémenter efficacement des fonctionnalités d'intégration d'e-mails dans vos applications. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

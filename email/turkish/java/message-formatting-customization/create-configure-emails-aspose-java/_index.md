@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email Kullanarak E-posta Mesajları Nasıl Oluşturulur ve Yapılandırılır
 
 ## giriiş
@@ -174,11 +169,3 @@ Daha fazlasını keşfetmek için şu bağlantıları kullanabilirsiniz:
 - **Destek**: [Aspose E-posta Forumu](https://forum.aspose.com/c/email/10)
 
 Umarız bu eğitim faydalı olmuştur. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

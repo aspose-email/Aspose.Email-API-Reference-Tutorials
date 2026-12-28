@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI-journaalposten met bijlagen maken in C# met behulp van Aspose.Email .NET
 
 ## Invoering
@@ -145,11 +140,3 @@ Door deze tutorial te volgen, hebt u geleerd hoe u een MAPI-journaal maakt met A
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Door Aspose.Email .NET onder de knie te krijgen, kunt u uw e-mailworkflows stroomlijnen met verbeterde automatisering en organisatie. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

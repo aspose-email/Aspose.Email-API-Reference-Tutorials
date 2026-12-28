@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominar el filtrado de citas en el servicio web de Exchange (EWS) con Aspose.Email para .NET
 
 ## Introducción
@@ -178,11 +173,3 @@ Ya ha aprendido a conectarse a EWS con Aspose.Email para .NET, filtrar citas por
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
 
 Con estos recursos y conocimientos, estará bien preparado para implementar soluciones eficientes de filtrado de citas con Aspose.Email para .NET. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

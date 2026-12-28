@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 활용한 Exchange Server 폴더 관리 마스터하기
 
 Exchange Server 사서함의 폴더를 효과적으로 관리하는 것은 체계적인 이메일 커뮤니케이션과 생산성 향상에 필수적입니다. 이 종합 가이드에서는 Aspose.Email for .NET 라이브러리를 사용하여 Exchange 서버에서 폴더를 생성, 관리 및 삭제하고 강력한 기능을 활용하는 방법을 보여줍니다.
@@ -246,11 +241,3 @@ public class CheckAndDeleteFolders
 - **일괄 처리:** 서버 부하를 줄이기 위해 폴더 작업을 일괄적으로 처리합니다.
 - **오류 처리:** 네트워크 문제 및 무단 액세스에 대한 강력한 오류 처리를 구현합니다.
 - **메모리 관리:** 사용하지 않는 물건은 즉시 폐기하여 자원을 확보하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

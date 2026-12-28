@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verbinding maken met en e-mails weergeven vanaf een IMAP-server met Aspose.Email voor .NET
 
 ## Invoering
@@ -190,11 +185,3 @@ A5: Gebruik paginering of batchverwerkingstechnieken om grote datasets te behere
 - **Gratis proefperiode**: [Aan de slag met een gratis proefperiode](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose E-mail Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

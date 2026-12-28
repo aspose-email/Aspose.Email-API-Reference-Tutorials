@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels sur les opérations sur les fichiers Outlook PST et OST pour Aspose.Email Java
 
 Apprenez à utiliser les fichiers de stockage Microsoft Outlook grâce à nos tutoriels Java complets Aspose.Email. Ces guides détaillés expliquent comment créer, charger et manipuler des fichiers PST et OST, extraire et enregistrer des messages, gérer des dossiers et sous-dossiers, et effectuer des opérations avancées sur les bases de données Outlook par programmation. Chaque tutoriel inclut des exemples de code Java fonctionnels pour des scénarios PST/OST courants, vous aidant à créer des applications capables de traiter et de gérer efficacement les fichiers de stockage personnels Outlook.
@@ -165,11 +160,3 @@ Apprenez à charger et gérer des fichiers PST Outlook avec Aspose.Email pour .N
 - [Forum de messagerie Aspose.](https://forum.aspose.com/c/email)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

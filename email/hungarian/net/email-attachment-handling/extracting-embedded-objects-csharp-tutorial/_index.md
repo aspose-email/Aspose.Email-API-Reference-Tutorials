@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beágyazott objektumok kinyerése - C# oktatóanyag
-
 
 ## Bevezetés a beágyazott objektumok kinyerésébe - C# oktatóanyag
 
@@ -113,11 +106,3 @@ Abszolút! Az Aspose.Email for .NET kompatibilis az ASP.NET webes alkalmazásokk
 ### Hol találok további dokumentációt az Aspose.Emailről?
 
 Az Aspose.Email részletes dokumentációját és kódpéldáit itt találja: [Aspose.Email .NET API-referenciához](https://reference.aspose.com/email/net/) oldal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

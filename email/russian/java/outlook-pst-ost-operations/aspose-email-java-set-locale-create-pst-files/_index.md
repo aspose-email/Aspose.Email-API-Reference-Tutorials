@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как установить локаль и создать PST-файл с помощью Aspose.Email для Java
 
 ## Введение
@@ -153,11 +148,3 @@ Aspose.Email Java универсален. Вот несколько реальн
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии от [Страница бесплатной пробной версии Aspose](https://releases.aspose.com/email/java/).
 - **Временная лицензия**: Получить временную лицензию [здесь](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Присоединяйтесь к сообществу или задавайте вопросы на [Форум Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

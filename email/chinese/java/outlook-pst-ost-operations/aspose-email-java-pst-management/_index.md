@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何实现 Aspose.Email Java：创建和管理 PST 文件
 
 ## 介绍
@@ -208,11 +203,3 @@ pst.dispose();
 - **文档**： [Aspose.Email Java 参考](https://reference.aspose.com/email/java/)
 - **下载 Aspose.Email for Java**： [发布页面](https://releases.aspose.com/email/java/)
 - **购买或试用许可证**： [Aspose 购买](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

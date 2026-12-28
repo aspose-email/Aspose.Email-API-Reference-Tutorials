@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otimize o desempenho do POP3 em Java com Aspose.Email: Guia de conexões múltiplas vs. conexões únicas
 
 ## Introdução
@@ -164,11 +159,3 @@ Os próximos passos podem incluir a integração dessas otimizações em sistema
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Experimente implementar essas estratégias hoje mesmo para otimizar seus processos de recuperação de e-mail e aumentar o desempenho!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

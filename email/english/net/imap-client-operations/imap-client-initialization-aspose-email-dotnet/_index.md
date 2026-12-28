@@ -12,11 +12,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering IMAP Client Initialization and Configuration with Aspose.Email .NET
 
 ## Introduction
@@ -41,7 +36,6 @@ To follow along with this tutorial effectively, ensure a few things are in place
 - A running instance of an IMAP server (e.g., Gmail, Outlook).
 - Proper access credentials for the email account you'll be using with Aspose.Email.
   
-
 ### Knowledge Prerequisites
 - Basic understanding of C# and .NET programming.
 - Familiarity with email protocols, particularly IMAP.
@@ -164,11 +158,3 @@ A5: Common uses include email filtering, automated responses, and integration wi
 - **Free Trial**: [Start a Free Trial](https://releases.aspose.com/email/net/)
 - **Temporary License**: [Request Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

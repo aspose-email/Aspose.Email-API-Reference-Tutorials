@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan hozzunk létre egy naponta ismétlődő MapiTask feladatot az Aspose.Email for .NET segítségével | Lépésről lépésre útmutató
 
 ## Bevezetés
@@ -156,11 +151,3 @@ Készen állsz arra, hogy továbbfejleszd a képességeidet? Próbáld ki ezeket
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Email 批量发送电子邮件
-
 
 ## 介绍
 
@@ -123,7 +116,6 @@ public class BulkEmailSender {
 
 在本指南中，您学习了如何使用 Aspose.Email for Java 批量发送邮件。您可以自定义邮件内容、添加收件人，并高效地将邮件发送给多个收件人，使其成为电子邮件营销和沟通的有力工具。
 
-
 ## 常见问题解答
 
 ### 我可以使用 Aspose.Email for Java 向大量收件人发送电子邮件吗？
@@ -140,11 +132,3 @@ public class BulkEmailSender {
 
 ### 如何处理批量发送中退回或失败的电子邮件？
    Aspose.Email 提供处理投递状态通知 (DSN) 和跟踪电子邮件投递状态的功能。您可以根据需要实现逻辑来处理退回或失败的电子邮件。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

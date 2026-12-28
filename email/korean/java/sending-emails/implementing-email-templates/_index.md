@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email을 사용하여 이메일 템플릿 구현
-
 
 ## 소개
 
@@ -130,12 +123,3 @@ public class EmailTemplate {
 
 ### 6. 효과적인 이메일 템플릿을 디자인하는 모범 사례가 있나요?
    - 네, 반응형 디자인, 과도한 이미지 사용 자제, 다양한 이메일 클라이언트 최적화 등 이메일 템플릿 디자인 모범 사례가 있습니다. 템플릿을 만들 때 이러한 사항들을 고려하세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # الدليل الشامل: إعداد عميل IMAP باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -198,11 +193,3 @@ A4: تأكد من استخدام المنافذ الآمنة (على سبيل ا
 - **منتدى الدعم**: [اطرح الأسئلة](https://forum.aspose.com/c/email/10)
 
 نأمل أن يساعدك هذا الدليل في تنفيذ وإدارة رسائل البريد الإلكتروني بكفاءة باستخدام Aspose.Email لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

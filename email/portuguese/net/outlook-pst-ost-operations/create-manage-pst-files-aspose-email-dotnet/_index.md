@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crie e gerencie arquivos PST usando o Aspose.Email para .NET: um guia completo
 
 ## Introdução
@@ -185,11 +180,3 @@ Pronto para colocar seus novos conhecimentos em prática? Experimente implementa
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Este guia deve servir como uma introdução abrangente ao gerenciamento de arquivos PST usando o Aspose.Email para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

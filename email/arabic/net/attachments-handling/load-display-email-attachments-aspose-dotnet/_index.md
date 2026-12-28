@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل وعرض مرفقات البريد الإلكتروني باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -136,11 +131,3 @@ foreach (Attachment attachment in message.Attachments)
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 استكشف هذه الموارد لتعزيز معرفتك وقدراتك مع Aspose.Email لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

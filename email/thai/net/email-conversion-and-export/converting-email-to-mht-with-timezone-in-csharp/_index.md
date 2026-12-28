@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแปลงอีเมลเป็น MHT ด้วยโซนเวลาใน C#
-
 
 ## บทนำสู่การแปลงอีเมล อีเมลไปยัง MHT พร้อมโซนเวลา
 
@@ -113,11 +106,3 @@ Aspose.Email สำหรับ .NET ช่วยลดความซับซ�
 ### ฉันจะดาวน์โหลด Aspose.Email สำหรับ .NET เวอร์ชันล่าสุดได้อย่างไร
 
 คุณสามารถดาวน์โหลดเวอร์ชันล่าสุดได้จากหน้าเผยแพร่: [ดาวน์โหลด Aspose.Email สำหรับ .NET](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

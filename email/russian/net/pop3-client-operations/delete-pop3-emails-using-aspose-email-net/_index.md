@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как удалить электронные письма POP3 по индексу с помощью Aspose.Email для .NET
 
 ## Введение
@@ -145,11 +140,3 @@ A5: Несмотря на эффективность Aspose.Email, помнит�
 - **Форум поддержки**: [Поддержка по электронной почте Aspose](https://forum.aspose.com/c/email/10)
 
 Внедрите это решение в свои проекты .NET, чтобы эффективно управлять входящими сообщениями электронной почты и изучить дополнительные возможности, предлагаемые Aspose.Email для .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bezpieczne pobieranie wiadomości e-mail za pomocą klienta .NET IMAP przy użyciu Aspose.Email
 
 ## Wstęp
@@ -170,11 +165,3 @@ Następne kroki: Eksperymentuj, integrując konfigurację klienta IMAP z istniej
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Wykorzystaj potencjał Aspose.Email dla .NET i zrewolucjonizuj sposób obsługi komunikacji e-mailowej w swoich aplikacjach!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

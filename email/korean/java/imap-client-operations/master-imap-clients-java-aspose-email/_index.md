@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 Java에서 IMAP 클라이언트 마스터하기
 
 ## 소개
@@ -206,11 +201,3 @@ Java 이메일 자동화를 한 단계 더 발전시킬 준비가 되셨나요? 
 
 3. **이 설정을 Gmail 계정에도 사용할 수 있나요?**
    네, 하지만 Google 계정 설정에서 '보안 수준이 낮은 앱 허용'을 활성화하거나 OAuth 2.0 인증을 사용해야 합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

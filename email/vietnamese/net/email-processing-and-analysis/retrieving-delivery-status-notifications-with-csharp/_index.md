@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lấy thông báo trạng thái giao hàng bằng C#
-
 
 Trong thế giới giao tiếp qua email với nhịp độ nhanh, việc đảm bảo rằng các email bạn đã gửi được gửi thành công là rất quan trọng. Một cách để theo dõi trạng thái gửi email của bạn là sử dụng Aspose.Email cho C#. Trong hướng dẫn toàn diện này, chúng tôi sẽ hướng dẫn bạn quy trình truy xuất thông báo trạng thái gửi (DSN) bằng C# bằng thư viện Aspose.Email mạnh mẽ.
 
@@ -54,7 +47,6 @@ var message = new MailMessage("sender@example.com", "recipient@example.com", "Su
 message.DeliveryNotificationOptions = DeliveryNotificationOptions.OnSuccess | DeliveryNotificationOptions.OnFailure;
 ```
 
-
 ## 8. Tùy chỉnh Xử lý DSN
 
 Aspose.Email cho phép bạn tùy chỉnh cách xử lý DSN để phù hợp với nhu cầu của ứng dụng. Bạn có thể trích xuất thông tin chi tiết từ DSN và thực hiện các hành động phù hợp.
@@ -79,11 +71,3 @@ A5: Ghé thăm [Aspose.Email cho tài liệu API C#](https://reference.aspose.co
 ### 10. Kết luận
 
 Trong hướng dẫn này, chúng tôi đã khám phá cách lấy thông báo trạng thái gửi bằng C# bằng Aspose.Email cho C#. Theo dõi việc gửi email của bạn là điều cần thiết để giao tiếp hiệu quả và Aspose.Email đơn giản hóa quy trình này.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -76,10 +76,6 @@ url: /id/java/configuring-smtp-servers/customizing-smtp-headers-and-footers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menambahkan footer dan menyesuaikan header SMTP di Java
 
 ## Pendahuluan
@@ -217,11 +213,3 @@ J: Gunakan pengaturan SMTP yang disediakan oleh penyedia layanan email Anda atau
 - [Cara Menambahkan Header di Email Java dengan Aspose.Email](/email/java/customizing-email-headers/)
 - [Cara Mengirim Email Menggunakan Aspose.Email di Java: Panduan Komprehensif untuk Operasi Klien SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [Buat dan Konfigurasi Mail Message Aspose Email Java](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

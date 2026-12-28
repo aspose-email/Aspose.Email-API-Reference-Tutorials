@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan lehet beágyazott mellékleteket kinyerni MSG fájlokból az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -179,11 +174,3 @@ A: Fontolja meg aszinkron metódusok használatát és a fájlkezelési logika o
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Az oktatóanyag követésével egy hatékony eszközt tártál fel az e-mail-adatok .NET-alkalmazásokon belüli kezelésére. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

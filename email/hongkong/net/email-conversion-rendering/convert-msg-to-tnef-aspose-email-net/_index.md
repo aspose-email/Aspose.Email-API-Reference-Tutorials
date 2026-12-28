@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email .NET 將 MSG 轉換為 TNEF 多部分電子郵件
 
 ## 介紹
@@ -163,11 +158,3 @@ MailMessage message = mapiMsg.ToMailMessage(mco);
 - **臨時執照**： [申請臨時執照](https://purchase.aspose.com/temporary-license/)
 
 立即踏上掌握電子郵件轉換的旅程並增強系統的互通性！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Email .NET per l'estrazione di messaggi PST: guida per sviluppatori
 
 ## Introduzione
@@ -212,11 +207,3 @@ R5: Sì, Aspose.Email supporta l'apertura di file PST crittografati se si dispon
 - **Supporto:** Per ulteriore assistenza, visitare il [Forum di supporto Aspose](https://forum.aspose.com/c/email/10)
 
 Inizia subito a esplorare e implementare queste funzionalità per semplificare i tuoi processi di gestione della posta elettronica!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

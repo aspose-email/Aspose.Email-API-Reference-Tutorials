@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용하여 Exchange Server 폴더를 연결하고 나열하는 방법
 
 오늘날의 디지털 업무 환경에서 효율적인 이메일 관리는 생산성 향상에 필수적입니다. 이메일 작업을 자동화하는 개발자든, 이메일 관리에 대한 더 나은 제어를 원하는 IT 전문가든, Exchange 서버 연결은 혁신을 가져올 수 있습니다. 이 튜토리얼에서는 Aspose.Email for Java를 사용하여 Exchange 서버 내 폴더를 연결하고 나열하는 방법을 안내하며, 이를 통해 이메일 관리 워크플로를 간소화합니다.
@@ -196,11 +191,3 @@ Aspose.Email을 사용할 때 성능을 최적화하기 위해 다음 팁을 고
 
 ## 결론
 이제 Aspose.Email for Java를 사용하여 Exchange 서버 내 폴더에 연결하고 폴더를 나열하는 방법을 확실히 이해하셨을 것입니다. 이 기술은 이메일 데이터를 프로그래밍 방식으로 관리하는 능력을 크게 향상시켜 개발 및 IT 운영 환경 모두에서 다양한 이점을 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

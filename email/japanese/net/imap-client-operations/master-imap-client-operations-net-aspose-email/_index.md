@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用した .NET での IMAP クライアント操作の習得
 
 ## 導入
@@ -207,11 +202,3 @@ Aspose.Email .NETライブラリを使用して、フォルダーへの接続、
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 このガイドに従うことで、Aspose.Email for .NET を使用して IMAP クライアント操作を自信を持って処理できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -76,10 +76,6 @@ url: /vi/java/configuring-smtp-servers/customizing-smtp-headers-and-footers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách thêm footer và tùy chỉnh tiêu đề SMTP trong Java
 
 ## Giới thiệu
@@ -217,10 +213,3 @@ client.send(message);
 - [Cách Thêm Tiêu Đề trong Email Java với Aspose.Email](/email/java/customizing-email-headers/)
 - [Cách Gửi Email Sử Dụng Aspose.Email trong Java: Hướng Dẫn Toàn Diện cho Các Hoạt Động của SMTP Client](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [Tạo và Cấu Hình Mail Message Aspose Email Java](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membaca Tugas MAPI dari File MSG Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -155,11 +150,3 @@ Jangan ragu untuk menerapkan langkah-langkah ini dalam proyek Anda dan menjelaja
 - [Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

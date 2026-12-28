@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء رسائل البريد الإلكتروني وإرسالها باستخدام Aspose.Email لـ .NET: برنامج تعليمي شامل
 
 ## مقدمة
@@ -186,11 +181,3 @@ A3: يسمح لك HTML بتنسيق رسائل البريد الإلكتروني
 - **شراء الترخيص**:للحصول على الميزات الكاملة، قم بشراء ترخيص من [شراء Aspose](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية وترخيص مؤقت**:قم بتجربة Aspose.Email باستخدام نسخة تجريبية مجانية أو ترخيص مؤقت متاح على [تنزيلات Aspose](https://releases.aspose.com/email/net/) و [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)، على التوالى.
 - **يدعم**:للحصول على مزيد من المساعدة، قم بزيارة [دعم Aspose](https://support.aspose.com) صفحة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

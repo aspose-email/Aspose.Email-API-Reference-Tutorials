@@ -87,11 +87,6 @@ url: /ar/java/calendar-appointments/java-aspose-email-paginated-appointments/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تقسيم المواعيد إلى صفحات في Java باستخدام Aspose.Email
 
 ## مقدمة
@@ -354,11 +349,3 @@ while (!pagedAppointmentCol.getLastPage()) {
 - [تقسيم المجلدات الفرعية في Exchange باستخدام Aspose.Email Java: دليل فعال](/email/java/exchange-server-integration/paginate-exchange-subfolders-aspose-email-java/)
 - [إدارة مواعيد Exchange باستخدام Aspose.Email for Java: دليل شامل](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
 - [إنشاء تقويم Exchange في Java باستخدام Aspose.Email – دليل كامل](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

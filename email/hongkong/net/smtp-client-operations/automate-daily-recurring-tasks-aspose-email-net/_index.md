@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 自動執行日常重複任務
 
 ## 介紹
@@ -205,11 +200,3 @@ task.Save(@"YOUR_OUTPUT_DIRECTORY\SetRecurrenceEveryDayInterval_out.msg", TaskSa
 
 4. **如果我的任務無法在 Outlook 中正確保存，我該怎麼辦？**
    確保您的 Outlook 用戶端支援 MAPI 任務，並在儲存時驗證檔案路徑是否正確。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

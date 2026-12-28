@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Acara Berulang di .NET dengan Aspose.Email: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -147,11 +142,3 @@ Untuk informasi dan dukungan lebih lanjut:
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Dengan tutorial ini, Anda akan diperlengkapi dengan baik untuk menerapkan peristiwa berulang menggunakan pustaka Aspose.Email di proyek .NET Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

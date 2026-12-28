@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용하여 Outlook PST에서 사용자가 만든 폴더를 쿼리하고 표시하는 방법
 
 ## 소개
@@ -179,11 +174,3 @@ Aspose.Email의 기능을 더 자세히 알아보려면 방대한 문서를 살�
 - 무료 체험: [평가판 다운로드](https://releases.aspose.com/email/java/)
 
 이 가이드를 따르면 Aspose.Email for Java의 기능을 활용하여 Outlook PST 파일을 보다 효과적으로 관리할 수 있습니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u Exchange-berichten kunt opslaan als EML/MSG met Aspose.Email voor Java
 
 ## Invoering
@@ -234,11 +229,3 @@ A2: Gebruik de `saveMessage` methode van de `IEWSClient` klasse om berichten in 
 
 **V3: Kan ik Aspose.Email gebruiken voor e-mailservers die niet van Microsoft zijn?**
 A3: Ja, Aspose.Email ondersteunt meerdere protocollen, waaronder IMAP, POP3, SMTP en meer, waardoor het veelzijdig is voor verschillende e-mailsystemen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

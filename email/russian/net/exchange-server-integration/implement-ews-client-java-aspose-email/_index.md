@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Реализация клиента Exchange Web Services (EWS) на Java с использованием Aspose.Email
 
 ## Введение
@@ -226,11 +221,3 @@ A4: Настройки сервера Exchange могут накладывать
 - **Документация:** [Документация Aspose.Email .NET](https://reference.aspose.com/email/net/)
 - **Скачать:** [Релизы Aspose.Email](https://releases.aspose.com/email/net/)
 - **Покупка:** [Купить лицензию Aspose Email для .NET](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

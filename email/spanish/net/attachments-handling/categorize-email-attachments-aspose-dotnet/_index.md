@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Clasifique archivos adjuntos de correo electrónico con Aspose.Email .NET: Identifique archivos adjuntos en línea y regulares
 
 ## Introducción
@@ -146,11 +141,3 @@ Para explorar más a fondo, considere profundizar en otras características ofre
 - [Prueba gratuita](https://releases.aspose.com/email/net/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

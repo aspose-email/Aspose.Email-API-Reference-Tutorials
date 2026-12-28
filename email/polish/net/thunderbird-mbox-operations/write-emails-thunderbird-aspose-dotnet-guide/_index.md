@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak pisać wiadomości e-mail do Thunderbirda za pomocą Aspose.Email dla .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -172,11 +167,3 @@ Dalsze materiały i źródła:
 - **Wsparcie:** [Forum e-mailowe Aspose](https://forum.aspose.com/c/email/10)
 
 Przeglądaj te zasoby, aby pogłębić swoje zrozumienie i ulepszyć swoje projekty dzięki Aspose.Email dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

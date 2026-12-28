@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Συμπερίληψη συνημμένων σε email - Παράδειγμα C#
-
 
 ## Εισαγωγή στην συμπερίληψη συνημμένων σε email
 
@@ -119,11 +112,3 @@ class Program
 ### Πού μπορώ να βρω περισσότερες πληροφορίες σχετικά με τις δυνατότητες του Aspose.Email;
 
 Για πιο λεπτομερείς πληροφορίες σχετικά με τις δυνατότητες, τις κλάσεις και τις μεθόδους του Aspose.Email, ανατρέξτε στο [Αναφορά API Aspose.Email](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

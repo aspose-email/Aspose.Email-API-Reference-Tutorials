@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI feladatok elsajátítása havi ismétlődéssel az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -162,11 +157,3 @@ A5: Közösségi fórumokhoz és szakmai támogatáshoz férhet hozzá a követk
 - **Vásárlás:** [Vásárolja meg az Aspose.Email-t](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió:** [Próbáld ki az Aspose.Email-t](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély:** [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

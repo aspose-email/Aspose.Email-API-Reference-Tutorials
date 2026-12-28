@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podejście C# — wyodrębnianie zdekodowanych wartości nagłówka
-
 
 tym samouczku przeprowadzimy Cię przez proces używania Aspose.Email dla .NET do wyodrębniania zdekodowanych wartości nagłówka z wiadomości e-mail. Aspose.Email dla .NET to solidna biblioteka, która umożliwia programistom pracę z różnymi aspektami wiadomości e-mail, w tym czytanie i manipulowanie nagłówkami wiadomości e-mail.
 
@@ -85,11 +78,3 @@ Aspose.Email dla .NET jest komercyjną biblioteką. Możesz zapoznać się z jej
 ## Wniosek
 
 tym samouczku dowiedziałeś się, jak używać Aspose.Email dla .NET do wyodrębniania zdekodowanych wartości nagłówka z wiadomości e-mail. Aspose.Email dla .NET zapewnia kompleksowy zestaw narzędzi, który umożliwia programistom wydajną pracę z wiadomościami e-mail, w tym obsługę nagłówków.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

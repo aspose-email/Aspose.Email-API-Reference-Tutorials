@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用してメール添付ファイルから名前付き MAPI プロパティを抽出する方法
 
 ## 導入
@@ -178,11 +173,3 @@ A: 多くの場合、添付ファイルのカスタム メタデータに使用�
 - **サポートフォーラム**： [Aspose.Email サポート](https://forum.aspose.com/c/email/10)
 
 これらのリソースを参照して理解を深め、Aspose.Email for .NET を最大限に活用しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet a konfigurovat e-mailové zprávy pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -209,11 +204,3 @@ V tomto tutoriálu jste se naučili, jak vytvářet a konfigurovat e-mailové zp
 - [Stáhnout zkušební verzi zdarma](https://releases.aspose.com/email/net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

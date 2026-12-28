@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # استرداد إمكانيات IMAP باستخدام Aspose.Email لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -139,11 +134,3 @@ foreach (string getCap in getCapabilities)
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/email/net/)
 
 لمزيد من المساعدة، تواصل مع منتدى دعم Aspose على [منتدى أسبوزي](https://forum.aspose.com/c/email/10).برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

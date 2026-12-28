@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 通过 HTTP 代理访问 POP3 邮箱：分步指南
 
 ## 介绍
@@ -164,11 +159,3 @@ fine
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 通过整合本指南中的见解和代码片段，您可以在 .NET 应用程序中有效地通过 HTTP 代理实现 POP3 访问。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

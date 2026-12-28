@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odczytać wiele zdarzeń z pliku ICS przy użyciu Aspose.Email dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -146,11 +141,3 @@ W tym przewodniku opisano, jak odczytywać wiele zdarzeń z jednego obiektu. `.i
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
 
 Zacznij wdrażać te rozwiązania już dziś i usprawnij proces zarządzania wydarzeniami dzięki Aspose.Email for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

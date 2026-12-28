@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rilevamento di allegati o messaggi incorporati - Guida C#
-
 
 ## Introduzione al rilevamento di allegati o messaggi incorporati - Guida C#
 
@@ -114,11 +107,3 @@ Sì, Aspose.Email è una libreria affidabile e ampiamente utilizzata per l'elabo
 ### Posso personalizzare l'elaborazione degli allegati e dei messaggi incorporati?
 
 Certamente, puoi personalizzare l'elaborazione di allegati e messaggi incorporati per soddisfare le esigenze specifiche della tua applicazione. Aspose.Email fornisce API flessibili a questo scopo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Heti Feladatütemező az Aspose.Email .NET-tel: Naptár és találkozók elsajátítása
 
 ## Bevezetés
@@ -144,11 +139,3 @@ A: Az időzónák helytelen konfigurálása vagy a helytelen RRULE szintaxis has
 - **Támogatás:** Csatlakozzon a beszélgetésekhez, vagy kérjen segítséget a [Aspose Fórum](https://forum.aspose.com/c/email/10).
 
 Az Aspose.Email for .NET használatával hatékony ütemezőalkalmazásokat hozhat létre, amelyek növelik a termelékenységet és egyszerűsítik a feladatkezelést. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

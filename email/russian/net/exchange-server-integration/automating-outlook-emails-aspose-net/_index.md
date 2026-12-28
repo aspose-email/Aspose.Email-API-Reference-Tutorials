@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизируйте электронную почту Outlook с помощью Aspose.Email для .NET
 
 ## Введение
@@ -170,11 +165,3 @@ autlookMsg.Save(dataDir + "/YOUR_OUTPUT_DIRECTORY/" + strMsgFile);
 - **Форум поддержки**: [Поддержка по электронной почте Aspose](https://forum.aspose.com/c/email/10)
 
 Изучите эти ресурсы, чтобы углубить свое понимание и расширить возможности Aspose.Email в ваших проектах. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

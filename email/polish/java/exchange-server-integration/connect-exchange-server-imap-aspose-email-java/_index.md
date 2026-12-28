@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Łączenie serwera Exchange z protokołem IMAP przy użyciu Aspose.Email dla języka Java
 
 ## Wstęp
@@ -203,11 +198,3 @@ Ten przewodnik wyposażył Cię w wiedzę, jak połączyć się z serwerem Excha
 - [Bezpłatny dostęp próbny](https://releases.aspose.com/email/java/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia społeczności](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

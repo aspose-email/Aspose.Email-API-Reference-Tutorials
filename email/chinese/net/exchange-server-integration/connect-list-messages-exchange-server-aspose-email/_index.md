@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 连接并列出来自 Exchange 服务器的消息
 
 ## 介绍
@@ -157,11 +152,3 @@ ExchangeMessageInfoCollection inboxMessages = client.listMessages(inboxUri);
 - **临时执照：** 获取临时执照 [许可证获取](https://purchase.aspose.com/temporary-license/)
 
 本指南将帮助您将 Aspose.Email 集成到您的 Java 应用程序中，并利用其强大的功能在 Exchange 服务器上管理和处理电子邮件。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

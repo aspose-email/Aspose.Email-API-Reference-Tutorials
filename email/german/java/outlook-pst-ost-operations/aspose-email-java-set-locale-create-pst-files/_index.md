@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So legen Sie das Gebietsschema fest und erstellen eine PST-Datei mit Aspose.Email für Java
 
 ## Einführung
@@ -153,11 +148,3 @@ Bereit für die Umsetzung dieser Lösungen? Probieren Sie die oben beschriebenen
 - **Kostenlose Testversion**: Starten Sie mit einer kostenlosen Testversion von [Kostenlose Testseite von Aspose](https://releases.aspose.com/email/java/).
 - **Temporäre Lizenz**: Erhalten Sie eine temporäre Lizenz [Hier](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Treten Sie der Community bei oder stellen Sie Fragen auf der [Aspose Forum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

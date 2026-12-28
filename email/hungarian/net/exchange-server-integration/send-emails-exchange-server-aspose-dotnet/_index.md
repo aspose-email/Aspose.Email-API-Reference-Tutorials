@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailek küldése az Aspose.Email for .NET használatával Exchange szerveren keresztül
 
 ## Bevezetés
@@ -155,11 +150,3 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan küldhetünk e-maileket Exc
    - Győződjön meg arról, hogy a hálózati beállítások engedélyezik a szerver URL-címéhez való kapcsolódást. Ellenőrizze, hogy a hitelesítési adatok helyesek-e.
 3. **Használhatom az Aspose.Email for .NET-et kereskedelmi alkalmazásban?**
    - Igen, de győződjön meg róla, hogy rendelkezik a megfelelő Aspose engedéllyel.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

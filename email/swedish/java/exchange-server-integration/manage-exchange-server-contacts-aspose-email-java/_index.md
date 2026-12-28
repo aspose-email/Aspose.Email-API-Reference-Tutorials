@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hantera Exchange Server-kontakter med Aspose.Email för Java: En komplett guide
 
 I dagens sammankopplade värld är det viktigt för både företag och privatpersoner att effektivt hantera kontakter. E-postcentrerad kommunikation kräver sömlös kontakthantering på en Exchange-server. Den här guiden guidar dig genom hur du använder Aspose.Email för Java för att ansluta till en Exchange-server, skapa nya kontakter och fylla dem med omfattande information som telefonnummer, associerade personer, URL:er och e-postadresser.
@@ -262,11 +257,3 @@ I den här guiden utforskade vi hur man använder Aspose.Email för Java för at
 - "Hantera Exchange Server-kontakter"
 - "Aspose.Email Java-bibliotek"
 - "Exchange Server-integration"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

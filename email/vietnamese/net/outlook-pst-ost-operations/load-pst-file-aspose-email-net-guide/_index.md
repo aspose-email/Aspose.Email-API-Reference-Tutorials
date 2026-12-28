@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải tệp PST vào .NET bằng Aspose.Email: Hướng dẫn toàn diện dành cho nhà phát triển
 
 ## Giới thiệu
@@ -145,11 +140,3 @@ Bạn đã sẵn sàng thử chưa? Hãy bắt đầu triển khai các giải p
 - **Tải về**: Nhận phiên bản mới nhất của Aspose.Email từ [Aspose phát hành](https://releases.aspose.com/email/net/).
 - **Mua & Cấp phép**: Nhận giấy phép hoặc dùng thử thông qua [Mua Aspose](https://purchase.aspose.com/buy) Và [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Đối với các câu hỏi, hãy truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

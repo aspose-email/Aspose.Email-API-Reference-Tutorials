@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak połączyć się i skonfigurować klienta IMAP przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -178,11 +173,3 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak połączyć się
 - Dokumentacja: [Dokumentacja Aspose Email .NET](https://reference.aspose.com/email/net/)
 - Pobierać: [Najnowsze wydanie do pobrania](https://releases.aspose.com/email/net/)
 - Zakup: [Kup Aspose.Email](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

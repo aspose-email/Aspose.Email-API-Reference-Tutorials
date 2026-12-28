@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 管理 Exchange 分發列表
 
 在當今快節奏的數位世界中，對於依賴 Microsoft Exchange Server 等通訊工具的組織來說，有效管理電子郵件分發清單至關重要。無論您是 IT 專業人員還是希望簡化工作流程的開發人員，整合 Aspose.Email for .NET 都可以顯著簡化此流程。本指南將指導您如何使用 Aspose.Email for .NET 連接到 Exchange 伺服器、建立和設定分發清單以及管理其成員。
@@ -187,11 +182,3 @@ client.DeleteFromDistributionList(distributionList, membersToDelete);
 - **購買**：考慮購買長期使用許可證 [Aspose 購買](https://purchase.aspose.com/buy)
 - **免費試用**：從 30 天試用開始 [Aspose 免費試用](https://releases.aspose.com/email/net/)
 - **臨時執照**：申請臨時駕照 [Aspose臨時許可證](https://purchase.aspose.com/temporary-license/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

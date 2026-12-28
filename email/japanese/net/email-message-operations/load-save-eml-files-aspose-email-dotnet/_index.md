@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で EML ファイルの読み込みと保存をマスターする
 
 ## 導入
@@ -32,7 +27,6 @@
 ### 必要なライブラリ、バージョン、依存関係
 - **Aspose.Email for .NET**: メール操作の処理に不可欠です。プロジェクト設定との互換性を確保してください。
   
-
 ### 環境設定要件
 - .NET (.NET Core または .NET Framework が望ましい) でセットアップされた開発環境。
 - C# の基本的な知識とファイル I/O 操作に関する知識。
@@ -130,11 +124,3 @@ string outputDir = "@YOUR_OUTPUT_DIRECTORY";
 // 読み込まれたメールメッセージをデフォルトの形式でEMLファイルに保存します。
 mailMessage.Save(outputDir + "/LoadAndSaveFileAsEML_out.eml\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

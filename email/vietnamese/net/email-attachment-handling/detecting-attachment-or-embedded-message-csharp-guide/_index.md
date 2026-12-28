@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phát hiện tệp đính kèm hoặc tin nhắn nhúng - Hướng dẫn C#
-
 
 ## Giới thiệu về Phát hiện Tệp đính kèm hoặc Tin nhắn nhúng - Hướng dẫn C#
 
@@ -114,11 +107,3 @@ Bạn nên triển khai cơ chế xử lý lỗi phù hợp bằng cách sử d�
 ### Tôi có thể tùy chỉnh cách xử lý tệp đính kèm và tin nhắn nhúng không?
 
 Hoàn toàn có thể tùy chỉnh việc xử lý tệp đính kèm và tin nhắn nhúng để đáp ứng nhu cầu cụ thể của ứng dụng. Aspose.Email cung cấp API linh hoạt cho mục đích này.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

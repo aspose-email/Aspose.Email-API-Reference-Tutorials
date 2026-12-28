@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизируйте управление контактами Exchange с помощью Aspose.Email для .NET
 
 ## Как удалить и управлять контактами Exchange с помощью Aspose.Email для .NET
@@ -190,11 +185,3 @@ A5: Используйте API Aspose.Email для экспорта контак
 - **Покупка**: [Купить Aspose Email](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**: [Бесплатные пробные версии Aspose Email](https://releases.aspose.com/email/net/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

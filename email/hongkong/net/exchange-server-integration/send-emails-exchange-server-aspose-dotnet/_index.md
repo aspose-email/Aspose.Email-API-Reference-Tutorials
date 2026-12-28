@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 透過 Exchange 伺服器傳送電子郵件
 
 ## 介紹
@@ -155,11 +150,3 @@ msg.HtmlBody = "<h1>This is an HTML body.</h1>";  // 或者，定義 HTML 主體
    - 確保您的網路設定允許連接到伺服器 URL。驗證身份驗證憑證是否正確。
 3. **我可以在商業應用程式中使用 Aspose.Email for .NET 嗎？**
    - 是的，但請確保您擁有 Aspose 的適當許可證。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

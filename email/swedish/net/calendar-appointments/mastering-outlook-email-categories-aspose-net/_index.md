@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra Outlook-e-postkategorier med Aspose.Email .NET: En omfattande guide
 
 ## Introduktion
@@ -167,11 +162,3 @@ Redo att implementera? Börja experimentera med de medföljande kodavsnitten och
 - **Köplicens:** [Köp Aspose.Email](https://purchase.aspose.com/buy)
 - **Gratis provperiod:** [Testa Aspose.Email gratis](https://releases.aspose.com/email/net/)
 - **Supportforum:** [Aspose e-postsupport](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

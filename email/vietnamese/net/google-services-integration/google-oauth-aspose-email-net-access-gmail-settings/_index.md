@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Triển khai Google OAuth trong .NET: Truy cập an toàn vào cài đặt Gmail bằng Aspose.Email
 
 ## Giới thiệu
@@ -180,11 +175,3 @@ Lặn sâu hơn bằng cách truy cập [Tài liệu Aspose](https://reference.a
    - Có, tuy nhiên bạn cần đảm bảo khả năng tương thích bằng cách cấu hình thông tin xác thực OAuth phù hợp với các nhà cung cấp email khác.
 4. **Những vấn đề thường gặp với Google OAuth trong .NET là gì?**
    - Những thách thức thường gặp bao gồm cấu hình máy khách không chính xác và xử lý hết hạn mã thông báo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

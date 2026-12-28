@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server-kapcsolatok hatékony kezelése az Aspose.Email for .NET segítségével
 
 ## Bevezetés
@@ -187,11 +182,3 @@ Mostanra már alaposan ismernie kell az Aspose.Email for .NET használatával t�
 
 ### Cselekvésre ösztönzés
 Készen áll a kapcsolattartási folyamatok fejlesztésére? Próbálja ki ezeket a megoldásokat még ma, és nézze meg, hogyan alakíthatja át a munkafolyamatát az Aspose.Email for .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

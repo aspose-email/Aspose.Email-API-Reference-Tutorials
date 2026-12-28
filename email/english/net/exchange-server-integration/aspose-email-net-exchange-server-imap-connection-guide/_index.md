@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Connecting to Exchange Server Using Aspose.Email .NET: Comprehensive ImapClient Guide
 
 ## Introduction
@@ -185,11 +180,3 @@ Consider integrating these capabilities into larger projects for increased produ
 ## FAQ Section
 **1. What is Aspose.Email .NET, and why should I use it?**
 - *Answer*: Aspose.Email .NET is a library for handling email tasks programmatically in .NET applications. It supports various protocols including IMAP for connecting to Exchange Servers.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

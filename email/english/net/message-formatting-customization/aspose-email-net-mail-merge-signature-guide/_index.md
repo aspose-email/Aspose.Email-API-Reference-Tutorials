@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Implement Aspose.Email .NET Mail Merge with Signature Guide
 
 In the competitive digital landscape, sending personalized emails at scale is crucial for businesses aiming to boost customer engagement and streamline communication. With Aspose.Email for .NET, you can automate mail merge operations using a signature template engine. This tutorial will guide you through creating an efficient email automation system that personalizes messages effortlessly.
@@ -187,11 +182,3 @@ Ready to take your email automation to the next level? Explore the [Aspose.Email
 - [Support Forum](https://forum.aspose.com/c/email/10)
 
 Implementing Aspose.Email's mail merge with signature functionality not only saves time but also ensures consistency and personalization in your email communications. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI-berichten laden en beheren met Aspose.Email voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -137,11 +132,3 @@ using (PersonalStorage personalStorage = PersonalStorage.Create(outputPath, File
     // Maak een map 'Notities' om uw notities in op te slaan.
     FolderInfo notesFolder = personalStorage.CreatePredefinedFolder("Notes\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

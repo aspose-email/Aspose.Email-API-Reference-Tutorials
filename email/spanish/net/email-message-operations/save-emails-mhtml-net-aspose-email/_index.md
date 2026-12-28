@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo guardar correos electrónicos como MHTML con opciones de renderizado avanzadas usando Aspose.Email para .NET
 
 ## Introducción
@@ -167,11 +162,3 @@ Ha aprendido a cargar y guardar mensajes de correo electrónico como archivos MH
 - [Prueba gratuita](https://releases.aspose.com/email/net/)
 - [Solicitar Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

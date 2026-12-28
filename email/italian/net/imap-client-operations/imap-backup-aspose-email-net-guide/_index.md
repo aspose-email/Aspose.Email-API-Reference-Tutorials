@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come implementare il backup IMAP con Aspose.Email per .NET: guida per sviluppatori
 
 ## Introduzione
@@ -218,11 +213,3 @@ Seguendo questa guida, hai imparato come connetterti a un server IMAP ed eseguir
 - **Forum di supporto:** [Supporto e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Inizia subito a implementare queste potenti funzionalità di gestione della posta elettronica nelle tue applicazioni .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

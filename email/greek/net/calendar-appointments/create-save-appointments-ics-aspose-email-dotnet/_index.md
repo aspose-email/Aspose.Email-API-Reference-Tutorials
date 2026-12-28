@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία και αποθήκευση ραντεβού σε μορφή ICS με το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -163,11 +158,3 @@ Console.WriteLine($"Appointment saved as {icsFileName}");
 - **Δωρεάν δοκιμή:** [Δοκιμάστε το Aspose.Email](https://releases.aspose.com/email/net/)
 - **Προσωρινή Άδεια:** [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη:** [Φόρουμ ηλεκτρονικού ταχυδρομείου Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية فك تشفير قيم رأس البريد الإلكتروني باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -190,11 +185,3 @@ Aspose.Email قابل للتوسع. تأكد من تحسين موارد نظام
 - **منتدى الدعم**: [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
 
 بفضل هذا الدليل، أصبحتَ الآن جاهزًا لمواجهة تحديات فك تشفير عناوين البريد الإلكتروني في تطبيقات .NET باستخدام Aspose.Email. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

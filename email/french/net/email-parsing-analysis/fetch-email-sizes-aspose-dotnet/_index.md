@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment implémenter la pré-extraction .NET des tailles de messages à l'aide d'Aspose.Email
 
 ## Introduction
@@ -148,11 +143,3 @@ A5 : Oui, il est conçu pour gérer efficacement de gros volumes de données de
 - **Essai gratuit**: [Essai gratuit](https://releases.aspose.com/email/net/)
 - **Licence temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum de messagerie Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

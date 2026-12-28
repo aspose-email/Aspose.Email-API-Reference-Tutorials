@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zugriff auf Gmail-Kalenderfarben mit Aspose.Email für .NET: Ein umfassender Leitfaden
 
 Integrieren und verwalten Sie Kalenderfarbdaten aus dem Gmail-Konto eines Benutzers nahtlos mit Aspose.Email für .NET.
@@ -175,11 +170,3 @@ Zur weiteren Erkundung und Unterstützung:
 - **Support-Forum:** [Aspose Community-Unterstützung](https://forum.aspose.com/c/email/10)
 
 Begeben Sie sich noch heute auf die Reise und integrieren Sie die Kalenderfarben von Gmail in Ihre Anwendungen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

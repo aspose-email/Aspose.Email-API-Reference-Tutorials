@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enkripsi TLS dengan Aspose.Email
-
 
 Dalam panduan lengkap ini, kami akan memandu Anda melalui proses penerapan enkripsi TLS (Transport Layer Security) menggunakan Aspose.Email for Java API yang serbaguna. Enkripsi TLS memastikan komunikasi email yang aman dan pribadi, serta melindungi informasi sensitif Anda.
 
@@ -87,11 +80,3 @@ Ya, selalu perbarui pustaka dan server email Anda untuk memastikan patch keamana
 ---
 
 Panduan langkah demi langkah ini, lengkap dengan potongan kode sumber dan Tanya Jawab Umum, akan membantu Anda menerapkan enkripsi TLS dengan Aspose.Email untuk Java dengan mudah. Lindungi komunikasi email Anda dengan keamanan tangguh yang disediakan oleh enkripsi TLS.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

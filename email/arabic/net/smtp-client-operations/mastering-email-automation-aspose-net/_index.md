@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان أتمتة البريد الإلكتروني باستخدام Aspose.Email لـ .NET: دليل شامل لعمليات عميل SMTP
 
 ## مقدمة
@@ -161,11 +156,3 @@ msgCollection.forEach(msgInfo => {
 - **منتدى الدعم**: [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
 
 باتباع هذا الدليل، ستكون على الطريق الصحيح لإتقان أتمتة البريد الإلكتروني باستخدام Aspose.Email لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

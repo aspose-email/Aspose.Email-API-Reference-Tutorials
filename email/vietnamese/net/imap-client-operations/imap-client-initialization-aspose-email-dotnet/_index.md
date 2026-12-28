@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc khởi tạo và cấu hình máy khách IMAP với Aspose.Email .NET
 
 ## Giới thiệu
@@ -35,7 +30,6 @@ Bây giờ, chúng ta hãy tìm hiểu những điều kiện tiên quyết cầ
 - Một phiên bản đang chạy của máy chủ IMAP (ví dụ: Gmail, Outlook).
 - Thông tin đăng nhập phù hợp cho tài khoản email bạn sẽ sử dụng với Aspose.Email.
   
-
 ### Điều kiện tiên quyết về kiến thức
 - Hiểu biết cơ bản về lập trình C# và .NET.
 - Quen thuộc với các giao thức email, đặc biệt là IMAP.
@@ -158,11 +152,3 @@ A5: Những công dụng phổ biến bao gồm lọc email, trả lời tự đ
 - **Dùng thử miễn phí**: [Bắt đầu dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

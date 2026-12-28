@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Estrarre il testo del corpo HTML come testo normale utilizzando Aspose.Email .NET per l'elaborazione dei dati di posta elettronica
 
 ## Introduzione
@@ -149,11 +144,3 @@ Pronto a portare il tuo progetto oltre? Esplora altre funzionalità in [Document
 - **Supporto:** [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Intraprendi oggi stesso il tuo viaggio con Aspose.Email .NET e semplifica le tue attività di elaborazione della posta elettronica!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

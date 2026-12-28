@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 在 .NET 中实现电子邮件管理自动化：Exchange Server 集成综合指南
 
 ## 介绍
@@ -194,11 +189,3 @@ public static void MoveMessageToFolder(IEWSClient client, ExchangeMailboxInfo ma
 - **下载**：从获取最新版本 [Aspose 下载](https://releases.aspose.com/email/net/)
 - **购买**：考虑购买许可证 [Aspose 购买页面](https://purchase.aspose.com/buy)
 - **免费试用**：通过 [Aspose Free Release](https://releases.aspose.com/email/ne) 开始免费试用
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -76,10 +76,6 @@ url: /fr/java/calendar-appointments/create-send-calendar-invitations-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gérer le partage de calendrier : guide Aspose.Email pour Java
 
 ## Introduction à la gestion du partage de calendrier
@@ -278,11 +274,3 @@ Vous disposez maintenant d’une solution complète, de bout en bout, pour **cr�
 - [Comment créer un élément de calendrier Java avec Aspose.Email](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [Filtrer les rendez-vous Exchange par date avec Aspose Email Java](/email/java/calendar-appointments/aspose-email-java-filter-exchange-appointments-by-date/)
 - [Créer un calendrier Exchange Java avec Aspose.Email – Guide complet](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

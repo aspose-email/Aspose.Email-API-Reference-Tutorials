@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Подключение и список адресов электронной почты с помощью Aspose.Email для .NET: подробное руководство
 
 ## Введение
@@ -153,11 +148,3 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
 
 Начните свой путь к автоматизации управления электронной почтой в приложениях .NET уже сегодня, используя мощную библиотеку Aspose.Email!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

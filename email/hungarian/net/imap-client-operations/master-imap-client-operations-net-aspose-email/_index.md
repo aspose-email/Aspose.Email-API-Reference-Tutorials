@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP kliensműveletek elsajátítása .NET-ben az Aspose.Email segítségével
 
 ## Bevezetés
@@ -207,11 +202,3 @@ Most már megtanultad, hogyan csatlakoztathatsz, törölhetsz és nevezhetsz át
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Az útmutató követésével most már magabiztosan kezelheti az IMAP kliensműveleteket az Aspose.Email for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

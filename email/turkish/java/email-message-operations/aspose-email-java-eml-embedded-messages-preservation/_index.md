@@ -56,11 +56,6 @@ url: /tr/java/email-message-operations/aspose-email-java-eml-embedded-messages-p
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java Kullanarak EML Dosyalarında Gömülü Mesajları Korumak
 
 ## Giriş
@@ -219,11 +214,3 @@ C: Ek içeriği akışının erişilebilir olduğundan emin olun ve geliştirilm
 - [Java'da Aspose.Email ile EML Dosyalarını Yükleme ve Kaydetme: Tam Kılavuz](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [Aspose.Email for Java Kullanarak EML Dosyalarında TNEF Eklerini Korumak - Kapsamlı Rehber](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
 - [Java'da E-posta İşlemede Uzmanlaşma: Aspose.Email ile EML Dosyalarını Yükleme](/email/java/email-message-operations/master-email-processing-java-aspose-email/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

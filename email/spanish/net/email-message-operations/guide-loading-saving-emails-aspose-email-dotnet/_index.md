@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manejo avanzado de correo electrónico: cargar y guardar correos electrónicos con Aspose.Email .NET
 
 ## Introducción
@@ -180,11 +175,3 @@ A5: Verifique las versiones del paquete, asegúrese de que las referencias del p
 - **Apoyo:** [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
 
 Esperamos que esta guía te ayude a dominar el manejo del correo electrónico con Aspose.Email para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

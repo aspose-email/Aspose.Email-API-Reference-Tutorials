@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 이메일을 첨부 파일로 포함하는 방법
 
 ## 소개
@@ -167,11 +162,3 @@ mainMessage.Attachments.Add(embedMessage);
 이러한 리소스를 탐색하여 이해를 심화하고 최대한 활용하세요. **.NET용 Aspose.Email**추가 질문이 있으시면 방문하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/email/10) 도움이 필요하면.
 
 이 포괄적인 가이드를 따라 하면 애플리케이션에 이메일 임베딩 기능을 효과적으로 구현할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

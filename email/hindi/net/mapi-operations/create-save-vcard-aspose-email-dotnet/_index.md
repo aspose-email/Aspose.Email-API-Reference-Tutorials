@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके VCard संपर्क कैसे बनाएं और सहेजें
 
 ## परिचय
@@ -208,11 +203,3 @@ vCard संपर्क बनाना और सहेजना कई वा
 
 5. **यदि सेटअप के दौरान मुझे कोई त्रुटि आती है तो मुझे क्या करना चाहिए?**
    - सुनिश्चित करें कि आपके पास .NET का सही संस्करण स्थापित है और Aspose.Email आपके प्रोजेक्ट निर्भरताओं में ठीक से जोड़ा गया है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

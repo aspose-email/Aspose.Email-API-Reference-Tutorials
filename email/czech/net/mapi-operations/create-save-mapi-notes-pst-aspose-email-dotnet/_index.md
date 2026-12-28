@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytváření a ukládání poznámek MAPI do souborů PST pomocí Aspose.Email pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -172,11 +167,3 @@ Jste připraveni posunout své dovednosti dále? Implementujte toto řešení v 
 - **Fórum podpory**: [Zapojte se do diskuse](https://forum.aspose.com/c/email/10)
 
 Nyní máte znalosti k využití Aspose.Email pro .NET pro správu poznámek MAPI v souborech PST. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

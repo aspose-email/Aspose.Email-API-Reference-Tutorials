@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hóa quản lý email với Aspose.Email .NET: Kết nối và tìm kiếm máy chủ IMAP hiệu quả
 
 ## Giới thiệu
@@ -154,11 +149,3 @@ Sử dụng tính năng xử lý hàng loạt và tối ưu hóa truy vấn đ�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Hãy bắt đầu tự động hóa các tác vụ quản lý email của bạn ngay hôm nay với Aspose.Email cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

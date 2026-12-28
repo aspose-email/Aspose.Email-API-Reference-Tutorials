@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET による Exchange Server 統合の習得
 
 Microsoft Exchangeサーバーへの接続時に面倒な手順にうんざりしていませんか？Aspose.Email for .NETを使えば、これらの作業が簡素化され、Microsoft Exchange Web Services（EWS）とのシームレスな統合が可能になります。このチュートリアルでは、Exchangeサーバーへの接続と削除済みアイテムフォルダー内のメールの管理方法を解説します。Aspose.Emailの強力なツールを活用した効率的なテクニックを習得しましょう。
@@ -156,11 +151,3 @@ A5: 訪問 [Aspose 購入ページ](https://purchase.aspose.com/buy) ニーズ�
 - **サポート**質問やサポートについてはコミュニティフォーラムに参加してください [Asposeフォーラム](https://forum。aspose.com/c/email/10).
 
 Exchange メールをプロのように管理する準備はできましたか? 今すぐ Aspose.Email for .NET をお試しください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

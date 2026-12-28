@@ -66,11 +66,6 @@ url: /cs/java/email-parsing-analysis/aspose-email-java-msg-receipts-vote-results
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak číst soubory MSG pomocí Aspose.Email pro Java
 
 ## Úvod
@@ -256,11 +251,3 @@ A: Kontaktujte oficiální Aspose Email Forum pro komunitní pomoc nebo otevřet
 - [Jak načíst a parsovat Outlook MSG soubory pomocí Aspose.Email pro Java: komplexní průvodce](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [Převod MSG na EML a správa příloh pomocí Aspose.Email pro Java](/email/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/)
 - [Extrahovat vložené přílohy v Javě – MSG soubory s Aspose.Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

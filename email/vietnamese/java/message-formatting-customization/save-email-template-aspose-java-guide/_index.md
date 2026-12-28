@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lưu Email dưới dạng Mẫu trong Java với Aspose.Email
 
 ## Giới thiệu
@@ -154,11 +149,3 @@ Aspose.Email cung cấp các chức năng mở rộng bao gồm đọc, viết v
 - **Dùng thử miễn phí:** [Tải xuống miễn phí Aspose.Email](https://releases.aspose.com/email/java/)
 - **Giấy phép tạm thời:** [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

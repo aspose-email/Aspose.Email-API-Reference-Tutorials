@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man ansluter och hämtar kontakter från en Exchange-server med hjälp av Aspose.Email för .NET
 
 ## Introduktion
@@ -144,11 +139,3 @@ Du har nu lärt dig hur du ansluter till en Exchange Server med Aspose.Email fö
 - [Gratis provperiod](https://releases.aspose.com/email/net/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

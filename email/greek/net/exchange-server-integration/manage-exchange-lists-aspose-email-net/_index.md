@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να διαχειριστείτε λίστες διανομής Exchange με το Aspose.Email για .NET
 
 Στον σημερινό ταχύτατα εξελισσόμενο ψηφιακό κόσμο, η αποτελεσματική διαχείριση λιστών διανομής email είναι ζωτικής σημασίας για οργανισμούς που βασίζονται σε εργαλεία επικοινωνίας όπως ο Microsoft Exchange Server. Είτε είστε επαγγελματίας πληροφορικής είτε προγραμματιστής που θέλει να βελτιστοποιήσει τη ροή εργασίας σας, η ενσωμάτωση του Aspose.Email για .NET μπορεί να απλοποιήσει σημαντικά αυτήν τη διαδικασία. Αυτός ο ολοκληρωμένος οδηγός θα σας καθοδηγήσει στη σύνδεση σε έναν διακομιστή Exchange, στη δημιουργία και τη διαμόρφωση λιστών διανομής και στη διαχείριση των μελών τους χρησιμοποιώντας το Aspose.Email για .NET.
@@ -187,11 +182,3 @@ client.DeleteFromDistributionList(distributionList, membersToDelete);
 - **Αγορά**: Σκεφτείτε το ενδεχόμενο αγοράς άδειας χρήσης για μακροχρόνια χρήση στη διεύθυνση [Αγορά Aspose](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή**: Ξεκινήστε με μια δοκιμαστική περίοδο 30 ημερών από [Δωρεάν δοκιμή Aspose](https://releases.aspose.com/email/net/)
 - **Προσωρινή Άδεια**: Υποβάλετε αίτηση για προσωρινή άδεια στο [Προσωρινή Άδεια Aspose](https://purchase.aspose.com/temporary-license/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

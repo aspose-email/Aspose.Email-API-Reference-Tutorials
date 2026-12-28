@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial: Gestione efficiente dei contatti di Exchange con Aspose.Email per .NET
 
 ## Introduzione
@@ -199,11 +194,3 @@ Pronti per l'implementazione? Esplorate le risorse qui sotto e iniziate a costru
 - [Prova gratuita](https://releases.aspose.com/email/net/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

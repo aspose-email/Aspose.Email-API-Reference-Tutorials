@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET 및 POP3를 사용한 마스터 이메일 검색: 개발자 가이드
 
 ## 소개
@@ -200,11 +195,3 @@ long nOccupiedSize = info.OccupiedSize;
 - **무료 체험:** [Aspose.Email을 사용해 보세요](https://releases.aspose.com/email/net/)
 - **임시 면허:** [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼:** [Aspose 지원](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как подписывать электронные письма с помощью Aspose.Email для .NET: пошаговое руководство
 
 ## Введение
@@ -144,11 +139,3 @@ msg.Attachments.Add(new Attachment(privateCert));
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Готовы вывести безопасность своей электронной почты на новый уровень? Погрузитесь в Aspose.Email для .NET и начните внедрять безопасные решения для электронной почты уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

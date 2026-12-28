@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email .NET 將 Exchange 郵件儲存為 MSG：完整指南
 
 ## 介紹
@@ -167,11 +162,3 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 - **購買**：直接透過以下方式購買許可證 [Aspose 購買頁面](https://purchase.aspose.com/buy)
 - **免費試用**：立即開始免費試用 [Aspose 免費試用](https://releases.aspose.com/email/net/)
 - **支援**：尋求協助並分享見解 [Aspose 論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

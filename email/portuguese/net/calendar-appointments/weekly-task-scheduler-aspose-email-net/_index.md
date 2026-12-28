@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Agendador de Tarefas Semanais com Aspose.Email .NET: Dominando Calendário e Compromissos
 
 ## Introdução
@@ -144,11 +139,3 @@ R: Configurar incorretamente os fusos horários ou usar a sintaxe RRULE incorret
 - **Apoiar:** Participe de discussões ou procure assistência no [Fórum Aspose](https://forum.aspose.com/c/email/10).
 
 Ao utilizar o Aspose.Email para .NET, você pode criar aplicativos de agendamento poderosos que aumentam a produtividade e agilizam o gerenciamento de tarefas. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

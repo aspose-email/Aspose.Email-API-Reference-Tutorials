@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengintegrasikan Klien .NET Exchange dengan Aspose.Email: Panduan Lengkap untuk Pengembang
 
 ## Perkenalan
@@ -197,11 +192,3 @@ A5: Periksa izin folder dan pastikan URI yang ditentukan sudah benar.
 - **Forum Dukungan**: [Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Panduan lengkap ini akan membekali Anda dengan pengetahuan untuk mengintegrasikan dan mengelola email menggunakan Aspose.Email for .NET secara efektif. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mesterszintű feladatkezelés az Aspose.Email for .NET segítségével
 ## Bevezetés
 A hatékony feladatkezelés kulcsfontosságú a mai gyors tempójú munkakörnyezetben, különösen a Microsoft Exchange Serverrel való kapcsolat esetén. Ez az oktatóanyag bemutatja, hogyan automatizálható a feladatok lekérése az Aspose.Email for .NET használatával egy EWS kliens beállításával és a feladatok meghatározott kritériumok szerinti lekérésével.
@@ -195,11 +190,3 @@ Próbálja ki ezeket a megoldásokat a projektjeiben még ma, és nézze meg, ho
 - [Letöltés](https://releases.aspose.com/email/net/)
 - [Vásárlás](https://purchase.aspose.com/buy)
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

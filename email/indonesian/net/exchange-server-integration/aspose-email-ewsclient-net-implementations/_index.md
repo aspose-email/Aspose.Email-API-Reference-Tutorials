@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menerapkan Aspose.Email dengan EWSClient & Peniruan Identitas di .NET untuk Integrasi Exchange Server
 
 ## Perkenalan
@@ -197,11 +192,3 @@ Langkah selanjutnya termasuk menjelajahi fitur-fitur lanjutan dari pustaka Aspos
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Dengan panduan ini, Anda akan siap untuk mulai memanfaatkan Aspose.Email untuk .NET dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

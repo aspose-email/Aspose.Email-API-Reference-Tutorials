@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Integrera .NET Exchange-klienten med Aspose.Email: En omfattande guide för utvecklare
 
 ## Introduktion
@@ -197,11 +192,3 @@ A5: Kontrollera mappbehörigheterna och se till att den angivna URI:n är korrek
 - **Supportforum**: [Aspose-stöd](https://forum.aspose.com/c/email/10)
 
 Den här omfattande guiden bör ge dig kunskapen för att effektivt integrera och hantera e-postmeddelanden med Aspose.Email för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -13,12 +13,6 @@ url: /cs/java/customizing-email-headers/dkim-signatures-implementation/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DKIM autentizace e‑mailu: Implementace podpisů s Aspose.Email
 
 ## Jak podepsat e‑mail pomocí DKIM s využitím Aspose.Email
@@ -138,11 +132,3 @@ Nyní víte **jak podepsat e‑mail** pomocí DKIM s Aspose.Email pro Java, jak 
 **Poslední aktualizace:** 2026-04-05  
 **Testováno s:** Aspose.Email for Java 24.12 (latest)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

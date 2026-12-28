@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java के लिए ईमेल स्वरूपण और अनुकूलन ट्यूटोरियल
 
 हमारे विस्तृत Aspose.Email Java ट्यूटोरियल के साथ ईमेल सामग्री स्वरूपण में महारत हासिल करें। ये चरण-दर-चरण मार्गदर्शिकाएँ प्रदर्शित करती हैं कि समृद्ध स्वरूपित HTML ईमेल कैसे बनाएँ, वैकल्पिक पाठ सामग्री सेट करें, ईमेल हेडर में हेरफेर करें और संदेश की उपस्थिति को अनुकूलित करें। प्रत्येक ट्यूटोरियल में कार्यशील Java कोड उदाहरण, कार्यान्वयन नोट्स और सर्वोत्तम अभ्यास शामिल हैं जो आपको ऐसे एप्लिकेशन बनाने में मदद करते हैं जो उचित स्वरूपण और अनुकूलन के साथ पेशेवर दिखने वाले ईमेल संदेश उत्पन्न करते हैं।
@@ -54,11 +49,3 @@ Java के लिए Aspose.Email का उपयोग करके वैय
 - [Aspose.ईमेल फोरम](https://forum.aspose.com/c/email)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

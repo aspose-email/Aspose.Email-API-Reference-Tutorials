@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo và định cấu hình MapiTask bằng Aspose.Email .NET
 
 ## Giới thiệu
@@ -159,11 +154,3 @@ Việc tạo và cấu hình MapiTasks với Aspose.Email cho .NET rất đơn g
 - **Ủng hộ:** Tìm kiếm sự giúp đỡ trên [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
 
 Chúng tôi hy vọng hướng dẫn này giúp bạn thành thạo Aspose.Email cho .NET trong các dự án của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

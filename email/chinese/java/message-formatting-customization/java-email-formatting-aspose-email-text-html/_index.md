@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 掌握 Java 电子邮件格式：自定义文本和 HTML 选项
 
 ## 介绍
@@ -170,11 +165,3 @@ system.out.println(formattedHtml);
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 通过这份全面的指南，您可以利用 Aspose.Email for Java 的强大功能，像专业人士一样格式化您的电子邮件约会！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

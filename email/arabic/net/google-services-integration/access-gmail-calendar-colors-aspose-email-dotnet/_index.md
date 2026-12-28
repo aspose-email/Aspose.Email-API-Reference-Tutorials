@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # الوصول إلى ألوان تقويم Gmail باستخدام Aspose.Email لـ .NET: دليل شامل
 
 دمج وإدارة بيانات ألوان التقويم من حساب Gmail الخاص بالمستخدم بسلاسة باستخدام Aspose.Email لـ .NET.
@@ -175,11 +170,3 @@ A5: قد تعتمد وظيفة المكتبة على حدود حصة واجهة 
 - **منتدى الدعم:** [دعم مجتمع Aspose](https://forum.aspose.com/c/email/10)
 
 ابدأ رحلتك لدمج ألوان تقويم Gmail في تطبيقاتك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

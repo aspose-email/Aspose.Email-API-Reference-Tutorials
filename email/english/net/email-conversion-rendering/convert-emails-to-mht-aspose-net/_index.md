@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convert Emails to MHT Files Using Aspose.Email .NET: A Comprehensive Guide
 
 TUTORIAL CATEGORY: Email Conversion & Rendering
@@ -210,11 +205,3 @@ A: Adjust `MhtFormatOptions` to exclude headers as needed.
 - **Support**: [Aspose Email Forum](https://forum.aspose.com/c/email/10)
 
 Experiment with these features and see how they can streamline your email handling processes. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

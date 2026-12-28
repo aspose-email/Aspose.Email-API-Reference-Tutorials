@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar en MAPI-journal i .NET med Aspose.Email: En steg-för-steg-guide
 
 ## Introduktion
@@ -170,11 +165,3 @@ den här handledningen har du lärt dig hur du skapar och lägger till MAPI-jour
 - **Supportforum:** [Ställ frågor](https://forum.aspose.com/c/email/10)
 
 Genom att följa den här guiden är du nu rustad att effektivt hantera MAPI-journaler inom .NET-applikationer. Fördjupa dig i de resurser som finns tillgängliga för vidare lärande och utforskande!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ url: /zh-hant/java/email-parsing-analysis/aspose-email-java-advanced-filtering-g
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 以 Aspose.Email for Java 按主旨篩選電子郵件
 
 ## 介紹
@@ -242,11 +237,3 @@ ExchangeClient client = new ExchangeClient("YOUR_DOCUMENT_DIRECTORY", "username"
 **最後更新：** 2026-04-11  
 **測試環境：** Aspose.Email for Java 25.4 (JDK 16)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

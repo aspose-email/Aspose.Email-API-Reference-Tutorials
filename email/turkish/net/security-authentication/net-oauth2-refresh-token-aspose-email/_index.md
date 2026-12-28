@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email ile .NET'te Yenileme Belirteci Erişimini Uygulama
 
 ## giriiş
@@ -210,11 +205,3 @@ HTTP istekleri yaparken istisnaları yakaladığınızdan emin olun. Gerekirse y
 
 ### Aspose.Email hem e-posta göndermek hem de almak için kullanılabilir mi?
 Evet! SMTP, IMAP ve POP3 dahil olmak üzere geniş bir protokol yelpazesini destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

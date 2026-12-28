@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange e-mailek mentése MSG formátumban az Aspose.Email .NET használatával: Teljes útmutató
 
 ## Bevezetés
@@ -167,11 +162,3 @@ Készen állsz arra, hogy e-mail automatizálási készségeidet a következő s
 - **Vásárlás**: Licencek közvetlen vásárlása itt: [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**Kezdje egy ingyenes próbaverzióval a következő címen: [Aspose ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - **Támogatás**: Kérj segítséget és oszd meg a meglátásaidat a következővel kapcsolatban: [Aspose Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Création de fichiers PST avec hiérarchies de dossiers imbriquées à l'aide d'Aspose.Email pour Java
 
 ## Introduction
@@ -152,11 +147,3 @@ Pour une exploration plus approfondie, envisagez d'intégrer des fonctionnalité
 - [Accès d'essai gratuit](https://releases.aspose.com/email/java/)
 - [Acquisition de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

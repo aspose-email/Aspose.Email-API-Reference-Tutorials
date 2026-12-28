@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailek küldése alternatív szöveggel az Aspose.Email for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -201,11 +196,3 @@ Készen áll arra, hogy ezt a megoldást megvalósítsa projektjeiben? További 
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Most, hogy felvértezve a tudással, kezdj el kísérletezni az Aspose.Email for .NET-tel, hogy fejleszd az e-mail funkcióidat. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een IMAP-client instellen met Aspose.Email voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -170,11 +165,3 @@ In deze handleiding hebben we uitgelegd hoe u een IMAP-client instelt en ListUns
 - **Steun:** [Aspose E-mail Forum](https://forum.aspose.com/c/email/10)
 
 Implementeer deze strategieën om krachtige e-mailmogelijkheden te ontgrendelen in uw .NET-applicaties met Aspose.Email. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

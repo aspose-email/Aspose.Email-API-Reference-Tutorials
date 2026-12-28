@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI napló létrehozása .NET-ben az Aspose.Email használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -170,11 +165,3 @@ Ebben az oktatóanyagban megtanultad, hogyan hozhatsz létre és adhatsz hozzá 
 - **Támogatási fórum:** [Kérdések feltevése](https://forum.aspose.com/c/email/10)
 
 Az útmutató követésével most már képes leszel hatékonyan kezelni a MAPI naplókat a .NET alkalmazásokon belül. Merülj el a további tanuláshoz és felfedezéshez biztosított forrásokban!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

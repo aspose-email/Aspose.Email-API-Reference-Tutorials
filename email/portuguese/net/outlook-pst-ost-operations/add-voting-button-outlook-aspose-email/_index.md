@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Adicionar botões de votação aos e-mails do Outlook usando Aspose.Email .NET
 
 ## Introdução
@@ -165,11 +160,3 @@ Para leitura adicional e ferramentas, visite:
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Com esses recursos e suas novas habilidades, você estará bem equipado para aprimorar suas comunicações por e-mail usando o Aspose.Email para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

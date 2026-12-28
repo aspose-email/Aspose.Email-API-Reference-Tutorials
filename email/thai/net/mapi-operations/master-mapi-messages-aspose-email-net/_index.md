@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้ข้อความ MAPI ด้วย Aspose.Email สำหรับ .NET
 
 ในยุคดิจิทัลทุกวันนี้ การจัดการอีเมลอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับการสื่อสารที่ราบรื่นทั้งภายในธุรกิจและงานส่วนตัว คุณเคยต้องสร้างอีเมลด้วยโปรแกรมที่มีตัวเลือกติดตามผลหรือปุ่มโหวตเฉพาะหรือไม่ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้โปรแกรมอันทรงพลัง **Aspose.อีเมล์** ไลบรารีใน .NET เพื่อให้บรรลุสิ่งนั้น
@@ -192,11 +187,3 @@ msgWithPoll.Save(dataDir + "/MapiMsgUpdated.msg");
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/email/10)
 
 เสริมศักยภาพการจัดการอีเมลของคุณด้วย Aspose.Email สำหรับ .NET วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

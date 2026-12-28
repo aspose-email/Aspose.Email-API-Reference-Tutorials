@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verbinding maken met een Exchange-server met Aspose.Email voor .NET
 
 ## Invoering
@@ -184,11 +179,3 @@ Probeer deze verbinding vandaag nog in uw project te implementeren en zie hoe he
 - **Steun:** [Aspose E-mail Forum](https://forum.aspose.com/c/email/10)
 
 Deze tutorial is ontworpen om je efficiënt op weg te helpen, maar raadpleeg altijd de officiële documentatie voor meer gedetailleerde begeleiding en updates. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

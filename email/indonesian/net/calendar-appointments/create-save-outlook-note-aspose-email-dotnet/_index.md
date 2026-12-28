@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Menyimpan Catatan Outlook Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -152,11 +147,3 @@ Jangan ragu untuk menjelajahi fitur lebih lanjut dari pustaka Aspose.Email, sepe
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Sekarang, lanjutkan dan terapkan solusi ini dalam proyek Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

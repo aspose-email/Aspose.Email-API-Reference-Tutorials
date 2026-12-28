@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер управления электронной почтой с Aspose.Email .NET: полное руководство по использованию ExchangeClient
 
 В современном быстро меняющемся цифровом мире эффективное управление электронной почтой имеет важное значение как для личной производительности, так и для профессионального успеха. Это руководство покажет вам, как эффективно фильтровать электронные письма с помощью мощной функции ExchangeClient от Aspose.Email for .NET.
@@ -196,11 +191,3 @@ messages = client.ListMessages(client.MailboxInfo.InboxUri, query, false);
    - Да, используя конструкторы запросов, такие как `ExchangeQueryBuilder`, вы можете указать типы контента, включая уведомления о доставке.
 5. **Что делать, если мое приложение аварийно завершает работу при доступе к большим почтовым ящикам?**
    - Обеспечьте эффективное управление памятью и обработку соединений, как описано в разделе «Соображения производительности».
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET 마스터하기: 연간 반복 작업 만들기
 
 Aspose.Email for .NET을 사용하여 연간 반복 작업을 만드는 방법에 대한 포괄적인 가이드에 오신 것을 환영합니다. 이 튜토리얼은 숙련된 개발자와 초보자 모두를 위해 설계되었으며, 애플리케이션에서 반복 작업을 구현하는 데 도움이 되는 명확한 지침과 코드 예제를 제공합니다.
@@ -168,11 +163,3 @@ Aspose.Email을 사용할 때 성능 최적화:
 - **임시 면허**: 여기에서 요청하세요 [임시 면허](https://purchase.aspose.com/temporary-license/)
 
 Aspose.Email for .NET의 강력한 기능을 활용하여 작업 관리 프로세스를 간소화하고 애플리케이션의 생산성을 향상시키세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

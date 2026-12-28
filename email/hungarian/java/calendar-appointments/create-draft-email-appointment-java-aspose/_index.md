@@ -65,11 +65,6 @@ url: /hu/java/calendar-appointments/create-draft-email-appointment-java-aspose/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ICS fájl generálása Java-ban és tervezett találkozók létrehozása az Aspose-szal
 
 ## Bevezetés
@@ -261,12 +256,3 @@ A: Látogasd meg a hivatalos dokumentációt a [Aspose's Documentation Page](htt
 - [Hogyan olvassunk több naptári eseményt egy ICS fájlból az Aspose.Email Java használatával](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [Naptármegosztási meghívó létrehozása az Aspose.Email for Java segítségével](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [Hogyan exportáljunk Outlook naptári elemeket ICS-be az Aspose.Email for Java használatával](/email/java/calendar-appointments/extract-outlook-calendar-to-ics-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

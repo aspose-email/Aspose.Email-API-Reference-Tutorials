@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email ile Exchange Server Otomasyonunda Ustalaşma: E-postaları Verimli Şekilde Bağlayın ve Arşivleyin
 
 ## giriiş
@@ -206,11 +201,3 @@ A5: Ziyaret edin [Aspose Forum](https://forum.aspose.com/c/email/10) Topluluk uz
 
 - **Belgeleme**: Ayrıntılı kılavuzları ve API referanslarını şu adreste inceleyin: [Aspose E-posta Belgeleri](https://reference.aspose.com/email/java/).
 - **İndirmek**: Aspose.Email'in en son sürümünü [Sürümler](https://releases.aspose.com/email/java/ adresinden edinin
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

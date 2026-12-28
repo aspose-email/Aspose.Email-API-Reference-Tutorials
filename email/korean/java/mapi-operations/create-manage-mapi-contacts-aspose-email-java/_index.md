@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email을 사용한 MAPI 연락처 마스터하기
 
 ## 소개
@@ -223,11 +218,3 @@ Java에서 Aspose.Email을 사용할 때 성능을 최적화하려면:
 
 ## 자원
 - **선적 서류 비치**: Aspose 공식 문서 사이트에서 포괄적인 가이드를 살펴보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So behalten Sie eingebettete Nachrichtenformate beim Laden von E-Mails in .NET mit Aspose.Email bei
 
 ## Einführung
@@ -145,11 +140,3 @@ Bereit, tiefer einzutauchen? Implementieren Sie diese Lösung in Ihren Projekten
 - **Kostenlose Testversion**: Testen Sie Aspose.Email mit einer kostenlosen Testversion, indem Sie es herunterladen [Hier](https://releases.aspose.com/email/net/).
 - **Temporäre Lizenz**: Fordern Sie eine temporäre Lizenz an, um alle Funktionen zu erkunden [Hier](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**Bei Fragen oder Problemen besuchen Sie die [Support-Forum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

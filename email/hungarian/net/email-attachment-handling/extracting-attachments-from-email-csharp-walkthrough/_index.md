@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mellékletek kinyerése e-mailből - C# útmutató
-
 
 ## Bevezetés az e-mailek mellékleteinek kinyerésébe - C# útmutató az Aspose.Email for .NET használatával
 
@@ -122,11 +115,3 @@ Az Aspose.Email támogatja a .NET Framework és a .NET Core rendszereket.
 ### Hol találok további információt az Aspose.Emailről?
 
 Részletes dokumentációért és példákért lásd a [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

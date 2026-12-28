@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη προσαρμοσμένων κεφαλίδων στο Aspose.Email
-
 
 ## Εισαγωγή
 
@@ -123,7 +116,6 @@ public class AddCustomHeadersExample {
 
 Σε αυτόν τον οδηγό, μάθατε πώς να προσθέτετε προσαρμοσμένες κεφαλίδες σε ένα email χρησιμοποιώντας το Aspose.Email για Java. Μπορείτε να προσαρμόσετε τα μηνύματα email σας με διάφορες κεφαλίδες που να ανταποκρίνονται στις συγκεκριμένες απαιτήσεις σας.
 
-
 ## Συχνές ερωτήσεις (FAQs)
 
 ### Τι είναι οι προσαρμοσμένες κεφαλίδες σε μηνύματα ηλεκτρονικού ταχυδρομείου;
@@ -140,11 +132,3 @@ public class AddCustomHeadersExample {
 
 ### Πώς μπορώ να εξαγάγω προσαρμοσμένες κεφαλίδες από τα ληφθέντα email;
    Μπορείτε να χρησιμοποιήσετε το `getHeaders` μέθοδος στα ληφθέντα email `MailMessage` αντικείμενο για την ανάκτηση και επεξεργασία προσαρμοσμένων κεφαλίδων.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

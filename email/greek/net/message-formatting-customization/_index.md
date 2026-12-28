@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εκπαιδευτικά σεμινάρια μορφοποίησης και προσαρμογής email για το Aspose.Email Java
 
 Κατακτήστε τη μορφοποίηση περιεχομένου email με τα λεπτομερή εκπαιδευτικά μας σεμινάρια Aspose.Email Java. Αυτοί οι αναλυτικοί οδηγοί δείχνουν πώς να δημιουργείτε email HTML με πλούσια μορφοποίηση, να ορίζετε εναλλακτικό περιεχόμενο κειμένου, να χειρίζεστε κεφαλίδες email και να προσαρμόζετε την εμφάνιση των μηνυμάτων. Κάθε εκπαιδευτικό σεμινάριο περιλαμβάνει λειτουργικά παραδείγματα κώδικα Java, σημειώσεις υλοποίησης και βέλτιστες πρακτικές που θα σας βοηθήσουν να δημιουργήσετε εφαρμογές που δημιουργούν μηνύματα email επαγγελματικής εμφάνισης με σωστή μορφοποίηση και προσαρμογή.
@@ -69,11 +64,3 @@
 - [Φόρουμ Aspose.Email](https://forum.aspose.com/c/email)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

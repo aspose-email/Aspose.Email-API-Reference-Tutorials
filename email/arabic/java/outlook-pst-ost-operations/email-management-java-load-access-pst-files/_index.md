@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحميل ملفات Outlook PST والوصول إليها باستخدام Java مع Aspose.Email
 
 ## مقدمة
@@ -147,11 +142,3 @@ private static void displaySubfolders(FolderInfo folderInfo, PersonalStorage pst
    - نعم، يمكنك إدارة ملفات PST المتعددة عن طريق إنشاء ملفات منفصلة `PersonalStorage` حالات لكل ملف ومعالجتها بشكل مستقل.
 3. **كيف يمكنني التعامل مع ملفات PST الكبيرة دون نفاد الذاكرة؟**
    - قم بتنفيذ استراتيجيات التحميل الكسول وتحسين الكود الخاص بك لمعالجة البيانات في أجزاء أصغر بدلاً من تحميل كل شيء في الذاكرة مرة واحدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

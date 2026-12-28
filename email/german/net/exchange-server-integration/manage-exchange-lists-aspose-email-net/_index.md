@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So verwalten Sie Exchange-Verteilerlisten mit Aspose.Email für .NET
 
 In der heutigen schnelllebigen digitalen Welt ist die effektive Verwaltung von E-Mail-Verteilerlisten für Unternehmen, die auf Kommunikationstools wie Microsoft Exchange Server angewiesen sind, von entscheidender Bedeutung. Ob IT-Experte oder Entwickler, der seinen Workflow optimieren möchte – die Integration von Aspose.Email für .NET vereinfacht diesen Prozess erheblich. Diese umfassende Anleitung führt Sie durch die Verbindung mit einem Exchange-Server, die Erstellung und Konfiguration von Verteilerlisten sowie die Verwaltung ihrer Mitglieder mit Aspose.Email für .NET.
@@ -187,11 +182,3 @@ Bereit, tiefer einzutauchen? Versuchen Sie noch heute, diese Lösung in einer Te
 - **Kaufen**: Erwägen Sie den Kauf einer Lizenz für die langfristige Nutzung bei [Aspose Kauf](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion**: Starten Sie mit einer 30-tägigen Testversion von [Kostenlose Aspose-Testversion](https://releases.aspose.com/email/net/)
 - **Temporäre Lizenz**: Beantragen Sie eine vorläufige Lizenz bei [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

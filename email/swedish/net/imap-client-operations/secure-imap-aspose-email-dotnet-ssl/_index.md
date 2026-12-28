@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Säker IMAP-anslutning med Aspose.Email för .NET: En omfattande guide
 
 ## Introduktion
@@ -170,11 +165,3 @@ Redo att implementera? Börja säkra din e-postkommunikation idag!
 - [Gratis provperiod](https://releases.aspose.com/email/net/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Stöd](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

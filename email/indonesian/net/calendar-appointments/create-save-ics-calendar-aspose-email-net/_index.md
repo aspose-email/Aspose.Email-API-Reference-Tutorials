@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Menyimpan Item Kalender sebagai File ICS Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -161,11 +156,3 @@ Dalam tutorial ini, Anda telah mempelajari cara membuat dan menyimpan janji temu
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Kami harap panduan ini memberdayakan Anda untuk meningkatkan pengelolaan kalender dengan Aspose.Email untuk .NET. Cobalah menerapkan langkah-langkah ini dan jelajahi potensi penuh pustaka ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

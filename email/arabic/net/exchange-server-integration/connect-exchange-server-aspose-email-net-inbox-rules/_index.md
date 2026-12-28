@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة إدارة البريد الإلكتروني: الاتصال بخادم Exchange باستخدام Aspose.Email لـ .NET
 
 **قم بأتمتة مهام البريد الإلكتروني بسلاسة على خادم Exchange الخاص بك باستخدام Aspose.Email لـ .NET وإنشاء قواعد البريد الوارد لتحسين الإنتاجية.**
@@ -171,11 +166,3 @@ client.CreateInboxRule(rule);
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 إن الاستفادة من Aspose.Email لـ .NET قد يؤدي إلى تحويل طريقة إدارة خادم Exchange الخاص بك، مما يجعله أداة قوية في ترسانة التطوير الخاصة بك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

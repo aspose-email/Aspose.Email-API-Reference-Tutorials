@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Správa zpráv Exchange pomocí Aspose.Email v Javě
 
 ## Jak používat Aspose.Email v Javě s rozhraním SAAJ API pro integraci s Exchange Serverem
@@ -220,11 +215,3 @@ Při práci s Aspose.Email a Javou zvažte tyto tipy pro optimální výkon:
 Dodržováním tohoto návodu jste se naučili, jak používat Aspose.Email s rozhraním SAAJ API pro připojení k serveru Exchange a efektivní správu zpráv. Experimentujte dále integrací těchto technik do svých aplikací nebo prozkoumáním dalších funkcí, které Aspose.Email nabízí.
 
 **Další kroky**Zkuste rozšířit funkčnost vaší integrace pro složitější pracovní postupy a automatizace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

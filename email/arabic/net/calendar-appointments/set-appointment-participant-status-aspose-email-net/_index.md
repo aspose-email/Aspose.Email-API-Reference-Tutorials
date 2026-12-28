@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تعيين حالة المشارك في الموعد باستخدام Aspose.Email لـ .NET
 ## كيفية إدارة حالة المشارك في المواعيد باستخدام Aspose.Email لـ .NET
 في بيئة الأعمال المتسارعة اليوم، يُعدّ تنظيم الاجتماعات وإدارتها بكفاءة أمرًا بالغ الأهمية. يُمكن لتعيين حالات المشاركين، مثل "مقبول" أو "مرفوض"، أن يُبسّط عملية جدولة المواعيد بشكل كبير. سيُرشدك هذا الدليل إلى كيفية تطبيق هذه الميزة باستخدام Aspose.Email لـ .NET.
@@ -160,11 +155,3 @@ if (!Directory.Exists(outputDirectory))
 - **منتدى الدعم**: [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
 
 حاول تنفيذ هذه الحلول في مشاريعك واستمتع بالقوة المبسطة لـ Aspose.Email لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

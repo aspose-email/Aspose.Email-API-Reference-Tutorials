@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como ler uma nota MAPI usando Aspose.Email para .NET
 
 ## Introdução
@@ -162,11 +157,3 @@ Pronto para experimentar? Experimente diferentes tipos de mensagens e veja o que
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Este guia deve capacitá-lo a implementar e estender com eficácia a funcionalidade de leitura de notas MAPI com o Aspose.Email para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

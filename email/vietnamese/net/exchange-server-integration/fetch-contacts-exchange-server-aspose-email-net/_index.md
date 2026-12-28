@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lấy danh bạ từ Exchange Server bằng Aspose.Email cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -162,11 +157,3 @@ Sẵn sàng để tiến xa hơn? Khám phá tài liệu chính thức để tì
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Hãy thực hiện bước tiếp theo trong hành trình của bạn với Aspose.Email cho .NET và mở khóa những khả năng mới trong quản lý email ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile Exchange Web Service'e Bağlanma: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -194,11 +189,3 @@ Bu kavramları uygulamaya hazır mısınız? Deneyin ve Aspose.Email'in uygulama
    - Toplu işleme ve asenkron işlemleri kullanın.
 3. **Exchange Server'ın farklı sürümlerine bağlanabilir miyim?**
    - Evet, Aspose.Email EWS aracılığıyla çeşitli Exchange sunucu sürümlerini destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

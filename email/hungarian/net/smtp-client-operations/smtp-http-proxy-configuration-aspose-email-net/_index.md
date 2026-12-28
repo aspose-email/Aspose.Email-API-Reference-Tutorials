@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # HTTP proxy beállítása SMTP-hez .NET-ben az Aspose.Email használatával
 ## Bevezetés
 Az e-mailek programozott küldése elengedhetetlen a vállalkozások és a fejlesztők számára, különösen akkor, ha a hálózati korlátozások proxyk használatát igénylik. Ez az útmutató végigvezeti Önt egy HTTP proxy beállításán az Aspose.Email könyvtárral a .NET alkalmazásaiban, biztosítva a zökkenőmentes e-mail kommunikációt még korlátozó hálózatok mögött is.
@@ -148,11 +143,3 @@ Készségeid további fejlesztéséhez érdemes lehet az Aspose.Email könyvtár
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Közösségi támogatás](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

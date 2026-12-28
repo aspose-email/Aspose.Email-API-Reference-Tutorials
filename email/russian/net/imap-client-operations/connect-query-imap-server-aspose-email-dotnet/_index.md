@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Подключение и запрос сервера IMAP с помощью Aspose.Email для .NET
 
 ## Введение
@@ -238,11 +233,3 @@ Aspose.Email для .NET предлагает множество реальны�
 - [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
 
 Следуя этому руководству, вы будете хорошо подготовлены к началу интеграции функций IMAP в ваши приложения .NET с помощью Aspose.Email. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

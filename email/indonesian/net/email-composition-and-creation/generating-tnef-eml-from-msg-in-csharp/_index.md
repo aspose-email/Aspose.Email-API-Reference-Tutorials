@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menghasilkan TNEF EML dari MSG di C#
-
 
 ## Perkenalan
 
@@ -105,11 +98,3 @@ Aspose.Email untuk .NET mendukung .NET Framework serta .NET Core dan .NET 5/6.
 
 ### 5. Di mana saya dapat menemukan dokumentasi lebih lanjut?
 Anda dapat menemukan dokumentasi API terperinci di Aspose.Email untuk .NET [Di Sini](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

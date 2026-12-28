@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 提取 Outlook PST 邮件：完整指南
 
 ## 介绍
@@ -180,11 +175,3 @@ private static String getRidOfIllegalFileNameCharacters(String strName) {
 - **文档**： [参考指南](https://reference.aspose.com/email/java/)
 - **下载**： [最新发布](https://releases.aspose.com/email/java/)
 - **购买**： [立即购买](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

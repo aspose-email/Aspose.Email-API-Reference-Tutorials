@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail formázási és testreszabási oktatóanyagok az Aspose.Email Java-hoz
 
 Sajátítsd el az e-mail tartalom formázását részletes Aspose.Email Java oktatóanyagainkkal. Ezek a lépésről lépésre bemutatják, hogyan hozhatsz létre gazdagon formázott HTML e-maileket, állíthatsz be alternatív szöveges tartalmat, hogyan kezelheted az e-mail fejléceket és hogyan szabhatod testre az üzenetek megjelenését. Minden oktatóanyag működő Java kódpéldákat, megvalósítási megjegyzéseket és bevált gyakorlatokat tartalmaz, amelyek segítenek olyan alkalmazások létrehozásában, amelyek professzionális megjelenésű, megfelelő formázással és testreszabással rendelkező e-mail üzeneteket generálnak.
@@ -69,11 +64,3 @@ Ismerje meg, hogyan biztosítható az e-mailek szövegkódolásának konzisztenc
 - [Aspose.Email fórum](https://forum.aspose.com/c/email)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java Kullanarak SOCKS ve HTTP Proxy'leri Üzerinden E-postalar Nasıl Gönderilir
 
 ## giriiş
@@ -183,11 +178,3 @@ Aspose.Email'in sunduğu diğer özellikleri keşfetmeyi veya ihtiyaçlarınıza
 - [Ücretsiz Deneme Sürümü](https://releases.aspose.com/email/java/)
 - [Geçici Lisans Başvurusu](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java를 사용한 마스터 이메일 검색: 시퀀스 번호 및 고유 URI 사용
 
 ## 소개
@@ -172,11 +167,3 @@ Aspose.Email Java를 사용하여 이메일 검색을 구현하는 데는 여러
 2. **데이터 마이그레이션**구조와 메타데이터를 보존한 채 서버나 플랫폼 간에 이메일을 전송합니다.
 3. **스팸 필터링 시스템**: 사용자에게 도달하기 전에 원치 않는 메시지를 식별하고 필터링하기 위해 이메일을 사전 처리합니다.
 4. **고객 지원 자동화**: 간소화된 고객 지원 프로세스를 위해 이메일에서 필요한 데이터를 추출합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

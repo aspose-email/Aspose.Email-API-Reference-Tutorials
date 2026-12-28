@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email के साथ जावा में IMAP क्लाइंट आरंभीकरण और कॉन्फ़िगरेशन में महारत हासिल करना
 
 ## परिचय
@@ -64,11 +59,3 @@ import com.aspose.email.SecurityOptions;
 // IMAP सर्वर से कनेक्शन स्थापित करें
 ImapClient client = new ImapClient("server.domain.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

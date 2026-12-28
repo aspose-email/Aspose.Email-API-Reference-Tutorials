@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان استرداد البريد الإلكتروني عبر IMAP باستخدام Aspose.Email .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -171,11 +166,3 @@ A1: المنفذ الافتراضي لاتصالات SSL مع خوادم IMAP ه
 - **منتدى الدعم**: [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10) 
 
 بفضل هذه الموارد، أنت جاهز تمامًا لبدء استخدام Aspose.Email في مشاريع .NET الخاصة بك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

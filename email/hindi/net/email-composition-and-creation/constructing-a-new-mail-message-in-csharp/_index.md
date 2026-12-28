@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में नया मेल संदेश बनाना
-
 
 क्या आप प्रोग्रामेटिक रूप से ईमेल भेजने की क्षमता जोड़कर अपने C# एप्लिकेशन को बेहतर बनाना चाहते हैं? .NET के लिए Aspose.Email की शक्ति के साथ, आप अपने एप्लिकेशन में ईमेल कार्यक्षमताओं को सहजता से एकीकृत कर सकते हैं। इस चरण-दर-चरण मार्गदर्शिका में, हम आपको .NET के लिए Aspose.Email का उपयोग करके एक नया मेल संदेश बनाने की प्रक्रिया के बारे में बताएंगे, जिसमें स्रोत कोड उदाहरण भी शामिल हैं।
 
@@ -131,11 +124,3 @@ catch (Exception ex)
    आप यहाँ पर विस्तृत दस्तावेज़ और कोड उदाहरण पा सकते हैं [Aspose.Email API संदर्भ](https://reference.aspose.com/email/net/).
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

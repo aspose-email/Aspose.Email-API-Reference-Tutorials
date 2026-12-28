@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET: 향상된 이메일 관리를 위한 MAPI 속성 조작 마스터링
 
 역동적인 이메일 커뮤니케이션 환경에서 메시지 속성을 효과적으로 관리하고 맞춤 설정하는 것은 효율적인 워크플로우와 향상된 데이터 상호 운용성을 위해 매우 중요합니다. **.NET용 Aspose.Email**개발자는 다양한 비즈니스 요구 사항을 충족하기 위해 MAPI 메시지에 여러 값 속성을 설정할 수 있습니다. 이 튜토리얼에서는 Aspose.Email을 사용하여 이러한 기능을 구현하는 방법을 자세히 살펴보고, 그 잠재력을 최대한 활용하는 방법을 익힙니다.
@@ -231,11 +226,3 @@ Aspose.Email .NET을 사용하여 MAPI 속성 조작을 마스터하면 이메�
 - "Aspose.Email .NET"
 - "MAPI 속성 조작"
 - "이메일 관리 최적화"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

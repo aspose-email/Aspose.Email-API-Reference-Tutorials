@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل جهات الاتصال من ملفات MSG باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -141,11 +136,3 @@ MapiContact mapiContact = (MapiContact)msg.ToMapiMessageItem();
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
 
 باتباع هذا الدليل الشامل، ستكون جاهزًا تمامًا لدمج Aspose.Email لـ .NET في تطبيقاتك والاستفادة من ميزاته القوية. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

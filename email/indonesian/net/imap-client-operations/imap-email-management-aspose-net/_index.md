@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manajemen Email IMAP dengan Aspose.Email .NET: Menghubungkan dan Mengambil Informasi Kotak Surat
 
 ## Perkenalan
@@ -166,11 +161,3 @@ Siap untuk melangkah lebih jauh? Cobalah menerapkan solusi ini dalam proyek Anda
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan menjelajahi sumber daya ini, Anda dapat lebih mendalami kemampuan Aspose.Email dan memanfaatkan potensi penuhnya dalam solusi manajemen email Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

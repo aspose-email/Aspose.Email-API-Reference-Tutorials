@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ईमेल अधिसूचना और ट्रैकिंग के साथ संचार को बेहतर बनाएँ
-
 
 ## परिचय
 
@@ -35,11 +28,3 @@
 संचार ट्रैकिंग को बढ़ाते हुए, .NET के लिए Aspose.Email का उपयोग करके ईमेल पढ़ने की रसीद का अनुरोध करने के लिए C# कोड का उपयोग करना सीखें।
 ### [C# कोड के साथ ईमेल दस्तावेज़ रूपांतरण प्रगति पर नज़र रखना](./tracking-email-document-conversion-progress-with-csharp-code/)
 .NET के लिए Aspose.Email का उपयोग करके ईमेल सूचना और ट्रैकिंग को लागू करने का तरीका जानें। कोड उदाहरणों के साथ चरण-दर-चरण मार्गदर्शिका। आज ही अपना ईमेल संचार बेहतर बनाएँ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

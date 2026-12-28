@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Managing Emails on Exchange Server with Aspose.Email .NET
 
 ## Introduction
@@ -177,11 +172,3 @@ Explore further features of Aspose.Email such as calendar integration or contact
 - **Purchase Licenses:** Obtain a permanent license through [Purchase Page](https://purchase.aspose.com/buy).
 - **Free Trial:** Start with a free trial to evaluate features at [Free Trials](https://releases.aspose.com/email/net/).
 - **Temporary License:** Request a temporary license for full access during evaluation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

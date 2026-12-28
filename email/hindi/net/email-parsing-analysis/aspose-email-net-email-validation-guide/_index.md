@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके ईमेल पते को कैसे सत्यापित करें: एक व्यापक गाइड
 
 ## परिचय
@@ -162,11 +157,3 @@ else
 - **सहायता**: [Aspose ईमेल फोरम](https://forum.aspose.com/c/email/10)
 
 यह गाइड आपको Aspose.Email का उपयोग करके अपने .NET अनुप्रयोगों में ईमेल सत्यापन को प्रभावी ढंग से लागू करने और उसका लाभ उठाने के लिए उपकरण प्रदान करता है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

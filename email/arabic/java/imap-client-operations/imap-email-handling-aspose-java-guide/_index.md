@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # التعامل الفعال مع رسائل البريد الإلكتروني IMAP في Java باستخدام Aspose.Email: دليل لاسترجاع وعرض الرسائل في صفحات مختلفة
 
 ## مقدمة
@@ -166,11 +161,3 @@ for (ImapMessageInfo message : messages) {
 - **نسخة تجريبية مجانية**: [تجارب مجانية لـ Aspose](https://releases.aspose.com/email/java/)
 - **رخصة مؤقتة**: [الحصول على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى Aspose للدعم](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

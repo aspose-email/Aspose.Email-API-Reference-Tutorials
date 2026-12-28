@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Connect and Manage Exchange Mailboxes Using Aspose.Email for .NET
 
 ## Introduction
@@ -200,11 +195,3 @@ A5: The free trial allows limited functionality. To unlock all features, conside
 - **Download**: [Latest Version on GitHub](https://releases.aspose.com/email/net/)
 - **Purchase**: [Buy License](https://purchase.aspose.com/buy)
 - **Free Trial**: [Try Aspose.Email](https://downloads.aspose.com/email-net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

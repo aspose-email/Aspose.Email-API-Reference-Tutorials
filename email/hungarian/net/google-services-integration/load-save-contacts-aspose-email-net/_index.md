@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Névjegyek hatékony betöltése és mentése az Aspose.Email .NET segítségével
 
 ## Bevezetés
@@ -159,11 +154,3 @@ Következő lépésként érdemes lehet az Aspose.Email további funkcióit is f
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Kezdje el felfedezni az Aspose.Email for .NET robusztus funkcióit, és nézze meg, hogyan alakíthatja át kapcsolattartási folyamatait!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

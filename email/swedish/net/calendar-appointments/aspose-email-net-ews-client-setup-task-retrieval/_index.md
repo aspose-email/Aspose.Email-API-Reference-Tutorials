@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra uppgiftshantering med Aspose.Email för .NET
 ## Introduktion
 Effektiv uppgiftshantering är avgörande i dagens snabba arbetsmiljöer, särskilt vid gränssnitt mot Microsoft Exchange Server. Den här handledningen visar hur man automatiserar uppgiftshämtning med Aspose.Email för .NET genom att konfigurera en EWS-klient och hämta uppgifter baserat på specifika kriterier.
@@ -195,11 +190,3 @@ Försök att implementera dessa lösningar i dina projekt idag och se hur de eff
 - [Ladda ner](https://releases.aspose.com/email/net/)
 - [Köpa](https://purchase.aspose.com/buy)
 - [Gratis provperiod](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

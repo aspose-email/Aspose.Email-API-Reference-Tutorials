@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Preservando os limites originais usando código C#
-
 
 ## Introdução à preservação dos limites originais
 
@@ -115,11 +108,3 @@ Você pode usar a biblioteca Aspose.Email para carregar e manipular anexos de im
 ### Onde posso encontrar mais informações sobre o Aspose.Email para .NET?
 
 Você pode encontrar documentação e exemplos abrangentes no [Documentação do Aspose.Email](https://reference.aspose.com/email/net/) página.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak połączyć się z serwerem Exchange za pomocą EWS i Aspose.Email dla .NET
 
 ## Wstęp
@@ -179,11 +174,3 @@ Ten samouczek przeprowadził Cię przez proces łączenia się z serwerem Exchan
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
 
 Dzięki temu kompleksowemu przewodnikowi jesteś teraz wyposażony, aby wykorzystać moc Aspose.Email dla .NET w zarządzaniu komunikacją serwera Exchange. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

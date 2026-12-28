@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Criptografia de e-mail em .NET com Aspose.Email: um guia completo para desenvolvedores
 
 ## Introdução
@@ -171,11 +166,3 @@ Pronto para proteger seus e-mails? Experimente implementar a solução hoje mesm
 - **Teste gratuito:** [Teste gratuito do Aspose](https://releases.aspose.com/email/net/)
 - **Licença temporária:** [Solicitar Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de suporte:** [Suporte por e-mail Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

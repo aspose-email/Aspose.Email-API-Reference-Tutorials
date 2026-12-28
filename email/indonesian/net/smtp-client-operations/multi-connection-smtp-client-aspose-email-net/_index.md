@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengonfigurasi Klien SMTP untuk Pengiriman Email Multi-Koneksi dengan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -189,11 +184,3 @@ Siap untuk menerapkan pengetahuan baru Anda? Pelajari skenario yang lebih komple
    - Beberapa koneksi dapat mengurangi waktu yang dibutuhkan untuk mengirim email bervolume besar dengan memungkinkan pengiriman bersamaan.
 2. **Dapatkah saya menggunakan Aspose.Email untuk aplikasi di luar .NET?**
    - Ya, Aspose menawarkan pustaka untuk Java, C++, dan platform lainnya, masing-masing dengan fitur serupa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

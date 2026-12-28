@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Руководство по C# — Извлечение заголовков электронной почты
-
 
 Вы когда-нибудь задумывались, как извлечь заголовки писем с помощью C#? Заголовки писем содержат ценную информацию об отправителе, получателе, теме и различных других деталях. В этом руководстве мы проведем вас через пошаговый процесс извлечения заголовков писем с помощью мощной библиотеки Aspose.Email для .NET. Эта библиотека предоставляет полный набор функций для работы с письмами в ваших приложениях .NET.
 
@@ -171,11 +164,3 @@ if (subject.Contains("urgent"))
 ### Где я могу получить доступ к документации Aspose.Email и загрузить библиотеку?
 
 Документацию можно найти по адресу [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/). Чтобы загрузить библиотеку, посетите [https://releases.aspose.com/email/net/](https://releases.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

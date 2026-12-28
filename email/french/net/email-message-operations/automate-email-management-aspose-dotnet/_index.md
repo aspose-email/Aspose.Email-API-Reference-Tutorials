@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisez la gestion des e-mails dans .NET avec Aspose.Email : guide complet pour l'intégration d'Exchange Server
 
 ## Introduction
@@ -194,11 +189,3 @@ Pour approfondir les fonctionnalités d'Aspose.Email, explorez les ressources su
 - **Télécharger**: Obtenez la dernière version à partir de [Téléchargements d'Aspose](https://releases.aspose.com/email/net/)
 - **Achat**: Envisagez d'acheter une licence à [Page d'achat d'Aspose](https://purchase.aspose.com/buy)
 - **Essai gratuit**: Commencez par un essai gratuit via [Aspose Free Release](https://releases.aspose.com/email/ne
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

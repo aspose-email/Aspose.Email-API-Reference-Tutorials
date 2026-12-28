@@ -58,11 +58,6 @@ url: /vi/java/exchange-server-integration/aspose-email-exchange-mailbox-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Truy cập hộp thư Exchange trong Java bằng Aspose.Email
 
 ## Giới thiệu
@@ -281,12 +276,3 @@ Sau khi hoàn thành hướng dẫn này, bạn đã nắm vững nền tảng c
 - [Cách tạo một thể hiện EWSClient bằng Aspose.Email cho Java: Hướng dẫn tích hợp Exchange Server](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Cách kết nối tới Exchange Server bằng Aspose.Email trong Java: Hướng dẫn từng bước](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Cách truy cập hộp thư chia sẻ bằng Aspose.Email cho Java: Hướng dẫn toàn diện](/email/java/exchange-server-integration/aspose-email-java-access-shared-mailbox/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

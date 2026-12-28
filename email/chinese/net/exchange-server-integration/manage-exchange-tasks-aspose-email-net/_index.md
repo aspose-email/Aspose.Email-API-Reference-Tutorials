@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 管理 Exchange 任务的综合指南
 
 ## 介绍
@@ -165,11 +160,3 @@ Aspose.Email for .NET 可以在各种场景中使用：
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 立即开始使用 Aspose.Email for .NET 掌握 Exchange 任务管理的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

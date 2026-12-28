@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý Lịch chính với Aspose.Email .NET: Kết nối, Ủy quyền và Chia sẻ Lịch bằng EWS
 
 ## Giới thiệu
@@ -197,11 +192,3 @@ A: Xác minh URL dịch vụ, kiểm tra thông tin đăng nhập, đảm bảo 
 - **Diễn đàn hỗ trợ**: [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
 
 Hãy bắt đầu hành trình đơn giản hóa việc quản lý lịch với Aspose.Email .NET ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

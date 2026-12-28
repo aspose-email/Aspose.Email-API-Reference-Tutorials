@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ kết nối và truy vấn IMAP trong .NET với Aspose.Email
 
 ## Giới thiệu
@@ -185,11 +180,3 @@ A: Kiểm tra tất cả các thông số kết nối, bao gồm địa chỉ m�
 - **Ủng hộ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Bằng cách khám phá các tài nguyên này, bạn có thể hiểu sâu hơn và nâng cao ứng dụng của mình với Aspose.Email cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

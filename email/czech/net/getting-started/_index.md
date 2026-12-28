@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Návody pro začátečníky s Aspose.Email pro vývojáře v Javě
 
 Začněte svou cestu s těmito základními tutoriály o Aspose.Email, které vás provedou instalací, konfigurací licencování a vytvořením vašich prvních e-mailových aplikací v Javě. Naše průvodce pro začátečníky ukazují, jak nastavit vývojové prostředí, inicializovat knihovnu Aspose.Email a provádět základní e-mailové operace. Postupujte podle těchto tutoriálů, abyste si rychle osvojili základy a připravili se na pokročilejší úlohy zpracování e-mailů ve vašich aplikacích Java.
@@ -27,11 +22,3 @@ Naučte se, jak implementovat měřené licencování a načítat e-maily pomoc�
 - [Fórum Aspose.Email](https://forum.aspose.com/c/email)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

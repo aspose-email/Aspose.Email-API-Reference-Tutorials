@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manage Exchange Server Contacts Using Aspose.Email for Java: A Complete Guide
 
 In today's interconnected world, efficiently managing contacts is essential for both businesses and individuals. Email-centric communication necessitates seamless contact management on an Exchange server. This guide will walk you through using Aspose.Email for Java to connect to an Exchange Server, create new contacts, and populate them with comprehensive details such as phone numbers, associated persons, URLs, and emails.
@@ -267,11 +262,3 @@ Next, consider exploring more advanced features of Aspose.Email or integrating i
 - "Manage Exchange Server Contacts"
 - "Aspose.Email Java Library"
 - "Exchange Server Integration"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

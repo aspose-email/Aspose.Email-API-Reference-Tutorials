@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cargar mensajes de correo electrónico con opciones de carga en C#
-
 
 ## Introducción a Aspose.Email para .NET
 
@@ -165,11 +158,3 @@ Sí, puede cargar correos electrónicos directamente desde un servidor Exchange 
 ### ¿Qué debo hacer si encuentro errores al cargar correos electrónicos?
 
 Si encuentra errores al cargar el correo electrónico, asegúrese de encapsular el código de carga en un bloque try-catch para gestionar las excepciones. Esto le ayudará a identificar y solucionar cualquier problema que surja.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

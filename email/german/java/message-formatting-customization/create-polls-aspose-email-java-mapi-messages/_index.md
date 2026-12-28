@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen Sie interaktive Umfragen in E-Mails mit Aspose.Email Java- und MAPI-Nachrichten
 
 ## Einführung
@@ -184,11 +179,3 @@ Bereit, Ihre E-Mails zu verbessern? Beginnen Sie noch heute mit der Implementier
 - **Support- und Community-Forum**: [Aspose E-Mail-Support](https://forum.aspose.com/c/email/10)
 
 Mit Aspose.Email für Java erstellen Sie interaktive und ansprechende E-Mail-Kommunikation, die Ergebnisse liefert. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

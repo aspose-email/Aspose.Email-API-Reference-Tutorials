@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET: IMAP サーバーへの接続と監視 - 総合ガイド
 
 ## 導入
@@ -213,11 +208,3 @@ Aspose.Email for .NET の詳細情報とリソース:
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 次のステップに進み、Aspose.Email for .NET を使用して、今すぐ強力な電子メール ソリューションの構築を始めましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

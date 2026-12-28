@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách nhúng email dưới dạng tệp đính kèm bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -167,11 +162,3 @@ Bạn có cảm thấy hứng thú không? Hãy thử áp dụng các giải ph�
 Khám phá các nguồn tài nguyên này để hiểu sâu hơn và tận dụng tối đa **Aspose.Email cho .NET**. Nếu bạn có thêm câu hỏi, hãy truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10) để được hỗ trợ.
 
 Bằng cách làm theo hướng dẫn toàn diện này, bạn sẽ được trang bị đầy đủ để triển khai các tính năng nhúng email hiệu quả trong ứng dụng của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

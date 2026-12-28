@@ -12,11 +12,6 @@ url: /pt/java/email-parsing-analysis/aspose-email-java-advanced-filtering-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Filtrar e‑mails por assunto com Aspose.Email para Java
 
 ## Introdução
@@ -245,11 +240,3 @@ Otimizar o desempenho é crucial ao lidar com grandes volumes de dados de e‑ma
 **Última atualização:** 2026-04-11  
 **Testado com:** Aspose.Email para Java 25.4 (JDK 16)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

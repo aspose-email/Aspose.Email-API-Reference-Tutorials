@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailverwerking onder de knie krijgen: e-mails laden en opslaan met Aspose.Email .NET
 
 ## Invoering
@@ -180,11 +175,3 @@ A5: Controleer de pakketversies, zorg voor correcte projectverwijzingen en raadp
 - **Steun:** [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 We hopen dat deze handleiding je helpt bij het beheersen van e-mailverwerking met Aspose.Email voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

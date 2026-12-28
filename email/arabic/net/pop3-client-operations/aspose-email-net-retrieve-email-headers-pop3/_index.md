@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استرداد عناوين البريد الإلكتروني باستخدام Aspose.Email وPOP3 في .NET: دليل شامل
 
 ## مقدمة
@@ -75,11 +70,3 @@ using Aspose.Email.Clients.Pop3;
 // تهيئة مثيل Pop3Client
 Pop3Client client = new Pop3Client("pop.gmail.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

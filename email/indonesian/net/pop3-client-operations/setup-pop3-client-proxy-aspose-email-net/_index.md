@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyiapkan Klien POP3 dengan Proxy Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -157,11 +152,3 @@ A5: Gunakan pengaturan server email lokal seperti hMailServer atau MailHog untuk
 - [Uji Coba Gratis dan Lisensi Sementara](https://releases.aspose.com/email/net/)
 
 Mulailah perjalanan Anda dengan Aspose.Email hari ini, dan buka potensi penuh komunikasi email dalam aplikasi .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

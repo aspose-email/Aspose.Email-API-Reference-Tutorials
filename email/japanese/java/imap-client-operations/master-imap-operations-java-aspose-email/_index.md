@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email ライブラリを使用して Java で IMAP 操作をマスターする
 
 ## 導入
@@ -245,11 +240,3 @@ Aspose.Email を使用する際に最適なパフォーマンスを得るには:
 - 「Java での IMAP 操作」
 - 「Aspose.Email for Java」
 - 「Java電子メール管理」
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

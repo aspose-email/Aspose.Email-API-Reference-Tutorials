@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn toàn diện về cách cấu hình máy khách SMTP và chuyển tiếp email bằng Aspose.Email cho Java
 
 ## Giới thiệu
@@ -165,11 +160,3 @@ Sẵn sàng triển khai các giải pháp này? Hãy bắt đầu bằng cách 
 - **Dùng thử miễn phí**: [Dùng thử miễn phí 30 ngày](https://releases.aspose.com/email/java/)
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

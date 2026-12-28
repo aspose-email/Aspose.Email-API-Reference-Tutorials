@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με την Αρχικοποίηση και τη Ρύθμιση Παραμέτρων Πελάτη IMAP σε Java με το Aspose.Email
 
 ## Εισαγωγή
@@ -64,11 +59,3 @@ import com.aspose.email.SecurityOptions;
 // Δημιουργία σύνδεσης με τον διακομιστή IMAP
 ImapClient client = new ImapClient("server.domain.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

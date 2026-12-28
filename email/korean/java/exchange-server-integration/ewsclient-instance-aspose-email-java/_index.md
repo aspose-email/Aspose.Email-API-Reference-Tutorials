@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email을 사용하여 EWSClient 인스턴스를 만드는 방법
 ## 소개
 이메일 자동화의 세계를 탐색하는 것은 어려울 수 있으며, 특히 Exchange Web Services(EWS)를 다룰 때는 더욱 그렇습니다. 대기업의 이메일을 관리하든 타사 서비스를 통합하든, 견고한 연결을 구축하는 것은 매우 중요합니다. 이 튜토리얼에서는 Aspose.Email for Java를 사용하여 EWSClient 인스턴스를 설정하는 방법을 안내하여 원활한 통합과 향상된 기능을 제공합니다.
@@ -105,11 +100,3 @@ Aspose.Email 라이브러리에서 캘린더 일정 관리나 첨부 파일 처�
 - [무료 체험판 제공](https://releases.aspose.com/email/java/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [Aspose 커뮤니티 지원](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

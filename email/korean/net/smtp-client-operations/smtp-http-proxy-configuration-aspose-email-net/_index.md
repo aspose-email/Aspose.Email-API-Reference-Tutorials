@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 .NET에서 SMTP에 대한 HTTP 프록시를 설정하는 방법
 ## 소개
 기업과 개발자에게 프로그래밍 방식으로 이메일을 전송하는 것은 필수적이며, 특히 네트워크 제한으로 인해 프록시 사용이 필요한 경우 더욱 그렇습니다. 이 가이드에서는 Aspose.Email 라이브러리를 사용하여 .NET 애플리케이션에서 HTTP 프록시를 설정하는 방법을 안내합니다. 이를 통해 제한적인 네트워크 환경에서도 원활한 이메일 통신을 보장할 수 있습니다.
@@ -148,11 +143,3 @@ mailMessage.Dispose();
 - [무료 체험](https://releases.aspose.com/email/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [커뮤니티 지원](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

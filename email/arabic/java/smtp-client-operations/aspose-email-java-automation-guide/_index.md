@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان استخدام Aspose.Email في Java: دليل شامل لأتمتة البريد الإلكتروني وعمليات عميل SMTP
 
 ## مقدمة
@@ -180,11 +175,3 @@ class FeatureCreateAndConfigureMailMessage {
 - **يدعم:** انضم إلى المجتمع واطلب المساعدة على [منتدى أسبوزي](https://forum.aspose.com/c/email/10).
 
 هل أنت مستعد لإرسال رسائل البريد الإلكتروني باستخدام جافا؟ جرّب Aspose.Email اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة البريد الإلكتروني في جافا باستخدام مكتبة Aspose.Email
 
 ## مقدمة
@@ -226,11 +221,3 @@ public class SaveAsMHTM {
 في هذا الدليل، استكشفنا كيفية إدارة تنسيقات البريد الإلكتروني بكفاءة، مثل EML وMSG، باستخدام Aspose.Email لجافا. غطينا تحميل رسائل البريد الإلكتروني وحفظها مع الحفاظ على ميزات مهمة، مثل المرفقات والحدود الأصلية، والتحويل بين التنسيقات، وحتى عرض الرسائل بتنسيق MHTML لعرضها على الويب. باتباع هذه الخطوات، يمكنك دمج إمكانيات إدارة البريد الإلكتروني المتقدمة بسلاسة في تطبيقات جافا.
 
 **توصيات الكلمات الرئيسية**: "Aspose.Email لجافا"، "تحويل EML إلى MSG"، "إدارة ملفات البريد الإلكتروني في جافا"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

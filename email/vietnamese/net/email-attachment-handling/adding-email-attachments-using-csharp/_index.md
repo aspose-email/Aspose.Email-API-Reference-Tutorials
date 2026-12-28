@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm tệp đính kèm email bằng C#
-
 
 ## Giới thiệu về Tệp đính kèm Email và Aspose.Email cho .NET
 
@@ -100,11 +93,3 @@ Chắc chắn rồi! Bạn có thể thiết lập nhiều thuộc tính khác n
 ### Có phiên bản dùng thử miễn phí của Aspose.Email cho .NET không?
 
 Có, bạn có thể tải xuống phiên bản dùng thử miễn phí của Aspose.Email dành cho .NET để khám phá các tính năng của nó trước khi mua.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

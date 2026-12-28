@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแยกไฟล์แนบจากไฟล์ MSG ของ Outlook โดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -146,11 +141,3 @@ A: มีเวอร์ชันทดลองใช้งาน หากต�
 - **ฟอรั่มสนับสนุน**- [ชุมชนอีเมล Aspose](https://forum.aspose.com/c/email/10)
 
 ก้าวไปสู่ขั้นตอนถัดไปและนำสิ่งที่คุณได้เรียนรู้วันนี้มาใช้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

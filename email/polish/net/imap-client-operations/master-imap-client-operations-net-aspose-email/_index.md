@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie operacji klienta IMAP w .NET z Aspose.Email
 
 ## Wstęp
@@ -207,11 +202,3 @@ Teraz wiesz, jak łączyć, usuwać i zmieniać nazwy folderów za pomocą bibli
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Postępując zgodnie z tym przewodnikiem, jesteś teraz wyposażony w narzędzia do obsługi operacji klienta IMAP z pewnością siebie, używając Aspose.Email dla .NET. Udanego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как реализовать и управлять повторяющимися задачами MAPI в .NET с помощью Aspose.Email
 
 ## Введение
@@ -223,11 +218,3 @@ task.Recurrence = yearlyRecurrence;
 ### Следующие шаги
 - Поэкспериментируйте с различными конфигурациями повторения.
 - Изучите подробную документацию Aspose.Email для получения информации о более продвинутых функциях.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

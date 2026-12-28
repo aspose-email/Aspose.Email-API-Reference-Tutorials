@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用して Java でメールをテンプレートとして保存する
 
 ## 導入
@@ -154,11 +149,3 @@ Aspose.Email は、電子メール形式の読み取り、書き込み、変換�
 - **無料トライアル:** [Aspose.Email 無料ダウンロード](https://releases.aspose.com/email/java/)
 - **一時ライセンス:** [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム:** [Aspose メールサポート](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

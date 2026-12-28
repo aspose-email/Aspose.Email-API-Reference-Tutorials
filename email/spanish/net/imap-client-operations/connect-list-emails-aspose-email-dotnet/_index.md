@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Conectar y listar correos electrónicos con Aspose.Email para .NET: una guía completa
 
 ## Introducción
@@ -153,11 +148,3 @@ Esta guía abordó la conexión a Microsoft Exchange Server y la visualización 
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
 
 ¡Embárquese hoy mismo en su viaje para automatizar la gestión del correo electrónico en aplicaciones .NET aprovechando la poderosa biblioteca Aspose.Email!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

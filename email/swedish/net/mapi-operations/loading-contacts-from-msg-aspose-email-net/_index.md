@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man laddar kontakter från MSG-filer med Aspose.Email för .NET
 
 ## Introduktion
@@ -141,11 +136,3 @@ Redo att ta din applikations funktioner till nästa nivå? Testa att implementer
 - [Aspose Supportforum](https://forum.aspose.com/c/email/10)
 
 Genom att följa den här omfattande guiden är du väl rustad för att integrera Aspose.Email för .NET i dina applikationer och utnyttja dess robusta funktioner. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

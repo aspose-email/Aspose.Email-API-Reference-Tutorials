@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 이메일 자동화 마스터하기: Aspose.Email .NET을 사용한 메시지 연결 및 관리
 
 ## 소개
@@ -163,11 +158,3 @@ Aspose.Email을 사용할 때 최적의 성능을 얻으려면:
 - **지원 포럼**: [Aspose 이메일 포럼](https://forum.aspose.com/c/email/10)
 
 이러한 리소스를 활용하여 Aspose.Email for .NET에 대한 이해와 기술을 심화하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

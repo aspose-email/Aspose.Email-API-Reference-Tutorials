@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment implémenter un client POP3 dans .NET avec Aspose.Email
 
 ## Introduction
@@ -178,11 +173,3 @@ Félicitations ! Vous avez configuré avec succès une connexion client POP3 et
    - Oui, il suffit de mettre à jour le `host` variable pour correspondre à l'adresse du serveur POP3 de votre fournisseur.
 4. **Quelles mesures de sécurité dois-je prendre en compte lors de l’utilisation d’Aspose.Email pour récupérer des e-mails ?**
    - Assurez-vous toujours de connexions sécurisées et gérez les données sensibles comme les mots de passe de manière responsable.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 從 HTML 錨標籤中提取文字和鏈接
 
 ## 介紹
@@ -182,11 +177,3 @@ Console.WriteLine(plainText); // 輸出：範例
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 透過遵循本指南，您將掌握使用 Aspose.Email for .NET 高效提取和管理 .NET 應用程式中超連結資料的知識。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

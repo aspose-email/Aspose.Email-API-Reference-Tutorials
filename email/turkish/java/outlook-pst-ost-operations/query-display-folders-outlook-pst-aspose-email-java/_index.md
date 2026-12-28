@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email Kullanarak Outlook PST'de Kullanıcı Tarafından Oluşturulan Klasörleri Sorgulama ve Görüntüleme
 
 ## giriiş
@@ -179,11 +174,3 @@ Aspose.Email'in yeteneklerini daha fazla keşfetmek için kapsamlı belgelerine 
 - Ücretsiz Deneme: [Denemeyi İndir](https://releases.aspose.com/email/java/)
 
 Bu kılavuzu takip ederek, Outlook PST dosyalarınızı daha etkili bir şekilde yönetmek için Aspose.Email for Java'nın gücünden yararlanabilirsiniz!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

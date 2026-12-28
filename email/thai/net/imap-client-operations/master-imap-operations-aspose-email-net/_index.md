@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การทำงานของเซิร์ฟเวอร์ IMAP ด้วย Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -247,11 +242,3 @@ A: ปัจจุบัน การดำเนินการผนวกจ�
 
 **ถาม: ฉันควรทำอย่างไร หากเซิร์ฟเวอร์ IMAP ของฉันไม่รองรับ UIDPLUS?**
 A: ปรับแต่งการใช้งานของคุณให้ใช้งานได้โดยไม่ต้องพึ่งพาฟีเจอร์ UIDPLUS ดูกลยุทธ์ทางเลือกในเอกสาร Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

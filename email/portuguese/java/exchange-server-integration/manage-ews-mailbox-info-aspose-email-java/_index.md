@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gerenciar informações da caixa de correio EWS com Aspose.Email para Java
 
 ## Introdução
@@ -151,11 +146,3 @@ Para explorar mais os recursos do Aspose.Email, considere explorar recursos adic
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Seguindo este guia, você estará bem equipado para aproveitar o poder do Aspose.Email para Java no gerenciamento e automação eficiente dos seus fluxos de trabalho de e-mail. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

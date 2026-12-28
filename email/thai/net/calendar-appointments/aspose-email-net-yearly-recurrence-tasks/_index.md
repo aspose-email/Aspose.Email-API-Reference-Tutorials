@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้ Aspose.Email .NET อย่างเชี่ยวชาญ: การสร้างงานที่เกิดขึ้นซ้ำทุกปี
 
 ยินดีต้อนรับสู่คู่มือที่ครอบคลุมเกี่ยวกับการสร้างงานประจำรายปีโดยใช้ Aspose.Email สำหรับ .NET บทช่วยสอนนี้ได้รับการออกแบบมาสำหรับทั้งนักพัฒนาที่มีประสบการณ์และผู้เริ่มต้น โดยให้คำแนะนำที่ชัดเจนและตัวอย่างโค้ดเพื่อช่วยคุณนำงานประจำไปใช้ในแอปพลิเคชันของคุณ
@@ -168,11 +163,3 @@ private static uint GetOccurrenceCount(DateTime start, DateTime endBy, string rr
 - **ใบอนุญาตชั่วคราว**: ขอรับคำร้องได้ที่นี่ [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 ใช้พลังของ Aspose.Email สำหรับ .NET เพื่อปรับปรุงกระบวนการจัดการงานและเพิ่มประสิทธิภาพในแอปพลิเคชันของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

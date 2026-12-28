@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET का उपयोग करके डिलीवरी नोटिफिकेशन के साथ ईमेल कैसे भेजें
 
 ## परिचय
@@ -192,11 +187,3 @@ A5: लाइब्रेरी में कोई अंतर्निहि�
 - **सहायता**: [Aspose ईमेल फोरम](https://forum.aspose.com/c/email/10)
 
 हमें उम्मीद है कि आपको यह ट्यूटोरियल उपयोगी लगा होगा। कोडिंग का आनंद लें, और Aspose.Email .NET द्वारा दी जाने वाली अन्य कार्यक्षमताओं का पता लगाने में संकोच न करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

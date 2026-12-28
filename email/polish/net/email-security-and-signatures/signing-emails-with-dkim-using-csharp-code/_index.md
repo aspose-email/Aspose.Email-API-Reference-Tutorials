@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Podpisywanie wiadomości e-mail za pomocą DKIM przy użyciu kodu C#
-
 
 W dzisiejszym cyfrowym świecie zapewnienie autentyczności i integralności komunikacji e-mailowej ma pierwszorzędne znaczenie. Jednym ze sposobów osiągnięcia tego jest użycie podpisów DomainKeys Identified Mail (DKIM). W tym przewodniku krok po kroku przyjrzymy się, jak podpisywać e-maile za pomocą DKIM przy użyciu języka C# i potężnej biblioteki Aspose.Email for .NET.
 
@@ -131,11 +124,3 @@ Do podpisu DKIM najczęściej dołączane są nagłówki „Od”, „Temat” i
 ### P5: Czy DKIM to jedyna metoda uwierzytelniania poczty e-mail?
 
 Nie, istnieją inne metody, takie jak SPF i DMARC, które w połączeniu z DKIM służą zwiększeniu bezpieczeństwa poczty e-mail.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

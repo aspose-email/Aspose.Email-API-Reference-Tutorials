@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して Outlook メモを作成および管理する
 
 ## 導入
@@ -193,11 +188,3 @@ Aspose.Email を使用する場合は、パフォーマンスを最適化する�
 - **無料トライアル**制限なしでライブラリをダウンロードしてテストしてください [Aspose 無料トライアル](https://releases.aspose.com/email/java/)
 - **一時ライセンス**臨時免許証を申請する [Aspose のライセンスページ](https://purchase.aspose.com/temporary-license/)
 - **サポート**ディスカッションに参加したり、ヘルプを求めたり [Asposeフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Préserver les limites d'origine à l'aide du code C#
-
 
 ## Introduction à la préservation des frontières d'origine
 
@@ -115,11 +108,3 @@ Vous pouvez utiliser la bibliothèque Aspose.Email pour charger et manipuler des
 ### Où puis-je trouver plus d'informations sur Aspose.Email pour .NET ?
 
 Vous trouverez une documentation complète et des exemples sur le [Documentation Aspose.Email](https://reference.aspose.com/email/net/) page.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

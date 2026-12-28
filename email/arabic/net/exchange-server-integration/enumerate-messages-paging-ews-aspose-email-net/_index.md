@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة البريد الإلكتروني بكفاءة: ترقيم الرسائل باستخدام الترقيم في EWS باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -147,11 +142,3 @@ while (!pagedMessageInfoCol.LastPage)
 - **يدعم**: قم بزيارة [منتدى Aspose للبريد الإلكتروني](https://forum.aspose.com/c/email/10)
 
 ابدأ رحلتك نحو إتقان إدارة البريد الإلكتروني باستخدام Aspose.Email لـ .NET، وقم بتحويل طريقة تعاملك مع مجموعات البيانات الكبيرة في تطبيقاتك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

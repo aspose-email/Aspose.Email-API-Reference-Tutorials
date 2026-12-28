@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách đọc danh sách phân phối Outlook bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ
 
 Trong bối cảnh năng động của quản lý và tự động hóa email, việc xử lý hiệu quả danh sách phân phối trong Microsoft Outlook, đặc biệt là từ các tệp PST, có thể là một thách thức. Cho dù bạn là nhà phát triển doanh nghiệp hay người mới bắt đầu phát triển .NET, việc thành thạo nhiệm vụ này là điều cần thiết để có quy trình giao tiếp liền mạch. Hướng dẫn toàn diện này hướng dẫn bạn cách đọc danh sách phân phối từ các tệp PST bằng Aspose.Email cho .NET một cách hiệu quả.
@@ -58,11 +53,3 @@ Sau khi bạn đã cài đặt Aspose.Email, việc khởi tạo nó trong dự 
    - Xác định thư mục đầu vào và đầu ra, đảm bảo chúng tồn tại:
      ```csharp
      string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

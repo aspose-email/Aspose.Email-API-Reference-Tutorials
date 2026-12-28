@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET과 OAuth Gmail 액세스 및 연락처 관리 통합
 
 ## 소개
@@ -176,11 +171,3 @@ contact.Save(outputDir + "/contact_out.vcf", ContactSaveFormat.VCard);
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 오늘부터 여러분의 프로젝트에 이러한 기술을 구현하고 안전하고 효율적인 이메일 관리로 .NET 애플리케이션의 기능을 향상시켜 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

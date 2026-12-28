@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создавать и отправлять электронные письма с помощью Aspose.Email для .NET: подробное руководство
 
 ## Введение
@@ -186,11 +181,3 @@ A5: Посетите [Форум Aspose](https://forum.aspose.com/c/email/10) д
 - **Лицензия на покупку**Для получения полного набора функций приобретите лицензию на сайте [Покупка Aspose](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия и временная лицензия**: Протестируйте Aspose.Email с бесплатной пробной версией или временной лицензией, доступной по адресу [Загрузки Aspose](https://releases.aspose.com/email/net/) и [Временная лицензия](https://purchase.aspose.com/temporary-license/), соответственно.
 - **Поддерживать**: Для получения дополнительной помощи посетите [Поддержка Aspose](https://support.aspose.com) страница.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

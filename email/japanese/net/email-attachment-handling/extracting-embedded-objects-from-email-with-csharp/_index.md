@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# でメールから埋め込みオブジェクトを抽出する
-
 
 ## メールの埋め込みオブジェクトの概要
 
@@ -121,11 +114,3 @@ Aspose.Email for .NETは商用ライブラリであり、プロジェクトで�
 ### Aspose.Email for .NET の使用例をもっと知りたい場合は、どこに行けばよいですか?
 
 その他のコード例とチュートリアルについては、 [APIリファレンス](https://reference。aspose.com/email/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

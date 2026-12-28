@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 从电子邮件附件中提取“内容描述”
 
 ## 介绍
@@ -131,11 +126,3 @@ string description = message.Attachments[0].Headers["Content-Description"];
 - **免费试用**： [试用 Aspose.Email 免费试用版](https://releases.aspose.com/email/net/)
 - **临时执照**： [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 电子邮件支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้ Aspose.Email .NET: การเพิ่มและลบไฟล์แนบอีเมล
 
 ## การแนะนำ
@@ -184,11 +179,3 @@ A5: ใช่ สามารถใช้งานได้บนแพลตฟ
 - **ทดลองใช้งานฟรี:** [เริ่มต้นด้วยการทดลองใช้ฟรี](https://releases.aspose.com/email/net/)
 - **ใบอนุญาตชั่วคราว:** [ขอคำร้องได้ที่นี่](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มการสนับสนุน:** [ฟอรั่มชุมชน Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Acesse os contatos do Gmail usando o Aspose.Email para .NET: um guia completo
 
 ## Introdução
@@ -168,11 +163,3 @@ Pronto para aprimorar suas habilidades? Implemente esta solução em seus projet
 - **Fórum de suporte e comunidade:** [Suporte por e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Este guia pretende ser um recurso abrangente, permitindo que você gerencie contatos do Gmail com eficiência em seus aplicativos .NET usando o Aspose.Email. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

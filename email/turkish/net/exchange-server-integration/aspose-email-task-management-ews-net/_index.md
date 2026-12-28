@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email ve EWS Entegrasyonu ile .NET'te Verimli Görev Yönetimi
 
 Günümüzün hızlı tempolu iş ortamında, birden fazla projeyi yönetmek veya bir ekibi koordine etmek için verimli görev yönetimi olmazsa olmazdır. Bu eğitim, Aspose.Email .NET kullanarak sorunsuz görev yönetimi için Exchange Web Services'ı (EWS) entegre etme konusunda size rehberlik edecektir.
@@ -168,11 +163,3 @@ A5: Ziyaret edin [Aspose Forum](https://forum.aspose.com/c/email/10) Topluluk de
 - **Satın almak**: Gerekirse bir lisans satın alın [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: Aspose.Email'i ücretsiz deneme sürümüyle deneyin [Aspose Ücretsiz Deneme](https://releases.aspose.com/email/net/)
 - **Geçici Lisans**: Geçici lisans için başvuruda bulunun [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

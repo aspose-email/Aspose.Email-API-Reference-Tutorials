@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET Kullanarak Tekrarlı MAPI Görevleri Oluşturma ve Kaydetme Kılavuzu
 
 ## giriiş
@@ -182,11 +177,3 @@ C5: Evet, yardım için Aspose forumunu ziyaret edin veya çözümler için kaps
 - **Satın almak**: [Şimdi al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: [Aspose.Email'i deneyin](https://releases.aspose.com/email/net/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

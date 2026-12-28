@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OFT-bestanden genereren uit berichten - C#-zelfstudie
-
 
 ## Inleiding tot het genereren van OFT-bestanden
 
@@ -122,11 +115,3 @@ Absoluut! Je kunt je eigen tijdelijke aanduidingen in de sjabloon definiëren en
 ### Hoe zorg ik ervoor dat mijn gegenereerde e-mails niet in de spamfolder van de ontvanger terechtkomen?
 
 Om te voorkomen dat e-mails als spam worden gemarkeerd, moet u de aanbevolen procedures voor e-mailbezorging volgen. Gebruik legitieme verzendmethoden, vermijd overmatige links en vermeld de juiste afzenderinformatie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

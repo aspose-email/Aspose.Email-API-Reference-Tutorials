@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان عمليات عميل IMAP باستخدام Aspose.Email لـ .NET: دليل المطور
 
 ## مقدمة
@@ -234,11 +229,3 @@ public class SaveIMAPMessageLocally
 1. **أرشفة البريد الإلكتروني الآلي**:احفظ رسائل البريد الإلكتروني المهمة محليًا كجزء من استراتيجية النسخ الاحتياطي.
 2. **أنظمة إدارة البريد الإلكتروني**:تطوير أدوات لإدارة كميات كبيرة من رسائل البريد الإلكتروني بكفاءة.
 3. **تحليل البيانات وإعداد التقارير**:استخراج وتحليل بيانات البريد الإلكتروني لأغراض الاستخبارات التجارية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

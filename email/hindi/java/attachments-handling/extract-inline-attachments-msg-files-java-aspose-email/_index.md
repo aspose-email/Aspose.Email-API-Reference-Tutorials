@@ -64,10 +64,6 @@ url: /hi/java/attachments-handling/extract-inline-attachments-msg-files-java-asp
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # msg फ़ाइलें java पढ़ें और इनलाइन अटैचमेंट निकालें
 
 ## परिचय
@@ -277,11 +273,3 @@ A: नीचे दिए गए आधिकारिक Aspose डॉक्य
 - [Aspose.Email for Java का उपयोग करके Outlook MSG फ़ाइलें लोड और पार्स कैसे करें: एक व्यापक गाइड](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [Aspose.Email for Java का उपयोग करके msg फ़ाइलों से अटैचमेंट निकालना कैसे करें](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
 - [Aspose Email Java मास्टर MSG अटैचमेंट पार्सिंग](/email/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

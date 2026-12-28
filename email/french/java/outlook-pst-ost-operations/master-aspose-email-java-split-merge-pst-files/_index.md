@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Email Java : fractionnement et fusion de fichiers PST pour une gestion efficace des e-mails
 
 ## Introduction
@@ -225,11 +220,3 @@ Explorez des fonctionnalités plus avancées d'Aspose.Email et envisagez de l'in
 ## Section FAQ
 **Q1 : Comment puis-je m’assurer que le fichier PST fusionné n’est pas corrompu ?**
 A1 : Validez toujours les fichiers PST sources avant de les fusionner. Utilisez les outils de validation d'Aspose.Email pour vérifier les erreurs ou les corruptions.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

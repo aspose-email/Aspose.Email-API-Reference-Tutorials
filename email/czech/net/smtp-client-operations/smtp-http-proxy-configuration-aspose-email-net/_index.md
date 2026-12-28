@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nastavit HTTP proxy pro SMTP v .NET pomocí Aspose.Email
 ## Zavedení
 Programové odesílání e-mailů je nezbytné pro firmy a vývojáře, zejména pokud síťová omezení vyžadují použití proxy serverů. Tato příručka vás provede nastavením HTTP proxy serveru s knihovnou Aspose.Email ve vašich .NET aplikacích, což zajistí bezproblémovou e-mailovou komunikaci i v omezujících sítích.
@@ -148,11 +143,3 @@ Pro další zlepšení svých dovedností zvažte prozkoumání dalších funkc�
 - [Bezplatná zkušební verze](https://releases.aspose.com/email/net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Podpora komunity](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

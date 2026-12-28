@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile IMAP Sunucusunu Yönetmeye İlişkin Tam Kılavuz
 
 ## giriiş
@@ -71,11 +66,3 @@ using Aspose.Email.Clients.Imap;
 // Sunucunuzun ayrıntılarıyla bir ImapClient oluşturun.
 ImapClient client = new ImapClient("your.imapserver.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

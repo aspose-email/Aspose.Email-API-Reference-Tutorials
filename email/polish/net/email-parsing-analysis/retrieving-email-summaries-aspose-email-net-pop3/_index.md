@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektywne pobieranie podsumowań wiadomości e-mail przy użyciu Aspose.Email dla .NET i POP3
 
 ## Wstęp
@@ -155,11 +150,3 @@ Nauczyłeś się, jak pobierać podsumowania wiadomości e-mail za pomocą klien
 - [Uzyskaj bezpłatną wersję próbną](https://releases.aspose.com/email/net/)
 - [Złóż wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia e-mailowego Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

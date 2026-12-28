@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az Aspose.Email elsajátítása .NET-hez: EWS kliens beállítása az Exchange Server integrációjához
 
 ## Bevezetés
@@ -205,11 +200,3 @@ Készen állsz arra, hogy továbbfejleszd a képességeidet? Próbáld ki ezt a 
 - [Ingyenes próbaverzió letöltése](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ url: /zh-hant/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 建立日曆約會 Aspose.Email for .NET & Java
 
 在本教學中，您將使用 .NET 與 Java SDK 來 **建立日曆約會 Aspose.Email** 物件。無論您需要在企業工作流程中加入會議邀請、保持 Outlook 與 Exchange 日曆同步，或僅是為下游系統產生 iCalendar (ICS) 檔案，本指南都會一步步說明——從建立約會物件到透過 SMTP 發送或儲存為檔案。
@@ -116,9 +112,8 @@ Aspose.Email 支援 **50+** 種電子郵件與日曆格式，在一般伺服器�
 
 ### Aspose.Email for .NET：完整的電子郵件處理 API 教學
 
-{{% alert color="primary" %}}
-探索 **Aspose.Email for .NET** 的強大功能，透過我們深入的教學。這些指南提供逐步說明與實用的 C# 程式碼範例，協助開發穩健的電子郵件管理解決方案。學習如何撰寫、傳送、接收、轉換、解析與保護電子郵件，與 Exchange Server 整合，並處理各種電子郵件格式如 PST、MSG、EML，最終提升您的 .NET 應用程式並簡化以電子郵件為中心的工作。 
-{{% /alert %}}
+> [!NOTE]
+> 探索 **Aspose.Email for .NET** 的強大功能，透過我們深入的教學。這些指南提供逐步說明與實用的 C# 程式碼範例，協助開發穩健的電子郵件管理解決方案。學習如何撰寫、傳送、接收、轉換、解析與保護電子郵件，與 Exchange Server 整合，並處理各種電子郵件格式如 PST、MSG、EML，最終提升您的 .NET 應用程式並簡化以電子郵件為中心的工作。 
 
 - [開始使用 Aspose.Email for .NET](./net/getting-started/)
 - [.NET 核心電子郵件訊息操作](./net/email-message-operations/)
@@ -144,9 +139,8 @@ Aspose.Email 支援 **50+** 種電子郵件與日曆格式，在一般伺服器�
 
 ### Aspose.Email for Java：強大的電子郵件管理 API 教學
 
-{{% alert color="primary" %}}
-釋放 **Aspose.Email for Java** 的完整潛能，透過我們完整的教學庫。這些指南提供實用的 Java 程式碼範例與清晰說明，協助打造強大的電子郵件管理應用程式。探索如發送與接收電子郵件、設定 SMTP 伺服器、處理附件、保護通訊、與電子郵件服務整合等主題，為您的 Java 開發專案賦予穩健的電子郵件功能。 
-{{% /alert %}}
+> [!NOTE]
+> 釋放 **Aspose.Email for Java** 的完整潛能，透過我們完整的教學庫。這些指南提供實用的 Java 程式碼範例與清晰說明，協助打造強大的電子郵件管理應用程式。探索如發送與接收電子郵件、設定 SMTP 伺服器、處理附件、保護通訊、與電子郵件服務整合等主題，為您的 Java 開發專案賦予穩健的電子郵件功能。 
 
 - [開始使用 Aspose.Email for Java](./java/getting-started/)
 - [Java 核心電子郵件訊息操作](./java/email-message-operations/)
@@ -201,10 +195,3 @@ A: 完全可以。使用 `MailMessage.Save("output.pdf", SaveOptions.CreateSaveO
 **最後更新：** 2026-12-12  
 **測試環境：** Aspose.Email 24.11 for .NET & Java  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

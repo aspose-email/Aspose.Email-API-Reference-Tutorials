@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # チュートリアル: Aspose.Email を使用して .NET で Outlook テンプレート ファイルを読み込む方法
 
 ## 導入
@@ -148,11 +143,3 @@ Aspose.Email for .NET のさらなる機能を活用して、アプリケーシ�
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/email/10)
 
 この知識があれば、Aspose.Email を使用して .NET アプリケーションで Outlook テンプレートを効率的に読み込み、管理できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

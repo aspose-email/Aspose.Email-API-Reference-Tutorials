@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat dan Mengirim File EML Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -191,11 +186,3 @@ Untuk pembelajaran dan dukungan lebih lanjut, pertimbangkan sumber daya berikut:
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan panduan lengkap ini, Anda akan siap untuk mulai memanfaatkan Aspose.Email untuk .NET dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

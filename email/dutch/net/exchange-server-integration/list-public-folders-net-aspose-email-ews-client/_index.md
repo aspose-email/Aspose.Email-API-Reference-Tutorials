@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Openbare mappen weergeven in .NET met behulp van de EWS-client van Aspose.Email
 
 ## Invoering
@@ -175,11 +170,3 @@ Klaar om deze oplossingen te implementeren? Probeer de code op uw systeem en ont
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Begin vandaag nog met het eenvoudig beheren van uw openbare mappen met Aspose.Email voor .NET en verhoog uw productiviteit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

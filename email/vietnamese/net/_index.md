@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn Aspose.Email cho .NET: Soạn thảo, chuyển đổi và xử lý email thành thạo
 
 Các **Aspose.Email cho hướng dẫn .NET** cung cấp một nguồn tài nguyên toàn diện và vô giá cho các nhà phát triển C# muốn nâng cao khả năng email của họ. Các hướng dẫn này bao gồm ba khía cạnh quan trọng của quản lý email nâng cao: **thành phần**, **sự chuyển đổi**, Và **xử lý**. Với hướng dẫn từng bước rõ ràng và các ví dụ mã C# thực tế, các nhà phát triển có thể tích hợp Aspose.Email cho .NET vào ứng dụng của mình một cách liền mạch, mở khóa các chức năng mạnh mẽ để tạo, chuyển đổi và xử lý hiệu quả các email.
@@ -107,11 +101,3 @@ Sau đây là một số hướng dẫn phổ biến nhất của chúng tôi gi
 
 * ### [Bảo mật Email và Chữ ký trong .NET](./email-security-and-signatures/)
     Thực hiện các biện pháp bảo mật email mạnh mẽ và cá nhân hóa chữ ký với **Aspose.Email cho .NET** hướng dẫn. Đảm bảo giao tiếp an toàn, xác thực người gửi và xây dựng thương hiệu chuyên nghiệp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

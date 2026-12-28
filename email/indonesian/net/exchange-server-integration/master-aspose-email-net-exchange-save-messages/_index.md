@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyimpan Email Exchange sebagai MSG Menggunakan Aspose.Email .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -167,11 +162,3 @@ Siap untuk meningkatkan keterampilan otomatisasi email Anda ke tingkat berikutny
 - **Pembelian**: Beli lisensi langsung melalui [Halaman Pembelian Aspose](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**: Mulailah dengan uji coba gratis di [Uji Coba Gratis Aspose](https://releases.aspose.com/email/net/)
 - **Mendukung**:Cari bantuan dan bagikan wawasan tentang [Forum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

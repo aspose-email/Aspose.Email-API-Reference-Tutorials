@@ -69,11 +69,6 @@ url: /fr/java/exchange-server-integration/aspose-email-java-ews-client-user-mana
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la gestion des e‑mails : Aspose.Email Java pour l'utilisateur du client EWS et l'usurpation d'identité
 
 ## Introduction
@@ -254,12 +249,3 @@ A : Store them in encrypted configuration files or use Azure Key Vault / AWS Sec
 - [Comment créer une instance EWSClient en utilisant Aspose.Email pour Java : Guide d'intégration du serveur Exchange](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Comment se connecter à Microsoft Exchange Server en utilisant Aspose.Email pour Java et EWS](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-ews-java/)
 - [Automatiser la gestion des e‑mails avec Aspose.Email et le client Java EWS : Guide complet](/email/java/exchange-server-integration/aspose-email-java-ews-client-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

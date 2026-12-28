@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 管理 Exchange Server 联系人
 
 您是否希望通过使用 Java 无缝连接和管理 Exchange 服务器中的联系人来增强您的电子邮件管理？本指南将指导您如何利用强大的 Aspose.Email 库有效地完成这些任务。
@@ -29,7 +24,6 @@
 ### 所需的库和版本
 - **Aspose.Email for Java** 库版本 25.4（或更高版本）。
   
-
 ### 环境设置
 - 确保安装了 Java 开发工具包 (JDK)，最好是 JDK16 以匹配我们的依赖项配置。
 - 在您喜欢的 IDE 中设置一个 Maven 项目。
@@ -65,11 +59,3 @@ public class Main {
         IEWSClient client = EWSClient.getEWSClient(
             "https://exchange.domain.com/exchangeews/Exchange.asmx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

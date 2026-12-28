@@ -61,10 +61,6 @@ url: /hu/java/exchange-server-integration/aspose-email-java-exchange-client-mail
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ExchangeClient Java inicializálása és postafiók‑információk lekérése
 
 ## Bevezetés
@@ -283,10 +279,3 @@ A: Látogassa meg a [temporary license](https://purchase.aspose.com/temporary-li
 - [Hogyan csatlakozzunk a Microsoft Exchange Serverhez az Aspose.Email for Java és EWS használatával](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-ews-java/)
 - [Hatékony csatlakozás és Exchange üzenetek listázása Aspose.Email for Java-val: Átfogó útmutató](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Hogyan csatlakozzunk és listázzuk az Exchange Server mappákat Aspose.Email for Java-val](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

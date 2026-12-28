@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email 在 .NET 中初始化 Google 测试用户以实现无缝电子邮件集成
 
 ## 介绍
@@ -200,11 +195,3 @@ class GoogleTestUserV1(string name, string eMail, string password, string client
 - 支持： [Aspose 论坛](https://forum.aspose.com/c/email/10)
 
 立即踏上 Aspose.Email for .NET 之旅，开启电子邮件集成的新可能性！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

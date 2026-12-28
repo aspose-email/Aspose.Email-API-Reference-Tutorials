@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET ile Kişileri Verimli Şekilde Yükleyin ve Kaydedin
 
 ## giriiş
@@ -159,11 +154,3 @@ Bir sonraki adımda Aspose.Email'in daha fazla özelliğini keşfetmeyi veya pot
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET'in güçlü özelliklerini keşfetmeye başlayın ve iletişim yönetimi süreçlerinizi nasıl dönüştürebileceğini görün!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -76,10 +76,6 @@ url: /nl/java/calendar-appointments/create-send-calendar-invitations-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheer het delen van agenda's: Aspose.Email voor Java gids
 
 ## Introductie tot het beheren van agenda-delen
@@ -278,11 +274,3 @@ Je hebt nu een volledige end‑to‑end‑oplossing voor **een agenda‑deeluitn
 - [Hoe maak je een agenda‑item Java met Aspose.Email](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [Aspose Email Java filter Exchange-afspraken op datum](/email/java/calendar-appointments/aspose-email-java-filter-exchange-appointments-by-date/)
 - [Maak Exchange‑agenda Java met Aspose.Email – Een volledige gids](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Explorando la conversión y exportación de correo electrónico
-
 
 ## Introducción
 
@@ -47,11 +40,3 @@ Aprenda a implementar la gestión de borradores de correo electrónico en C# con
 Aprenda a crear archivos de correo electrónico HTML con C# y Aspose.Email para .NET. Guía paso a paso con código fuente para una personalización fluida de sus correos electrónicos.
 ### [Generación de archivos OFT a partir de mensajes - Tutorial de C#](./generating-oft-files-from-messages-csharp-tutorial/)
 Aprenda a crear archivos OFT a partir de mensajes con Aspose.Email para .NET. Guía paso a paso con código fuente para generar plantillas de correo electrónico de forma eficiente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

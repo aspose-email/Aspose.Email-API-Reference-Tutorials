@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Koneksi POP3 di Java dengan Aspose.Email: Panduan Lengkap
 
 ## Perkenalan
@@ -166,11 +161,3 @@ Jika Anda menikmati panduan ini, jangan ragu untuk membagikannya dengan rekan-re
 - **Uji Coba Gratis & Lisensi Sementara:** [Dapatkan Uji Coba Gratis Anda](https://releases.aspose.com/email/java/) Bahasa Indonesia: [Aplikasi Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 
 Panduan ini bertujuan untuk memberikan dasar yang kuat untuk bekerja dengan server email di Java menggunakan Aspose.Email. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและจัดการไฟล์ PST ของ Outlook โดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -183,11 +178,3 @@ license.SetLicense("Path_to_Your_License_File.lic");
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนอีเมล Aspose](https://forum.aspose.com/c/email/10)
 
 ด้วยคู่มือที่ครอบคลุมนี้ คุณจะพร้อมแล้วสำหรับการเริ่มต้นสร้างและจัดการไฟล์ PST โดยใช้ Aspose.Email สำหรับ .NET เขียนโค้ดอย่างสนุกสนาน!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

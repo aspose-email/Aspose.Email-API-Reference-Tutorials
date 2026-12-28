@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET で Aspose.Email を使用して毎日繰り返し実行される MapiTasks を実装して保存する
 
 ## 導入
@@ -213,11 +208,3 @@ A4: もちろんです。 `Recurrence` 既存の MapiTask のプロパティ。
 
 **Q5: 異なる .NET 環境間での互換性を確保するにはどうすればよいですか?**
 A5: 各ターゲット環境で実装をテストし、必要に応じて条件付きコンパイルを使用します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

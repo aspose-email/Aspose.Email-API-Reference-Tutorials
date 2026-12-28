@@ -51,10 +51,6 @@ url: /id/java/advanced-email-attachments/working-with-inline-attachments/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyematkan gambar dalam email html dengan Aspose.Email untuk Java
 
 Menyematkan gambar secara langsung di dalam email membuat pesan Anda terlihat rapi dan memastikan penerima melihat grafik tanpa harus mengunduh file terpisah. **Cara menyematkan gambar** dalam email HTML adalah kebutuhan umum untuk branding, pemasaran, dan komunikasi transaksional. Dalam tutorial ini Anda akan belajar cara menyematkan gambar dalam email html menggunakan Aspose.Email untuk Java, mencakup semua mulai dari penyiapan pustaka hingga membuat email HTML, menambahkan sumber inline, dan akhirnya mengirim pesan melalui SMTP.
@@ -132,14 +128,6 @@ Anda kini memiliki resep lengkap yang siap produksi untuk **cara menyematkan gam
 **Diuji Dengan:** Aspose.Email for Java 24.12 (terbaru pada saat penulisan)  
 **Penulis:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 // Import necessary classes
 import com.aspose.email.MailAddress;
@@ -193,11 +181,3 @@ LinkedResourceCollection inlineAttachments = receivedMessage.getLinkedResources(
 - [Ekstrak Lampiran Inline File Msg Java Aspose Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Cara Mengirim Email Java dengan Lampiran menggunakan Aspose.Email](/email/java/advanced-email-attachments/using-aspose-email-for-document-attachments/)
 - [Cara Mengirim Email Menggunakan Aspose.Email di Java: Panduan Komprehensif untuk Operasi Klien SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

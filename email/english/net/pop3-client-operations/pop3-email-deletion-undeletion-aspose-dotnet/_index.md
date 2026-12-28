@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Delete and Undo Deletion of POP3 Emails Using Aspose.Email for .NET
 
 In today's digital age, efficient email management is crucial for maintaining productivity and security. Managing emails can be complex, especially when it involves deletion and recovery of important messages. This tutorial will guide you through connecting to a POP3 server using Aspose.Email for .NET, deleting emails, and subsequently canceling those deletions. By the end of this article, you'll have learned how to implement these functionalities seamlessly.
@@ -91,11 +86,3 @@ using Aspose.Email.Clients.Pop3;
 
 Pop3Client client = new Pop3Client("mail.aspose.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

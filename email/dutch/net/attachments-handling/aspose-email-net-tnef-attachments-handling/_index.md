@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het verwerken van TNEF-bijlagen in .NET: een uitgebreide handleiding voor het gebruik van Aspose.Email
 
 ## Invoering
@@ -188,11 +183,3 @@ A5: De huidige implementatie richt zich op het bijwerken van afbeeldingen. Je ku
 - **Documentatie**: [Aspose-e-mail voor .NET](https://reference.aspose.com/email/net/)
 - **Download Bibliotheek**: [Aspose-releases](https://releases.aspose.com/email/net/)
 - **Licentie kopen**: [Aspose Aankoop](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

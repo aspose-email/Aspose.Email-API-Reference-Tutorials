@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách sao lưu thư mục Exchange bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -170,11 +165,3 @@ A5: Phiên bản dùng thử cho phép bạn kiểm tra tất cả các tính n�
 - **Mua giấy phép**: [Mua Aspose.Email](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: [Bắt đầu dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchaselicense.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

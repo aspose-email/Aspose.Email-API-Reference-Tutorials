@@ -74,10 +74,6 @@ url: /pt/java/advanced-email-attachments/extracting-attachments-from-email-messa
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como salvar anexos de e‑mail com Aspose Email para Java
 
 Quando você precisa **salvar anexos de e‑mail** de arquivos MSG ou EML, o Aspose Email para Java torna a tarefa simples. Neste **tutorial de Aspose Email** vamos guiá‑lo por tudo o que você precisa saber para **extrair e salvar anexos de e‑mail** de um arquivo MSG ou EML, passo a passo. Ao final do guia, você terá um programa Java pronto‑para‑executar que extrai todos os anexos de uma mensagem e os salva no disco.
@@ -180,10 +176,3 @@ Salvar anexos de e‑mail é uma tarefa comum em aplicações de processamento d
 - [Extrair Anexos de E‑mail Java com Aspose.Email – Guia Completo](/email/java/attachments-handling/)
 - [Extrair Anexos Inline de Arquivos Msg Java Aspose Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Aspose Email Java Master Análise de Anexos Msg](/email/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

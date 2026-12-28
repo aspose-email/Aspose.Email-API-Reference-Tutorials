@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment répertorier les dossiers publics dans .NET à l'aide du client EWS d'Aspose.Email
 
 ## Introduction
@@ -175,11 +170,3 @@ Prêt à mettre en œuvre ces solutions ? Testez le code sur votre système et 
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
 
 Commencez à gérer vos dossiers publics en toute simplicité grâce à Aspose.Email pour .NET et augmentez votre productivité dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie załączników e-mail za pomocą języka C#
-
 
 ## Wprowadzenie do załączników e-mail i Aspose.Email dla .NET
 
@@ -100,11 +93,3 @@ Oczywiście! Możesz ustawić różne właściwości klasy MailMessage, takie ja
 ### Czy jest dostępna bezpłatna wersja próbna Aspose.Email dla platformy .NET?
 
 Tak, możesz pobrać bezpłatną wersję próbną Aspose.Email dla platformy .NET, aby zapoznać się z jej funkcjami przed dokonaniem zakupu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

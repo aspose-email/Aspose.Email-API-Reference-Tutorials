@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการปฏิทิน Gmail ด้วย Aspose.Email .NET: การดึงข้อมูลโทเค็นการเข้าถึงและการลบอัตโนมัติ
 
 ## การแนะนำ
@@ -166,11 +161,3 @@ foreach (ExtendedCalendar calendar in calendars)
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/email/10)
 
 หากทำตามคำแนะนำนี้ คุณจะสามารถใช้ Aspose.Email สำหรับ .NET เพื่อเพิ่มประสิทธิภาพงานจัดการ Gmail ของคุณได้เป็นอย่างดี ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

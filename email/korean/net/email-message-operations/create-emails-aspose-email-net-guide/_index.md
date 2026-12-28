@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 이메일을 만드는 방법: 단계별 가이드
 
 ## 소개
@@ -174,11 +169,3 @@ Aspose.Email for .NET을 사용하여 이메일 메시지를 생성하고 구성
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 오늘부터 Aspose.Email for .NET으로 이메일 관리 솔루션 구축을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

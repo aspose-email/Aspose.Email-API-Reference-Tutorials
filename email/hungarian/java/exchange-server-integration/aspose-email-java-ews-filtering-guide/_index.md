@@ -48,11 +48,6 @@ url: /hu/java/exchange-server-integration/aspose-email-java-ews-filtering-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az e‑mail szűrés elsajátítása az Aspose.Email Java és EWS segítségével: Teljes útmutató
 
 ## Bevezetés
@@ -230,15 +225,6 @@ A: Igen – adja át egy `SortDirection`‑t és a rendezni kívánt tulajdonsá
 - [Hogyan hozzunk létre EWSClient példányt az Aspose.Email for Java használatával: Exchange Server integrációs útmutató](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Hogyan töltsünk le e‑mailt az Exchange Serverről az Aspose.Email Java használatával](/email/java/exchange-server-integration/aspose-email-java-exchange-server-download/)
 - [EWS postafiók információk kezelése az Aspose.Email for Java használatával: Átfogó útmutató](/email/java/exchange-server-integration/manage-ews-mailbox-info-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.email.MailQueryBuilder;

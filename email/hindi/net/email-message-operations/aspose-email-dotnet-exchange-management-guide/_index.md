@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET के साथ Exchange ईमेल प्रबंधन में महारत हासिल करें
 
 ## परिचय
@@ -151,11 +146,3 @@ Aspose.Email को विभिन्न वास्तविक दुनि�
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस](https://releases.aspose.com/email/net/)
 
 इन संसाधनों को अपनी उंगलियों पर रखकर, आप एक्सचेंज सर्वर पर ईमेल प्रबंधित करने में .NET के लिए Aspose.Email की पूरी क्षमता का उपयोग करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

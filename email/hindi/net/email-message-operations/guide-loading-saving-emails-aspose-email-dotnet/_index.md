@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # मास्टर ईमेल हैंडलिंग: Aspose.Email .NET के साथ ईमेल लोड करें और सहेजें
 
 ## परिचय
@@ -180,11 +175,3 @@ A5: पैकेज संस्करणों को सत्यापित 
 - **सहायता:** [Aspose समर्थन मंच](https://forum.aspose.com/c/email/10)
 
 हमें उम्मीद है कि यह गाइड आपको .NET के लिए Aspose.Email के साथ ईमेल हैंडलिंग में महारत हासिल करने में मदद करेगी। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

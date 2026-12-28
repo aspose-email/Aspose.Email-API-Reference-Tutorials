@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ความปลอดภัยอีเมล: เข้ารหัสและถอดรหัสอีเมลด้วย Aspose.Email .NET
 
 ## การเรียนรู้วิธีการรักษาความปลอดภัยอีเมลอย่างเชี่ยวชาญ: คู่มือฉบับสมบูรณ์เกี่ยวกับการเข้ารหัสและถอดรหัสอีเมลโดยใช้ Aspose.Email สำหรับ .NET
@@ -177,11 +172,3 @@ bool isEncryptedAfterDecryption = decryptedMailMessage.IsEncrypted;
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 หากปฏิบัติตามคำแนะนำนี้ คุณจะมั่นใจได้ว่าการสื่อสารทางอีเมลของคุณจะยังคงปลอดภัยและเป็นไปตามมาตรฐานการปกป้องข้อมูลสูงสุด เริ่มเข้ารหัสและถอดรหัสเพื่อปกป้องการติดต่อทางดิจิทัลของคุณได้เลย!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

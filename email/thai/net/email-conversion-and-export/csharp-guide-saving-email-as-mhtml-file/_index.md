@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คู่มือ C# - การบันทึกอีเมลเป็นไฟล์ MHTML
-
 
 ## บทนำสู่การบันทึกอีเมลเป็นไฟล์ MHTML
 
@@ -113,11 +106,3 @@ foreach (var attachment in message.Attachments)
 ### มีค่าธรรมเนียมใบอนุญาตใดๆ ที่เกี่ยวข้องกับการใช้ Aspose.Email สำหรับ .NET หรือไม่
 
 ใช่ Aspose.Email เป็นไลบรารีเชิงพาณิชย์ คุณสามารถค้นหาข้อมูลโดยละเอียดเกี่ยวกับการอนุญาตสิทธิ์และราคาได้ที่ [เว็บไซต์ Aspose.Email](https://www-aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

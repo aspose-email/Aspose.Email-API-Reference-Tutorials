@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Mail Merge i Java: Skapa personliga e-postmeddelanden med Aspose.Email
 
 ## Introduktion
@@ -225,11 +220,3 @@ Genom att följa den här handledningen har du lärt dig hur du konfigurerar Asp
 - [Aspose Supportforum](https://forum.aspose.com/c/email/10)
 
 Ta nästa steg och börja implementera personliga e-postlösningar med Aspose.Email för Java idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

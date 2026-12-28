@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างและจัดการบันทึก Outlook โดยใช้ Aspose.Email สำหรับ Java
 
 ## การแนะนำ
@@ -193,11 +188,3 @@ MapiNote note2 = (MapiNote) note.toMapiMessageItem();
 - **ทดลองใช้งานฟรี**:ดาวน์โหลดและทดสอบไลบรารีโดยไม่มีข้อจำกัดจาก [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/email/java/)
 - **ใบอนุญาตชั่วคราว**: ขอใบอนุญาตชั่วคราวได้ที่ [หน้าการอนุญาตสิทธิ์ของ Aspose](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**: เข้าร่วมการสนทนาหรือขอความช่วยเหลือเกี่ยวกับ [ฟอรั่ม Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

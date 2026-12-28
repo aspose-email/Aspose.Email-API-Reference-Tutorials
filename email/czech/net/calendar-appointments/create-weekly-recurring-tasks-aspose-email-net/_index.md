@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvořte týdenní opakující se úkoly pomocí Aspose.Email .NET pro kalendář a schůzky
 
 ## Zavedení
@@ -196,11 +191,3 @@ Dodržováním tohoto návodu jste se naučili, jak efektivně automatizovat tý
 - Experimentujte s různými vzorci opakování.
 - Prozkoumejte další funkce Aspose.Email a zjistěte více.
 - Sdílejte toto řešení v rámci svého týmu nebo organizace, abyste zvýšili jeho dopad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

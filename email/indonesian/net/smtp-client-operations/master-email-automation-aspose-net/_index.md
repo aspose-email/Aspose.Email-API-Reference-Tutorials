@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Otomatisasi Email dengan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -188,11 +183,3 @@ Siap untuk meningkatkan keterampilan otomatisasi email Anda ke tingkat berikutny
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan panduan ini, Anda akan siap untuk meningkatkan proses otomatisasi email Anda menggunakan Aspose.Email untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

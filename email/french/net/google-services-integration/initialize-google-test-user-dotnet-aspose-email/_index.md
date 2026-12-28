@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment initialiser un utilisateur de test Google dans .NET à l'aide d'Aspose.Email pour une intégration transparente des e-mails
 
 ## Introduction
@@ -200,11 +195,3 @@ Pour une exploration plus approfondie, envisagez d'approfondir les fonctionnalit
 - Soutien: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Lancez-vous dès aujourd'hui dans votre voyage avec Aspose.Email pour .NET et débloquez de nouvelles possibilités d'intégration de messagerie !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

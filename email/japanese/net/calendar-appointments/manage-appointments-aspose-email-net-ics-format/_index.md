@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して ICS 形式で予定を作成および管理する方法
 
 ## 導入
@@ -196,11 +191,3 @@ A5: ファイル パスが正しいこと、ファイル形式が有効である
 - **サポート**： [Aspose フォーラム - メールセクション](https://forum.aspose.com/c/email/10)
 
 この包括的なガイドを活用すれば、Aspose.Email for .NET を使用して ICS 予定を実装および管理するための準備が整います。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

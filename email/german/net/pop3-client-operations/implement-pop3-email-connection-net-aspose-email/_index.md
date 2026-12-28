@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So implementieren Sie eine POP3-E-Mail-Verbindung in .NET mit Aspose.Email
 
 ## Einführung
@@ -156,11 +151,3 @@ Sie haben nun gelernt, wie Sie mit Aspose.Email für .NET eine Verbindung zu ein
 - [Kostenlose Testversion](https://releases.aspose.com/email/net/)
 - [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

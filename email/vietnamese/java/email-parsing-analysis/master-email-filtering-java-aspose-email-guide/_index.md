@@ -59,11 +59,6 @@ url: /vi/java/email-parsing-analysis/master-email-filtering-java-aspose-email-gu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lọc email trong Java với Aspose.Email – Hướng dẫn cho nhà phát triển
 
 ## Giới thiệu
@@ -357,12 +352,3 @@ A: Giấy phép tạm thời loại bỏ watermark và giới hạn đánh giá;
 - [Lấy email từ máy chủ IMAP bằng Aspose.Email cho Java: Hướng dẫn từng bước](/email/java/imap-client-operations/fetch-emails-imap-aspose-java/)
 - [Thành thạo khởi tạo khách hàng IMAP trong Java với Aspose.Email: Hướng dẫn toàn diện](/email/java/imap-client-operations/imap-client-initialization-java-aspose-email/)
 - [Cách sao lưu email IMAP với Aspose.Email cho Java: Hướng dẫn từng bước](/email/java/imap-client-operations/imap-backup-aspose-email-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

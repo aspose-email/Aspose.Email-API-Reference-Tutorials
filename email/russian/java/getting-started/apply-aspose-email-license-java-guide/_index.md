@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как применить лицензию Aspose.Email в Java
 
 ## Введение
@@ -171,11 +166,3 @@ A5: Посетите [Документация Aspose](https://reference.aspose.
 - **Бесплатная пробная версия**: Попробуйте функции с [бесплатная пробная версия](https://releases.aspose.com/email/java/).
 - **Временная лицензия**: Подать заявку на временную лицензию [Сайт Aspose](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: При возникновении проблем обратитесь за помощью на форумы поддержки Aspose или в документацию.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

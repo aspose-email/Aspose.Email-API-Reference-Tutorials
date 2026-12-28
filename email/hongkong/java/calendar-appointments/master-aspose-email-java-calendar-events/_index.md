@@ -68,11 +68,6 @@ url: /zh-hant/java/calendar-appointments/master-aspose-email-java-calendar-event
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 匯出行事曆至 PST
 
 如果您正在開發需要與 Outlook 共享排程資料的 Java 應用程式，通常需要 **匯出行事曆至 PST**。在本教學中，我們將逐步說明所有必要步驟——從建立簡單的約會、加入參與者，到最終將事件寫入 PST 檔案，全部使用 Aspose.Email for Java。完成後，您將擁有可在 Windows、Linux 與 macOS 上執行的正式環境解決方案。
@@ -300,17 +295,8 @@ A: 使用 Unicode 格式（`FileFormatVersion.Unicode`）時，PST 檔案可擴�
 **測試環境：** Aspose.Email for Java 25.4 (jdk16 classifier)  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相關教學
 
 - [精通 Aspose.Email for Java：高效管理 Outlook PST 檔案](/email/java/outlook-pst-ost-operations/aspose-email-java-manage-outlook-pst-files/)
 - [精通使用 Aspose.Email for Java 建立與儲存行事曆項目](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [如何使用 Aspose.Email for Java 從 ICS 檔案讀取多個行事曆事件](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

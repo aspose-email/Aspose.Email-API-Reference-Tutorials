@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 在特定位置插入 MSG 附件
 
 ## 介紹
@@ -183,11 +178,3 @@ Aspose.Email 支援多個 .NET Framework 和 Core 版本。請確保您的專案
 - **支援**： [造訪 Aspose 支援論壇](https://forum.aspose.com/c/email/10)
 
 透過將這些實務融入您的專案中，您將能夠使用 Aspose.Email for .NET 精確且有效率地管理電子郵件附件。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

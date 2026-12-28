@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile E-posta Otomasyonunda Ustalaşma
 
 ## giriiş
@@ -188,11 +183,3 @@ E-posta otomasyon becerilerinizi bir üst seviyeye taşımaya hazır mısınız?
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kılavuzla, Aspose.Email for .NET kullanarak e-posta otomasyon süreçlerinizi geliştirmek için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

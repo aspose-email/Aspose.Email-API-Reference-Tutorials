@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác định thứ tự thông tin tùy chỉnh trong MHTML bằng C#
-
 
 Trong lĩnh vực quản lý email, khả năng tùy chỉnh thứ tự thông tin trong email MHTML là một tính năng có giá trị. Aspose.Email for .NET cung cấp giải pháp mạnh mẽ để đạt được điều này. Trong bài viết này, chúng tôi sẽ hướng dẫn bạn từng bước thực hiện quy trình.
 
@@ -88,12 +81,3 @@ Trong một thế giới mà việc xử lý email hiệu quả là tối quan t
 ### 5. Tôi có thể tìm thêm tài nguyên và hỗ trợ cho Aspose.Email cho .NET ở đâu?
 
 - Bạn có thể truy cập tài liệu mở rộng, ví dụ mã và hỗ trợ trên [Tài liệu API Aspose.Email cho .NET](https://reference.aspose.com/email/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

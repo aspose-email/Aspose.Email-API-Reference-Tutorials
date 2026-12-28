@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して Exchange の連絡先を接続および管理する方法
 
 ## 導入
@@ -163,11 +158,3 @@ Aspose.Email を使用する際に最適なパフォーマンスを確保する�
 - **サポート：** [Aspose フォーラム](https://forum.aspose.com/c/email/10)
 
 これらのリソースを活用して、Aspose.Email for Java の理解と活用範囲を広げましょう。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment configurer des modèles de récurrence mensuels dans les tâches Outlook avec Aspose.Email .NET
 
 ## Introduction
@@ -193,11 +188,3 @@ Explorez les fonctionnalités supplémentaires d'Aspose.Email ou expérimentez d
 - **Forum d'assistance :** [Rejoignez la communauté pour obtenir de l'aide et des conseils](https://forum.aspose.com/c/email/10)
 
 Ce tutoriel fournit des bases solides pour implémenter des modèles de récurrence mensuelle dans les tâches Outlook avec Aspose.Email .NET. Explorez la documentation pour découvrir davantage de fonctionnalités et améliorer les capacités de planification de votre application !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

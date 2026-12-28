@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar e gerenciar arquivos PST do Outlook usando Aspose.Email para .NET
 
 ## Introdução
@@ -183,11 +178,3 @@ Seguindo este guia, você agora tem as ferramentas para criar, modificar e aprim
 - **Fórum de Suporte**: [Suporte por e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Com este guia completo, você estará bem equipado para começar a criar e gerenciar arquivos PST usando o Aspose.Email para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-posthantering i Java: Skapa PST-filer och hantera distributionslistor med Aspose.Email
 
 Att hantera e-post programmatiskt kan vara banbrytande för företag och utvecklare, särskilt när man hanterar stora datamängder eller automatiserar uppgifter som att skapa personliga lagringstabeller (PST) och distributionslistor. **Aspose.Email för Java**, är du rustad att hantera dessa utmaningar effektivt. Den här omfattande handledningen guidar dig genom hur du använder Aspose.Email för Java för att skapa PST-filer och hantera kontakter i dem.
@@ -75,11 +70,3 @@ När du har konfigurerat projektet, initiera det genom att importera nödvändig
            // Skapa en ny PST-fil i Unicode-format
            PersonalStorage personalStorage = PersonalStorage.create("YOUR_OUTPUT_DIRECTORY/testDL.pst\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

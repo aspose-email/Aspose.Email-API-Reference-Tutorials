@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 實作 Aspose.Email for .NET 的綜合指南：使用 OAuth 管理 Google 行事曆
 
 ## 介紹
@@ -185,11 +180,3 @@ Install-Package Aspose.Email
 - **免費試用**：從免費試用開始 [這裡](https://releases。aspose.com/email/net/).
 - **臨時執照**：取得臨時執照 [這裡](https://purchase。aspose.com/temporary-license/).
 - **支援**：請造訪 Aspose 論壇獲取支持 [此連結](https://forum。aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

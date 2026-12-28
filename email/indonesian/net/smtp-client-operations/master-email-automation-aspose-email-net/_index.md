@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatisasi Email Master: Hubungkan dan Kelola Daftar Exchange Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -148,11 +143,3 @@ Siap untuk membawa keterampilan integrasi Anda ke tingkat berikutnya? Terapkan s
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Terjunlah ke dunia otomatisasi email dengan Aspose.Email untuk .NET dan tingkatkan kemampuan aplikasi Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 進行 Exchange 行事曆管理：綜合指南
 
 在商業環境中高效管理行事曆至關重要，尤其是在使用 Microsoft Exchange Server 等工具時。本指南將指導您使用 Aspose.Email .NET 程式庫在 Exchange 伺服器上無縫管理行事曆約會。
@@ -157,11 +152,3 @@ Aspose.Email for .NET可以整合到各種業務工作流程中，例如：
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
 
 使用 Aspose.Email for .NET 深入行事曆管理的世界，並立即簡化您的業務流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare l'automazione della posta elettronica con Aspose.Email per .NET: una guida completa alle operazioni del client SMTP
 
 ## Introduzione
@@ -161,11 +156,3 @@ Questo tutorial ha trattato gli elementi essenziali dell'utilizzo di Aspose.Emai
 - **Forum di supporto**: [Supporto e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Seguendo questa guida, sarai sulla buona strada per padroneggiare l'automazione delle email con Aspose.Email per .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

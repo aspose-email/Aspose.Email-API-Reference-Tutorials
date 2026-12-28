@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da Aspose.Email ile Çoklu MAPI Özellikleri Ayarlama: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -294,11 +289,3 @@ Bu bölüm MAPI mesajlarında birden fazla özelliğin ayarlanmasını ve doğru
 ## Çözüm
 
 Bu kılavuz, Java için Aspose.Email kullanarak MAPI mesajlarındaki birden fazla özelliği yönetmeye yönelik kapsamlı bir yaklaşım sağlamıştır. Bu adımları izleyerek, uygulamalarınızda çeşitli veri türlerini verimli bir şekilde depolayabilir ve yönetebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

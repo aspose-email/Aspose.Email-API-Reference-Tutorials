@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-mailvalidatie en -verificatie
-
 
 ## Invoering
 
@@ -31,11 +24,3 @@ De tutorials over e-mailverificatie zijn erop gericht ontwikkelaars in staat te 
 ## Tutorials voor e-mailvalidatie en -verificatie
 ### [E-mailvalidatietechnieken in C#-code](./email-validation-techniques-in-csharp-code/)
 Leer hoe u e-mailadressen effectief kunt valideren in C# met Aspose.Email voor .NET. Stapsgewijze handleiding met meegeleverde broncode. Verbeter de nauwkeurigheid van de gegevens en de gebruikerservaring.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

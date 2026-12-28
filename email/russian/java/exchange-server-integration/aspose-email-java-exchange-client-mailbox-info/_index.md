@@ -61,10 +61,6 @@ url: /ru/java/exchange-server-integration/aspose-email-java-exchange-client-mail
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Инициализация ExchangeClient Java и получение информации о почтовом ящике
 
 ## Введение
@@ -283,10 +279,3 @@ A: Посетите страницу [temporary license](https://purchase.aspose
 - [Как подключиться к серверу Microsoft Exchange с помощью Aspose.Email for Java и EWS](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-ews-java/)
 - [Эффективное подключение и перечисление сообщений Exchange с Aspose.Email for Java: Полное руководство](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Как подключиться и перечислить папки сервера Exchange с Aspose.Email for Java](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

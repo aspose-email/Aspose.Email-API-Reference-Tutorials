@@ -16,12 +16,6 @@ url: /tr/java/customizing-email-headers/extracting-and-analyzing-email-headers/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email ile E-posta Başlıklarını Çıkarma – Java Öğreticisi
 
 ## Aspose.Email ile E-posta Başlıklarını Çıkarma ve Analizine Giriş
@@ -146,11 +140,3 @@ Bu **e-posta başlığı analiz öğreticisi**, **e-posta mesajını yükleme**,
 **Last Updated:** 2026-04-05  
 **Tested With:** Aspose.Email for Java 23.12 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Čtení zpráv z úložiště NSF pomocí C#
-
 
 ## Úvod do čtení zpráv z úložiště NSF pomocí C#
 
@@ -26,7 +19,6 @@ Než se pustíme do procesu kódování, ujistěte se, že máte nastaveny násl
 
 1. Visual Studio nebo jakékoli preferované vývojové prostředí C#.
 2. Knihovna Aspose.Email pro .NET. Můžete si ji stáhnout z [zde](https://releases.aspose.com/email/net).
-
 
 ## Importovat potřebné knihovny
 - Ve vašem projektu C# importujte jmenný prostor Aspose.Email a Aspose.Email.Storage.Nsf:
@@ -81,11 +73,3 @@ Ano, Aspose.Email pro .NET je kompatibilní s Windows i .NET Core.
 
 ### 5. Existují nějaká omezení při práci s úložištěm Zimbra TGZ pomocí Aspose.Email pro .NET?
 Aspose.Email pro .NET poskytuje robustní funkce pro práci s úložištěm Zimbra TGZ, ale mějte na paměti specifická omezení uvedená v dokumentaci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

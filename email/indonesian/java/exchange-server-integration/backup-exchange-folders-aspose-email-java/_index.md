@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghubungkan dan Mencadangkan Folder Exchange Server Menggunakan Aspose.Email untuk Java
 
 ## Perkenalan
@@ -201,11 +196,3 @@ Siap menerapkan solusi ini dalam proyek Anda? Pelajari sumber daya kami di bawah
 - **Beli Lisensi:** [Beli Aspose.Email](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis:** [Mulai Uji Coba Gratis](https://releases.aspose.com/email/java/)
 - **Lisensi Sementara:** [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

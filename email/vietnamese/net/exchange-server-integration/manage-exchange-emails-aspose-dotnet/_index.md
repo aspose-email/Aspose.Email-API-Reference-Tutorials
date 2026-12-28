@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ quản lý email Exchange với Aspose.Email cho .NET: Hướng dẫn tích hợp EWS
 
 Quản lý email trong môi trường Exchange có thể là một thách thức, đặc biệt là khi cần tích hợp liền mạch và tự động hóa. Cho dù bạn là nhà phát triển muốn hợp lý hóa quá trình xử lý email hay chuyên gia CNTT quản lý các giải pháp doanh nghiệp, việc kết nối hiệu quả với máy chủ Exchange là rất quan trọng. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng Aspose.Email cho .NET để quản lý email thông qua giao thức Exchange Web Services (EWS).
@@ -171,11 +166,3 @@ Sẵn sàng áp dụng các kỹ năng mới của bạn vào thực tế? Hãy 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Với hướng dẫn toàn diện này, bạn sẽ được trang bị để bắt đầu kết nối và quản lý email trong môi trường Exchange của mình bằng Aspose.Email cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

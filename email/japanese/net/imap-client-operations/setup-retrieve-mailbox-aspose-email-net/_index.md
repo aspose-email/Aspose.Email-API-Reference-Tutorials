@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET を使用して IMAP クライアントのメールボックス情報を設定および取得する方法
 
 ## 導入
@@ -174,11 +169,3 @@ A5: 前述の.NET CLIまたはパッケージマネージャーコンソール�
 - **無料トライアル:** [Aspose.Email を試す](https://releases.aspose.com/email/net/)
 - **一時ライセンス:** [リクエストはこちら](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム:** [Aspose サポート](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

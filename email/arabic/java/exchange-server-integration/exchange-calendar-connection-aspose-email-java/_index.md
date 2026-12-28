@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية ربط تقويم Exchange باستخدام Aspose.Email لـ Java
 
 ## مقدمة
@@ -213,11 +208,3 @@ for (MapiCalendar cal : mapiCalendarList) {
 
 ## خاتمة
 خلال هذا البرنامج التعليمي، استكشفنا كيفية الاتصال بخادم Exchange وإدارة عناصر التقويم باستخدام Aspose.Email لـ Java. باتباع هذه الخطوات، يمكنك دمج وظائف تقويم Exchange بفعالية في تطبيقات Java، مما يُحسّن الإنتاجية وقدرات الأتمتة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PST fájlok manipulálása az Aspose.Email for Java használatával
 
 ## Bevezetés
@@ -177,11 +172,3 @@ A: Kisebb tételekben dolgozza fel őket, és biztosítsa a megfelelő erőforr�
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/email/10)
 
 Az Aspose.Email könyvtár kihasználásával hatékonyan kezelheted PST fájljaidat Java nyelven. Kezdj el kísérletezni, és integráld ezeket a hatékony funkciókat alkalmazásaidba még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

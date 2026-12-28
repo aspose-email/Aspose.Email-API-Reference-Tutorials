@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Διαχείριση γραμματοκιβωτίων Exchange αποτελεσματικά χρησιμοποιώντας το Aspose.Email για Java: Ένας ολοκληρωμένος οδηγός
 
 ## Εισαγωγή
@@ -201,11 +196,3 @@ A5: Εισαγάγετε το Aspose.Email ως εξάρτηση, ρυθμίστ
 - **Αγορά:** [Αγοράστε το Aspose.Email](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή:** [Δωρεάν δοκιμές ηλεκτρονικού ταχυδρομείου Aspose](https://releases.aspose.com/email/java/)
 - **Προσωρινή Άδεια:** [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen der IMAP-Leerlaufüberwachung in Java mit Aspose.Email
 
 ## Einführung
@@ -186,11 +181,3 @@ Sie beherrschen nun die Einrichtung der IMAP-Leerlaufüberwachung und E-Mail-Syn
 - Erkunden Sie Integrationsmöglichkeiten mit anderen Systemen oder Diensten.
 
 Bereit, Ihre Java-Anwendungen auf die nächste Stufe zu heben? Implementieren Sie diese Lösungen noch heute!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

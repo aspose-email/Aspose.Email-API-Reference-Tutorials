@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Aspose.Email .NET: Busque e-mails não lidos via IMAP com eficiência
 
 ## Introdução
@@ -205,11 +200,3 @@ Para aprimorar ainda mais suas habilidades, considere explorar os recursos adici
 
 4. **É possível baixar anexos com o Aspose.Email .NET?**
    - Com certeza! Você pode buscar e salvar anexos de e-mail usando a API do Aspose.Email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

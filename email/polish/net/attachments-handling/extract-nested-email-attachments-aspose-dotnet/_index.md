@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wyodrębnić zagnieżdżone załączniki e-mail za pomocą Aspose.Email dla .NET
 
 ## Wstęp
@@ -188,11 +183,3 @@ Podejmij działania już dziś i zacznij wdrażać te rozwiązania w swoich apli
 
 5. **Czy istnieje ograniczenie rozmiaru wiadomości e-mail, które mogę przetworzyć tą metodą?**
    - Chociaż Aspose.Email jest rozwiązaniem rozbudowanym, obsługa bardzo dużych wiadomości e-mail może wymagać dodatkowych strategii zarządzania pamięcią.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

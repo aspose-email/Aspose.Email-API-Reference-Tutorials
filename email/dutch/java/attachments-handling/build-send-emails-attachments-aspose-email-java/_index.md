@@ -74,11 +74,6 @@ url: /nl/java/attachments-handling/build-send-emails-attachments-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # HTML-e-mail verzenden met Java en bijlagen met Aspose.Email
 
 ## Introductie
@@ -289,11 +284,3 @@ Je hebt nu een volledige, productie‑klare workflow voor **HTML‑e‑mail verz
 - [Hoe e‑mails te verzenden met Aspose.Email in Java: Een uitgebreide gids voor SMTP‑client‑operaties](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [Aspose.Email Java beheersen: Aangepaste e‑mail‑headers instellen en e‑mails verzenden via SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [Hoe e‑mailbijlagen uit e‑mailberichten te extraheren met Aspose.Email voor Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

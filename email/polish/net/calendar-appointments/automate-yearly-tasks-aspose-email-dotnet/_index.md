@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatyzacja rocznych zadań powtarzających się przy użyciu Aspose.Email dla .NET
 
 Automatyzacja zadań rocznych może zaoszczędzić czas i zapobiec niedotrzymaniu terminów. W tym samouczku dowiesz się, jak skonfigurować coroczne zadanie cykliczne przy użyciu Aspose.Email dla .NET.
@@ -169,11 +164,3 @@ Poznaj więcej funkcji Aspose.Email lub spróbuj zintegrować go z innymi system
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Ten kompleksowy przewodnik pomoże Ci sprawnie skonfigurować coroczne zadanie cykliczne z Aspose.Email dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

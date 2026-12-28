@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة ملفات MBOX باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -192,11 +187,3 @@ A3: تقوم المكتبة بمعالجة رسائل البريد الإلكت�
 - **نسخة تجريبية مجانية**:اختبار الميزات من خلال نسخة تجريبية مجانية [هنا](https://releases.aspose.com/email/net/).
 - **رخصة مؤقتة**:الحصول على ترخيص مؤقت للاختبار الشامل [هنا](https://purchase.aspose.com/temporary-license/).
 - **يدعم**: قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/email/10) للحصول على المساعدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

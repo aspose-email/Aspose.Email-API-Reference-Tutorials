@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć wpisy dziennika MAPI z załącznikami w języku C# przy użyciu Aspose.Email .NET
 
 ## Wstęp
@@ -145,11 +140,3 @@ Postępując zgodnie z tym samouczkiem, nauczyłeś się, jak utworzyć dziennik
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Dzięki opanowaniu Aspose.Email .NET możesz usprawnić swoje przepływy pracy związane z pocztą e-mail dzięki ulepszonej automatyzacji i organizacji. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

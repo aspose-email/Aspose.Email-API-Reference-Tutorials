@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP e-mail-kezelés elsajátítása az Aspose.Email .NET segítségével: Postafiók-információk csatlakoztatása és lekérése
 
 ## Bevezetés
@@ -166,11 +161,3 @@ Készen áll a továbblépésre? Próbálja ki ezeket a megoldásokat a projektj
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Ezen források feltárásával mélyebben belemerülhet az Aspose.Email képességeibe, és kihasználhatja a benne rejlő összes lehetőséget az e-mail-kezelési megoldásaiban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

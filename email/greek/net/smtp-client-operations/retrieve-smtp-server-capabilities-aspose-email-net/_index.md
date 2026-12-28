@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ανακτήσετε τις δυνατότητες του διακομιστή SMTP χρησιμοποιώντας το Aspose.Email για .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -187,11 +182,3 @@ catch (Exception ex)
 - **Απόδειξη με έγγραφα**Εξερευνήστε ολοκληρωμένους οδηγούς και αναφορές API στη διεύθυνση [Τεκμηρίωση Aspose.Email](https://reference.aspose.com/email/net/).
 - **Λήψη Aspose.Email για .NET**: Αποκτήστε πρόσβαση στην τελευταία έκδοση από [Σελίδα κυκλοφοριών](https://releases.aspose.com/email/net/).
 - **Αγοράστε μια άδεια χρήσης**Αποκτήστε την άδειά σας μέσω του [Πύλη αγορών Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

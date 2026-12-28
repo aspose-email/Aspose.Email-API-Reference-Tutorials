@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Trích xuất văn bản HTML từ email bằng Aspose.Email cho Java
 
 Trong thời đại kỹ thuật số ngày nay, việc trích xuất thông tin hiệu quả từ email là rất quan trọng đối với các doanh nghiệp muốn tận dụng dữ liệu có giá trị. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng Aspose.Email for Java—một thư viện mạnh mẽ—để trích xuất văn bản HTML từ email có hoặc không có URL. Cho dù đó là dọn dẹp nội dung email để phân tích hay lọc ra các liên kết không cần thiết, kỹ năng này có thể cải thiện đáng kể quy trình xử lý email của bạn.
@@ -163,11 +158,3 @@ Bạn đã sẵn sàng triển khai giải pháp này vào dự án của mình 
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Bắt đầu hành trình xử lý email của bạn với Aspose.Email for Java và mở khóa những khả năng mới trong việc trích xuất và phân tích dữ liệu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

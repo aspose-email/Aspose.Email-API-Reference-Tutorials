@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment implémenter Aspose.Email .NET pour Exchange Server et la gestion EML
 
 ## Introduction
@@ -188,11 +183,3 @@ Prêt à relever le défi ? Rendez-vous sur [Documentation d'Aspose](https://re
 - **Essai gratuit :** [Démarrer l'essai gratuit](https://releases.aspose.com/email/net/)
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

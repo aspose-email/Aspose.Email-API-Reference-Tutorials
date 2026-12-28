@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Exchange Server Integration with Aspose.Email .NET
 
 Tired of cumbersome processes when connecting to Microsoft's Exchange servers? Discover how Aspose.Email for .NET simplifies these tasks, enabling seamless integration with Microsoft Exchange Web Services (EWS). This tutorial will guide you through connecting to an Exchange server and managing emails in the Deleted Items folder. Learn efficient techniques using Aspose.Email’s robust tools.
@@ -161,11 +156,3 @@ A5: Visit [Aspose Purchase Page](https://purchase.aspose.com/buy) for detailed p
 - **Support**: Join the community forum for questions and support at [Aspose Forum](https://forum.aspose.com/c/email/10).
 
 Ready to start managing your Exchange emails like a pro? Dive into Aspose.Email for .NET today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

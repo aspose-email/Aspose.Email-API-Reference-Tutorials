@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Koneksi & Query IMAP di .NET dengan Aspose.Email
 
 ## Perkenalan
@@ -185,11 +180,3 @@ A: Periksa semua parameter koneksi, termasuk alamat host dan kredensial. Pastika
 - **Mendukung:** [Dukungan Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan menjelajahi sumber daya ini, Anda dapat memperdalam pemahaman dan menyempurnakan aplikasi Anda dengan Aspose.Email untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

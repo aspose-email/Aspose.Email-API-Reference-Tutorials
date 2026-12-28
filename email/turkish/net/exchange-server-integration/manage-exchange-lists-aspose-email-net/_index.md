@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile Exchange Dağıtım Listeleri Nasıl Yönetilir
 
 Günümüzün hızlı dijital dünyasında, Microsoft Exchange Server gibi iletişim araçlarına güvenen kuruluşlar için e-posta dağıtım listelerini etkili bir şekilde yönetmek hayati önem taşır. İster bir BT uzmanı olun, ister iş akışınızı kolaylaştırmak isteyen bir geliştirici olun, Aspose.Email for .NET'i entegre etmek bu süreci önemli ölçüde basitleştirebilir. Bu kapsamlı kılavuz, bir Exchange sunucusuna bağlanma, dağıtım listeleri oluşturma ve yapılandırma ve Aspose.Email for .NET kullanarak üyelerini yönetme konusunda size yol gösterecektir.
@@ -187,11 +182,3 @@ Daha derine dalmaya hazır mısınız? Bu çözümü bugün bir test ortamında 
 - **Satın almak**: Uzun vadeli kullanım için bir lisans satın almayı düşünün [Aspose Satın Alma](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: 30 günlük deneme sürümüyle başlayın [Aspose Ücretsiz Deneme](https://releases.aspose.com/email/net/)
 - **Geçici Lisans**: Geçici lisans için başvuruda bulunun [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

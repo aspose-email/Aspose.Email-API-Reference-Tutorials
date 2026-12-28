@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java および MAPI メッセージを使用して電子メールでインタラクティブなアンケートを作成する方法
 
 ## 導入
@@ -184,11 +179,3 @@ Aspose.Email を使用する場合は、最適なパフォーマンスを得る�
 - **サポートとコミュニティフォーラム**： [Aspose メールサポート](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for Java を活用することで、成果につながるインタラクティブで魅力的なメールコミュニケーションを作成できます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

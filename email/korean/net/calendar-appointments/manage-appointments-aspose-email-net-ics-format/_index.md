@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 ICS 형식으로 약속을 만들고 관리하는 방법
 
 ## 소개
@@ -196,11 +191,3 @@ A5: 파일 경로가 올바른지, 파일 형식이 유효한지, 로딩하는 �
 - **지원하다**: [Aspose 포럼 - 이메일 섹션](https://forum.aspose.com/c/email/10)
 
 이 포괄적인 가이드를 통해 Aspose.Email for .NET을 사용하여 ICS 약속을 구현하고 관리할 수 있는 역량을 갖추게 됩니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

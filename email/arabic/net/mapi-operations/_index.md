@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تعليمية حول رسائل MAPI وخصائصها لـ Aspose.Email Java
 
 أتقن التعامل مع رسائل MAPI مع دروسنا التعليمية المفصلة حول Aspose.Email لمطوري جافا. توضح هذه الأدلة خطوة بخطوة كيفية العمل مع خصائص MAPI، وإنشاء وتعديل عناصر متوافقة مع Outlook، مثل جهات الاتصال والمهام والملاحظات، وتنفيذ تخصيص متقدم للرسائل باستخدام سمات MAPI. يوفر كل درس أمثلة عملية على أكواد جافا للتعامل مع تنسيق الرسائل الأساسي لعناصر Outlook، مما يساعدك على بناء تطبيقات بريد إلكتروني متخصصة تتطلب وصولاً مباشرًا إلى خصائص الرسائل.
@@ -129,11 +124,3 @@
 - [منتدى Aspose.Email](https://forum.aspose.com/c/email)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -74,11 +74,6 @@ url: /es/java/attachments-handling/build-send-emails-attachments-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Enviar correo electrónico HTML Java con archivos adjuntos usando Aspose.Email
 
 ## Introducción
@@ -285,11 +280,3 @@ Ahora tienes un flujo de trabajo completo y listo para producción para **send H
 - [Cómo enviar correos electrónicos usando Aspose.Email en Java: Guía completa para operaciones de cliente SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [Domina Aspose.Email Java: Configura encabezados de correo personalizados y envía correos usando SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [Cómo extraer adjuntos de correos electrónicos usando Aspose.Email for Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

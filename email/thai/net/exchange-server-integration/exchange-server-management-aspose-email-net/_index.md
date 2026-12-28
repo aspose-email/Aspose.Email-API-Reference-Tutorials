@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การเชื่อมต่อ Exchange Server และการจัดการการสนทนาด้วย Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -173,11 +168,3 @@ foreach (var messageInfo in messages)
 - **สนับสนุน**: https://forum.aspose.com/c/email/10
 
 นำเทคนิคเหล่านี้ไปใช้และยกระดับการจัดการอีเมลของคุณด้วย Aspose.Email สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

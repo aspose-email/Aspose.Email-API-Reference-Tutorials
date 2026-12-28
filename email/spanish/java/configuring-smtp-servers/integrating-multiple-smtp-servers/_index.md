@@ -51,12 +51,6 @@ url: /es/java/configuring-smtp-servers/integrating-multiple-smtp-servers/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurar varios servidores SMTP con Aspose.Email para Java
 
 ## Introducción a la configuración de varios servidores SMTP con Aspose.Email para Java
@@ -189,12 +183,3 @@ R: Sí, habilita `SmtpClient.setLogEnabled(true)` para capturar el diálogo SMTP
 - [Domina Aspose.Email para Java: Guía completa de automatización de correo y operaciones del cliente SMTP](/email/java/smtp-client-operations/aspose-email-java-automation-guide/)
 - [Automatiza el correo con Aspose.Email para Java: Guía completa sobre operaciones del cliente SMTP](/email/java/smtp-client-operations/aspose-email-java-automation-tutorial/)
 - [Cómo añadir pie de página al correo y personalizar encabezados SMTP en Java con Aspose.Email](/email/java/configuring-smtp-servers/customizing-smtp-headers-and-footers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

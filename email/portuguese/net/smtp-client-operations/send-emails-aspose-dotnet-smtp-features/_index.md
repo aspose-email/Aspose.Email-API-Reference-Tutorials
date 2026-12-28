@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como enviar e-mails com Aspose.Email para .NET usando SMTP
 
 ## Introdução
@@ -186,11 +181,3 @@ R: Sim, use o `Attachments.Add()` método em um `MailMessage` objeto para inclui
 - **Teste grátis**: [Experimente o Aspose Email](https://releases.aspose.com/email/net/)
 - **Licença Temporária**: [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de Suporte**: [Suporte por e-mail Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kết nối và thêm email với Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -189,11 +184,3 @@ Trong hướng dẫn này, bạn đã học cách kết nối với máy chủ I
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Khám phá các tài nguyên này để hiểu sâu hơn và tối đa hóa tiềm năng của Aspose.Email trong các ứng dụng .NET của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการ PST อย่างเชี่ยวชาญ: การย้ายโฟลเดอร์ย่อยและข้อความใน Outlook โดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -217,11 +212,3 @@ using (PersonalStorage personalStorage = PersonalStorage.FromFile(dataDir + "/Ou
 
 **คำถามที่ 1: ข้อได้เปรียบหลักของการใช้ Aspose.Email สำหรับ .NET คืออะไร**
 A1: มีฟังก์ชันการทำงานที่แข็งแกร่งสำหรับการจัดการข้อมูลอีเมลด้วยโปรแกรม ช่วยเพิ่มความยืดหยุ่นและประสิทธิภาพในการจัดการไฟล์ Outlook PST
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

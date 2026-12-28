@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξαγωγή κειμένου HTML από email χρησιμοποιώντας το Aspose.Email για Java
 
 Στη σημερινή ψηφιακή εποχή, η αποτελεσματική εξαγωγή πληροφοριών από email είναι ζωτικής σημασίας για τις επιχειρήσεις που επιθυμούν να αξιοποιήσουν πολύτιμα δεδομένα. Αυτό το σεμινάριο θα σας καθοδηγήσει στη χρήση του Aspose.Email για Java—μια ισχυρή βιβλιοθήκη—για την εξαγωγή κειμένου HTML από email με ή χωρίς URL. Είτε πρόκειται για καθαρισμό περιεχομένου email για ανάλυση είτε για φιλτράρισμα περιττών συνδέσμων, αυτή η δεξιότητα μπορεί να βελτιώσει σημαντικά τις ροές εργασίας επεξεργασίας email σας.
@@ -163,11 +158,3 @@ import com.aspose.email.MailMessage;
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/email/10)
 
 Ξεκινήστε το ταξίδι επεξεργασίας email με το Aspose.Email για Java και ξεκλειδώστε νέες δυνατότητες στην εξαγωγή και ανάλυση δεδομένων!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ EML फ़ाइलें लोड करना और सहेजना सीखें
 
 ## परिचय
@@ -32,7 +27,6 @@
 ### आवश्यक लाइब्रेरी, संस्करण और निर्भरताएँ
 - **.NET के लिए Aspose.Email**: ईमेल संचालन को संभालने के लिए आवश्यक। अपने प्रोजेक्ट सेटअप के साथ संगतता सुनिश्चित करें।
   
-
 ### पर्यावरण सेटअप आवश्यकताएँ
 - .NET (अधिमानतः .NET कोर या .NET फ्रेमवर्क) के साथ स्थापित एक विकास वातावरण।
 - C# का बुनियादी ज्ञान और फ़ाइल I/O परिचालन से परिचित होना।
@@ -130,11 +124,3 @@ string outputDir = "@YOUR_OUTPUT_DIRECTORY";
 // लोड किए गए मेलमैसेज को डिफ़ॉल्ट प्रारूप में EML फ़ाइल में वापस सहेजें
 mailMessage.Save(outputDir + "/LoadAndSaveFileAsEML_out.eml\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

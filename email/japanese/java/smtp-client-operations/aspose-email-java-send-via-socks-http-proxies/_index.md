@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java を使用して SOCKS および HTTP プロキシ経由でメールを送信する方法
 
 ## 導入
@@ -183,11 +178,3 @@ Aspose.Email が提供するその他の機能を調べたり、他のシステ�
 - [無料試用版](https://releases.aspose.com/email/java/)
 - [臨時免許申請](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

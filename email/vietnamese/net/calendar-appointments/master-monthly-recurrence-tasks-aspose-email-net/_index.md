@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Email .NET: Triển khai các tác vụ định kỳ hàng tháng
 
 ## Giới thiệu
@@ -160,11 +155,3 @@ A5: Kiểm tra nhật ký và đảm bảo tính toán ngày chính xác. Sử d
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
 
 Hướng dẫn toàn diện này cung cấp cho ứng dụng của bạn khả năng lập lịch nâng cao bằng cách sử dụng Aspose.Email cho .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

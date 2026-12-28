@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email을 사용하여 Outlook 연락처 만들기 및 관리 마스터하기: 포괄적인 가이드
 
 ## 소개
@@ -165,11 +160,3 @@ Java에서 Aspose.Email을 사용할 때 성능을 최적화하기 위해 다음
    - 객체를 생성하기 전에 라이선스 파일 경로가 올바른지, 적용되었는지 확인하세요.
 4. **연락처를 저장할 때 예외가 발생하면 어떻게 처리하나요?**
    - 저장 작업을 try-catch 블록으로 래핑하여 관리합니다. `IOException` 또는 기타 관련 예외.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

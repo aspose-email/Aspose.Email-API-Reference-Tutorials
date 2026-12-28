@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การรวมไฟล์แนบในอีเมล - ตัวอย่าง C#
-
 
 ## บทนำเกี่ยวกับการรวมไฟล์แนบในอีเมล
 
@@ -119,11 +112,3 @@ class Program
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับความสามารถของ Aspose.Email ได้จากที่ใด
 
 หากต้องการดูข้อมูลโดยละเอียดเพิ่มเติมเกี่ยวกับคุณลักษณะ คลาส และวิธีการของ Aspose.Email โปรดดูที่ [เอกสารอ้างอิง API Aspose.Email](https://reference-aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

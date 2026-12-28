@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 IMAP 클라이언트를 설정하는 방법: 단계별 가이드
 
 ## 소개
@@ -170,11 +165,3 @@ Aspose.Email의 IMAP 클라이언트를 사용하면 다음과 같은 강력한 
 - **지원하다:** [Aspose 이메일 포럼](https://forum.aspose.com/c/email/10)
 
 Aspose.Email을 사용하여 .NET 애플리케이션에서 강력한 이메일 기능을 활용하는 전략을 구현해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

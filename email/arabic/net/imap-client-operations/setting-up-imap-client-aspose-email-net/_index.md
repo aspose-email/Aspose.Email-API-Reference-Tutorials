@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إعداد عميل IMAP باستخدام Aspose.Email لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -170,11 +165,3 @@ foreach (ImapMessageInfo imapMessageInfo in messageInfoCol)
 - **يدعم:** [منتدى البريد الإلكتروني Aspose](https://forum.aspose.com/c/email/10)
 
 طبّق هذه الاستراتيجيات لإطلاق قدرات بريد إلكتروني فعّالة في تطبيقات .NET لديك باستخدام Aspose.Email. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

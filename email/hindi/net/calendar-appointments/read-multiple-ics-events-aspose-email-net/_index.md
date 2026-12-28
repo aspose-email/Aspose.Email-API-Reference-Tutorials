@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके ICS फ़ाइल से एकाधिक ईवेंट कैसे पढ़ें: एक व्यापक गाइड
 
 ## परिचय
@@ -146,11 +141,3 @@ do {
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/email/10)
 
 आज ही इन समाधानों को लागू करना शुरू करें और .NET के लिए Aspose.Email का उपयोग करके अपनी इवेंट प्रबंधन प्रक्रिया को सुव्यवस्थित करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

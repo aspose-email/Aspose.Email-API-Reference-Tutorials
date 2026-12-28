@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で ICS ファイルの ProdID を変更する
-
 
 C#アプリケーションでカレンダーイベントを扱っている場合、ICS（iCalendar）ファイルの製品識別子（ProdID）を変更する必要に迫られたことがあるかもしれません。ProdIDはカレンダーデータのソースを識別するため、ICSファイルの重要な構成要素です。この記事では、C#とAspose.Email for .NETを使用して、ICSファイルのProdIDを変更する手順を説明します。
 
@@ -94,11 +87,3 @@ Aspose.Email for .NET を使用してICSファイル内のProdIDを変更する�
 ### 4. Aspose.Email for .NET の詳細情報はどこで入手できますか?
 
 Aspose.Email for .NET に関する包括的なドキュメント、リソース、詳細については、Aspose の Web サイトをご覧ください。また、API リファレンスにアクセスして詳細な情報を入手することもできます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

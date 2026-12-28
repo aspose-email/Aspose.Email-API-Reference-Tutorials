@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 掌握 Java 中的 IMAP 用戶端
 
 ## 介紹
@@ -206,11 +201,3 @@ String trashFolder = mailboxInfo.getTrash();
 
 3. **我可以將此設定用於 Gmail 帳戶嗎？**
    是的，但請確保您在 Google 帳戶設定中啟用「允許安全性較低的應用程式」或使用 OAuth 2.0 驗證。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

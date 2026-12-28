@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare e salvare attività di Outlook utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -172,11 +167,3 @@ In questa guida abbiamo illustrato come creare e salvare attività di Outlook ut
 - **Supporto:** [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Grazie a queste risorse, sarai pronto a sfruttare la potenza di Aspose.Email per .NET nei tuoi flussi di lavoro di gestione delle attività!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

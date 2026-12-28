@@ -49,10 +49,6 @@ url: /cs/java/calendar-appointments/mastering-exchange-calendar-management-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvořte výměnný kalendář java s Aspose.Email
 
 ## Úvod
@@ -291,11 +287,3 @@ Nyní máte kompletní, end‑to‑end příklad, jak vytvořit aplikace **creat
 - [Průvodce připojením Exchange kalendáře s Aspose.Email pro Java | Integrace serveru Exchange](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Správa schůzek Aspose Email Java Exchange](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
 - [Správa oprávnění složek Exchange s Aspose.Email pro Java: Krok za krokem průvodce](/email/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

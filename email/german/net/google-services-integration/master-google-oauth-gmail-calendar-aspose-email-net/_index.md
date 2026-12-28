@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschung der Google OAuth- und Gmail-Kalenderintegration mit Aspose.Email für .NET
 
 ## Einführung
@@ -181,11 +176,3 @@ Sie haben gelernt, wie Sie die Google OAuth-Authentifizierung implementieren und
 - [Support-Forum](https://forum.aspose.com/c/email/10)
 
 Beginnen Sie Ihre Reise mit Aspose.Email für .NET noch heute, um Ihre E-Mail- und Kalendervorgänge zu optimieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

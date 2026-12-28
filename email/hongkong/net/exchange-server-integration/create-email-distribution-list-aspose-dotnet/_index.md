@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 建立和儲存電子郵件分發清單
 
 ## 介紹
@@ -156,11 +151,3 @@ distributionList.Save(dataDir + "MyDistributionList.mlst");
 - **免費試用**： [從免費試用開始](https://releases.aspose.com/email/net/)
 - **臨時執照**： [申請臨時執照](https://purchase.aspose.com/temporary-license/)
 - **支援論壇**： [在此討論問題和解決方案](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

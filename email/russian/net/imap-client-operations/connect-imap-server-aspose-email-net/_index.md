@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Подключение к серверу IMAP с помощью Aspose.Email для .NET: подробное руководство
 
 ## Введение
@@ -162,11 +157,3 @@ client.SecurityOptions = SecurityOptions.Auto;
 - **Поддерживать:** [Форум электронной почты Aspose](https://forum.aspose.com/c/email/10)
 
 Используя эти ресурсы, вы сможете еще больше расширить свои знания и возможности с помощью Aspose.Email для .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

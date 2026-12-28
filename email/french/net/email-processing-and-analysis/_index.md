@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Traitement et analyse efficaces des e-mails avec Aspose.Email pour .NET
-
 
 ## Introduction
 
@@ -51,11 +44,3 @@ Découvrez comment récupérer les notifications d’état de livraison des e-ma
 Apprenez à convertir facilement du contenu HTML en texte brut avec Aspose.Email pour .NET. Guide détaillé et code. Découvrez-le dès maintenant !
 ### [Préserver les limites d'origine à l'aide du code C#](./preserving-original-boundaries-using-csharp-code/)
 Apprenez à préserver les limites d'origine des pièces jointes à l'aide de C# et d'Aspose.Email pour .NET. Guide étape par étape avec code source.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

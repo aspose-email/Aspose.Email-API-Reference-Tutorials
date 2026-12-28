@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come inviare email in blocco utilizzando Aspose.Email e SMTP in C#
 
 Inviare email in massa in modo efficiente può fare la differenza per aziende, professionisti del marketing e sviluppatori. Che si tratti di contattare i clienti, inviare newsletter o gestire comunicazioni su larga scala, lo strumento giusto può fare la differenza. Questo tutorial ti guiderà nell'utilizzo di Aspose.Email per .NET per inviare più email in massa con un client SMTP.
@@ -199,11 +194,3 @@ Assolutamente sì. Aspose.Email è compatibile con vari ambienti .NET, incluso A
 - **Forum di supporto**: [Supporto e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Seguendo questo tutorial, sarai pronto a implementare soluzioni robuste per l'invio di email in massa utilizzando Aspose.Email per .NET. Buon divertimento!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

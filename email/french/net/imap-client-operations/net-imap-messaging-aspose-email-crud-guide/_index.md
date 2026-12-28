@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Messagerie IMAP .NET avec Aspose.Email : Guide complet des opérations CRUD
 
 ## Introduction
@@ -217,11 +212,3 @@ try {
 ## Conclusion
 
 En suivant ce guide, vous pourrez implémenter efficacement des opérations CRUD avec Aspose.Email pour .NET dans vos applications IMAP. Cela améliore non seulement les fonctionnalités, mais garantit également une gestion efficace des e-mails.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

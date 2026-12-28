@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # OAuth hitelesítés és naptárhozzáférés-kezelés elsajátítása az Aspose.Email for .NET segítségével
 
 ## Bevezetés
@@ -178,11 +173,3 @@ A5: Szabályok definiálása a következő használatával: `AccessControlRule` 
 - **Támogatás:** [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
 
 Az útmutató követésével most már felkészült leszel az OAuth hitelesítés megvalósítására és a naptár-hozzáférési szabályok kezelésére az Aspose.Email for .NET használatával a projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

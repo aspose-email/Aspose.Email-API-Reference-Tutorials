@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak osadzić wiadomość e-mail jako załącznik przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -167,11 +162,3 @@ Zainspirowałeś się? Spróbuj wdrożyć te rozwiązania w swoich projektach ju
 Przeglądaj te zasoby, aby pogłębić swoją wiedzę i w pełni wykorzystać **Aspose.Email dla .NET**. Jeśli masz dalsze pytania, odwiedź [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10) po pomoc.
 
 Dzięki temu kompleksowemu przewodnikowi będziesz dobrze wyposażony, aby skutecznie wdrożyć funkcje osadzania wiadomości e-mail w swoich aplikacjach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Tugas Exchange Menggunakan Aspose.Email untuk Klien .NET dan EWS
 
 ## Perkenalan
@@ -166,11 +161,3 @@ Sebagai langkah berikutnya, jelajahi fungsionalitas Aspose.Email lebih lanjut at
 - [Versi Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Permintaan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Komunitas](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

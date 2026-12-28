@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tải và truy cập các tệp PST của Outlook bằng Java với Aspose.Email
 
 ## Giới thiệu
@@ -147,11 +142,3 @@ Trong hướng dẫn này, bạn đã học cách tải và truy cập các tệ
    - Có, quản lý nhiều tệp PST bằng cách tạo các tệp riêng biệt `PersonalStorage` các trường hợp cho mỗi tệp và xử lý chúng một cách độc lập.
 3. **Làm thế nào để xử lý các tệp PST lớn mà không hết bộ nhớ?**
    - Triển khai các chiến lược tải chậm và tối ưu hóa mã của bạn để xử lý dữ liệu thành các phần nhỏ hơn thay vì tải mọi thứ vào bộ nhớ cùng một lúc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

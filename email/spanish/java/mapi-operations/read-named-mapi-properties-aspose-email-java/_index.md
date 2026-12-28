@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo leer propiedades MAPI con nombre usando Aspose.Email en Java
 
 ## Introducción
@@ -201,11 +196,3 @@ En este tutorial, aprendió a leer propiedades MAPI con nombre desde ambos `Mapi
    - Sí, itere sobre la colección de archivos adjuntos y aplique una lógica de extracción de propiedades similar para cada elemento.
 3. **¿Qué pasa si mi aplicación necesita manejar correos electrónicos en formatos distintos de MSG o EML?**
    - Aspose.Email admite varios formatos de correo electrónico; consulte [Documentación de Aspose](https://docs.aspose.com/email/java/) Para más detalles.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

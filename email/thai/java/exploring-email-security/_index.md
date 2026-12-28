@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สำรวจความปลอดภัยอีเมลด้วย Aspose.Email สำหรับ Java
-
 
 ความปลอดภัยของอีเมลถือเป็นปัญหาสำคัญในยุคดิจิทัลปัจจุบัน เนื่องจากภัยคุกคามทางไซเบอร์มีความซับซ้อนมากขึ้น การปกป้องข้อมูลที่ละเอียดอ่อนและการรักษาความลับของการสื่อสารทางอีเมลจึงมีความสำคัญอย่างยิ่ง ในบทความนี้ เราจะเจาะลึกเกี่ยวกับบทช่วยสอนด้านความปลอดภัยของอีเมลโดยใช้ Aspose.Email for Java ซึ่งเป็น API ที่มีประสิทธิภาพซึ่งมอบโซลูชันที่ครอบคลุมสำหรับการจัดการและรักษาความปลอดภัยของอีเมล
 
@@ -35,11 +28,3 @@ Aspose.Email สำหรับ Java นำเสนอฟังก์ชัน�
 ## สำรวจความปลอดภัยอีเมลด้วย Aspose.Email สำหรับบทช่วยสอน Java
 ### [การเข้ารหัสและถอดรหัสอีเมลด้วย Aspose.Email](./email-encryption-and-decryption/)
 เรียนรู้วิธีรักษาความปลอดภัยอีเมลของคุณด้วยการเข้ารหัสและถอดรหัสอีเมลโดยใช้ Aspose.Email สำหรับ Java มีคู่มือทีละขั้นตอน ซอร์สโค้ด และคำถามที่พบบ่อยรวมอยู่ด้วย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

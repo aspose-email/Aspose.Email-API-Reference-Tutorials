@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-mail mellékletek kezelésének mesteri lépései az Aspose.Email for .NET segítségével
 
 ## Bevezetés
@@ -54,12 +48,3 @@ Tanuld meg, hogyan lehet beágyazott mellékleteket kinyerni MSG fájlokból C# 
 Tanuld meg, hogyan őrizheted meg a beágyazott MSG formátumot az Aspose.Email for .NET használatával. Lépésről lépésre útmutató forráskóddal.
 ### [TNEF mellékletek megőrzése üzenetek olvasása közben - C# megközelítés](./preserving-tnef-attachments-when-reading-messages-csharp-approach/)
 Ismerd meg, hogyan őrizheted meg a TNEF mellékleteket az Aspose.Email for .NET használatával ebben a lépésről lépésre szóló útmutatóban forráskóddal együtt.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

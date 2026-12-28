@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment se connecter et envoyer des e-mails via Exchange Server à l'aide de Java avec Aspose.Email
 
 Dans le monde interconnecté d'aujourd'hui, gérer efficacement les flux de messagerie est crucial pour les entreprises de toutes tailles. Qu'il s'agisse d'envoyer des newsletters, de traiter les demandes clients ou de communiquer en interne, les e-mails jouent un rôle essentiel dans la communication organisationnelle. Cependant, la mise en place d'un système de messagerie automatisé s'intégrant parfaitement à votre infrastructure existante peut s'avérer complexe. Ce tutoriel vous guidera dans la connexion et l'envoi d'e-mails via Exchange Server à l'aide d'Aspose.Email pour Java.
@@ -184,11 +179,3 @@ Découvrez les fonctionnalités supplémentaires offertes par Aspose.Email, tell
 - [Documentation](https://reference.aspose.com/email/java/)
 - [Télécharger Aspose.Email](https://releases.aspose.com/email/java/)
 - [Acheter une licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

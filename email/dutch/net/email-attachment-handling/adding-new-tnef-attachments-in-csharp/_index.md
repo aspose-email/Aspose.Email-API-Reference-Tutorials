@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nieuwe TNEF-bijlagen toevoegen in C#
-
 
 ## Inleiding tot TNEF-bijlagen en Aspose.Email voor .NET
 
@@ -96,11 +89,3 @@ Ja, u kunt Aspose.Email voor .NET gebruiken voor zowel persoonlijke als commerci
 ### Waar kan ik meer documentatie en voorbeelden vinden?
 
 Voor meer gedetailleerde documentatie en codevoorbeelden kunt u terecht op de [Aspose.Email voor .NET-documentatie](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

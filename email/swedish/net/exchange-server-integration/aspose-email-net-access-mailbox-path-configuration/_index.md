@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Åtkomst till och konfigurering av postlådesökvägar med Aspose.Email för .NET
 
 ## Introduktion
@@ -164,11 +159,3 @@ Du har nu lärt dig hur du får åtkomst till en annan postlåda med hjälp av E
 - **Supportforum:** [Aspose-gemenskapen](https://forum.aspose.com/c/email/10)
 
 Utforska dessa resurser för att fördjupa din förståelse och implementering av Aspose.Email för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

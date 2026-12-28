@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email Java：使用 EWS 進行高效率的電子郵件管理
 
 ## 介紹
@@ -184,11 +179,3 @@ for (ExchangeMessageInfo msgInfo : msgCollection) {
 - 免費試用： [臨時許可證和試用](https://releases.aspose.com/email/java/)
 - 臨時執照： [申請臨時執照](https://purchase.aspose.com/temporary-license/)
 - 支持： [Aspose 論壇](https://forum.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

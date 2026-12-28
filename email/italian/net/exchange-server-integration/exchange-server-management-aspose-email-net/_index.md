@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la connessione al server Exchange e la gestione delle conversazioni con Aspose.Email per .NET
 
 ## Introduzione
@@ -173,11 +168,3 @@ Pronti ad agire? Implementate queste tecniche nel vostro prossimo progetto!
 - **Supporto**: https://forum.aspose.com/c/email/10
 
 Implementa queste tecniche e migliora la tua gestione della posta elettronica con Aspose.Email per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

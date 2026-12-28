@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # حفظ الرسائل من وحدة تخزين Zimbra TGZ باستخدام C#
-
 
 في عالم التكنولوجيا الحديثة، يُعدّ حفظ البيانات وإدارتها أمرًا بالغ الأهمية. تعتمد الشركات بشكل كبير على التواصل عبر البريد الإلكتروني لأغراض متعددة، وبصفتك مطورًا، قد تحتاج إلى استخراج الرسائل من وحدة تخزين Zimbra TGZ. تُقدّم هذه المقالة دليلًا خطوة بخطوة حول كيفية تحقيق ذلك باستخدام واجهة برمجة تطبيقات Aspose.Email لـ .NET. سنشرح عملية حفظ الرسائل من وحدة تخزين Zimbra TGZ بسهولة.
 
@@ -86,11 +79,3 @@ using (TgzReader reader = new TgzReader(dataDir + "ZimbraSample.tgz"))
 ### 5. أين يمكنني العثور على موارد ودعم إضافي لـ Aspose.Email لـ .NET؟
 
 يمكنك استكشاف الوثائق الشاملة والوصول إلى الدعم على [مرجع Aspose.Email لـ .NET API](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

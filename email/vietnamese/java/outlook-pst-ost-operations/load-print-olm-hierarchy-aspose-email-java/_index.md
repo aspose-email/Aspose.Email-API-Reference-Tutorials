@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tải và in hệ thống phân cấp OLM chính bằng Aspose.Email cho Java
 
 ## Giới thiệu
@@ -158,11 +153,3 @@ Khám phá thêm bằng cách thử nghiệm các tính năng khác của Aspose
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Chúng tôi hy vọng hướng dẫn này giúp bạn triển khai phân cấp OLM tải và in bằng Aspose.Email cho Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

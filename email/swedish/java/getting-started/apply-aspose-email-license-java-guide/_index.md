@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man ansöker om en Aspose.Email-licens i Java
 
 ## Introduktion
@@ -171,11 +166,3 @@ A5: Besök [Aspose-dokumentation](https://reference.aspose.com/email/java/) för
 - **Gratis provperiod**Testa funktioner med [gratis provversion](https://releases.aspose.com/email/java/).
 - **Tillfällig licens**Ansök om ett tillfälligt körkort den [Asposes webbplats](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Få hjälp från Asposes supportforum eller dokumentation om du stöter på problem.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

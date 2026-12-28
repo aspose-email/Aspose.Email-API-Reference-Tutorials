@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να υλοποιήσετε την ανάκτηση email .NET χρησιμοποιώντας το Aspose.Email και το πρωτόκολλο POP3
 
 ## Εισαγωγή
@@ -152,11 +147,3 @@ A5: Χρησιμοποιήστε ασφαλείς κωδικούς πρόσβα�
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη Aspose](https://forum.aspose.com/c/email/10)
 
 Ξεκινήστε να εφαρμόζετε τη λύση ανάκτησης email σας σήμερα και αξιοποιήστε πλήρως τη δύναμη του Aspose.Email στα έργα .NET σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

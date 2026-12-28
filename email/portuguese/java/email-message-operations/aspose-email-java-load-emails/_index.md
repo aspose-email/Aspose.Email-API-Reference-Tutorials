@@ -45,11 +45,6 @@ url: /pt/java/email-message-operations/aspose-email-java-load-emails/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrair cabeçalhos de e‑mail carregando EML com Aspose.Email para Java
 
 ## Introdução
@@ -264,17 +259,8 @@ MailMessage htmlMailMessage = MailMessage.load("YOUR_DOCUMENT_DIRECTORY/test.htm
 **Testado com:** Aspose.Email for Java 25.4 (JDK 16)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriais relacionados
 
 - [Carregar e exibir e‑mails EML de forma eficiente com Aspose.Email para Java](/email/java/email-message-operations/load-display-eml-emails-aspose-java/)
 - [Domine o processamento de e‑mail em Java: carregue arquivos EML com Aspose.Email](/email/java/email-message-operations/master-email-processing-java-aspose-email/)
 - [Converter EML para MSG usando Aspose.Email para Java – Um guia abrangente](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

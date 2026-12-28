@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie pobierania wiadomości e-mail IMAP za pomocą Aspose.Email .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -171,11 +166,3 @@ A5: Pobierz tylko niezbędne dane, użyj filtrów, aby zawęzić wyniki i weź p
 - **Forum wsparcia**: [Wsparcie e-mailowe Aspose](https://forum.aspose.com/c/email/10) 
 
 Dzięki tym zasobom jesteś dobrze wyposażony, aby zacząć używać Aspose.Email w swoich projektach .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

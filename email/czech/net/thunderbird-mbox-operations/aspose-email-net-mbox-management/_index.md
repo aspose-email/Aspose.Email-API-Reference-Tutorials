@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí správy souborů MBOX s Aspose.Email pro .NET
 
 ## Zavedení
@@ -192,11 +187,3 @@ A5: Zkontrolujte [Fórum podpory Aspose](https://forum.aspose.com/c/email/10) pr
 - **Bezplatná zkušební verze**Vyzkoušejte si funkce s bezplatnou zkušební verzí [zde](https://releases.aspose.com/email/net/).
 - **Dočasná licence**Získejte dočasnou licenci pro komplexní testování [zde](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/email/10) o pomoc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

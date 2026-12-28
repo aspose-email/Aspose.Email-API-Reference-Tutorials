@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet a spravovat položky deníku MAPI pomocí Aspose.Email pro Javu
 
 Programová správa úkolů souvisejících s e-maily může být náročná, zejména při práci se složitými funkcemi, jako je vytváření a správa položek deníku v souboru PST. Tento tutoriál vás provede používáním knihovny Aspose.Email v Javě k efektivnímu vytváření a správě položek deníku a příloh MAPI. Využitím knihovny Aspose.Email pro Javu zefektivníte své procesy správy e-mailů.
@@ -195,11 +190,3 @@ Zvažte prozkoumání dalších funkcí Aspose.Email, jako je manipulace s udál
 - **Zakoupit licenci**: [Koupit Aspose.Email](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**: [Dočasná licence pro hodnocení](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [E-mailové fórum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

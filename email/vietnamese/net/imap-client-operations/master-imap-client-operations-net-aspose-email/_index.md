@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ các hoạt động của máy khách IMAP trong .NET với Aspose.Email
 
 ## Giới thiệu
@@ -207,11 +202,3 @@ Bây giờ bạn đã học cách kết nối, xóa và đổi tên thư mục b
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có thể tự tin xử lý các hoạt động của máy khách IMAP bằng Aspose.Email cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

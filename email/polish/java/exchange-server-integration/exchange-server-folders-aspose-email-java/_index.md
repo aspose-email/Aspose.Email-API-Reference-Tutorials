@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zarządzanie folderami serwera Exchange za pomocą Aspose.Email dla Java
 
 ## Wstęp
@@ -172,11 +167,3 @@ Odkryj więcej funkcji, odwiedzając [Dokumentacja Aspose Email dla języka Java
 - **Bezpłatna wersja próbna**: [Wypróbuj Aspose Email za darmo](https://releases.aspose.com/email/java/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum Aspose - Sekcja e-mail](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

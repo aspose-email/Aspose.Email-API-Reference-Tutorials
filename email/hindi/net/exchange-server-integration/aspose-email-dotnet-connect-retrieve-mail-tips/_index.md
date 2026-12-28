@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange सर्वर एकीकरण के लिए Aspose.Email .NET में मेल कनेक्ट करने और पुनर्प्राप्त करने के लिए मार्गदर्शिका युक्तियाँ
 
 कॉर्पोरेट ईमेल को कुशलतापूर्वक प्रबंधित करना व्यवसायों के लिए महत्वपूर्ण है। एक्सचेंज सर्वर से कनेक्ट करने और मेल टिप्स प्राप्त करने के लिए Aspose.Email .NET का उपयोग करने से आपके ईमेल सिस्टम की दक्षता में काफी सुधार हो सकता है। यह ट्यूटोरियल आपको इस प्रक्रिया के माध्यम से मार्गदर्शन करेगा, जिससे आप ईमेल सूचनाओं को संभालने के तरीके को बेहतर बना सकेंगे।
@@ -191,11 +186,3 @@ foreach (MailTips tip in tips)
 4. **मैं अपने Aspose.Email for .NET पैकेज को कैसे अपडेट कर सकता हूं?**
    - लाइब्रेरी का नवीनतम संस्करण प्राप्त करने के लिए NuGet पैकेज मैनेजर या CLI कमांड का उपयोग करें।
 5. **क्या n में मेल टिप्स का उपयोग करने का कोई तरीका है?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

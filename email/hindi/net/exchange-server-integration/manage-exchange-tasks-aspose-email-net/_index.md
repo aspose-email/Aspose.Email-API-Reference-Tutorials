@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ Exchange कार्यों को प्रबंधित करने के लिए व्यापक गाइड
 
 ## परिचय
@@ -165,11 +160,3 @@ Exchange सर्वर से कनेक्शन बनाएँ:
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
 
 आज ही Aspose.Email for .NET के साथ एक्सचेंज कार्य प्रबंधन में निपुणता प्राप्त करने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

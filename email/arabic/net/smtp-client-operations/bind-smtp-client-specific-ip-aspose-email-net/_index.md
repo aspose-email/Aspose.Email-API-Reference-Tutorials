@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تنفيذ عميل SMTP مرتبط بعنوان IP محدد باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -160,11 +155,3 @@ client.BeforeSend += (sender, e) =>
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
 
 باتباع هذا الدليل، يمكنك تنفيذ عميل SMTP مرتبط بعنوان IP محدد بثقة باستخدام Aspose.Email لـ .NET في تطبيقاتك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

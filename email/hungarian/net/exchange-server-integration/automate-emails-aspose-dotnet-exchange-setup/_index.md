@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail-kezelés automatizálása .NET-ben: Aspose.Email Exchange Server integrációs útmutató
 
 ## Bevezetés
@@ -167,11 +162,3 @@ V5: Az ingyenes verziónak lehetnek felhasználási korlátai; részletes inform
 - **Támogatási fórum:** [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
 
 Ezekkel az erőforrásokkal és újonnan megszerzett készségeiddel minden készen állsz arra, hogy kihasználd az Aspose.Email for .NET erejét. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

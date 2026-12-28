@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como extrair e salvar anexos de e-mail usando o Aspose.Email para .NET: um guia passo a passo
 
 ## Introdução
@@ -200,11 +195,3 @@ A5: Visita [Página de licenciamento da Aspose](https://purchase.aspose.com/buy)
 - **Apoiar:** [Fórum de e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Seguindo este guia, você poderá aproveitar o poder do Aspose.Email para .NET para gerenciar anexos de e-mail com eficiência. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

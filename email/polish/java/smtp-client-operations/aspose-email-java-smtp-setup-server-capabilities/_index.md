@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Email Java: Konfigurowanie klienta SMTP i pobieranie możliwości serwera
 
 ## Wstęp
@@ -155,11 +150,3 @@ Gotowy, aby zastosować zdobytą wiedzę w praktyce? Wdróż te kroki w swoim ko
 - [Bezpłatna wersja próbna](https://releases.aspose.com/email/java/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

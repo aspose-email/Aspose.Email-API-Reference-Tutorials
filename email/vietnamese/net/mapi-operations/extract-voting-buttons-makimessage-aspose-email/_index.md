@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách trích xuất nút bỏ phiếu từ MapiMessage bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -197,11 +192,3 @@ A: Có, bạn có thể truy cập hỗ trợ thông qua diễn đàn của họ
 - **Ủng hộ**: [Diễn đàn hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
 
 Bằng cách tận dụng các tài nguyên này, bạn sẽ có mọi thứ cần thiết để làm chủ Aspose.Email cho .NET và cải thiện quy trình xử lý email của mình. Chúc bạn viết code vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

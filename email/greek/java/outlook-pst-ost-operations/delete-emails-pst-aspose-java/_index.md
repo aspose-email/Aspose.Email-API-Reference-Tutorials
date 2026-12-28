@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εφαρμόσετε το Aspose.Email για Java για να διαγράψετε μηνύματα ηλεκτρονικού ταχυδρομείου από αρχεία PST του Outlook
 
 ## Εισαγωγή
@@ -156,11 +151,3 @@ A: Εγκαταστήστε το JDK 16 ή νεότερη έκδοση, προσ
 - **Δωρεάν δοκιμή:** [Δωρεάν δοκιμές ηλεκτρονικού ταχυδρομείου Aspose](https://releases.aspose.com/email/java/)
 - **Προσωρινή Άδεια:** [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη:** [Φόρουμ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

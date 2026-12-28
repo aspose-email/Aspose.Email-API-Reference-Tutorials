@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email के साथ जावा में MAPI कार्य प्रबंधन में निपुणता प्राप्त करें
 
 उत्पादकता और संगठन के लिए कुशल कार्य प्रबंधन आवश्यक है। सही उपकरणों के साथ, आप इस प्रक्रिया को सहजता से सुव्यवस्थित कर सकते हैं। इस व्यापक गाइड में, हम जावा के लिए Aspose.Email का उपयोग करके Microsoft Outlook-शैली MAPI कार्यों को बनाने, सहेजने, पढ़ने और हेरफेर करने का तरीका जानेंगे। Aspose.Email का लाभ उठाकर, आप अपने अनुप्रयोगों में कार्य प्रबंधन को आसानी से स्वचालित कर सकते हैं। चाहे आप एक अनुभवी डेवलपर हों या अभी शुरुआत कर रहे हों, यह गाइड आपको MAPI कार्य प्रबंधन में महारत हासिल करने के लिए आवश्यक कौशल से लैस करेगी।
@@ -232,11 +227,3 @@ In this guide, you've learned how to set up Aspose.Email for Java, create and sa
 - Explore more features of Aspose.Email for Java.
 - Experiment with different task configurations to suit your needs.
 - Share your knowledge by writing about your experiences or creating tutorials.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

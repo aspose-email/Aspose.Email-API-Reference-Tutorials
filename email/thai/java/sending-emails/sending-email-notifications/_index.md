@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การส่งการแจ้งเตือนทางอีเมล์ด้วย Aspose.Email
-
 
 ## การแนะนำ
 
@@ -117,11 +110,3 @@ public class EmailNotification {
 
 ### ฉันจะจัดการสถานะการจัดส่งการแจ้งเตือนทางอีเมลและการติดตามได้อย่างไร
    - คุณสามารถนำตรรกะมาใช้งานในการจัดการการแจ้งเตือนสถานะการส่งอีเมล (DSN) และติดตามการเปิดและการคลิกอีเมลโดยใช้เครื่องมือหรือบริการเพิ่มเติม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

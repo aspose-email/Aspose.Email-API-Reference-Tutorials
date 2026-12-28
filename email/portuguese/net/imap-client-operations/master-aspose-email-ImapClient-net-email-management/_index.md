@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o gerenciamento de e-mail em .NET com Aspose.Email: um guia abrangente do ImapClient
 
 ## Introdução
@@ -163,11 +158,3 @@ A Aspose oferece documentação abrangente e um fórum da comunidade para soluç
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)
 - **Download**: [Comunicados de e-mail do Aspose](https://releases.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

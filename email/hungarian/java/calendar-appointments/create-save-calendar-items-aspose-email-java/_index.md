@@ -67,11 +67,6 @@ url: /hu/java/calendar-appointments/create-save-calendar-items-aspose-email-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan hozzunk létre naptárelemet Java-ban az Aspose.Email használatával
 
 A modern vállalati alkalmazásokban a megbeszélés meghívók és naptárbejegyzések automatizálása rengeteg órát takarít meg. Ez az oktatóanyag bemutatja, **hogyan hozzunk létre naptárelemet Java-ban** az Aspose.Email segítségével, lefedve mindent az objektum inicializálásától a találkozó *.ics* fájlba mentéséig, vizuális és hang emlékeztetők hozzáadását, valamint a címzett állapotok kinyerését MAPI üzenetekből. A végére képes leszel teljes funkcionalitású naptárfunkciókat beágyazni Java szolgáltatásaidba.
@@ -219,12 +214,3 @@ A: Legfeljebb **2 GB** fájlonként teljesítményromlás nélkül, köszönhe
 - [Naptármegosztás kezelése – Aspose.Email for Java útmutató](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [Hogyan vonjunk ki Outlook naptárelemeket ICS-be az Aspose.Email for Java használatával](/email/java/calendar-appointments/extract-outlook-calendar-to-ics-aspose-email-java/)
 - [Hogyan olvassunk több naptáreseményt egy ICS fájlból az Aspose.Email Java-ban](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 掌握 IMAP 电子邮件管理：连接和检索邮箱信息
 
 ## 介绍
@@ -166,11 +161,3 @@ string trashUri = mailboxInfo.Trash;
 - [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
 
 通过探索这些资源，您可以更深入地了解 Aspose.Email 的功能并在电子邮件管理解决方案中充分发挥其潜力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

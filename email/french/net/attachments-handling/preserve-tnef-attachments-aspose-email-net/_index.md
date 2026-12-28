@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Préserver les pièces jointes TNEF avec Aspose.Email pour .NET : guide complet
 
 Vous rencontrez des difficultés pour préserver l'intégrité des pièces jointes TNEF lors de la conversion d'e-mails ? De nombreux développeurs rencontrent des difficultés avec des fichiers corrompus ou incomplets en raison de la perte des limites d'origine. Ce guide vous explique comment utiliser Aspose.Email pour .NET afin de préserver efficacement ces limites cruciales.
@@ -147,11 +142,3 @@ Prêt à mettre cela en pratique ? Essayez ces solutions et découvrez comment 
 - **Soutien**: [Forum de messagerie Aspose](https://forum.aspose.com/c/email/10)
 
 Nous espérons que ce guide vous permettra de gérer efficacement les pièces jointes TNEF dans vos projets .NET avec Aspose.Email. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

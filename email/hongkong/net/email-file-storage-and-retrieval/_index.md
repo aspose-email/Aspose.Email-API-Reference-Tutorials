@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 高效率的電子郵件文件儲存和檢索
-
 
 ## 介紹
 
@@ -35,11 +28,3 @@ Aspose.Email for .NET 教學課程「電子郵件檔案儲存與擷取」可協�
 學習如何使用 C# 和 Aspose.Email for .NET 讀取 NSF 儲存訊息。包含程式碼範例的分步指南。
 ### [使用 C# 從 Zimbra TGZ 儲存保存訊息](./saving-messages-from-zimbra-tgz-storage-with-csharp/)
 學習如何使用 Aspose.Email for .NET 擷取 Zimbra TGZ 電子郵件。包含原始碼的分步指南，幫助您有效率地管理電子郵件。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /tr/java/configuring-smtp-servers/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile e-posta gönderme ve Aspose.Email SMTP sunucu kurulumu
 
 Java uygulamasından e-posta göndermek, düşük seviyeli soket yönetimi, özel kimlik doğrulama kodu ve çok sayıda deneme‑yanılma sürecini içerirdi. **Aspose.Email for Java** bu zorluğu ortadan kaldırır. Bu öğreticide, bir SMTP sunucusunu yapılandırarak, TLS/STARTTLS etkinleştirerek ve toplu e-posta en iyi uygulamalarını uygulayarak **java ile e-posta gönderme** yöntemini öğreneceksiniz. İşlem bildirimleri, bülten kampanyaları veya sistem izleme bildirimleri oluşturuyor olsanız da, sağlam bir SMTP yapılandırması güvenilir teslimatın temelidir.
@@ -175,17 +171,8 @@ A: Kütüphane doğal bir boyut sınırlaması getirmez; ancak SMTP sağlayıcı
 **Test Edilen Versiyon:** Aspose.Email for Java 24.12  
 **Yazar:** Aspose  
 
-
 ## İlgili Öğreticiler
 
 - [Java ile E-posta Gönder - Aspose.Email ile Doğru SMTP Sunucusunu Seçin](/email/java/configuring-smtp-servers/choosing-the-right-smtp-server/)
 - [Aspose.Email for Java ile SMTP İstemcisi Nasıl Kurulur: Adım Adım Kılavuz](/email/java/smtp-client-operations/aspose-email-java-smtp-client-setup/)
 - [Aspose.Email Java'da Uzmanlaşma: Özel E-posta Başlıkları Ayarlama ve SMTP ile E-posta Gönderme](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

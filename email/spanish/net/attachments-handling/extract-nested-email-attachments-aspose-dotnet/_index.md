@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo extraer archivos adjuntos de correo electrónico anidados con Aspose.Email para .NET
 
 ## Introducción
@@ -188,11 +183,3 @@ En este tutorial, aprendió a extraer archivos adjuntos anidados de archivos MSG
 
 5. **¿Existe un límite en el tamaño de los correos electrónicos que puedo procesar con este método?**
    - Si bien Aspose.Email es sólido, los correos electrónicos muy grandes pueden requerir estrategias de administración de memoria adicionales.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

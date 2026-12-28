@@ -52,12 +52,6 @@ url: /el/java/configuring-smtp-servers/integrating-multiple-smtp-servers/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαμόρφωση πολλαπλών διακομιστών SMTP με το Aspose.Email για Java
 
 ## Εισαγωγή στη Διαμόρφωση Πολλαπλών Διακομιστών SMTP με το Aspose.Email για Java
@@ -190,12 +184,3 @@ A: Ναι—ενεργοποιήστε το `SmtpClient.setLogEnabled(true)` γ�
 - [Απόκτηση Εξέλιξης Aspose.Email για Java: Πλήρης Οδηγός για Αυτοματοποίηση Email και Λειτουργίες Πελάτη SMTP](/email/java/smtp-client-operations/aspose-email-java-automation-guide/)
 - [Απόκτηση Πλήρους Αυτοματοποίησης Email με Aspose.Email για Java: Πλήρης Οδηγός για Λειτουργίες Πελάτη SMTP](/email/java/smtp-client-operations/aspose-email-java-automation-tutorial/)
 - [Πώς να Προσθέσετε Υποσέλιδο Email & Προσαρμόσετε Κεφαλίδες SMTP σε Java με Aspose.Email](/email/java/configuring-smtp-servers/customizing-smtp-headers-and-footers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

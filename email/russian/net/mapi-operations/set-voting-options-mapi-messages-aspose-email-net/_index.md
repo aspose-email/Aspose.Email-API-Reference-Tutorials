@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как настроить параметры голосования в сообщениях MAPI с помощью Aspose.Email для .NET
 
 ## Введение
@@ -169,11 +164,3 @@ private static MapiMessage CreateTestMessage(bool draft)
 - **Бесплатная пробная версия**: [Начать](https://releases.aspose.com/email/net/)
 - **Временная лицензия**: [Подать заявку здесь](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум сообщества](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

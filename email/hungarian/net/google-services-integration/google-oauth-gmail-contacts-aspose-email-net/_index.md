@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Google OAuth és Gmail-névjegyek integrálása Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -177,11 +172,3 @@ A5: Fedezd fel a [Aspose dokumentáció](https://reference.aspose.com/email/net/
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/email/10)
 
 Ezt az útmutatót követve hatékonyan integrálhatod az OAuth token lekérését és a Gmail-névjegyek frissítéseit a .NET alkalmazásaidba az Aspose.Email használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

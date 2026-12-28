@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและส่งคำขอประชุมผ่าน Exchange Server โดยใช้ Aspose.Email สำหรับ .NET
 
 ในสภาพแวดล้อมทางธุรกิจที่เปลี่ยนแปลงอย่างรวดเร็วในปัจจุบัน การสื่อสารที่มีประสิทธิภาพถือเป็นสิ่งสำคัญ การจัดการการประชุมผ่านเซิร์ฟเวอร์ Exchange จะช่วยเพิ่มประสิทธิภาพเวิร์กโฟลว์ของคุณได้อย่างมาก บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับวิธีการเชื่อมต่อกับเซิร์ฟเวอร์ Exchange โดยใช้โพรโทคอล WebDAV และสร้าง/ส่งคำขอประชุมโดยใช้ Aspose.Email สำหรับ .NET
@@ -208,11 +203,3 @@ client.Send(msg);
 - [สนับสนุน](https://forum.aspose.com/c/email/10)
 
 ด้วยทรัพยากรเหล่านี้ คุณสามารถสำรวจเพิ่มเติมและนำความสามารถของ Aspose.Email ไปใช้กับโปรเจ็กต์ของคุณได้ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit kontakty MAPI v Javě pomocí Aspose.Email: Podrobný návod
 
 ## Zavedení
@@ -178,11 +173,3 @@ public static void createPstAndAddContacts(MapiContact[] contacts) {
 1. **CRM systémy:** Automatizujte vytváření kontaktů v softwaru pro správu vztahů se zákazníky.
 2. **E-mailoví klienti:** Vylepšete e-mailové klienty integrací robustních funkcí pro správu kontaktů.
 3. **Synchronizace adresáře:** Tuto funkci použijte k synchronizaci kontaktů napříč různými platformami a zařízeními.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

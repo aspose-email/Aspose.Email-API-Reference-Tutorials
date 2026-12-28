@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة علامات IMAP باستخدام Aspose.Email Java: إدارة علامات البريد الإلكتروني بكفاءة
 في عصرنا الرقمي، تُعدّ إدارة البريد الإلكتروني الوارد بكفاءة أمرًا بالغ الأهمية. سواءً كنتَ ترغب في تصنيف رسائل البريد الإلكتروني كمقروءة أو غير مقروءة لتتبع احتياجات الاهتمام، فإنّ إدارة هذه المهام يدويًا - خاصةً للرسائل الكبيرة - قد تكون مُرهقة. **Aspose.Email لـ Java** يُبسّط إدارة علامات رسائل IMAP في تطبيقاتك. في هذا البرنامج التعليمي، ستتعلم كيفية تعيين هذه العلامات وإزالتها بسلاسة باستخدام Aspose.Email.
 
@@ -137,11 +132,3 @@ client.removeMessageFlags(1, ImapMessageFlags.isRead());
 - **منتدى الدعم**: [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
 
 ابدأ باستكشاف إمكانيات Aspose.Email لـ Java اليوم وقم بتبسيط عملية إدارة البريد الإلكتروني لديك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

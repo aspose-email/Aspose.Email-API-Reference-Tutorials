@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเริ่มต้นผู้ใช้ทดสอบ Google ใน .NET โดยใช้ Aspose.Email เพื่อการรวมอีเมลที่ราบรื่น
 
 ## การแนะนำ
@@ -200,11 +195,3 @@ class GoogleTestUserV1(string name, string eMail, string password, string client
 - สนับสนุน: [ฟอรั่ม Aspose](https://forum.aspose.com/c/email/10)
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.Email สำหรับ .NET วันนี้และปลดล็อกความเป็นไปได้ใหม่ๆ ในการผสานรวมอีเมล!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

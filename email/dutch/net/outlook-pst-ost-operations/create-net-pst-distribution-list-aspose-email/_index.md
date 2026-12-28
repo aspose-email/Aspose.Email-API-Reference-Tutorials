@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een .NET PST-distributielijst maken met Aspose.Email: een stapsgewijze handleiding
 
 ## Invoering
@@ -150,11 +145,3 @@ A: Zorg ervoor dat uw systeem voldoet aan de .NET Framework-versievereisten die 
 - **Steun**: Bezoek de [Aspose Forum](https://forum.aspose.com/c/email/10) voor meer hulp.
 
 Met deze handleiding bent u goed toegerust om PST-distributielijsten te implementeren met Aspose.Email voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

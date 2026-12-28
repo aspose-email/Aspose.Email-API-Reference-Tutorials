@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ustaw status uczestnika spotkania za pomocą Aspose.Email dla .NET
 ## Jak zarządzać statusem uczestników w spotkaniach przy użyciu Aspose.Email dla .NET
 dzisiejszym dynamicznym środowisku biznesowym sprawna organizacja i zarządzanie spotkaniami ma kluczowe znaczenie. Ustawianie statusów uczestników, takich jak „Zaakceptowano” lub „Odrzucono”, może znacznie usprawnić proces planowania spotkań. Ten przewodnik przeprowadzi Cię przez proces wdrażania tej funkcji przy użyciu Aspose.Email dla .NET.
@@ -160,11 +155,3 @@ A: Tak, Aspose.Email obsługuje wiele platform, w tym Java i Python. Sprawdź ic
 - **Forum wsparcia**: [Wsparcie e-mailowe Aspose](https://forum.aspose.com/c/email/10)
 
 Wypróbuj wdrożenie tych rozwiązań w swoich projektach i przekonaj się o usprawnionej mocy Aspose.Email dla .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

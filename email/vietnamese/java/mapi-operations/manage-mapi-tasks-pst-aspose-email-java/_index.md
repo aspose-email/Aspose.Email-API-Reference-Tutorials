@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý tác vụ MAPI trong PST với Aspose.Email cho Java
 
 Quản lý các tác vụ MAPI của Microsoft Outlook một cách hiệu quả là rất quan trọng đối với cả năng suất cá nhân và thành công của dự án doanh nghiệp. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách tạo và quản lý các tác vụ MAPI bằng thư viện Aspose.Email for Java mạnh mẽ.
@@ -178,11 +173,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo và qu�
 - [Dùng thử miễn phí](https://releases.aspose.com/email/java/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

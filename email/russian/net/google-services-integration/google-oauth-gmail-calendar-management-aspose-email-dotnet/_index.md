@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение аутентификации Google OAuth и управление календарями Gmail с помощью Aspose.Email для .NET
 
 ## Введение
@@ -176,11 +171,3 @@ Appointment app4 = client.UpdateAppointment(calendarId, app3);
 - **Поддерживать**: [Форум электронной почты Aspose](https://forum.aspose.com/c/email/10)
 
 С этими знаниями вы теперь готовы использовать весь потенциал Aspose.Email for .NET в своих проектах. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

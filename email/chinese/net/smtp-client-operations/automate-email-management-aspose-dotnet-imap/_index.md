@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 实现电子邮件管理自动化：高效连接和搜索 IMAP 服务器
 
 ## 介绍
@@ -154,11 +149,3 @@ Aspose.Email 支持 OAuth2。请执行必要的步骤以使用 OAuth 令牌进�
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 立即开始使用 Aspose.Email for .NET 自动执行您的电子邮件管理任务！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

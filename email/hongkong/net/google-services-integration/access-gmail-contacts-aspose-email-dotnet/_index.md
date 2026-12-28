@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 存取 Gmail 聯絡人：綜合指南
 
 ## 介紹
@@ -168,11 +163,3 @@ if (group != null)
 - **支援和社區論壇：** [Aspose 電子郵件支持](https://forum.aspose.com/c/email/10)
 
 本指南旨在提供全面的資源，幫助您使用 Aspose.Email 在 .NET 應用程式中有效管理 Gmail 聯絡人。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

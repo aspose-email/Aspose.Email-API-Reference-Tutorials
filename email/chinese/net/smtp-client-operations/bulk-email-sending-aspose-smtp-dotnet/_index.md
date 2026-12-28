@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 C# 中使用 Aspose.Email 和 SMTP 发送批量电子邮件
 
 高效地批量发送邮件，对于企业、营销人员和开发者来说都意义非凡。无论您是联系客户、发送新闻通讯，还是管理大规模沟通，合适的工具都能带来显著的提升。本教程将指导您使用 Aspose.Email for .NET，通过 SMTP 客户端批量发送多封邮件。
@@ -199,11 +194,3 @@ catch (Exception ex)
 - **支持论坛**： [Aspose 电子邮件支持](https://forum.aspose.com/c/email/10)
 
 通过学习本教程，您现在可以使用 Aspose.Email for .NET 实现强大的批量电子邮件解决方案。祝您电子邮件收发愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

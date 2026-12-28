@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominio de la gestión de calendarios .NET EWS con Aspose.Email para la integración de Exchange Server
 
 ## Introducción
@@ -215,11 +210,3 @@ Este código cancela la primera cita de una carpeta de calendario. Es fundamenta
 ## Conclusión
 
 Siguiendo esta guía, ahora cuenta con las herramientas y los conocimientos necesarios para administrar eficientemente los calendarios de los Servicios Web de Exchange con Aspose.Email para .NET. Ya sea para crear nuevas citas, actualizar las existentes o administrar carpetas de calendario, estas habilidades le ayudarán a optimizar su flujo de trabajo y a mejorar la productividad en entornos empresariales. Para una exploración más profunda, considere profundizar en las funciones más avanzadas de Aspose.Email y EWS.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

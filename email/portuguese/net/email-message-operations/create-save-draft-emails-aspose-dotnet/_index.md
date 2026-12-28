@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crie e salve rascunhos de e-mails usando o Aspose.Email para .NET: um guia passo a passo
 
 ## Introdução
@@ -152,11 +147,3 @@ R: Sim, você pode manipular as propriedades das mensagens antes de convertê-la
 - **Apoiar:** [Fórum de e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Dê o próximo passo hoje mesmo e comece a implementar esta poderosa solução de gerenciamento de e-mail em seus aplicativos .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

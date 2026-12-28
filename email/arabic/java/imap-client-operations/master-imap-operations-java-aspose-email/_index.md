@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان عمليات IMAP في Java باستخدام مكتبة Aspose.Email
 
 ## مقدمة
@@ -245,11 +240,3 @@ public class DeleteFolder {
 - "عمليات IMAP في Java"
 - "Aspose.Email لـ Java"
 - "إدارة البريد الإلكتروني باستخدام Java"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

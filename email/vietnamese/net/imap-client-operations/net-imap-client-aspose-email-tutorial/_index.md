@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Truy xuất email an toàn với .NET IMAP Client bằng Aspose.Email
 
 ## Giới thiệu
@@ -170,11 +165,3 @@ Các bước tiếp theo: Thử nghiệm bằng cách tích hợp thiết lập 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Tận dụng sức mạnh của Aspose.Email cho .NET và cách mạng hóa cách bạn xử lý liên lạc qua email trong ứng dụng của mình!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

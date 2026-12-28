@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 이메일 전송을 위한 .NET SMTP 클라이언트 설정
 
 ## 소개
@@ -179,11 +174,3 @@ Aspose.Email을 .NET 애플리케이션과 통합하는 실제 사용 사례는 
 - [무료 체험판 액세스](https://releases.aspose.com/email/net/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

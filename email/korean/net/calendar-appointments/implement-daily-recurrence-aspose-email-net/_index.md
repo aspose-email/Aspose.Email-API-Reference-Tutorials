@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 일일 반복 패턴을 구현하는 방법
 
 ## 소개
@@ -54,11 +49,3 @@ Install-Package Aspose.Email
 
 **NuGet 패키지 관리자 UI:**
 - Visual Studio에서 NuGet 패키지 관리자를 열고 "Aspose.Email\"을 검색합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kết nối với máy chủ IMAP bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ
 ## Giới thiệu
 Quản lý email theo chương trình có thể là một nhiệm vụ khó khăn, đặc biệt là khi xử lý các kết nối máy chủ. Tuy nhiên, với các công cụ phù hợp, bạn có thể sắp xếp hợp lý các tác vụ quản lý email một cách hiệu quả và an toàn. Hướng dẫn này hướng dẫn bạn cách kết nối với máy chủ IMAP bằng thư viện Aspose.Email mạnh mẽ trong .NET.
@@ -120,11 +115,3 @@ Các bước tiếp theo có thể bao gồm việc tìm hiểu sâu hơn về x
 - **Giấy phép tạm thời**: [Nhận giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
 Với hướng dẫn toàn diện này, giờ đây bạn đã có thể triển khai kết nối máy chủ IMAP trong các dự án .NET của mình bằng Aspose.Email. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

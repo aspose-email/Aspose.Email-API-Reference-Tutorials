@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการงาน MAPI ใน Java ด้วย Aspose.Email
 
 การจัดการงานอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับประสิทธิภาพการทำงานและการจัดระเบียบ ด้วยเครื่องมือที่เหมาะสม คุณสามารถปรับกระบวนการนี้ให้ราบรื่นได้ ในคู่มือที่ครอบคลุมนี้ เราจะสำรวจวิธีการสร้าง บันทึก อ่าน และจัดการงาน MAPI ในรูปแบบ Microsoft Outlook โดยใช้ Aspose.Email สำหรับ Java ด้วยการใช้ประโยชน์จาก Aspose.Email คุณสามารถจัดการงานอัตโนมัติในแอปพลิเคชันของคุณได้อย่างง่ายดาย ไม่ว่าคุณจะเป็นนักพัฒนาที่มีประสบการณ์หรือเพิ่งเริ่มต้น คู่มือนี้จะช่วยให้คุณมีทักษะที่จำเป็นในการเชี่ยวชาญการจัดการงาน MAPI
@@ -232,11 +227,3 @@ In this guide, you've learned how to set up Aspose.Email for Java, create and sa
 - Explore more features of Aspose.Email for Java.
 - Experiment with different task configurations to suit your needs.
 - Share your knowledge by writing about your experiences or creating tutorials.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst a zobrazit e-mailové přílohy pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -136,11 +131,3 @@ Chcete-li pokračovat v prozkoumávání možností Aspose.Email, zvažte ponoř
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
 
 Prozkoumejte tyto zdroje a dále si rozšířte znalosti a schopnosti s Aspose.Email pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

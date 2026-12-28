@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiseer dagelijks terugkerende taken met Aspose.Email voor .NET
 
 ## Invoering
@@ -205,11 +200,3 @@ Klaar om dit in de praktijk te brengen? Probeer eens een dagelijks terugkerende 
 
 4. **Wat moet ik doen als mijn taken niet correct worden opgeslagen in Outlook?**
    Zorg ervoor dat uw Outlook-client MAPI-taken ondersteunt en controleer of het bestandspad correct is bij het opslaan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan valósítsunk meg SMTP-t és időpont-automatizálást Java-ban az Aspose.Email használatával?
 
 ## Bevezetés
@@ -234,11 +229,3 @@ public class SendMeetingRequest {
 3. **HR szoftvermegoldások**: Bővítse a HR-eszközöket az interjúk vagy teljesítményértékelések automatikus időpont-beállításával.
 
 Az Aspose.Email for Java kihasználásával egyszerűsítheti az e-mail kommunikációt és az időpont-kezelést az alkalmazásaiban, ami hatékonyabb munkafolyamatokhoz és fokozott termelékenységhez vezet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

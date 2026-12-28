@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý Lịch Exchange với Aspose.Email .NET: Hướng dẫn toàn diện
 
 Quản lý lịch hiệu quả trong môi trường kinh doanh là điều rất quan trọng, đặc biệt là khi sử dụng các công cụ như Microsoft Exchange Server. Hướng dẫn này hướng dẫn bạn cách sử dụng thư viện Aspose.Email .NET để quản lý lịch hẹn trên máy chủ Exchange một cách liền mạch.
@@ -157,11 +152,3 @@ A: Có, Aspose.Email hỗ trợ tạo và quản lý các cuộc hẹn định k
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Khám phá thế giới quản lý lịch với Aspose.Email cho .NET và hợp lý hóa quy trình kinh doanh của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

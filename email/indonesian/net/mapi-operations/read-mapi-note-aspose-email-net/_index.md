@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membaca Catatan MAPI Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -162,11 +157,3 @@ Siap untuk mencobanya? Bereksperimenlah dengan berbagai jenis pesan dan lihat ap
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Panduan ini akan membantu Anda menerapkan dan memperluas fungsionalitas membaca catatan MAPI dengan Aspose.Email untuk .NET secara efektif. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دليل شامل لإنشاء رسائل البريد الإلكتروني وإرسالها باستخدام Aspose.Email لـ Java
 ## مقدمة
 يُعد إرسال رسائل البريد الإلكتروني برمجيًا من تطبيق جافا أمرًا بالغ الأهمية لمهام متنوعة، مثل إدارة الحملات التسويقية أو أتمتة اتصالات العملاء. يغطي هذا البرنامج التعليمي استخدام **Aspose.Email لـ Java** لإنشاء رسائل البريد الإلكتروني وإرسالها عبر SMTP، مما يسمح لك بإعداد بيئتك وتكوين خصائص الرسالة والتعامل مع عمليات الإرسال بكفاءة.
@@ -170,11 +165,3 @@ try {
 - **نسخة تجريبية مجانية:** [التجارب المجانية](https://releases.aspose.com/email/java/)
 - **رخصة مؤقتة:** [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

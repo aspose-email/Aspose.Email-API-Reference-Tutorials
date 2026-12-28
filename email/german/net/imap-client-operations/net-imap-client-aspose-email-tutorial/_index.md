@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sicheres Abrufen von E-Mails mit dem .NET IMAP-Client mithilfe von Aspose.Email
 
 ## Einführung
@@ -170,11 +165,3 @@ Nächste Schritte: Experimentieren Sie, indem Sie das IMAP-Client-Setup in Ihre 
 - [Support-Forum](https://forum.aspose.com/c/email/10)
 
 Nutzen Sie die Leistungsfähigkeit von Aspose.Email für .NET und revolutionieren Sie die Art und Weise, wie Sie die E-Mail-Kommunikation in Ihren Anwendungen handhaben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

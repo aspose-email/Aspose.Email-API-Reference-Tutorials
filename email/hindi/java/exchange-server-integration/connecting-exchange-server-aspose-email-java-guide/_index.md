@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Email का उपयोग करके Exchange सर्वर से कैसे कनेक्ट करें: चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -174,11 +169,3 @@ Aspose.Email के साथ काम करते समय, इन अनु
 - **मुफ्त परीक्षण:** [अपना नि: शुल्क परीक्षण शुरू करो](https://releases.aspose.com/email/java/)
 - **अस्थायी लाइसेंस:** [यहां आवेदन करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

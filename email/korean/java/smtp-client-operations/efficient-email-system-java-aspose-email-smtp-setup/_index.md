@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용한 Java 기반의 효율적인 이메일 시스템
 ## SMTP 클라이언트 작업
 **현재 SEO URL:** 효율적인 이메일 시스템 Java Aspose 이메일 SMTP 설정
@@ -161,11 +156,3 @@ A: 메모리 사용량을 면밀히 모니터링하세요. 대용량 이메일�
 - **지원하다:** [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
 
 이제 지식과 도구를 갖추었으니, 오늘부터 Java 이메일 전송 프로세스를 최적화해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

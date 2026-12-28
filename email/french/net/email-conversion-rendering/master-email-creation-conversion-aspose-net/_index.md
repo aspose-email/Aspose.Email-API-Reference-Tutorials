@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la création et la conversion d'e-mails avec Aspose.Email pour .NET
 
 ## Introduction
@@ -124,11 +119,3 @@ Pour explorer davantage les capacités d'Aspose.Email, pensez à vous plonger da
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
 
 Nous espérons que ce guide vous aura été utile et que vous trouverez Aspose.Email pour .NET un outil indispensable à votre boîte à outils de développement. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

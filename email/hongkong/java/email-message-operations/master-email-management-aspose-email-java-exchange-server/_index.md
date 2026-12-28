@@ -80,10 +80,6 @@ url: /zh-hant/java/email-message-operations/master-email-management-aspose-email
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Email for Java 在 Exchange Server 上的主控電子郵件管理
 
 ## 快速回答
@@ -272,11 +268,3 @@ A: 再次確認認證資訊，確保帳號未被鎖定，並確認 Exchange 伺�
 - [How to Connect to Exchange Server using Aspose.Email in Java: Step-by-Step Guide](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Efficiently Connect and List Exchange Messages Using Aspose.Email for Java: A Comprehensive Guide](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [How to Download Emails from Exchange Server Using Aspose.Email Java](/email/java/exchange-server-integration/aspose-email-java-exchange-server-download/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

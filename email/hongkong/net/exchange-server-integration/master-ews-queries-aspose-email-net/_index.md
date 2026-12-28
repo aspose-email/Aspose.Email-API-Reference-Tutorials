@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握具有 AND/OR 邏輯的 EWS 查詢
 
 ## 介紹
@@ -177,11 +172,3 @@ var messages = client.ListMessages(client.MailboxInfo.InboxUri, query);
 - **支援**： [Aspose 電子郵件論壇](https://forum.aspose.com/c/email/10)
 
 遵循本指南，您將能夠在專案中充分發揮 Aspose.Email for .NET 的強大功能。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 區分內嵌附件和常規附件 - C# 方法
-
 
 ## 區分內嵌附件和常規附件的介紹 - C# 方法
 
@@ -115,11 +108,3 @@ foreach (Attachment attachment in attachments)
 ### 我可以將常規附件儲存到磁碟上的特定位置嗎？
 
 當然！您可以使用 `Save` 附件物件的方法並提供所需的檔案路徑。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

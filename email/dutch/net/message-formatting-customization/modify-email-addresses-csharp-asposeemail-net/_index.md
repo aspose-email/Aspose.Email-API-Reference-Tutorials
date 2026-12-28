@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailadressen wijzigen in C# met Aspose.Email voor .NET
 
 ## Invoering
@@ -166,11 +161,3 @@ Om dit verder uit te diepen, kunt u de aanvullende functies van Aspose.Email ver
 - **Steun**: Voor vragen kunt u terecht op de [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 We hopen dat deze tutorial je heeft geholpen om aan de slag te gaan met Aspose.Email voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

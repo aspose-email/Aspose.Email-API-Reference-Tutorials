@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # OLM-bestandsbeheer onder de knie krijgen met Aspose.Email voor Java: een uitgebreide handleiding
 
 Ontdek het naadloze beheer van de Offline Storage Files (OLM) van Outlook met Aspose.Email voor Java, een krachtige tool voor e-mailbeheer in Java-toepassingen.
@@ -193,11 +188,3 @@ Klaar om je vaardigheden in de praktijk te brengen? Duik dieper in de [Aspose-do
 - [Gratis proefversie](https://releases.aspose.com/email/java/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vergaderverzoeken maken en verzenden via Exchange Server met Aspose.Email voor .NET
 
 In de huidige, snelle zakelijke omgeving is efficiënte communicatie cruciaal. Het beheren van vergaderingen via een Exchange-server kan uw workflow aanzienlijk stroomlijnen. Deze tutorial laat u zien hoe u verbinding maakt met een Exchange-server via het WebDAV-protocol en hoe u vergaderverzoeken kunt maken en verzenden met Aspose.Email voor .NET.
@@ -208,11 +203,3 @@ Wij moedigen u aan om deze oplossing in uw projecten te implementeren en te zien
 - [Steun](https://forum.aspose.com/c/email/10)
 
 Met deze bronnen kunt u de mogelijkheden van Aspose.Email verder verkennen en implementeren in uw projecten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

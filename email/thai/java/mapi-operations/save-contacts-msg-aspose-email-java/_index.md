@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีบันทึกข้อมูลติดต่อเป็นไฟล์ MSG โดยใช้ Aspose.Email สำหรับ Java (การทำงานของ MAPI)
 
 ## การแนะนำ
@@ -158,11 +153,3 @@ for (int i = 0; i < messageInfoCollection.size(); i++) {
 - **ทดลองใช้งานฟรี**- [เริ่มทดลองใช้งานฟรี](https://releases.aspose.com/email/java/)
 - **ใบอนุญาตชั่วคราว**- [รับการเข้าถึงชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนอีเมล Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

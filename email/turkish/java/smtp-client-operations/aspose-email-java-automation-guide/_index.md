@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email'de Ustalaşma: E-posta Otomasyonu ve SMTP İstemci İşlemlerine Kapsamlı Kılavuz
 
 ## giriiş
@@ -180,11 +175,3 @@ A: E-posta işlemlerini etkin bir şekilde yönetmek için toplu işleme veya ku
 - **Destek:** Topluluğa katılın ve yardım isteyin [Aspose Forum](https://forum.aspose.com/c/email/10).
 
 Java ile e-posta göndermeye hazır mısınız? Bugün Aspose.Email'i deneyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definiowanie niestandardowej kolejności informacji w MHTML za pomocą C#
-
 
 dziedzinie zarządzania pocztą e-mail możliwość dostosowania kolejności informacji w wiadomościach e-mail MHTML jest cenną funkcją. Aspose.Email dla .NET oferuje solidne rozwiązanie do osiągnięcia tego celu. W tym artykule przeprowadzimy Cię przez ten proces krok po kroku.
 
@@ -88,12 +81,3 @@ Aby uzyskać pełną dokumentację i więcej szczegółów, odwiedź stronę [As
 ### 5. Gdzie mogę znaleźć dodatkowe zasoby i pomoc dotyczącą Aspose.Email dla platformy .NET?
 
 - Na stronie można uzyskać dostęp do obszernej dokumentacji, przykładów kodu i pomocy technicznej. [Dokumentacja Aspose.Email dla .NET API](https://reference.aspose.com/email/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

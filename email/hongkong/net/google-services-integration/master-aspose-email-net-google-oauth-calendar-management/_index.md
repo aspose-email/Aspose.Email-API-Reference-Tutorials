@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email .NET 的 Google OAuth 與行事曆管理
 
 ## 介紹
@@ -193,11 +188,3 @@ Appointment fetchedAppointment = client.FetchAppointment(calendarId, insertedApp
 ## 資源
 - **文件:** [Aspose 電子郵件文檔](https://reference.aspose.com/email/net/)
 - **下載：** [Aspose Email 發行說明](https://downloads.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

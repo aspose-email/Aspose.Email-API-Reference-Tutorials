@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ustawianie wielu właściwości MAPI w Javie za pomocą Aspose.Email: kompleksowy przewodnik
 
 ## Wstęp
@@ -294,11 +289,3 @@ W tej sekcji omówiono ustawianie i sprawdzanie poprawności wielu właściwośc
 ## Wniosek
 
 Ten przewodnik przedstawia kompleksowe podejście do zarządzania wieloma właściwościami w wiadomościach MAPI przy użyciu Aspose.Email dla Java. Wykonując te kroki, możesz wydajnie przechowywać i zarządzać różnymi typami danych w swoich aplikacjach.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

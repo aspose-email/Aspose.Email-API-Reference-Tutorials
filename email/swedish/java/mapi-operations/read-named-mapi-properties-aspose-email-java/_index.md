@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man läser namngivna MAPI-egenskaper med hjälp av Aspose.Email i Java
 
 ## Introduktion
@@ -201,11 +196,3 @@ Varför inte prova det? Implementeringen av den här lösningen kan avsevärt f�
    - Ja, iterera över samlingen av bilagor och tillämpa liknande logik för egenskapsextrahering för varje objekt.
 3. **Vad händer om mitt program behöver hantera e-postmeddelanden i andra format än MSG eller EML?**
    - Aspose.Email stöder olika e-postformat; se [Asposes dokumentation](https://docs.aspose.com/email/java/) för detaljer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

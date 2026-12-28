@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile Exchange Server Bağlantı ve Konuşma Yönetiminde Ustalaşma
 
 ## giriiş
@@ -173,11 +168,3 @@ Harekete geçmeye hazır mısınız? Bu teknikleri bir sonraki projenizde uygula
 - **Destek**: https://forum.aspose.com/c/e-posta/10
 
 Bu teknikleri uygulayın ve Aspose.Email for .NET ile e-posta yönetimi oyununuzu bir üst seviyeye taşıyın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

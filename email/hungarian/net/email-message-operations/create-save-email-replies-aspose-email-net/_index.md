@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Válaszüzenet létrehozása és mentése az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -182,11 +177,3 @@ A: Használjon bármilyen érvényes HTML/CSS kódot a válasz tartalmának form
 - **Ingyenes próbaverzió:** [Próbálja ki most](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

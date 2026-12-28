@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládněte příznaky IMAP s Aspose.Email Java: Efektivní správa příznaků e-mailů
 dnešní digitální době je efektivní správa e-mailové schránky klíčová. Ať už označujete e-maily jako přečtené nebo nepřečtené za účelem sledování potřeby pozornosti, ruční zvládání těchto úkolů – zejména u velkého množství – může být náročné. **Aspose.Email pro Javu** Zjednodušuje správu příznaků zpráv IMAP ve vašich aplikacích. V tomto tutoriálu se naučíte, jak tyto příznaky bez problémů nastavit a odstranit pomocí Aspose.Email.
 
@@ -137,11 +132,3 @@ Integrací knihovny Aspose.Email pro Javu do vašich projektů můžete efektivn
 - **Fórum podpory**: [Podpora e-mailem od Aspose](https://forum.aspose.com/c/email/10)
 
 Začněte ještě dnes prozkoumávat možnosti Aspose.Email pro Javu a zefektivnite proces správy e-mailů!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

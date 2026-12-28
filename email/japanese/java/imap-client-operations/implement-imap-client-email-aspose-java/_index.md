@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して IMAP クライアントを実装し、電子メールを作成する
 
 ## 導入
@@ -175,11 +170,3 @@ A: 厳密な制限はありませんが、パフォーマンスの低下を防�
 - **サポートフォーラム:** [Aspose メールサポート](https://forum.aspose.com/c/email/10)
 
 今すぐこれらのツールとテクニックを試して、Java アプリケーションの電子メール機能を強化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

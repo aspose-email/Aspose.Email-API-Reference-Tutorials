@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exclusão eficiente de mensagens IMAP usando UIDs com Aspose.Email para Java
 
 ## Introdução
@@ -211,11 +206,3 @@ Agora você tem um conhecimento sólido sobre como usar o Aspose.Email para Java
 - [Teste gratuito e licença temporária](https://releases.aspose.com/email/java/)
 
 Para obter mais assistência, visite o [Fórum Aspose](https://forum.aspose.com/c/email/10) para se conectar com outros usuários e especialistas. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

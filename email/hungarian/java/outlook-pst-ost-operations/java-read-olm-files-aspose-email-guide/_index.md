@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java elsajátítása: OLM fájlok olvasása az Aspose.Email segítségével - Átfogó útmutató
 
 ## Bevezetés
@@ -190,11 +185,3 @@ Fedezze fel az Aspose.Email könyvtár további funkcióit a következő webolda
    - Biztosítsa a megfelelő kivételkezelést és használatot `try-finally` blokkok az erőforrások hatékony kezeléséhez.
 5. **Hogyan frissíthetem a könyvtár verzióját Mavenben?**
    - Módosítsa a `<version>` címke a `pom.xml` fájl az Aspose legújabb elérhető verziószámával [Maven adattár](https://repository.aspose.com/webapp/#/artifacts/browse/tree/General/repo/com/aspose).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

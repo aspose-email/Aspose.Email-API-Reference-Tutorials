@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet a spravovat složky Exchange pomocí Aspose.Email pro Javu
 
 ### Zavedení
@@ -171,11 +166,3 @@ V tomto tutoriálu jste se naučili, jak efektivně používat Aspose.Email pro 
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Tato komplexní příručka si klade za cíl poskytnout vám nástroje a znalosti potřebné k efektivní správě složek Exchange pomocí Aspose.Email pro Javu. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

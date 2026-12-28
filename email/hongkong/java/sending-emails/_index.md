@@ -7,15 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Email for Java 發送電子郵件
-
-
 
 ## Aspose.Email for Java 入門
 
@@ -46,11 +38,3 @@
 了解如何使用 Aspose.Email for Java 新增自訂標頭來增強您的電子郵件訊息。改進電子郵件元資料和組織結構。
 ### [使用 Aspose.Email 發送電子郵件通知](./sending-email-notifications/)
 學習如何使用 Aspose.Email for Java 有效率地傳送電子郵件通知。本指南包含程式碼範例和常見問題解答，助您實現無縫溝通。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

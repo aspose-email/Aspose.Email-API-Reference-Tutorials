@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # نهج C# - استخراج قيم الرأس المفككة
-
 
 في هذا البرنامج التعليمي، سنرشدك خلال عملية استخدام Aspose.Email لـ .NET لاستخراج قيم الرؤوس المفكوكة من رسائل البريد الإلكتروني. Aspose.Email لـ .NET هي مكتبة قوية تُمكّن المطورين من التعامل مع جوانب مختلفة من رسائل البريد الإلكتروني، بما في ذلك قراءة رؤوس الرسائل ومعالجتها.
 
@@ -85,11 +78,3 @@ Aspose.Email لـ .NET هي مكتبة تجارية. يمكنك استكشاف �
 ## خاتمة
 
 في هذا البرنامج التعليمي، تعلمت كيفية استخدام Aspose.Email لـ .NET لاستخراج قيم الرؤوس المفكوكة من رسائل البريد الإلكتروني. يوفر Aspose.Email لـ .NET مجموعة شاملة من الأدوات التي تُمكّن المطورين من العمل بكفاءة مع رسائل البريد الإلكتروني، بما في ذلك معالجة الرؤوس.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

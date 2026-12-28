@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email で .NET SMTP クライアントを設定する方法: 包括的なガイド
 
 ## 導入
@@ -167,11 +162,3 @@ A: `MailMessage.Attachments` 送信前にファイルを追加するためのコ
 - **サポート**： [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 知識とツールが揃ったので、シームレスな電子メール統合を実現するために、.NET プロジェクトに Aspose.Email を実装し始めましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

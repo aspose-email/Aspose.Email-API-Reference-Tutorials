@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ IMAP Client trong Java với Aspose.Email
 
 ## Giới thiệu
@@ -206,11 +201,3 @@ Bạn đã sẵn sàng đưa tự động hóa email Java của mình lên một
 
 3. **Tôi có thể sử dụng thiết lập này cho tài khoản Gmail không?**
    Có, nhưng hãy đảm bảo rằng bạn bật tùy chọn "Cho phép ứng dụng kém an toàn" trong cài đặt tài khoản Google hoặc sử dụng xác thực OAuth 2.0.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

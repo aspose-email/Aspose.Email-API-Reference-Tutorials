@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # C# で Aspose.Email for .NET を使用して POP3 サーバー機能に接続して取得する方法
 
 ## 導入
@@ -82,11 +77,3 @@ using Aspose.Email.Clients.Pop3;
 // Pop3Clientクラスのインスタンスを作成する
 Pop3Client client = new Pop3Client("pop.gmail.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

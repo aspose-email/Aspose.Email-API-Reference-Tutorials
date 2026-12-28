@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kết nối với máy chủ IMAP bằng Aspose.Email cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -162,11 +157,3 @@ Tiếp theo, hãy thử triển khai các khái niệm này vào một dự án 
 - **Ủng hộ:** [Diễn đàn Email Aspose](https://forum.aspose.com/c/email/10)
 
 Bằng cách sử dụng các tài nguyên này, bạn có thể nâng cao hơn nữa sự hiểu biết và khả năng của mình với Aspose.Email cho .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Email .NET для Google OAuth и управления календарем
 
 ## Введение
@@ -193,11 +188,3 @@ Appointment fetchedAppointment = client.FetchAppointment(calendarId, insertedApp
 ## Ресурсы
 - **Документация:** [Документация по электронной почте Aspose](https://reference.aspose.com/email/net/)
 - **Скачать:** [Заметки о выпуске Aspose Email](https://downloads.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

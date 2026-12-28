@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tải tin nhắn email với tùy chọn tải trong C#
-
 
 ## Giới thiệu về Aspose.Email cho .NET
 
@@ -165,11 +158,3 @@ Chắc chắn rồi! Aspose.Email cho .NET hỗ trợ tải và xử lý email �
 ### Tôi phải làm gì nếu gặp lỗi khi tải email?
 
 Nếu bạn gặp lỗi trong quá trình tải email, hãy đảm bảo gói mã tải của bạn trong khối try-catch để xử lý các trường hợp ngoại lệ. Điều này sẽ giúp bạn xác định và giải quyết mọi vấn đề phát sinh.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan implementáljunk egy Bind SMTP klienst adott IP-címmel az Aspose.Email for .NET használatával?
 
 ## Bevezetés
@@ -160,11 +155,3 @@ Ebben az oktatóanyagban megtanultad, hogyan állíthatsz be egy SMTP-klienst eg
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Ezt az útmutatót követve magabiztosan implementálhatsz egy adott IP-címmel rendelkező SMTP-klienst az Aspose.Email for .NET használatával az alkalmazásaidban. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động tạo MSG Outlook bằng Aspose.Email cho Java
 ## Hướng dẫn toàn diện về cách tạo và quản lý tệp tin nhắn Outlook bằng Aspose.Email cho Java
 ### Giới thiệu
@@ -157,11 +152,3 @@ Sẵn sàng hành động chưa? Hãy bắt đầu thực hiện những gì b�
 - **Tải xuống Aspose.Email:** [Aspose phát hành](https://releases.aspose.com/email/java/)
 - **Mua giấy phép:** [Mua ngay](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí:** [Bắt đầu dùng thử miễn phí](https://startaspose.com/free-email-trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

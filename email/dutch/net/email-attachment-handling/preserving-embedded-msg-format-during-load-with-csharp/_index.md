@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ingesloten MSG-indeling behouden tijdens laden met C#
-
 
 In de huidige digitale wereld speelt e-mailcommunicatie een cruciale rol, zowel in de persoonlijke als in de professionele sfeer. Vaak moeten we programmatisch met e-mailbestanden werken, en het behoud van de oorspronkelijke grenzen van een EML-bestand (e-mailbestand) kan cruciaal zijn. In deze stapsgewijze handleiding onderzoeken we hoe u dit kunt bereiken met behulp van C#-code met Aspose.Email voor .NET.
 
@@ -82,11 +75,3 @@ U kunt diverse tutorials en voorbeelden bekijken in de API Aspose.Email voor .NE
 Voor toegang tot de nieuwste updates en releases van Aspose.Email voor .NET gaat u naar de releasepagina: [Aspose.Email voor .NET-releases](https://releases.aspose.com/email/net/).
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

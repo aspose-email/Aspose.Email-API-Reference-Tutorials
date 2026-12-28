@@ -69,10 +69,6 @@ url: /java/configuring-smtp-servers/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to send email java with Aspose.Email SMTP server setup
 
 Sending email from a Java application used to involve low‑level socket handling, custom authentication code, and a lot of trial‑and‑error. **Aspose.Email for Java** eliminates that friction. In this tutorial you’ll learn **how to send email java** by configuring an SMTP server, enabling TLS/STARTTLS, and applying bulk‑email best practices. Whether you’re building transactional alerts, newsletter campaigns, or system‑monitoring notifications, a solid SMTP configuration is the foundation of reliable delivery.
@@ -178,17 +174,8 @@ A: The library imposes no inherent size limit; you must respect the maximum mess
 **Tested With:** Aspose.Email for Java 24.12  
 **Author:** Aspose  
 
-
 ## Related Tutorials
 
 - [Send Email Java - Choose the Right SMTP Server with Aspose.Email](/email/java/configuring-smtp-servers/choosing-the-right-smtp-server/)
 - [How to Set Up an SMTP Client with Aspose.Email for Java: Step‑By‑Step Guide](/email/java/smtp-client-operations/aspose-email-java-smtp-client-setup/)
 - [Mastering Aspose.Email Java: Set Custom Email Headers and Send Emails Using SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # EML konvertálása HTML-be az Aspose.Email for .NET használatával
 
 Üdvözlünk ebben az átfogó oktatóanyagban, amely bemutatja az EML-fájlok HTML formátumba konvertálását a .NET hatékony Aspose.Email könyvtárának használatával. Ez az útmutató segít az e-mailek tartalmát webbarát formátumba alakítani, miközben megőrzi a szerkezetet és a formázást, így adatai könnyen hozzáférhetőek és jól szervezettek lesznek.
@@ -194,11 +189,3 @@ Készségeid további fejlesztése érdekében érdemes lehet megfontolni az Asp
 
 **1. Mi az Aspose.Email .NET-hez?**
 - Ez egy olyan könyvtár, amely lehetővé teszi a fejlesztők számára, hogy e-mail formátumokkal dolgozzanak a .NET alkalmazásokban, olyan funkciókat kínálva, mint az e-mailek olvasása, létrehozása és konvertálása.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

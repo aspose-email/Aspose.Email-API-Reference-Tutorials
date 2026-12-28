@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # اكتشاف تنسيق البريد الإلكتروني وتحويله باستخدام Aspose.Email لـ .NET
 
 في ظلّ العالم الرقميّ الحالي، يُعدّ التواصل الفعّال عبر البريد الإلكترونيّ أمرًا بالغ الأهمية للتفاعلات الشخصيّة والمهنيّة. قد تُشكّل إدارة صيغ البريد الإلكترونيّ المختلفة تحدّيًا، لا سيّما عند التعامل مع صيغٍ خاصّة مثل صيغة التغليف المحايدة للنقل (TNEF). يُوضّح هذا الدليل الشامل كيفية اكتشاف ما إذا كانت رسالة البريد الإلكترونيّ بتنسيق TNEF وتحويلها إلى صيغٍ أخرى باستخدام Aspose.Email لـ .NET.
@@ -172,11 +167,3 @@ mapiMsg.Save(outputDir);
 - **يدعم**: [منتدى مجتمع Aspose](https://forum.aspose.com/c/email/10)
 
 استمتع بالبرمجة واستكشف عالم معالجة البريد الإلكتروني باستخدام Aspose.Email لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

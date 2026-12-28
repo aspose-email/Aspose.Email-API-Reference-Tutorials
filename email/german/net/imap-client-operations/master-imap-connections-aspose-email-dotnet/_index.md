@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meistern Sie IMAP-Verbindungen und -Abfragen mit Aspose.Email für .NET
 
 ## Einführung
@@ -233,11 +228,3 @@ A: Ja, nach dem Abrufen der Nachrichten verwenden Sie die `DownloadAttachment()`
 - **Download-Bibliothek**: [Aspose E-Mail-Veröffentlichungen](https://releases.aspose.com/email/net/)
 - **Lizenz erwerben**: [Aspose.Email kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion und temporäre Lizenzierung**: [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

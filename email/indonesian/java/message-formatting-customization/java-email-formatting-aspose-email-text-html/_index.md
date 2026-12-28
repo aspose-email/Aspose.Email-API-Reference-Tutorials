@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pemformatan Email Java dengan Aspose.Email: Teks Kustom dan Opsi HTML
 
 ## Perkenalan
@@ -170,11 +165,3 @@ Siap untuk melangkah lebih jauh? Pelajari sumber daya di bawah ini untuk informa
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Dengan panduan komprehensif ini, Anda siap memanfaatkan kekuatan Aspose.Email untuk Java untuk memformat janji temu email Anda seperti seorang profesional!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

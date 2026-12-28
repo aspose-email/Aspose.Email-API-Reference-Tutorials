@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 在 C# 中實現安全的 POP3 電子郵件檢索
 
 ## 介紹
@@ -169,11 +164,3 @@ for (int i = 0; i < messageList.Count; i++)
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
 
 有了這份全面的指南，您現在就可以使用 Aspose.Email for .NET 實作和最佳化 POP3 用戶端連線了。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,10 +69,6 @@ url: /pl/java/configuring-smtp-servers/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wysyłać e‑maile w Javie z konfiguracją serwera SMTP Aspose.Email
 
 Wysyłanie e‑maili z aplikacji Java kiedyś wymagało obsługi niskopoziomowych gniazd, własnego kodu uwierzytelniania i wielu prób i błędów. **Aspose.Email for Java** eliminuje te trudności. W tym samouczku nauczysz się **jak wysyłać e‑maile w Javie** poprzez konfigurację serwera SMTP, włączenie TLS/STARTTLS oraz zastosowanie najlepszych praktyk wysyłki masowej. Niezależnie od tego, czy tworzysz alerty transakcyjne, kampanie newsletterowe, czy powiadomienia monitoringu systemu, solidna konfiguracja SMTP jest podstawą niezawodnej dostawy.
@@ -182,17 +178,8 @@ A: Biblioteka nie narzuca własnego limitu rozmiaru; musisz respektować maksyma
 **Testowane z:** Aspose.Email for Java 24.12  
 **Autor:** Aspose  
 
-
 ## Powiązane samouczki
 
 - [Wyślij e‑mail w Javie — wybierz odpowiedni serwer SMTP z Aspose.Email](/email/java/configuring-smtp-servers/choosing-the-right-smtp-server/)
 - [Jak skonfigurować klienta SMTP z Aspose.Email for Java: przewodnik krok po kroku](/email/java/smtp-client-operations/aspose-email-java-smtp-client-setup/)
 - [Mistrzostwo Aspose.Email Java: ustaw własne nagłówki e‑mail i wyślij wiadomości przy użyciu SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

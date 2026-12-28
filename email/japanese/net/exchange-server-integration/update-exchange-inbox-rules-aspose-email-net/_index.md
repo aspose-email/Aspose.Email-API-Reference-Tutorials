@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で Exchange 受信トレイのルールを更新する
 
 ## Aspose.Email for .NET を使用して Exchange の受信トレイルールの更新を自動化する方法
@@ -175,11 +170,3 @@ Aspose.Email for .NET を使用して Exchange サーバーに接続し、受信
 - [無料試用版](https://releases.aspose.com/email/net/)
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

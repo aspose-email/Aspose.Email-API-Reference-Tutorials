@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het beheersen van de aanpassing van e-mailheaders in Java met behulp van Aspose.Email
 
 ## Invoering
@@ -166,11 +161,3 @@ U zou nu een goed begrip moeten hebben van hoe u e-mailheaders kunt instellen en
 - **Gratis proefperiode:** [Probeer Aspose Email gratis](https://releases.aspose.com/email/java/)
 - **Tijdelijke licentie:** [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

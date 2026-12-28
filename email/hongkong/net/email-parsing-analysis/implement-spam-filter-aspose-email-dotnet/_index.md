@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 實作貝葉斯垃圾郵件過濾器：逐步指南
 
 ## 介紹
@@ -221,11 +216,3 @@ Aspose.Email for .NET 是一個功能強大的程式庫，專為 .NET 環境中�
 
 **問題 5：我應該多久更新一次垃圾郵件過濾資料庫？**
 定期更新可確保過濾器適應新類型的垃圾郵件，並長期保持其有效性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

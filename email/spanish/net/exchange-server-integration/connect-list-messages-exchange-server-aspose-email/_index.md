@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo conectar y listar mensajes desde un servidor Exchange usando Aspose.Email para .NET
 
 ## Introducción
@@ -157,11 +152,3 @@ Ha aprendido a conectarse a un servidor Exchange y a listar mensajes de varias c
 - **Licencia temporal:** Obtenga una licencia temporal de [Adquisición de licencias](https://purchase.aspose.com/temporary-license/)
 
 Esta guía ayuda a integrar Aspose.Email en sus aplicaciones Java, aprovechando sus potentes funciones para administrar y procesar correos electrónicos en servidores Exchange. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

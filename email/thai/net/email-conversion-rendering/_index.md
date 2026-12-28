@@ -5,11 +5,6 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนการแปลงและเรนเดอร์อีเมลสำหรับ Aspose.Email Java
 
 เรียนรู้การแปลงอีเมลด้วยบทช่วยสอน Aspose.Email โดยละเอียดสำหรับนักพัฒนา Java ของเรา บทช่วยสอนเหล่านี้แสดงให้เห็นถึงวิธีการแปลงระหว่างรูปแบบอีเมล (EML, MSG, MHTML, HTML) เรนเดอร์ข้อความด้วยการจัดรูปแบบที่เหมาะสม ปรับแต่งตัวเลือกการแปลง และรักษาความเที่ยงตรงของภาพด้วยโปรแกรม บทช่วยสอนแต่ละบทมีตัวอย่างโค้ด Java ที่ใช้งานได้จริงสำหรับสถานการณ์การแปลงทั่วไป ช่วยให้คุณสร้างแอปพลิเคชันที่แปลงเนื้อหาอีเมลในขณะที่รักษาการจัดรูปแบบ ไฟล์แนบ และองค์ประกอบข้อความสำคัญอื่นๆ
@@ -60,11 +55,3 @@
 - [ฟอรั่ม Aspose.Email](https://forum.aspose.com/c/email)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

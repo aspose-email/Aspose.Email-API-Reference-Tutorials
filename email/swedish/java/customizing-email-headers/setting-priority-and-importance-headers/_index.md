@@ -37,12 +37,6 @@ url: /sv/java/customizing-email-headers/setting-priority-and-importance-headers/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man ställer in prioritet och viktighetsrubriker med Aspose.Email
 
 ## Snabba svar
@@ -154,11 +148,3 @@ A: Använd `mailMessage.getAttachments().add(new Attachment("filePath"))`. Bibli
 - [Mästra anpassning av e‑postrubriker i Java med Aspose.Email: En komplett guide](/email/java/message-formatting-customization/customize-email-headers-java-aspose-email/)
 - [Mästra Aspose.Email Java: Ställ in anpassade e‑postrubriker och skicka e‑post med SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [Aspose.Email för Java: Omfattande guide till att skapa och skicka e‑post via SMTP](/email/java/smtp-client-operations/aspose-email-java-create-send-emails/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

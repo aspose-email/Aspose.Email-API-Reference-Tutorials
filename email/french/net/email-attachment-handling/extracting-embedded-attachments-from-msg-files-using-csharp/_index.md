@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraction de pièces jointes intégrées à partir de fichiers MSG à l'aide de C#
-
 
 ## Introduction aux pièces jointes intégrées
 
@@ -111,11 +104,3 @@ Oui, Aspose.Email est une bibliothèque commerciale. Vous trouverez des informat
 ### Où puis-je trouver plus d'exemples et de documentation ?
 
 Vous pouvez trouver des exemples détaillés et de la documentation sur l'utilisation d'Aspose.Email pour .NET dans le [documentation](https://reference.aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

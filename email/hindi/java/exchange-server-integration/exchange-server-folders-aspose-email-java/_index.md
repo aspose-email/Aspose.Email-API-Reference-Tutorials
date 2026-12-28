@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Email के साथ Exchange सर्वर फ़ोल्डर्स प्रबंधित करें
 
 ## परिचय
@@ -172,11 +167,3 @@ Exchange सर्वर फ़ोल्डरों को प्रबंध�
 - **मुफ्त परीक्षण**: [Aspose ईमेल निःशुल्क आज़माएँ](https://releases.aspose.com/email/java/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [Aspose फ़ोरम - ईमेल अनुभाग](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

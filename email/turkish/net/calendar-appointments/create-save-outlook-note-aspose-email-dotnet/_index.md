@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Outlook Notları Nasıl Oluşturulur ve Kaydedilir
 
 ## giriiş
@@ -152,11 +147,3 @@ Projelerinizde daha fazla potansiyeli açığa çıkarmak için Aspose.Email kü
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Haydi şimdi bu çözümü projenize uygulayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

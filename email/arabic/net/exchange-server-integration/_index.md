@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تعليمية حول تكامل Exchange Server مع Aspose.Email Java
 
 تعرّف على كيفية التكامل مع Exchange Server باستخدام دروسنا التعليمية الخاصة بـ Aspose.Email بلغة جافا. توضح هذه الأدلة التفصيلية كيفية الاتصال بخوادم Exchange، والوصول إلى صناديق البريد والمجلدات، وإدارة الرسائل والمواعيد، وتطبيق وظائف خاصة بـ Exchange برمجيًا. يتضمن كل درس أمثلة عملية لأكواد جافا توضح كيفية الاستفادة من خدمات Exchange Web Services (EWS) وبروتوكولات Exchange الأخرى لبناء حلول إدارة بريد إلكتروني فعّالة تتفاعل بسلاسة مع Microsoft Exchange.
@@ -285,11 +280,3 @@
 - [منتدى Aspose.Email](https://forum.aspose.com/c/email)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

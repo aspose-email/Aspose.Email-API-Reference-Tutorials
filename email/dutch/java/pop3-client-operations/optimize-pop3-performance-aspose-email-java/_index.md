@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimaliseer POP3-prestaties in Java met Aspose.Email: handleiding voor meerdere verbindingen versus één verbinding
 
 ## Invoering
@@ -164,11 +159,3 @@ Volgende stappen kunnen zijn dat deze optimalisaties worden geïntegreerd in gro
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Probeer deze strategieën vandaag nog om uw e-mailophaalprocessen te optimaliseren en de prestaties te verbeteren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

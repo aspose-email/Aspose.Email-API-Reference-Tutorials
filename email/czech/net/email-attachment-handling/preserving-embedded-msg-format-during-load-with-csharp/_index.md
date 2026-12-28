@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zachování vloženého formátu MSG během načítání pomocí C#
-
 
 dnešním digitálním světě hraje e-mailová komunikace klíčovou roli v osobní i profesní sféře. Často musíme s e-mailovými soubory pracovat programově a zachování původních hranic souboru EML (e-mailu) může být klíčové. V tomto podrobném návodu prozkoumáme, jak toho dosáhnout pomocí kódu C# s Aspose.Email pro .NET.
 
@@ -82,11 +75,3 @@ V dokumentaci k API Aspose.Email pro .NET si můžete prohlédnout řadu tutori�
 Chcete-li získat přístup k nejnovějším aktualizacím a verzím Aspose.Email pro .NET, navštivte stránku s verzemi: [Aspose.Email pro vydání .NET](https://releases.aspose.com/email/net/).
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

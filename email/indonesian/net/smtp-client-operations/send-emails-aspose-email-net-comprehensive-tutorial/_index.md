@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengirim Email Menggunakan Aspose.Email untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -178,11 +173,3 @@ A5: Ya, kunjungi [Forum Aspose](https://forum.aspose.com/c/email/10) untuk dukun
 - **Uji Coba Gratis:** [Coba Aspose Email](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara:** [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung:** [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

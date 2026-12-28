@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان التعامل مع البريد الإلكتروني: تحميل وحفظ رسائل البريد الإلكتروني باستخدام Aspose.Email .NET
 
 ## مقدمة
@@ -180,11 +175,3 @@ A5: التحقق من إصدارات الحزمة، والتأكد من صحة �
 - **يدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
 
 نأمل أن يساعدك هذا الدليل في إتقان التعامل مع البريد الإلكتروني باستخدام Aspose.Email لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

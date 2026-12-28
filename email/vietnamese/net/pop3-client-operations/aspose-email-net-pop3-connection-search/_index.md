@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kết nối và tìm kiếm email POP3 bằng Aspose.Email cho .NET
 
 **Quản lý Email chuyên nghiệp với Aspose.Email cho .NET: Hướng dẫn toàn diện về kết nối và tìm kiếm POP3**
@@ -210,11 +205,3 @@ Sẵn sàng triển khai các giải pháp này? Hãy thử áp dụng vào dự
    - Nó hỗ trợ các kết nối an toàn (POP3S) và tuân thủ các biện pháp tốt nhất về bảo mật và bảo vệ dữ liệu.
 5. **Tôi có thể tìm thêm tài nguyên hoặc hỗ trợ ở đâu?**
    - Ghé thăm [Tài liệu Aspose](https://docs.aspose.com/email/net/) và diễn đàn cộng đồng để được hỗ trợ thêm.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

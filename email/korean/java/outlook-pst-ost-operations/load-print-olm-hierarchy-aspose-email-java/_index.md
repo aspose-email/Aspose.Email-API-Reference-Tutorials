@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email을 사용한 마스터 로드 및 인쇄 OLM 계층 구조
 
 ## 소개
@@ -158,11 +153,3 @@ Aspose.Email을 사용하는 동안 최적의 성능을 보장하려면:
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
 
 이 튜토리얼이 Aspose.Email for Java를 사용하여 OLM 계층 구조의 로드 및 인쇄를 구현하는 데 도움이 되기를 바랍니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

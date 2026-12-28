@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Panduan Lengkap: Kirim Email Secara Terprogram di .NET Menggunakan Aspose.Email
 
 ## Perkenalan
@@ -163,11 +158,3 @@ A5: Tentu saja! Aspose.Email kompatibel dengan .NET Frameworks yang digunakan di
 - **Forum Dukungan**: [Dukungan Email Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan panduan ini, Anda akan menguasai fungsi email dalam aplikasi .NET menggunakan Aspose.Email. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Email Management .NET-ben: EML fájlok importálása és SMTP konfigurálása az Aspose.Email segítségével
 
 ## Bevezetés
@@ -161,11 +156,3 @@ A5: Teljesen. A `MailMessage` Az osztály metódusokat biztosít a tárgysorok, 
 - **Támogatás**: [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
 
 Ez az útmutató minden szükséges eszközt és információt tartalmaz az e-mail fájlok kezelésének megkezdéséhez és az SMTP-kliensek konfigurálásához az Aspose.Email for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

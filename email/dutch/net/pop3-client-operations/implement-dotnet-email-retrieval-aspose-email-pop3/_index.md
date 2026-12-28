@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u .NET-e-mailophaling implementeert met behulp van Aspose.Email en het POP3-protocol
 
 ## Invoering
@@ -152,11 +147,3 @@ A5: Gebruik veilige wachtwoorden, SSL-verbindingen en houd uw bibliotheek up-to-
 - **Ondersteuningsforum**: [Aspose-ondersteuning](https://forum.aspose.com/c/email/10)
 
 Begin vandaag nog met de implementatie van uw oplossing voor e-mail ophalen en benut de volledige kracht van Aspose.Email in uw .NET-projecten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

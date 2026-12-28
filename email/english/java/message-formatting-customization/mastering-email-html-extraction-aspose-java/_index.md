@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extracting HTML Body Text from Emails Using Aspose.Email for Java
 
 In today's digital age, efficiently extracting information from emails is crucial for businesses looking to leverage valuable data. This tutorial will guide you through using Aspose.Email for Java—a powerful library—to extract HTML body text from emails with or without URLs. Whether it's cleaning up email content for analysis or filtering out unnecessary links, this skill can significantly enhance your email processing workflows.
@@ -168,11 +163,3 @@ Ready to implement this solution in your projects? Head over to the resources be
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
 
 Embark on your email processing journey with Aspose.Email for Java and unlock new possibilities in data extraction and analysis!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment insérer des en-têtes personnalisés dans les e-mails avec Aspose.Email pour .NET : tutoriel complet
 
 ## Introduction
@@ -176,11 +171,3 @@ Prêt à mettre en œuvre cette solution ? Essayez-la dès aujourd'hui !
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 Ce guide devrait vous fournir tous les outils et connaissances nécessaires pour gérer efficacement les en-têtes personnalisés dans vos e-mails avec Aspose.Email pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

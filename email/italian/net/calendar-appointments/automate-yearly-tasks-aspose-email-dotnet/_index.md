@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizza le attività ricorrenti annuali utilizzando Aspose.Email per .NET
 
 L'automazione delle attività annuali può far risparmiare tempo ed evitare di perdere scadenze. In questo tutorial, imparerai come impostare un'attività ricorrente annuale utilizzando Aspose.Email per .NET.
@@ -169,11 +164,3 @@ Esplora ulteriori funzionalità di Aspose.Email o prova l'integrazione con altri
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
 
 Questa guida completa ti aiuterà a impostare in modo efficiente un'attività ricorrente annuale con Aspose.Email per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

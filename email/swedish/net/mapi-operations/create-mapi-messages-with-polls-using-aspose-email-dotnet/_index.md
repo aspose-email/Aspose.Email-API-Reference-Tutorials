@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa interaktiva MAPI-meddelanden med omröstningar med Aspose.Email för .NET
 
 Att skapa professionella e-postmeddelanden med interaktiva funktioner som omröstningar kan avsevärt förbättra organisationens kommunikation. I den här omfattande guiden utforskar vi hur man skapar och sparar MAPI-meddelanden med inbäddade omröstningsalternativ med Aspose.Email för .NET. Den här funktionen engagerar mottagarna genom att låta dem rösta om specifika ämnen direkt i e-postmeddelandet.
@@ -170,11 +165,3 @@ A5: Ja, MAPI-meddelanden kan integreras i olika system som CRM eller projektledn
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/email/10)
 
 Vi hoppas att den här guiden har varit till hjälp. Om du har några frågor eller behöver ytterligare hjälp är du välkommen att kontakta oss på Aspose community forum!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

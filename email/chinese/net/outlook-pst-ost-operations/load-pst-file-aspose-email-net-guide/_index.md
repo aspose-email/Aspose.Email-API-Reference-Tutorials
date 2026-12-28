@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email 在 .NET 中加载 PST 文件：全面的开发人员指南
 
 ## 介绍
@@ -145,11 +140,3 @@ PersonalStorage personalStorage = PersonalStorage.FromFile(dataDir + "PersonalSt
 - **下载**：从以下位置获取 Aspose.Email 的最新版本 [Aspose 版本](https://releases。aspose.com/email/net/).
 - **购买和许可**：通过以下方式获取许可证或试用版 [Aspose 购买](https://purchase.aspose.com/buy) 和 [临时执照](https://purchase。aspose.com/temporary-license/).
 - **支持**：如有疑问，请访问 [Aspose 支持论坛](https://forum。aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Đọc hiệu quả email Zimbra TGZ với Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -169,11 +164,3 @@ Sẵn sàng triển khai? Hãy bắt đầu nâng cao giải pháp quản lý em
 - **Dùng thử miễn phí & Giấy phép tạm thời**: Truy cập phiên bản dùng thử tại [Aspose phát hành](https://releases.aspose.com/email/net/)
 
 Khám phá thế giới quản lý email với Aspose.Email cho .NET và cải thiện khả năng xử lý dữ liệu của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

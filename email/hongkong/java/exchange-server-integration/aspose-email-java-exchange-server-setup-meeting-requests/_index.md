@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Microsoft Exchange Server 中設定和使用 Aspose.Email for Java
 
 ## 介紹
@@ -199,11 +194,3 @@ import com.aspose.email.Appointment;
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 立即開始使用 Aspose.Email for Java 掌握電子郵件自動化的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

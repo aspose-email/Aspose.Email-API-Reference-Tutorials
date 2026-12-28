@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ quản lý Exchange Server với Aspose.Email .NET
 
 ## Giới thiệu
@@ -151,11 +146,3 @@ Bằng cách tận dụng Aspose.Email .NET với máy khách EWS, bạn đã h�
 - **Diễn đàn hỗ trợ**: [Diễn đàn Email Aspose](https://forum.aspose.com/c/email/10)
 
 Khám phá các tài nguyên này để nâng cao hiểu biết và ứng dụng của bạn về Aspose.Email .NET trong việc quản lý danh sách phân phối Exchange Server.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

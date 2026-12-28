@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile Gmail Takvim Renklerine Erişim: Kapsamlı Bir Kılavuz
 
 Aspose.Email for .NET'i kullanarak bir kullanıcının Gmail hesabındaki takvim renk verilerini sorunsuz bir şekilde entegre edin ve yönetin.
@@ -175,11 +170,3 @@ Daha fazla araştırma ve destek için:
 - **Destek Forumu:** [Aspose Topluluk Desteği](https://forum.aspose.com/c/email/10)
 
 Gmail'in takvim renklerini uygulamalarınıza entegre etme yolculuğunuza bugün başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

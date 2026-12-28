@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Outlook .msg Dosyaları Nasıl Okunur: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -151,11 +146,3 @@ Başlamaya hazır mısınız? Bu kılavuzdaki adımları deneyin ve Aspose.Email
 - **Geçici Lisans**: İsteyin [Burada](https://purchase.aspose.com/temporary-license/)
 
 Herhangi bir sorunla karşılaşırsanız destek forumuna ulaşmaktan çekinmeyin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

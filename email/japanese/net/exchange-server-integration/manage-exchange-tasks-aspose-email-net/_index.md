@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用した Exchange タスク管理の総合ガイド
 
 ## 導入
@@ -165,11 +160,3 @@ Aspose.Email が提供するより高度な機能を調べたり、他のエン�
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 今すぐ Aspose.Email for .NET を使用して、Exchange タスク管理をマスターする旅に出かけましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

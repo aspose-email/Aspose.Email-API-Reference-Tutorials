@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Exchange Email Management with Aspose.Email .NET
 
 ## Introduction
@@ -156,11 +151,3 @@ Ready to take the next step? Implement these strategies in your projects today!
 - [Free Trial and Temporary License](https://releases.aspose.com/email/net/)
 
 With these resources at your fingertips, you're well-equipped to harness the full potential of Aspose.Email for .NET in managing emails on Exchange servers. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

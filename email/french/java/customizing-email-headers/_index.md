@@ -10,12 +10,6 @@ url: /fr/java/customizing-email-headers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter des en‑têtes dans les e‑mails Java avec Aspose.Email
 
 Les en‑têtes d'e‑mail sont la colonne vertébrale invisible de tout message, indiquant aux serveurs de messagerie et aux clients *qui l'a envoyé, comment il doit être acheminé et comment il doit être traité*. Si vous devez **ajouter des en‑têtes** à un e‑mail Java—que ce soit pour améliorer la délivrabilité, insérer des données de suivi ou respecter les normes d'entreprise—Aspose.Email for Java vous offre une façon propre et programmatique de le faire. Dans ce tutoriel, nous parcourrons les scénarios les plus courants, depuis la définition de champs standards comme `Priority` jusqu'à l'insertion d'en‑têtes personnalisés `X‑` et même l'application de signatures DKIM.
@@ -113,11 +107,3 @@ R : Techniquement non, mais maintenez la taille totale raisonnable (inférieur
 **Dernière mise à jour :** 2026-03-31  
 **Testé avec :** Aspose.Email for Java 24.12  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

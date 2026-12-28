@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # จัดการอีเมลอย่างเชี่ยวชาญด้วย Aspose.Email .NET: คู่มือครอบคลุมการใช้ ExchangeClient
 
 ในโลกดิจิทัลที่เปลี่ยนแปลงอย่างรวดเร็วในปัจจุบัน การจัดการอีเมลอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับทั้งประสิทธิภาพการทำงานส่วนบุคคลและความสำเร็จในอาชีพการงาน คู่มือนี้จะแสดงวิธีการกรองอีเมลอย่างมีประสิทธิภาพโดยใช้ฟีเจอร์ ExchangeClient อันทรงพลังของ Aspose.Email สำหรับ .NET
@@ -196,11 +191,3 @@ messages = client.ListMessages(client.MailboxInfo.InboxUri, query, false);
    - ใช่ ใช้ตัวสร้างแบบสอบถามเช่น `ExchangeQueryBuilder`คุณสามารถระบุประเภทเนื้อหารวมทั้งการแจ้งเตือนการจัดส่งได้
 5. **จะเกิดอะไรขึ้นถ้าแอปพลิเคชันของฉันขัดข้องเมื่อเข้าถึงกล่องจดหมายขนาดใหญ่?**
    - รับรองการจัดการหน่วยความจำและการจัดการการเชื่อมต่อที่มีประสิทธิภาพตามที่ระบุไว้ในส่วนข้อควรพิจารณาด้านประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

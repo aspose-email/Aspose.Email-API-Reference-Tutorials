@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP-kiszolgálóhoz való csatlakozás az Aspose.Email for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -162,11 +157,3 @@ Ezután próbáld meg megvalósítani ezeket a koncepciókat egy projektben, és
 - **Támogatás:** [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
 
 Ezen források felhasználásával tovább bővítheti ismereteit és képességeit az Aspose.Email for .NET használatával kapcsolatban.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

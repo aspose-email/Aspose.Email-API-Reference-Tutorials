@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách trích xuất văn bản và liên kết từ thẻ neo HTML bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -182,11 +177,3 @@ Thử nghiệm với các cấu trúc HTML khác nhau hoặc mở rộng chức 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Bằng cách làm theo hướng dẫn này, bạn đã trang bị cho mình kiến thức để trích xuất và quản lý hiệu quả dữ liệu siêu liên kết trong các ứng dụng .NET bằng Aspose.Email cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Email for Java: Connecting and Customizing EWS Requests
 
 In today's fast-paced digital world, managing email communication efficiently is crucial for businesses and developers alike. Aspose.Email for Java offers a robust solution to streamline interactions with Microsoft Exchange Web Services (EWS). This tutorial will guide you through connecting to EWS using Aspose.Email for Java, adding custom headers to your requests, and listing inbox messages—essential skills for anyone looking to enhance their email management capabilities.
@@ -156,11 +151,3 @@ By mastering the connection and customization of EWS requests using Aspose.Email
 - [Support Forum](https://forum.aspose.com/c/email/10)
 
 Embark on your journey with Aspose.Email for Java today and revolutionize how you handle email operations!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

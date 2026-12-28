@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So lesen Sie Outlook-Verteilerlisten mit Aspose.Email für .NET: Eine vollständige Anleitung
 
 In der dynamischen Landschaft der E-Mail-Verwaltung und -Automatisierung kann die effektive Verwaltung von Verteilerlisten in Microsoft Outlook, insbesondere aus PST-Dateien, eine Herausforderung darstellen. Egal, ob Sie Enterprise-Entwickler oder Anfänger in der .NET-Entwicklung sind – die Beherrschung dieser Aufgabe ist für reibungslose Kommunikationsabläufe unerlässlich. Diese umfassende Anleitung führt Sie durch das effiziente Lesen von Verteilerlisten aus PST-Dateien mit Aspose.Email für .NET.
@@ -58,11 +53,3 @@ Sobald Sie Aspose.Email installiert haben, ist die Initialisierung in Ihrem Proj
    - Definieren Sie Eingabe- und Ausgabeverzeichnisse und stellen Sie sicher, dass sie vorhanden sind:
      ```csharp
      string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

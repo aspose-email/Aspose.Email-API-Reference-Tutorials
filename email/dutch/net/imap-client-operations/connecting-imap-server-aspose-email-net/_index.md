@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verbinding maken met een IMAP-server met Aspose.Email voor .NET: een complete handleiding
 ## Invoering
 E-mails programmatisch beheren kan een lastige klus zijn, vooral als het gaat om serververbindingen. Met de juiste tools kunt u e-mailbeheertaken echter efficiënt en veilig stroomlijnen. Deze tutorial begeleidt u bij het verbinden met een IMAP-server met behulp van de krachtige Aspose.Email-bibliotheek in .NET.
@@ -120,11 +115,3 @@ Volgende stappen kunnen zijn dat u dieper ingaat op e-mailverwerking of dat u de
 - **Tijdelijke licentie**: [Tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/email/10)
 Met deze uitgebreide handleiding bent u nu klaar om IMAP-serververbindingen te implementeren in uw .NET-projecten met behulp van Aspose.Email. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

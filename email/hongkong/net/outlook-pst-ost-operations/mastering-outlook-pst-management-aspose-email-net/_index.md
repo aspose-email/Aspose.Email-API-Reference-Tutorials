@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 Outlook PST 檔案管理
 
 ## 介紹
@@ -185,11 +180,3 @@ Console.WriteLine("Deleted message with subject: " + message.Subject);
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
 
 利用 Aspose.Email for .NET，您可以掌控 Outlook PST 檔案管理，並將強大的電子郵件功能整合到您的應用程式中。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

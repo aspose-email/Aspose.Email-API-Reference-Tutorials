@@ -73,11 +73,6 @@ url: /ar/java/attachments-handling/build-send-emails-attachments-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إرسال بريد إلكتروني HTML Java مع مرفقات باستخدام Aspose.Email
 
 ## مقدمة
@@ -276,11 +271,3 @@ message.save(outputDir + "AddAttachmentToANewEmailMessage_out.msg", SaveOptions.
 - [كيفية إرسال رسائل البريد باستخدام Aspose.Email في Java: دليل شامل لعمليات عميل SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [إتقان Aspose.Email Java: تعيين رؤوس بريد مخصصة وإرسال رسائل عبر SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [كيفية استخراج مرفقات البريد من رسائل البريد باستخدام Aspose.Email for Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

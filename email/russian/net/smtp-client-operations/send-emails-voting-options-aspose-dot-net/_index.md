@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создавать и отправлять сообщения с возможностью голосования с помощью Aspose.Email для .NET
 
 Добро пожаловать в это всеобъемлющее руководство по использованию библиотеки Aspose.Email для .NET для создания и отправки писем с возможностью голосования. В современной динамичной бизнес-среде эффективный сбор отзывов имеет решающее значение. Независимо от того, проводите ли вы опрос или ищете одобрение команды, интеграция кнопок голосования в ваши письма может оптимизировать процессы принятия решений.
@@ -149,11 +144,3 @@ client.Send(message, options);
 - [Бесплатная пробная версия](https://releases.aspose.com/email/net/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

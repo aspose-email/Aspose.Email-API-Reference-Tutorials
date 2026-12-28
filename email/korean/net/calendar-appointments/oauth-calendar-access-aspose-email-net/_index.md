@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 활용한 OAuth 인증 및 캘린더 액세스 관리 마스터하기
 
 ## 소개
@@ -178,11 +173,3 @@ A5: 다음을 사용하여 규칙을 정의합니다. `AccessControlRule` 제한
 - **지원하다:** [Aspose 이메일 포럼](https://forum.aspose.com/c/email/10)
 
 이 가이드를 따라 하면 이제 프로젝트에서 Aspose.Email for .NET을 사용하여 OAuth 인증을 구현하고 캘린더 접근 규칙을 관리할 수 있는 준비가 되었을 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

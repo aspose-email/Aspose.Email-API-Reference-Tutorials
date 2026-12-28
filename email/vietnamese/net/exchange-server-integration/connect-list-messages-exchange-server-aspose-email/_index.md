@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kết nối và liệt kê tin nhắn từ máy chủ Exchange bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -157,11 +152,3 @@ Hãy thử áp dụng những giải pháp này vào dự án tiếp theo của 
 - **Giấy phép tạm thời:** Xin giấy phép tạm thời từ [Mua lại giấy phép](https://purchase.aspose.com/temporary-license/)
 
 Hướng dẫn này giúp tích hợp Aspose.Email vào các ứng dụng Java của bạn, tận dụng các tính năng mạnh mẽ của nó để quản lý và xử lý email trên máy chủ Exchange. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

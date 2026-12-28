@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manajemen Email yang Efisien: Menghitung Pesan dengan Paging di EWS Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -147,11 +142,3 @@ Perbarui Anda `IEWSClient` misalnya dengan URL baru untuk menjaga konektivitas.
 - **Mendukung**:Kunjungi [Forum Aspose untuk Email](https://forum.aspose.com/c/email/10)
 
 Mulailah perjalanan Anda untuk menguasai manajemen email dengan Aspose.Email untuk .NET, dan ubah cara Anda menangani kumpulan data besar di aplikasi Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

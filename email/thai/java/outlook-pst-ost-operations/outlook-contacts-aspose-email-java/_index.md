@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เชี่ยวชาญการสร้างและจัดการรายชื่อติดต่อ Outlook ด้วย Aspose.Email สำหรับ Java: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -165,11 +160,3 @@ contact.save(dataDir + "V30.vcf", opt);
    - ตรวจสอบให้แน่ใจว่าเส้นทางไฟล์ใบอนุญาตของคุณถูกต้องและได้รับการนำไปใช้ก่อนที่จะสร้างอ็อบเจ็กต์ใดๆ
 4. **ฉันจะจัดการข้อยกเว้นเมื่อบันทึกรายชื่อติดต่ออย่างไร**
    - ห่อการดำเนินการบันทึกของคุณในบล็อก try-catch เพื่อจัดการ `IOException` หรือข้อยกเว้นอื่นที่เกี่ยวข้อง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

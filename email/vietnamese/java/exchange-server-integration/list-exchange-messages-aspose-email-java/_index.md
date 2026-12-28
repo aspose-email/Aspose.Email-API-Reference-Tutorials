@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách liệt kê tin nhắn Exchange bằng Aspose.Email cho Java: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -199,11 +194,3 @@ Chắc chắn rồi. Đảm bảo URL máy chủ của bạn được cập nh�
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
 
 Bắt đầu hành trình của bạn với Aspose.Email for Java để đơn giản hóa việc quản lý email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

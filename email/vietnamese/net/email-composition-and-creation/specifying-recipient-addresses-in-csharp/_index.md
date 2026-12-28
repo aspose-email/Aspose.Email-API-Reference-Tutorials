@@ -7,15 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chỉ định địa chỉ người nhận trong C#
-
-
 
 Hướng dẫn này sẽ hướng dẫn bạn quy trình chỉ định địa chỉ người nhận trong C# bằng thư viện Aspose.Email cho .NET. Aspose.Email là một API .NET mạnh mẽ cho phép bạn làm việc với các tin nhắn email và nhiều tác vụ liên quan đến email khác nhau. Trong hướng dẫn này, chúng tôi sẽ đề cập đến cách thêm địa chỉ người nhận vào tin nhắn email bằng thư viện.
 
@@ -127,11 +119,3 @@ catch (Exception ex)
 Để biết thêm thông tin và các tính năng nâng cao của Aspose.Email cho .NET, hãy tham khảo [Tài liệu tham khảo API Aspose](https://reference.aspose.com/email/net/).
 
 Như vậy là kết thúc hướng dẫn về cách chỉ định địa chỉ người nhận trong C# bằng Aspose.Email cho .NET. Bạn đã học cách tạo tin nhắn email, thêm địa chỉ người nhận và gửi email bằng các tính năng của thư viện.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

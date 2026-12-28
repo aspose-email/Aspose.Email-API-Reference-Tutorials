@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen Sie eine EWSClient-Instanz mit Aspose.Email für Java
 ## Einführung
 Die Navigation in der Welt der E-Mail-Automatisierung kann eine Herausforderung sein, insbesondere im Umgang mit Exchange Web Services (EWS). Ob Sie die E-Mails eines großen Unternehmens verwalten oder Dienste von Drittanbietern integrieren, eine stabile Verbindung ist entscheidend. Dieses Tutorial führt Sie durch die Einrichtung einer EWSClient-Instanz mit Aspose.Email für Java und ermöglicht so eine nahtlose Integration und erweiterte Funktionalität.
@@ -105,11 +100,3 @@ Entdecken Sie zusätzliche Funktionen der Aspose.Email-Bibliothek, z. B. die Ver
 - [Kostenloses Testangebot](https://releases.aspose.com/email/java/)
 - [Antrag auf eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Community-Unterstützung](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

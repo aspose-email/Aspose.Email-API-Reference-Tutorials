@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email 在 .NET 中实现 POP3 客户端
 
 ## 介绍
@@ -178,11 +173,3 @@ finally
    - 是的，只需更新 `host` 变量以匹配您的提供商的 POP3 服务器地址。
 4. **使用 Aspose.Email 获取电子邮件时应考虑哪些安全措施？**
    - 始终确保安全连接并负责任地处理密码等敏感数据。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

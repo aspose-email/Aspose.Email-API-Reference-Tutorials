@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中配置电子邮件标头
-
 
 电子邮件通信已成为现代商业和个人互动中不可或缺的一部分。虽然电子邮件的内容至关重要，但电子邮件的标头也同样重要。电子邮件标头提供了有关邮件内容、发件人、收件人等的宝贵信息。使用 Aspose.Email for .NET 在 C# 中配置电子邮件标头，提供了一种强大的方法来自定义和控制电子邮件中嵌入的信息。在本文中，我们将逐步探索如何使用 Aspose.Email for .NET 库配置电子邮件标头。
 
@@ -141,11 +134,3 @@ Aspose.Email 提供验证功能，以确保电子邮件标题格式正确且符�
 ### 电子邮件标题区分大小写吗？
 
 是的，电子邮件标题不区分大小写。但是，为了提高兼容性，最好保持一致的大小写。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

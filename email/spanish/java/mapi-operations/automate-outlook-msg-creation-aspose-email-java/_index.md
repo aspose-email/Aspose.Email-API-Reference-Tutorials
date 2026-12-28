@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizar la creación de mensajes de Outlook con Aspose.Email para Java
 ## Guía completa para crear y administrar archivos de mensajes de Outlook con Aspose.Email para Java
 ### Introducción
@@ -157,11 +152,3 @@ En este tutorial, exploramos cómo crear y administrar archivos MSG de Outlook c
 - **Descargar Aspose.Correo electrónico:** [Lanzamientos de Aspose](https://releases.aspose.com/email/java/)
 - **Licencia de compra:** [Comprar ahora](https://purchase.aspose.com/buy)
 - **Prueba gratuita:** [Comience su prueba gratuita](https://startaspose.com/free-email-trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

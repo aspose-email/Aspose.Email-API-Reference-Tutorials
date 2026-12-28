@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az e-mail automatizálás elsajátítása: Üzenetek összekapcsolása és kezelése az Aspose.Email .NET segítségével
 
 ## Bevezetés
@@ -163,11 +158,3 @@ A következő lépések magukban foglalhatják az Aspose.Email által kínált t
 - **Támogatási fórum**: [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
 
 Használd ki ezeket az erőforrásokat, hogy elmélyítsd az Aspose.Email for .NET ismereteidet és készségeidet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

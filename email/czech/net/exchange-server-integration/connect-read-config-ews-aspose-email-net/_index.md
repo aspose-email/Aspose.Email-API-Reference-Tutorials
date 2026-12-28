@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak se připojit a číst konfigurace z webových služeb Exchange pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -196,11 +191,3 @@ Dodržováním tohoto návodu jste se naučili, jak se připojit k webovým slu�
 - **Nákup**Zakupte si licenci pro plné funkce na jejich [stránka nákupu](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**Začněte experimentovat s bezplatnou zkušební verzí dostupnou na [Soubory ke stažení Aspose](https://releases.aspose.com/email/net/)
 - **Dočasná licence**Pro rozsáhlejší testování si jeden získejte z webových stránek Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 指南 - 检查消息是否加密
-
 
 在当今的数字时代，确保敏感信息的安全至关重要。加密在保护数据免遭窥探方面发挥着关键作用。如果您是一位从事电子邮件通信的 .NET 开发人员，您会很高兴知道 Aspose.Email 提供了强大的工具来促进邮件加密。在本指南中，我们将逐步指导您使用 Aspose.Email for .NET 检查邮件加密。那么，让我们开始吧！
 
@@ -164,11 +157,3 @@ Aspose.Email 支持多种加密算法，包括 AES、RSA 和 TripleDES，以确�
 ### 在哪里可以找到有关 Aspose.Email for .NET 的更多信息？
 
 有关更多详细信息、示例和文档，请访问 [Aspose.Email for .NET 文档](https://reference.aspose.com/email/net) 页。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

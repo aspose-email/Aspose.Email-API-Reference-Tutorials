@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة مواعيد تقويم Google باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -173,11 +168,3 @@ license.SetLicense("Path to your license file");
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/email/10)
 
 باتباع هذا البرنامج التعليمي، أصبحتَ الآن جاهزًا لإدارة مواعيد تقويم جوجل باستخدام Aspose.Email لـ .NET بفعالية. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

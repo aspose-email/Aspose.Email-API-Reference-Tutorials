@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # OST konvertálása PST-vé az Aspose.Email használatával .NET-hez: Fejlesztői útmutató
 
 ## Bevezetés
@@ -165,11 +160,3 @@ Készen áll a kipróbálásra? Vezesse be ezt a megoldást, és fejlessze adatk
 - [Az Aspose.Email ingyenes próbaverziója](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

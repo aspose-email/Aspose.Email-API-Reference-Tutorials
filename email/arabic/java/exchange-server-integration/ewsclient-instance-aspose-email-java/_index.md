@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء مثيل EWSClient باستخدام Aspose.Email لـ Java
 ## مقدمة
 قد يكون التنقل في عالم أتمتة البريد الإلكتروني أمرًا صعبًا، خاصةً عند التعامل مع خدمات Exchange Web Services (EWS). سواء كنت تدير بريدًا إلكترونيًا لمؤسسة كبيرة أو تُدمج خدمات خارجية، فإن إنشاء اتصال قوي أمر بالغ الأهمية. سيرشدك هذا البرنامج التعليمي خلال إعداد مثيل EWSClient باستخدام Aspose.Email لـ Java، مما يتيح تكاملًا سلسًا ووظائف مُحسّنة.
@@ -105,11 +100,3 @@ IEWSClient client = EWSClient.getEWSClient(
 - [عرض تجريبي مجاني](https://releases.aspose.com/email/java/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [دعم مجتمع Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

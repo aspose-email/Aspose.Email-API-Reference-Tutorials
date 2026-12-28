@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание и управление заметками Outlook с помощью Aspose.Email для Java
 
 ## Введение
@@ -193,11 +188,3 @@ MapiNote note2 = (MapiNote) note.toMapiMessageItem();
 - **Бесплатная пробная версия**Загрузите и протестируйте библиотеку без ограничений с [Бесплатные пробные версии Aspose](https://releases.aspose.com/email/java/)
 - **Временная лицензия**: Подать заявку на временную лицензию [Страница лицензирования Aspose](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: Присоединяйтесь к обсуждениям или обратитесь за помощью на [Форум Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Email .NET: Tạo các tác vụ định kỳ hàng năm
 
 Chào mừng bạn đến với hướng dẫn toàn diện về cách tạo các tác vụ định kỳ hàng năm bằng Aspose.Email cho .NET. Hướng dẫn này được thiết kế cho cả nhà phát triển dày dạn kinh nghiệm và người mới bắt đầu, cung cấp hướng dẫn rõ ràng và ví dụ mã để giúp bạn triển khai các tác vụ định kỳ trong ứng dụng của mình.
@@ -168,11 +163,3 @@ Bạn đã sẵn sàng triển khai giải pháp này chưa? Hãy thử áp dụ
 - **Giấy phép tạm thời**: Yêu cầu ở đây [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Tận dụng sức mạnh của Aspose.Email cho .NET để hợp lý hóa quy trình quản lý tác vụ và nâng cao năng suất trong các ứng dụng của bạn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

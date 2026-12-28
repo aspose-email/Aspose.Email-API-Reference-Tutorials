@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TNEF-formaat maken van MSG met C#
-
 
 ##  Inleiding tot TNEF-formaat en MSG-bestanden
 
@@ -110,11 +103,3 @@ Ja, testen en valideren zijn cruciale stappen om ervoor te zorgen dat de geconve
 ### Waar kan ik meer te weten komen over Aspose.Email voor .NET?
 
 Gedetailleerde documentatie en bronnen voor Aspose.Email voor .NET vindt u op [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/)Deze documentatie helpt u bij het verkennen van de functies en mogelijkheden van de bibliotheek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

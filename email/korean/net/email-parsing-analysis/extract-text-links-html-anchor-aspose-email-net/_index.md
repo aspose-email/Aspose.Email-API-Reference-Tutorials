@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 HTML 앵커 태그에서 텍스트 및 링크를 추출하는 방법
 
 ## 소개
@@ -182,11 +177,3 @@ Console.WriteLine(plainText); // 출력: 예제
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 이 가이드를 따라 하면 Aspose.Email for .NET을 사용하여 .NET 애플리케이션에서 하이퍼링크 데이터를 효율적으로 추출하고 관리하는 방법을 익힐 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

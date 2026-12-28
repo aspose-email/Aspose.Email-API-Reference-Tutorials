@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gekoppelde bronnen uit de berichttekst van een e-mail verwijderen met Aspose.Email .NET
 
 ## Invoering
@@ -34,7 +29,6 @@ Voordat we beginnen, zorg ervoor dat u het volgende heeft:
 ### Vereiste bibliotheken en versies
 - **Aspose.Email voor .NET**: Versie 21.11 of later wordt aanbevolen.
   
-
 ### Vereisten voor omgevingsinstellingen
 - Een ontwikkelomgeving met .NET geïnstalleerd (bijvoorbeeld Visual Studio).
 - Basiskennis van C#-programmering.
@@ -146,11 +140,3 @@ Voor verdere verkenning kunt u overwegen deze werkwijzen te integreren in groter
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 We hopen dat deze tutorial nuttig was. Duik gerust in de bronnen en documentatie voor meer gedetailleerde instructies over het gebruik van Aspose.Email met .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Időpontok létrehozása és konfigurálása az Aspose.Email .NET segítségével: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -154,11 +149,3 @@ Ez az útmutató felvértezte Önt az Aspose.Email for .NET használatával tör
 - **Támogatási fórum:** [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
 
 Ezzel az átfogó útmutatóval most már készen állsz arra, hogy kihasználd az Aspose.Email for .NET erejét az alkalmazásaidban. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

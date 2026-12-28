@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak usunąć powiązane zasoby z treści wiadomości e-mail za pomocą Aspose.Email .NET
 
 ## Wstęp
@@ -34,7 +29,6 @@ Zanim zaczniemy, upewnij się, że masz:
 ### Wymagane biblioteki i wersje
 - **Aspose.Email dla .NET**:Zalecana jest wersja 21.11 lub nowsza.
   
-
 ### Wymagania dotyczące konfiguracji środowiska
 - Środowisko programistyczne z zainstalowanym środowiskiem .NET (np. Visual Studio).
 - Podstawowa znajomość programowania w języku C#.
@@ -146,11 +140,3 @@ W celu dalszej eksploracji rozważ integrację tych praktyk w większych aplikac
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Mamy nadzieję, że ten samouczek był pomocny. Zapraszamy do zapoznania się z zasobami i dokumentacją, aby uzyskać bardziej szczegółowe wskazówki dotyczące korzystania z Aspose.Email z .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

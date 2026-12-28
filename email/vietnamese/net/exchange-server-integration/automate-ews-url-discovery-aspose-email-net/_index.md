@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động khám phá URL EWS với Aspose.Email cho .NET: Hướng dẫn toàn diện
 
 Trong môi trường kinh doanh phát triển nhanh như hiện nay, việc quản lý liên lạc qua email hiệu quả là rất quan trọng. Một thách thức phổ biến mà các chuyên gia CNTT phải đối mặt là xác định URL Dịch vụ Web Exchange (EWS) chính xác để kết nối ứng dụng của họ một cách liền mạch với máy chủ Microsoft Exchange. Hướng dẫn này hướng dẫn bạn cách sử dụng **Aspose.Email cho .NET** để tự động phát hiện URL EWS bên ngoài—một tính năng mạnh mẽ giúp tiết kiệm thời gian và giảm thiểu lỗi trong các dự án tích hợp email.
@@ -168,11 +163,3 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng khác c
 - [Tải xuống dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용한 Java MAPI 메시지 반복: 포괄적인 가이드
 
 ## 소개
@@ -226,11 +221,3 @@ class PatternFileFilter implements FilenameFilter {
 ### 결론
 
 이 가이드는 Java용 Aspose.Email 설정 및 반복 가능한 MAPI 메시지 컬렉션 구현에 대한 포괄적인 안내를 제공합니다. 이 단계를 따라 이메일 자동화 프로세스를 효과적으로 개선할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

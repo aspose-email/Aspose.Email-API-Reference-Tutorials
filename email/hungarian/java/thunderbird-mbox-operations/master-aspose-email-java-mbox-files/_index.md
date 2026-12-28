@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java elsajátítása MBOX fájlokhoz: Hatékony olvasás és írás az alkalmazásaidban
 
 ## Bevezetés
@@ -201,11 +196,3 @@ Készen állsz arra, hogy a Java e-mail-kezelésedet a következő szintre emeld
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Tekintse meg ezeket az erőforrásokat, hogy elmélyítse ismereteit és fejlessze Java e-mail-kezelési képességeit az Aspose.Email segítségével.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kết nối với Exchange Server bằng Aspose.Email .NET: Hướng dẫn toàn diện về ImapClient
 
 ## Giới thiệu
@@ -180,11 +175,3 @@ Hãy cân nhắc tích hợp các khả năng này vào các dự án lớn hơn
 ## Phần Câu hỏi thường gặp
 **1. Aspose.Email .NET là gì và tại sao tôi nên sử dụng nó?**
 - *Trả lời*: Aspose.Email .NET là một thư viện để xử lý các tác vụ email theo chương trình trong các ứng dụng .NET. Nó hỗ trợ nhiều giao thức khác nhau bao gồm IMAP để kết nối với Exchange Server.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

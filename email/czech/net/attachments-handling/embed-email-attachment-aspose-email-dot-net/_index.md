@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vložit e-mail jako přílohu pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -167,11 +162,3 @@ Máte inspiraci? Zkuste tato řešení implementovat do svých projektů ještě
 Prozkoumejte tyto zdroje, abyste si prohloubili znalosti a co nejlépe využili **Aspose.Email pro .NET**Pokud máte další otázky, navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/email/10) o pomoc.
 
 Dodržováním tohoto komplexního průvodce budete dobře vybaveni k efektivní implementaci funkcí pro vkládání e-mailů do vašich aplikací. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

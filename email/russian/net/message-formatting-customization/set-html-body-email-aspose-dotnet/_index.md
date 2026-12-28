@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как настроить HTML-текст в электронном письме с помощью Aspose.Email для .NET
 
 ## Введение
@@ -168,11 +163,3 @@ A: Да, он может эффективно управлять массовы�
 - **Бесплатная пробная версия**: [Попробуйте бесплатную электронную почту Aspose](https://releases.aspose.com/email/net/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Поддержка форума Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

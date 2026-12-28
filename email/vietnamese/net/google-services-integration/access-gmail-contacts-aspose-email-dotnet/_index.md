@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Truy cập danh bạ Gmail bằng Aspose.Email cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -168,11 +163,3 @@ Sẵn sàng nâng cao kỹ năng của bạn? Triển khai giải pháp này và
 - **Diễn đàn hỗ trợ và cộng đồng:** [Hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
 
 Hướng dẫn này hướng đến mục tiêu trở thành một nguồn tài nguyên toàn diện, cho phép bạn quản lý hiệu quả danh bạ Gmail trong các ứng dụng .NET của mình bằng Aspose.Email. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

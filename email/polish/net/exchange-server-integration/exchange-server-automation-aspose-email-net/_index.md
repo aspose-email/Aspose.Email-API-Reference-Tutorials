@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatyzacja serwera Exchange z Aspose.Email dla .NET: łączenie i pobieranie reguł
 
 ## Wstęp
@@ -174,11 +169,3 @@ W tym samouczku nauczyłeś się, jak połączyć się z serwerem Exchange za po
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
 
 Rozpocznij już dziś proces usprawniania automatyzacji i zarządzania pocztą e-mail dzięki Aspose.Email for .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

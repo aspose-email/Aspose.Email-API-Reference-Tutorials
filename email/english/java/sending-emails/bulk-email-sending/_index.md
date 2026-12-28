@@ -7,14 +7,7 @@ weight: 14
 url: /java/sending-emails/bulk-email-sending/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bulk Email Sending with Aspose.Email
-
 
 ## Introduction
 
@@ -123,7 +116,6 @@ public class BulkEmailSender {
 
 In this guide, you've learned how to send bulk emails using Aspose.Email for Java. You can customize your email messages, add recipients, and send them efficiently to multiple recipients, making it a valuable tool for email marketing and communication.
 
-
 ## FAQs (Frequently Asked Questions)
 
 ### Can I send emails to a large number of recipients using Aspose.Email for Java?
@@ -140,11 +132,3 @@ In this guide, you've learned how to send bulk emails using Aspose.Email for Jav
 
 ### How can I handle bounced or failed emails in bulk sending?
    Aspose.Email provides features for handling delivery status notifications (DSNs) and tracking email delivery status. You can implement logic to process bounced or failed emails as needed.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

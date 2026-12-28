@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET をマスターする: PST ファイルからメールを読み込み、抽出する
 
 ## 導入
@@ -152,11 +147,3 @@ A: Aspose.Email は、MSG、EML などさまざまな形式をサポートして
 - **サポート：** [Aspose フォーラム サポート](https://forum.aspose.com/c/email/10)
 
 今すぐ Aspose.Email for .NET で電子メール管理をマスターする旅に出ましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # अंतिम गाइड: .NET के लिए Aspose.Email के साथ IMAP क्लाइंट सेट अप करना
 
 ## परिचय
@@ -198,11 +193,3 @@ A5: हां, यह विभिन्न प्रोटोकॉल का �
 - **सहयता मंच**: [प्रश्न पूछें](https://forum.aspose.com/c/email/10)
 
 हमें उम्मीद है कि यह गाइड आपको .NET के लिए Aspose.Email का उपयोग करके ईमेल को कुशलतापूर्वक लागू करने और प्रबंधित करने में मदद करेगी। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

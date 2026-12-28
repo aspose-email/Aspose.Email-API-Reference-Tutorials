@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email Kullanarak Microsoft Exchange'de Yeni Görev Nasıl Oluşturulur
 
 ## giriiş
@@ -162,11 +157,3 @@ Projenizi daha ileriye taşımaya hazır mısınız? Bu kavramları bugün uygul
 - [Ücretsiz Deneme Sürümü](https://releases.aspose.com/email/java/)
 - [Geçici Lisans Bilgileri](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

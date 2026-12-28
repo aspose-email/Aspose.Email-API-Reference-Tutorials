@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Exchange Server에서 메시지를 연결하고 나열하는 방법
 
 ## 소개
@@ -157,11 +152,3 @@ Aspose.Email for .NET을 사용하여 Exchange 서버에 연결하고 다양한 
 - **임시 면허:** 임시 면허를 취득하다 [라이센스 취득](https://purchase.aspose.com/temporary-license/)
 
 이 가이드는 Aspose.Email을 Java 애플리케이션에 통합하여 Exchange 서버에서 이메일을 관리하고 처리하는 강력한 기능을 활용하는 방법을 설명합니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

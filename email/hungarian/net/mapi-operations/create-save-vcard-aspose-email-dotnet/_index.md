@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # VCard-kapcsolat létrehozása és mentése az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -208,11 +203,3 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan hozhat létre és menthet v
 
 5. **Mit tegyek, ha hibákat tapasztalok a beállítás során?**
    - Győződjön meg arról, hogy a .NET megfelelő verziója telepítve van, és hogy az Aspose.Email megfelelően hozzá van adva a projekt függőségeihez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email을 사용하여 Exchange Server 폴더 관리
 
 ## 소개
@@ -172,11 +167,3 @@ Exchange 서버 폴더를 관리할 때 최적의 성능을 얻으려면:
 - **무료 체험**: [Aspose Email 무료 체험](https://releases.aspose.com/email/java/)
 - **임시 면허**: [임시 면허를 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 포럼 - 이메일 섹션](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -8,12 +8,6 @@ url: /zh/java/customizing-email-headers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java Email 中添加 Headers 使用 Aspose.Email
 
 Email headers 是任何消息的无形支柱，向邮件服务器和客户端*谁发送了它、应如何路由以及应如何处理*。如果您需要**添加标题**到 Java 邮件——无论是为了提升投递率、插入跟踪数据，还是满足公司标准——Aspose.Email for Java 为您提供了一种简洁的编程方式来实现。在本教程中，我们将逐步演示最常见的场景，从设置诸如 `Priority` 的标准字段，到插入自定义 `X‑` 标题，甚至应用 DKIM 签名。
@@ -110,11 +104,3 @@ A: 技术上没有限制，但请保持总大小在合理范围内（低于 8 
 **最后更新：** 2026-03-31  
 **已测试版本：** Aspose.Email for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

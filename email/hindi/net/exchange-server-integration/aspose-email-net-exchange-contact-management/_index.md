@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ट्यूटोरियल: .NET के लिए Aspose.Email के साथ कुशल एक्सचेंज संपर्क प्रबंधन
 
 ## परिचय
@@ -199,11 +194,3 @@ Aspose.Email का उपयोग करते समय इष्टतम �
 - [मुफ्त परीक्षण](https://releases.aspose.com/email/net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

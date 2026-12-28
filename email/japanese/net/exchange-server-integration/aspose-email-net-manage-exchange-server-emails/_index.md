@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET を使用した Exchange Server 上のメール管理
 
 ## 導入
@@ -172,11 +167,3 @@ foreach (ExchangeMessagePageInfo pageCol in pages) {
 - **ライセンスを購入:** 永久ライセンスを取得するには [購入ページ](https://purchase。aspose.com/buy).
 - **無料トライアル:** まずは無料トライアルで機能を評価してください [無料トライアル](https://releases。aspose.com/email/net/).
 - **一時ライセンス:** 評価期間中にフルアクセスするには一時ライセンスをリクエストしてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

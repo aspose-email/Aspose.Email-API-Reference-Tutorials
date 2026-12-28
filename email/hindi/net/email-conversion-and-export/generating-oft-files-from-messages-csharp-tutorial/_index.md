@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # संदेशों से OFT फ़ाइलें उत्पन्न करना - C# ट्यूटोरियल
-
 
 ## OFT फ़ाइलें बनाने का परिचय
 
@@ -122,11 +115,3 @@ OFT फ़ाइलें मुख्य रूप से Microsoft Outlook क
 ### मैं यह कैसे सुनिश्चित करूं कि मेरे द्वारा तैयार किए गए ईमेल प्राप्तकर्ता के स्पैम फ़ोल्डर में न जाएं?
 
 ईमेल को स्पैम के रूप में चिह्नित होने से बचाने के लिए, ईमेल डिलीवरी के लिए सर्वोत्तम प्रथाओं का पालन करना सुनिश्चित करें। वैध भेजने के तरीकों का उपयोग करें, अत्यधिक लिंक से बचें, और उचित प्रेषक जानकारी शामिल करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

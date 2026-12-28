@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange terjesztési listák törlése az Aspose.Email for .NET segítségével
 
 ## Bevezetés
@@ -162,11 +157,3 @@ Készen áll a megoldás bevezetésére? Próbálja ki még ma, és egyszerűsí
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 További információkért és támogatásért a használattal kapcsolatban tekintse meg ezeket a forrásokat **Aspose.Email .NET** hatékonyan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

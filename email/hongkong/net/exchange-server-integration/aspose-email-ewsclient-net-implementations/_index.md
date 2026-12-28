@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 .NET 中實現 Aspose.Email 與 EWSClient 和 Impersonation 以實現 Exchange Server 集成
 
 ## 介紹
@@ -197,11 +192,3 @@ catch (Exception ex)
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 有了本指南，您就能在專案中充分運用 Aspose.Email for .NET 了。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

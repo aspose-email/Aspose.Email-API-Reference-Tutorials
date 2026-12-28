@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email 在 Java 中建立 MAPI 聯絡人：逐步指南
 
 ## 介紹
@@ -178,11 +173,3 @@ public static void createPstAndAddContacts(MapiContact[] contacts) {
 1. **CRM系統：** 在客戶關係管理軟體中自動建立聯絡人。
 2. **電子郵件用戶端：** 透過整合強大的聯絡人管理功能來增強電子郵件用戶端。
 3. **地址簿同步：** 使用此功能可跨不同平台和裝置同步聯絡人。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

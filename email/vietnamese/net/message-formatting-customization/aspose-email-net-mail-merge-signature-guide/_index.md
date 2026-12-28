@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn triển khai Aspose.Email .NET Mail Merge với chữ ký
 
 Trong bối cảnh kỹ thuật số cạnh tranh, việc gửi email được cá nhân hóa ở quy mô lớn là rất quan trọng đối với các doanh nghiệp muốn thúc đẩy sự tương tác của khách hàng và hợp lý hóa giao tiếp. Với Aspose.Email cho .NET, bạn có thể tự động hóa các hoạt động trộn thư bằng công cụ mẫu chữ ký. Hướng dẫn này sẽ hướng dẫn bạn cách tạo hệ thống tự động hóa email hiệu quả, cá nhân hóa tin nhắn một cách dễ dàng.
@@ -182,11 +177,3 @@ Sẵn sàng đưa tự động hóa email của bạn lên một tầm cao mới
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Việc triển khai chức năng trộn thư với chữ ký của Aspose.Email không chỉ tiết kiệm thời gian mà còn đảm bảo tính nhất quán và cá nhân hóa trong các giao tiếp qua email của bạn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

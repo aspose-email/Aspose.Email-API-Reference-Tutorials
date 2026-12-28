@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst záhlaví e-mailů pomocí Aspose.Email a POP3 v .NET: Komplexní průvodce
 
 ## Zavedení
@@ -75,11 +70,3 @@ using Aspose.Email.Clients.Pop3;
 // Inicializace instance Pop3Client
 Pop3Client client = new Pop3Client("pop.gmail.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -78,11 +78,6 @@ url: /tr/java/email-message-operations/aspose-email-java-create-embed-images/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java ile e-posta içine resim gömme – Tam Kılavuz
 
 ## Giriş
@@ -256,12 +251,3 @@ C: Resim yollarının doğru olduğundan emin olun ve HTML referansıyla eşleş
 - [Java'da Aspose.Email ile EML Dosyalarını Yükleme ve Kaydetme: Tam Kılavuz](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [Aspose.Email for Java ile EML'yi MSG'ye Dönüştürme: Kapsamlı Kılavuz](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
 - [Java – MSG Dosyalarında Satır İçi Ekleri Çıkarma – Aspose.Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 從 MSG 檔案中擷取 MAPI 屬性：完整指南
 
 ## 介紹
@@ -138,11 +133,3 @@ if (prop == null)
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 準備好在您的專案中實施此解決方案了嗎？立即閱讀文件並開始編寫程式碼！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

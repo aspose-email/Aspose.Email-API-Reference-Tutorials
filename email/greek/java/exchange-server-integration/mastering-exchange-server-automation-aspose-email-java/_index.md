@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τον αυτοματισμό του Exchange Server με το Aspose.Email για Java: Σύνδεση και αρχειοθέτηση email αποτελεσματικά
 
 ## Εισαγωγή
@@ -206,11 +201,3 @@ A5: Επισκεφθείτε το [Φόρουμ Aspose](https://forum.aspose.com
 
 - **Απόδειξη με έγγραφα**Εξερευνήστε λεπτομερείς οδηγούς και αναφορές API στη διεύθυνση [Τεκμηρίωση ηλεκτρονικού ταχυδρομείου Aspose](https://reference.aspose.com/email/java/).
 - **Λήψη**Αποκτήστε την τελευταία έκδοση του Aspose.Email από [Releases](https://releases.aspose.com/email/java/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

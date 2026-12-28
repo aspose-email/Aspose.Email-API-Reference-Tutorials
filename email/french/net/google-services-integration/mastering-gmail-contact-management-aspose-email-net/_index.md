@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestion des contacts Gmail avec Aspose.Email pour .NET : authentification OAuth et intégration d'IGmailClient
 
 ## Introduction
@@ -189,11 +184,3 @@ Prêt à aller plus loin ? Essayez d'implémenter ces solutions dans vos projet
 - [Accès d'essai gratuit](https://releases.aspose.com/email/net/)
 - [Demande de permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

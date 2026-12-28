@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة المهام بكفاءة في .NET مع تكامل Aspose.Email وEWS
 
 في بيئة الأعمال المتسارعة اليوم، تُعدّ إدارة المهام بكفاءة أمرًا أساسيًا لإدارة مشاريع متعددة أو تنسيق عمل فريق. سيرشدك هذا البرنامج التعليمي خلال عملية دمج خدمات Exchange Web Services (EWS) لإدارة المهام بسلاسة باستخدام Aspose.Email .NET.
@@ -168,11 +163,3 @@ A4: استكشف وثائق Aspose.Email ومراجع واجهة برمجة ال
 - **شراء**:شراء ترخيص إذا لزم الأمر عبر [صفحة شراء Aspose](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**:جرب Aspose.Email مع نسخة تجريبية مجانية على [نسخة تجريبية مجانية من Aspose](https://releases.aspose.com/email/net/)
 - **رخصة مؤقتة**:تقدم بطلب للحصول على ترخيص مؤقت في [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Email für .NET: E-Mail-Eigenschaften mühelos konfigurieren
 
 ## Einführung
@@ -213,11 +208,3 @@ Sie können die Priorität der E-Mail festlegen, indem Sie `MailPriority.High`, 
 
 ### Kann ich Zustellbenachrichtigungen für E-Mails konfigurieren?
 Ja, Sie können Zustellbenachrichtigungsoptionen aktivieren, wie z. B. `OnSuccess` Und `OnError` mithilfe der `DeliveryNotificationOptions` Eigentum.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

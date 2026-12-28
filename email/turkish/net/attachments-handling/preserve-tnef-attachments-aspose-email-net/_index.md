@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET için Aspose.Email Kullanarak TNEF Eklerini Koruyun: Eksiksiz Bir Kılavuz
 
 E-posta dönüştürme sırasında TNEF eklerinin bütünlüğünü korumada zorluklarla mı karşılaşıyorsunuz? Birçok geliştirici, kaybolan orijinal sınırlar nedeniyle bozulmuş veya eksik dosyalarla mücadele ediyor. Bu kılavuz, bu önemli ek sınırlarını sorunsuz bir şekilde korumak için Aspose.Email for .NET'i nasıl kullanacağınızı gösterecektir.
@@ -147,11 +142,3 @@ Bunu uygulamaya koymaya hazır mısınız? Bu çözümleri uygulamaya çalışı
 - **Destek**: [Aspose E-posta Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kılavuzun, Aspose.Email kullanarak .NET projelerinizde TNEF eklerini etkili bir şekilde yönetmenizi sağlayacağını umuyoruz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wyodrębnij tekst HTML jako zwykły tekst za pomocą Aspose.Email .NET do przetwarzania danych e-mail
 
 ## Wstęp
@@ -149,11 +144,3 @@ Gotowy, aby rozwinąć swój projekt? Odkryj więcej funkcji w [Dokumentacja Asp
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Rozpocznij przygodę z Aspose.Email .NET już dziś i usprawnij zadania związane z przetwarzaniem wiadomości e-mail!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

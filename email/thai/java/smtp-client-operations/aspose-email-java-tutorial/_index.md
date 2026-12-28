@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การสร้างระบบอัตโนมัติของอีเมลด้วย Aspose.Email สำหรับ Java: บทช่วยสอนการส่งอีเมลที่ครอบคลุม
 
 ## การแนะนำ
@@ -187,11 +182,3 @@ try {
 
 ## บทสรุป
 ตอนนี้คุณได้เข้าใจพื้นฐานในการส่งอีเมลโดยใช้ Aspose.Email สำหรับ Java แล้ว ด้วยความรู้ดังกล่าว คุณสามารถทำให้การทำงานต่างๆ ที่เกี่ยวข้องกับการสื่อสารทางอีเมลในแอปพลิเคชันของคุณเป็นแบบอัตโนมัติได้ ทดลองใช้เพิ่มเติมโดยการสำรวจคุณลักษณะขั้นสูง เช่น ไฟล์แนบ หรือการรวมเข้ากับบริการอื่นๆ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

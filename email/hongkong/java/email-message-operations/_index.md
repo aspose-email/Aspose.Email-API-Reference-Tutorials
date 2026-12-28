@@ -33,11 +33,6 @@ url: /zh-hant/java/email-message-operations/
 weight: 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 轉換 Email 格式 (Java)
 
 在本完整指南中，您將了解如何使用功能強大的 Aspose.Email for Java 函式庫 **convert email format java**（將電子郵件格式轉換為 Java）。無論您需要將舊版 MSG 檔案遷移至現代的 EML，為網站存檔產生 MHTML 預覽，或批次處理數千封訊息，本教學都會一步步帶領您完成——從載入訊息到以新格式儲存。
@@ -132,12 +127,3 @@ A: Aspose 提供永久、訂閱與臨時授權；臨時授權足以應付評估�
 - [使用 Aspose.Email for Java 將 EML 轉換為 MSG – 教學](/email/java/email-conversion-rendering/)
 - [最佳實踐：使用 Aspose.Email for Java 載入 Email：完整指南](/email/java/email-message-operations/aspose-email-java-load-emails/)
 - [Aspose.Email for Java 電子郵件訊息操作教學](/email/java/email-message-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

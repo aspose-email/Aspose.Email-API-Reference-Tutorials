@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Outlook .msg 파일을 읽는 방법: 완전한 가이드
 
 ## 소개
@@ -151,11 +146,3 @@ CRM 시스템, 데이터베이스 또는 기타 엔터프라이즈 솔루션과 
 - **임시 면허**: 요청하세요 [여기](https://purchase.aspose.com/temporary-license/)
 
 문제가 발생하면 언제든지 지원 포럼에 문의해 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

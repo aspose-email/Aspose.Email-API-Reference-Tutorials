@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Klien POP3 di .NET Menggunakan Aspose.Email
 
 ## Perkenalan
@@ -178,11 +173,3 @@ Selamat! Anda telah berhasil menyiapkan koneksi klien POP3 dan mempelajari cara 
    - Ya, cukup perbarui saja `host` variabel untuk mencocokkan alamat server POP3 penyedia Anda.
 4. **Tindakan keamanan apa yang harus saya pertimbangkan saat menggunakan Aspose.Email untuk mengambil email?**
    - Selalu pastikan koneksi aman dan tangani data sensitif seperti kata sandi secara bertanggung jawab.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة رسائل البريد الإلكتروني على Exchange Server باستخدام Aspose.Email .NET
 
 ## مقدمة
@@ -172,11 +167,3 @@ foreach (ExchangeMessagePageInfo pageCol in pages) {
 - **شراء التراخيص:** احصل على ترخيص دائم من خلال [صفحة الشراء](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية:** ابدأ بفترة تجريبية مجانية لتقييم الميزات في [التجارب المجانية](https://releases.aspose.com/email/net/).
 - **رخصة مؤقتة:** اطلب ترخيصًا مؤقتًا للوصول الكامل أثناء التقييم.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

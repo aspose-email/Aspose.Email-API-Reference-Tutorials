@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET DKIM aláírás megvalósítása Aspose.Email segítségével: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -213,11 +208,3 @@ Az ingyenes próbaverziók általában korlátozott funkciókat vagy használati
 
 **5. kérdés: Hogyan oldhatom meg a DKIM-bejelentkezéssel kapcsolatos problémákat a .NET-ben?**
 Ellenőrizze a privát kulcs formátumát, gondoskodjon a helyes SMTP-konfigurációkról, és győződjön meg arról, hogy az aláírni kívánt fejlécek helyesen vannak-e hozzáadva. `DKIMSignatureInfo`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

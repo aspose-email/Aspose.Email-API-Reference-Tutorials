@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Διαχείριση λιστών διανομής MAPI σε αρχεία PST με το Aspose.Email Java
 Η διαχείριση λιστών διανομής email είναι ζωτικής σημασίας για επιχειρήσεις που στοχεύουν στη βελτιστοποίηση των διαδικασιών επικοινωνίας, ειδικά όταν χειρίζονται εκτεταμένους όγκους επαφών ή δυναμικές ομάδες. Αυτό το σεμινάριο θα σας καθοδηγήσει στη δημιουργία και την προσθήκη λιστών διανομής MAPI (Messaging Application Programming Interface - Διεπαφή Προγραμματισμού Εφαρμογών Μηνυμάτων) σε ένα αρχείο PST (Προσωπικός Πίνακας Αποθήκευσης) χρησιμοποιώντας την ισχυρή βιβλιοθήκη Aspose.Email σε Java.
 
@@ -164,11 +159,3 @@ contactFolder.addMapiMessageItem(oneOffList);
 
 **Ε: Είναι δυνατή η εισαγωγή υπαρχουσών επαφών σε ένα νέο PST;**
 Α: Απολύτως. Μπορείτε να διαβάσετε επαφές από διάφορες πηγές και να τις προσθέσετε μέσω προγραμματισμού.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

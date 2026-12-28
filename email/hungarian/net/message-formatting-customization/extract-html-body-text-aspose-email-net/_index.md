@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # HTML szövegtörzs kinyerése egyszerű szövegként az Aspose.Email .NET használatával e-mail adatfeldolgozáshoz
 
 ## Bevezetés
@@ -149,11 +144,3 @@ Készen állsz, hogy továbbfejleszd a projektedet? Fedezz fel további funkció
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/email/10)
 
 Kezdje útját még ma az Aspose.Email .NET-tel, és egyszerűsítse e-mail-feldolgozási feladatait!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

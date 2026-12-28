@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java में महारत हासिल करना: Exchange में उपयोगकर्ता कॉन्फ़िगरेशन प्रबंधित करना
 
 Microsoft Exchange पर उपयोगकर्ता कॉन्फ़िगरेशन प्रबंधित करना चुनौतीपूर्ण हो सकता है, लेकिन Aspose.Email for Java इस प्रक्रिया को काफी सरल बनाता है। यह ट्यूटोरियल आपको Aspose.Email for Java का उपयोग करके Exchange सर्वर पर उपयोगकर्ता कॉन्फ़िगरेशन प्रबंधित करने के बारे में मार्गदर्शन करता है, जिसमें कॉन्फ़िगरेशन पढ़ना, बनाना, अपडेट करना और हटाना शामिल है।
@@ -183,11 +178,3 @@ Java के लिए Aspose.Email के साथ काम करते स�
 - **खरीदना**: मिलने जाना [Aspose का खरीद पृष्ठ](https://purchase.aspose.com/buy) लाइसेंस के लिए.
 - **मुफ्त परीक्षण**: बिना किसी प्रतिबद्धता के सुविधाओं का परीक्षण करें [परीक्षण डाउनलोड पृष्ठ](https://releases.aspose.com/email/java/).
 - **अस्थायी लाइसेंस**: के माध्यम से एक अस्थायी लाइसेंस प्राप्त करें [इस लिंक](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak pobierać wiadomości z publicznych folderów programu Exchange za pomocą Aspose.Email dla platformy .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -173,11 +168,3 @@ kolejnym kroku rozważ zapoznanie się z innymi funkcjami udostępnianymi przez 
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Wsparcie forum Aspose](https://forum.aspose.com/c/email/10)
 Dzięki temu kompleksowemu przewodnikowi będziesz dobrze wyposażony do implementacji i rozbudowy funkcjonalności pobierania wiadomości z publicznych folderów Exchange przy użyciu Aspose.Email dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

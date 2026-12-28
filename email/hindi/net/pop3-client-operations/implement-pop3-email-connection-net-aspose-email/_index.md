@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email का उपयोग करके .NET में POP3 ईमेल कनेक्शन कैसे लागू करें
 
 ## परिचय
@@ -156,11 +151,3 @@ Aspose.Email का उपयोग करते समय प्रदर्श
 - [मुफ्त परीक्षण](https://releases.aspose.com/email/net/)
 - [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

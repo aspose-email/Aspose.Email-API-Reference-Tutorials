@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gửi thông báo qua email với Aspose.Email
-
 
 ## Giới thiệu
 
@@ -117,11 +110,3 @@ public class EmailNotification {
 
 ### Tôi có thể xử lý trạng thái gửi và theo dõi thông báo qua email như thế nào?
    - Bạn có thể triển khai logic để xử lý thông báo trạng thái gửi email (DSN) và theo dõi lượt mở và nhấp vào email bằng các công cụ hoặc dịch vụ bổ sung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manajemen Tugas MAPI di Java dengan Aspose.Email
 
 Manajemen tugas yang efisien sangat penting untuk produktivitas dan organisasi. Dengan alat yang tepat, Anda dapat menyederhanakan proses ini dengan lancar. Dalam panduan komprehensif ini, kita akan membahas cara membuat, menyimpan, membaca, dan memanipulasi tugas MAPI bergaya Microsoft Outlook menggunakan Aspose.Email untuk Java. Dengan memanfaatkan Aspose.Email, Anda dapat mengotomatiskan manajemen tugas dalam aplikasi Anda dengan mudah. Baik Anda seorang pengembang berpengalaman atau baru memulai, panduan ini akan membekali Anda dengan keterampilan yang dibutuhkan untuk menguasai manajemen tugas MAPI.
@@ -232,11 +227,3 @@ In this guide, you've learned how to set up Aspose.Email for Java, create and sa
 - Explore more features of Aspose.Email for Java.
 - Experiment with different task configurations to suit your needs.
 - Share your knowledge by writing about your experiences or creating tutorials.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile Google OAuth ve Gmail Takvim Entegrasyonuna Hakim Olma
 
 ## giriiş
@@ -181,11 +176,3 @@ Google OAuth kimlik doğrulamasını nasıl uygulayacağınızı ve Aspose.Email
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 E-posta ve takvim işlemlerinizi kolaylaştırmak için bugün Aspose.Email for .NET ile yolculuğunuza başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

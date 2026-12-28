@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý hộp thư Exchange hiệu quả bằng Aspose.Email cho Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -201,11 +196,3 @@ A5: Nhập Aspose.Email dưới dạng phần phụ thuộc, cấu hình nó b�
 - **Mua:** [Mua Aspose.Email](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí:** [Bản dùng thử miễn phí Email Aspose](https://releases.aspose.com/email/java/)
 - **Giấy phép tạm thời:** [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

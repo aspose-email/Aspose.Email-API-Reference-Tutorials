@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengirim Email dengan Aspose.Email untuk .NET Menggunakan SMTP
 
 ## Perkenalan
@@ -186,11 +181,3 @@ A: Ya, gunakan `Attachments.Add()` metode pada suatu `MailMessage` keberatan unt
 - **Uji Coba Gratis**: [Coba Aspose Email](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan**: [Dukungan Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 掌握 Exchange 電子郵件管理
 
 ## 介紹
@@ -151,11 +146,3 @@ Aspose.Email可以整合到各種實際場景中：
 - [免費試用和臨時許可證](https://releases.aspose.com/email/net/)
 
 有了這些資源，您就可以充分發揮 Aspose.Email for .NET 的潛力，管理 Exchange 伺服器上的電子郵件。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

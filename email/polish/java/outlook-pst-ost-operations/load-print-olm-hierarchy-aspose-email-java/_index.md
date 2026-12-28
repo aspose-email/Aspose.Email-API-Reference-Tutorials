@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Załaduj i wydrukuj hierarchię OLM za pomocą Aspose.Email dla Java
 
 ## Wstęp
@@ -158,11 +153,3 @@ Możesz poznać więcej możliwości, eksperymentując z innymi funkcjami Aspose
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
 
 Mamy nadzieję, że ten samouczek pomoże Ci zaimplementować hierarchię ładowania i drukowania OLM z Aspose.Email dla Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

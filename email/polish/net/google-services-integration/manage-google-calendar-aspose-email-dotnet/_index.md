@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zarządzanie spotkaniami w Kalendarzu Google za pomocą Aspose.Email dla .NET
 
 ## Wstęp
@@ -173,11 +168,3 @@ W celu dalszych informacji zapoznaj się z poniższymi materiałami:
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Po wykonaniu tego samouczka jesteś teraz wyposażony w narzędzia do efektywnego zarządzania spotkaniami w Kalendarzu Google przy użyciu Aspose.Email dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

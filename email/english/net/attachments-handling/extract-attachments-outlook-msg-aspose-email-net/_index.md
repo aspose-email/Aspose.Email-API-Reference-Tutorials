@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Extract Attachments from Outlook MSG Files Using Aspose.Email for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -151,11 +146,3 @@ A: Check out the [Aspose documentation](https://reference.aspose.com/email/net/)
 - **Support Forum**: [Aspose Email Community](https://forum.aspose.com/c/email/10)
 
 Take the next step and implement what you've learned today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

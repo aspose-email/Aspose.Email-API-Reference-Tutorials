@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดรูปแบบอีเมล Java ด้วย Aspose.Email: ตัวเลือกข้อความและ HTML แบบกำหนดเอง
 
 ## การแนะนำ
@@ -170,11 +165,3 @@ system.out.println(formattedHtml);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 ด้วยคู่มือที่ครอบคลุมนี้ คุณพร้อมที่จะใช้ประโยชน์จากพลังของ Aspose.Email สำหรับ Java เพื่อจัดรูปแบบการนัดหมายอีเมลของคุณเหมือนมืออาชีพแล้ว!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

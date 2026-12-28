@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение файлов Outlook PST с помощью Aspose.Email для .NET
 
 ## Введение
@@ -204,11 +199,3 @@ A5: Aspose.Email поддерживает файлы PST как ANSI, так и 
 - **Бесплатная пробная версия:** [Бесплатная пробная версия Aspose Email](https://releases.aspose.com/email/net/)
 - **Временная лицензия:** [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** [Форум Aspose — поддержка и обсуждения сообщества](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

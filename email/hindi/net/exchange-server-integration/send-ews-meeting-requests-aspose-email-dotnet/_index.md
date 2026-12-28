@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email का उपयोग करके EWS मीटिंग अनुरोध भेजें .NET: एक डेवलपर गाइड
 
 ## परिचय
@@ -75,11 +70,3 @@ EWS के माध्यम से मीटिंग अनुरोध ब�
 ```csharp
 // EWS client\IEWSClient को प्रारंभ करें client = EWSClient.GetEWSClient("https://outlook.office365.com/ews/exchange.asmx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

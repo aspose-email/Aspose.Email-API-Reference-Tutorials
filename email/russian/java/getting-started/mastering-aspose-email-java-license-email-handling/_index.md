@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Email на Java: полное руководство по учетным лицензиям и обработке электронной почты
 
 Добро пожаловать в полное руководство по использованию Aspose.Email для Java. В современном цифровом ландшафте эффективное управление электронной почтой является ключевым фактором для предприятий, стремящихся улучшить свои коммуникационные процессы. В этом руководстве будет показано, как применять лимитированную лицензию и обрабатывать различные операции с электронной почтой с помощью Aspose.Email для Java.
@@ -158,11 +153,3 @@ Aspose.Email универсален. Вот несколько реальных 
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
 
 Погрузитесь в мир управления электронной почтой с Aspose.Email для Java и откройте новые возможности в своих приложениях уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

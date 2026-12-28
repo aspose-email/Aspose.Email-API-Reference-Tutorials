@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Átfogó útmutató az Aspose.Email .NET-hez való megvalósításához: Google Naptárak kezelése OAuth használatával
 
 ## Bevezetés
@@ -185,11 +180,3 @@ Ezután érdemes lehet az Aspose.Email további funkcióit is megvizsgálni, vag
 - **Ingyenes próbaverzió**: Kezdje egy ingyenes próbaverzióval [itt](https://releases.aspose.com/email/net/).
 - **Ideiglenes engedély**: Ideiglenes jogosítvány beszerzése [itt](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Látogassa meg az Aspose fórumot támogatásért a következő címen: [ezt a linket](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

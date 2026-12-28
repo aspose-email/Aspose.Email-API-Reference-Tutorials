@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengenkripsi dan Mendekripsi Email dengan Aspose.Email untuk Java
 
 ## Perkenalan
@@ -228,11 +223,3 @@ Mengikuti praktik terbaik ini dapat membantu mempertahankan kinerja optimal saat
 Dalam tutorial ini, Anda mempelajari cara mengenkripsi dan mendekripsi pesan email dengan Aspose.Email untuk Java. Anda mempelajari proses penyiapan, langkah-langkah implementasi terperinci, aplikasi praktis, dan pertimbangan kinerja. 
 
 Untuk lebih meningkatkan keterampilan Anda, cobalah mengintegrasikan fungsionalitas ini ke dalam aplikasi dunia nyata atau jelajahi fitur tambahan yang disediakan oleh Aspose.Email untuk Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

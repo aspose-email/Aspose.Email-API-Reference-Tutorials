@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Programador de tareas semanales con Aspose.Email .NET: Dominando el calendario y las citas
 
 ## Introducción
@@ -144,11 +139,3 @@ R: La configuración incorrecta de zonas horarias o el uso de una sintaxis RRULE
 - **Apoyo:** Únase a las discusiones o busque ayuda en el [Foro de Aspose](https://forum.aspose.com/c/email/10).
 
 Al aprovechar Aspose.Email para .NET, puede crear potentes aplicaciones de programación que mejoran la productividad y optimizan la gestión de tareas. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

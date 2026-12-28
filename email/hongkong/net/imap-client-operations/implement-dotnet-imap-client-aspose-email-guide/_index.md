@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 實作 .NET IMAP 用戶端：開發人員逐步指南
 
 在當今的數位環境中，以程式設計方式管理電子郵件對於企業和開發人員至關重要。無論您是建立電子郵件用戶端還是將電子郵件功能整合到應用程式中，Aspose.Email 程式庫都能顯著簡化此過程。本指南將指導您如何使用 Aspose.Email 初始化和設定 .NET IMAP 用戶端，以及如何從 IMAP 伺服器遞歸列出郵件。
@@ -196,11 +191,3 @@ public static void ListMessagesInFolder(ImapFolderInfo folderInfo, string rootFo
 - [Aspose.Email文檔](https://reference.aspose.com/email/net/)
 - [下載 Aspose.Email for .NET](https://releases.aspose.com/email/net/)
 - [購買許可證](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

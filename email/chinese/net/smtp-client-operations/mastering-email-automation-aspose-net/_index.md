@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握电子邮件自动化：全面的 SMTP 客户端操作指南
 
 ## 介绍
@@ -161,11 +156,3 @@ msgCollection.forEach(msgInfo => {
 - **支持论坛**： [Aspose 电子邮件支持](https://forum.aspose.com/c/email/10)
 
 按照本指南操作，您将顺利掌握使用 Aspose.Email for .NET 实现电子邮件自动化的技能。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

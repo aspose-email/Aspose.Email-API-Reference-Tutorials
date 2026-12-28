@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 연간 반복 작업 자동화
 
 연간 작업을 자동화하면 시간을 절약하고 마감일을 놓치는 것을 방지할 수 있습니다. 이 튜토리얼에서는 Aspose.Email for .NET을 사용하여 연간 반복 작업을 설정하는 방법을 알아봅니다.
@@ -169,11 +164,3 @@ Aspose.Email의 추가 기능을 살펴보거나 다른 시스템과 통합하�
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 이 종합 가이드는 Aspose.Email for .NET을 사용하여 연간 반복 작업을 효율적으로 설정하는 데 도움이 될 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

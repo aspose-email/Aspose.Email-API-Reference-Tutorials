@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kapcsolódás az Exchange webszolgáltatáshoz az Aspose.Email for .NET segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -194,11 +189,3 @@ Készen állsz a megvalósításra? Próbáld ki, és nézd meg, hogyan fejleszt
    - Használja a kötegelt feldolgozást és az aszinkron műveleteket.
 3. **Csatlakozhatok az Exchange Server különböző verzióihoz?**
    - Igen, az Aspose.Email az EWS-en keresztül támogatja az Exchange szerver különböző verzióit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

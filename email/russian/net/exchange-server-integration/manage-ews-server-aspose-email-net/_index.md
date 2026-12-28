@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освойте управление EWS с помощью Aspose.Email для .NET: подключайтесь и управляйте списками рассылки
 
 **Введение**
@@ -197,11 +192,3 @@ client.DeleteDistributionList(distributionLists[0], true); // «true» вклю�
 - [Бесплатная пробная загрузка](https://releases.aspose.com/email/net/)
 - [Запрос на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

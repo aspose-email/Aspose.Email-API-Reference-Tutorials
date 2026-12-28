@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 进行 SMTP 电子邮件转发：综合指南
 
 在数字时代，以编程方式管理电子邮件对于开发企业或客户通信系统的开发人员至关重要。本指南详细介绍了如何使用 Aspose.Email for Java 设置 SMTP 客户端，从而高效地转发电子邮件，而无需使用 `MailMessage`。让我们来探索一下这个强大的工具如何满足您的电子邮件自动化需求。
@@ -128,11 +123,3 @@ try {
     // 使用 SmtpClient 实例和收件人集合转发电子邮件。
     client.forward("Sender@domain.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

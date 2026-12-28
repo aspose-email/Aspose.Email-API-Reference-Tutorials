@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ställer du in språkinställningar och skapar en PST-fil med Aspose.Email för Java
 
 ## Introduktion
@@ -153,11 +148,3 @@ Redo att implementera dessa lösningar? Testa stegen som beskrivs ovan och integ
 - **Gratis provperiod**Börja med en gratis provperiod från [Asposes kostnadsfria provperiodsida](https://releases.aspose.com/email/java/).
 - **Tillfällig licens**: Skaffa ett tillfälligt körkort [här](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Gå med i gemenskapen eller ställ frågor om [Aspose-forumet](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

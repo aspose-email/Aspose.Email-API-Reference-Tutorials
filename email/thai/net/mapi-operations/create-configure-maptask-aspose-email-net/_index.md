@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การสร้างและการกำหนดค่า MapiTask โดยใช้ Aspose.Email .NET
 
 ## การแนะนำ
@@ -159,11 +154,3 @@ DateTime endByDate = new DateTime(2020, 12, 31).Add(ts);
 - **สนับสนุน:** ขอความช่วยเหลือเรื่อง [ฟอรั่ม Aspose](https://forum.aspose.com/c/email/10)
 
 เราหวังว่าบทช่วยสอนนี้จะช่วยให้คุณเชี่ยวชาญ Aspose.Email สำหรับ .NET ในโปรเจ็กต์ของคุณได้ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

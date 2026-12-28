@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een Aspose.Email-licentie toepassen in Java
 
 ## Invoering
@@ -171,11 +166,3 @@ A5: Bezoek de [Aspose-documentatie](https://reference.aspose.com/email/java/) vo
 - **Gratis proefperiode**: Probeer functies uit met de [gratis proefversie](https://releases.aspose.com/email/java/).
 - **Tijdelijke licentie**: Vraag een tijdelijke vergunning aan op [De website van Aspose](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Krijg hulp via Aspose-ondersteuningsforums of documentatie als u problemen ondervindt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

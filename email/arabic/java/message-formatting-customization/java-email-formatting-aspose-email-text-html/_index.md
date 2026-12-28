@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تنسيق البريد الإلكتروني بلغة جافا باستخدام Aspose.Email: خيارات النص المخصص وHTML
 
 ## مقدمة
@@ -170,11 +165,3 @@ system.out.println(formattedHtml);
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 بفضل هذا الدليل الشامل، ستكون جاهزًا لتسخير قوة Aspose.Email لـ Java لتنسيق مواعيد البريد الإلكتروني الخاصة بك مثل المحترفين!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

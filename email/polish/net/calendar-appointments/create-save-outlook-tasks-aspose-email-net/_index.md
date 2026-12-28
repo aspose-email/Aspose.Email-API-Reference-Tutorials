@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć i zapisywać zadania programu Outlook za pomocą Aspose.Email dla platformy .NET
 
 ## Wstęp
@@ -172,11 +167,3 @@ W tym przewodniku przyjrzeliśmy się sposobom tworzenia i zapisywania zadań pr
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Dzięki tym zasobom będziesz gotowy wykorzystać potencjał Aspose.Email for .NET w swoich procesach zarządzania zadaniami!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

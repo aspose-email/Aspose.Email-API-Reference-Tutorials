@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer des modèles Outlook avec Aspose.Email pour .NET
 
 Gérer efficacement les modèles d'e-mails permet de gagner du temps et de garantir la cohérence des communications. Automatisez la création et la modification des modèles d'e-mails dans Outlook grâce à Aspose.Email pour .NET.
@@ -151,11 +146,3 @@ Explorez davantage en intégrant ces fonctionnalités à des applications plus v
 - [Essai gratuit](https://releases.aspose.com/email/net/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

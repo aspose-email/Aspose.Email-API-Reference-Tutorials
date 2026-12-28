@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Benutzerdefiniertes Hyperlink-Rendering in Java-E-Mails mit Aspose.Email
 
 ## Einführung
@@ -179,11 +174,3 @@ Sind Sie bereit, Ihre Fähigkeiten zu erweitern? Entdecken Sie die zusätzlichen
 - **Kostenlose Testversion**: [Kostenlose Testversionen von Aspose Email](https://releases.aspose.com/email/java/)
 - **Temporäre Lizenz**: [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose E-Mail-Community](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

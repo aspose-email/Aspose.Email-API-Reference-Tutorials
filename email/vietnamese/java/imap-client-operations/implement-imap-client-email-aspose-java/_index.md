@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Triển khai IMAP Client & Tạo Email Sử dụng Aspose.Email cho Java
 
 ## Giới thiệu
@@ -175,11 +170,3 @@ A: Không có giới hạn cứng nào, nhưng bạn nên xử lý việc gửi 
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
 
 Hãy thử nghiệm các công cụ và kỹ thuật này để nâng cao chức năng email của ứng dụng Java của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

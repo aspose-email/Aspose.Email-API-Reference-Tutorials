@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment configurer un client SMTP .NET avec Aspose.Email : guide complet
 
 ## Introduction
@@ -167,11 +162,3 @@ A : Utilisez le `MailMessage.Attachments` collection pour ajouter des fichiers a
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
 
 Maintenant que vous disposez des connaissances et des outils nécessaires, commencez à implémenter Aspose.Email dans vos projets .NET pour une intégration transparente des e-mails.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

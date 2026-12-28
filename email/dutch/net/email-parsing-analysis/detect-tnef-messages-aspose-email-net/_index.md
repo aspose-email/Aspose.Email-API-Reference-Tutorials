@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het detecteren van berichten in TNEF-formaat met Aspose.Email .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -169,11 +164,3 @@ Bezoek [Aspose's ondersteuningsforum](https://forum.aspose.com/c/email/10) voor 
 - **Aankoop**: [Nu kopen](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: [Probeer Aspose.Email gratis](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie**: [Solliciteer hier](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

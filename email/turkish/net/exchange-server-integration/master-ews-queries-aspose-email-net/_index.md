@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak AND/OR Mantığıyla EWS Sorgularında Ustalaşma
 
 ## giriiş
@@ -177,11 +172,3 @@ Artık EWS'ye bağlanma ve Aspose.Email for .NET kullanarak karmaşık sorgular 
 - **Destek**: [Aspose E-posta Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kılavuzu takip ederek, projelerinizde Aspose.Email for .NET'in gücünden yararlanmak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

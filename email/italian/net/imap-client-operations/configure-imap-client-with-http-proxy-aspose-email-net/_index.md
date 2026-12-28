@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come configurare un client IMAP con proxy HTTP utilizzando Aspose.Email per .NET: una guida completa
 
 ## Introduzione
@@ -153,11 +148,3 @@ Pronti ad applicare queste conoscenze? Implementate queste soluzioni nei vostri 
 - **Forum di supporto**: [Supporto e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Immergiti nei tuoi progetti email in tutta sicurezza, sfruttando Aspose.Email per .NET per semplificare i flussi di lavoro e migliorare la sicurezza. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

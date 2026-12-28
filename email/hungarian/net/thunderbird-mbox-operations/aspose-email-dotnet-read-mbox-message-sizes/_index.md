@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MBOX üzenetméretek olvasása az Aspose.Email for .NET használatával: Teljes körű útmutató
 
 ## Bevezetés
@@ -163,11 +158,3 @@ A5: Kiterjedt API-jának köszönhetően zökkenőmentes adatcserét és e-mail-
 - **Támogatási fórum:** [Aspose támogatás](https://forum.aspose.com/c/email/10)
 
 Emeld .NET alkalmazásaidat a következő szintre az Aspose.Email for .NET segítségével, és kezdd el hatékonyan feldolgozni az e-maileket még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

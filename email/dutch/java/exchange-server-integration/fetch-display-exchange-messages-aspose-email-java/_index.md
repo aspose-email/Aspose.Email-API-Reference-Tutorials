@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange-berichten integreren en weergeven met Aspose.Email voor Java
 
 ## Invoering
@@ -172,11 +167,3 @@ A5: Optimaliseer uw code door bronnen efficiënt te beheren. Dit kan door bijvoo
 - **Gratis proefperiode:** [Aspose e-mail downloads](https://releases.aspose.com/email/java/)
 - **Tijdelijke licentie:** [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # حذف رسائل IMAP بكفاءة باستخدام معرفات المستخدم الفريدة (UIDs) مع Aspose.Email لـ Java
 
 ## مقدمة
@@ -211,11 +206,3 @@ client.commitDeletes();
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/email/java/)
 
 لمزيد من المساعدة، قم بزيارة [منتدى أسبوزي](https://forum.aspose.com/c/email/10) للتواصل مع مستخدمين وخبراء آخرين. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

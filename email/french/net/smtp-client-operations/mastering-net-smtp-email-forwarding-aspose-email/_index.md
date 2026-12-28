@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment transférer des e-mails par programmation dans .NET avec Aspose.Email SmtpClient
 
 ## Introduction
@@ -162,11 +157,3 @@ Prêt à améliorer vos compétences en automatisation des e-mails ? Essayez ce
 - **Essai gratuit :** [Démarrer l'essai gratuit](https://releases.aspose.com/email/net/)
 - **Licence temporaire :** [Demande de permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum d'assistance par e-mail Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

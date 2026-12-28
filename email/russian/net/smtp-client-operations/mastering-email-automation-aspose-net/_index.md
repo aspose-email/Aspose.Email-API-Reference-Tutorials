@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение автоматизации электронной почты с помощью Aspose.Email для .NET: полное руководство по работе с SMTP-клиентом
 
 ## Введение
@@ -161,11 +156,3 @@ msgCollection.forEach(msgInfo => {
 - **Форум поддержки**: [Поддержка по электронной почте Aspose](https://forum.aspose.com/c/email/10)
 
 Следуя этому руководству, вы на верном пути к освоению автоматизации электронной почты с помощью Aspose.Email для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI-berichten beheren met Aspose.Email voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -208,11 +203,3 @@ De volgende stappen zijn het experimenteren met verschillende functionaliteiten 
 
 - **Documentatie:** [Aspose.Email voor .NET-documentatie](https://reference.aspose.com/email/net/)
 - **Downloaden:** [Aspose.E-mailberichten](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

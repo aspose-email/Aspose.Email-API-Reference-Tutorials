@@ -76,10 +76,6 @@ url: /es/java/advanced-email-attachments/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo extraer archivos adjuntos de msg usando Aspose.Email para Java
 
 En los flujos de trabajo empresariales modernos a menudo necesitas extraer archivos de correos Outlook *.msg* de forma automática. **Cómo extraer msg** adjuntos con Aspose.Email para Java te permite hacerlo sin escribir un analizador MIME personalizado, ya sea que los mensajes estén en un disco local, en un servidor Exchange o dentro de un archivo PST. Esta guía te lleva a través del proceso completo, explica por qué la biblioteca es la opción correcta y muestra cómo manejar formatos relacionados como EML y PST.
@@ -164,12 +160,3 @@ A: Una única licencia cubre todos los entornos (desarrollo, pruebas, producció
 - [Extraer adjuntos de correo Java con Aspose.Email – Guía completa](/email/java/attachments-handling/)
 - [Extraer adjuntos de correo PST Aspose Java](/email/java/attachments-handling/extract-email-attachments-pst-aspose-java/)
 - [Guía de adjuntos Tnef de Aspose Email Java](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Bir E-postayı Ek Olarak Nasıl Yerleştirirsiniz
 
 ## giriiş
@@ -167,11 +162,3 @@ Artık e-postaları ek olarak yerleştirme bilgisine sahipsiniz **.NET için Asp
 Anlayışınızı derinleştirmek ve en iyi şekilde yararlanmak için bu kaynakları keşfedin **.NET için Aspose.Email**. Başka sorularınız varsa, şu adresi ziyaret edin: [Aspose Destek Forumu](https://forum.aspose.com/c/email/10) yardım için.
 
 Bu kapsamlı kılavuzu takip ederek, uygulamalarınızda e-posta yerleştirme özelliklerini etkili bir şekilde uygulamak için iyi bir donanıma sahip olursunuz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

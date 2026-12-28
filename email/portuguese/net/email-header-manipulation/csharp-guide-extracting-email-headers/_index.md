@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guia C# - Extraindo Cabeçalhos de E-mail
-
 
 Você já se perguntou como extrair cabeçalhos de e-mail usando C#? Os cabeçalhos de e-mail contêm informações valiosas sobre o remetente, o destinatário, o assunto e vários outros detalhes. Neste guia, mostraremos passo a passo o processo de extração de cabeçalhos de e-mail usando a poderosa biblioteca Aspose.Email para .NET. Esta biblioteca oferece um conjunto abrangente de recursos para trabalhar com e-mails em seus aplicativos .NET.
 
@@ -171,11 +164,3 @@ if (subject.Contains("urgent"))
 ### Onde posso acessar a documentação do Aspose.Email e baixar a biblioteca?
 
 Você pode encontrar a documentação em [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/). Para baixar a biblioteca, visite [https://releases.aspose.com/email/net/](https://releases.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

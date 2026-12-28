@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email에서 Java를 사용하여 Outlook PST 파일 로드 및 액세스
 
 ## 소개
@@ -147,11 +142,3 @@ CRM 플랫폼 등 다른 시스템과 통합하면 데이터 동기화와 워크
    - 예, 별도로 생성하여 여러 PST 파일을 관리합니다. `PersonalStorage` 각 파일에 대한 인스턴스를 생성하고 독립적으로 처리합니다.
 3. **메모리가 부족해지지 않고 대용량 PST 파일을 처리하려면 어떻게 해야 하나요?**
    - 지연 로딩 전략을 구현하고 모든 데이터를 한 번에 메모리에 로드하는 대신, 작은 청크로 나누어 처리하도록 코드를 최적화하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

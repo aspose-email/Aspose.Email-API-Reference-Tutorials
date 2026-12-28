@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Email .NET: EWS-herstel implementeren met aangepaste uitzonderingen
 
 ## Invoering
@@ -198,11 +193,3 @@ Klaar voor de volgende stap? Implementeer deze strategieën in uw projecten en e
    - Gebruik NuGet Package Manager of de .NET CLI om het pakket aan uw project toe te voegen.
 3. **Kan ik Aspose.Email gebruiken met oudere versies van .NET Framework?**
    - Ja, maar controleer de compatibiliteit door de documentatie van de bibliotheek te raadplegen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

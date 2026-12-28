@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Növelje az e-mailek lekérésének sebességét: Az Aspose.Email .NET POP3 többszörös kapcsolati módja
 
 ## Bevezetés
@@ -154,11 +149,3 @@ A következő lépések közé tartozik az Aspose.Email haladó funkcióinak mé
    
 2. **Hogyan telepíthetem az Aspose.Emailt .NET-hez?**
    - A .NET CLI-n vagy a Package Manageren keresztül a megadott telepítési parancsokkal adhatod hozzá az Aspose.Emailt a projektedhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

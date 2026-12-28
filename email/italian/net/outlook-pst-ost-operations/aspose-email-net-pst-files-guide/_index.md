@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare i file PST con Aspose.Email per .NET: una guida completa al caricamento e all'accesso ai dati di Outlook
 
 ## Introduzione
@@ -134,11 +129,3 @@ Ora hai acquisito le basi per caricare e accedere ai file PST con Aspose.Email p
 - **Acquistare**: [Acquista Aspose.Email](https://purchase.aspose.com/buy)
 - **Prova gratuita**: [Prova gratuita di Aspose Email](https://releases.aspose.com/email/net/)
 - **Licenza temporanea**: [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

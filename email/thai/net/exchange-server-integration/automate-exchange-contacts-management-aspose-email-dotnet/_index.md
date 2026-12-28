@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การจัดการรายชื่อติดต่อ Exchange อัตโนมัติด้วย Aspose.Email สำหรับ .NET
 
 ## วิธีการลบและจัดการรายชื่อติดต่อ Exchange โดยใช้ Aspose.Email สำหรับ .NET
@@ -190,11 +185,3 @@ A5: ใช้ API ของ Aspose.Email เพื่อส่งออกข้
 - **ซื้อ**- [ซื้ออีเมล์ Aspose](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**- [ทดลองใช้ Aspose Email ฟรี](https://releases.aspose.com/email/net/)
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

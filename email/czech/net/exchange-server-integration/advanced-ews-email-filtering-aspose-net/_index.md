@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí pokročilého filtrování e-mailů EWS pomocí Aspose.Email .NET
 
 ## Zavedení
@@ -249,11 +244,3 @@ catch (Exception ex)
 
 ## Závěr
 Tento tutoriál se zabýval pokročilými technikami filtrování e-mailů pomocí Aspose.Email pro .NET s EWS. Zvládnutím těchto dovedností můžete efektivně spravovat svou doručenou poštu a zvýšit produktivitu při zpracování velkého množství e-mailů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

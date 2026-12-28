@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Accéder à une autre boîte aux lettres avec Aspose.Email .NET : guide complet
 
 ## Introduction
@@ -76,11 +71,3 @@ using Aspose.Email.Clients.Exchange;
 ExchangeClient client = new ExchangeClient(
     "http://Nom de la machine/échange/Nom d'utilisateur\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

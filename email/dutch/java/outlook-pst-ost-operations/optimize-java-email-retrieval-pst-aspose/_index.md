@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java-e-mail ophalen uit PST-bestanden: optimaliseren met Aspose.Email
 
 ## Invoering
@@ -179,11 +174,3 @@ Het optimaliseren van de prestaties bij het werken met PST-bestanden is cruciaal
 - Maak verstandig gebruik van filters om het aantal verwerkte e-mails te beperken.
 - Beheer het geheugen door stromen en objecten na gebruik te sluiten.
 - Werk Aspose.Email voor Java regelmatig bij om te profiteren van verbeteringen en bugfixes.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

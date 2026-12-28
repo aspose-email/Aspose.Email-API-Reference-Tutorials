@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 연간 반복 MAPI 작업 만들기
 
 ## 소개
@@ -137,11 +132,3 @@ task.Save(filePath, TaskSaveFormat.Msg);
    - 다시 한번 확인하세요 `DayOfMonth` 그리고 `MonthOfYear` 의도한 일정과 일치하도록 설정을 변경하세요.
 5. **MapiTasks에 대한 더 많은 리소스는 어디에서 찾을 수 있나요?**
    - 방문하세요 [Aspose.Email 문서](https://reference.aspose.com/email/net/) 포괄적인 가이드와 API 참조를 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

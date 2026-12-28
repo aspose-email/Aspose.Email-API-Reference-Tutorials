@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 建立和傳送會議要求：逐步指南
 
 ## 介紹
@@ -206,11 +201,3 @@ catch (Exception ex)
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/email/10) 
 
 立即開始探索 Aspose.Email，改變您在應用程式中管理會議和通訊的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

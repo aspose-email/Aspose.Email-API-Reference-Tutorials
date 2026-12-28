@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как составить список публичных папок в .NET с помощью клиента Aspose.Email EWS
 
 ## Введение
@@ -175,11 +170,3 @@ client.Dispose();
 - [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
 
 Начните с легкостью управлять своими общедоступными папками с помощью Aspose.Email для .NET и повысьте свою производительность уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

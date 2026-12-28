@@ -17,12 +17,6 @@ url: /ru/java/customizing-email-headers/managing-x-headers-in-email-messages/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранить электронное письмо EML и добавить заголовки – Управление X‑Headers с Aspose.Email
 
 ## Введение
@@ -146,11 +140,3 @@ String customHeaderValue = receivedMessage.getHeaders().get("X-Custom-Header1");
 **Последнее обновление:** 2026-04-05  
 **Тестировано с:** Aspose.Email for Java 24.11 (последняя на момент написания)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

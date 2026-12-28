@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Récupérer des e-mails depuis un serveur IMAP avec Aspose.Email pour Java : guide étape par étape
 
 ## Introduction
@@ -168,11 +163,3 @@ Explorez les fonctionnalités plus avancées d'Aspose.Email, comme la gestion de
 - [Essai gratuit](https://releases.aspose.com/email/java/)
 - [Demande de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

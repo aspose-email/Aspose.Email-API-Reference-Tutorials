@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come caricare un file PST in .NET utilizzando Aspose.Email: una guida completa per sviluppatori
 
 ## Introduzione
@@ -145,11 +140,3 @@ Pronti a provarlo? Iniziate a implementare queste soluzioni nei vostri progetti 
 - **Scaricamento**: Ottieni l'ultima versione di Aspose.Email da [Rilasci di Aspose](https://releases.aspose.com/email/net/).
 - **Acquisto e licenza**: Acquisisci una licenza o una prova tramite [Acquisto Aspose](https://purchase.aspose.com/buy) E [Licenza temporanea](https://purchase.aspose.com/temporary-license/).
 - **Supporto**: Per domande, visitare il [Forum di supporto Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

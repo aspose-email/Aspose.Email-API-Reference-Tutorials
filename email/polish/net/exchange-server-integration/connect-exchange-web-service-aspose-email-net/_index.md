@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Łączenie się z usługą internetową Exchange za pomocą Aspose.Email dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -194,11 +189,3 @@ Gotowy do wdrożenia tych koncepcji? Wypróbuj i zobacz, jak Aspose.Email może 
    - Wykorzystaj przetwarzanie wsadowe i operacje asynchroniczne.
 3. **Czy mogę połączyć się z różnymi wersjami serwera Exchange?**
    - Tak, Aspose.Email obsługuje różne wersje serwera Exchange poprzez EWS.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

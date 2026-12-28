@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이메일에 첨부 파일 포함하기 - C# 예제
-
 
 ## 이메일에 첨부 파일 포함하기 소개
 
@@ -119,11 +112,3 @@ Aspose.Email 라이브러리는 Aspose.Releases에서 다운로드할 수 있습
 ### Aspose.Email의 기능에 대한 자세한 정보는 어디에서 찾을 수 있나요?
 
 Aspose.Email의 기능, 클래스 및 메서드에 대한 자세한 내용은 다음을 참조하세요. [Aspose.Email API 참조](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

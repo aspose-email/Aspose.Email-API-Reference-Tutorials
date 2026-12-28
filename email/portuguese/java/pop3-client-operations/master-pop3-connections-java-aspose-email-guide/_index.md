@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando conexões POP3 em Java com Aspose.Email: um guia completo
 
 ## Introdução
@@ -166,11 +161,3 @@ Se você gostou deste guia, sinta-se à vontade para compartilhá-lo com colegas
 - **Licenças de teste gratuitas e temporárias:** [Obtenha seu teste gratuito](https://releases.aspose.com/email/java/) | [Pedido de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 
 Este guia tem como objetivo fornecer uma base sólida para trabalhar com servidores de e-mail em Java usando Aspose.Email. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

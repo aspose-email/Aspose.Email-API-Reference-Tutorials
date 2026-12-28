@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial: Cómo cargar un archivo de plantilla de Outlook en .NET usando Aspose.Email
 
 ## Introducción
@@ -148,11 +143,3 @@ Explore más funciones de Aspose.Email para .NET para ampliar las capacidades de
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/email/10)
 
 Con este conocimiento, ya está preparado para cargar y administrar eficientemente plantillas de Outlook en sus aplicaciones .NET con Aspose.Email. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

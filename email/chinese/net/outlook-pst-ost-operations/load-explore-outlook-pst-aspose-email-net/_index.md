@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 Outlook PST 文件
 
 ## 介绍
@@ -204,11 +199,3 @@ A5：Aspose.Email 支持 ANSI 和 Unicode PST 文件，但如果遇到问题，�
 - **免费试用：** [Aspose Email 免费试用](https://releases.aspose.com/email/net/)
 - **临时执照：** [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 论坛 - 支持和社区讨论](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

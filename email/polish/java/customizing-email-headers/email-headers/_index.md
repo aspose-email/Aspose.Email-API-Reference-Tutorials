@@ -16,12 +16,6 @@ url: /pl/java/customizing-email-headers/email-headers/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odczytać nagłówek i tworzyć niestandardowe nagłówki e‑mail z Aspose.Email
 
 ## Wprowadzenie do nagłówków e‑mail
@@ -113,11 +107,3 @@ A: Użyj `MailMessage.load` w pętli lub skorzystaj z `MailMessageCollection` do
 **Ostatnia aktualizacja:** 2026-04-02  
 **Testowano z:** Aspose.Email for Java 24.11 (2024‑2026)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

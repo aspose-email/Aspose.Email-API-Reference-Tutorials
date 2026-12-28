@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email Kullanarak DKIM İmzalı E-postalar Nasıl Oluşturulur: Kapsamlı Bir Kılavuz
 
 Günümüzün dijital çağında, e-postanın gerçekliğini sağlamak hem kişisel hem de profesyonel iletişim için hayati önem taşır. Bir e-postanın meşruiyetini doğrulamanın etkili bir yöntemi DomainKeys Identified Mail (DKIM) uygulamaktır. Bu kapsamlı kılavuz, Aspose.Email for Java kullanarak DKIM imzalı e-postaların nasıl oluşturulacağını ve gönderileceğini gösterecektir.
@@ -85,11 +80,3 @@ DKIM imzası oluşturmak, imzalanacak başlıkların yanı sıra etki alanı ve 
 ```java
 DKIMSignatureInfo signInfo = new DKIMSignatureInfo("test\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

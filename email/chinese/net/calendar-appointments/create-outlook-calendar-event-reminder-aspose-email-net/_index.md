@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 创建并保存带有提醒的 Outlook 日历事件
 
 ## 介绍
@@ -166,11 +161,3 @@ calendar.Save(savedFile, AppointmentSaveFormat.Ics);
 - [支持](https://forum.aspose.com/c/email/10)
 
 立即使用 Aspose.Email for .NET 踏上高效日历管理之旅！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

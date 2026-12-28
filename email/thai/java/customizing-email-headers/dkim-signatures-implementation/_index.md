@@ -13,12 +13,6 @@ url: /th/java/customizing-email-headers/dkim-signatures-implementation/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตรวจสอบความถูกต้องของอีเมล DKIM: การนำลายเซ็นไปใช้ด้วย Aspose.Email
 
 ## วิธีลงลายเซ็นอีเมลด้วย DKIM โดยใช้ Aspose.Email
@@ -138,11 +132,3 @@ A: ไม่มีขีดจำกัดโดยธรรมชาติ; ข
 **อัปเดตล่าสุด:** 2026-04-05  
 **ทดสอบด้วย:** Aspose.Email for Java 24.12 (latest)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

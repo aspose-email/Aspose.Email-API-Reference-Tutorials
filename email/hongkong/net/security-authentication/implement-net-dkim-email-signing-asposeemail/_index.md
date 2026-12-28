@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 實作 .NET DKIM 簽章：逐步指南
 
 ## 介紹
@@ -213,11 +208,3 @@ Aspose.Email 主要為 .NET 平台設計。然而，如果需要，您可以在�
 
 **問題 5：如何解決 .NET 中的 DKIM 簽章問題？**
 檢查您的私鑰格式，確保 SMTP 配置正確，並驗證您希望簽署的標頭是否正確添加到 `DKIMSignatureInfo`。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Serverhez való csatlakozás és lekérdezés az Aspose.Email for .NET használatával
 
 Üdvözöljük az Exchange webszolgáltatáshoz (EWS) az Aspose.Email for .NET használatával történő csatlakozásról szóló átfogó útmutatónkban. Ez az oktatóanyag tökéletes azoknak a fejlesztőknek, akik automatizálni szeretnék az e-mail-feladatokat, vagy a rendszergazdáknak, akik a szerver képességeinek bővítésére törekszenek.
@@ -184,11 +179,3 @@ Az Aspose.Email használatának folytatásához fedezzen fel további funkcióka
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 
 Reméljük, hogy ez az útmutató hasznos volt. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

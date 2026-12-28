@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как извлекать вложения из файлов Outlook MSG с помощью Aspose.Email для .NET: подробное руководство
 
 ## Введение
@@ -146,11 +141,3 @@ A: Доступна пробная версия. Для расширенных �
 - **Форум поддержки**: [Сообщество Aspose Email](https://forum.aspose.com/c/email/10)
 
 Сделайте следующий шаг и примените на практике то, чему вы научились сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine as operações IMAP em Java usando a biblioteca Aspose.Email
 
 ## Introdução
@@ -245,11 +240,3 @@ Para um desempenho ideal ao usar o Aspose.Email:
 - "Operações IMAP em Java"
 - "Aspose.Email para Java"
 - "Gerenciamento de e-mail Java"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

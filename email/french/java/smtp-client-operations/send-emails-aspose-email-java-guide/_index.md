@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guide complet pour l'envoi d'e-mails avec Aspose.Email Java
 
 Dans le monde numérique d'aujourd'hui, l'automatisation des communications par e-mail est essentielle pour les entreprises souhaitant rationaliser leurs processus, comme les notifications utilisateurs ou les newsletters. La bibliothèque Aspose.Email en Java simplifie l'intégration de cette fonctionnalité dans vos applications. Ce guide complet vous guidera dans l'installation et la configuration d'Aspose.Email pour Java afin d'envoyer des e-mails via SMTP.
@@ -159,11 +154,3 @@ Les prochaines étapes pourraient inclure l’exploration de fonctionnalités su
 - [Version d'essai gratuite](https://releases.aspose.com/email/java/)
 - [Acquisition de licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

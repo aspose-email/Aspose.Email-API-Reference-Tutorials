@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Java Email Formatting with Aspose.Email: Custom Text and HTML Options
 
 ## Introduction
@@ -175,11 +170,3 @@ Ready to take it further? Dive into the resources below for more information and
 - [Support Forum](https://forum.aspose.com/c/email/10)
 
 With this comprehensive guide, you’re ready to harness the power of Aspose.Email for Java to format your email appointments like a pro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

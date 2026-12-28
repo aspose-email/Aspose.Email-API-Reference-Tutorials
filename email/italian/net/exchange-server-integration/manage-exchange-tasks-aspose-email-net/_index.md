@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guida completa alla gestione delle attività di Exchange con Aspose.Email per .NET
 
 ## Introduzione
@@ -165,11 +160,3 @@ Prendi in considerazione l'esplorazione delle funzionalità più avanzate offert
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
 
 Intraprendi oggi stesso il tuo viaggio per padroneggiare la gestione delle attività di Exchange con Aspose.Email per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

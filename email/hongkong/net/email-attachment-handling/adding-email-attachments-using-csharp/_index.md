@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 新增電子郵件附件
-
 
 ## 電子郵件附件和 Aspose.Email for .NET 簡介
 
@@ -100,11 +93,3 @@ client.Send(message);
 ### 是否有 Aspose.Email for .NET 的免費試用版？
 
 是的，您可以下載 Aspose.Email for .NET 的免費試用版，以便在購買前了解其功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

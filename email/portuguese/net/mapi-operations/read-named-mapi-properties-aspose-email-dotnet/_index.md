@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como ler propriedades MAPI nomeadas usando Aspose.Email para .NET
 
 ## Introdução
@@ -158,11 +153,3 @@ Pronto para colocar essas habilidades em prática? Experimente implementar esta 
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Ao dominar a técnica de leitura de propriedades MAPI nomeadas, você agora está preparado para lidar com tarefas complexas de processamento de e-mails com eficiência. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

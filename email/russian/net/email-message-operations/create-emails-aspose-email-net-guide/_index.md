@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать электронное письмо с помощью Aspose.Email для .NET: пошаговое руководство
 
 ## Введение
@@ -174,11 +169,3 @@ Aspose.Email для .NET универсален и предлагает неск
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Начните создавать свои решения по управлению электронной почтой уже сегодня с Aspose.Email для .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

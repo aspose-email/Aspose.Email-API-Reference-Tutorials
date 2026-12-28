@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा में Aspose.Email का उपयोग करके नामित MAPI गुण कैसे पढ़ें
 
 ## परिचय
@@ -201,11 +196,3 @@ Java में Aspose.Email के साथ काम करते समय, �
    - हां, अनुलग्नक संग्रह पर पुनरावृत्ति करें और प्रत्येक आइटम के लिए समान गुण निष्कर्षण तर्क लागू करें।
 3. **यदि मेरे एप्लिकेशन को MSG या EML के अलावा अन्य प्रारूपों में ईमेल को संभालने की आवश्यकता हो तो क्या होगा?**
    - Aspose.Email विभिन्न ईमेल प्रारूपों का समर्थन करता है; देखें [Aspose का दस्तावेज़ीकरण](https://docs.aspose.com/email/java/) जानकारी के लिए।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

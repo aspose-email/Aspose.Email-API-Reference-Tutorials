@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pengambilan Email dengan Aspose.Email untuk .NET: Klien IMAP dan Panduan Kueri Terbaik Anda
 
 ## Perkenalan
@@ -218,11 +213,3 @@ Jelajahi lebih jauh dengan mengintegrasikan kemampuan Aspose.Email lainnya atau 
    - Gunakan pemrosesan batch dan struktur kueri yang efisien untuk mengelola sumber daya secara efektif.
 4. **Apa saja alternatif Aspose.Email untuk pengambilan email dalam .NET?**
    - Pertimbangkan pustaka seperti MailKit atau System.Net.Mail, tetapi Aspose.Email menawarkan fungsionalitas yang lebih luas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare le operazioni IMAP in Java utilizzando la libreria Aspose.Email
 
 ## Introduzione
@@ -245,11 +240,3 @@ Per prestazioni ottimali durante l'utilizzo di Aspose.Email:
 - "Operazioni IMAP in Java"
 - "Aspose.Email per Java"
 - "Gestione e-mail Java"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

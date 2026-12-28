@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 Gmail 联系人管理
 
 在当今的数字环境中，无论是个人用途还是商务沟通，高效的电子邮件联系人管理都至关重要。本指南将指导您使用 Aspose.Email for .NET 无缝管理您的 Gmail 联系人。学完本教程后，您将能够熟练地在 .NET 环境中初始化 Google OAuth 助手、检索所有 Gmail 联系人以及删除特定联系人。
@@ -190,11 +185,3 @@ A3：当然可以。使用 `UpdateContact` 方法 `IGmailClient` 修改联系方
 
 **Q4：存储 OAuth 令牌的安全隐患是什么？**
 A4：安全存储访问和刷新令牌，最好加密，以防止未经授权的访问。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके Outlook ईमेल में फ़ॉलो-अप फ़्लैग कैसे हटाएँ
 
 ## परिचय
@@ -172,11 +167,3 @@ mapi.Save(outputDir + "RemoveFollowUpflag_out.msg");
 - **मुफ्त परीक्षण**: एक परीक्षण के साथ शुरू करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/email/net/).
 - **अस्थायी लाइसेंस**: यहां अनुरोध करें: [Aspose अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: इस पर चर्चा में शामिल हों [एस्पोज फोरम](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

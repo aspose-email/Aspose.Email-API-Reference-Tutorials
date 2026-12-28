@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come impostare il corpo HTML in un'e-mail utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -168,11 +163,3 @@ R: Sì, è in grado di gestire in modo efficiente operazioni di massa con una co
 - **Prova gratuita**: [Prova gratuitamente Aspose Email](https://releases.aspose.com/email/net/)
 - **Licenza temporanea**: [Ottieni la licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Supporto del forum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

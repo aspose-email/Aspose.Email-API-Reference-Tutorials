@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email for Java でメールを受信する
-
 
 ## 簡単にメールを受信
 
@@ -37,11 +30,3 @@ Aspose.Email for Javaは、IMAP、POP3、SMTPといった様々なメールプ�
 Aspose.Email for Java で IMAP プロトコルを使用して電子メール通信を効率的に管理する方法を学習します。
 ### [Aspose.Email でのメール添付ファイルの処理](./handling-email-attachments/)
 Aspose.Email for Java でメール添付ファイルを管理する方法を学びましょう。ソースコードと FAQ を交えたステップバイステップガイドで、効率的なメール添付ファイル管理を実現します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare e gestire contatti MAPI utilizzando Aspose.Email per .NET: una guida passo passo
 
 ## Introduzione
@@ -167,11 +162,3 @@ Sentiti libero di approfondire ulteriormente e di implementare queste soluzioni 
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
 
 Sfrutta queste risorse per approfondire la tua comprensione e migliorare l'implementazione di Aspose.Email per .NET nella gestione dei contatti MAPI. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

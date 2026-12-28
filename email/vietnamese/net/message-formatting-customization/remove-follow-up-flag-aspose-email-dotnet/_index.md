@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xóa cờ theo dõi trong email Outlook bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -172,11 +167,3 @@ Bước tiếp theo, hãy tích hợp những kỹ năng này vào các dự án
 - **Dùng thử miễn phí**: Bắt đầu bằng một thử nghiệm tại [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/email/net/).
 - **Giấy phép tạm thời**: Yêu cầu tại đây: [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**:Tham gia thảo luận về [Diễn đàn Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

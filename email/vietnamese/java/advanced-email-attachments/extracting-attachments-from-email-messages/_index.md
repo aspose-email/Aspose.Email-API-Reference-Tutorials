@@ -74,10 +74,6 @@ url: /vi/java/advanced-email-attachments/extracting-attachments-from-email-messa
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách lưu tệp đính kèm email bằng Aspose Email cho Java
 
 Khi bạn cần **lưu tệp đính kèm email** từ các tệp MSG hoặc EML, Aspose Email cho Java giúp công việc trở nên dễ dàng. Trong **bài hướng dẫn Aspose Email** này, chúng tôi sẽ hướng dẫn bạn mọi thứ cần biết để **trích xuất và lưu tệp đính kèm email** từ một tệp MSG hoặc EML, từng bước một. Khi kết thúc hướng dẫn, bạn sẽ có một chương trình Java sẵn sàng chạy, lấy mọi tệp đính kèm từ một tin nhắn và lưu chúng vào đĩa.
@@ -180,11 +176,3 @@ Lưu tệp đính kèm email là một nhiệm vụ phổ biến trong các ứn
 - [Trích xuất tệp đính kèm email Java với Aspose.Email – Hướng dẫn đầy đủ](/email/java/attachments-handling/)
 - [Trích xuất tệp đính kèm nội tuyến từ tệp Msg Java Aspose Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Aspose Email Java Master Msg Attachments Parsing](/email/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

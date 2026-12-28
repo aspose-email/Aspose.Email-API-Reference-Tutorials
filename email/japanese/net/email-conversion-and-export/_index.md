@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # メールの変換とエクスポートの検討
-
 
 ## 導入
 
@@ -47,11 +40,3 @@ Aspose.Email for .NET を使用して、C# で下書きメールの処理を実�
 C#とAspose.Email for .NETを使用してHTMLメールファイルを作成する方法を学びましょう。ソースコード付きのステップバイステップガイドで、シームレスなメールカスタマイズを実現します。
 ### [メッセージから OFT ファイルを生成する - C# チュートリアル](./generating-oft-files-from-messages-csharp-tutorial/)
 Aspose.Email for .NET を使用して、メッセージからOFTファイルを作成する方法を学びましょう。効率的なメールテンプレート生成のためのソースコード付きのステップバイステップガイドです。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

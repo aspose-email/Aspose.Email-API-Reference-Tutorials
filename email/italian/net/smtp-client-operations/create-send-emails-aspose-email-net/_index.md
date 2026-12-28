@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare e inviare email utilizzando Aspose.Email per .NET: un tutorial completo
 
 ## Introduzione
@@ -186,11 +181,3 @@ A5: Visita il [Forum Aspose](https://forum.aspose.com/c/email/10) per il support
 - **Acquista licenza**Per le funzionalità complete, acquista una licenza su [Acquisto Aspose](https://purchase.aspose.com/buy)
 - **Prova gratuita e licenza temporanea**: Prova Aspose.Email con una prova gratuita o una licenza temporanea disponibile su [Download di Aspose](https://releases.aspose.com/email/net/) E [Licenza temporanea](https://purchase.aspose.com/temporary-license/), rispettivamente.
 - **Supporto**: Per ulteriore assistenza, visitare il [Supporto Aspose](https://support.aspose.com) pagina.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

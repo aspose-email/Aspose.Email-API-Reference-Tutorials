@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเพิ่มเนื้อหา HTML ลงในอีเมล - ตัวอย่าง C#
-
 
 การสื่อสารทางอีเมลได้กลายมาเป็นส่วนสำคัญของการติดต่อสื่อสารทางธุรกิจและส่วนตัวในยุคใหม่ แม้ว่าอีเมลแบบข้อความธรรมดาจะทำหน้าที่ของมันได้ แต่การใส่เนื้อหา HTML ลงในอีเมลสามารถเพิ่มความน่าสนใจและการใช้งานได้อย่างมาก ในบทความนี้ เราจะให้คำแนะนำทีละขั้นตอนอย่างครอบคลุมพร้อมตัวอย่างโค้ดต้นฉบับใน C# เกี่ยวกับวิธีการเพิ่มเนื้อหา HTML ลงในอีเมลโดยใช้ Aspose.Email สำหรับ .NET
 
@@ -88,11 +81,3 @@ client.Send(message);
 
 ### ฉันสามารถหาเอกสารประกอบโดยละเอียดเกี่ยวกับ Aspose.Email สำหรับ .NET ได้จากที่ใด
    คุณสามารถเยี่ยมชมเอกสาร Aspose ได้ที่ [https://reference.aspose.com/อีเมล/เน็ต/](https://reference-aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

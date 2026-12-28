@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come leggere un messaggio di Outlook incorporato da un allegato MAPI utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -204,11 +199,3 @@ Pronti a implementare queste soluzioni? Esplorate subito la libreria Aspose.Emai
 - [Versione di prova gratuita](https://releases.aspose.com/email/net/)
 - [Richiesta di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ορίσετε σημαίες παρακολούθησης σε πρόχειρα MapiMessage χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -162,11 +157,3 @@ A5: Συνήθως περιλαμβάνει τη χρήση του API του As
 - **Άδεια Αγοράς:** [Αγοράστε το Aspose.Email](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή:** [Ξεκινήστε δωρεάν](https://releases.aspose.com/email/net/)
 - **Προσωρινή Άδεια:** [Αίτημα Προσωρινής Πρόσβασης](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

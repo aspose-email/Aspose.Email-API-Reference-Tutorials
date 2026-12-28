@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zarządzanie pocztą elektroniczną w środowisku .NET: importowanie plików EML i konfiguracja protokołu SMTP za pomocą Aspose.Email
 
 ## Wstęp
@@ -161,11 +156,3 @@ A5: Absolutnie. `MailMessage` Klasa ta udostępnia metody edycji tematów, odbio
 - **Wsparcie**: [Forum e-mailowe Aspose](https://forum.aspose.com/c/email/10)
 
 Ten przewodnik zawiera wszystkie narzędzia i informacje potrzebne do rozpoczęcia zarządzania plikami e-mail i konfigurowania klientów SMTP przy użyciu Aspose.Email dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

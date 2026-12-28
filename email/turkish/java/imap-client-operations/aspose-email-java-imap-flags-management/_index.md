@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java ile IMAP Bayraklarını Yönetin: Verimli E-posta Bayrağı Yönetimi
 Günümüzün dijital çağında, etkili e-posta gelen kutusu yönetimi hayati önem taşır. Dikkat gereksinimlerini takip etmek için e-postaları okundu veya okunmadı olarak işaretlemek olsun, bu görevleri manuel olarak halletmek (özellikle büyük hacimler için) göz korkutucu olabilir. **Java için Aspose.E-posta** Uygulamalarınızdaki IMAP ileti bayraklarını yönetmeyi basitleştirir. Bu eğitimde, Aspose.Email kullanarak bu bayrakları sorunsuz bir şekilde nasıl ayarlayıp kaldıracağınızı öğreneceksiniz.
 
@@ -137,11 +132,3 @@ Aspose.Email for Java'yı projelerinize entegre ederek, bir IMAP posta kutusunda
 - **Destek Forumu**: [Aspose E-posta Desteği](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for Java'nın yeteneklerini keşfetmeye hemen başlayın ve e-posta yönetim sürecinizi kolaylaştırın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

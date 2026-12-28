@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 C#에서 보안 POP3 이메일 검색 구현
 
 ## 소개
@@ -169,11 +164,3 @@ for (int i = 0; i < messageList.Count; i++)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
 
 이 포괄적인 가이드를 통해 이제 Aspose.Email for .NET을 사용하여 POP3 클라이언트 연결을 구현하고 최적화할 준비가 되었습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

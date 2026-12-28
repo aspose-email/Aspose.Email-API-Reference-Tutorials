@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nastavit měsíční opakování v úlohách Outlooku pomocí Aspose.Email .NET
 
 ## Zavedení
@@ -193,11 +188,3 @@ Prozkoumejte další funkce Aspose.Email nebo experimentujte s různými pravidl
 - **Fórum podpory:** [Připojte se ke komunitě a získejte pomoc a tipy](https://forum.aspose.com/c/email/10)
 
 Tento tutoriál poskytuje solidní základ pro implementaci měsíčních opakovacích vzorů v úlohách Outlooku pomocí Aspose.Email .NET. Ponořte se hlouběji do dokumentace, abyste prozkoumali další funkce a vylepšili možnosti plánování vaší aplikace!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Načítání EML do MailMessage pomocí Aspose.Email pro .NET: Podrobný návod
 
 ## Zavedení
@@ -99,11 +94,3 @@ public class LoadEmailMessage
         // Definujte cestu k adresáři s dokumenty
         string dataDir = Path.Combine(@"YOUR_DOCUMENT_DIRECTORY\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

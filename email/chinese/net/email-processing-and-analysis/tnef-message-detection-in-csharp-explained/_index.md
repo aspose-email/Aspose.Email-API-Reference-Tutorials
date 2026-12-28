@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 中的 TNEF 消息检测 - 说明
-
 
 本指南将逐步讲解如何使用 Aspose.Email for .NET 库检测 TNEF（传输中性封装格式）邮件。TNEF 是 Microsoft Outlook 用于在电子邮件中封装富文本和附件的一种格式。Aspose.Email for .NET 提供了一套强大的 API 来处理电子邮件和附件，包括 TNEF 邮件。
 
@@ -123,14 +116,3 @@ foreach (var attachment in message.Attachments)
 ## 结论
 
 在本指南中，您学习了如何使用 Aspose.Email for .NET 库检测 TNEF（传输中性封装格式）邮件。TNEF 邮件通常由 Microsoft Outlook 使用，用于在电子邮件中封装富文本和附件。按照本指南中概述的步骤，您可以高效地识别 TNEF 邮件并提取其附件进行进一步处理。
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 Java 이메일에서 사용자 정의 하이퍼링크 렌더링
 
 ## 소개
@@ -179,11 +174,3 @@ Aspose.Email을 사용하여 Java 이메일에서 사용자 지정 하이퍼링�
 - **무료 체험**: [Aspose 이메일 무료 체험판](https://releases.aspose.com/email/java/)
 - **임시 면허**: [임시 면허를 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [Aspose 이메일 커뮤니티](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

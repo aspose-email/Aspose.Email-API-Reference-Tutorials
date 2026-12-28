@@ -14,11 +14,6 @@ url: /vi/java/email-conversion-rendering/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn chuyển đổi và hiển thị email cho Aspose.Email Java
 
 Nếu bạn cần **convert EML to MSG** nhanh chóng và giữ lại mọi tệp đính kèm, chi tiết định dạng và siêu dữ liệu, bạn đã đến đúng nơi. Trong hướng dẫn này, chúng tôi sẽ đi qua các kịch bản phổ biến nhất cho **Aspose.Email conversion**, giải thích tại sao các nhà phát triển chọn thư viện này, và chỉ cho bạn cách hiển thị email dưới dạng HTML hoặc MHTML khi cần. Khi kết thúc, bạn sẽ có thể tích hợp chuyển đổi email đáng tin cậy vào bất kỳ ứng dụng Java nào.
@@ -114,11 +109,3 @@ A: API sao chép mỗi luồng tệp đính kèm vào bộ sưu tập tệp đí
 **Cập nhật lần cuối:** 2026-04-11  
 **Kiểm tra với:** Aspose.Email for Java 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

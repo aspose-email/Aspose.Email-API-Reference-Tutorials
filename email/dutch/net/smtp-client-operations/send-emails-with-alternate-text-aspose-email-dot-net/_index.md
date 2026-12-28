@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mails verzenden met alternatieve tekst met Aspose.Email voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -201,11 +196,3 @@ Klaar om deze oplossing in uw projecten te implementeren? Ga naar de bronnensect
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Nu je de kennis hebt, kun je beginnen met experimenteren met Aspose.Email voor .NET om je e-mailfunctionaliteit te verbeteren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

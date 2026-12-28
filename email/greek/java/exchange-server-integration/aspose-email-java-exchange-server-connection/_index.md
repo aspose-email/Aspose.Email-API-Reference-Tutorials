@@ -65,10 +65,6 @@ url: /el/java/exchange-server-integration/aspose-email-java-exchange-server-conn
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να συνδεθείτε σε Exchange Server με aspose email java
 
 ## Εισαγωγή
@@ -215,11 +211,3 @@ A: Όχι. Το Aspose.Email λειτουργεί ανεξάρτητα από τ
 - [Πώς να δημιουργήσετε μια παρουσία EWSClient χρησιμοποιώντας Aspose.Email for Java: Οδηγός ενσωμάτωσης Exchange Server](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Αποτελεσματική Σύνδεση και Λίστα Μηνυμάτων Exchange χρησιμοποιώντας Aspose.Email for Java: Ένας Πλήρης Οδηγός](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Πώς να συνδεθείτε και να στείλετε Emails μέσω Exchange Server χρησιμοποιώντας Java με Aspose.Email](/email/java/exchange-server-integration/connecting-sending-emails-exchange-server-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie zarządzania plikami PST programu Outlook za pomocą Aspose.Email dla platformy .NET
 
 ## Wstęp
@@ -185,11 +180,3 @@ Zachęcamy Cię do wdrożenia zdobytej dziś wiedzy i odkrycia pełnego potencja
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
 
 Wykorzystując Aspose.Email dla .NET, możesz przejąć kontrolę nad zarządzaniem plikami Outlook PST i zintegrować potężne funkcje poczty e-mail ze swoimi aplikacjami. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

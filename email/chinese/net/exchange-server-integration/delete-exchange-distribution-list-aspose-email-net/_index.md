@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 删除 Exchange 分发列表
 
 ## 介绍
@@ -162,11 +157,3 @@ client.Dispose();
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 探索这些资源以获取有关使用方面的更多详细信息和支持 **Aspose.Email .NET** 有效地。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

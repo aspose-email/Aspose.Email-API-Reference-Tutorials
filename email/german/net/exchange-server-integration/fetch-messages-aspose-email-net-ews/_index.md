@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So rufen Sie Nachrichten vom Exchange-Webdienst mit Aspose.Email .NET ab
 
 ## Einführung
@@ -201,11 +196,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Email für .NET effekti
 - **Support-Forum:** [Aspose E-Mail-Support](https://forum.aspose.com/c/email/10)
 
 Mit dieser Anleitung sind Sie nun in der Lage, eine robuste Lösung zum Abrufen von Nachrichten von einem Exchange-Server mit Aspose.Email in .NET zu implementieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guide C# : Vérification du chiffrement des messages
-
 
 À l'ère du numérique, la sécurité des informations sensibles est primordiale. Le chiffrement joue un rôle essentiel pour protéger les données des regards indiscrets. Si vous êtes développeur .NET et que vous utilisez des e-mails, vous serez ravi d'apprendre qu'Aspose.Email propose des outils performants pour faciliter le chiffrement des messages. Dans ce guide, nous vous expliquerons étape par étape comment vérifier le chiffrement des messages avec Aspose.Email pour .NET. Alors, c'est parti !
 
@@ -164,11 +157,3 @@ Oui, Aspose.Email vous permet de crypter de manière sélective certaines partie
 ### Où puis-je trouver plus d'informations sur Aspose.Email pour .NET ?
 
 Pour des informations plus détaillées, des exemples et de la documentation, visitez le [Documentation Aspose.Email pour .NET](https://reference.aspose.com/email/net) page.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Toplantı İstekleri Nasıl Oluşturulur ve Gönderilir: Adım Adım Kılavuz
 
 ## giriiş
@@ -206,11 +201,3 @@ Bu çözümü projelerinize uygulamaya hazır mısınız? Deneyin ve iş akış�
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/email/10) 
 
 Uygulamalarınızda toplantıları ve iletişimleri yönetme şeklinizi dönüştürmek için bugün Aspose.Email'i keşfetmeye başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här läser du ett inbäddat Outlook-meddelande från en MAPI-bilaga med hjälp av Aspose.Email för .NET
 
 ## Introduktion
@@ -204,11 +199,3 @@ Redo att implementera dessa lösningar? Dyk ner i Aspose.Email-biblioteket idag!
 - [Gratis provversion](https://releases.aspose.com/email/net/)
 - [Ansökan om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

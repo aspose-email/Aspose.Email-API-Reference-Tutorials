@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء ملاحظات Outlook وإدارتها باستخدام Aspose.Email لـ Java
 
 ## مقدمة
@@ -193,11 +188,3 @@ MapiNote note2 = (MapiNote) note.toMapiMessageItem();
 - **نسخة تجريبية مجانية**:قم بتنزيل المكتبة واختبارها دون قيود من [تجارب مجانية لـ Aspose](https://releases.aspose.com/email/java/)
 - **رخصة مؤقتة**:تقدم بطلب للحصول على ترخيص مؤقت على [صفحة ترخيص Aspose](https://purchase.aspose.com/temporary-license/)
 - **يدعم**:انضم إلى المناقشات أو اطلب المساعدة على [منتدى أسبوزي](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

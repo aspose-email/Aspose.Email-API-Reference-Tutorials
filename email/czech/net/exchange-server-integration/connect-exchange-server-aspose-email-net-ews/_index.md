@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Integrace Exchange Serveru s Aspose.Email .NET EWS: Podrobný návod
 
 ## Zavedení
@@ -163,11 +158,3 @@ A: Navštivte [Dokumentace Aspose](https://reference.aspose.com/email/net/) pro 
 - **Stáhnout:** Získejte nejnovější verzi Aspose.Email z [tento odkaz](https://releases.aspose.com/email/net/).
 - **Nákup a licencování:** Prozkoumejte možnosti nákupu nebo si získejte dočasnou licenci [zde](https://purchase.aspose.com/buy) a [zde](https://purchase.aspose.com/temporary-license/), v uvedeném pořadí.
 - **Podpora:** Pokud narazíte na nějaké problémy, obraťte se na fórum podpory na adrese [Podpora Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

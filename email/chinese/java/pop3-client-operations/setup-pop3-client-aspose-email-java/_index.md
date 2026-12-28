@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email 库在 Java 中设置 POP3 客户端
 
 ## 介绍
@@ -160,11 +155,3 @@ for (String str : caps) {
 - **临时执照**： [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 
 有了这些资源，您就可以开始使用 Aspose.Email 在 Java 应用程序中集成和优化电子邮件处理了。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

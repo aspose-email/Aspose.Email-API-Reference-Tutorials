@@ -86,11 +86,6 @@ url: /ja/java/calendar-appointments/java-aspose-email-paginated-appointments/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JavaでAspose.Emailを使用した予定のページング方法
 
 ## はじめに
@@ -353,11 +348,3 @@ while (!pagedAppointmentCol.getLastPage()) {
 - [Aspose.Email Java を使用した Exchange サブフォルダーのページング: 効率的なガイド](/email/java/exchange-server-integration/paginate-exchange-subfolders-aspose-email-java/)
 - [Aspose.Email for Java で Exchange の予定を管理する: 包括的ガイド](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
 - [Aspose.Email で Exchange カレンダーを Java で作成する – 完全ガイド](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

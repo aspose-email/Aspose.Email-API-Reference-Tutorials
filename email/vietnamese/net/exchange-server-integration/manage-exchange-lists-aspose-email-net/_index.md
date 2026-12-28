@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách quản lý danh sách phân phối Exchange bằng Aspose.Email cho .NET
 
 Trong thế giới kỹ thuật số phát triển nhanh như hiện nay, việc quản lý danh sách phân phối email hiệu quả là rất quan trọng đối với các tổ chức dựa vào các công cụ truyền thông như Microsoft Exchange Server. Cho dù bạn là chuyên gia CNTT hay nhà phát triển muốn hợp lý hóa quy trình làm việc của mình, việc tích hợp Aspose.Email cho .NET có thể đơn giản hóa quy trình này đáng kể. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách kết nối với máy chủ Exchange, tạo và cấu hình danh sách phân phối và quản lý các thành viên của chúng bằng Aspose.Email cho .NET.
@@ -187,11 +182,3 @@ Sẵn sàng để tìm hiểu sâu hơn? Hãy thử triển khai giải pháp n�
 - **Mua**: Hãy cân nhắc mua giấy phép sử dụng lâu dài tại [Mua Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử 30 ngày từ [Dùng thử miễn phí Aspose](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời**: Nộp đơn xin cấp giấy phép tạm thời tại [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して代替テキスト付きのメールを送信する: 包括的なガイド
 
 ## 導入
@@ -201,11 +196,3 @@ Aspose.Email for .NET を使用して電子メールを送信する場合は、�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 知識が身についたので、Aspose.Email for .NET を試して、メール機能を強化してみましょう。コーディングを楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

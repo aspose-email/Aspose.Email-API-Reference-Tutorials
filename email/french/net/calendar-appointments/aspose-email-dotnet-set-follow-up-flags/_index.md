@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment définir des indicateurs de suivi dans les brouillons MapiMessage avec Aspose.Email pour .NET
 
 ## Introduction
@@ -162,11 +157,3 @@ A5 : Cela implique généralement l'utilisation de l'API d'Aspose.Email pour cr
 - **Licence d'achat :** [Acheter Aspose.Email](https://purchase.aspose.com/buy)
 - **Essai gratuit :** [Commencez gratuitement](https://releases.aspose.com/email/net/)
 - **Licence temporaire :** [Demander un accès temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

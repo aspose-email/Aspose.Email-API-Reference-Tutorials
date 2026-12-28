@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email Java 掌握 IMAP 標誌：高效率的電子郵件標誌管理
 在當今的數位時代，高效的電子郵件收件匣管理至關重要。無論是將電子郵件標記為已讀還是未讀以追蹤關注需求，手動處理這些任務（尤其是處理大量郵件時）都可能令人望而生畏。 **Aspose.Email for Java** 簡化應用程式中 IMAP 訊息標誌的管理。在本教學中，您將學習如何使用 Aspose.Email 無縫設定和移除這些標誌。
 
@@ -137,11 +132,3 @@ client.removeMessageFlags(1, ImapMessageFlags.isRead());
 - **支援論壇**： [Aspose 電子郵件支持](https://forum.aspose.com/c/email/10)
 
 立即開始探索 Aspose.Email for Java 的功能並簡化您的電子郵件管理流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

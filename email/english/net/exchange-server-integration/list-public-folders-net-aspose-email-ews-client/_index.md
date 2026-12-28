@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to List Public Folders in .NET Using Aspose.Email's EWS Client
 
 ## Introduction
@@ -180,11 +175,3 @@ Ready to implement these solutions? Try the code on your system and explore furt
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
 
 Start managing your public folders with ease using Aspose.Email for .NET and boost your productivity today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

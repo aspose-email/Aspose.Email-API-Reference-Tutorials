@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail ophalen onder de knie krijgen met Aspose.Email voor .NET: uw ultieme IMAP-client en querygids
 
 ## Invoering
@@ -218,11 +213,3 @@ Ontdek meer door andere Aspose.Email-mogelijkheden te integreren of door geavanc
    - Gebruik batchverwerking en efficiënte querystructuren om resources effectief te beheren.
 4. **Wat zijn de alternatieven voor Aspose.Email voor het ophalen van e-mails in .NET?**
    - Denk aan bibliotheken als MailKit of System.Net.Mail, maar Aspose.Email biedt bredere functionaliteit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

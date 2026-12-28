@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้ Aspose.Email .NET: คู่มือครอบคลุมสำหรับส่วนหัวอีเมลแบบกำหนดเองและการกำหนดค่า SMTP
 
 ## การแนะนำ
@@ -185,11 +180,3 @@ A: พวกเขาให้ความยืดหยุ่นในกา�
 - **ทดลองใช้งานฟรี**- [เริ่มต้นด้วยใบอนุญาตฟรี](https://releases.aspose.com/email/net/)
 - **ใบอนุญาตชั่วคราว**- [สมัครขอเข้าใช้ชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่มอีเมล์ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

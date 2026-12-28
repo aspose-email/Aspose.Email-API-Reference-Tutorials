@@ -8,12 +8,6 @@ url: /zh-hant/java/customizing-email-headers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 電子郵件中加入標頭 (使用 Aspose.Email)
 
 電子郵件標頭是任何訊息不可見的骨幹，告訴郵件伺服器與用戶端*誰發送、如何路由以及如何處理*。如果您需要**在 Java 電子郵件中加入標頭**——無論是提升投遞率、插入追蹤資料，或符合企業標準——Aspose.Email for Java 為您提供乾淨、程式化的方式。在本教學中，我們將逐步說明最常見的情境，從設定 `Priority` 等標準欄位，到插入自訂 `X‑` 標頭，甚至套用 DKIM 簽章。
@@ -109,11 +103,3 @@ weight: 16
 **最後更新：** 2026-03-31  
 **測試環境：** Aspose.Email for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

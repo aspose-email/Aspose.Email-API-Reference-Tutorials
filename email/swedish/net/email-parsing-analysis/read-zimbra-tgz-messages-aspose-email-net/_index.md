@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Effektiv läsning av Zimbra TGZ-e-postmeddelanden med Aspose.Email för .NET
 
 ## Introduktion
@@ -169,11 +164,3 @@ Redo att implementera? Börja förbättra dina e-posthanteringslösningar idag!
 - **Gratis provperiod och tillfällig licens**Få åtkomst till testversioner på [Aspose-utgåvor](https://releases.aspose.com/email/net/)
 
 Dyk ner i e-posthanteringens värld med Aspose.Email för .NET och omvandla dina datahanteringsmöjligheter!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

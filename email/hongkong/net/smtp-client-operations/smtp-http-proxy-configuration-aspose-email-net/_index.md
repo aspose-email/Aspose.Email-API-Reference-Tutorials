@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email 在 .NET 中為 SMTP 設定 HTTP 代理
 ## 介紹
 以程式設計方式發送電子郵件對於企業和開發人員至關重要，尤其是在網路限制需要使用代理的情況下。本指南將指導您在 .NET 應用程式中使用 Aspose.Email 庫設定 HTTP 代理，確保即使在受限網路環境下也能實現無縫的電子郵件通訊。
@@ -148,11 +143,3 @@ mailMessage.Dispose();
 - [免費試用](https://releases.aspose.com/email/net/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [社區支持](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@ weight: 10
 url: /net/email-attachment-handling/extracting-embedded-attachments-from-msg-files-using-csharp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extracting Embedded Attachments from MSG Files using C#
-
 
 ## Introduction to Embedded Attachments
 
@@ -111,11 +104,3 @@ Yes, Aspose.Email is a commercial library. You can find detailed licensing infor
 ### Where can I find more examples and documentation?
 
 You can find detailed examples and documentation on using Aspose.Email for .NET in the [documentation](https://reference.aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

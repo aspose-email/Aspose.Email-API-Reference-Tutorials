@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraction des pièces jointes d'un e-mail - Procédure pas à pas en C#
-
 
 ## Introduction à l'extraction des pièces jointes d'un e-mail – Procédure pas à pas C# avec Aspose.Email pour .NET
 
@@ -122,11 +115,3 @@ Aspose.Email prend en charge .NET Framework et .NET Core.
 ### Où puis-je trouver plus d'informations sur Aspose.Email ?
 
 Pour une documentation détaillée et des exemples, reportez-vous au [Documentation Aspose.Email](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

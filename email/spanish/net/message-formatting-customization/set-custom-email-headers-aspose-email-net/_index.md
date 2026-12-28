@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo configurar encabezados de correo electrónico personalizados con Aspose.Email para .NET: una guía completa
 
 ## Introducción
@@ -172,11 +167,3 @@ R: ¡Por supuesto! Puedes agregar archivos adjuntos usando el `Attachments.Add()
 - **Apoyo**: [Foro de correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
 
 Con esta guía, estarás bien preparado para gestionar encabezados de correo electrónico personalizados con Aspose.Email para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

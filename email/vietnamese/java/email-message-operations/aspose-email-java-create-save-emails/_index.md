@@ -62,11 +62,6 @@ url: /vi/java/email-message-operations/aspose-email-java-create-save-emails/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý Email chuyên nghiệp trong Java với Aspose.Email: Tạo và Lưu Email một cách Dễ dàng
 
 ## Giới thiệu
@@ -271,11 +266,3 @@ A: Aspose.Email cho Java hỗ trợ JDK 8 đến JDK 21; JDK 16+ được 
 - [Tạo và Cấu hình Tin nhắn Email với Aspose.Email cho Java: Hướng dẫn Toàn diện](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)
 - [Cách tải và lưu file EML trong Java với Aspose.Email: Hướng dẫn đầy đủ](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [Chuyển đổi EML sang MSG bằng Aspose.Email cho Java: Hướng dẫn Toàn diện](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -69,11 +69,6 @@ url: /ko/java/calendar-appointments/master-appointment-management-aspose-email-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java를 사용한 마스터 약속 관리: EWS API 통합에 대한 포괄적인 가이드
 
 ## 소개
@@ -272,12 +267,3 @@ A: 물론입니다 – 엔터프라이즈 환경을 위해 설계되었으며 �
 - [Aspose.Email을 사용한 Exchange 캘린더 Java 생성 – 완전 가이드](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
 - [Aspose.Email for Java로 캘린더 항목 생성 및 저장 마스터](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [Aspose.Email for Java로 캘린더 공유 초대 만들기](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

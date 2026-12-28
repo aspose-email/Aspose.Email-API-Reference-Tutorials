@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Email Automation: Åtkomst till och manipulera Outlook MAPI-egenskaper med Aspose.Email Java
 
 ## Introduktion
@@ -204,11 +199,3 @@ Genom att följa den här handledningen har du lärt dig hur du effektivt kommer
    - Aspose.Email fokuserar främst på Microsoft Outlook MSG-filer.
 5. **Hur kan jag integrera detta i befintliga system?**
    - Använd API:er för att ansluta till CRM eller andra plattformar och utnyttja Javas integrationsmöjligheter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

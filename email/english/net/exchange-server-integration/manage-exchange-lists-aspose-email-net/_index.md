@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Manage Exchange Distribution Lists with Aspose.Email for .NET
 
 In today's fast-paced digital world, managing email distribution lists effectively is crucial for organizations that rely on communication tools like Microsoft Exchange Server. Whether you're an IT professional or a developer looking to streamline your workflow, integrating Aspose.Email for .NET can simplify this process significantly. This comprehensive guide will walk you through connecting to an Exchange server, creating and configuring distribution lists, and managing their members using Aspose.Email for .NET.
@@ -192,11 +187,3 @@ Ready to dive deeper? Try implementing this solution in a test environment today
 - **Purchase**: Consider purchasing a license for long-term use at [Aspose Purchase](https://purchase.aspose.com/buy)
 - **Free Trial**: Start with a 30-day trial from [Aspose Free Trial](https://releases.aspose.com/email/net/)
 - **Temporary License**: Apply for a temporary license at [Aspose Temporary License](https://purchase.aspose.com/temporary-license/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

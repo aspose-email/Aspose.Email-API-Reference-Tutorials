@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Átfogó útmutató az IMAP levelezés kezeléséhez Java nyelven az Aspose.Email segítségével
 
 mai digitális környezetben az e-mailek hatékony, programozással történő kezelése elengedhetetlen a fejlesztők és a vállalkozások számára egyaránt. Az e-mail munkafolyamatok automatizálásához vagy az e-mail funkciók alkalmazásokba való integrálásához hatékony eszközökre van szükség. Ez az útmutató részletesen bemutatja az Aspose.Email Java-ban való használatát IMAP-mappák létrehozásához, kezeléséhez és a velük való interakcióhoz.
@@ -216,11 +211,3 @@ Ez az útmutató azt mutatta be, hogyan használható az Aspose.Email Java-ban a
    - Kötegelt feldolgozás implementálása és a kapcsolatok újrafelhasználásának optimalizálása.
 5. **Alkalmas az Aspose.Email vállalati alkalmazásokhoz?**
    - Igen, úgy tervezték, hogy az üzleti igényekhez igazodjon, és számos fejlett funkciót támogat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

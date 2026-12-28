@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment extraire les pièces jointes des fichiers PST d'Outlook avec Aspose.Email .NET : guide étape par étape
 
 ## Introduction
@@ -173,11 +168,3 @@ Explorez le [Documentation Aspose](https://reference.aspose.com/email/net/) et d
 - **Soutien**: Visitez le [Forum Aspose](https://forum.aspose.com/c/email/10) pour le soutien et les discussions communautaires.
 
 Grâce à ce guide complet, vous êtes désormais équipé pour extraire efficacement les pièces jointes de fichiers PST avec Aspose.Email .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

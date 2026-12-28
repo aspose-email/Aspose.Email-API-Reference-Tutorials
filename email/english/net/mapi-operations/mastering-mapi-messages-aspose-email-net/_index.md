@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master MAPI Messages with Aspose.Email for .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -213,11 +208,3 @@ Next steps include experimenting with different functionalities of Aspose.Email 
 
 - **Documentation:** [Aspose.Email for .NET Documentation](https://reference.aspose.com/email/net/)
 - **Download:** [Aspose.Email Releases](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

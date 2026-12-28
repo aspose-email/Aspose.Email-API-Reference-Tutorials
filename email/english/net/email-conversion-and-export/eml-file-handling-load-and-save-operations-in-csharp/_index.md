@@ -7,14 +7,7 @@ weight: 13
 url: /net/email-conversion-and-export/eml-file-handling-load-and-save-operations-in-csharp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EML File Handling - Load and Save Operations in C#
-
 
 ## Introduction to EML Files
 
@@ -158,11 +151,3 @@ Yes, Aspose.Email allows you to load multiple EML files in batches, making it co
 ### Is Aspose.Email suitable for commercial projects?
 
 Yes, Aspose.Email is a versatile library suitable for both personal and commercial projects, offering powerful features for email manipulation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sorunsuz E-posta Entegrasyonu için Aspose.Email Kullanarak .NET'te Bir Google Test Kullanıcısı Nasıl Başlatılır
 
 ## giriiş
@@ -200,11 +195,3 @@ Daha fazla keşif için Aspose.Email'in kapsamlı özelliklerini daha derinlemes
 - Destek: [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET ile yolculuğunuza bugün başlayın ve e-posta entegrasyonunda yeni olanakların kilidini açın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

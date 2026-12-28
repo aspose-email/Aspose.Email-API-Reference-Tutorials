@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET ile E-posta Yönetiminde Ustalaşın: IMAP Posta Kutularında Özel Bayraklar Oluşturun, Ekleyin ve Yönetin
 
 Günümüzün hızlı dijital dünyasında, e-postaları bir IMAP sunucusu aracılığıyla etkin bir şekilde yönetmek hem bireyler hem de işletmeler için hayati önem taşır. Bu eğitim, bir IMAP posta kutusu içindeki e-posta mesajlarında özel bayraklar oluşturmak, eklemek ve yönetmek için Aspose.Email for .NET'in gücünden yararlanmanız konusunda size rehberlik eder. İster e-posta iş akışınızı otomatikleştirin ister sorunsuz iletişimi sağlayın, bu kılavuz pratik örneklerle kapsamlı adımlar sunar.
@@ -206,11 +201,3 @@ A5: Ziyaret edin [Aspose.Email .NET belgeleri](https://reference.aspose.com/emai
 - **Destek Forumu**: [Aspose E-posta Desteği](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET ile e-posta yönetiminde ustalaşma yolculuğunuza başlayın ve kuruluşunuzda e-postaları yönetme biçiminizi değiştirin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Легко конвертируйте EML в MSG с помощью Aspose.Email для .NET: пошаговое руководство
 
 ## Введение
@@ -171,11 +166,3 @@ eml.Save(outputPath, SaveOptions.DefaultMsgUnicode);
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 С этим руководством вы будете хорошо подготовлены к эффективному управлению и конвертации файлов электронной почты с помощью Aspose.Email для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

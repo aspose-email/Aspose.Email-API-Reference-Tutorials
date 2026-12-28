@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet a konfigurovat e-mailové zprávy pomocí Aspose.Email pro Javu
 
 ## Zavedení
@@ -174,11 +169,3 @@ Prozkoumejte více pomocí těchto odkazů:
 - **Podpora**: [E-mailové fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Doufáme, že vám tento tutoriál pomohl. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

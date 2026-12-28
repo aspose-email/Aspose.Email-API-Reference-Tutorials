@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET'te Ustalaşma: ImapClient'ı Kurma ve E-postaları PST Dosyalarından Geri Yükleme
 
 ## giriiş
@@ -163,11 +158,3 @@ E-posta otomasyon becerilerinizi bir üst seviyeye taşımaya hazır mısınız?
 - **Ücretsiz Deneme**: [Ücretsiz Denemeye Başlayın](https://releases.aspose.com/email/net/)
 - **Geçici Lisans**: [Şimdi Talep Edin](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose E-posta Desteği](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

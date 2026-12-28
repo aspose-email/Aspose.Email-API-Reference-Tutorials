@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MIME संदेश आईडी सूचीबद्ध करने के लिए Aspose.Email के साथ .NET IMAP क्लाइंट को कैसे कार्यान्वित करें
 
 ## परिचय
@@ -184,11 +179,3 @@ Aspose.Email के साथ काम करते समय प्रदर�
 - [निःशुल्क परीक्षण पहुँच](https://releases.aspose.com/email/net/)
 - [अस्थायी लाइसेंस जानकारी](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

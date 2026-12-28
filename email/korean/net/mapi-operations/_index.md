@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java용 MAPI 메시지 및 속성 튜토리얼
 
 Java 개발자를 위한 Aspose.Email의 상세한 튜토리얼을 통해 MAPI 메시지 조작을 마스터하세요. 이 단계별 가이드는 MAPI 속성 사용 방법, 연락처, 작업, 메모 등 Outlook 호환 항목 생성 및 수정 방법, 그리고 MAPI 속성을 활용한 고급 메시지 사용자 지정 구현 방법을 보여줍니다. 각 튜토리얼은 Outlook 항목의 기본 메시지 형식을 다루는 실용적인 Java 코드 예제를 제공하여 메시지 속성에 직접 액세스해야 하는 특수 이메일 애플리케이션을 구축하는 데 도움을 줍니다.
@@ -129,11 +124,3 @@ Aspose.Email for .NET을 사용하여 Exchange 서버에서 확장 이메일 속
 - [Aspose.Email 포럼](https://forum.aspose.com/c/email)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

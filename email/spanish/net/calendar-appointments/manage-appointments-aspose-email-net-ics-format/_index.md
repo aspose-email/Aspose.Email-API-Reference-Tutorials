@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear y gestionar citas en formato ICS con Aspose.Email para .NET
 
 ## Introducción
@@ -196,11 +191,3 @@ A5: Asegúrese de que la ruta del archivo sea correcta, que el formato del archi
 - **Apoyo**: [Foro Aspose - Sección de correo electrónico](https://forum.aspose.com/c/email/10)
 
 Con esta guía completa, estará bien preparado para implementar y gestionar citas ICS con Aspose.Email para .NET. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

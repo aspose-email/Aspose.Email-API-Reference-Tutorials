@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إزالة علامة المتابعة في رسائل البريد الإلكتروني في Outlook باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -172,11 +167,3 @@ mapi.Save(outputDir + "RemoveFollowUpflag_out.msg");
 - **نسخة تجريبية مجانية**:ابدأ بالتجربة في [تجارب مجانية لـ Aspose](https://releases.aspose.com/email/net/).
 - **رخصة مؤقتة**:اطلب هنا: [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:انضم إلى المناقشات على [منتدى أسبوزي](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

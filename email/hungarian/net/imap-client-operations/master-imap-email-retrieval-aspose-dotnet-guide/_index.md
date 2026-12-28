@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP e-mail lekérés elsajátítása az Aspose.Email .NET segítségével: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -171,11 +166,3 @@ A5: Csak a szükséges adatokat kérje le, szűrők segítségével szűkítse a
 - **Támogatási fórum**: [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10) 
 
 Ezekkel az anyagokkal felkészült leszel arra, hogy elkezdhesd használni az Aspose.Emailt .NET projektjeidhez. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -53,10 +53,6 @@ url: /zh/java/advanced-email-attachments/embedding-images-as-attachments/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在电子邮件中嵌入图像（使用 Aspose.Email for Java）
 
 将图像直接嵌入 HTML 电子邮件不仅使信息看起来更精致，还 **降低了电子邮件附件大小**，因为图像成为 MIME 正文的一部分，而不是单独的文件。在本教程中，您将学习如何 **创建带图像的电子邮件**，使用 CID 引用嵌入图像，并应用最佳实践技巧来 **优化电子邮件图像**，以确保最终负载远低于典型邮箱限制。
@@ -186,10 +182,3 @@ client.send(message);
 - [使用 Aspose.Email 管理电子邮件附件大小限制](/email/java/advanced-email-attachments/managing-large-attachments/)
 - [构建发送电子邮件附件（Aspose Email Java）](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
 - [如何使用 Aspose.Email for Java 从 msg 文件中提取附件](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

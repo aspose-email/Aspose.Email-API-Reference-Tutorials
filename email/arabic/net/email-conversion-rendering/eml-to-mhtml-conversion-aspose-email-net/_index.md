@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تنفيذ تحويل EML إلى MHTML باستخدام Aspose.Email لـ .NET: دليل شامل
 
 ## مقدمة
@@ -143,11 +138,3 @@ eml.Save(mhtmlOutputPath, SaveOptions.DefaultMhtml);
 - **منتدى الدعم:** [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
 
 ابدأ بتجربة Aspose.Email اليوم وقم بتبسيط عمليات التعامل مع البريد الإلكتروني لديك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanuj zarządzanie zadaniami w .NET: Utwórz MapiTask z miesięczną powtarzalnością przy użyciu Aspose.Email
 
 ## Wstęp
@@ -187,11 +182,3 @@ Dzięki temu samouczkowi nauczyłeś się, jak wykorzystać Aspose.Email dla .NE
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
 
 Integrując Aspose.Email dla .NET ze swoim projektem, możesz usprawnić procesy zarządzania zadaniami. Spróbuj wdrożyć te funkcje już dziś, aby zobaczyć korzyści z pierwszej ręki!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

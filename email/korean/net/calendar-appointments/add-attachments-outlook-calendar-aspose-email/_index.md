@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Outlook 일정 이벤트에 첨부 파일을 추가하는 방법
 
 ## 소개
@@ -168,11 +163,3 @@ Aspose.Email은 다양한 이메일 클라이언트를 지원하지만, 특정 �
 - **지원하다**: [Aspose 이메일 포럼](https://forum.aspose.com/c/email/10)
 
 이 솔루션을 애플리케이션에 구현할 때 추가 지원과 정보를 제공하는 다음 리소스를 살펴보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

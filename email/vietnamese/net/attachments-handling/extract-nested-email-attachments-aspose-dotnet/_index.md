@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách trích xuất các tệp đính kèm email lồng nhau bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -188,11 +183,3 @@ Hãy hành động ngay hôm nay và bắt đầu triển khai các giải pháp
 
 5. **Có giới hạn về kích thước email mà tôi có thể xử lý bằng phương pháp này không?**
    - Mặc dù Aspose.Email rất mạnh mẽ, nhưng những email rất lớn có thể yêu cầu các chiến lược quản lý bộ nhớ bổ sung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

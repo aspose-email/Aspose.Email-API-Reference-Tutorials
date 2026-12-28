@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az e-mail automatizálás elsajátítása: Az Aspose.Email .NET megvalósítása
 
 ## Bevezetés
@@ -163,11 +158,3 @@ Készen állsz, hogy alkalmazásaidat a következő szintre emeld? Próbáld ki 
 - [Ingyenes próbaverzió letöltése](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

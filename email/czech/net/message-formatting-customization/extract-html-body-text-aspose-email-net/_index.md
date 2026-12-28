@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrahujte HTML tělo textu jako prostý text pomocí Aspose.Email .NET pro zpracování e-mailových dat
 
 ## Zavedení
@@ -149,11 +144,3 @@ Jste připraveni posunout svůj projekt dál? Prozkoumejte další funkce v [Dok
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Vydejte se na svou cestu s Aspose.Email .NET ještě dnes a zefektivnite své úkoly zpracování e-mailů!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

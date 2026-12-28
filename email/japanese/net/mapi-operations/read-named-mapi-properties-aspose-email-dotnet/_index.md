@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して名前付き MAPI プロパティを読み取る方法
 
 ## 導入
@@ -158,11 +153,3 @@ Aspose.Email for .NET を使用する場合:
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 名前付きMAPIプロパティの読み取りテクニックを習得すれば、複雑なメール処理タスクを効率的に処理できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

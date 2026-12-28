@@ -80,10 +80,6 @@ url: /hu/java/attachments-handling/aspose-email-java-tnef-attachments-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Az add attachment to eml és convert msg to eml java elsajátítása az Aspose.Email Java-val: TNEF és e‑mail mellékletek kezelése  
 
 ## Gyors válaszok
@@ -271,13 +267,6 @@ A: Természetesen. Iterálj a fájlokon, alkalmazd a fent bemutatott konverziós
 - [Hogyan adjunk hozzá Aspose.Email Maven függőséget és nyerjük ki az e‑mail melléklet tartalomleírásait (Java)](/email/java/attachments-handling/retrieve-email-attachment-content-descriptions-aspose-email-java/)
 - [E‑mail mellékletek kinyerése Java‑val az Aspose.Email‑del – Teljes útmutató](/email/java/attachments-handling/)
 
-
-
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -286,10 +275,3 @@ A: Természetesen. Iterálj a fájlokon, alkalmazd a fent bemutatott konverziós
     <classifier>jdk16</classifier>
 </dependency>
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

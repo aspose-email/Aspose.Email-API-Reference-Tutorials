@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して IMAP 機能を取得する: ステップバイステップ ガイド
 
 ## 導入
@@ -139,11 +134,3 @@ Aspose.Email を使用する際のアプリケーション パフォーマンス
 - [無料トライアルと一時ライセンス](https://releases.aspose.com/email/net/)
 
 さらにサポートが必要な場合は、Asposeサポートフォーラムにお問い合わせください。 [Asposeフォーラム](https://forum.aspose.com/c/email/10)楽しいコーディングを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

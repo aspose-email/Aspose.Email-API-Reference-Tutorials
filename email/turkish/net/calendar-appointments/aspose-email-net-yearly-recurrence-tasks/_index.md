@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET'te Ustalaşma: Yıllık Tekrarlanan Görevler Oluşturma
 
 Aspose.Email for .NET kullanarak yıllık tekrar eden görevler oluşturma konusunda kapsamlı rehbere hoş geldiniz. Bu eğitim, hem deneyimli geliştiriciler hem de yeni başlayanlar için tasarlanmıştır ve uygulamalarınızda tekrar eden görevleri uygulamanıza yardımcı olmak için net talimatlar ve kod örnekleri sağlar.
@@ -168,11 +163,3 @@ Bu çözümü uygulamaya hazır mısınız? Bir sonraki projenizde deneyin!
 - **Geçici Lisans**: Burada talep edin [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 
 Görev yönetimi süreçlerinizi kolaylaştırmak ve uygulamalarınızdaki üretkenliği artırmak için Aspose.Email for .NET'in gücünü benimseyin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

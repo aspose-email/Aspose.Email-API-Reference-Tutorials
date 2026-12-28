@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook PST fájlok elsajátítása az Aspose.Email for .NET segítségével
 
 ## Bevezetés
@@ -204,11 +199,3 @@ V5: Az Aspose.Email támogatja mind az ANSI, mind az Unicode PST fájlokat, de h
 - **Ingyenes próbaverzió:** [Aspose Email ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Fórum - Támogatás és közösségi beszélgetések](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

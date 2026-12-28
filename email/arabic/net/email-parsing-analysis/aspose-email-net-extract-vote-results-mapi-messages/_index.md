@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # استخراج نتائج التصويت من رسائل MAPI باستخدام Aspose.Email لـ .NET
 
 هل ترغب في تبسيط عملية قراءة نتائج التصويت مباشرةً من رسائل البريد الإلكتروني؟ في ظلّ عالم الاتصالات الرقمية اليوم، تُعدّ إدارة الردود وتحليلها بكفاءة أمرًا بالغ الأهمية. سيُرشدك هذا الدليل الشامل إلى كيفية استخدام Aspose.Email لـ .NET لاستخراج معلومات التصويت بسهولة من رسائل MAPI.
@@ -140,11 +135,3 @@ foreach (MapiRecipient recipient in msg.Recipients)
 - **نسخة تجريبية مجانية**: [تجربة مجانية لبريد Aspose الإلكتروني](https://releases.aspose.com/email/net/)
 - **رخصة مؤقتة**: [التقدم بطلب للحصول على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى مجتمع Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

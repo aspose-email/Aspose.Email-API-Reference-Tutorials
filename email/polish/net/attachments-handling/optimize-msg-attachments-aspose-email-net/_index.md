@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optymalizacja załączników MSG poprzez usuwanie właściwości za pomocą Aspose.Email dla .NET
 
 ## Wstęp
@@ -176,11 +171,3 @@ A5: Do korzyści należą rozbudowane wsparcie dla funkcji przetwarzania wiadomo
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Zrób kolejny krok w kierunku opanowania przetwarzania wiadomości e-mail dzięki Aspose.Email for .NET i usprawnij obsługę załączników już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

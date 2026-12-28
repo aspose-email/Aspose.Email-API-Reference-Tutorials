@@ -7,15 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste headers specificeren in C#
-
-
 
 ## Invoering
 
@@ -105,11 +97,3 @@ Absoluut, Aspose.Email voor .NET voorziet in een breed scala aan behoeften voor 
 In de dynamische wereld van e-mailcommunicatie kunnen aangepaste headers een gamechanger zijn en gepersonaliseerde en effectieve interacties mogelijk maken. Met Aspose.Email voor .NET wordt het specificeren van aangepaste headers in C# gestroomlijnd en efficiënt. Door de stappen in deze handleiding te volgen, kunt u de kracht van aangepaste headers benutten om categorisatie, personalisatie en betrokkenheid bij uw e-mailcommunicatie te verbeteren.
 
 Ben je klaar om je e-mailcommunicatie naar een hoger niveau te tillen? Duik dan in de wereld van aangepaste headers met Aspose.Email voor .NET. Door deze techniek onder de knie te krijgen, kun je e-mails versturen die ontvangers aanspreken en een naadloze en boeiende ervaring bieden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

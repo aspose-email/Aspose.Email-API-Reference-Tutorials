@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email का उपयोग करके .NET में साप्ताहिक आवर्ती MapiTasks कैसे बनाएं
 
 ## परिचय
@@ -190,11 +185,3 @@ Aspose.Email की क्षमताओं को और अधिक जा�
 
 **प्रश्न: क्या मैं पुनरावृत्ति पैटर्न को और अधिक अनुकूलित कर सकता हूँ?**
 उत्तर: हां, आप समय-सीमा समायोजित करके विभिन्न पुनरावृत्ति प्रकारों जैसे दैनिक या मासिक का उपयोग कर सकते हैं। `PatternType` की संपत्ति `MapiCalendarRecurrencePattern`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

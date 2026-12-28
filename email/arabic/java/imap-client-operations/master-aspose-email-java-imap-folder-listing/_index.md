@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Email لـ Java: اتصالات IMAP وقوائم المجلدات
 
 **أطلق العنان لإمكانات إدارة البريد الإلكتروني الكاملة باستخدام Aspose.Email لـ Java**
@@ -180,11 +175,3 @@ client.setSecurityOptions(SecurityOptions.Auto); // تحديد خيار الأم
 - [نسخة تجريبية مجانية](https://releases.aspose.com/email/java/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

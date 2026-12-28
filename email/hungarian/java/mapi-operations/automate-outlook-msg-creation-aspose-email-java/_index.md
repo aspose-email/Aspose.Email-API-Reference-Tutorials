@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook üzenetküldés létrehozásának automatizálása az Aspose.Email for Java segítségével
 ## Átfogó útmutató az Outlook üzenetfájlok létrehozásához és kezeléséhez az Aspose.Email for Java segítségével
 ### Bevezetés
@@ -157,11 +152,3 @@ Készen állsz a cselekvésre? Kezdd el alkalmazni a tanultakat még ma!
 - **Aspose.Email letöltése:** [Aspose kiadások](https://releases.aspose.com/email/java/)
 - **Licenc vásárlása:** [Vásároljon most](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió:** [Indítsa el az ingyenes próbaverziót](https://startaspose.com/free-email-trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

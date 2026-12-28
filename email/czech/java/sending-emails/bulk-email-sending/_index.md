@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hromadné odesílání e-mailů pomocí Aspose.Email
-
 
 ## Zavedení
 
@@ -123,7 +116,6 @@ public class BulkEmailSender {
 
 V této příručce jste se naučili, jak odesílat hromadné e-maily pomocí Aspose.Email pro Javu. Můžete si přizpůsobit e-mailové zprávy, přidat příjemce a efektivně je odeslat více příjemcům, což z něj činí cenný nástroj pro e-mailový marketing a komunikaci.
 
-
 ## Často kladené otázky (FAQ)
 
 ### Mohu pomocí Aspose.Email pro Javu odesílat e-maily velkému počtu příjemců?
@@ -140,11 +132,3 @@ V této příručce jste se naučili, jak odesílat hromadné e-maily pomocí As
 
 ### Jak mohu zvládnout nedoručené nebo neúspěšné e-maily při hromadném odesílání?
    Aspose.Email nabízí funkce pro zpracování oznámení o stavu doručení (DSN) a sledování stavu doručení e-mailů. Můžete implementovat logiku pro zpracování odmítnutých nebo neúspěšných e-mailů podle potřeby.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

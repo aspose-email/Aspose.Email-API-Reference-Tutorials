@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kết nối Lịch Exchange bằng Aspose.Email cho Java
 
 ## Giới thiệu
@@ -213,11 +208,3 @@ for (MapiCalendar cal : mapiCalendarList) {
 
 ## Phần kết luận
 Trong suốt hướng dẫn này, chúng tôi đã khám phá cách kết nối với máy chủ Exchange và quản lý các mục lịch bằng Aspose.Email for Java. Bằng cách làm theo các bước này, bạn có thể tích hợp hiệu quả các chức năng lịch Exchange vào các ứng dụng Java của mình, nâng cao năng suất và khả năng tự động hóa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

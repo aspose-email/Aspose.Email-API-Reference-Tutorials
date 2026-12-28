@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용하여 캘린더 및 약속을 위한 주간 반복 작업 만들기
 
 ## 소개
@@ -196,11 +191,3 @@ private static uint GetOccurrenceCount(DateTime start, DateTime endBy, string rr
 - 다양한 반복 패턴을 실험해 보세요.
 - 추가 기능을 알아보려면 Aspose.Email의 다른 기능을 살펴보세요.
 - 이 솔루션을 귀하의 팀이나 조직 내에서 공유하여 영향력을 확대하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

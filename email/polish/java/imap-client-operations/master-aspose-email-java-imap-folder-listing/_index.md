@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Email dla Java: Połączenia IMAP i Listy Folderów
 
 **Odblokuj pełny potencjał zarządzania pocztą e-mail dzięki Aspose.Email dla Java**
@@ -180,11 +175,3 @@ Gotowy podjąć wyzwanie? Zacznij wdrażać już dziś!
 - [Bezpłatna wersja próbna](https://releases.aspose.com/email/java/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

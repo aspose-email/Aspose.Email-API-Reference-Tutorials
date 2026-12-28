@@ -70,15 +70,6 @@ url: /es/java/email-parsing-analysis/check-email-bounce-status-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
-
-
 # Cómo comprobar el estado de rebote con Aspose.Email para Java
 
 ## Introducción
@@ -295,17 +286,8 @@ Ahora tienes un enfoque completo y listo para producción sobre **cómo comproba
 **Probado con:** Aspose.Email for Java 24.12  
 **Autor:** Aspose  
 
-
-
 ## Tutoriales relacionados
 
 - [Cómo cargar mensajes de correo con Aspose.Email para Java: Guía paso a paso](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [Tutoriales de análisis y parsing de correo para Aspose.Email Java](/email/java/email-parsing-analysis/)
 - [Configuración de IMAP Aspose.Email Java: Guía segura de configuración y uso para desarrolladores](/email/java/imap-client-operations/aspose-email-java-imap-setup-usage-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

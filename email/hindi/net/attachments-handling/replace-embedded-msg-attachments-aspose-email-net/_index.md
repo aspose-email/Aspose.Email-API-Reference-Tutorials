@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके एम्बेडेड MSG अनुलग्नकों को कैसे बदलें
 
 ## परिचय
@@ -168,11 +163,3 @@ Aspose.Email लाइब्रेरी की आगे की कार्य
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
 
 Aspose.Email के साथ .NET में ईमेल प्रोसेसिंग में महारत हासिल करने के लिए अपनी यात्रा शुरू करें, और अपने एप्लिकेशन विकास कौशल को अगले स्तर तक ले जाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

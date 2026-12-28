@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een Outlook-agendagebeurtenis met herinnering maken en opslaan met Aspose.Email voor .NET
 
 ## Invoering
@@ -166,11 +161,3 @@ Klaar om je vaardigheden in agendabeheer naar een hoger niveau te tillen? Probee
 - [Steun](https://forum.aspose.com/c/email/10)
 
 Begin vandaag nog aan uw reis naar efficiënt agendabeheer met Aspose.Email voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

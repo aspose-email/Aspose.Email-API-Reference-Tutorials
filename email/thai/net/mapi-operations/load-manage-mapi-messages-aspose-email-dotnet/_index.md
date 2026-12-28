@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # โหลดและจัดการข้อความ MAPI ด้วย Aspose.Email สำหรับ .NET: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -137,11 +132,3 @@ using (PersonalStorage personalStorage = PersonalStorage.Create(outputPath, File
     // สร้างโฟลเดอร์ 'บันทึก' เพื่อจัดเก็บบันทึกของคุณ
     FolderInfo notesFolder = personalStorage.CreatePredefinedFolder("Notes\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

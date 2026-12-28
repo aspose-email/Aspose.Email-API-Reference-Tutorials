@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して VCard 連絡先を作成し保存する方法
 
 ## 導入
@@ -208,11 +203,3 @@ Aspose.Email for .NET を使用する場合は、パフォーマンスを最適�
 
 5. **セットアップ中にエラーが発生した場合はどうすればよいですか?**
    - 正しいバージョンの .NET がインストールされており、Aspose.Email がプロジェクトの依存関係に適切に追加されていることを確認します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

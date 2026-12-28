@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 掌握 .NET 中的電子郵件管理：全面的 ImapClient 指南
 
 ## 介紹
@@ -163,11 +158,3 @@ Aspose 提供全面的文件和社群論壇，用於故障排除和支援。
 ## 資源
 - **文件**： [Aspose.Email文檔](https://reference.aspose.com/email/net/)
 - **下載**： [Aspose.Email 發布](https://releases.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

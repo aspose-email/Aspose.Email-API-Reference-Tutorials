@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Kullanarak Java POP3 E-posta Bağlantısı Nasıl Uygulanır
 
 **giriiş**
@@ -166,11 +161,3 @@ Becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu teknikleri bug
 - [Ücretsiz Deneme](https://releases.aspose.com/email/java/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java에서 Aspose.Email 마스터하기: 계량형 라이선스 및 이메일 처리에 대한 포괄적인 가이드
 
 Aspose.Email for Java 활용에 대한 완벽한 가이드에 오신 것을 환영합니다. 오늘날의 디지털 환경에서 효율적인 이메일 관리는 커뮤니케이션 프로세스를 개선하려는 기업에게 매우 중요합니다. 이 튜토리얼에서는 Aspose.Email for Java를 사용하여 정액제 라이선스를 적용하고 다양한 이메일 작업을 처리하는 방법을 보여줍니다.
@@ -158,11 +153,3 @@ Aspose.Email을 사용할 때 최적의 성능을 보장하려면:
 - **지원하다**: [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for Java로 이메일 관리의 세계로 뛰어들어 오늘 여러분의 애플리케이션에서 새로운 가능성을 열어보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

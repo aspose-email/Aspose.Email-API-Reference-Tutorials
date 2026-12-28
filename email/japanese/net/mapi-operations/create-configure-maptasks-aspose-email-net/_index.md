@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して MapiTasks を作成および構成する
 
 ## 導入
@@ -144,11 +139,3 @@ A5: API またはデータのエクスポート/インポート機能を使用�
 - **サポートフォーラム:** [Aspose Emailコミュニティに参加する](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET でタスクを実装することで、生産性ソリューションを飛躍的に向上させることができます。この強力なツールを今すぐ使いこなし、その可能性を存分にご体験ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

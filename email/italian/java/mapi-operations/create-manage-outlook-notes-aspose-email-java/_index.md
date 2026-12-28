@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crea e gestisci note di Outlook utilizzando Aspose.Email per Java
 
 ## Introduzione
@@ -193,11 +188,3 @@ A questo punto, dovresti avere una solida conoscenza di come creare e leggere le
 - **Prova gratuita**Scarica e prova la libreria senza limitazioni da [Prove gratuite di Aspose](https://releases.aspose.com/email/java/)
 - **Licenza temporanea**: Richiedi una licenza temporanea su [Pagina delle licenze di Aspose](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: Partecipa alle discussioni o chiedi aiuto su [Forum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

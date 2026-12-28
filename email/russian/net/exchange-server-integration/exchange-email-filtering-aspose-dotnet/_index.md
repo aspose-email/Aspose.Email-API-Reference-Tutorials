@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение фильтрации электронной почты с учетом регистра в .NET с помощью Aspose.Email для серверов Exchange
 
 ## Введение
@@ -173,11 +168,3 @@ Aspose.Email для .NET предлагает надежные решения д
 - **Бесплатная пробная версия**: [Попробуйте Aspose.Email](https://releases.aspose.com/email/net/)
 - **Временная лицензия**: [Запросить здесь](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум сообщества Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

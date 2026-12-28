@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lees MBOX-berichtgroottes met Aspose.Email voor .NET: een complete handleiding
 
 ## Invoering
@@ -163,11 +158,3 @@ A5: Dankzij de uitgebreide API is naadloze gegevensuitwisseling en e-mailbeheer 
 - **Ondersteuningsforum:** [Aspose-ondersteuning](https://forum.aspose.com/c/email/10)
 
 Til uw .NET-toepassingen naar een hoger niveau met Aspose.Email voor .NET en begin vandaag nog met het efficiënt verwerken van e-mails!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

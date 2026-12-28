@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Email لـ .NET: إعداد عميل EWS للتكامل مع Exchange Server
 
 ## مقدمة
@@ -205,11 +200,3 @@ IEWSClient client = EWSClient.GetEWSClient("https://your_exchange_server/ews/exc
 - [تنزيل النسخة التجريبية المجانية](https://releases.aspose.com/email/net/)
 - [الحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,15 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 사용자 정의 헤더 지정
-
-
 
 ## 소개
 
@@ -105,11 +97,3 @@ client.Send(message);
 역동적인 이메일 커뮤니케이션 환경에서 사용자 지정 헤더는 효과적인 맞춤형 상호작용을 가능하게 하여 획기적인 변화를 가져올 수 있습니다. Aspose.Email for .NET을 사용하면 C#에서 사용자 지정 헤더를 지정하는 과정이 간소화되고 효율적이 됩니다. 이 가이드에 설명된 단계를 따르면 사용자 지정 헤더의 강력한 기능을 활용하여 이메일 커뮤니케이션 활동의 분류, 개인화 및 참여도를 향상시킬 수 있습니다.
 
 이메일 커뮤니케이션을 한 단계 더 발전시킬 준비가 되었다면 Aspose.Email for .NET을 사용하여 사용자 지정 헤더의 세계로 뛰어들어 보세요. 이 기술을 숙달하면 수신자에게 공감을 불러일으키는 이메일을 전달하고 매끄럽고 매력적인 경험을 제공할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

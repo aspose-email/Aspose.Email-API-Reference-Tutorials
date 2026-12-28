@@ -72,11 +72,6 @@ url: /th/java/attachments-handling/build-send-emails-attachments-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ส่งอีเมล HTML ด้วย Java พร้อมไฟล์แนบโดยใช้ Aspose.Email
 
 ## บทนำ
@@ -287,11 +282,3 @@ Aspose.Email สำหรับ Java มีประโยชน์ในหล�
 - [วิธีส่งอีเมลโดยใช้ Aspose.Email ใน Java: คู่มือฉบับสมบูรณ์สำหรับการดำเนินการ SMTP Client](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [เชี่ยวชาญ Aspose.Email Java: ตั้งค่า Header อีเมลแบบกำหนดเองและส่งอีเมลโดยใช้ SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [วิธีดึงไฟล์แนบจากข้อความอีเมลโดยใช้ Aspose.Email สำหรับ Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة المهام المتكررة اليومية باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -205,11 +200,3 @@ task.Save(@"YOUR_OUTPUT_DIRECTORY\SetRecurrenceEveryDayInterval_out.msg", TaskSa
 
 4. **ماذا يجب أن أفعل إذا لم يتم حفظ المهام بشكل صحيح في Outlook؟**
    تأكد من أن عميل Outlook الخاص بك يدعم مهام MAPI وتحقق من صحة مسار الملف عند الحفظ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

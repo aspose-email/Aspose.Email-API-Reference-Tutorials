@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Google tesztfelhasználó inicializálása .NET-ben az Aspose.Email használatával a zökkenőmentes e-mail integrációhoz
 
 ## Bevezetés
@@ -200,11 +195,3 @@ További kutatás céljából érdemes lehet mélyebben is megismerkedni az Aspo
 - Támogatás: [Aspose Fórum](https://forum.aspose.com/c/email/10)
 
 Induljon el az Aspose.Email for .NET segítségével még ma, és fedezze fel az e-mail integráció új lehetőségeit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

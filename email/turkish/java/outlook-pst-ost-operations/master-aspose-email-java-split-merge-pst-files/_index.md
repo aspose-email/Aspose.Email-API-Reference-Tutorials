@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java'da Ustalaşma: Verimli E-posta Yönetimi için PST Dosyalarını Bölme ve Birleştirme
 
 ## giriiş
@@ -225,11 +220,3 @@ Aspose.Email'in daha gelişmiş özelliklerini keşfedin ve kapsamlı veri çöz
 ## SSS Bölümü
 **S1: Birleştirilen PST'nin bozulmadığından nasıl emin olabilirim?**
 A1: Birleştirmeden önce her zaman kaynak PST dosyalarını doğrulayın. Hataları veya bozulmaları kontrol etmek için Aspose.Email'in doğrulama araçlarını kullanın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

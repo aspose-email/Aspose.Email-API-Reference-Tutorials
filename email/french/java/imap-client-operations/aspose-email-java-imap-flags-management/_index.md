@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtrisez les indicateurs IMAP avec Aspose.Email Java : gestion efficace des indicateurs d'e-mail
 À l'ère du numérique, une gestion efficace des boîtes de réception est cruciale. Qu'il s'agisse de marquer les e-mails comme lus ou non lus pour suivre les besoins d'attention, gérer ces tâches manuellement, surtout pour les gros volumes, peut s'avérer fastidieux. **Aspose.Email pour Java** Simplifie la gestion des indicateurs de messages IMAP dans vos applications. Dans ce tutoriel, vous apprendrez à définir et supprimer ces indicateurs facilement avec Aspose.Email.
 
@@ -137,11 +132,3 @@ En intégrant Aspose.Email pour Java à vos projets, vous pouvez gérer efficace
 - **Forum d'assistance**: [Assistance par e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Commencez à explorer les fonctionnalités d'Aspose.Email pour Java dès aujourd'hui et rationalisez votre processus de gestion des e-mails !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Carregar e acessar arquivos PST do Outlook usando Java com Aspose.Email
 
 ## Introdução
@@ -147,11 +142,3 @@ Neste tutorial, você aprendeu a carregar e acessar arquivos PST do Outlook usan
    - Sim, gerencie vários arquivos PST criando arquivos separados `PersonalStorage` instâncias para cada arquivo e processá-las de forma independente.
 3. **Como posso lidar com arquivos PST grandes sem ficar sem memória?**
    - Implemente estratégias de carregamento lento e otimize seu código para processar dados em pedaços menores em vez de carregar tudo na memória de uma vez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

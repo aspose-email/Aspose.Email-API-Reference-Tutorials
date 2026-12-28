@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # A Google OAuth és Gmail Naptár integrációjának elsajátítása az Aspose.Email for .NET segítségével
 
 ## Bevezetés
@@ -181,11 +176,3 @@ Megtanultad, hogyan valósíthatod meg a Google OAuth hitelesítést és hogyan 
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Kezdje el utazását még ma az Aspose.Email for .NET segítségével, hogy egyszerűsítse e-mail- és naptárműveleteit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

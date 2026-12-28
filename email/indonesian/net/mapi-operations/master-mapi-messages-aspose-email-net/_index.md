@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pesan MAPI dengan Aspose.Email untuk .NET
 
 Di era digital saat ini, manajemen email yang efektif sangat penting untuk komunikasi yang lancar dalam bisnis dan tugas pribadi. Pernahkah Anda perlu membuat email secara terprogram yang menyertakan opsi tindak lanjut atau tombol pemungutan suara tertentu? Tutorial ini akan memandu Anda menggunakan fitur-fitur canggih **Aspose.Email** pustaka dalam .NET untuk mencapai hal itu.
@@ -192,11 +187,3 @@ Ambil langkah berikutnya dengan mengintegrasikan solusi ini ke dalam proyek Anda
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Tingkatkan kemampuan penanganan email Anda dengan Aspose.Email untuk .NET hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

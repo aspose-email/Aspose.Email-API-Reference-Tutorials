@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Email .NET: connetti e gestisci le attività di Exchange con facilità
 
 ## Introduzione
@@ -227,11 +222,3 @@ Ottimizzare le prestazioni è fondamentale quando si gestiscono grandi volumi di
 - Monitorare la latenza della rete e il carico del server per ottimizzare i tempi di risposta.
 
 Implementa queste pratiche per migliorare la scalabilità e l'affidabilità delle tue soluzioni di gestione delle attività.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

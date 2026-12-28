@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email का उपयोग करके .NET में SMTP के लिए HTTP प्रॉक्सी कैसे सेट करें
 ## परिचय
 व्यवसायों और डेवलपर्स के लिए प्रोग्रामेटिक रूप से ईमेल भेजना आवश्यक है, खासकर जब नेटवर्क प्रतिबंधों के लिए प्रॉक्सी का उपयोग करना आवश्यक हो। यह मार्गदर्शिका आपको अपने .NET अनुप्रयोगों में Aspose.Email लाइब्रेरी के साथ HTTP प्रॉक्सी सेट अप करने के बारे में बताएगी, जिससे प्रतिबंधात्मक नेटवर्क के पीछे भी निर्बाध ईमेल संचार सुनिश्चित होगा।
@@ -148,11 +143,3 @@ mailMessage.Dispose();
 - [मुफ्त परीक्षण](https://releases.aspose.com/email/net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [समुदाय का समर्थन](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

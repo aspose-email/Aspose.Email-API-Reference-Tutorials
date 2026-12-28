@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # एक्सचेंज सर्वर एकीकरण के लिए Aspose.Email के साथ .NET EWS कैलेंडर प्रबंधन में महारत हासिल करना
 
 ## परिचय
@@ -215,11 +210,3 @@ public static void CancelAppointment(IEWSClient client, string newCalendarFolder
 ## निष्कर्ष
 
 इस गाइड का पालन करके, अब आपके पास .NET के लिए Aspose.Email का उपयोग करके Exchange Web Services कैलेंडर को कुशलतापूर्वक प्रबंधित करने के लिए उपकरण और ज्ञान है। चाहे वह नई अपॉइंटमेंट बनाना हो, मौजूदा अपॉइंटमेंट अपडेट करना हो या कैलेंडर फ़ोल्डर प्रबंधित करना हो, ये कौशल आपके वर्कफ़्लो को सुव्यवस्थित करने और एंटरप्राइज़ वातावरण में उत्पादकता बढ़ाने में मदद करेंगे। आगे की खोज के लिए, Aspose.Email और EWS की अधिक उन्नत सुविधाओं में गोता लगाने पर विचार करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xử lý tệp đính kèm TNEF trong .NET: Hướng dẫn toàn diện sử dụng Aspose.Email
 
 ## Giới thiệu
@@ -188,11 +183,3 @@ A5: Việc triển khai hiện tại tập trung vào cập nhật hình ảnh. 
 - **Tài liệu**: [Aspose Email cho .NET](https://reference.aspose.com/email/net/)
 - **Tải xuống Thư viện**: [Aspose phát hành](https://releases.aspose.com/email/net/)
 - **Mua giấy phép**: [Mua Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách triển khai SMTP & Tự động hóa cuộc hẹn trong Java bằng Aspose.Email
 
 ## Giới thiệu
@@ -234,11 +229,3 @@ Sau đây là một số trường hợp sử dụng thực tế mà bạn có t
 3. **Giải pháp phần mềm nhân sự**: Nâng cao công cụ nhân sự với chức năng thiết lập cuộc hẹn phỏng vấn hoặc đánh giá hiệu suất tự động.
 
 Bằng cách tận dụng Aspose.Email for Java, bạn có thể sắp xếp hợp lý việc giao tiếp qua email và quản lý cuộc hẹn trong các ứng dụng của mình, giúp quy trình làm việc hiệu quả hơn và nâng cao năng suất.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

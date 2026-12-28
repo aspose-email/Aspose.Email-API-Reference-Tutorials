@@ -16,12 +16,6 @@ url: /ar/java/customizing-email-headers/extracting-and-analyzing-email-headers/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج رؤوس البريد الإلكتروني باستخدام Aspose.Email – Java Tutorial
 
 ## مقدمة لاستخراج وتحليل رؤوس البريد الإلكتروني باستخدام Aspose.Email
@@ -148,11 +142,3 @@ for (Header header : headers) {
 **آخر تحديث:** 2026-04-05  
 **تم الاختبار مع:** Aspose.Email for Java 23.12 (latest at time of writing)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

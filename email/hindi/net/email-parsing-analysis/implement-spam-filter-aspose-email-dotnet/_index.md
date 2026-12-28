@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET का उपयोग करके बायेसियन स्पैम फ़िल्टर लागू करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -221,11 +216,3 @@ Aspose.Email for .NET एक शक्तिशाली लाइब्रे�
 
 **प्रश्न 5: मुझे अपने स्पैम फ़िल्टर डेटाबेस को कितनी बार अपडेट करना चाहिए?**
 नियमित अपडेट यह सुनिश्चित करते हैं कि फ़िल्टर नए प्रकार के स्पैम के अनुकूल हो जाए, तथा समय के साथ इसकी प्रभावशीलता बनी रहे।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

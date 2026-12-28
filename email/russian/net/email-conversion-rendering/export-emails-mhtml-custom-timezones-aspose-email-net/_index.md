@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как экспортировать электронные письма в MHTML с пользовательскими часовыми поясами с помощью Aspose.Email для .NET
 
 ## Введение
@@ -163,11 +158,3 @@ A5: Проверьте пути к файлам, убедитесь, что фо
 - **Бесплатная пробная версия:** [Начать](https://releases.aspose.com/email/net/)
 - **Временная лицензия:** [Подать заявку здесь](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки:** [Поддержка по электронной почте Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

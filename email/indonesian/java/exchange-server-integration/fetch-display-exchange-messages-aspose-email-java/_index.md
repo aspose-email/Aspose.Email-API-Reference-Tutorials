@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengintegrasikan dan Menampilkan Pesan Exchange Menggunakan Aspose.Email untuk Java
 
 ## Perkenalan
@@ -172,11 +167,3 @@ A5: Optimalkan kode Anda dengan mengelola sumber daya secara efisien, seperti me
 - **Uji Coba Gratis:** [Unduhan Email Aspose](https://releases.aspose.com/email/java/)
 - **Lisensi Sementara:** [Ajukan Permohonan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung:** [Forum Aspose](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email을 사용하여 EWS 클라이언트를 관리하는 방법
 
 ## 소개
@@ -164,11 +159,3 @@ URL, 사용자 이름, 비밀번호, 도메인이 정확한지 확인하세요. 
 ## 자원
 - **선적 서류 비치**: [Aspose.Email Java 문서](https://reference.aspose.com/email/java/)
 - **다운로드**: [Java용 Aspose.Email 최신 릴리스](https://releases.aspose.com/email/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

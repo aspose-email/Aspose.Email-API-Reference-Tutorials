@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheers Outlook-e-mailcategorieën met Aspose.Email .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -167,11 +162,3 @@ Klaar om te implementeren? Experimenteer met de meegeleverde codefragmenten en p
 - **Licentie kopen:** [Koop Aspose.Email](https://purchase.aspose.com/buy)
 - **Gratis proefperiode:** [Probeer Aspose.Email gratis](https://releases.aspose.com/email/net/)
 - **Ondersteuningsforum:** [Aspose E-mailondersteuning](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

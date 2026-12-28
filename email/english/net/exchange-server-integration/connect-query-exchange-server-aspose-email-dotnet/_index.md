@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Connect and Query Exchange Server Using Aspose.Email for .NET
 
 Welcome to our comprehensive guide on connecting to the Exchange Web Service (EWS) using Aspose.Email for .NET. This tutorial is perfect for developers seeking to automate email tasks or system administrators aiming to enhance server capabilities.
@@ -189,11 +184,3 @@ To continue your journey with Aspose.Email, explore other features like calendar
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 
 We hope this guide has been helpful. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képek beágyazása e-mailekbe az Aspose.Email for .NET használatával: Átfogó, lépésről lépésre útmutató
 
 Az e-mail marketing a modern üzleti kommunikáció elengedhetetlen része, és az e-mailek vizuálisan vonzóvá tétele jelentősen növelheti az elköteleződési arányokat. Ennek egyik módja a képek közvetlen beágyazása az e-mail tartalmába. Ez az oktatóanyag végigvezeti Önt a képek e-mailekbe ágyazásának folyamatán az Aspose.Email for .NET használatával.
@@ -193,11 +188,3 @@ Néhány kliens alapértelmezés szerint blokkolja a képeket. Győződjön meg 
 - **Ingyenes próbaverzió:** [Ingyenes próbaverzió igénylése](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

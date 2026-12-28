@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Email .NET: Mengambil Email yang Belum Dibaca secara Efisien melalui IMAP
 
 ## Perkenalan
@@ -205,11 +200,3 @@ Untuk lebih meningkatkan keterampilan Anda, pertimbangkan untuk menjelajahi fitu
 
 4. **Apakah mungkin untuk mengunduh lampiran dengan Aspose.Email .NET?**
    - Tentu saja! Anda dapat mengambil dan menyimpan lampiran email menggunakan API Aspose.Email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak połączyć i dołączyć wiadomości e-mail za pomocą Aspose.Email dla .NET
 
 ## Wstęp
@@ -189,11 +184,3 @@ Aby nadal korzystać z funkcji Aspose.Email, warto zapoznać się z dodatkowymi 
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Zapoznaj się z tymi zasobami, aby pogłębić swoją wiedzę i maksymalnie wykorzystać potencjał Aspose.Email w aplikacjach .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

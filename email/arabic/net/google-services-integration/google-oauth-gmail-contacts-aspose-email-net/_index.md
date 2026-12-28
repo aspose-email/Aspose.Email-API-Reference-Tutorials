@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دمج Google OAuth وجهات اتصال Gmail باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -177,11 +172,3 @@ A4: تتضمن المشكلات الشائعة بيانات اعتماد الع�
 - **منتدى الدعم**: [دعم Aspose](https://forum.aspose.com/c/email/10)
 
 باتباع هذا الدليل، يمكنك دمج استرجاع رمز OAuth وتحديثات جهات اتصال Gmail بفعالية في تطبيقات .NET باستخدام Aspose.Email. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

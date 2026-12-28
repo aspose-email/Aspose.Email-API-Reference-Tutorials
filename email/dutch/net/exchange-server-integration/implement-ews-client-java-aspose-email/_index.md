@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementeer de Exchange Web Services (EWS)-client in Java met behulp van Aspose.Email
 
 ## Invoering
@@ -226,11 +221,3 @@ A5: Bezoek [Aspose's tijdelijke licentiepagina](https://purchase.aspose.com/temp
 - **Documentatie:** [Aspose.Email .NET-documentatie](https://reference.aspose.com/email/net/)
 - **Downloaden:** [Aspose.E-mailberichten](https://releases.aspose.com/email/net/)
 - **Aankoop:** [Koop Aspose Email voor .NET-licentie](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

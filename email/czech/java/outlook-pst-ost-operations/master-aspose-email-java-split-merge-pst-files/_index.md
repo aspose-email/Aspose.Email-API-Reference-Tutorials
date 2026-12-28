@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Email Java: Rozdělování a slučování PST souborů pro efektivní správu e-mailů
 
 ## Zavedení
@@ -225,11 +220,3 @@ Prozkoumejte pokročilejší funkce Aspose.Email a zvažte jeho integraci s dal�
 ## Sekce Často kladených otázek
 **Q1: Jak zajistím, aby sloučený soubor PST nebyl poškozen?**
 A1: Před sloučením vždy ověřte zdrojové soubory PST. Použijte ověřovací nástroje Aspose.Email ke kontrole chyb nebo poškození.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

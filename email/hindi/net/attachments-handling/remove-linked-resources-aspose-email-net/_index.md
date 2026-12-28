@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET का उपयोग करके ईमेल संदेश बॉडी से लिंक किए गए संसाधनों को कैसे हटाएं
 
 ## परिचय
@@ -34,7 +29,6 @@
 ### आवश्यक लाइब्रेरी और संस्करण
 - **.NET के लिए Aspose.Email**: संस्करण 21.11 या बाद का संस्करण अनुशंसित है।
   
-
 ### पर्यावरण सेटअप आवश्यकताएँ
 - .NET स्थापित एक विकास वातावरण (उदाहरणार्थ, विजुअल स्टूडियो)।
 - C# प्रोग्रामिंग का बुनियादी ज्ञान.
@@ -146,11 +140,3 @@ foreach (var attachment in mailMessage.Attachments)
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
 
 हमें उम्मीद है कि यह ट्यूटोरियल मददगार रहा होगा। .NET के साथ Aspose.Email का उपयोग करने के बारे में अधिक विस्तृत मार्गदर्शन के लिए संसाधनों और दस्तावेज़ों में गोता लगाने के लिए स्वतंत्र महसूस करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

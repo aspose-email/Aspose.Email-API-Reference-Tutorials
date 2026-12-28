@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maak wekelijks terugkerende taken met Aspose.Email .NET voor Agenda en Afspraken
 
 ## Invoering
@@ -196,11 +191,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u wekelijks terugkerende tak
 - Experimenteer met verschillende herhalingspatronen.
 - Ontdek andere functies van Aspose.Email voor extra functionaliteiten.
 - Deel deze oplossing binnen uw team of organisatie om de impact ervan te vergroten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Toegang tot een andere mailbox met Aspose.Email .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -76,11 +71,3 @@ using Aspose.Email.Clients.Exchange;
 ExchangeClient client = new ExchangeClient(
     "http://MachineName/exchange/Gebruikersnaam\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

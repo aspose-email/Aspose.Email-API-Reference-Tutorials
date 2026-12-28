@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wdrożyć wstępne pobieranie rozmiarów wiadomości .NET przy użyciu Aspose.Email
 
 ## Wstęp
@@ -148,11 +143,3 @@ A5: Tak, jest on zaprojektowany do wydajnej obsługi dużych ilości danych prze
 - **Bezpłatna wersja próbna**: [Wypróbuj za darmo](https://releases.aspose.com/email/net/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum e-mailowe Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

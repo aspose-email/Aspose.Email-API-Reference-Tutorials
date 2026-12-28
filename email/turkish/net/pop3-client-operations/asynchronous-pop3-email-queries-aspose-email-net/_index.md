@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Eşzamansız POP3 E-posta Sorgularını Uygulama
 
 ## giriiş
@@ -174,11 +169,3 @@ Becerilerinizi daha da geliştirmek için bu çözümü diğer sistemlerle enteg
 - **Ücretsiz Deneme**: [Aspose.Email'i Ücretsiz Deneyin](https://releases.aspose.com/email/net/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose E-posta Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

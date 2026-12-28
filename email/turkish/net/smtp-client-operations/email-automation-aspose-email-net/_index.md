@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-posta Otomasyonunda Ustalaşma: Aspose.Email .NET ile Mesajları Bağlama ve Yönetme
 
 ## giriiş
@@ -163,11 +158,3 @@ Sonraki adımlar arasında Aspose.Email tarafından sunulan ekleri yönetme veya
 - **Destek Forumu**: [Aspose E-posta Forumu](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET ile ilgili anlayışınızı ve becerilerinizi derinleştirmek için bu kaynaklardan yararlanın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

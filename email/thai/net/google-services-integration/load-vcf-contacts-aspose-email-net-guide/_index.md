@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีโหลดรายชื่อผู้ติดต่อ VCF โดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -152,11 +147,3 @@ Aspose.Email รองรับชุดอักขระต่างๆ รว
 - **ทดลองใช้งานฟรี**:ทดลองใช้ฟีเจอร์ต่างๆ พร้อมทดลองใช้งานฟรี [ที่นี่](https://releases-aspose.com/email/net/).
 - **ใบอนุญาตชั่วคราว**:ขอใบอนุญาตชั่วคราวเพื่อขยายการเข้าถึง [ที่นี่](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**:เข้าร่วมชุมชนและขอความช่วยเหลือได้ที่ [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

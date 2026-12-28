@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 创建和配置电子邮件
 
 ## 介绍
@@ -174,11 +169,3 @@ message.save(dataDir + "UseMailMessageFeatures_out.eml");
 - **支持**： [Aspose 电子邮件论坛](https://forum.aspose.com/c/email/10)
 
 希望本教程对您有所帮助。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

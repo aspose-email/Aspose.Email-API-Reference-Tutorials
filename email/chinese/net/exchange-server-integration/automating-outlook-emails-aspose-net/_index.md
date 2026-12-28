@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 自动发送 Outlook 电子邮件
 
 ## 介绍
@@ -170,11 +165,3 @@ autlookMsg.Save(dataDir + "/YOUR_OUTPUT_DIRECTORY/" + strMsgFile);
 - **支持论坛**： [Aspose 电子邮件支持](https://forum.aspose.com/c/email/10)
 
 探索这些资源，加深您的理解，并在您的项目中扩展 Aspose.Email 的功能。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

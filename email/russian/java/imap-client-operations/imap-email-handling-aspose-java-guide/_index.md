@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Эффективная обработка электронной почты IMAP в Java с использованием Aspose.Email: руководство по постраничному поиску и отображению
 
 ## Введение
@@ -166,11 +161,3 @@ for (ImapMessageInfo message : messages) {
 - **Бесплатная пробная версия**: [Бесплатные пробные версии Aspose](https://releases.aspose.com/email/java/)
 - **Временная лицензия**: [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

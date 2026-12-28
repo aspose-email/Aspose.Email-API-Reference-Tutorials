@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके AND/OR तर्क के साथ EWS क्वेरीज़ में महारत हासिल करना
 
 ## परिचय
@@ -177,11 +172,3 @@ var messages = client.ListMessages(client.MailboxInfo.InboxUri, query);
 - **सहायता**: [Aspose ईमेल फोरम](https://forum.aspose.com/c/email/10)
 
 इस गाइड का पालन करके, आप अपनी परियोजनाओं में .NET के लिए Aspose.Email की शक्ति का लाभ उठाने के लिए अच्छी तरह से सुसज्जित होंगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

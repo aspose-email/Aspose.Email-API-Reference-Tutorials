@@ -74,11 +74,6 @@ url: /sv/java/attachments-handling/build-send-emails-attachments-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skicka HTML-e-post Java med bilagor med Aspose.Email
 
 ## Introduktion
@@ -289,12 +284,3 @@ Du har nu ett komplett, produktionsklart arbetsflöde för **send HTML email jav
 - [Hur man skickar e‑post med Aspose.Email i Java: En omfattande guide för SMTP‑klientoperationer](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [Mästra Aspose.Email Java: Ställ in anpassade e‑posthuvuden och skicka e‑post med SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [Hur man extraherar e‑postbilagor från e‑postmeddelanden med Aspose.Email för Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

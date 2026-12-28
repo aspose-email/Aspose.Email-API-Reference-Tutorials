@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo một Email mới - Triển khai C#
 
-
 Trong thế giới giao tiếp hiện đại, email vẫn là phương pháp trao đổi thư từ chính. Việc soạn thảo và gửi email theo chương trình có thể hợp lý hóa nhiều quy trình kinh doanh khác nhau, chẳng hạn như gửi thông báo giao dịch, chiến dịch tiếp thị, v.v. Trong bài viết này, chúng ta sẽ khám phá cách tạo email mới bằng C# với sự trợ giúp của thư viện Aspose.Email cho .NET. Chúng ta sẽ trình bày từng bước, từ thiết lập môi trường đến gửi email, hoàn chỉnh với các ví dụ về mã nguồn.
-
 
 ## Điều kiện tiên quyết
 
@@ -114,11 +106,3 @@ Chắc chắn rồi! Aspose.Email rất linh hoạt và có thể được sử 
 ### Tôi có thể gửi email định dạng HTML bằng Aspose.Email không?
 
 Chắc chắn rồi! Bạn có thể tạo và gửi email định dạng HTML bằng cách sử dụng `HtmlBody` tài sản của `MailMessage` lớp. Điều này cho phép bạn đưa nội dung và kiểu dáng phong phú vào email của mình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

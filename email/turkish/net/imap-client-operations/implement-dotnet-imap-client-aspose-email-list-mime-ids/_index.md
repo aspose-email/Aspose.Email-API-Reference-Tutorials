@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MIME Mesaj Kimliklerini Listelemek İçin Aspose.Email ile .NET IMAP İstemcisini Nasıl Uygularsınız
 
 ## giriiş
@@ -184,11 +179,3 @@ E-posta yönetim süreçlerinizi kolaylaştırmak için bu çözümü bugün uyg
 - [Ücretsiz Deneme Erişimi](https://releases.aspose.com/email/net/)
 - [Geçici Lisans Bilgileri](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

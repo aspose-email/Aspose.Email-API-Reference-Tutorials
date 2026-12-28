@@ -58,11 +58,6 @@ url: /th/java/attachments-handling/aspose-email-java-load-inspect-attachments/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีอ่านไฟล์ EML ใน Java และตรวจสอบไฟล์แนบ
 
 ## บทนำ
@@ -195,17 +190,8 @@ boolean isEmbedded = eml.getAttachments().get_Item(0).isEmbeddedMessage();
 **ทดสอบด้วย:** Aspose.Email 25.4 (JDK 16)  
 **ผู้เขียน:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีโหลดข้อความอีเมลด้วย Aspose.Email for Java: คู่มือขั้นตอน](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [วิธีรักษาข้อความฝังในไฟล์ EML ด้วย Aspose.Email for Java](/email/java/email-message-operations/aspose-email-java-eml-embedded-messages-preservation/)
 - [แยกไฟล์ EML ด้วย Java – ดึงไฟล์แนบด้วย Aspose.Email](/email/java/attachments-handling/manage-eml-attachments-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

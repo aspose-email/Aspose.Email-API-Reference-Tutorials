@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して Outlook PST 内のユーザー作成フォルダーを照会および表示する方法
 
 ## 導入
@@ -179,11 +174,3 @@ Aspose.Email の機能をさらに詳しく知りたい方は、豊富なドキ�
 - 無料トライアル: [試用版をダウンロード](https://releases.aspose.com/email/java/)
 
 このガイドに従うことで、Aspose.Email for Java の機能を活用して Outlook PST ファイルをより効率的に管理できるようになります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

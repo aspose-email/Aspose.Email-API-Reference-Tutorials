@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 在 MAPI 訊息中設定投票選項
 
 ## 介紹
@@ -169,11 +164,3 @@ private static MapiMessage CreateTestMessage(bool draft)
 - **免費試用**： [開始](https://releases.aspose.com/email/net/)
 - **臨時執照**： [在此申請](https://purchase.aspose.com/temporary-license/)
 - **支援**： [社群論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

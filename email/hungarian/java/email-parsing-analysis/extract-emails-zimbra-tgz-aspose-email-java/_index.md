@@ -51,11 +51,6 @@ url: /hu/java/email-parsing-analysis/extract-emails-zimbra-tgz-aspose-email-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan használjuk az Aspose.Email for Java-t: E-mailek kinyerése Zimbra TGZ archívumokból
 
 ## Bevezetés
@@ -245,14 +240,6 @@ A: Mentse minden `MailMessage`‑et EML, JSON vagy XML formátumban a `SaveOptio
 - [Email Parsing and Analysis Tutorials for Aspose.Email Java](/email/java/email-parsing-analysis/)
 - [Extract attachments from email using Aspose.Email for Java](/email/java/advanced-email-attachments/)
 - [Load and Display EML Emails Efficiently with Aspose.Email for Java](/email/java/email-message-operations/load-display-eml-emails-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```xml
 <dependency>

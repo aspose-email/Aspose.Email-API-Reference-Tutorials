@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # الاتصال بخادم Exchange باستخدام Aspose.Email لـ Java
 ## مقدمة
 هل ترغب في دمج تطبيقات Java بسلاسة مع خادم Exchange Server القوي من Microsoft؟ سيساعدك هذا الدليل الشامل على الاتصال والتفاعل مع الخادم بسهولة باستخدام Aspose.Email لـ Java، وهي مكتبة قوية مصممة لإدارة البريد الإلكتروني. في هذا البرنامج التعليمي، سنتناول كيفية إنشاء الاتصالات، وتكوين تفاصيل المصادقة، وتحسين أداء تطبيقك عند التفاعل مع Exchange.
@@ -133,11 +128,3 @@ ExchangeClient client = new ExchangeClient(
 - **تحميل:** يمكنك الوصول إلى أحدث الإصدارات على [تنزيلات البريد الإلكتروني من Aspose](https://releases.aspose.com/email/java/).
 - **الشراء أو التجربة المجانية:** قم بتحديد احتياجات الاستخدام الخاصة بك من خلال زيارة الروابط ذات الصلة المقدمة سابقًا.
 - **يدعم:** لمزيد من الاستفسارات، توجه إلى منتدى Aspose أو اتصل بدعمهم مباشرة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

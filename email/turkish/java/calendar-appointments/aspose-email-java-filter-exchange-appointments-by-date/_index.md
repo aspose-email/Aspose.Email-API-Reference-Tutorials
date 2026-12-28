@@ -65,11 +65,6 @@ url: /tr/java/calendar-appointments/aspose-email-java-filter-exchange-appointmen
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Sorgusu Java Oluştur – Randevuları Tarihe Göre Filtrele
 
 Etkili randevu yönetimi, verimli planlamanın organizasyon verimliliğini artırdığı günümüz iş ortamında kritik öneme sahiptir. **Aspose.Email Maven bağımlılığını ekleyerek** ve **belirli tarih aralıklarına göre Exchange sunucusundan randevuları filtreleyen bir exchange query java oluşturarak**, operasyonları sadeleştirebilir ve zaman yönetimini iyileştirebilirsiniz. Bu öğretici, ortam kurulumundan sorgunun yürütülmesine kadar tüm süreci adım adım anlatır ve **retrieve exchange calendar events** nasıl yapılacağını gösterir.
@@ -266,12 +261,3 @@ Aspose.Email for Java kullanarak Exchange sunucu randevularını tarihe göre fi
 - [Aspose.Email for Java ile Exchange Takvim Bağlantısı Rehberi | Exchange Sunucu Entegrasyonu](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Java Sayfalama En İyi Uygulamaları – Exchange Sunucuları için Aspose.Email Kullanarak Sayfalı Randevuları Uygula](/email/java/calendar-appointments/java-aspose-email-paginated-appointments/)
 - [Aspose.Email for Java ile Exchange Randevularını Yönetme: Kapsamlı Bir Rehber](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

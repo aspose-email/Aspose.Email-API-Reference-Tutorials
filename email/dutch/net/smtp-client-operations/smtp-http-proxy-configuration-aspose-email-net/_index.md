@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een HTTP-proxy voor SMTP instellen in .NET met behulp van Aspose.Email
 ## Invoering
 Het programmatisch verzenden van e-mails is essentieel voor bedrijven en ontwikkelaars, vooral wanneer netwerkbeperkingen het gebruik van proxy's vereisen. Deze handleiding begeleidt u bij het instellen van een HTTP-proxy met de Aspose.Email-bibliotheek in uw .NET-applicaties, waardoor naadloze e-mailcommunicatie mogelijk is, zelfs achter beperkte netwerken.
@@ -148,11 +143,3 @@ Om uw vaardigheden verder te verbeteren, kunt u overwegen om de aanvullende func
 - [Gratis proefperiode](https://releases.aspose.com/email/net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Gemeenschapsondersteuning](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

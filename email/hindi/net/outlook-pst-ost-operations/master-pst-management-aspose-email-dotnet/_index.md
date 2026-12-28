@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PST प्रबंधन में निपुणता: .NET के लिए Aspose.Email का उपयोग करके Outlook सबफ़ोल्डर्स और संदेशों को स्थानांतरित करना
 
 ## परिचय
@@ -217,11 +212,3 @@ using (PersonalStorage personalStorage = PersonalStorage.FromFile(dataDir + "/Ou
 
 **प्रश्न 1: .NET के लिए Aspose.Email का उपयोग करने का मुख्य लाभ क्या है?**
 A1: यह ईमेल डेटा को प्रोग्रामेटिक रूप से प्रबंधित करने के लिए मजबूत कार्यक्षमता प्रदान करता है, तथा आउटलुक PST फ़ाइलों को संभालने में लचीलापन और दक्षता प्रदान करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

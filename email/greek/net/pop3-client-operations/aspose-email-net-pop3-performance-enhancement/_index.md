@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυξήστε την ταχύτητα ανάκτησης email: Η λειτουργία πολλαπλών συνδέσεων POP3 του Aspose.Email .NET
 
 ## Εισαγωγή
@@ -154,11 +149,3 @@ double performanceRelation = singleConnectionModeTimeSpan.TotalMilliseconds / mu
    
 2. **Πώς μπορώ να εγκαταστήσω το Aspose.Email για .NET;**
    - Χρησιμοποιήστε τις παρεχόμενες εντολές εγκατάστασης μέσω του .NET CLI ή του Package Manager για να προσθέσετε το Aspose.Email στο έργο σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

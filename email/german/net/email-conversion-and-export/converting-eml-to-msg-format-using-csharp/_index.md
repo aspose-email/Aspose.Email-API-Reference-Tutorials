@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertieren von EML in das MSG-Format mit C#
-
 
 ## Einführung
 
@@ -92,11 +85,3 @@ Ja, der bereitgestellte Code behält Anhänge bei, während EML in das MSG-Forma
 ### Kann ich das MSG-Ausgabeformat mit Aspose.Email anpassen?
 
 Natürlich bietet Aspose.Email für .NET verschiedene Optionen zum Anpassen des MSG-Ausgabeformats an Ihre Anforderungen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

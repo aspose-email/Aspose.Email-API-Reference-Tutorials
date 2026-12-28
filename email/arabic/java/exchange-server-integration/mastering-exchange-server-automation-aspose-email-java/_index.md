@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان أتمتة Exchange Server باستخدام Aspose.Email لـ Java: ربط رسائل البريد الإلكتروني وأرشفتها بكفاءة
 
 ## مقدمة
@@ -206,11 +201,3 @@ System.out.println("All messages archived.");
 
 - **التوثيق**:استكشف الأدلة التفصيلية ومراجع واجهة برمجة التطبيقات على [توثيق البريد الإلكتروني لـ Aspose](https://reference.aspose.com/email/java/).
 - **تحميل**:احصل على أحدث إصدار من Aspose.Email من [Releases](https://releases.aspose.com/email/java/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zálohovat složky Exchange pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -170,11 +165,3 @@ A5: Zkušební verze umožňuje otestovat všechny funkce, ale může do výstup
 - **Zakoupit licenci**: [Koupit Aspose.Email](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**: [Zahájit bezplatnou zkušební verzi](https://releases.aspose.com/email/net/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchaselicense.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

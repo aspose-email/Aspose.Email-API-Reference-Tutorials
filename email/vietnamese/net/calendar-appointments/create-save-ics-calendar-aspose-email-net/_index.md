@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và lưu các mục lịch dưới dạng tệp ICS bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -161,11 +156,3 @@ Trong hướng dẫn này, bạn đã học cách tạo và lưu lịch hẹn b�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Chúng tôi hy vọng hướng dẫn này giúp bạn nâng cao khả năng quản lý lịch của mình bằng Aspose.Email cho .NET. Hãy thử thực hiện các bước này và khám phá hết tiềm năng của thư viện!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

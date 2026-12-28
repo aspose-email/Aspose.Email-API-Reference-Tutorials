@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tải và quản lý tin nhắn MAPI với Aspose.Email cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -137,11 +132,3 @@ using (PersonalStorage personalStorage = PersonalStorage.Create(outputPath, File
     // Tạo thư mục 'Ghi chú' để lưu trữ ghi chú của bạn.
     FolderInfo notesFolder = personalStorage.CreatePredefinedFolder("Notes\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

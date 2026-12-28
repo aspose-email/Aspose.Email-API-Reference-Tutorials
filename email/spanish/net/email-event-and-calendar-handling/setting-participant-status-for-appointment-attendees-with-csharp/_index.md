@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Establecer el estado de participante para los asistentes a una cita con C#
-
 
 ## Introducción a Aspose.Email para .NET
 
@@ -117,11 +110,3 @@ Sí, puede integrar fácilmente la funcionalidad analizada en esta guía en sus 
 ### ¿Dónde puedo encontrar más documentación y recursos?
 
 Para obtener documentación y recursos más detallados, consulte la documentación de Aspose.Email para .NET: [Documentación de Aspose.Email para .NET](https://reference.aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

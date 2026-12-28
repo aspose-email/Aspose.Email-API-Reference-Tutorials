@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แยกข้อความเนื้อหา HTML เป็นข้อความธรรมดาโดยใช้ Aspose.Email .NET สำหรับการประมวลผลข้อมูลอีเมล
 
 ## การแนะนำ
@@ -149,11 +144,3 @@ string body_without_url = mail.GetHtmlBodyText(false); // 'เท็จ' เพ�
 - **สนับสนุน:** [ฟอรั่ม Aspose](https://forum.aspose.com/c/email/10)
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.Email .NET วันนี้ และปรับปรุงงานการประมวลผลอีเมลของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

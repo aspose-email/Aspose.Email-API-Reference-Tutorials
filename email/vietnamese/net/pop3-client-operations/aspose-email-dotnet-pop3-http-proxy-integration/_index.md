@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Truy cập hộp thư POP3 qua Proxy HTTP bằng Aspose.Email cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -164,11 +159,3 @@ Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có nền t�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Bằng cách tích hợp các thông tin chi tiết và đoạn mã từ hướng dẫn này, bạn có thể triển khai hiệu quả quyền truy cập POP3 qua HTTP Proxy trong các ứng dụng .NET của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

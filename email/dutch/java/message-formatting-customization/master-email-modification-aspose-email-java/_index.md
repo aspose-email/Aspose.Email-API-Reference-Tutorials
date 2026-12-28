@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailwijzigingen onder de knie krijgen met Aspose.Email voor Java
 
 ## Invoering
@@ -199,11 +194,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u verschillende eigenschappe
 - **Gratis proefperiode:** [Gratis proefperiode starten](https://releases.aspose.com/email/java/)
 - **Tijdelijke licentie:** [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose E-mail Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

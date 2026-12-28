@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP-műveletek elsajátítása C#-ban az Aspose.Email használatával .NET-hez: Átfogó útmutató
 
 ## Bevezetés
@@ -163,11 +158,3 @@ A3: Szelektív lekérési technikákat alkalmazzon, hogy csak a szükséges adat
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Most, hogy felvértezve van az IMAP-műveletek elsajátításához szükséges tudással az Aspose.Email for .NET használatával, vágjon bele, és automatizálja e-mail-kezelési feladatait, mint egy profi!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan adhatunk mellékleteket az Outlook naptár eseményeihez az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -168,11 +163,3 @@ Az Aspose.Email számos e-mail klienst támogat, de az egyes funkciók eltérőe
 - **Támogatás**: [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
 
 További támogatásért és információkért tekintse meg ezeket az erőforrásokat, miközben ezt a megoldást alkalmazza alkalmazásaiban!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # DKIM-ondertekende e-mails maken met Aspose.Email voor Java: een uitgebreide handleiding
 
 In het huidige digitale tijdperk is het garanderen van de authenticiteit van e-mail cruciaal voor zowel persoonlijke als professionele communicatie. Een effectieve methode om de authenticiteit van een e-mail te verifiëren, is de implementatie van DomainKeys Identified Mail (DKIM). Deze uitgebreide handleiding laat zien hoe u DKIM-ondertekende e-mails kunt maken en verzenden met Aspose.Email voor Java.
@@ -85,11 +80,3 @@ Bij het maken van een DKIM-handtekening specificeert u het domein en de selector
 ```java
 DKIMSignatureInfo signInfo = new DKIMSignatureInfo("test\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

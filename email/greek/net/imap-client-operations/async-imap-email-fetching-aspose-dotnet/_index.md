@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ασύγχρονη Ανάκτηση Ηλεκτρονικού Ταχυδρομείου IMAP με το Aspose.Email .NET: Ένας Πλήρης Οδηγός
 
 ## Εισαγωγή
@@ -206,11 +201,3 @@ ThreadPool.QueueUserWorkItem(delegate(object o)
 - **Λήψη**: [Δελτία ηλεκτρονικού ταχυδρομείου Aspose](https://releases.aspose.com/email/net/)
 - **Αγορά Άδειας Χρήσης**: [Σελίδα Αγοράς Aspose](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή**: [Δωρεάν δοκιμές Aspose](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

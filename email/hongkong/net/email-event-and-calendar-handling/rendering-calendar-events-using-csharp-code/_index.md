@@ -7,15 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 程式碼渲染日曆事件
-
-
 
 在當今的數位時代，有效率地管理日曆事件對企業和個人都至關重要。 Aspose.Email for .NET 提供了一套強大的工具來處理日曆事件，並最大限度地滿足您的日程安排需求。在本逐步指南中，我們將引導您使用 C# 程式碼和 Aspose.Email for .NET 渲染行事曆事件。
 
@@ -98,11 +90,3 @@ msg.Save(dataDir + "Meeting with Recurring Occurrences.mhtml", options);
    是的，Aspose.Email 提供了廣泛的電子郵件管理功能，包括傳送、接收和處理電子郵件。
 
 隨意探索 [Aspose.Email API 文檔](https://reference.aspose.com/email/net/) 了解更多詳情和進階使用情境。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

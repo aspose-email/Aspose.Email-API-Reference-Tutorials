@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية الاتصال بخادم Exchange باستخدام EWS وAspose.Email لـ .NET
 
 ## مقدمة
@@ -179,11 +174,3 @@ client.Dispose(); // تحرير الموارد عن طريق التخلص من �
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
 
 باتباع هذا الدليل الشامل، أصبحتَ الآن جاهزًا للاستفادة من قوة Aspose.Email لـ .NET في إدارة اتصالات خادم Exchange. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

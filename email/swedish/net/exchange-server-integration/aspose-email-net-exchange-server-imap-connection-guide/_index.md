@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ansluta till Exchange Server med Aspose.Email .NET: Omfattande guide till ImapClient
 
 ## Introduktion
@@ -180,11 +175,3 @@ I den här handledningen har du lärt dig hur du ansluter till en Exchange Serve
 ## FAQ-sektion
 **1. Vad är Aspose.Email .NET, och varför ska jag använda det?**
 - *Svar*Aspose.Email .NET är ett bibliotek för att hantera e-postuppgifter programmatiskt i .NET-applikationer. Det stöder olika protokoll, inklusive IMAP för anslutning till Exchange-servrar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

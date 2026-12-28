@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan hozhatunk létre és kezelhetünk találkozókat ICS formátumban az Aspose.Email for .NET használatával?
 
 ## Bevezetés
@@ -196,11 +191,3 @@ V5: Győződjön meg arról, hogy a fájl elérési útja helyes, a fájlformát
 - **Támogatás**: [Aspose Fórum - E-mail szekció](https://forum.aspose.com/c/email/10)
 
 Ezzel az átfogó útmutatóval felkészülhetsz az ICS-időpontok Aspose.Email for .NET használatával történő megvalósítására és kezelésére. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

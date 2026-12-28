@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP kliens csatlakoztatása és konfigurálása az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -178,11 +173,3 @@ Az útmutató követésével megtanultad, hogyan csatlakozhatsz egy IMAP-kiszolg
 - Dokumentáció: [Aspose Email .NET dokumentáció](https://reference.aspose.com/email/net/)
 - Letöltés: [Legújabb kiadások letöltése](https://releases.aspose.com/email/net/)
 - Vásárlás: [Vásárolja meg az Aspose.Email-t](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

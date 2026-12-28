@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SMTP kliens beállítása és e-mailek küldése C#-ban az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -186,11 +181,3 @@ Kísérletezz az Aspose.Email további funkcióival, például mellékletekkel, 
 - **Támogatási fórum**: [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
 
 Az útmutató követésével jó úton haladsz afelé, hogy hatékony e-mail megoldásokat valósíts meg .NET alkalmazásaidban az Aspose.Email segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

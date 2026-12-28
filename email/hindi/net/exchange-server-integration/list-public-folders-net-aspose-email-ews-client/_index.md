@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email के EWS क्लाइंट का उपयोग करके .NET में सार्वजनिक फ़ोल्डरों को कैसे सूचीबद्ध करें
 
 ## परिचय
@@ -175,11 +170,3 @@ client.Dispose();
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/email/10)
 
 .NET के लिए Aspose.Email का उपयोग करके आसानी से अपने सार्वजनिक फ़ोल्डरों का प्रबंधन शुरू करें और आज अपनी उत्पादकता बढ़ाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 TNEF 첨부 파일 보존: 완전한 가이드
 
 이메일 변환 중 TNEF 첨부 파일의 무결성을 유지하는 데 어려움을 겪고 계신가요? 많은 개발자들이 원본 경계가 손상되어 파일이 손상되거나 불완전해지는 문제로 어려움을 겪습니다. 이 가이드에서는 Aspose.Email for .NET을 사용하여 이러한 중요한 첨부 파일 경계를 완벽하게 유지하는 방법을 보여줍니다.
@@ -147,11 +142,3 @@ TNEF 첨부 파일을 보존하는 것이 중요한 실제 시나리오는 다�
 - **지원하다**: [Aspose 이메일 포럼](https://forum.aspose.com/c/email/10)
 
 이 가이드가 Aspose.Email을 사용하여 .NET 프로젝트에서 TNEF 첨부 파일을 효과적으로 관리하는 데 도움이 되기를 바랍니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

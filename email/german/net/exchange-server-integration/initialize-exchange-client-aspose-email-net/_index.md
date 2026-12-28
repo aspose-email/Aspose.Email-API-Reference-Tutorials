@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So initialisieren Sie einen ExchangeClient mit Aspose.Email für .NET: Eine vollständige Anleitung
 
 ## Einführung
@@ -178,11 +173,3 @@ Sind Sie bereit, die E-Mail-Funktionen Ihrer Anwendung auf die nächste Stufe zu
 - **Kaufen**: Erwägen Sie den Kauf einer Lizenz für den vollständigen Funktionszugriff über [Kaufen](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion und temporäre Lizenz**: Testen Sie Funktionen mit [Kostenlose Testversion](https://releases.aspose.com/email/net/) oder eine vorübergehende Lizenz erwerben.
 - **Unterstützung**: Brauchen Sie Hilfe? Besuchen Sie die [Aspose Forum](https://forum)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

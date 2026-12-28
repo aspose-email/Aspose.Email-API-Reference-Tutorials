@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como se conectar ao Exchange Server usando Aspose.Email para Java: guia passo a passo
 
 ## Introdução
@@ -174,11 +169,3 @@ Pronto para implementar esta solução? Comece configurando seu ambiente hoje me
 - **Teste gratuito:** [Comece seu teste gratuito](https://releases.aspose.com/email/java/)
 - **Licença temporária:** [Inscreva-se aqui](https://purchase.aspose.com/temporary-license/)
 - **Apoiar:** [Fórum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

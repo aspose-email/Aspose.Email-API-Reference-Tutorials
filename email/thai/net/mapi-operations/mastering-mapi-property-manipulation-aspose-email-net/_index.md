@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET: เรียนรู้การจัดการคุณสมบัติ MAPI เพื่อการจัดการอีเมลที่มีประสิทธิภาพยิ่งขึ้น
 
 ในโลกที่เปลี่ยนแปลงตลอดเวลาของการสื่อสารทางอีเมล การจัดการและปรับแต่งคุณสมบัติของข้อความอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับเวิร์กโฟลว์ที่มีประสิทธิภาพและการทำงานร่วมกันของข้อมูลที่ได้รับการปรับปรุง **Aspose.Email สำหรับ .NET**นักพัฒนาสามารถตั้งค่าคุณสมบัติค่าต่างๆ ในข้อความ MAPI เพื่อตอบสนองความต้องการทางธุรกิจที่หลากหลาย บทช่วยสอนนี้จะเจาะลึกถึงการนำความสามารถเหล่านี้ไปใช้โดยใช้ Aspose.Email เพื่อให้แน่ใจว่าคุณสามารถใช้ศักยภาพของมันได้อย่างเต็มที่
@@ -231,11 +226,3 @@ newMsg.SetProperty(newMapiProperty);
 - "Aspose.อีเมล .NET"
 - "การจัดการคุณสมบัติ MAPI"
 - “การเพิ่มประสิทธิภาพการจัดการอีเมล์”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

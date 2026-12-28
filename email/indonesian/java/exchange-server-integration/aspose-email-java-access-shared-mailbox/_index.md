@@ -75,11 +75,6 @@ url: /id/java/exchange-server-integration/aspose-email-java-access-shared-mailbo
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Akses Kotak Surat Bersama Java menggunakan Aspose.Email – Panduan
 
 ## Pendahuluan
@@ -247,15 +242,6 @@ A: Ajukan pertanyaan di [Aspose forum](https://forum.aspose.com/c/email/10) resm
 - [Cara Menghubungkan ke Server Exchange menggunakan Aspose.Email di Java: Panduan Langkah-demi-Langkah](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Cara Membuat Instance EWSClient Menggunakan Aspose.Email untuk Java: Panduan Integrasi Server Exchange](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Menghubungkan dan Menampilkan Pesan Exchange Secara Efisien Menggunakan Aspose.Email untuk Java: Panduan Komprehensif](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```xml
 <dependency>

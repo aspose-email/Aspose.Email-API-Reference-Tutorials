@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#-Ansatz – Extrahieren dekodierter Headerwerte
-
 
 In diesem Tutorial führen wir Sie durch die Verwendung von Aspose.Email für .NET zum Extrahieren dekodierter Header-Werte aus E-Mail-Nachrichten. Aspose.Email für .NET ist eine robuste Bibliothek, die Entwicklern die Arbeit mit verschiedenen Aspekten von E-Mail-Nachrichten ermöglicht, einschließlich des Lesens und Bearbeitens von E-Mail-Headern.
 
@@ -85,11 +78,3 @@ Aspose.Email für .NET ist eine kommerzielle Bibliothek. Sie können die Funktio
 ## Abschluss
 
 In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Email für .NET dekodierte Header-Werte aus E-Mail-Nachrichten extrahieren. Aspose.Email für .NET bietet umfassende Tools, die Entwicklern die effiziente Arbeit mit E-Mail-Nachrichten, einschließlich der Bearbeitung von Headern, ermöglichen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

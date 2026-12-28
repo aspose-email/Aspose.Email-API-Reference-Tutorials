@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment extraire des pièces jointes imbriquées avec Aspose.Email pour .NET
 
 ## Introduction
@@ -188,11 +183,3 @@ Agissez dès aujourd’hui et commencez à mettre en œuvre ces solutions dans v
 
 5. **Existe-t-il une limite à la taille des e-mails que je peux traiter avec cette méthode ?**
    - Bien qu'Aspose.Email soit robuste, les e-mails très volumineux peuvent nécessiter des stratégies de gestion de la mémoire supplémentaires.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

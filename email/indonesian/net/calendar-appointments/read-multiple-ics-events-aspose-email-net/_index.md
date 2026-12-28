@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membaca Beberapa Peristiwa dari File ICS Menggunakan Aspose.Email untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -146,11 +141,3 @@ Panduan ini telah membahas cara membaca beberapa peristiwa dari `.ics` file meng
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Mulailah menerapkan solusi ini hari ini dan sederhanakan proses manajemen acara Anda menggunakan Aspose.Email untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

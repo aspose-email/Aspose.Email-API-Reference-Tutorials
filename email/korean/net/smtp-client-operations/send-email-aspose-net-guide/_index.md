@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET에서 Aspose.Email을 사용하여 프로그래밍 방식으로 이메일을 보내는 방법: 전체 가이드
 
 ## 소개
@@ -99,11 +94,3 @@ private static SmtpClient GetSmtpClient()
     // Gmail의 SMTP 서버 세부 정보로 초기화
     SmtpClient client = new SmtpClient("smtp.gmail.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

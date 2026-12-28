@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bao gồm các tệp đính kèm trong Email - Ví dụ C#
-
 
 ## Giới thiệu về việc đính kèm tệp đính kèm trong Email
 
@@ -119,11 +112,3 @@ Có, bạn có thể cấu hình Aspose.Email để gửi email qua các kết n
 ### Tôi có thể tìm thêm thông tin về các tính năng của Aspose.Email ở đâu?
 
 Để biết thông tin chi tiết hơn về các tính năng, lớp và phương thức của Aspose.Email, hãy tham khảo [Tài liệu tham khảo API Aspose.Email](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

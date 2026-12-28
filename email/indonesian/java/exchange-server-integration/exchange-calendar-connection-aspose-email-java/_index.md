@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghubungkan Kalender Exchange Menggunakan Aspose.Email untuk Java
 
 ## Perkenalan
@@ -213,11 +208,3 @@ Untuk memastikan kinerja yang efisien saat bekerja dengan data kalender bervolum
 
 ## Kesimpulan
 Sepanjang tutorial ini, kami telah mempelajari cara menghubungkan ke server Exchange dan mengelola item kalender menggunakan Aspose.Email untuk Java. Dengan mengikuti langkah-langkah ini, Anda dapat secara efektif mengintegrasikan fungsi kalender Exchange ke dalam aplikasi Java Anda, meningkatkan produktivitas dan kemampuan otomatisasi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

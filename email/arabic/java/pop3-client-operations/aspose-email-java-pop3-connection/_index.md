@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية الاتصال بشكل آمن بخادم POP3 في Java باستخدام Aspose.Email
 ## مقدمة
 هل تواجه صعوبة في الاتصال بخادم POP3 باستخدام جافا؟ سيساعدك هذا الدليل على الاتصال الآمن بخوادم POP3 باستخدام Aspose.Email لجافا، سواءً كانت تتطلب SSL أو تحتاج إلى الوصول عبر وكيل HTTP. بنهاية هذا البرنامج التعليمي، ستكون جاهزًا لإعداد اتصالات بريد إلكتروني آمنة بسهولة.
@@ -120,11 +115,3 @@ client.setProxy(proxy);
 - **رخصة مؤقتة:** [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
 يزودك هذا الدليل بالمعرفة اللازمة لتنفيذ وإدارة اتصالات خادم POP3 بثقة باستخدام Aspose.Email لـ Java، مما يعزز قدرات إدارة البريد الإلكتروني لديك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

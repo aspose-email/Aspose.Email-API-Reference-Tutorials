@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo và lưu ghi chú MAPI vào tệp PST bằng Aspose.Email cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -172,11 +167,3 @@ Sẵn sàng nâng cao kỹ năng của bạn? Triển khai giải pháp này tro
 - **Diễn đàn hỗ trợ**: [Tham gia thảo luận](https://forum.aspose.com/c/email/10)
 
 Bây giờ, bạn đã được trang bị kiến thức để tận dụng Aspose.Email cho .NET để quản lý ghi chú MAPI trong tệp PST. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

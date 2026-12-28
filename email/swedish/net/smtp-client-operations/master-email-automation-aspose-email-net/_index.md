@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Email Automation: Anslut och hantera Exchange-listor med Aspose.Email för .NET
 
 ## Introduktion
@@ -148,11 +143,3 @@ Redo att ta dina integrationsfärdigheter till nästa nivå? Implementera den h�
 - [Supportforum](https://forum.aspose.com/c/email/10)
 
 Dyk ner i e-postautomationens värld med Aspose.Email för .NET och höj din applikations kapacitet idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

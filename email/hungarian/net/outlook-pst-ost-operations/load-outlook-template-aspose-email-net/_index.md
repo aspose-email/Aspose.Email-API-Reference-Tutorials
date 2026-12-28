@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Oktatóanyag: Outlook sablonfájl betöltése .NET-ben az Aspose.Email használatával
 
 ## Bevezetés
@@ -148,11 +143,3 @@ Fedezze fel az Aspose.Email for .NET további funkcióit az alkalmazás képess�
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/email/10)
 
 Ezzel a tudással most már hatékonyan tudsz majd Outlook-sablonokat betölteni és kezelni .NET-alkalmazásaidban az Aspose.Email segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

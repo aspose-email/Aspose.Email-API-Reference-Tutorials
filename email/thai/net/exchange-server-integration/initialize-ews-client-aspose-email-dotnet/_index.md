@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเริ่มต้นและดึงข้อมูลการกำหนดค่า Unified Messaging โดยใช้ Aspose.Email .NET
 
 ## การแนะนำ
@@ -169,11 +164,3 @@ catch (Exception ex)
 - **สนับสนุน**- [ฟอรั่มอีเมล์ Aspose](https://forum.aspose.com/c/email/10)
 
 เริ่มใช้งานคุณสมบัติเหล่านี้ตั้งแต่วันนี้ และปลดล็อกศักยภาพทั้งหมดของการรวมอีเมลในแอปพลิเคชันของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

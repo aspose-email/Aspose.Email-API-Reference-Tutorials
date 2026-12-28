@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come sostituire gli allegati MSG incorporati utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -168,11 +163,3 @@ Pronti a implementare questa soluzione? Visitate la nostra sezione risorse e ini
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
 
 Intraprendi il tuo viaggio per padroneggiare l'elaborazione delle e-mail in .NET con Aspose.Email e porta le tue competenze nello sviluppo di applicazioni a un livello superiore!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo mật liên lạc qua email với Aspose.Email cho Java
-
 
 Trong thời đại mà giao tiếp qua email đóng vai trò then chốt trong cả lĩnh vực cá nhân và chuyên nghiệp, việc đảm bảo an toàn cho thông tin nhạy cảm được chia sẻ qua email đã trở nên tối quan trọng. Aspose.Email for Java trao quyền cho các nhà phát triển để củng cố giao tiếp qua email, cung cấp mã hóa mạnh mẽ, chữ ký số và các tính năng bảo mật khác. Trong hướng dẫn toàn diện này, chúng ta sẽ đi sâu vào các khía cạnh khác nhau của việc bảo mật giao tiếp qua email với Aspose.Email for Java.
 
@@ -32,11 +25,3 @@ Tóm lại, Aspose.Email for Java trang bị cho các nhà phát triển các c�
 ## Bảo mật liên lạc qua email với Aspose.Email cho Java Tutorials
 ### [Mã hóa TLS với Aspose.Email](./tls-encryption/)
 Tìm hiểu cách triển khai mã hóa TLS với Aspose.Email for Java. Làm theo hướng dẫn từng bước của chúng tôi với mã nguồn và Câu hỏi thường gặp để giao tiếp email an toàn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

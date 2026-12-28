@@ -75,10 +75,6 @@ url: /ja/java/attachments-handling/aspose-email-java-tnef-attachments-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # eml に添付ファイルを追加し、Aspose.Email Java で msg を eml に変換するマスターガイド：TNEF とメール添付の処理  
 
 ## クイック回答
@@ -274,10 +270,3 @@ A: もちろんです。ファイルをループし、上記の変換手順を�
     <classifier>jdk16</classifier>
 </dependency>
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Email .NET: Skapa årliga återkommande uppgifter
 
 Välkommen till den omfattande guiden om hur du skapar årliga återkommande uppgifter med Aspose.Email för .NET. Den här handledningen är utformad för både erfarna utvecklare och nybörjare och ger tydliga instruktioner och kodexempel som hjälper dig att implementera återkommande uppgifter i dina applikationer.
@@ -168,11 +163,3 @@ Redo att implementera den här lösningen? Testa den i ditt nästa projekt!
 - **Tillfällig licens**Begäran här [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 
 Omfamna kraften i Aspose.Email för .NET för att effektivisera dina uppgiftshanteringsprocesser och öka produktiviteten i dina applikationer. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

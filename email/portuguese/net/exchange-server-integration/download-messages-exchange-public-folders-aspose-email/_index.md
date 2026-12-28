@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como baixar mensagens de pastas públicas do Exchange usando o Aspose.Email para .NET: um guia completo
 
 ## Introdução
@@ -173,11 +168,3 @@ Como próximos passos, considere explorar outros recursos fornecidos pelo Aspose
 - **Licença Temporária**: [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Suporte do Fórum Aspose](https://forum.aspose.com/c/email/10)
 Seguindo este guia completo, você estará bem equipado para implementar e expandir a funcionalidade de download de mensagens de Pastas Públicas do Exchange usando o Aspose.Email para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # EWS kliensek kezelése az Aspose.Email for Java segítségével
 
 ## Bevezetés
@@ -164,11 +159,3 @@ Optimalizálja kódját az objektumok életciklusainak hatékony kezelésével �
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Email Java dokumentáció](https://reference.aspose.com/email/java/)
 - **Letöltés**: [Az Aspose.Email legújabb kiadásai Java-hoz](https://releases.aspose.com/email/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

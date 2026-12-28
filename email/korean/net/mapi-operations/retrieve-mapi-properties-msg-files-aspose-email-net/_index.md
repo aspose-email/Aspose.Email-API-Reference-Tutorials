@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 MSG 파일에서 MAPI 속성 추출: 완전한 가이드
 
 ## 소개
@@ -138,11 +133,3 @@ CRM 도구나 데이터베이스와 동기화하는 등 다른 시스템과의 �
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 이 솔루션을 프로젝트에 구현할 준비가 되셨나요? 지금 바로 문서를 살펴보고 코딩을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

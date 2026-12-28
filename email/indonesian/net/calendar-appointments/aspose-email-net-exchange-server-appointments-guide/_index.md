@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Email .NET untuk Mengelola Janji Temu di Exchange Server
 
 Mengelola janji temu di server Exchange sering kali menjadi tantangan, terutama saat menangani data dalam jumlah besar. Panduan lengkap ini akan memandu Anda menggunakan **Aspose.Email untuk .NET** untuk terhubung dengan lancar ke Exchange Server, membuat beberapa janji temu, mencantumkannya dengan dukungan paging, dan mengoptimalkan kinerja.
@@ -195,11 +190,3 @@ A: Paging terutama digunakan untuk membuat daftar janji temu. Operasi lain mungk
 
 **T: Bagaimana cara mengelola lisensi saat menerapkan aplikasi saya?**
 A: Simpan berkas lisensi dengan aman dan muat saat runtime untuk menghindari terungkapnya informasi sensitif.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

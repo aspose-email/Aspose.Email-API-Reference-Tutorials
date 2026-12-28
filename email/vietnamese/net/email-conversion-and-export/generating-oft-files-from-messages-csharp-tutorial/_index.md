@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tập tin OFT từ tin nhắn - Hướng dẫn C#
-
 
 ## Giới thiệu về việc tạo tệp OFT
 
@@ -122,11 +115,3 @@ Hoàn toàn có thể! Bạn có thể định nghĩa chỗ giữ chỗ của ri
 ### Làm thế nào để đảm bảo email tôi tạo không nằm trong thư mục thư rác của người nhận?
 
 Để tránh email bị gắn cờ là thư rác, hãy đảm bảo tuân thủ các biện pháp tốt nhất để gửi email. Sử dụng các biện pháp gửi hợp pháp, tránh liên kết quá mức và bao gồm thông tin người gửi phù hợp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET 마스터하기: IMAP을 통해 읽지 않은 이메일을 효율적으로 가져오기
 
 ## 소개
@@ -205,11 +200,3 @@ ImapQueryBuilder는 읽지 않은 이메일을 필터링하여 아직 읽지 않
 
 4. **Aspose.Email .NET으로 첨부 파일을 다운로드할 수 있나요?**
    - 물론입니다! Aspose.Email의 API를 사용하면 이메일 첨부 파일을 가져오고 저장할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

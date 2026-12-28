@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengidentifikasi Pesan TNEF dengan Kode C#
-
 
 Aspose.Email untuk .NET adalah pustaka canggih yang menyediakan dukungan komprehensif untuk bekerja dengan berbagai format dan protokol email dalam C#. Dalam panduan langkah demi langkah ini, kita akan menjelajahi cara mengidentifikasi pesan TNEF (Transport Neutral Encapsulation Format) menggunakan kode C# dan pustaka Aspose.Email. TNEF adalah format email milik Microsoft Outlook untuk merangkum teks kaya dan lampiran dalam pesan email.
 
@@ -56,7 +49,6 @@ else
 }
 ```
 
-
 ## Menangani Lampiran dalam Pesan TNEF
 
 Pesan TNEF sering kali berisi lampiran. Untuk mengekstrak dan menyimpan lampiran ini, Anda dapat menggunakan kode berikut:
@@ -94,7 +86,6 @@ if (message.IsTnef)
 
 Dalam panduan ini, kami telah mempelajari cara mengidentifikasi pesan TNEF menggunakan kode C# dan pustaka Aspose.Email untuk .NET. Kami telah mempelajari cara memuat pesan email, menentukan apakah pesan tersebut adalah pesan TNEF, mengekstrak teks dan lampiran, dan bahkan mengonversi TNEF ke format standar. Dengan mengikuti langkah-langkah ini, Anda dapat bekerja secara efektif dengan pesan TNEF dan memastikan kompatibilitas di berbagai klien email.
 
-
 ## Tanya Jawab Umum
 
 ### Bagaimana cara menginstal pustaka Aspose.Email untuk .NET?
@@ -112,11 +103,3 @@ Ya, Anda dapat menemukan dokumentasi terperinci dan contoh kode tentang cara men
 ### Bisakah Aspose.Email menangani pemrosesan email di berbagai platform?
 
 Benar sekali, Aspose.Email adalah pustaka lintas-platform yang dapat digunakan untuk mengembangkan aplikasi di berbagai platform, termasuk Windows, macOS, dan Linux.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

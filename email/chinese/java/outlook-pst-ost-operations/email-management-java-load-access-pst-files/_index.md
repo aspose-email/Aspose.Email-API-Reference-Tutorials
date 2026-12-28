@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Java 和 Aspose.Email 加载和访问 Outlook PST 文件
 
 ## 介绍
@@ -147,11 +142,3 @@ Aspose.Email for Java 提供了多种可能性：
    - 是的，通过创建单独的 PST 文件来管理多个 PST 文件 `PersonalStorage` 每个文件的实例并独立处理它们。
 3. **如何处理大型 PST 文件而不耗尽内存？**
    - 实施延迟加载策略并优化代码以更小的块处理数据，而不是一次将所有内容加载到内存中。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

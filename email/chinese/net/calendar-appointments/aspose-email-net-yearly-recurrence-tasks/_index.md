@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email .NET：创建年度重复任务
 
 欢迎阅读使用 Aspose.Email for .NET 创建年度重复任务的综合指南。本教程面向经验丰富的开发人员和初学者，提供清晰的说明和代码示例，帮助您在应用程序中实现重复任务。
@@ -168,11 +163,3 @@ private static uint GetOccurrenceCount(DateTime start, DateTime endBy, string rr
 - **临时执照**点击此处请求 [临时执照](https://purchase.aspose.com/temporary-license/)
 
 利用 Aspose.Email for .NET 的强大功能，简化您的任务管理流程，提高应用程序的生产力。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

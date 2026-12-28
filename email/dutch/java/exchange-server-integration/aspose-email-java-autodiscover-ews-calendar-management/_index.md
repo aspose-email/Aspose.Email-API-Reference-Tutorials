@@ -67,11 +67,6 @@ url: /nl/java/exchange-server-integration/aspose-email-java-autodiscover-ews-cal
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meester Emailautomatisering: Aspose.Email Java & EWS voor Exchange Server-integratie
 
 In de hedendaagse snel evoluerende digitale omgeving is **how to autodiscover exchange** een fundamentele vaardigheid voor iedereen die Java‑applicaties bouwt die communiceren met Microsoft Exchange. Door Aspose.Email voor Java te gebruiken in combinatie met Exchange Web Services (EWS), kun je automatisch de juiste EWS‑endpoint vinden en agenda‑gegevens schrijven zonder URL's hard‑gecodeerd te hebben. Deze tutorial leidt je stap voor stap, van Maven‑installatie tot het maken van agenda‑gebeurtenissen, zodat je e‑mailworkflows kunt stroomlijnen en de productiviteit kunt verhogen.
@@ -240,16 +235,7 @@ A: Bezoek de officiële aankooppagina – zie [Aspose Purchase](https://purchase
 **Getest met:** Aspose.Email for Java 23.12 (latest at time of writing)  
 **Auteur:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Gerelateerde tutorials
 - [Hoe verbinding te maken met Exchange Server met Aspose.Email in Java: Stapsgewijze handleiding](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Hoe een EWSClient‑instantie te maken met Aspose.Email voor Java: Exchange Server‑integratiegids](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Gids voor het verbinden van Exchange‑agenda met Aspose.Email voor Java | Exchange Server‑integratie](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -63,10 +63,6 @@ url: /ja/java/attachments-handling/manage-eml-attachments-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # JavaでEMLファイルを解析 – Aspose.Emailでメール添付ファイルを抽出
 
 ## はじめに
@@ -280,11 +276,3 @@ A: [Aspose の購入ページ](https://purchase.aspose.com/buy) からフルラ�
 - [Read EML file and display with Aspose.Email for Java](/email/java/email-message-operations/load-display-eml-emails-aspose-java/)
 - [Convert EML to MSG with Aspose.Email for Java – Step‑by‑Step Guide](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
 - [Maven Aspose Email: Preserve TNEF Attachments in EML (Java)](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

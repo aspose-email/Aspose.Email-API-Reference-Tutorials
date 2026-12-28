@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile Exchange Dağıtım Listelerini Silin
 
 ## giriiş
@@ -162,11 +157,3 @@ Bu çözümü uygulamaya hazır mısınız? Bugün deneyin ve Exchange yönetim 
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Daha ayrıntılı bilgi ve kullanım desteği için bu kaynakları inceleyin **Aspose.E-posta .NET** etkili bir şekilde.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

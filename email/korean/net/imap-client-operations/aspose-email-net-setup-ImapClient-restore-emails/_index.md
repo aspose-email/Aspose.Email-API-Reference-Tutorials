@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET 마스터하기: ImapClient 설정 및 PST 파일에서 이메일 복원
 
 ## 소개
@@ -163,11 +158,3 @@ ImapClient를 설정하고 이메일을 복원하는 것이 매우 중요한 실
 - **무료 체험**: [무료 체험판 시작하기](https://releases.aspose.com/email/net/)
 - **임시 면허**: [지금 요청하세요](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

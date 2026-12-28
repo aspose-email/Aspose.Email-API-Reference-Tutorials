@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 MAPI 캘린더 약속을 만들고 관리하는 방법
 
 ## 소개
@@ -88,11 +83,3 @@ string dataDir = \@"YOUR_DOCUMENT_DIRECTORY";
 MapiCalendar appointment = new MapiCalendar(
     "LAKE ARGYLE WA 6743\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

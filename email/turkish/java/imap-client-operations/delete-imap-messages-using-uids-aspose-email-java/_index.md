@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java ile UID'leri Kullanarak IMAP Mesajlarının Etkin Bir Şekilde Silinmesi
 
 ## giriiş
@@ -211,11 +206,3 @@ Artık Aspose.Email for Java'yı verimli IMAP mesaj yönetimi için nasıl kulla
 - [Ücretsiz Deneme ve Geçici Lisans](https://releases.aspose.com/email/java/)
 
 Daha fazla yardım için şu adresi ziyaret edin: [Aspose Forum](https://forum.aspose.com/c/email/10) diğer kullanıcılar ve uzmanlarla bağlantı kurmak için. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

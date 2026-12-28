@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI tulajdonságok kinyerése MSG fájlokból az Aspose.Email for .NET használatával: Teljes útmutató
 
 ## Bevezetés
@@ -138,11 +133,3 @@ Mostanra már alaposan ismernie kell a MAPI tulajdonságok MSG fájlokból való
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Készen állsz arra, hogy ezt a megoldást megvalósítsd a projektjeidben? Merülj el a dokumentációban, és kezdj el programozni még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

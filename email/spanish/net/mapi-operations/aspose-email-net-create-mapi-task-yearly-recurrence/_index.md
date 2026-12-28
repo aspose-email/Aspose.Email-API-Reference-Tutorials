@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creación de tareas MAPI recurrentes anuales con Aspose.Email para .NET
 
 ## Introducción
@@ -137,11 +132,3 @@ Ya aprendió a crear y guardar tareas MAPI con periodicidad anual usando Aspose.
    - Vuelve a comprobar tu `DayOfMonth` y `MonthOfYear` configuraciones para garantizar que coincidan con su programación prevista.
 5. **¿Dónde puedo encontrar más recursos sobre MapiTasks?**
    - Visita el [Documentación de Aspose.Email](https://reference.aspose.com/email/net/) para guías completas y referencias API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

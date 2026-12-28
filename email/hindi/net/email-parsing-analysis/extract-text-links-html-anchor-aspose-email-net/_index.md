@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके HTML एंकर टैग से टेक्स्ट और लिंक कैसे निकालें
 
 ## परिचय
@@ -182,11 +177,3 @@ HTML सामग्री की बड़ी मात्रा से नि�
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
 
 इस गाइड का पालन करके, आपने .NET के लिए Aspose.Email का उपयोग करके .NET अनुप्रयोगों में हाइपरलिंक डेटा को कुशलतापूर्वक निकालने और प्रबंधित करने के ज्ञान से खुद को सुसज्जित किया है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

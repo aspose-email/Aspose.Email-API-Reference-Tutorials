@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email Java：管理 Exchange 中的用户配置
 
 管理 Microsoft Exchange 上的用户配置可能颇具挑战性，但 Aspose.Email for Java 显著简化了这一流程。本教程将指导您使用 Aspose.Email for Java 管理 Exchange 服务器上的用户配置，涵盖读取、创建、更新和删除配置的操作。
@@ -183,11 +178,3 @@ client.deleteUserConfiguration(userConfigName);
 - **购买**： 访问 [Aspose的购买页面](https://purchase.aspose.com/buy) 以获得许可。
 - **免费试用**：测试功能，无需承诺 [试用版下载页面](https://releases。aspose.com/email/java/).
 - **临时执照**：通过以下方式获取临时许可证 [此链接](https://purchase。aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

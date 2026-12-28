@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa veckovisa återkommande uppgifter med Aspose.Email .NET för kalender och möten
 
 ## Introduktion
@@ -196,11 +191,3 @@ Genom att följa den här guiden har du lärt dig hur du effektivt automatiserar
 - Experimentera med olika återkommande mönster.
 - Utforska andra funktioner i Aspose.Email för ytterligare funktioner.
 - Dela den här lösningen inom ditt team eller din organisation för att skala upp dess effekt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

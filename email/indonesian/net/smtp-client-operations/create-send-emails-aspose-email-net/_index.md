@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Mengirim Email Menggunakan Aspose.Email untuk .NET: Tutorial Lengkap
 
 ## Perkenalan
@@ -186,11 +181,3 @@ A5: Kunjungi [Forum Aspose](https://forum.aspose.com/c/email/10) untuk dukungan 
 - **Beli Lisensi**Untuk fitur lengkap, beli lisensi di [Aspose Pembelian](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis & Lisensi Sementara**: Uji coba Aspose.Email dengan uji coba gratis atau lisensi sementara yang tersedia di [Unduhan Aspose](https://releases.aspose.com/email/net/) Dan [Lisensi Sementara](https://purchase.aspose.com/temporary-license/), masing-masing.
 - **Mendukung**:Untuk bantuan lebih lanjut, kunjungi [Dukungan Aspose](https://support.aspose.com) halaman.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

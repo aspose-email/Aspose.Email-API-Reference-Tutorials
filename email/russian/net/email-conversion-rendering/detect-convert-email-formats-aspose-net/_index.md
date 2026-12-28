@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер определения и преобразования формата электронной почты с помощью Aspose.Email для .NET
 
 В современном цифровом ландшафте эффективная коммуникация по электронной почте имеет решающее значение как для личного, так и для профессионального взаимодействия. Управление различными форматами электронной почты может быть сложной задачей, особенно при работе с такими фирменными форматами, как Transport Neutral Encapsulation Format (TNEF). Это всеобъемлющее руководство демонстрирует, как определить, находится ли сообщение электронной почты в формате TNEF, и преобразовать его в другие форматы с помощью Aspose.Email для .NET.
@@ -172,11 +167,3 @@ Aspose.Email в первую очередь разработан для .NET, н
 - **Поддерживать**: [Форум сообщества Aspose](https://forum.aspose.com/c/email/10)
 
 Удачного вам программирования и исследования мира обработки электронной почты с Aspose.Email для .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

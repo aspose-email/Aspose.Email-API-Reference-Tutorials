@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook-jegyzetek létrehozása és mentése az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -152,11 +147,3 @@ Fedezd fel az Aspose.Email könyvtár további funkcióit, például az e-mail-k
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Most pedig rajt, és valósítsd meg ezt a megoldást a projektedben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

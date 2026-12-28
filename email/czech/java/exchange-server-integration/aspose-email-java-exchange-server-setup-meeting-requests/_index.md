@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nastavit a používat Aspose.Email pro Javu se serverem Microsoft Exchange
 
 ## Zavedení
@@ -199,11 +194,3 @@ Pro zajištění optimálního výkonu:
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
 
 Vydejte se na cestu k zvládnutí automatizace e-mailů s Aspose.Email pro Javu ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # C#에서 Aspose.Email for .NET을 사용하여 POP3 서버 기능에 연결하고 검색하는 방법
 
 ## 소개
@@ -82,11 +77,3 @@ using Aspose.Email.Clients.Pop3;
 // Pop3Client 클래스의 인스턴스를 생성합니다.
 Pop3Client client = new Pop3Client("pop.gmail.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

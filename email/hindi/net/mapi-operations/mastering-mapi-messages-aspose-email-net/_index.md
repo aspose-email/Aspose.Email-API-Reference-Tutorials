@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ MAPI संदेशों को मास्टर करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -208,11 +203,3 @@ public static void Run()
 
 - **दस्तावेज़ीकरण:** [.NET दस्तावेज़ीकरण के लिए Aspose.Email](https://reference.aspose.com/email/net/)
 - **डाउनलोड करना:** [Aspose.Email विज्ञप्तियाँ](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

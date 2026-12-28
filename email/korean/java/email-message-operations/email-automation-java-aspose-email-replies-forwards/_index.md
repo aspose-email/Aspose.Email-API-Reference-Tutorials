@@ -50,11 +50,6 @@ url: /ko/java/email-message-operations/email-automation-java-aspose-email-replie
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MSG 파일 Java 파싱 – Aspose.Email을 이용한 이메일 자동화
 
 ## 소개
@@ -279,11 +274,3 @@ A: `System.nanoTime()` 또는 SLF4J와 같은 로깅 프레임워크로 로드�
 - [Aspose.Email for Java를 사용하여 Outlook MSG 파일을 로드하고 파싱하는 방법: 종합 가이드](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [Java – MSG 파일에서 인라인 첨부 파일 추출 (Aspose.Email)](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Aspose.Email와 함께 Java에서 Outlook MSG 생성 자동화: 완전 가이드](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

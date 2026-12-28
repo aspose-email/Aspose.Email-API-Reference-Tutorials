@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 以 TNEF 格式发送电子邮件：开发人员指南
 
 ## 介绍
@@ -184,11 +179,3 @@ catch (Exception ex)
 - **临时执照**：通过以下方式获取临时许可证 [Aspose 的临时许可证页面](https://purchase.aspose.com/temporary-license/)
 
 准备好尝试了吗？在您的项目中实施此解决方案将提升您处理电子邮件通信的方式，确保准确有效地传递丰富的内容。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

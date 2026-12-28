@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Aspose.Email em Java: Um guia completo para licenças medidas e gerenciamento de e-mails
 
 Bem-vindo ao guia definitivo sobre como utilizar o Aspose.Email para Java. No cenário digital atual, a gestão eficiente de e-mails é fundamental para empresas que buscam aprimorar seus processos de comunicação. Este tutorial demonstrará como aplicar uma licença limitada e gerenciar diversas operações de e-mail usando o Aspose.Email para Java.
@@ -158,11 +153,3 @@ Pronto para aprimorar suas habilidades? Coloque em prática o que aprendeu hoje 
 - **Apoiar**: [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
 
 Mergulhe no mundo do gerenciamento de e-mail com o Aspose.Email para Java e desbloqueie novas possibilidades em seus aplicativos hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

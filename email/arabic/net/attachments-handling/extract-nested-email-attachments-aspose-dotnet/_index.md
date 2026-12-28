@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استخراج مرفقات البريد الإلكتروني المتداخلة باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -188,11 +183,3 @@ mailMessage.Save(outputDir + "NestedMailMessageAttachments_out.eml");
 
 5. **هل هناك حد لحجم رسائل البريد الإلكتروني التي يمكنني معالجتها بهذه الطريقة؟**
    - على الرغم من أن Aspose.Email قوي، إلا أن رسائل البريد الإلكتروني الكبيرة جدًا قد تتطلب استراتيجيات إضافية لإدارة الذاكرة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

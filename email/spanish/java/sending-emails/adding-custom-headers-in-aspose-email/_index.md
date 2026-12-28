@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Agregar encabezados personalizados en Aspose.Email
-
 
 ## Introducción
 
@@ -123,7 +116,6 @@ public class AddCustomHeadersExample {
 
 En esta guía, aprendiste a agregar encabezados personalizados a un correo electrónico con Aspose.Email para Java. Puedes personalizar tus mensajes de correo electrónico con diferentes encabezados para adaptarlos a tus necesidades específicas.
 
-
 ## Preguntas frecuentes
 
 ### ¿Qué son los encabezados personalizados en los mensajes de correo electrónico?
@@ -140,11 +132,3 @@ En esta guía, aprendiste a agregar encabezados personalizados a un correo elect
 
 ### ¿Cómo puedo extraer encabezados personalizados de los correos electrónicos recibidos?
    Puedes utilizar el `getHeaders` método en el correo electrónico recibido `MailMessage` objeto para recuperar y procesar encabezados personalizados.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

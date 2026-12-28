@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Het beheersen van bulk-e-mailcreatie met Aspose.Email voor .NET: HTML- en SMTP-integratie
 
 ## Invoering
@@ -182,11 +177,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u Aspose.Email voor .NET eff
 - **Gratis proefperiode**: [Begin met een gratis proefperiode](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose E-mail Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Email HTML Profesional Menggunakan Aspose.Email untuk Java
 
 ## Perkenalan
@@ -154,11 +149,3 @@ Aspose.Email menyediakan metode untuk melampirkan file dengan mudah ke `MailMess
 - [Uji Coba Gratis](https://releases.aspose.com/email/java/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Mendukung](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Email के साथ ईमेल एन्क्रिप्ट और डिक्रिप्ट कैसे करें
 
 ## परिचय
@@ -228,11 +223,3 @@ if (dMsg != null && !dMsg.isEncrypted()) {
 इस ट्यूटोरियल में, आपने सीखा कि Aspose.Email for Java के साथ ईमेल संदेशों को कैसे एन्क्रिप्ट और डिक्रिप्ट किया जाता है। आपने सेटअप प्रक्रिया, विस्तृत कार्यान्वयन चरणों, व्यावहारिक अनुप्रयोगों और प्रदर्शन संबंधी विचारों का पता लगाया। 
 
 अपने कौशल को और बढ़ाने के लिए, इन कार्यात्मकताओं को वास्तविक दुनिया के अनुप्रयोग में एकीकृत करने का प्रयास करें या Java के लिए Aspose.Email द्वारा प्रदान की गई अतिरिक्त सुविधाओं का पता लगाएं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

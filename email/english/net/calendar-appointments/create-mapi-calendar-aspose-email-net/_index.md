@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create and Manage MAPI Calendar Appointments with Aspose.Email for .NET
 
 ## Introduction
@@ -93,11 +88,3 @@ string dataDir = \@"YOUR_DOCUMENT_DIRECTORY";
 MapiCalendar appointment = new MapiCalendar(
     "LAKE ARGYLE WA 6743\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

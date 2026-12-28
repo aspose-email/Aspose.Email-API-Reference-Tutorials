@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Diferenciación entre archivos adjuntos en línea y regulares: enfoque C#
-
 
 ## Introducción a la diferenciación entre archivos adjuntos en línea y regulares: enfoque C#
 
@@ -115,11 +108,3 @@ Puede acceder al contenido de un archivo adjunto en línea mediante las propieda
 ### ¿Puedo guardar archivos adjuntos regulares en una ubicación específica del disco?
 
 ¡Por supuesto! Puedes guardar archivos adjuntos habituales en una ubicación específica del disco utilizando... `Save` método del objeto adjunto y proporcionar la ruta de archivo deseada.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

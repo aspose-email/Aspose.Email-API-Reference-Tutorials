@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email 在 .NET 中實現重複事件：逐步指南
 
 ## 介紹
@@ -147,11 +142,3 @@ app1.Recurrence.RecurrencePattern = MapiCalendarRecurrencePatternFactory.FromStr
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 透過本教學課程，您將能夠在 .NET 專案中使用 Aspose.Email 庫實現重複事件。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

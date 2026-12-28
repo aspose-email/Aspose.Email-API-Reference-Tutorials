@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guia completo para configurar e otimizar o cliente Aspose.Email .NET IMAP
 
 ## Introdução
@@ -151,11 +146,3 @@ Continue explorando funcionalidades adicionais no Aspose.Email para .NET revisan
    - Verifique as configurações de rede e certifique-se de que os detalhes do servidor estejam corretos. Consulte os logs para encontrar mensagens de erro específicas.
 ## Recursos
 - **Documentação**: [Documentação do Aspose.Email .NET](https://reference.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

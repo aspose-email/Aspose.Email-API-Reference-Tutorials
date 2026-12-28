@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนการรวมบริการอีเมลของ Google สำหรับ Aspose.Email Java
 
 เรียนรู้การบูรณาการกับบริการอีเมลของ Google โดยใช้บทช่วยสอน Aspose.Email สำหรับ Java ของเรา คำแนะนำที่ครอบคลุมเหล่านี้จะแนะนำคุณเกี่ยวกับการเชื่อมต่อกับ Gmail, Google Calendar, Google Contacts และบริการ Google อื่นๆ การนำการตรวจสอบสิทธิ์ OAuth ไปใช้ การเข้าถึงคุณลักษณะ API เฉพาะ และการจัดการข้อกำหนดเฉพาะบริการด้วยโปรแกรม บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด Java ที่ใช้งานได้สำหรับสถานการณ์การรวมบริการ ช่วยให้คุณสร้างแอปพลิเคชันที่เชื่อมต่อกับแพลตฟอร์ม Google ได้อย่างราบรื่นในขณะที่ยังคงรักษาการตรวจสอบสิทธิ์และการปฏิบัติตาม API ที่เหมาะสม
@@ -72,11 +67,3 @@
 - [ฟอรั่ม Aspose.Email](https://forum.aspose.com/c/email)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET में मास्टर टास्क प्रबंधन: Aspose.Email का उपयोग करके मासिक पुनरावृत्ति के साथ MapiTask बनाएँ
 
 ## परिचय
@@ -187,11 +182,3 @@ public class Feature2
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/email/10)
 
 अपने प्रोजेक्ट में Aspose.Email for .NET को एकीकृत करके, आप कार्य प्रबंधन प्रक्रियाओं को कुशलतापूर्वक सुव्यवस्थित कर सकते हैं। लाभों को प्रत्यक्ष रूप से देखने के लिए आज ही इन सुविधाओं को लागू करने का प्रयास करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

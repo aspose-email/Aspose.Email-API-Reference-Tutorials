@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení alternativního textu pro obrázky - Průvodce C#
-
 
 Tato příručka vás provede procesem nastavení alternativního textu pro obrázky v e-mailech pomocí knihovny Aspose.Email pro .NET. Alternativní text, známý také jako „alt text“, se používá k poskytnutí textového popisu obrázku v případě, že jej nelze zobrazit. Aspose.Email pro .NET je výkonná knihovna, která umožňuje pracovat s e-maily a přílohami v různých formátech. V této příručce se zaměříme na nastavení alternativního textu pro obrázky v e-mailových zprávách pomocí jazyka C#.
 
@@ -89,11 +82,3 @@ Chcete-li do e-mailu přidat obrázky jako propojené zdroje, můžete použít 
 ### Kde najdu další dokumentaci k Aspose.Email pro .NET?
 
 Podrobnější dokumentaci, návody a příklady práce s Aspose.Email pro .NET naleznete v [Referenční informace k API](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

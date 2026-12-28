@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come impostare modelli di ricorrenza mensile nelle attività di Outlook utilizzando Aspose.Email .NET
 
 ## Introduzione
@@ -193,11 +188,3 @@ Esplora le funzionalità aggiuntive di Aspose.Email o sperimenta diverse regole 
 - **Forum di supporto:** [Unisciti alla community per ricevere aiuto e suggerimenti](https://forum.aspose.com/c/email/10)
 
 Questo tutorial fornisce una solida base per l'implementazione di modelli di ricorrenza mensile nelle attività di Outlook utilizzando Aspose.Email .NET. Approfondisci la documentazione per scoprire altre funzionalità e migliorare le capacità di pianificazione della tua applicazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

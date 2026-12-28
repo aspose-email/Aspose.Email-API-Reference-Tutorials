@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verwalten von Exchange Server-Kontakten mit Aspose.Email für Java: Eine vollständige Anleitung
 
 In der heutigen vernetzten Welt ist die effiziente Verwaltung von Kontakten sowohl für Unternehmen als auch für Privatpersonen unerlässlich. E-Mail-zentrierte Kommunikation erfordert eine nahtlose Kontaktverwaltung auf einem Exchange-Server. Diese Anleitung führt Sie durch die Verwendung von Aspose.Email für Java, um eine Verbindung zu einem Exchange-Server herzustellen, neue Kontakte zu erstellen und diese mit umfassenden Details wie Telefonnummern, zugehörigen Personen, URLs und E-Mail-Adressen zu füllen.
@@ -262,11 +257,3 @@ Erwägen Sie als Nächstes, erweiterte Funktionen von Aspose.Email zu erkunden o
 - „Exchange Server-Kontakte verwalten“
 - „Aspose.Email Java-Bibliothek“
 - "Exchange Server Integration"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

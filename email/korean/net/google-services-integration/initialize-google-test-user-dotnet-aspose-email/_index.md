@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 .NET에서 Google 테스트 사용자를 초기화하여 원활한 이메일 통합을 구현하는 방법
 
 ## 소개
@@ -200,11 +195,3 @@ Aspose.Email을 사용할 때 다음 팁을 고려하세요.
 - 지원하다: [Aspose 포럼](https://forum.aspose.com/c/email/10)
 
 지금 Aspose.Email for .NET으로 여정을 시작하고 이메일 통합의 새로운 가능성을 열어보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

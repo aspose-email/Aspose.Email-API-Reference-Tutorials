@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Fitur IMAP4 ID dan Extended List di Aspose.Email untuk Java
 
 ## Perkenalan
@@ -168,11 +163,3 @@ Siap untuk menyelami lebih dalam? Cobalah menerapkan konsep-konsep ini dalam seb
 - [Uji Coba Gratis](https://releases.aspose.com/email/java/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

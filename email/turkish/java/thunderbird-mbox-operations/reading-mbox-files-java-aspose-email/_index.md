@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da Aspose.Email Kullanarak MBOX Dosyaları Nasıl Okunur
 
 Günümüzün dijital dünyasında, e-posta verilerini yönetmek işletmeler ve geliştiriciler için hayati önem taşır. Yaygın bir zorluk, mesajları arşivlemek için popüler bir format olan MBOX dosyalarında depolanan e-postalara erişmektir. Bu kapsamlı kılavuz, güçlü **Java için Aspose.E-posta** kütüphane.
@@ -137,11 +132,3 @@ Projelerinizi daha da geliştirmek için Aspose.Email'in e-postaları dönüşt�
 - [Ücretsiz Deneme](https://releases.aspose.com/email/java/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

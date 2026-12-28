@@ -70,10 +70,6 @@ url: /el/java/email-message-operations/load-save-emails-mhtml-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να φορτώσετε msg και να αποθηκεύσετε ως MHTML χρησιμοποιώντας το Aspose.Email για Java
 
 ## Εισαγωγή
@@ -311,10 +307,3 @@ for (File file : folder.listFiles((dir, name) -> name.toLowerCase().endsWith(".m
 - [Πώς να φορτώσετε και να αναλύσετε αρχεία Outlook MSG χρησιμοποιώντας το Aspose.Email για Java: Ένας ολοκληρωμένος οδηγός](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [Maven Aspose.Email για Java: Αποθήκευση email ως αρχεία MHT](/email/java/email-message-operations/save-emails-as-mht-using-aspose-email-java/)
 - [Πώς να εξάγετε συνημμένα από αρχεία msg χρησιμοποιώντας το Aspose.Email για Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

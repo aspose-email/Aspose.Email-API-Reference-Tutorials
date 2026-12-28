@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET: IMAP Sunucusuna Bağlanma ve İzleme - Kapsamlı Kılavuz
 
 ## giriiş
@@ -213,11 +208,3 @@ Aspose.Email for .NET hakkında daha fazla bilgi ve kaynak için:
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bir sonraki adımı atın ve bugün Aspose.Email for .NET ile güçlü e-posta çözümleri oluşturmaya başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 自動化 EWS URL 發現：綜合指南
 
 在當今快節奏的商業環境中，高效管理電子郵件通訊至關重要。 IT 專業人員面臨的一個常見挑戰是確定正確的 Exchange Web 服務 (EWS) URL，以便將其應用程式與 Microsoft Exchange 伺服器無縫連接。本教程將指導您使用 **Aspose.Email for .NET** 自動發現外部 EWS URL - 這是一個強大的功能，可以節省時間並最大限度地減少電子郵件整合專案中的錯誤。
@@ -168,11 +163,3 @@ string ewsUrl = (string)userSettings[UserSettingName.ExternalEwsUrl];
 - [免費試用版下載](https://releases.aspose.com/email/net/)
 - [臨時許可證申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

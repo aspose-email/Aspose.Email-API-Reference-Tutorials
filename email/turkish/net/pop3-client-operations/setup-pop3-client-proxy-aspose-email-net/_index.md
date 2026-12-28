@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Proxy'li Bir POP3 İstemcisi Nasıl Kurulur
 
 ## giriiş
@@ -157,11 +152,3 @@ C5: POP3 etkileşimlerini simüle etmek için hMailServer veya MailHog gibi yere
 - [Ücretsiz Deneme ve Geçici Lisans](https://releases.aspose.com/email/net/)
 
 Aspose.Email ile yolculuğunuza bugün başlayın ve .NET uygulamaları içerisinde e-posta iletişiminin tüm potansiyelini ortaya çıkarın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

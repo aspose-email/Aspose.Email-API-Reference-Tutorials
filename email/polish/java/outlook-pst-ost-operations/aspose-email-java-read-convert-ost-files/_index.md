@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Email Java: Jak czytać i konwertować pliki OST
 
 ## Wstęp
@@ -210,11 +205,3 @@ A2: Upewnij się, że zainstalowany jest pakiet JDK w wersji 16 lub nowszej oraz
 
 **P3: Jak wydajnie obsługiwać duże pliki OST?**
 A3: Przetwarzaj w partiach, ostrożnie zarządzaj wykorzystaniem pamięci i rozważ wykonywanie operacji asynchronicznych, gdy jest to możliwe.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

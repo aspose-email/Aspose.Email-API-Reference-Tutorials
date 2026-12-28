@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile EML Dosyaları Nasıl Yüklenir ve Kaydedilir: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -189,11 +184,3 @@ Daha detaylı bilgi için:
 - **Belgeler:** [Aspose E-posta .NET Referansı](https://reference.aspose.com/email/net/)
 - **İndirmek:** [Son Sürümler](https://releases.aspose.com/email/net/)
 - **Satın almak:** [Aspose.Email for .NET'i satın alın]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

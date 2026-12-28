@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # HTML-body instellen in een e-mail met Aspose.Email voor .NET
 
 ## Invoering
@@ -168,11 +163,3 @@ A: Ja, met de juiste configuratie kunt u grote hoeveelheden bewerkingen efficië
 - **Gratis proefperiode**: [Probeer gratis Aspose-e-mail](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum Ondersteuning](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как писать электронные письма в Thunderbird с помощью Aspose.Email для .NET: пошаговое руководство
 
 ## Введение
@@ -172,11 +167,3 @@ catch (Exception ex)
 - **Поддерживать:** [Форум электронной почты Aspose](https://forum.aspose.com/c/email/10)
 
 Изучите эти ресурсы, чтобы углубить свои знания и улучшить свои проекты с Aspose.Email для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

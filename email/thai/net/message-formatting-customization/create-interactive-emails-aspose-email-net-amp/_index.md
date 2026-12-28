@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างอีเมลแบบโต้ตอบด้วย Aspose.Email .NET AMP: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -301,11 +296,3 @@ msgWithTimer.Save(dataDir + "AmpEmailWithTimer.eml");
 - ทดลองใช้ส่วนประกอบ AMP ที่แตกต่างกันเพื่อค้นหาส่วนประกอบที่เหมาะสมที่สุดสำหรับแคมเปญของคุณ
 - ทดสอบอีเมลของคุณบนอุปกรณ์และไคลเอนต์อีเมลต่างๆ เพื่อให้แน่ใจว่ามีความเข้ากันได้
 - ตรวจสอบเมตริกการมีส่วนร่วมเพื่อวัดผลกระทบของอีเมลเชิงโต้ตอบของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

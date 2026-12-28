@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Σύνδεση και υποβολή ερωτημάτων σε διακομιστή IMAP με το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -238,11 +233,3 @@ catch (Exception ex)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/email/10)
 
 Ακολουθώντας αυτό το σεμινάριο, είστε πλήρως εξοπλισμένοι για να ξεκινήσετε την ενσωμάτωση λειτουργιών IMAP στις εφαρμογές .NET σας χρησιμοποιώντας το Aspose.Email. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

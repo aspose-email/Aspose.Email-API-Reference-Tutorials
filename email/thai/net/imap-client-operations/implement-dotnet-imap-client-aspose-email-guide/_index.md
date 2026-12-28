@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การใช้งานไคลเอนต์ .NET IMAP กับ Aspose.Email: คู่มือทีละขั้นตอนสำหรับนักพัฒนา
 
 ในภูมิทัศน์ดิจิทัลของปัจจุบัน การจัดการอีเมลด้วยโปรแกรมถือเป็นสิ่งสำคัญสำหรับธุรกิจและนักพัฒนา ไม่ว่าคุณจะกำลังสร้างไคลเอนต์อีเมลหรือผสานรวมฟังก์ชันอีเมลเข้ากับแอปพลิเคชันของคุณ ไลบรารี Aspose.Email จะทำให้กระบวนการนี้ง่ายขึ้นอย่างมาก คู่มือที่ครอบคลุมนี้จะแนะนำคุณตลอดกระบวนการเริ่มต้นและกำหนดค่าไคลเอนต์ .NET IMAP โดยใช้ Aspose.Email และการแสดงรายการข้อความซ้ำๆ จากเซิร์ฟเวอร์ IMAP
@@ -196,11 +191,3 @@ public static void ListMessagesInFolder(ImapFolderInfo folderInfo, string rootFo
 - [เอกสารประกอบอีเมล Aspose](https://reference.aspose.com/email/net/)
 - [ดาวน์โหลด Aspose.Email สำหรับ .NET](https://releases.aspose.com/email/net/)
 - [ซื้อใบอนุญาต](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

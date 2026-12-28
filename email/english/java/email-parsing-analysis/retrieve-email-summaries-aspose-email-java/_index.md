@@ -51,11 +51,6 @@ schemas:
       up to date with the latest security patches.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose Email Java Tutorial: Retrieve Email Summaries
 
 ## Introduction
@@ -208,12 +203,3 @@ A: Monitor performance metrics, enable connection pooling, and keep the library 
 - [Master Email Retrieval with Aspose.Email Java: Using Sequence Numbers and Unique URIs](/email/java/imap-client-operations/master-email-retrieval-aspose-email-java-sequence-unique-uri/)
 - [How to Set Up a POP3 Client in Java Using Aspose.Email Library](/email/java/pop3-client-operations/setup-pop3-client-aspose-email-java/)
 - [Email Message Operations Tutorials with Aspose.Email for Java](/email/java/email-message-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

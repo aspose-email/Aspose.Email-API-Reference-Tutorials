@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET용 Aspose.Email: IMAP 서버 연결 및 모니터링 - 종합 가이드
 
 ## 소개
@@ -213,11 +208,3 @@ Aspose.Email for .NET에 대한 자세한 정보와 리소스는 다음과 같�
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 다음 단계로 나아가 오늘 Aspose.Email for .NET으로 강력한 이메일 솔루션 구축을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

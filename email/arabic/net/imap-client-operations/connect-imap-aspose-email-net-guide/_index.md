@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # الاتصال بخادم IMAP باستخدام Aspose.Email لـ .NET: دليل المطور
 
 ## مقدمة
@@ -163,11 +158,3 @@ client.Password = "password"; // كلمة مرور بريدك الإلكترون
 - **منتدى الدعم:** [اطرح الأسئلة على منتدى Aspose](https://forum.aspose.com/c/email/10)
 
 مع هذا الدليل الشامل، أنت جاهز للاستفادة من إمكانيات Aspose.Email لـ .NET في تطبيقاتك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

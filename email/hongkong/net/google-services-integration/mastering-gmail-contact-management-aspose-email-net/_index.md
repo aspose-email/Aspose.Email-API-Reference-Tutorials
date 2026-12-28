@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 進行 Gmail 聯絡人管理：OAuth 身份驗證和 IGmailClient 集成
 
 ## 介紹
@@ -189,11 +184,3 @@ OAuth 身份驗證對於安全存取 Gmail 聯絡人至關重要。設定方法�
 - [免費試用](https://releases.aspose.com/email/net/)
 - [臨時執照申請](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

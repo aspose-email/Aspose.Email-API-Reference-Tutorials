@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение мониторинга простоя IMAP в Java с помощью Aspose.Email
 
 ## Введение
@@ -186,11 +181,3 @@ public class SendEmails {
 - Изучите возможности интеграции с другими системами или сервисами.
 
 Готовы вывести свои Java-приложения на новый уровень? Внедрите эти решения сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET でカレンダー管理をマスター: EWS を使用してカレンダーを接続、委任、共有する
 
 ## 導入
@@ -197,11 +192,3 @@ A: サービス URL を確認し、資格情報をチェックし、ネットワ
 - **サポートフォーラム**： [Asposeフォーラム](https://forum.aspose.com/c/email/10)
 
 今すぐ Aspose.Email .NET を使用してカレンダー管理を効率化するための旅に出ましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

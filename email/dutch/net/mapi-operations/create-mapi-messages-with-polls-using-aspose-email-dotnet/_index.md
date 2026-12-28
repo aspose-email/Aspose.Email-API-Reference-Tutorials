@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Interactieve MAPI-berichten met peilingen maken met Aspose.Email voor .NET
 
 Het opstellen van professionele e-mails met interactieve functies zoals polls kan de communicatie binnen organisaties aanzienlijk verbeteren. In deze uitgebreide handleiding leggen we uit hoe u MAPI-berichten met ingebouwde pollingopties kunt maken en opslaan met Aspose.Email voor .NET. Deze functie betrekt ontvangers door hen direct in de e-mail op specifieke onderwerpen te laten stemmen.
@@ -170,11 +165,3 @@ A5: Ja, MAPI-berichten kunnen worden geïntegreerd in verschillende systemen, zo
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 We hopen dat deze gids nuttig is geweest. Als je vragen hebt of verdere hulp nodig hebt, neem dan gerust contact met ons op via de Aspose communityforums!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

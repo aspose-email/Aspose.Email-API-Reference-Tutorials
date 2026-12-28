@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Festlegen von Alternativtext für Bilder – C#-Handbuch
-
 
 Diese Anleitung führt Sie durch das Festlegen von Alternativtext für Bilder in E-Mails mit Aspose.Email für .NET. Alternativtext, auch „Alt-Text“ genannt, dient zur textuellen Beschreibung eines Bildes, falls dieses nicht angezeigt werden kann. Aspose.Email für .NET ist eine leistungsstarke Bibliothek, die Ihnen die Arbeit mit E-Mails und Anhängen in verschiedenen Formaten ermöglicht. In dieser Anleitung konzentrieren wir uns auf das Festlegen von Alternativtext für Bilder in E-Mail-Nachrichten mit C#.
 
@@ -89,11 +82,3 @@ Um Bilder als verknüpfte Ressourcen in einer E-Mail hinzuzufügen, können Sie 
 ### Wo finde ich weitere Dokumentation zu Aspose.Email für .NET?
 
 Ausführlichere Dokumentationen, Tutorials und Beispiele zur Arbeit mit Aspose.Email für .NET finden Sie im [API-Referenz](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 掌握電子郵件管理：在 IMAP 信箱中建立、附加和管理自訂標誌
 
 在當今快節奏的數位世界中，透過 IMAP 伺服器有效地管理電子郵件對於個人和企業都至關重要。本教學將引導您利用 Aspose.Email for .NET 的強大功能在 IMAP 信箱中建立、新增和管理電子郵件中的自訂標記。無論是自動化電子郵件工作流程還是確保無縫溝通，本指南都提供了全面的步驟和實用範例。
@@ -206,11 +201,3 @@ A5：訪問 [Aspose.Email .NET 文檔](https://reference.aspose.com/email/net/) 
 - **支援論壇**： [Aspose 電子郵件支持](https://forum.aspose.com/c/email/10)
 
 踏上使用 Aspose.Email for .NET 掌握電子郵件管理的旅程，並改變您在組織中處理電子郵件的方式。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här laddar du VCF-kontakter med Aspose.Email för .NET: En omfattande guide
 
 ## Introduktion
@@ -152,11 +147,3 @@ Se till att filsökvägen och kodningen är korrekta. Se felsökningstipsen i de
 - **Gratis provperiod**Testa funktioner med en gratis provperiod tillgänglig [här](https://releases.aspose.com/email/net/).
 - **Tillfällig licens**Begär en tillfällig licens för utökad åtkomst [här](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Gå med i gemenskapen och sök hjälp på [Aspose Supportforum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

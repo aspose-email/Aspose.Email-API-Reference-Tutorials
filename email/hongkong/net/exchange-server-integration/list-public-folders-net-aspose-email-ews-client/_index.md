@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email 的 EWS 用戶端列出 .NET 中的公用資料夾
 
 ## 介紹
@@ -175,11 +170,3 @@ client.Dispose();
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
 
 立即開始使用 Aspose.Email for .NET 輕鬆管理您的公用資料夾並提高您的工作效率！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

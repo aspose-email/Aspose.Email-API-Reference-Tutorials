@@ -74,11 +74,6 @@ url: /ar/java/email-parsing-analysis/java-email-spam-filter-aspose-email-trainin
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء مرشح بريد عشوائي Java باستخدام Aspose.Email: دليل شامل للتدريب والاختبار
 
 ## المقدمة
@@ -328,12 +323,3 @@ public class SpamFilterTesting {
 - [دروس تحليل واستخراج البريد الإلكتروني لـ Aspose.Email Java](/email/java/email-parsing-analysis/)
 - [إعداد Aspose.Email Java IMAP: دليل التكوين الآمن والاستخدام للمطورين](/email/java/imap-client-operations/aspose-email-java-imap-setup-usage-guide/)
 - [Aspose.Email Java: دليل شامل لإعداد عميل SMTP واسترجاع قدرات الخادم](/email/java/smtp-client-operations/aspose-email-java-smtp-setup-server-capabilities/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

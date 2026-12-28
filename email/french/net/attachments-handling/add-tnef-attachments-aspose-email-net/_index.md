@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ajouter des pièces jointes TNEF aux e-mails avec Aspose.Email pour .NET
 
 ## Introduction
@@ -144,11 +139,3 @@ Pour une exploration plus approfondie, considérez ces ressources :
 - [Essai gratuit et licences temporaires](https://releases.aspose.com/email/net/)
 
 Engagez-vous auprès de la communauté ou recherchez du soutien sur le [Forum Aspose](https://forum.aspose.com/c/email/10) Pour toute question, bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

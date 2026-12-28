@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Afspraken maken en beheren in ICS-indeling met Aspose.Email voor .NET
 
 ## Invoering
@@ -196,11 +191,3 @@ A5: Zorg ervoor dat het bestandspad juist is, dat de bestandsindeling geldig is 
 - **Steun**: [Aspose Forum - E-mailsectie](https://forum.aspose.com/c/email/10)
 
 Met deze uitgebreide handleiding bent u goed toegerust om ICS-afspraken te implementeren en beheren met Aspose.Email voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 在 Java 中高效處理 IMAP 電子郵件：分頁檢索和顯示指南
 
 ## 介紹
@@ -166,11 +161,3 @@ for (ImapMessageInfo message : messages) {
 - **免費試用**： [Aspose 免費試用](https://releases.aspose.com/email/java/)
 - **臨時執照**： [取得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

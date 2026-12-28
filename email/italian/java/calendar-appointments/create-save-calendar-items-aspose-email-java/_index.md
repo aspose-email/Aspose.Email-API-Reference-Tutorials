@@ -67,11 +67,6 @@ url: /it/java/calendar-appointments/create-save-calendar-items-aspose-email-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare un elemento di calendario Java usando Aspose.Email
 
 Nelle moderne applicazioni aziendali, l'automazione degli inviti a riunioni e delle voci di calendario fa risparmiare innumerevoli ore. Questo tutorial mostra **come creare un elemento di calendario java** con Aspose.Email, coprendo tutto, dall'inizializzazione dell'oggetto al salvataggio di un appuntamento come file *.ics*, aggiungendo promemoria visivi e audio, ed estraendo lo stato dei destinatari dai messaggi MAPI. Alla fine, sarai in grado di incorporare funzionalità di calendario complete direttamente nei tuoi servizi Java.
@@ -219,12 +214,3 @@ Questa sezione dimostra come creare programmaticamente un appuntamento di calend
 - [Gestisci la condivisione del calendario - Guida Aspose.Email per Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [Come estrarre elementi del calendario Outlook in ICS usando Aspose.Email per Java](/email/java/calendar-appointments/extract-outlook-calendar-to-ics-aspose-email-java/)
 - [Come leggere più eventi di calendario da un file ICS usando Aspose.Email in Java](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

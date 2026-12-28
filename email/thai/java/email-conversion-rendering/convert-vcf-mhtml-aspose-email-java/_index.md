@@ -61,11 +61,6 @@ url: /th/java/email-conversion-rendering/convert-vcf-mhtml-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีแปลงข้อมูลติดต่อ VCF เป็น MHTML ด้วย Aspose.Email สำหรับ Java
 
 ## บทนำ
@@ -223,15 +218,6 @@ A: ประมวลผลข้อมูลติดต่อเป็นช�
 - [การแปลง EML เป็น MHT/MHTML ด้วย Aspose.Email สำหรับ Java: คู่มือครบวงจร](/email/java/email-conversion-rendering/email-conversion-eml-to-mht-aspose-email-java/)
 - [วิธีโหลดและบันทึกอีเมลเป็น MHTML ด้วย Aspose.Email สำหรับ Java: คู่มือครบวงจร](/email/java/email-message-operations/load-save-emails-mhtml-aspose-java/)
 - [จัดการข้อมูลติดต่อ Exchange Server ด้วย Aspose.Email สำหรับ Java: คู่มือเต็ม](/email/java/exchange-server-integration/exchange-server-contact-management-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 MhtSaveOptions mhtSaveOptions = new MhtSaveOptions();

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanılarak Outlook PST Klasörünün Kapsayıcı Sınıfı Nasıl Değiştirilir
 
 ## giriiş
@@ -156,11 +151,3 @@ A: Verileri yönetilebilir parçalara ayırın, etkili bellek yönetimi uygulama
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET ile yolculuğunuza bugün başlayın ve Outlook PST dosyalarını işleme biçiminizi değiştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

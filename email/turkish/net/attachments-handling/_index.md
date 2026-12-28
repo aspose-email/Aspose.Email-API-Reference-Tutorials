@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java için E-posta Eklerini İşleme Eğitimleri
 
 Ekleri işleme eğitimlerimiz Java'da e-posta ekleriyle çalışmak için ayrıntılı rehberlik sağlar. Çeşitli mesaj formatlarından ekleri nasıl ekleyeceğinizi, çıkaracağınızı, kaldıracağınızı ve kaydedeceğinizi, satır içi ve normal eklerle nasıl çalışacağınızı, gömülü nesneleri nasıl yöneteceğinizi ve gelişmiş ek işlemlerini nasıl uygulayacağınızı öğrenmek için bu pratik kılavuzları izleyin. Bu eğitimler, e-posta eklerini etkili bir şekilde yönetebilen uygulamalar oluşturmanıza yardımcı olan yaygın ek senaryoları için eksiksiz Java kod örnekleri içerir.
@@ -93,11 +88,3 @@ Aspose.Email for .NET ile e-postaları EML olarak kaydederken TNEF eklerini nas�
 - [Aspose.E-posta Forumu](https://forum.aspose.com/c/email)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

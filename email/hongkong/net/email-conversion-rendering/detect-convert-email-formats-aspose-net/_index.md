@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握電子郵件格式偵測與轉換
 
 在當今的數位環境中，有效的電子郵件溝通對於個人和職業互動都至關重要。管理不同的電子郵件格式可能具有挑戰性，尤其是在處理傳輸中性封裝格式 (TNEF) 等專有格式時。本指南將示範如何使用 Aspose.Email for .NET 偵測電子郵件是否為 TNEF 格式並將其轉換為其他格式。
@@ -172,11 +167,3 @@ Aspose.Email 主要為 .NET 設計，但 Java 和其他語言也有類似的程�
 - **支援**： [Aspose 社群論壇](https://forum.aspose.com/c/email/10)
 
 快樂編碼，並使用 Aspose.Email for .NET 探索電子郵件處理的世界！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

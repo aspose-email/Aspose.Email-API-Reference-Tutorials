@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment connecter et supprimer des dossiers IMAP avec Aspose.Email pour .NET
 
 ## Introduction
@@ -164,11 +159,3 @@ Pour une exploration plus approfondie, plongez dans le [Documentation Aspose](ht
 - **Essai gratuit**: [Commencez un essai gratuit](https://releases.aspose.com/email/net/)
 - **Licence temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

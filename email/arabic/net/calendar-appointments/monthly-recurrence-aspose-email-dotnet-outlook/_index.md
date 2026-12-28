@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إعداد أنماط التكرار الشهرية في مهام Outlook باستخدام Aspose.Email .NET
 
 ## مقدمة
@@ -193,11 +188,3 @@ public static uint CalculateOccurrences(DateTime start, DateTime endBy, string r
 - **منتدى الدعم:** [انضم إلى المجتمع للحصول على المساعدة والنصائح](https://forum.aspose.com/c/email/10)
 
 يوفر هذا البرنامج التعليمي أساسًا متينًا لتطبيق أنماط التكرار الشهرية في مهام Outlook باستخدام Aspose.Email .NET. تعمق في الوثائق لاستكشاف المزيد من الميزات وتحسين إمكانيات جدولة تطبيقك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

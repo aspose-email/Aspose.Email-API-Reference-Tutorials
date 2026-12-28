@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Naptárelemek bővített attribútumainak lekérése az Aspose.Email for .NET használatával | EWS integrációs útmutató
 
 ## Bevezetés
@@ -154,11 +149,3 @@ Látogatás [Aspose weboldala](https://purchase.aspose.com/temporary-license/) i
 - **Támogatási fórum:** https://forum.aspose.com/c/email/10
 
 Böngészd át ezeket az anyagokat, hogy elmélyítsd az Aspose.Email és képességeinek megértését. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

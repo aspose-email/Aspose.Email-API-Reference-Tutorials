@@ -55,11 +55,6 @@ url: /ar/java/email-message-operations/aspose-email-java-eml-embedded-messages-p
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية الحفاظ على الرسائل المضمنة في ملفات EML باستخدام Aspose.Email للـ Java
 
 ## مقدمة
@@ -219,11 +214,3 @@ A: تأكد من إمكانية الوصول إلى تدفق محتوى المر
 - [كيفية تحميل وحفظ ملفات EML في Java باستخدام Aspose.Email: دليل كامل](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [الحفاظ على مرفقات TNEF في ملفات EML باستخدام Aspose.Email للـ Java - دليل شامل](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
 - [إتقان معالجة البريد الإلكتروني في Java: تحميل ملفات EML باستخدام Aspose.Email](/email/java/email-message-operations/master-email-processing-java-aspose-email/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

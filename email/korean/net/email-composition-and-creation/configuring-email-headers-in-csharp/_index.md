@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#에서 이메일 헤더 구성하기
-
 
 이메일 커뮤니케이션은 현대 비즈니스 및 개인 간 소통에 필수적인 요소가 되었습니다. 이메일의 내용도 중요하지만, 이메일 헤더 또한 매우 중요합니다. 이메일 헤더는 메시지, 발신자, 수신자 등에 대한 중요한 정보를 제공합니다. Aspose.Email for .NET을 사용하여 C#에서 이메일 헤더를 구성하면 이메일 메시지에 포함된 정보를 사용자 지정하고 제어할 수 있는 강력한 기능을 제공합니다. 이 글에서는 Aspose.Email for .NET 라이브러리를 사용하여 이메일 헤더를 단계별로 구성하는 방법을 살펴보겠습니다.
 
@@ -141,11 +134,3 @@ Aspose.Email은 이메일 헤더가 올바른 형식으로 작성되었고 표�
 ### 이메일 헤더는 대소문자를 구분합니까?
 
 네, 이메일 헤더는 대소문자를 구분하지 않습니다. 하지만 호환성 향상을 위해 대소문자를 일관되게 유지하는 것이 좋습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

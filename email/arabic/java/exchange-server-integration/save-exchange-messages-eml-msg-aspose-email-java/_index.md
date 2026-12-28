@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية حفظ رسائل Exchange بتنسيق EML/MSG باستخدام Aspose.Email لـ Java
 
 ## مقدمة
@@ -234,11 +229,3 @@ A1: Aspose.Email for Java عبارة عن مكتبة قوية توفر إمكا�
 
 **س3: هل يمكنني استخدام Aspose.Email لخوادم البريد الإلكتروني غير التابعة لشركة Microsoft؟**
 ج3: نعم، يدعم Aspose.Email بروتوكولات متعددة بما في ذلك IMAP وPOP3 وSMTP والمزيد، مما يجعله متعدد الاستخدامات لأنظمة البريد الإلكتروني المختلفة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

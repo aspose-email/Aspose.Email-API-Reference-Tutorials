@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial: Como carregar um arquivo de modelo do Outlook no .NET usando Aspose.Email
 
 ## Introdução
@@ -148,11 +143,3 @@ Explore outros recursos do Aspose.Email para .NET para expandir as capacidades d
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Com esse conhecimento, você agora está preparado para carregar e gerenciar com eficiência modelos do Outlook em seus aplicativos .NET usando o Aspose.Email. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

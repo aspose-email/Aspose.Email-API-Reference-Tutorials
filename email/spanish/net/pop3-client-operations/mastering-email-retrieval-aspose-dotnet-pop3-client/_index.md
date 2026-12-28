@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Recuperación de correo electrónico avanzada con Aspose.Email .NET y POP3: Guía para desarrolladores
 
 ## Introducción
@@ -200,11 +195,3 @@ En este tutorial, aprendiste a crear y configurar un `Pop3Client` Usando Aspose.
 - **Prueba gratuita:** [Pruebe Aspose.Email](https://releases.aspose.com/email/net/)
 - **Licencia temporal:** [Solicitar Licencia Temporal](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte:** [Soporte de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

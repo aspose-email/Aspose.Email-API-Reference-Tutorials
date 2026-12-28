@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία και διαχείριση σημειώσεων του Outlook χρησιμοποιώντας το Aspose.Email για Java
 
 ## Εισαγωγή
@@ -193,11 +188,3 @@ MapiNote note2 = (MapiNote) note.toMapiMessageItem();
 - **Δωρεάν δοκιμή**Λήψη και δοκιμή της βιβλιοθήκης χωρίς περιορισμούς από [Δωρεάν δοκιμές Aspose](https://releases.aspose.com/email/java/)
 - **Προσωρινή Άδεια**: Υποβάλετε αίτηση για προσωρινή άδεια στις [Σελίδα Αδειοδότησης του Aspose](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: Συμμετέχετε σε συζητήσεις ή ζητήστε βοήθεια σχετικά με [Φόρουμ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

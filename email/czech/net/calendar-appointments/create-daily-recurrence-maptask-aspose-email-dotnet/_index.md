@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit denně se opakující MapiTask pomocí Aspose.Email pro .NET | Podrobný návod
 
 ## Zavedení
@@ -156,11 +151,3 @@ Jste připraveni posunout své dovednosti dále? Zkuste tyto koncepty implemento
 - [Bezplatná zkušební verze](https://releases.aspose.com/email/net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

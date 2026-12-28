@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghubungkan dengan Aman ke Server POP3 di Java Menggunakan Aspose.Email
 ## Perkenalan
 Kesulitan untuk terhubung ke server POP3 menggunakan Java? Panduan ini akan membantu Anda terhubung dengan aman ke server POP3 menggunakan Aspose.Email untuk Java, baik server tersebut memerlukan SSL atau memerlukan akses melalui proxy HTTP. Di akhir tutorial ini, Anda akan dapat menyiapkan koneksi email yang aman dengan mudah.
@@ -120,11 +115,3 @@ Kini Anda tahu cara terhubung ke server POP3 menggunakan berbagai konfigurasi de
 - **Lisensi Sementara:** [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan:** [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 Panduan ini membekali Anda dengan pengetahuan untuk mengimplementasikan dan mengelola koneksi server POP3 dengan percaya diri menggunakan Aspose.Email untuk Java, meningkatkan kemampuan manajemen email Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

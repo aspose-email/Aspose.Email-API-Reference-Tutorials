@@ -12,17 +12,6 @@ url: /ar/java/attachments-handling/aspose-email-java-parse-save-attachments/
 weight: 1
 ---
 
-
-
-
-
-
-
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحليل مرفقات البريد الإلكتروني Java باستخدام Aspose.Email
 
 في عصرنا الرقمي اليوم، **parse email attachments java** بكفاءة أمر أساسي للمطورين الذين يبنون تدفقات عمل آلية، حلول أرشفة، أو أدوات دعم عملاء. باستخدام Aspose.Email for Java يمكنك تحميل كل مرفق، فحصه، وتخزينه بسرعة مع الحفاظ على نظافة وصيانة الكود. هذا الدليل يمرّ بك عبر العملية الكاملة — من إعداد المكتبة إلى معالجة الرسائل المضمنة — بحيث يمكنك أيضًا **automate email attachment saving** في تطبيقاتك.
@@ -202,11 +191,3 @@ private static boolean isOrphanedTextFile(Attachment att) {
 **آخر تحديث:** 2026-02-11  
 **تم الاختبار مع:** Aspose.Email for Java 25.4 (jdk16 classifier)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

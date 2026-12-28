@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 的 SMTP 用戶端和 SOCKS 代理程式傳送電子郵件
 
 ## 介紹
@@ -197,11 +192,3 @@ A5：不需要，Aspose.Email 支援其他安全選項，例如 SSL/TLS。請根
 - [Aspose.Email 免費試用](https://releases.aspose.com/email/net/)
 - [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - [Aspose 電子郵件支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية توصيل رسائل البريد الإلكتروني وإدارتها على خادم Exchange باستخدام Aspose.Email لـ .NET
 
 في عالمنا الرقمي المتسارع، تُعدّ إدارة رسائل البريد الإلكتروني بكفاءة أمرًا بالغ الأهمية للشركات والأفراد على حد سواء. ومع تزايد الحاجة إلى أتمتة مهام إدارة البريد الإلكتروني على خوادم Microsoft Exchange، غالبًا ما يواجه المطورون تحديات في الاتصال بهذه الخوادم برمجيًا. سيوضح لك هذا الدليل الشامل كيفية التكامل بسلاسة مع خادم Exchange باستخدام Aspose.Email لـ .NET، وهي مكتبة قوية مصممة لتبسيط عمليات البريد الإلكتروني.
@@ -192,11 +187,3 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
    - بالإضافة إلى EML، يدعم Aspose.Email تنسيقات مختلفة مثل MSG، وMHTML، وما إلى ذلك.
 4. **هل هناك دعم لإصدارات مختلفة من Exchange Server؟**
    - نعم، Aspose.Email متوافق مع إصدارات متعددة من Microsoft Exchange Server.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

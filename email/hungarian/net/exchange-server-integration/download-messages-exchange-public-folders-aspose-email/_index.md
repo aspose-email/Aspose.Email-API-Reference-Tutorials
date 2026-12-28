@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Üzenetek letöltése az Exchange nyilvános mappáiból az Aspose.Email for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -173,11 +168,3 @@ Következő lépésként érdemes lehet megfontolni az Aspose.Email által bizto
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum Támogatás](https://forum.aspose.com/c/email/10)
 Ezt az átfogó útmutatót követve felkészülhetsz arra, hogy megvalósítsd és kibővítsd az üzenetek Exchange nyilvános mappáiból való letöltésének funkcióit az Aspose.Email for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

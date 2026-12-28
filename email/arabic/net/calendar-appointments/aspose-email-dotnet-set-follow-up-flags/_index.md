@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تعيين علامات المتابعة في مسودات MapiMessage باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -162,11 +157,3 @@ A5: يتضمن عادةً استخدام واجهة برمجة التطبيقا�
 - **رخصة الشراء:** [شراء Aspose.Email](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية:** [ابدأ مجانًا](https://releases.aspose.com/email/net/)
 - **رخصة مؤقتة:** [طلب الوصول المؤقت](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

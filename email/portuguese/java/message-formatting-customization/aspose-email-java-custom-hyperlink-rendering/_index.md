@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Renderização de hiperlinks personalizados em e-mails Java usando Aspose.Email
 
 ## Introdução
@@ -179,11 +174,3 @@ Pronto para aprimorar suas habilidades? Explore os recursos adicionais oferecido
 - **Teste grátis**: [Testes gratuitos do Aspose Email](https://releases.aspose.com/email/java/)
 - **Licença Temporária**: [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de Suporte**: [Comunidade de e-mail Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

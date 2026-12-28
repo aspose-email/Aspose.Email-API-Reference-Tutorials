@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email ile Toplu E-posta Gönderimi
-
 
 ## giriiş
 
@@ -123,7 +116,6 @@ public class BulkEmailSender {
 
 Bu kılavuzda, Aspose.Email for Java kullanarak toplu e-postalar göndermeyi öğrendiniz. E-posta mesajlarınızı özelleştirebilir, alıcılar ekleyebilir ve bunları birden fazla alıcıya etkili bir şekilde gönderebilirsiniz; bu da onu e-posta pazarlaması ve iletişimi için değerli bir araç haline getirir.
 
-
 ## SSS (Sıkça Sorulan Sorular)
 
 ### Aspose.Email for Java kullanarak çok sayıda alıcıya e-posta gönderebilir miyim?
@@ -140,11 +132,3 @@ Bu kılavuzda, Aspose.Email for Java kullanarak toplu e-postalar göndermeyi ö�
 
 ### Toplu gönderimde geri dönen veya başarısız olan e-postaları nasıl yönetebilirim?
    Aspose.Email, teslimat durumu bildirimlerini (DSN'ler) işleme ve e-posta teslimat durumunu izleme özellikleri sağlar. Gerektiğinde geri dönen veya başarısız e-postaları işlemek için mantığı uygulayabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

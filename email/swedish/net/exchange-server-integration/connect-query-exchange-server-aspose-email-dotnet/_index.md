@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man ansluter och frågar Exchange Server med Aspose.Email för .NET
 
 Välkommen till vår omfattande guide om hur du ansluter till Exchange Web Service (EWS) med Aspose.Email för .NET. Den här handledningen är perfekt för utvecklare som vill automatisera e-postuppgifter eller systemadministratörer som vill förbättra serverfunktionerna.
@@ -184,11 +179,3 @@ För att fortsätta din resa med Aspose.Email, utforska andra funktioner som kal
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 
 Vi hoppas att den här guiden har varit till hjälp. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

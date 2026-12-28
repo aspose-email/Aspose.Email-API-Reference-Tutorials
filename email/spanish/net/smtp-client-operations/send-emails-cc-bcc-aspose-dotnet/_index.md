@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo enviar correos electrónicos con CC/CCO usando Aspose.Email para .NET
 
 En el mundo interconectado actual, gestionar eficazmente las comunicaciones por correo electrónico es crucial. Ya sea para coordinar un proyecto o distribuir boletines informativos, los correos electrónicos deben llegar a múltiples destinatarios sin problemas. Con la potencia de Aspose.Email para .NET, puede agilizar este proceso enviando mensajes personalizados con opciones de copia y copia oculta, lo que garantiza que sus correos se envíen de forma segura y fiable. Este tutorial le guiará en la configuración de un mensaje de correo electrónico y un cliente SMTP con Aspose.Email para .NET.
@@ -179,11 +174,3 @@ R: Considere agrupar los correos electrónicos y garantizar un manejo adecuado d
 - **Foro de soporte**: [Soporte por correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
 
 Ahora te toca implementar esta solución y explorar las amplias posibilidades de Aspose.Email para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

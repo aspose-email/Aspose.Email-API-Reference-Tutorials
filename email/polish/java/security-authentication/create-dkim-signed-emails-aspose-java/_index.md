@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć wiadomości e-mail podpisane DKIM przy użyciu Aspose.Email dla Java: kompleksowy przewodnik
 
 W dzisiejszej erze cyfrowej zapewnienie autentyczności wiadomości e-mail jest kluczowe zarówno dla komunikacji osobistej, jak i zawodowej. Jedną ze skutecznych metod weryfikacji autentyczności wiadomości e-mail jest wdrożenie DomainKeys Identified Mail (DKIM). Ten kompleksowy przewodnik pokaże Ci, jak tworzyć i wysyłać wiadomości e-mail podpisane DKIM przy użyciu Aspose.Email dla Java.
@@ -85,11 +80,3 @@ Utworzenie podpisu DKIM wymaga określenia domeny i selektora, a także nagłów
 ```java
 DKIMSignatureInfo signInfo = new DKIMSignatureInfo("test\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

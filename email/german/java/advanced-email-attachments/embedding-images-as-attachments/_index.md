@@ -56,10 +56,6 @@ url: /de/java/advanced-email-attachments/embedding-images-as-attachments/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Bilder in E-Mails mit Aspose.Email für Java einbettet
 
 Das direkte Einbetten von Bildern in eine HTML‑E‑Mail sorgt nicht nur für ein professionelles Aussehen der Nachricht, sondern **reduziert die Größe von E‑Mail‑Anhängen**, weil das Bild Teil des MIME‑Körpers wird und nicht als separate Datei. In diesem Tutorial lernen Sie, wie man **eine E‑Mail mit Bild erstellt**, das Bild über einen CID‑Verweis einbettet und bewährte Tipps anwendet, um **Bilder für E‑Mails zu optimieren**, sodass die endgültige Nutzlast deutlich unter den üblichen Postfach‑Grenzwerten bleibt.
@@ -186,10 +182,3 @@ A: Obwohl es kein striktes SMTP‑Limit gibt, empfehlen die meisten Mail‑Provi
 - [Verwaltung der E‑Mail‑Anhangsgrößenbegrenzung mit Aspose.Email](/email/java/advanced-email-attachments/managing-large-attachments/)
 - [Erstellen und Senden von E‑Mail‑Anhängen Aspose Email Java](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
 - [Wie man Anhänge aus MSG‑Dateien mit Aspose.Email für Java extrahiert](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

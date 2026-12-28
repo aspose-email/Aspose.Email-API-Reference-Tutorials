@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # EML fájlkezelés elsajátítása .NET-ben: Átfogó útmutató az Aspose.Email használatához
 
 ## Bevezetés
@@ -203,11 +198,3 @@ V5: Különböző licencelési lehetőségek állnak rendelkezésre, beleértve 
 - **Támogatás:** Csatlakozzon a közösségi fórumhoz segítségért a következő címen: [Aspose Fórum](https://forum.aspose.com/c/email/10)
 
 Ezt az útmutatót követve jó úton haladsz az EML fájlok .NET-ben történő kezelésének elsajátításához az Aspose.Email segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

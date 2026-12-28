@@ -64,11 +64,6 @@ schemas:
       a support ticket with a valid license.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Analyze Email Tracking Data from Outlook MSG Files
 
 ## Introduction
@@ -254,11 +249,3 @@ A: Reach out via the official Aspose Email Forum for community help or open a su
 - [How to Load and Parse Outlook MSG Files Using Aspose.Email for Java: A Comprehensive Guide](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [Convert MSG to EML and Manage Attachments with Aspose.Email for Java](/email/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/)
 - [Extract Inline Attachments Java – MSG Files with Aspose.Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

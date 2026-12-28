@@ -56,10 +56,6 @@ url: /hu/java/advanced-email-attachments/embedding-images-as-attachments/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzunk be képeket az e‑mailbe az Aspose.Email for Java segítségével
 
 A képek közvetlen beágyazása egy HTML‑e‑mailbe nemcsak a megjelenést teszi kifinomultabbá, hanem **csökkenti az e‑mail melléklet méretét** is, mivel a kép a MIME‑test része lesz, nem különálló fájl. Ebben az útmutatóban megtanulja, hogyan **hozzon létre e‑mailt képpel**, hogyan ágyazza be a képet CID hivatkozással, és hogyan alkalmazzon legjobb gyakorlatokat a **kép optimalizálására e‑mailhez**, hogy a végső payload jóval a tipikus postafiók korlátok alatt maradjon.
@@ -188,10 +184,3 @@ A: Bár nincs szigorú SMTP korlát, a legtöbb szolgáltató azt javasolja, hog
 - [E‑mail melléklet méretkorlát kezelése az Aspose.Email segítségével](/email/java/advanced-email-attachments/managing-large-attachments/)
 - [E‑mail küldés és mellékletek építése Aspose Email Java-val](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
 - [Hogyan nyerjünk ki mellékleteket msg fájlokból az Aspose.Email for Java segítségével](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

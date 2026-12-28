@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Penerusan Email SMTP Menggunakan Aspose.Email untuk Java: Panduan Lengkap
 
 Di era digital, mengelola email secara terprogram sangat penting bagi pengembang yang bekerja pada sistem komunikasi perusahaan atau pelanggan. Panduan ini menyediakan panduan terperinci tentang cara menyiapkan klien SMTP dengan Aspose.Email untuk Java guna meneruskan email secara efisien tanpa menggunakan `MailMessage`Mari kita jelajahi bagaimana alat hebat ini dapat memenuhi kebutuhan otomatisasi email Anda.
@@ -128,11 +123,3 @@ try {
     // Teruskan email menggunakan instance SmtpClient dan koleksi penerima.
     client.forward("Sender@domain.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

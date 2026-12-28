@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PST mappák egyesítése az Aspose.Email for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -166,11 +161,3 @@ Bár ez az oktatóanyag a .NET-re összpontosít, az Aspose.Email Java, C++ és 
 - **Támogatási fórum**: [Aspose Közösség](https://forum.aspose.com/c/email/10)
 
 Reméljük, hogy ez az útmutató segít hatékonyan kezelni PST fájljait az Aspose.Email for .NET segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So stellen Sie eine Verbindung her und rufen POP3-Serverfunktionen ab, indem Sie Aspose.Email für .NET in C# verwenden
 
 ## Einführung
@@ -82,11 +77,3 @@ using Aspose.Email.Clients.Pop3;
 // Erstellen Sie eine Instanz der Pop3Client-Klasse
 Pop3Client client = new Pop3Client("pop.gmail.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

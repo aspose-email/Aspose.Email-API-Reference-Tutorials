@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server Kişilerini Aspose.Email for Java ile Yönetin
 
 Java kullanarak bir Exchange sunucusundaki kişilere sorunsuz bir şekilde bağlanarak ve onları yöneterek e-posta yönetiminizi geliştirmek mi istiyorsunuz? Bu kapsamlı kılavuz, bu görevleri etkili bir şekilde gerçekleştirmek için güçlü Aspose.Email kitaplığından yararlanma konusunda size yol gösterecektir.
@@ -29,7 +24,6 @@ Uygulamaya başlamadan önce şunlara sahip olduğunuzdan emin olun:
 ### Gerekli Kütüphaneler ve Sürümler
 - **Java için Aspose.E-posta** kütüphane sürümü 25.4 (veya üzeri).
   
-
 ### Çevre Kurulumu
 - Bağımlılık yapılandırmamıza uyması için tercihen JDK16 olmak üzere bir Java Geliştirme Kiti'nin (JDK) yüklü olduğundan emin olun.
 - Tercih ettiğiniz IDE'de bir Maven projesi kurun.
@@ -65,11 +59,3 @@ public class Main {
         IEWSClient client = EWSClient.getEWSClient(
             "https://exchange.domain.com/exchangeews/Exchange.asmx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

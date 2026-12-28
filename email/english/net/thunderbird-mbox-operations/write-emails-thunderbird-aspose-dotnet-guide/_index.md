@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Write Emails to Thunderbird Using Aspose.Email for .NET: A Step-by-Step Guide
 
 ## Introduction
@@ -177,11 +172,3 @@ For further reading and resources:
 - **Support:** [Aspose Email Forum](https://forum.aspose.com/c/email/10)
 
 Explore these resources to deepen your understanding and enhance your projects with Aspose.Email for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

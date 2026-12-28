@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI üzenetek betöltése és kezelése az Aspose.Email for .NET segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -137,11 +132,3 @@ using (PersonalStorage personalStorage = PersonalStorage.Create(outputPath, File
     // Hozz létre egy „Jegyzetek” mappát a jegyzeteid tárolásához.
     FolderInfo notesFolder = personalStorage.CreatePredefinedFolder("Notes\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So extrahieren Sie Text und Links aus HTML-Anker-Tags mit Aspose.Email für .NET
 
 ## Einführung
@@ -182,11 +177,3 @@ Experimentieren Sie mit verschiedenen HTML-Strukturen oder erweitern Sie die Fun
 - [Support-Forum](https://forum.aspose.com/c/email/10)
 
 Mit dieser Anleitung haben Sie sich das Wissen angeeignet, um Hyperlink-Daten in .NET-Anwendungen mit Aspose.Email für .NET effizient zu extrahieren und zu verwalten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

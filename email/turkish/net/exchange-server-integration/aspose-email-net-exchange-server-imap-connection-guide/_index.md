@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET Kullanarak Exchange Server'a Bağlanma: Kapsamlı ImapClient Kılavuzu
 
 ## giriiş
@@ -180,11 +175,3 @@ Daha fazla üretkenlik ve akıcı iş akışları için bu yetenekleri daha büy
 ## SSS Bölümü
 **1. Aspose.Email .NET nedir ve neden kullanmalıyım?**
 - *Cevap*: Aspose.Email .NET, .NET uygulamalarında e-posta görevlerini programlı olarak işlemek için bir kütüphanedir. Exchange Sunucularına bağlanmak için IMAP dahil olmak üzere çeşitli protokolleri destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

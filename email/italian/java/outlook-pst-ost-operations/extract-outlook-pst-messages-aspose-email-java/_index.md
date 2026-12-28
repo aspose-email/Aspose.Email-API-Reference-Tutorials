@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come estrarre i messaggi PST di Outlook utilizzando Aspose.Email per Java: una guida completa
 
 ## Introduzione
@@ -180,11 +175,3 @@ R: Le opzioni includono una licenza di prova gratuita, licenze temporanee per la
 - **Documentazione**: [Guida di riferimento](https://reference.aspose.com/email/java/)
 - **Scaricamento**: [Ultime uscite](https://releases.aspose.com/email/java/)
 - **Acquistare**: [Acquista ora](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

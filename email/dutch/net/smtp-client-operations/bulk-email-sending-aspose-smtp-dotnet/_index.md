@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bulk-e-mails verzenden met Aspose.Email en SMTP in C#
 
 Efficiënt bulk-e-mails versturen kan een gamechanger zijn voor bedrijven, marketeers en ontwikkelaars. Of u nu klanten wilt bereiken, nieuwsbrieven wilt versturen of communicatie op grote schaal wilt beheren, de juiste tool kan het verschil maken. Deze tutorial begeleidt u bij het gebruik van Aspose.Email voor .NET om meerdere e-mails in bulk te versturen met een SMTP-client.
@@ -199,11 +194,3 @@ Absoluut. Aspose.Email is compatibel met diverse .NET-omgevingen, waaronder Azur
 - **Ondersteuningsforum**: [Aspose E-mailondersteuning](https://forum.aspose.com/c/email/10)
 
 Na het volgen van deze tutorial bent u nu in staat om robuuste bulk-e-mailoplossingen te implementeren met Aspose.Email voor .NET. Veel e-mailplezier!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

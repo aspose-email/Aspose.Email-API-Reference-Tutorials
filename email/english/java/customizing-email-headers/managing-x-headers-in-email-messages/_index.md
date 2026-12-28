@@ -14,12 +14,6 @@ keywords:
   - add custom header java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Save Email EML and Add Headers – Managing X‑Headers with Aspose.Email
 
 ## Introduction
@@ -143,11 +137,3 @@ A: Absolutely. It provides a comprehensive API for creating, sending, receiving,
 **Last Updated:** 2026-04-05  
 **Tested With:** Aspose.Email for Java 24.11 (latest at time of writing)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

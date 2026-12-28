@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Thêm Tệp Đính Kèm Vào Tác Vụ MAPI Sử Dụng Aspose.Email Cho .NET
 
 ## Giới thiệu
@@ -164,11 +159,3 @@ Chúng tôi khuyến khích bạn triển khai giải pháp này trong các dự
 - **Dùng thử miễn phí:** [Hãy thử Aspose.Email](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời:** [Nhận giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

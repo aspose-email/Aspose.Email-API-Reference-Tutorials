@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용하여 Exchange Server에서 이메일 관리
 
 ## 소개
@@ -172,11 +167,3 @@ Aspose.Email의 캘린더 통합이나 연락처 관리 등의 추가 기능을 
 - **라이센스 구매:** 영구 라이센스를 얻으십시오 [구매 페이지](https://purchase.aspose.com/buy).
 - **무료 체험:** 무료 체험판을 통해 기능을 평가해보세요. [무료 체험판](https://releases.aspose.com/email/net/).
 - **임시 면허:** 평가 기간 동안 전체 액세스를 위해 임시 라이센스를 요청하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

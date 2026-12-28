@@ -60,10 +60,6 @@ url: /vi/java/exchange-server-integration/aspose-email-java-exchange-client-mail
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Khởi tạo ExchangeClient Java và truy xuất thông tin hộp thư
 
 ## Giới thiệu
@@ -282,11 +278,3 @@ A: Truy cập trang [temporary license](https://purchase.aspose.com/temporary-li
 - [Cách kết nối tới Microsoft Exchange Server bằng Aspose.Email cho Java và EWS](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-ews-java/)
 - [Kết nối hiệu quả và liệt kê tin nhắn Exchange bằng Aspose.Email cho Java: Hướng dẫn toàn diện](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Cách kết nối và liệt kê thư mục Exchange Server bằng Aspose.Email cho Java](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

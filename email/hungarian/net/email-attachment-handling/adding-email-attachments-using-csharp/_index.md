@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-mail mellékletek hozzáadása C# használatával
-
 
 ## Bevezetés az e-mail mellékletekbe és az Aspose.Email for .NET-be
 
@@ -100,11 +93,3 @@ Természetesen! A MailMessage osztály különböző tulajdonságait, például 
 ### Van elérhető ingyenes próbaverzió az Aspose.Email .NET-hez?
 
 Igen, letöltheti az Aspose.Email .NET-hez készült ingyenes próbaverzióját, hogy vásárlás előtt felfedezhesse a funkcióit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

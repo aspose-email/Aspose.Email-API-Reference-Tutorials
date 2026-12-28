@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Körlevélkészítés elsajátítása Java nyelven: Személyre szabott e-mailek létrehozása az Aspose.Email segítségével
 
 ## Bevezetés
@@ -225,11 +220,3 @@ Az oktatóanyag követésével megtanultad, hogyan állíthatod be az Aspose.Ema
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Tedd meg a következő lépést, és kezdd el személyre szabott e-mail megoldások megvalósítását az Aspose.Email for Java segítségével még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

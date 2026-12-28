@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Säkra PST-filer med Aspose.Email för Java: En utvecklarguide
 
 ## Introduktion
@@ -214,11 +209,3 @@ Här är några verkliga scenarier där dessa funktioner kan tillämpas:
 3. **Användarsekretess**Att tillåta användare att ställa in lösenord för sina personliga PST-filer förbättrar integriteten och säkerheten mot obehörig åtkomst.
 
 Den här guiden utrustar dig med de nödvändiga verktygen för att effektivt hantera PST-filsäkerhet med Aspose.Email för Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

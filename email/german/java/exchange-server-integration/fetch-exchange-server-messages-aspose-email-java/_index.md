@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So rufen Sie Nachrichten von einem Exchange-Server ab und listen sie mit Aspose.Email für Java auf
 
 ## Einführung
@@ -183,11 +178,3 @@ Die nächsten Schritte umfassen die Erkundung weiterer Funktionen von Aspose.Ema
 - **Kostenlose Testversion:** [Starten Sie mit einer kostenlosen Testversion](https://releases.aspose.com/email/java/)
 - **Temporäre Lizenz:** [Hier anfordern](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum:** [Stellen Sie Fragen und teilen Sie Wissen](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

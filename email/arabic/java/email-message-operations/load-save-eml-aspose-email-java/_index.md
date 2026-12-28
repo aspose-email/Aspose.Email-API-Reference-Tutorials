@@ -74,10 +74,6 @@ url: /ar/java/email-message-operations/load-save-eml-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ ملفات eml في Java باستخدام Aspose.Email
 
 ## مقدمة
@@ -271,10 +267,3 @@ Explore these resources further and reach out for support if needed. Happy codin
 - [كيفية تحميل EML باستخدام Aspose.Email لـ Java: أفضل الممارسات](/email/java/email-message-operations/aspose-email-java-load-emails/)
 - [تحويل EML إلى MSG باستخدام Aspose.Email لـ Java – دليل خطوة بخطوة](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
 - [كيفية الحفاظ على الرسائل المضمنة في ملفات EML باستخدام Aspose.Email لـ Java](/email/java/email-message-operations/aspose-email-java-eml-embedded-messages-preservation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

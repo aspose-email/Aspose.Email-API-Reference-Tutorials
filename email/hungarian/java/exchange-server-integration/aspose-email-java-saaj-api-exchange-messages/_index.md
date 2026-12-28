@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange üzenetek kezelése Aspose.Email Java használatával
 
 ## Az Aspose.Email Java használata SAAJ API-val az Exchange Server integrációjához
@@ -220,11 +215,3 @@ Az Aspose.Email és a Java használatakor az optimális teljesítmény érdekéb
 Az útmutató követésével megtanultad, hogyan használhatod az Aspose.Emailt az SAAJ API-val az Exchange szerverhez való csatlakozáshoz és az üzenetek hatékony kezeléséhez. Kísérletezz tovább ezen technikák integrálásával az alkalmazásaidba, vagy fedezd fel az Aspose.Email által kínált egyéb funkciókat.
 
 **Következő lépések**Próbálja meg kiterjeszteni az integráció funkcionalitását az összetettebb munkafolyamatok és automatizálások érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

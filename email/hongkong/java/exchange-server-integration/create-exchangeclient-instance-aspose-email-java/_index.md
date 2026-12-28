@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 建立 ExchangeClient 實例：逐步指南
 
 ## 介紹
@@ -165,11 +160,3 @@ ExchangeClient client = new ExchangeClient(mailboxUri, username, password);
 - **免費試用：** [嘗試 Aspose.Email for Java](https://releases.aspose.com/email/java/)
 - **臨時執照：** [申請臨時執照](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

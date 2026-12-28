@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Планировщик еженедельных задач с Aspose.Email .NET: Освоение календаря и встреч
 
 ## Введение
@@ -144,11 +139,3 @@ A: Неправильная настройка часовых поясов ил�
 - **Поддерживать:** Присоединяйтесь к обсуждениям или обратитесь за помощью в [Форум Aspose](https://forum.aspose.com/c/email/10).
 
 Используя Aspose.Email для .NET, вы можете создавать мощные приложения для планирования, которые повышают производительность и оптимизируют управление задачами. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

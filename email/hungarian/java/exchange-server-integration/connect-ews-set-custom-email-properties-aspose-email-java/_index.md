@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan csatlakozhatunk az EWS-hez és hogyan állíthatunk be egyéni e-mail tulajdonságokat az Aspose.Email for Java használatával
 
 ## Bevezetés
@@ -186,11 +181,3 @@ Mostanra már alaposan ismernie kell az EWS-hez való csatlakozást és az egyé
 ## Erőforrás
 - [Dokumentáció](https://reference.aspose.com/email/java/)
 - [Aspose.Email letöltése Java-hoz](https://releases.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

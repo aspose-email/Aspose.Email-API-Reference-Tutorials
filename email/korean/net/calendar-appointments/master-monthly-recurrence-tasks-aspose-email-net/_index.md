@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET 마스터하기: 월별 반복 작업 구현
 
 ## 소개
@@ -160,11 +155,3 @@ A5: 로그를 확인하고 날짜 계산이 정확한지 확인하세요. 필요
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/email/10)
 
 이 포괄적인 가이드는 Aspose.Email for .NET을 사용하여 애플리케이션에 고급 스케줄링 기능을 제공하는 방법을 설명합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

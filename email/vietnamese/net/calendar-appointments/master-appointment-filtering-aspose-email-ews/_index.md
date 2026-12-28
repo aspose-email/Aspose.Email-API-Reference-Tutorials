@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Lọc cuộc hẹn trong Dịch vụ web Exchange (EWS) bằng cách sử dụng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -178,11 +173,3 @@ Bây giờ bạn đã học cách kết nối với EWS bằng Aspose.Email cho 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Với những nguồn lực và kiến thức này, bạn đã được trang bị đầy đủ để triển khai các giải pháp lọc cuộc hẹn hiệu quả bằng Aspose.Email cho .NET. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

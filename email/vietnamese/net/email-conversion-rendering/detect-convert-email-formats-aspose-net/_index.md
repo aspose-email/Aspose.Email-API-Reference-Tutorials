@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Phát hiện và chuyển đổi định dạng email chính với Aspose.Email cho .NET
 
 Trong bối cảnh kỹ thuật số ngày nay, giao tiếp email hiệu quả là rất quan trọng đối với cả tương tác cá nhân và chuyên nghiệp. Quản lý các định dạng email khác nhau có thể là một thách thức, đặc biệt là khi xử lý các định dạng độc quyền như Transport Neutral Encapsulation Format (TNEF). Hướng dẫn toàn diện này trình bày cách phát hiện xem một tin nhắn email có ở định dạng TNEF hay không và chuyển đổi nó sang các định dạng khác bằng Aspose.Email cho .NET.
@@ -172,11 +167,3 @@ Tài liệu chính thức và diễn đàn cộng đồng là nơi tuyệt vời
 - **Ủng hộ**: [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/email/10)
 
 Chúc bạn viết mã vui vẻ và khám phá thế giới xử lý email với Aspose.Email cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

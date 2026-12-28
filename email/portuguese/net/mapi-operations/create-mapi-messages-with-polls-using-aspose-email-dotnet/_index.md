@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crie mensagens MAPI interativas com enquetes usando Aspose.Email para .NET
 
 Criar e-mails profissionais com recursos interativos, como enquetes, pode aprimorar significativamente a comunicação organizacional. Neste guia completo, exploraremos como criar e salvar mensagens MAPI com opções de enquete incorporadas usando o Aspose.Email para .NET. Esse recurso engaja os destinatários, permitindo que eles votem em tópicos específicos diretamente no e-mail.
@@ -170,11 +165,3 @@ R5: Sim, as mensagens MAPI podem ser integradas a vários sistemas, como CRM ou 
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Esperamos que este guia tenha sido útil. Se tiver alguma dúvida ou precisar de mais ajuda, sinta-se à vontade para entrar em contato nos fóruns da comunidade Aspose!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

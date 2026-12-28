@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kết nối và truy xuất khả năng của máy chủ POP3 bằng Aspose.Email cho .NET trong C#
 
 ## Giới thiệu
@@ -82,11 +77,3 @@ using Aspose.Email.Clients.Pop3;
 // Tạo một thể hiện của lớp Pop3Client
 Pop3Client client = new Pop3Client("pop.gmail.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

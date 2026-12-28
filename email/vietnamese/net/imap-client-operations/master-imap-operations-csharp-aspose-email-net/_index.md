@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ các hoạt động IMAP trong C# bằng cách sử dụng Aspose.Email cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -163,11 +158,3 @@ A5: Các vấn đề phổ biến bao gồm cài đặt máy chủ không chính
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Bây giờ bạn đã được trang bị kiến thức để thành thạo các hoạt động IMAP bằng Aspose.Email cho .NET, hãy tiếp tục và tự động hóa các tác vụ quản lý email của bạn như một chuyên gia!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

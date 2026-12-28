@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET IMAP-berichten met Aspose.Email: uitgebreide CRUD-bedieningshandleiding
 
 ## Invoering
@@ -217,11 +212,3 @@ try {
 ## Conclusie
 
 Door deze handleiding te volgen, kunt u CRUD-bewerkingen effectief implementeren met Aspose.Email voor .NET in uw IMAP-applicaties. Dit verbetert niet alleen de functionaliteit, maar zorgt ook voor efficiënt e-mailbeheer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

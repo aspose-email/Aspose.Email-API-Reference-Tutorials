@@ -51,12 +51,6 @@ url: /hu/java/advanced-email-attachments/using-aspose-email-for-document-attachm
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan küldjünk e‑mailt Java‑val mellékletekkel az Aspose.Email használatával
 
 Ebben az útmutatóban megtanulja, **hogyan küldjön e‑mailt Java‑ban** egy vagy több dokumentummellékletet a hatékony Aspose.Email for Java könyvtár segítségével. Akár automatizált értesítési rendszert, tömeges levelező eszközt vagy jelentési szolgáltatást épít, a mellékletek kezelése gyakori követelmény, és az Aspose.Email egyszerűvé és megbízhatóvá teszi.
@@ -190,11 +184,3 @@ public class ExtractAttachments {
 - [Hogyan küldjünk e‑mailt mellékletekkel az Aspose.Email for Java használatával](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
 - [Mellékletek kinyerése e‑mailből az Aspose.Email for Java használatával](/email/java/advanced-email-attachments/)
 - [Az e‑mail kezelés mestersége Java‑ban az Aspose.Email‑del: e‑mail üzenetek létrehozása és mentése könnyedén](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 建立和儲存重複任務
 
 ## 介紹
@@ -197,11 +192,3 @@ task.Save(dataDir + "\TaskWithRecurrence.msg", TaskSaveFormat.Msg);
 - **支援論壇**： [Aspose 社區](https://forum.aspose.com/c/email/10)
 
 歡迎隨意嘗試程式碼，並根據你的特定需求進行自訂。祝你編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

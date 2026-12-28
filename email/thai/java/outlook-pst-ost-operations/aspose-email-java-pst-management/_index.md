@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการใช้ Aspose.Email Java: สร้างและจัดการไฟล์ PST
 
 ## การแนะนำ
@@ -208,11 +203,3 @@ A: ปัญหาทั่วไป ได้แก่ เส้นทางไ
 - **เอกสารประกอบ**- [อ้างอิง Java ของ Aspose.Email](https://reference.aspose.com/email/java/)
 - **ดาวน์โหลด Aspose.Email สำหรับ Java**- [หน้าเผยแพร่](https://releases.aspose.com/email/java/)
 - **การซื้อหรือใบอนุญาตทดลองใช้งาน**- [การซื้อ Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

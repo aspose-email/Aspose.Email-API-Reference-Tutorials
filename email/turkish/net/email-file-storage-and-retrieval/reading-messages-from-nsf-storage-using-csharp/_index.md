@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# kullanarak NSF Depolamadan Mesajları Okuma
-
 
 ## C# kullanarak NSF Depolamadan Mesaj Okuma Girişi
 
@@ -26,7 +19,6 @@ Kodlama sürecine başlamadan önce aşağıdaki ön koşulların sağlandığı
 
 1. Visual Studio veya tercih ettiğiniz herhangi bir C# geliştirme ortamı.
 2. Aspose.Email for .NET kütüphanesi. Buradan indirebilirsiniz [Burada](https://releases.aspose.com/email/net).
-
 
 ## Gerekli Kütüphaneleri İçe Aktar
 - C# projenizde Aspose.Email ve Aspose.Email.Storage.Nsf ad alanını içe aktarın:
@@ -81,11 +73,3 @@ Evet, Aspose.Email for .NET hem Windows hem de .NET Core ile uyumludur.
 
 ### 5. Aspose.Email for .NET kullanarak Zimbra TGZ depolamasıyla çalışırken herhangi bir sınırlama var mı?
 Aspose.Email for .NET, Zimbra TGZ depolama alanıyla çalışmak için sağlam yetenekler sunar; ancak belgelerde belirtilen belirli sınırlamalara dikkat edin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

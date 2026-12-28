@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Panduan C# - Mengekstrak Header Email
-
 
 Pernahkah Anda bertanya-tanya bagaimana cara mengekstrak header email menggunakan C#? Header email berisi informasi penting tentang pengirim, penerima, subjek, dan berbagai detail lainnya. Dalam panduan ini, kami akan memandu Anda melalui proses langkah demi langkah untuk mengekstrak header email menggunakan pustaka Aspose.Email for .NET yang canggih. Pustaka ini menyediakan serangkaian fitur lengkap untuk bekerja dengan email di aplikasi .NET Anda.
 
@@ -171,11 +164,3 @@ if (subject.Contains("urgent"))
 ### Di mana saya dapat mengakses dokumentasi Aspose.Email dan mengunduh pustakanya?
 
 Anda dapat menemukan dokumentasinya di [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/)Untuk mengunduh perpustakaan, kunjungi [https://releases.aspose.com/email/net/](https://releases.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

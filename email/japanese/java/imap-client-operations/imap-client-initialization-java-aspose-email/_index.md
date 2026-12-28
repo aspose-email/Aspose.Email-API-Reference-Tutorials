@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用した Java での IMAP クライアントの初期化と構成の習得
 
 ## 導入
@@ -64,11 +59,3 @@ import com.aspose.email.SecurityOptions;
 // IMAPサーバーへの接続を確立する
 ImapClient client = new ImapClient("server.domain.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

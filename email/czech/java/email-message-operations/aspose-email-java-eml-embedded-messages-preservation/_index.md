@@ -55,11 +55,6 @@ url: /cs/java/email-message-operations/aspose-email-java-eml-embedded-messages-p
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zachovat vložené zprávy v souborech EML pomocí Aspose.Email pro Java
 
 ## Úvod
@@ -218,12 +213,3 @@ A: Ujistěte se, že je stream obsahu přílohy přístupný a aktualizujte na n
 - [Jak načíst a uložit soubory EML v Javě s Aspose.Email: Kompletní průvodce](/email/java/email-message-operations/load-save-eml-aspose-email-java/)  
 - [Zachování TNEF příloh v souborech EML pomocí Aspose.Email pro Java – komplexní průvodce](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)  
 - [Mistrovství zpracování e‑mailů v Javě: Načtení souborů EML s Aspose.Email](/email/java/email-message-operations/master-email-processing-java-aspose-email/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

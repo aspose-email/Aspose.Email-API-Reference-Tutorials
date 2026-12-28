@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して Exchange Server から連絡先を取得する方法: 包括的なガイド
 
 ## 導入
@@ -162,11 +157,3 @@ Aspose.Email for .NET の使用中に最適なパフォーマンスを確保す�
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET で次のステップに進み、電子メール管理の新たな可能性を今すぐ手に入れましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -61,11 +61,6 @@ url: /hi/java/email-message-operations/aspose-email-java-move-pst-messages-folde
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java के साथ pst फ़ोल्डर और संदेश कैसे स्थानांतरित करें
 
 Efficient email management is vital when you need to reorganise large Outlook PST files. In this tutorial you’ll learn **how to move pst** folders and messages programmatically with Aspose.Email for Java, enabling automated clean‑up, migration, and archiving without launching Outlook. For full API details, see the [Aspose Email Java Reference](https://reference.aspose.com/email/java/).
@@ -265,17 +260,8 @@ A: `moveItem` या `moveSubfolders` कॉल करने के बाद, `
 **परीक्षण किया गया:** Aspose.Email for Java 25.4 (JDK 16)  
 **लेखक:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## संबंधित ट्यूटोरियल
 
 - [Aspose.Email for Java के साथ PST संदेशों को बल्क अपडेट करना: एक व्यापक गाइड](/email/java/outlook-pst-ost-operations/aspose-email-java-bulk-update-pst-messages/)
 - [Aspose.Email for Java का उपयोग करके Outlook PST संदेश निकालना: एक पूर्ण गाइड](/email/java/outlook-pst-ost-operations/extract-outlook-pst-messages-aspose-email-java/)
 - [Aspose.Email for Java का उपयोग करके PST फ़ाइलों के बीच संदेश ट्रांसफ़र करना: एक व्यापक गाइड](/email/java/outlook-pst-ost-operations/transfer-messages-between-pst-files-using-aspose-email-for-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة تقويم Exchange باستخدام Aspose.Email .NET: دليل شامل
 
 إدارة تقويمك بكفاءة في بيئة العمل أمر بالغ الأهمية، خاصةً عند استخدام أدوات مثل Microsoft Exchange Server. يرشدك هذا الدليل إلى كيفية استخدام مكتبة Aspose.Email .NET لإدارة مواعيد التقويم بسلاسة على خادم Exchange.
@@ -157,11 +152,3 @@ int totalAppointmentsAfterDeletion = appointments2.Length;
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
 
 انغمس في عالم إدارة التقويم باستخدام Aspose.Email لـ .NET، وقم بتبسيط عمليات عملك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

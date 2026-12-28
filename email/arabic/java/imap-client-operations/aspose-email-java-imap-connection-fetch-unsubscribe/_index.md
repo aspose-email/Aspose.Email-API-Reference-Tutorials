@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية الاتصال بخادم IMAP باستخدام Aspose.Email لـ Java: دليل شامل
 
 ## مقدمة
@@ -163,11 +158,3 @@ for (ImapMessageInfo imapMessageInfo : messageInfoCol) {
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
 
 قم برفع مهاراتك في أتمتة البريد الإلكتروني إلى المستوى التالي من خلال الاستفادة من Aspose.Email لـ Java، ولا تتردد في التواصل معنا إذا كانت لديك أسئلة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

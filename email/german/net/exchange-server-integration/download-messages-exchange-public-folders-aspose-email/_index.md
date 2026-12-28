@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Herunterladen von Nachrichten aus öffentlichen Exchange-Ordnern mit Aspose.Email für .NET: Eine umfassende Anleitung
 
 ## Einführung
@@ -173,11 +168,3 @@ Erwägen Sie als nächsten Schritt, andere von Aspose.Email bereitgestellte Funk
 - **Temporäre Lizenz**: [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Forum-Support](https://forum.aspose.com/c/email/10)
 Mit dieser umfassenden Anleitung sind Sie bestens gerüstet, um die Funktionalität zum Herunterladen von Nachrichten aus öffentlichen Exchange-Ordnern mit Aspose.Email für .NET zu implementieren und zu erweitern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

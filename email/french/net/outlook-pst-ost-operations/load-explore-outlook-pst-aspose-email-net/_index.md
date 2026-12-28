@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les fichiers PST Outlook avec Aspose.Email pour .NET
 
 ## Introduction
@@ -204,11 +199,3 @@ A5 : Aspose.Email prend en charge les fichiers PST ANSI et Unicode, mais vérif
 - **Essai gratuit :** [Essai gratuit d'Aspose Email](https://releases.aspose.com/email/net/)
 - **Licence temporaire :** [Demander une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum Aspose – Assistance et discussions communautaires](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

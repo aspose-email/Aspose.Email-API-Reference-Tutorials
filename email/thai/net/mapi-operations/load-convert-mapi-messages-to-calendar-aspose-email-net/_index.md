@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แปลงข้อความ MAPI เป็นกิจกรรมปฏิทินโดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -165,11 +160,3 @@ A: ใช่ Aspose มีไลบรารีสำหรับ Java, C++ แ�
 - **ทดลองใช้งานฟรี**:ดาวน์โหลดเวอร์ชันทดลองใช้ได้จาก [ทดลองใช้ Aspose ฟรี](https://releases-aspose.com/email/net/).
 - **ใบอนุญาตชั่วคราว**: ขอผ่านทาง [หน้าใบอนุญาตชั่วคราว](https://purchase-aspose.com/temporary-license/).
 - **ฟอรั่มสนับสนุน**:มีส่วนร่วมกับชุมชนบน [ฟอรั่ม Aspose](https://forum-aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

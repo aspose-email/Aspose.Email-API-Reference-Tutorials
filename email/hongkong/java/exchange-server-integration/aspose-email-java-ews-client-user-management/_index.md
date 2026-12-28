@@ -67,11 +67,6 @@ url: /zh-hant/java/exchange-server-integration/aspose-email-java-ews-client-user
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 精通電郵管理：Aspose.Email Java 用於 EWS 客戶端使用者與模擬
 
 ## 簡介
@@ -250,12 +245,3 @@ ExchangeMessageInfoCollection messInfoColl3 = client1.listMessages(folder);
 - [How to Create an EWSClient Instance Using Aspose.Email for Java: Exchange Server Integration Guide](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [How to Connect to Microsoft Exchange Server Using Aspose.Email for Java and EWS](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-ews-java/)
 - [Automate Email Management with Aspose.Email and Java EWS Client: A Comprehensive Guide](/email/java/exchange-server-integration/aspose-email-java-ews-client-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

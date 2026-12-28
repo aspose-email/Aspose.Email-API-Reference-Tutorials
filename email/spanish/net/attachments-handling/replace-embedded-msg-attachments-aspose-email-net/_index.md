@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo reemplazar archivos adjuntos MSG incrustados usando Aspose.Email para .NET
 
 ## Introducción
@@ -168,11 +163,3 @@ Explore más funcionalidades de la biblioteca Aspose.Email o profundice en temas
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
 
 ¡Embárquese en su viaje para dominar el procesamiento de correo electrónico en .NET con Aspose.Email y lleve sus habilidades de desarrollo de aplicaciones al siguiente nivel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

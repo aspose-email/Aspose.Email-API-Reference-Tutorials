@@ -77,11 +77,6 @@ url: /ja/java/email-message-operations/aspose-email-java-create-embed-images/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用した画像埋め込みメール – 完全ガイド
 
 ## はじめに
@@ -256,12 +251,3 @@ A: 画像パスが正しいことを確認し、HTML 参照と一致する Conte
 - [Aspose.Email を使用した Java での EML ファイルのロードと保存方法：完全ガイド](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [Aspose.Email for Java を使用した EML から MSG への変換：包括的ガイド](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
 - [Java でインライン添付ファイルを抽出 – Aspose.Email を使用した MSG ファイル](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

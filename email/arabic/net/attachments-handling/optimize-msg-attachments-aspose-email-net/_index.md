@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحسين مرفقات الرسائل النصية عن طريق إزالة الخصائص باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -176,11 +171,3 @@ A4: يدعم مجموعة واسعة من التنسيقات، بما في ذل�
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/email/10)
 
 اتخذ الخطوة التالية في إتقان معالجة البريد الإلكتروني باستخدام Aspose.Email لـ .NET وقم بتبسيط مرفقاتك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

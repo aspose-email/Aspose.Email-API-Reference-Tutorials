@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da Ustalaşma: Aspose.Email ile OLM Dosyalarını Okuma - Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -190,11 +185,3 @@ Aspose.Email kütüphanesinin diğer işlevlerini keşfetmek için şu adresi zi
    - Uygun istisna işleme ve kullanımını sağlayın `try-finally` Kaynakları etkin bir şekilde yönetmek için bloklar.
 5. **Maven'da kütüphane sürümünü nasıl güncellerim?**
    - Değiştir `<version>` etiketini ekle `pom.xml` Aspose'un en son mevcut sürüm numarasına sahip dosya [Maven deposu](https://repository.aspose.com/webapp/#/artifacts/browse/tree/General/repo/com/aspose).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

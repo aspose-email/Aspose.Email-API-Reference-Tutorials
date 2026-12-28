@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 Exchange Server 上的任務管理
 
 在任何商業環境中，有效地管理任務都至關重要，尤其是在處理大量電子郵件通訊和日程安排時。本指南將示範如何使用 Aspose.Email for .NET 簡化 Exchange 伺服器上的任務管理。
@@ -176,11 +171,3 @@ Install-Package Aspose.Email
 - **免費試用**：開始免費試用，評估功能 [此連結](https://releases。aspose.com/email/net/).
 - **臨時執照**：從以下機構取得延長測試的臨時許可證 [這裡](https://purchase。aspose.com/temporary-license/).
 - **支援**：需要幫助？加入 Aspose 社群論壇或直接聯繫支援人員。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como definir cabeçalhos de e-mail personalizados usando Aspose.Email para .NET: um guia completo
 
 ## Introdução
@@ -172,11 +167,3 @@ R: Com certeza! Você pode adicionar anexos usando o `Attachments.Add()` método
 - **Apoiar**: [Fórum de e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Com este guia, você estará bem equipado para lidar com cabeçalhos de e-mail personalizados usando o Aspose.Email para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

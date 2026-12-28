@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment implémenter un client IMAP .NET avec Aspose.Email pour répertorier les identifiants de messages MIME
 
 ## Introduction
@@ -184,11 +179,3 @@ Essayez de mettre en œuvre cette solution dès aujourd’hui pour rationaliser 
 - [Accès d'essai gratuit](https://releases.aspose.com/email/net/)
 - [Informations sur les licences temporaires](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

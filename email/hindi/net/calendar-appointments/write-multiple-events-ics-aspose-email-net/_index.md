@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके ICS फ़ाइल में एकाधिक ईवेंट कैसे लिखें
 
 ## परिचय
@@ -151,11 +146,3 @@ using (CalendarWriter writer = new CalendarWriter(dataDir, saveOptions))
 - **सहयता मंच:** [Aspose समर्थन समुदाय](https://forum.aspose.com/c/email/10)
 
 इस व्यापक गाइड के साथ, आप अपनी परियोजनाओं में .NET के लिए Aspose.Email का लाभ उठाने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

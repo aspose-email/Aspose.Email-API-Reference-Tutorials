@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailek küldése TNEF formátumban az Aspose.Email for .NET használatával: Fejlesztői útmutató
 
 ## Bevezetés
@@ -184,11 +179,3 @@ Most már elsajátítottad az e-mailek TNEF formátumban történő küldését 
 - **Ideiglenes engedély**: Ideiglenes jogosítvány beszerzése a következőn keresztül: [Az Aspose ideiglenes licencoldala](https://purchase.aspose.com/temporary-license/)
 
 Készen áll a kipróbálásra? Ha bevezeti ezt a megoldást a projektjeiben, az javíthatja az e-mailes kommunikáció kezelését, biztosítva a gazdag tartalom pontos és hatékony kézbesítését.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Unterscheiden zwischen Inline- und regulären Anhängen – C#-Ansatz
-
 
 ## Einführung in die Unterscheidung zwischen Inline- und regulären Anhängen – C#-Ansatz
 
@@ -115,11 +108,3 @@ Sie können auf den Inhalt eines Inline-Anhangs zugreifen, indem Sie die entspre
 ### Kann ich normale Anhänge an einem bestimmten Ort auf der Festplatte speichern?
 
 Absolut! Sie können normale Anhänge an einem bestimmten Ort auf der Festplatte speichern, indem Sie die `Save` Methode des Anhangsobjekts und Angabe des gewünschten Dateipfads.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

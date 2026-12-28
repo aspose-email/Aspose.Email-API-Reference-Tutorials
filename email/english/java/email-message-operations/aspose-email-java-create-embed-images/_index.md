@@ -76,11 +76,6 @@ schemas:
       (CID) that matches the HTML reference.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # embed images email with Aspose.Email for Java – Complete Guide
 
 ## Introduction
@@ -256,12 +251,3 @@ A: Ensure image paths are correct and resources are linked using a Content‑ID 
 - [How to Load and Save EML Files in Java with Aspose.Email: Complete Guide](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [Convert EML to MSG Using Aspose.Email for Java: A Comprehensive Guide](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
 - [Extract Inline Attachments Java – MSG Files with Aspose.Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

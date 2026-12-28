@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Управление флагами IMAP с помощью Aspose.Email Java: эффективное управление флагами электронной почты
 В сегодняшнюю цифровую эпоху эффективное управление почтовыми ящиками имеет решающее значение. Независимо от того, отмечать ли письма как прочитанные или непрочитанные для отслеживания потребностей во внимании, выполнение этих задач вручную — особенно для больших объемов — может быть устрашающим. **Aspose.Email для Java** упрощает управление флагами сообщений IMAP в ваших приложениях. В этом руководстве вы узнаете, как легко устанавливать и удалять эти флаги с помощью Aspose.Email.
 
@@ -137,11 +132,3 @@ client.removeMessageFlags(1, ImapMessageFlags.isRead());
 - **Форум поддержки**: [Поддержка по электронной почте Aspose](https://forum.aspose.com/c/email/10)
 
 Начните изучать возможности Aspose.Email для Java уже сегодня и оптимизируйте процесс управления электронной почтой!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

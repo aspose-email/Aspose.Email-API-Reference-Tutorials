@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP-clients in Java onder de knie krijgen met Aspose.Email
 
 ## Invoering
@@ -206,11 +201,3 @@ Klaar om je Java e-mailautomatisering naar een hoger niveau te tillen? Begin van
 
 3. **Kan ik deze configuratie gebruiken voor Gmail-accounts?**
    Ja, maar zorg ervoor dat u 'Minder veilige apps toestaan' inschakelt in uw Google-accountinstellingen of OAuth 2.0-verificatie gebruikt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

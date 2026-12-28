@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دليل شامل لتطبيق Aspose.Email على .NET: إدارة تقويمات Google باستخدام OAuth
 
 ## مقدمة
@@ -185,11 +180,3 @@ Install-Package Aspose.Email
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية [هنا](https://releases.aspose.com/email/net/).
 - **رخصة مؤقتة**:الحصول على ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:قم بزيارة منتدى Aspose للحصول على الدعم على [هذا الرابط](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

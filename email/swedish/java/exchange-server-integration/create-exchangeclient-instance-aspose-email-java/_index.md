@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar en ExchangeClient-instans med Aspose.Email för Java: En steg-för-steg-guide
 
 ## Introduktion
@@ -165,11 +160,3 @@ Redo att implementera den här lösningen? Testa den och se hur den kan effektiv
 - **Gratis provperiod:** [Prova Aspose.Email för Java](https://releases.aspose.com/email/java/)
 - **Tillfällig licens:** [Ansök om en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

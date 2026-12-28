@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية قراءة خصائص MAPI المسماة باستخدام Aspose.Email في Java
 
 ## مقدمة
@@ -201,11 +196,3 @@ public class ReadMapiPropertyFromAttachmentFeature {
    - نعم، قم بالتكرار عبر مجموعة المرفقات وقم بتطبيق منطق استخراج الخصائص المماثل لكل عنصر.
 3. **ماذا لو احتاج تطبيقي إلى التعامل مع رسائل البريد الإلكتروني بتنسيقات أخرى غير MSG أو EML؟**
    - يدعم Aspose.Email تنسيقات البريد الإلكتروني المختلفة؛ راجع [توثيق Aspose](https://docs.aspose.com/email/java/) لمزيد من التفاصيل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

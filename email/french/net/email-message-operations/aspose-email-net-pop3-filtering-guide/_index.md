@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la gestion des e-mails : connecter et filtrer les e-mails avec Aspose.Email pour .NET
 ## Introduction
 Dans le monde numérique actuel, où tout va très vite, une gestion efficace des e-mails est essentielle à la productivité personnelle et aux opérations commerciales. Que vous gériez un afflux constant de newsletters ou que vous triiez des communications clients importantes, filtrer manuellement votre boîte de réception peut prendre du temps. Ce guide vous explique comment automatiser ce processus grâce à Aspose.Email pour .NET, permettant une connexion fluide aux serveurs POP3 et des techniques de filtrage des e-mails sophistiquées.
@@ -123,11 +118,3 @@ Pour explorer davantage les fonctionnalités d'Aspose.Email, pensez à tester d'
 - [Acheter une licence](https://purchase.aspose.com/buy)
 - [Essai gratuit et licence temporaire](https://releases.aspose.com/email/net/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

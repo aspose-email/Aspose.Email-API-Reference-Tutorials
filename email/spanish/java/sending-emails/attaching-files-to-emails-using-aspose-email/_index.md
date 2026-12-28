@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo adjuntar archivos a correos electrónicos con Aspose.Email
 
 ## Introducción
@@ -142,11 +136,3 @@ Si tiene más preguntas o necesita ayuda, no dude en comunicarse con nosotros.
 
 ### ¿Existen límites de tamaño para los archivos adjuntos en los correos electrónicos?
    Los servidores y clientes de correo electrónico pueden tener limitaciones de tamaño para los archivos adjuntos. Asegúrese de que sus archivos adjuntos tengan un tamaño aceptable para evitar problemas al enviar o recibir correos electrónicos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

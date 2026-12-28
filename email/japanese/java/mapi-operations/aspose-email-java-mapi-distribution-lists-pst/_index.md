@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java で PST ファイル内の MAPI 配布リストを管理する
 メール配信リストの管理は、コミュニケーションプロセスの効率化を目指す企業にとって不可欠です。特に、膨大な数の連絡先や流動的なチームを扱う場合などです。このチュートリアルでは、Javaの強力なAspose.Emailライブラリを使用して、MAPI（Messaging Application Programming Interface）配信リストを作成し、PST（Personal Storage Table）ファイルに追加する方法について説明します。
 
@@ -164,11 +159,3 @@ A: バッチ処理などの効率的なデータ処理技術を活用して、�
 
 **Q: 既存の連絡先を新しい PST にインポートすることは可能ですか?**
 A: もちろんです。さまざまなソースから連絡先を読み取り、プログラムで追加できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

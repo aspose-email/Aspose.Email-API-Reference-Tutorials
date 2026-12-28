@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI naplóbejegyzések létrehozása és kezelése az Aspose.Email for Java segítségével
 
 Az e-mailhez kapcsolódó feladatok programozott kezelése kihívást jelenthet, különösen olyan összetett funkciók esetén, mint például a naplóbejegyzések létrehozása és kezelése egy PST-fájlban. Ez az oktatóanyag végigvezeti Önt az Aspose.Email könyvtár Java nyelven történő használatán, amellyel hatékonyan hozhat létre és kezelhet MAPI naplóbejegyzéseket és mellékleteket. Az Aspose.Email Java-alapú verziójának kihasználásával egyszerűsítheti e-mail-kezelési folyamatait.
@@ -195,11 +190,3 @@ Most már megtanultad, hogyan használhatod az Aspose.Email for Java programot M
 - **Licenc vásárlása**: [Vásárolja meg az Aspose.Email-t](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**: [Ideiglenes értékelési engedély](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

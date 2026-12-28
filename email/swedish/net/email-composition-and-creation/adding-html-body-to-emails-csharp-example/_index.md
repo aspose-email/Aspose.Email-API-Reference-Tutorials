@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägga till HTML-text i e-postmeddelanden - C#-exempel
-
 
 E-postkommunikation har blivit en integrerad del av moderna affärs- och personliga interaktioner. Medan e-postmeddelanden i vanlig text tjänar sitt syfte, kan införlivandet av HTML-innehåll i e-postmeddelanden avsevärt förbättra deras visuella attraktionskraft och funktionalitet. I den här artikeln ger vi dig en omfattande steg-för-steg-guide, komplett med exempel på källkod i C#, om hur du lägger till en HTML-text i e-postmeddelanden med Aspose.Email för .NET.
 
@@ -88,11 +81,3 @@ Att integrera HTML-innehåll i dina e-postmeddelanden med Aspose.Email för .NET
 
 ### Var kan jag hitta omfattande dokumentation för Aspose.Email för .NET?
    Du kan besöka Aspose-dokumentationen på [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

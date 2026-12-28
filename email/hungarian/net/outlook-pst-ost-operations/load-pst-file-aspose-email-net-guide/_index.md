@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PST fájl betöltése .NET-ben az Aspose.Email használatával: Átfogó fejlesztői útmutató
 
 ## Bevezetés
@@ -145,11 +140,3 @@ Készen állsz kipróbálni? Kezdd el bevezetni ezeket a megoldásokat a projekt
 - **Letöltés**Szerezd meg az Aspose.Email legújabb verzióját innen: [Aspose kiadások](https://releases.aspose.com/email/net/).
 - **Vásárlás és licencelés**: Licenc vagy próbaverzió beszerzése a következőn keresztül: [Aspose vásárlás](https://purchase.aspose.com/buy) és [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Kérdések esetén látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

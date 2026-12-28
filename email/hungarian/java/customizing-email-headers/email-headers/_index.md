@@ -17,12 +17,6 @@ url: /hu/java/customizing-email-headers/email-headers/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan olvassuk a fejlécet és hozzunk létre egyéni e‑mail fejléceket az Aspose.Email segítségével
 
 ## Bevezetés az e‑mail fejlécekhez
@@ -113,11 +107,3 @@ A: Használja az Aspose.Email `MailMessage.load` metódusát egy ciklusban, vagy
 **Utoljára frissítve:** 2026-04-02  
 **Tesztelve:** Aspose.Email for Java 24.11 (2024‑2026)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

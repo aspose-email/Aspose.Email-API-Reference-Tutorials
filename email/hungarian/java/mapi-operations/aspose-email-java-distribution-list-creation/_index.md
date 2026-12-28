@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hozzon létre egy terjesztési listát az Aspose.Email segítségével Java-ban
 
 ## Bevezetés
@@ -156,11 +151,3 @@ Most már értenie kell, hogyan hozhat létre és menthet elosztási listákat a
 - **Vásárlás**: Kereskedelmi célú felhasználáshoz érdemes teljes licencet vásárolni a következő címen: [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc**: Próbáld ki egy ingyenes vagy ideiglenes licenccel, amely a megfelelő linkeken érhető el.
 - **Támogatás**: Csatlakozz a közösséghez és kapj támogatást a következő oldalon: [Aspose Fórum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

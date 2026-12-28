@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة PST: نقل المجلدات الفرعية والرسائل في Outlook باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -217,11 +212,3 @@ using (PersonalStorage personalStorage = PersonalStorage.FromFile(dataDir + "/Ou
 
 **س1: ما هي الميزة الرئيسية لاستخدام Aspose.Email لـ .NET؟**
 ج1: يوفر وظائف قوية لإدارة بيانات البريد الإلكتروني برمجيًا، مما يوفر المرونة والكفاءة في التعامل مع ملفات Outlook PST.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

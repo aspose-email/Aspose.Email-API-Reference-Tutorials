@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menerapkan Klien IMAP & Membuat Email Menggunakan Aspose.Email untuk Java
 
 ## Perkenalan
@@ -175,11 +170,3 @@ Untuk informasi lebih lanjut, periksa sumber daya berikut:
 - **Forum Dukungan:** [Dukungan Email Aspose](https://forum.aspose.com/c/email/10)
 
 Bereksperimenlah dengan alat dan teknik ini untuk meningkatkan fungsionalitas email aplikasi Java Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

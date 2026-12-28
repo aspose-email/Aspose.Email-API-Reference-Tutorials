@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการลบและยกเลิกการลบอีเมล POP3 โดยใช้ Aspose.Email สำหรับ .NET
 
 ในยุคดิจิทัลทุกวันนี้ การจัดการอีเมลอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับการรักษาประสิทธิภาพการทำงานและความปลอดภัย การจัดการอีเมลอาจมีความซับซ้อน โดยเฉพาะอย่างยิ่งเมื่อเกี่ยวข้องกับการลบและกู้คืนข้อความสำคัญ บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการเชื่อมต่อกับเซิร์ฟเวอร์ POP3 โดยใช้ Aspose.Email สำหรับ .NET การลบอีเมล และการยกเลิกการลบเหล่านั้นในภายหลัง เมื่ออ่านบทความนี้จบ คุณจะได้เรียนรู้วิธีใช้ฟังก์ชันเหล่านี้อย่างราบรื่น
@@ -86,11 +81,3 @@ using Aspose.Email.Clients.Pop3;
 
 Pop3Client client = new Pop3Client("mail.aspose.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

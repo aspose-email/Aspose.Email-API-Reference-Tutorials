@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET でメール取得をマスター: 究極の IMAP クライアントとクエリ ガイド
 
 ## 導入
@@ -218,11 +213,3 @@ Aspose.Email for .NET の IMAP 経由のメール取得と管理における強�
    - バッチ処理と効率的なクエリ構造を使用して、リソースを効果的に管理します。
 4. **.NET で電子メールを取得するための Aspose.Email の代替手段は何ですか?**
    - MailKit や System.Net.Mail などのライブラリを検討してください。ただし、Aspose.Email はより幅広い機能を提供します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

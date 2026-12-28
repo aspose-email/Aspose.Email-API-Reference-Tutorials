@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java Kullanarak PST Mesajlarını Akışlara ve Dosyalara Kaydetme
 
 ## giriiş
@@ -209,11 +204,3 @@ Farklı yapılandırmaları deneyin ve Aspose.Email'in ek özelliklerini keşfed
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for Java ile yolculuğunuza bugün başlayın ve e-posta yönetim süreçlerinizi kolaylaştırın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

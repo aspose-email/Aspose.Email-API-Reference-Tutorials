@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Kullanarak .NET'te PST Dosyalarından MemoryStream'e E-postalar Nasıl Kaydedilir
 ## giriiş
 E-postaları PST dosyalarından diske kaydetmeden çıkarmak, veri arşivleme ve işlemeyi önemli ölçüde kolaylaştırabilir. Bu eğitim, Aspose.Email for .NET'in mesajları doğrudan bir `MemoryStream`Hem verimliliği hem de esnekliği artırıyor.
@@ -135,11 +130,3 @@ E-postaları PST dosyalarından nasıl kaydedeceğinizi öğrendiniz `MemoryStre
 - [Ücretsiz Deneme](https://releases.aspose.com/email/net/)
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

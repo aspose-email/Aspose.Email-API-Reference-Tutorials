@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Exchange 웹 서비스에서 구성을 연결하고 읽는 방법
 
 ## 소개
@@ -196,11 +191,3 @@ EWS와 함께 Aspose.Email을 사용할 때 애플리케이션 성능을 최적�
 - **구입**: 해당 제품의 모든 기능에 대한 라이센스를 구매하세요. [구매 페이지](https://purchase.aspose.com/buy)
 - **무료 체험**: 무료 체험판을 통해 실험을 시작하세요. [Aspose 다운로드](https://releases.aspose.com/email/net/)
 - **임시 면허**Aspose 웹사이트에서 보다 광범위한 테스트를 위해 하나를 얻으세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

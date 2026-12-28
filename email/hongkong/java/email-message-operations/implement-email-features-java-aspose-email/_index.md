@@ -53,11 +53,6 @@ url: /zh-hant/java/email-message-operations/implement-email-features-java-aspose
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Java 中使用 Aspose.Email 發送電子郵件
 
 ## 簡介
@@ -208,12 +203,3 @@ A: 檢查網路防火牆規則、確認 SMTP 埠是否可存取，並再次核�
 - [精通 Aspose.Email for Java：電子郵件自動化與 SMTP 客戶端操作的完整指南](/email/java/smtp-client-operations/aspose-email-java-automation-guide/)
 - [使用 Aspose.Email for Java 透過 Exchange Server 發送電子郵件：完整指南](/email/java/exchange-server-integration/send-emails-exchange-server-aspose-java/)
 - [使用 Aspose.Email for Java 發送帶投票選項的電子郵件：完整指南](/email/java/smtp-client-operations/send-emails-voting-options-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

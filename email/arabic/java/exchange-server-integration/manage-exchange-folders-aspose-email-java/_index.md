@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء وإدارة مجلدات Exchange باستخدام Aspose.Email لـ Java
 
 ### مقدمة
@@ -171,11 +166,3 @@ if (outRefCondition2) {
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/email/10)
 
 يهدف هذا الدليل الشامل إلى تزويدك بالأدوات والمعرفة اللازمة لإدارة مجلدات Exchange بكفاءة باستخدام Aspose.Email لـ Java. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

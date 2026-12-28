@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie interaktywnych wiadomości MAPI z ankietami przy użyciu Aspose.Email dla .NET
 
 Tworzenie profesjonalnych wiadomości e-mail z interaktywnymi funkcjami, takimi jak ankiety, może znacznie usprawnić komunikację organizacyjną. W tym kompleksowym przewodniku przyjrzymy się sposobom tworzenia i zapisywania wiadomości MAPI z osadzonymi opcjami ankietowania przy użyciu Aspose.Email dla .NET. Ta funkcja angażuje odbiorców, umożliwiając im głosowanie na określone tematy bezpośrednio w wiadomości e-mail.
@@ -170,11 +165,3 @@ A5: Tak, wiadomości MAPI można integrować z różnymi systemami, np. CRM czy 
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Mamy nadzieję, że ten przewodnik był pomocny. Jeśli masz jakieś pytania lub potrzebujesz dalszej pomocy, możesz skontaktować się z nami na forach społeczności Aspose!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

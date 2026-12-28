@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisez les pièces jointes des e-mails avec Aspose.Email pour .NET
 ## Comment ajouter plusieurs pièces jointes à un e-mail avec Aspose.Email pour .NET
 ### Introduction
@@ -147,11 +142,3 @@ R : La limite pratique dépend de votre environnement, mais il est généralemen
 - **Essai gratuit**: [Télécharger la version gratuite](https://releases.aspose.com/email/net/)
 - **Licence temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum de messagerie Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

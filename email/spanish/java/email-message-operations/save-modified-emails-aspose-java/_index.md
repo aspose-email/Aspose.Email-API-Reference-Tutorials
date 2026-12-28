@@ -49,10 +49,6 @@ tags:
 title: Guardar correos electrónicos en lote con Aspose.Email para Java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guardar correos electrónicos por lotes con Aspose.Email para Java
 
 En esta guía descubrirá cómo **batch save emails** y modificar su contenido usando Aspose.Email para Java. Ya sea que necesite archivar miles de mensajes, renombrar asuntos o convertir archivos EML, los pasos a continuación cubren todo—desde la licencia hasta la integración con Maven y el guardado en formatos MSG o EML.
@@ -177,10 +173,3 @@ Al procesar miles de mensajes:
 - [Cómo guardar mensajes de Exchange como EML y MSG usando Aspose.Email para Java](/email/java/exchange-server-integration/save-exchange-messages-aspose-email-java/)
 - [Cómo guardar correos MSG con Aspose.Email para Java](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
 - [Convertir EML a MSG con Aspose.Email para Java – Guía paso a paso](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

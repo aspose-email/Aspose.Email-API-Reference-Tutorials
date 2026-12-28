@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-mail sablonok megvalósítása az Aspose.Email segítségével
-
 
 ## Bevezetés
 
@@ -130,12 +123,3 @@ public class EmailTemplate {
 
 ### 6. Vannak-e bevált gyakorlatok a hatékony e-mail sablonok tervezéséhez?
    - Igen, vannak bevált gyakorlatok az e-mail sablonok tervezéséhez, beleértve a reszponzív dizájnt, a túlzott képmennyiség elkerülését és a különböző e-mail kliensekre optimalizálást. Ezeket vegye figyelembe sablonok létrehozásakor.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

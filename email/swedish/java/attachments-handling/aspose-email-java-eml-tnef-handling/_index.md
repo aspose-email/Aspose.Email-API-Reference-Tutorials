@@ -87,10 +87,6 @@ url: /sv/java/attachments-handling/aspose-email-java-eml-tnef-handling/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Arkivera Outlook-e-post med TNEF i EML med Aspose.Email
 
 ## Introduktion
@@ -372,10 +368,3 @@ A: Ja—när den sparas med `PreserveTnefAttachments` kan Outlook läsa TNEF‑d
 - [Bevara TNEF‑bilagor i EML‑filer med Aspose.Email för Java – en omfattande guide](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
 - [konvertera msg till eml java – Aspose.Email TNEF‑bilagor guide](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
 - [Läs eml‑fil java och inspektera bilagor med Aspose.Email](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

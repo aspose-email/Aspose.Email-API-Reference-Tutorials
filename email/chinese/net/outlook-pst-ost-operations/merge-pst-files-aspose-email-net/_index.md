@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 将多个 PST 文件合并为一个
 
 ## 介绍
@@ -195,11 +190,3 @@ Aspose.Email for .NET 是一个旨在处理各种电子邮件格式（如 PST、
 - **支持论坛：** [Aspose 电子邮件支持](https://forum.aspose.com/c/email/10)
 
 探索这些资源，加深您对 Aspose.Email for .NET 的理解，并增强其实现。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

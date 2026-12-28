@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách triển khai sao lưu IMAP với Aspose.Email cho .NET: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -218,11 +213,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách kết nối v
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
 
 Hãy bắt đầu triển khai những khả năng quản lý email mạnh mẽ này vào ứng dụng .NET của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

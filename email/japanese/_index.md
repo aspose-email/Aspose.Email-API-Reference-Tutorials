@@ -53,10 +53,6 @@ url: /ja/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET と Java 用 Aspose.Email のカレンダー予約作成
 
 このチュートリアルでは、.NET と Java の SDK の両方を使用して **create calendar appointment Aspose.Email** オブジェクトを作成します。エンタープライズワークフローに会議招待を追加したり、Outlook と Exchange のカレンダーを同期させたり、単に下流システム向けに iCalendar (ICS) ファイルを生成したりする必要がある場合でも、このガイドでは、予約オブジェクトの構築から SMTP で送信する、またはファイルとして保存するまでのすべての手順を示します。
@@ -114,9 +110,8 @@ weight: 10
 
 ### Aspose.Email for .NET: 包括的なメール処理 API チュートリアル
 
-{{% alert color="primary" %}}
-包括的なチュートリアルで **Aspose.Email for .NET** の力を発見してください。これらのガイドは、堅牢なメール管理ソリューションを開発するためのステップバイステップの指示と実用的な C# コード例を提供します。メールの作成、送信、受信、変換、解析、セキュリティ確保、Exchange Server との統合、PST、MSG、EML などさまざまなメール形式の処理方法を学び、最終的に .NET アプリケーションを強化し、メール中心のタスクを効率化します。
-{{% /alert %}}
+> [!NOTE]
+> 包括的なチュートリアルで **Aspose.Email for .NET** の力を発見してください。これらのガイドは、堅牢なメール管理ソリューションを開発するためのステップバイステップの指示と実用的な C# コード例を提供します。メールの作成、送信、受信、変換、解析、セキュリティ確保、Exchange Server との統合、PST、MSG、EML などさまざまなメール形式の処理方法を学び、最終的に .NET アプリケーションを強化し、メール中心のタスクを効率化します。
 
 - [Aspose.Email for .NET の入門](./net/getting-started/)
 - [.NET におけるコアメールメッセージ操作](./net/email-message-operations/)
@@ -142,9 +137,8 @@ weight: 10
 
 ### Aspose.Email for Java: 強力なメール管理 API チュートリアル
 
-{{% alert color="primary" %}}
-**Aspose.Email for Java** の完全な可能性を包括的なチュートリアルライブラリで解き放ちます。これらのガイドは、実用的な Java コード例と明確な説明を提供し、強力なメール管理アプリケーションの構築を支援します。メールの送受信、SMTP サーバーの設定、添付ファイルの処理、通信のセキュリティ確保、メールサービスとの統合などのトピックを探求し、Java 開発プロジェクトに堅牢なメール機能を提供します。
-{{% /alert %}}
+> [!NOTE]
+> **Aspose.Email for Java** の完全な可能性を包括的なチュートリアルライブラリで解き放ちます。これらのガイドは、実用的な Java コード例と明確な説明を提供し、強力なメール管理アプリケーションの構築を支援します。メールの送受信、SMTP サーバーの設定、添付ファイルの処理、通信のセキュリティ確保、メールサービスとの統合などのトピックを探求し、Java 開発プロジェクトに堅牢なメール機能を提供します。
 
 - [Aspose.Email for Java の入門](./java/getting-started/)
 - [Java におけるコアメールメッセージ操作](./java/email-message-operations/)
@@ -199,10 +193,3 @@ A: もちろん可能です。`MailMessage.Save("output.pdf", SaveOptions.Create
 **最終更新日:** 2026-12-12  
 **テスト環境:** Aspose.Email 24.11 for .NET & Java  
 **作者:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

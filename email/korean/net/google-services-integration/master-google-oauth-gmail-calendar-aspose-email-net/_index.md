@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 통한 Google OAuth 및 Gmail 캘린더 통합 마스터하기
 
 ## 소개
@@ -181,11 +176,3 @@ Aspose.Email for .NET을 사용하여 Google OAuth 인증을 구현하고 캘린
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 지금 Aspose.Email for .NET을 사용하여 이메일 및 일정 작업을 간소화해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

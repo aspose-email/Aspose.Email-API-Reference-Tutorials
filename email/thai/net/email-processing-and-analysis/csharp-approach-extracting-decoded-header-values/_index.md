@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แนวทาง C# - การแยกค่าส่วนหัวที่ถอดรหัส
-
 
 ในบทช่วยสอนนี้ เราจะแนะนำคุณเกี่ยวกับขั้นตอนการใช้ Aspose.Email สำหรับ .NET เพื่อแยกค่าส่วนหัวที่ถอดรหัสแล้วจากข้อความอีเมล Aspose.Email สำหรับ .NET เป็นไลบรารีที่มีประสิทธิภาพที่ช่วยให้นักพัฒนาสามารถทำงานกับข้อความอีเมลได้หลากหลายด้าน รวมถึงการอ่านและจัดการส่วนหัวอีเมล
 
@@ -85,11 +78,3 @@ Aspose.Email สำหรับ .NET เป็นไลบรารีเชิ�
 ## บทสรุป
 
 ในบทช่วยสอนนี้ คุณจะได้เรียนรู้วิธีใช้ Aspose.Email สำหรับ .NET เพื่อแยกค่าส่วนหัวที่ถอดรหัสแล้วจากข้อความอีเมล Aspose.Email สำหรับ .NET มอบชุดเครื่องมือที่ครอบคลุมซึ่งช่วยให้นักพัฒนาสามารถทำงานกับข้อความอีเมลได้อย่างมีประสิทธิภาพ รวมถึงการจัดการส่วนหัว
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

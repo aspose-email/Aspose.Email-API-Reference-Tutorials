@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-mailek konvertálása MHT-vé időzónával C#-ban
-
 
 ## Bevezetés az e-mail konverzióba E-mail MHT-re időzónával
 
@@ -113,11 +106,3 @@ Igen, az időzóna-információk megőrződnek a konvertálási folyamat során.
 ### Hogyan tudom letölteni az Aspose.Email legújabb verzióját .NET-hez?
 
 A legújabb verziót a kiadások oldaláról töltheted le: [Aspose.Email letöltése .NET-hez](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

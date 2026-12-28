@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 활용한 마스터 이메일 관리: ExchangeClient 사용에 대한 포괄적인 가이드
 
 오늘날처럼 빠르게 변화하는 디지털 세상에서 효율적인 이메일 관리는 개인의 생산성과 업무적 성공 모두에 필수적입니다. 이 가이드에서는 Aspose.Email for .NET의 강력한 ExchangeClient 기능을 사용하여 이메일을 효과적으로 필터링하는 방법을 보여줍니다.
@@ -196,11 +191,3 @@ Aspose.Email의 ExchangeClient를 완벽하게 활용하면 이메일 관리 역
    - 네, 다음과 같은 쿼리 빌더를 사용합니다. `ExchangeQueryBuilder`, 배달 알림을 포함한 콘텐츠 유형을 지정할 수 있습니다.
 5. **대용량 사서함에 액세스할 때 애플리케이션이 충돌하면 어떻게 되나요?**
    - 성능 고려 사항 섹션에 설명된 대로 효율적인 메모리 관리 및 연결 처리를 보장합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizza e invia appuntamenti ricorrenti tramite e-mail utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -180,11 +175,3 @@ Esplora altre funzionalità di Aspose.Email controllando la loro [documentazione
 - [Versione di prova gratuita](https://releases.aspose.com/email/net/)
 - [Richiesta di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

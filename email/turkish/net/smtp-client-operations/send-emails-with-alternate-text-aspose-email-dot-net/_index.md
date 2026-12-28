@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Alternatif Metinle E-posta Gönderme: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -201,11 +196,3 @@ Bu çözümü projelerinize uygulamaya hazır mısınız? Daha fazla bilgi ve de
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Artık bilgiyle donatıldığınıza göre, e-posta işlevlerinizi geliştirmek için Aspose.Email for .NET ile denemeler yapmaya başlayın. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

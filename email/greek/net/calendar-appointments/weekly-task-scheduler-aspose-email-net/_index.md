@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εβδομαδιαίος Χρονοπρογραμματιστής Εργασιών με το Aspose.Email .NET: Κατανόηση Ημερολογίου και Ραντεβού
 
 ## Εισαγωγή
@@ -144,11 +139,3 @@ private static uint GetOccurrenceCount(DateTime start, DateTime endBy, string rr
 - **Υποστήριξη:** Συμμετέχετε σε συζητήσεις ή ζητήστε βοήθεια στο [Φόρουμ Aspose](https://forum.aspose.com/c/email/10).
 
 Αξιοποιώντας το Aspose.Email για .NET, μπορείτε να δημιουργήσετε ισχυρές εφαρμογές προγραμματισμού που βελτιώνουν την παραγωγικότητα και βελτιστοποιούν τη διαχείριση εργασιών. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Przewodnik po podłączaniu i pobieraniu poczty Wskazówki dotyczące integracji Aspose.Email .NET z serwerem Exchange
 
 Efektywne zarządzanie firmowymi e-mailami ma kluczowe znaczenie dla firm. Korzystanie z Aspose.Email .NET do łączenia się z serwerem Exchange i pobierania wskazówek dotyczących poczty może znacznie poprawić wydajność systemu poczty e-mail. Ten samouczek przeprowadzi Cię przez ten proces, ulepszając sposób obsługi powiadomień e-mail.
@@ -191,11 +186,3 @@ Podczas integrowania Aspose.Email z aplikacjami .NET należy wziąć pod uwagę 
 4. **Jak mogę zaktualizować pakiet Aspose.Email dla .NET?**
    - Aby pobrać najnowszą wersję biblioteki, należy użyć Menedżera pakietów NuGet lub poleceń CLI.
 5. **Czy istnieje sposób na korzystanie ze wskazówek dotyczących poczty w n
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

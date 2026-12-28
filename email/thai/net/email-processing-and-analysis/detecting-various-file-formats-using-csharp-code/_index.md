@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การตรวจจับรูปแบบไฟล์ต่างๆ โดยใช้โค้ด C#
-
 
 ในฐานะนักพัฒนา การระบุรูปแบบของไฟล์ถือเป็นสิ่งสำคัญสำหรับการประมวลผลและการจัดการ ด้วย Aspose.Email สำหรับ .NET คุณสามารถตรวจจับรูปแบบไฟล์ได้อย่างแม่นยำ คู่มือนี้ประกอบด้วยบทช่วยสอนทีละขั้นตอนพร้อมโค้ดต้นฉบับเกี่ยวกับวิธีการตรวจจับรูปแบบไฟล์ต่างๆ โดยใช้ C# และ Aspose.Email สำหรับ .NET
 
@@ -127,11 +120,3 @@ namespace FileFormatDetectionDemo
 ### ฉันสามารถหาเอกสารโดยละเอียดเกี่ยวกับ Aspose.Email สำหรับ .NET ได้จากที่ไหน
 
 สำหรับเอกสารประกอบ ตัวอย่างโค้ด และทรัพยากรที่ครอบคลุม โปรดไปที่ [เอกสารอ้างอิง API ของ Aspose.Email สำหรับ .NET](https://reference.aspose.com/email/net) หน้าหนังสือ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

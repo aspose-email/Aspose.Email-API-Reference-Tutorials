@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odebrání příloh z e-mailů - implementace v C#
-
 
 ## Úvod do odstraňování příloh z e-mailů
 
@@ -105,11 +98,3 @@ Podrobnější informace a dokumentaci o Aspose.Email pro .NET naleznete na [Ref
 ### Mohu si knihovnu Aspose.Email před integrací do svého projektu otestovat?
 
 Ano, Aspose nabízí zkušební verze svých knihoven, které si můžete stáhnout a otestovat před rozhodnutím o koupi. Více informací naleznete na jejich webových stránkách.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

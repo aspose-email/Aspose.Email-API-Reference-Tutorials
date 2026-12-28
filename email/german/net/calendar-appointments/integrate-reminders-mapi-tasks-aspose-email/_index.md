@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI-Aufgabenerinnerungen mit Aspose.Email für .NET meistern: Ein umfassender Leitfaden
 
 ## Einführung
@@ -139,11 +134,3 @@ Weitere Informationen und Ressourcen finden Sie unter:
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Begeben Sie sich noch heute auf die Reise, um das Aufgabenmanagement mit Aspose.Email für .NET zu verbessern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurowanie nagłówków wiadomości e-mail w języku C#
-
 
 Komunikacja e-mailowa stała się integralną częścią nowoczesnych interakcji biznesowych i osobistych. Podczas gdy treść wiadomości e-mail jest kluczowa, nagłówki towarzyszące wiadomości e-mail są równie istotne. Nagłówki wiadomości e-mail dostarczają cennych informacji o wiadomości, nadawcy, odbiorcy i nie tylko. Konfigurowanie nagłówków wiadomości e-mail w języku C# przy użyciu Aspose.Email dla .NET oferuje potężny sposób dostosowywania i kontrolowania informacji osadzonych w wiadomościach e-mail. W tym artykule przyjrzymy się, jak krok po kroku skonfigurować nagłówki wiadomości e-mail przy użyciu biblioteki Aspose.Email dla .NET.
 
@@ -141,11 +134,3 @@ Aspose.Email oferuje funkcje walidacji, które zapewniają, że nagłówki wiado
 ### Czy w nagłówkach wiadomości e-mail rozróżniana jest wielkość liter?
 
 Tak, nagłówki wiadomości e-mail nie uwzględniają wielkości liter. Jednak dobrą praktyką jest zachowanie spójnej kapitalizacji w celu zapewnienia lepszej zgodności.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

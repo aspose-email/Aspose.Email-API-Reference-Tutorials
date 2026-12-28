@@ -7,15 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-mailek küldése az Aspose.Email for Java segítségével
-
-
 
 ## Első lépések az Aspose.Email használatához Java-ban
 
@@ -46,11 +38,3 @@ Tanuld meg, hogyan küldhetsz hatékonyan tömeges e-maileket az Aspose.Email fo
 Ismerje meg, hogyan teheti még vonzóbbá e-mail üzeneteit egyéni fejlécek hozzáadásával az Aspose.Email for Java használatával. Javítsa az e-mail metaadatokat és rendszerezést.
 ### [E-mail értesítések küldése az Aspose.Email segítségével](./sending-email-notifications/)
 Tanuld meg, hogyan küldj hatékonyan e-mail értesítéseket az Aspose.Email for Java segítségével. Átfogó útmutató kódpéldákkal és GYIK-kel a zökkenőmentes kommunikációhoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 偵測電子郵件中的嵌入訊息
 
 ## 介紹
@@ -166,11 +161,3 @@ foreach (var attachment in mailMsg.Attachments)
 - **免費試用**： [從免費試用開始](https://releases.aspose.com/email/net/)
 - **臨時執照**： [點擊此處請求](https://purchase.aspose.com/temporary-license/)
 - **支援**： [訪問論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

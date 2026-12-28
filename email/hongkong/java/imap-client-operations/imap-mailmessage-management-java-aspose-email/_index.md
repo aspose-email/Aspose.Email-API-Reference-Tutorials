@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 在 Java 中進行 IMAP 郵件訊息管理的綜合指南
 
 在當今的數位環境中，透過程式設計有效地管理電子郵件對於開發人員和企業都至關重要。自動化電子郵件工作流程或將電子郵件功能整合到應用程式中需要強大的工具。本指南詳細介紹如何使用 Aspose.Email for Java 建立、管理和與 IMAP 資料夾互動。
@@ -216,11 +211,3 @@ for (ImapMessageInfo inf : messageInfos) {
    - 實作批次處理並優化連線重用。
 5. **Aspose.Email 適合企業應用程式嗎？**
    - 是的，它旨在根據業務需求進行擴展並支援各種高級功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

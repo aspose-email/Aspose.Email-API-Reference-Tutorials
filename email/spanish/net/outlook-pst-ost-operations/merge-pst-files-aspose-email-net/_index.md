@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo fusionar varios archivos PST en uno solo con Aspose.Email para .NET
 
 ## Introducción
@@ -195,11 +190,3 @@ Asegúrese de que las rutas sean correctas, verifique la validez de su licencia 
 - **Foro de soporte:** [Soporte por correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
 
 Explora estos recursos para profundizar tu comprensión y mejorar tu implementación de Aspose.Email para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

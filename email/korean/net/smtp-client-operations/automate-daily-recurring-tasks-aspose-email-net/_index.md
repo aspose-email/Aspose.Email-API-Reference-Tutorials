@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 매일 반복되는 작업을 자동화하세요
 
 ## 소개
@@ -205,11 +200,3 @@ Aspose.Email을 사용하여 일일 반복을 설정하는 것이 유용한 실�
 
 4. **Outlook에서 작업이 제대로 저장되지 않으면 어떻게 해야 하나요?**
    Outlook 클라이언트가 MAPI 작업을 지원하는지 확인하고 저장할 때 파일 경로가 올바른지 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

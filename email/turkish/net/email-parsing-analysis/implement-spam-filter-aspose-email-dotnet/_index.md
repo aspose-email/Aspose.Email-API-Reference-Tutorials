@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET Kullanarak Bayes Spam Filtresi Uygulama: Adım Adım Kılavuz
 
 ## giriiş
@@ -221,11 +216,3 @@ Zamanla model doğruluğunu artırmak için veri kümenizi daha çeşitli örnek
 
 **S5: Spam filtresi veritabanımı ne sıklıkla güncellemeliyim?**
 Düzenli güncellemeler, filtrenin yeni spam türlerine uyum sağlamasını ve zaman içinde etkinliğini korumasını sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

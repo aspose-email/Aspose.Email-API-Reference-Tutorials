@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 MapiMessage에서 투표 버튼을 추출하는 방법
 
 ## 소개
@@ -197,11 +192,3 @@ A: 네, 포럼을 통해 지원을 받을 수 있고, 웹사이트를 통해 직
 - **지원하다**: [Aspose 이메일 지원 포럼](https://forum.aspose.com/c/email/10)
 
 이러한 리소스를 활용하면 Aspose.Email for .NET을 완벽하게 활용하고 이메일 처리 워크플로를 개선하는 데 필요한 모든 것을 갖추게 됩니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

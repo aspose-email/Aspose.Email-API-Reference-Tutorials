@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook e-mail kategóriák elsajátítása az Aspose.Email .NET segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -167,11 +162,3 @@ Készen áll a megvalósításra? Kísérletezz a megadott kódrészletekkel, é
 - **Licenc vásárlása:** [Vásárolja meg az Aspose.Email-t](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió:** [Próbálja ki az Aspose.Email ingyenes verzióját](https://releases.aspose.com/email/net/)
 - **Támogatási fórum:** [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

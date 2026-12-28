@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で Gmail の連絡先管理をマスターする
 
 今日のデジタル環境において、個人利用でもビジネスコミュニケーションでも、効率的なメール連絡先管理は不可欠です。この包括的なガイドでは、Aspose.Email for .NET を使用して Gmail の連絡先をシームレスに管理する方法を詳しく説明します。このチュートリアルを完了すると、Google OAuth ヘルパーの初期化、すべての Gmail 連絡先の取得、特定の連絡先の削除など、すべて .NET 環境で実行できるようになります。
@@ -190,11 +185,3 @@ A3: もちろんです。 `UpdateContact` 方法 `IGmailClient` 連絡先の詳�
 
 **Q4: OAuth トークンを保存すると、セキュリティにどのような影響がありますか?**
 A4: 不正アクセスを防ぐために、アクセス トークンとリフレッシュ トークンを安全に保存し、できれば暗号化します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

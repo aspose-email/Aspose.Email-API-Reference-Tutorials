@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghubungkan dan Membaca Konfigurasi dari Exchange Web Services Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -196,11 +191,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara terhubung ke Microsoft
 - **Pembelian**: Beli lisensi untuk fitur lengkap di mereka [halaman pembelian](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**: Mulailah bereksperimen dengan uji coba gratis yang tersedia di [Unduhan Aspose](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara**Dapatkan satu untuk pengujian yang lebih luas dari situs web Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

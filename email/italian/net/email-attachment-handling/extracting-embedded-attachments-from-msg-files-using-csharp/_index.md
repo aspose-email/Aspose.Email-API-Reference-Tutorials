@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrazione di allegati incorporati da file MSG utilizzando C#
-
 
 ## Introduzione agli allegati incorporati
 
@@ -111,11 +104,3 @@ Sì, Aspose.Email è una libreria commerciale. Puoi trovare informazioni dettagl
 ### Dove posso trovare altri esempi e documentazione?
 
 È possibile trovare esempi dettagliati e documentazione sull'utilizzo di Aspose.Email per .NET in [documentazione](https://reference.aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

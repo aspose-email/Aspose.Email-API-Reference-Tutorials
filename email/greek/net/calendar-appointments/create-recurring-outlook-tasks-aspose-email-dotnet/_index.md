@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε και να αποθηκεύσετε μια επαναλαμβανόμενη εργασία χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -197,11 +192,3 @@ task.Save(dataDir + "\TaskWithRecurrence.msg", TaskSaveFormat.Msg);
 - **Φόρουμ Υποστήριξης**: [Κοινότητα Άσποζ](https://forum.aspose.com/c/email/10)
 
 Μη διστάσετε να πειραματιστείτε με τον κώδικα και να τον προσαρμόσετε στις δικές σας συγκεκριμένες ανάγκες. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

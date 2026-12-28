@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で Outlook テンプレートを作成する
 
 メールテンプレートを効率的に管理することで、時間を節約し、コミュニケーションの一貫性を維持できます。Aspose.Email for .NET を使用すれば、Outlook でのメールテンプレートの作成と変更のプロセスを自動化できます。
@@ -151,11 +146,3 @@ Aspose.Email for .NET を使用して Outlook メールテンプレートを効�
 - [無料トライアル](https://releases.aspose.com/email/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

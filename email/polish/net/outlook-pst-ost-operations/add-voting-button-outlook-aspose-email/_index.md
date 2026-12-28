@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dodawanie przycisków głosowania do wiadomości e-mail programu Outlook przy użyciu Aspose.Email .NET
 
 ## Wstęp
@@ -165,11 +160,3 @@ Aby uzyskać dalsze informacje i narzędzia, odwiedź stronę:
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Dzięki tym zasobom i nowym umiejętnościom jesteś dobrze wyposażony, aby udoskonalić komunikację e-mailową przy użyciu Aspose.Email dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

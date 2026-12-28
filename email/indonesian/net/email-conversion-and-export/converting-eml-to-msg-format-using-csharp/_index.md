@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengonversi EML ke Format MSG menggunakan C#
-
 
 ## Perkenalan
 
@@ -92,11 +85,3 @@ Ya, kode yang diberikan tetap mempertahankan lampiran saat mengonversi EML ke fo
 ### Dapatkah saya menyesuaikan format keluaran MSG menggunakan Aspose.Email?
 
 Tentu saja, Aspose.Email untuk .NET menyediakan berbagai opsi untuk menyesuaikan format keluaran MSG berdasarkan kebutuhan Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

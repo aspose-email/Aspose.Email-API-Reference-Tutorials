@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přizpůsobení konverze MHTML - implementace v C#
-
 
 ## Úvod do přizpůsobení konverze MHTML
 
@@ -75,11 +68,3 @@ Rozhodně! Aspose.Email pro .NET podporuje řadu výstupních formátů, jako na
 ### Je Aspose.Email pro .NET vhodný pro malé i velké projekty?
 
 Ano, Aspose.Email pro .NET je navržen tak, aby byl škálovatelný, takže je vhodný pro projekty různých velikostí. Je široce používán jak v malých aplikacích, tak i ve velkých podnikových řešeních.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

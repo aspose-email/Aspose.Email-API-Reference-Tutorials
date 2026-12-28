@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 实施 Aspose.Email for .NET 的综合指南：使用 OAuth 管理 Google 日历
 
 ## 介绍
@@ -185,11 +180,3 @@ Install-Package Aspose.Email
 - **免费试用**：从免费试用开始 [这里](https://releases。aspose.com/email/net/).
 - **临时执照**：获得临时执照 [这里](https://purchase。aspose.com/temporary-license/).
 - **支持**：访问 Aspose 论坛获取支持 [此链接](https://forum。aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

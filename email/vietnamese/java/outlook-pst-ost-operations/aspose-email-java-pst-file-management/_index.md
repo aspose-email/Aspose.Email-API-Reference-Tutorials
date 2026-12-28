@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Email Java cho các hoạt động Outlook PST & OST
 
 Trong thời đại kỹ thuật số ngày nay, quản lý email hiệu quả là điều tối quan trọng đối với cả công việc cá nhân và công việc chuyên môn. Nếu bạn đang xử lý các tệp Outlook PST trong ứng dụng Java của mình, hướng dẫn toàn diện này sẽ hướng dẫn bạn cách truy cập, điều hướng và trích xuất dữ liệu từ các tệp này bằng thư viện Aspose.Email mạnh mẽ. Cho dù bạn là nhà phát triển dày dạn kinh nghiệm hay mới bắt đầu, hãy làm theo từng bước để xử lý các tệp PST một cách hiệu quả.
@@ -118,11 +113,3 @@ A: Hoàn toàn được! Thư viện cung cấp các phương pháp để lấy 
 - **Dùng thử miễn phí**: [Bắt đầu với phiên bản miễn phí](https://releases.aspose.com/email/java/)
 
 Bằng cách làm theo hướng dẫn này, bạn đang trên con đường thành thạo quản lý email trong các ứng dụng Java bằng Aspose.Email. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

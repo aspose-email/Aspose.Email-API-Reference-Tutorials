@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Exchange Web Servislerinden Yapılandırmalara Nasıl Bağlanılır ve Okunur
 
 ## giriiş
@@ -196,11 +191,3 @@ Bu kılavuzu takip ederek, Aspose.Email for .NET kullanarak Microsoft Exchange W
 - **Satın almak**: Tüm özellikler için bir lisans satın alın [satın alma sayfası](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: Ücretsiz deneme sürümüyle denemeye başlayın [Aspose İndirmeleri](https://releases.aspose.com/email/net/)
 - **Geçici Lisans**Daha kapsamlı testler için Aspose web sitesinden bir tane edinin
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

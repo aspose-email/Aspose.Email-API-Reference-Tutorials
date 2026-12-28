@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man ansluter och hämtar e-postinformation med Aspose.Email .NET
 
 ## Introduktion
@@ -156,11 +151,3 @@ För ytterligare utforskning kan du överväga att dyka in i ytterligare funktio
 - [Aspose Supportforum](https://forum.aspose.com/c/email/10)
 
 Börja implementera dina e-posthanteringslösningar med Aspose.Email .NET idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

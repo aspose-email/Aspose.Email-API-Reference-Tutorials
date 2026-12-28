@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET をマスター: メールのプロパティを簡単に設定
 
 ## 導入
@@ -213,11 +208,3 @@ Aspose.Email for .NET は、.NET アプリケーションでの電子メール�
 
 ### メールの配信通知を設定できますか?
 はい、次のような配送通知オプションを有効にすることができます。 `OnSuccess` そして `OnError` 使用して `DeliveryNotificationOptions` 財産。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

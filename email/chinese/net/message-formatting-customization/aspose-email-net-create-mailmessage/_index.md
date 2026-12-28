@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 创建和配置 MailMessage
 
 欢迎阅读有关创建和配置的综合指南 `MailMessage` 使用强大的 Aspose.Email for .NET 库。无论您是通过编程方式管理电子邮件通信，还是将电子邮件功能集成到您的应用程序中，掌握如何高效地配置电子邮件都至关重要。本教程将指导您设置包含收件人、抄送和密送的完整邮件消息，确保您的通信流程顺畅有序。
@@ -182,11 +177,3 @@ Aspose.Email for .NET 功能多样，可集成到各种系统中。以下是一�
 - **支持论坛**： [Aspose.Email支持](https://forum.aspose.com/c/email/10)
 
 如果您还有其他问题，请随时联系支持人员或加入 Aspose 社区讨论。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

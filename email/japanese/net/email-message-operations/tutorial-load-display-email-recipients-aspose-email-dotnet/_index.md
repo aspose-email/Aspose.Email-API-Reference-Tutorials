@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用してメール受信者を読み込んで表示する
 ## 導入
 今日のデジタル世界において、メールデータを効果的に管理することは、企業や開発者にとって不可欠です。社内ツールの開発でも、メールワークフローの自動化でも、メールから受信者情報を抽出して表示することで、生産性を大幅に向上させることができます。この包括的なガイドでは、Aspose.Email for .NET を使用してメールメッセージを読み込み、受信者の詳細を表示する方法を解説します。
@@ -131,11 +126,3 @@ foreach (MapiRecipient recip in message.Recipients)
 - **一時ライセンス**： [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム**： [Aspose メールサポート](https://forum.aspose.com/c/email/10)
 このガイドが、Aspose.Email for .NET を使用してメール受信者情報を管理する方法を説明する上でお役に立てば幸いです。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

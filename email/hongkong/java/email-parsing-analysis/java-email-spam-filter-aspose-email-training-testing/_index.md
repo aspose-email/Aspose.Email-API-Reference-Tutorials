@@ -73,11 +73,6 @@ url: /zh-hant/java/email-parsing-analysis/java-email-spam-filter-aspose-email-tr
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 建立 Java 垃圾郵件過濾器：完整的訓練與測試指南
 
 ## 簡介
@@ -327,12 +322,3 @@ Aspose.Email 支援 **30+ 電子郵件格式**（包括 EML、MSG、MBOX、PST�
 - [Aspose.Email Java 電子郵件解析與分析教學](/email/java/email-parsing-analysis/)
 - [Aspose.Email Java IMAP 設定：開發人員安全配置與使用指南](/email/java/imap-client-operations/aspose-email-java-imap-setup-usage-guide/)
 - [Aspose.Email Java：SMTP 客戶端設定與伺服器功能檢索完整指南](/email/java/smtp-client-operations/aspose-email-java-smtp-setup-server-capabilities/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

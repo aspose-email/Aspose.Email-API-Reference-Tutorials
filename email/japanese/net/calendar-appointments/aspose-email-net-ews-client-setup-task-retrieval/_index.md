@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET でタスク管理をマスターする
 ## 導入
 今日のペースの速い業務環境、特にMicrosoft Exchange Serverとの連携においては、効率的なタスク管理が不可欠です。このチュートリアルでは、Aspose.Email for .NETを使用してEWSクライアントを設定し、特定の条件に基づいてタスクを取得することで、タスク取得を自動化する方法を説明します。
@@ -195,11 +190,3 @@ Aspose.Email for .NET で EWS クライアントを設定し、特定の条件�
 - [ダウンロード](https://releases.aspose.com/email/net/)
 - [購入](https://purchase.aspose.com/buy)
 - [無料トライアル](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

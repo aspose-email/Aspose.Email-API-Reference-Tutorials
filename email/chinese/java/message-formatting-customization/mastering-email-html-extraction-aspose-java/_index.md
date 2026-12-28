@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 从电子邮件中提取 HTML 正文
 
 在当今的数字时代，对于希望利用宝贵数据的企业来说，高效地从电子邮件中提取信息至关重要。本教程将指导您使用功能强大的 Aspose.Email for Java 库，从包含或不包含 URL 的电子邮件中提取 HTML 正文。无论是清理电子邮件内容进行分析，还是过滤掉不必要的链接，这项技能都能显著增强您的电子邮件处理工作流程。
@@ -163,11 +158,3 @@ import com.aspose.email.MailMessage;
 - [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
 
 使用 Aspose.Email for Java 踏上您的电子邮件处理之旅，开启数据提取和分析的新可能性！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

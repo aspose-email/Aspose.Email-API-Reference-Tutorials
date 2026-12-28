@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Email .NET pro správu schůzek na Exchange Serveru
 
 Správa schůzek na serveru Exchange může být často náročná, zejména při práci s velkými objemy dat. Tato komplexní příručka vás provede používáním **Aspose.Email pro .NET** pro bezproblémové připojení k serveru Exchange, vytváření více schůzek, jejich vypisování s podporou stránkování a optimalizaci výkonu.
@@ -195,11 +190,3 @@ A: Stránkování se primárně používá pro výpis schůzek. Jiné operace je
 
 **Otázka: Jak mám spravovat licence při nasazování aplikace?**
 A: Soubor s licencí bezpečně uložte a načtěte jej za běhu, abyste zabránili úniku citlivých informací.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

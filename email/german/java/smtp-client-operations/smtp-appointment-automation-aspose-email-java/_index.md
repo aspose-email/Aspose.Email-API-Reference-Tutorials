@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So implementieren Sie SMTP und Terminautomatisierung in Java mit Aspose.Email
 
 ## Einführung
@@ -234,11 +229,3 @@ Hier sind einige Anwendungsfälle aus der Praxis, in denen Sie diese Funktionen 
 3. **HR-Softwarelösungen**: Erweitern Sie HR-Tools durch die automatische Terminvereinbarung für Vorstellungsgespräche oder Leistungsbeurteilungen.
 
 Durch die Nutzung von Aspose.Email für Java können Sie die E-Mail-Kommunikation und Terminverwaltung in Ihren Anwendungen optimieren, was zu effizienteren Arbeitsabläufen und gesteigerter Produktivität führt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

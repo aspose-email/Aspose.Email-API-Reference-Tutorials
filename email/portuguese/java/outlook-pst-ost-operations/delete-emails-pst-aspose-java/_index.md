@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como implementar Aspose.Email para Java para excluir e-mails de arquivos PST do Outlook
 
 ## Introdução
@@ -156,11 +151,3 @@ R: Visite o site da Aspose para comprar uma licença ou solicitar uma temporári
 - **Teste gratuito:** [Testes gratuitos do Aspose Email](https://releases.aspose.com/email/java/)
 - **Licença temporária:** [Solicitar Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar:** [Fórum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

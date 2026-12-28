@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Operasi Klien IMAP di .NET dengan Aspose.Email
 
 ## Perkenalan
@@ -207,11 +202,3 @@ Anda kini telah mempelajari cara menghubungkan, menghapus, dan mengganti nama fo
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Dengan mengikuti panduan ini, Anda kini siap menangani operasi klien IMAP dengan percaya diri menggunakan Aspose.Email untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

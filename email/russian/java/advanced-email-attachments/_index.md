@@ -76,10 +76,6 @@ url: /ru/java/advanced-email-attachments/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как извлечь вложения msg с помощью Aspose.Email для Java
 
 В современных бизнес‑процессах часто требуется автоматически извлекать файлы из Outlook‑сообщений *.msg*. **Как извлечь msg** вложения с помощью Aspose.Email for Java позволяют сделать это без написания собственного MIME‑парсера, независимо от того, находятся ли сообщения на локальном диске, сервере Exchange или в архиве PST. Это руководство проведёт вас через весь процесс, объяснит, почему эта библиотека — правильный выбор, и покажет, как работать с сопутствующими форматами, такими как EML и PST.
@@ -164,12 +160,3 @@ A: Одна лицензия покрывает все среды (разраб�
 - [Извлечение вложений email на Java с Aspose.Email – Полное руководство](/email/java/attachments-handling/)
 - [Извлечение вложений email PST Aspose Java](/email/java/attachments-handling/extract-email-attachments-pst-aspose-java/)
 - [Руководство по Tnef‑вложениями Aspose Email Java](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

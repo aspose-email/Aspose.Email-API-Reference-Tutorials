@@ -87,10 +87,6 @@ url: /nl/java/calendar-appointments/aspose-email-java-task-management/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe taken weergeven met Aspose.Email voor Java
 
 ## Introductie
@@ -293,10 +289,3 @@ Omarm de kracht van Aspose.Email voor Java en stroomlijn vandaag nog je Exchange
 - [Taken maken in Microsoft Exchange met Aspose.Email voor Java: Een volledige gids](/email/java/exchange-server-integration/create-tasks-exchange-aspose-email-java/)
 - [Hoe verbinding te maken met Exchange Server met Aspose.Email in Java: Stapsgewijze gids](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Exchange‑afspraken beheren met Aspose.Email voor Java: Een uitgebreide gids](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

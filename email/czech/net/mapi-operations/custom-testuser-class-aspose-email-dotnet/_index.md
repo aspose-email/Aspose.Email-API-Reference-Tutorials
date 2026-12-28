@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvoření vlastní třídy TestUser v .NET pomocí Aspose.Email pro operace MAPI
 
 ## Zavedení
@@ -211,11 +206,3 @@ Dodržováním tohoto tutoriálu jste se naučili, jak navrhnout vlastní `TestU
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Implementací těchto kroků můžete efektivně vytvářet a spravovat vlastní uživatelské třídy v .NET a zároveň využívat výkonné funkce Aspose.Email pro vylepšené e-mailové operace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

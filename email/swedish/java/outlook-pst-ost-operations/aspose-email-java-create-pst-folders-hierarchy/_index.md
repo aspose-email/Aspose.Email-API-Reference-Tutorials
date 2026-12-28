@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa PST-filer med kapslade mapphierarkier med Aspose.Email för Java
 
 ## Introduktion
@@ -152,11 +147,3 @@ För vidare utforskning, överväg att integrera ytterligare Aspose.Email-funkti
 - [Gratis provperiod](https://releases.aspose.com/email/java/)
 - [Tillfällig licensinhämtning](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

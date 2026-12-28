@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare i client IMAP in Java con Aspose.Email
 
 ## Introduzione
@@ -206,11 +201,3 @@ Pronti a portare la vostra automazione email Java a un livello superiore? Inizia
 
 3. **Posso usare questa configurazione per gli account Gmail?**
    Sì, ma assicurati di abilitare "Consenti app meno sicure" nelle impostazioni del tuo account Google o di utilizzare l'autenticazione OAuth 2.0.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

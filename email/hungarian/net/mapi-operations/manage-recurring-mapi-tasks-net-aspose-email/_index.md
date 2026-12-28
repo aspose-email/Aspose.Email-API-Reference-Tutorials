@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan valósítsunk meg és kezeljünk ismétlődő MAPI feladatokat .NET-ben az Aspose.Email segítségével?
 
 ## Bevezetés
@@ -223,11 +218,3 @@ Most már elsajátítottad a MAPI-feladatok létrehozását különféle ismétl
 ### Következő lépések
 - Kísérletezzen különböző ismétlődési konfigurációkkal.
 - Fedezze fel az Aspose.Email kiterjedt dokumentációját a haladóbb funkciókért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการค้นหาไฟล์ PST เพื่อหาข้อความที่มีความสำคัญสูงอย่างมีประสิทธิภาพโดยใช้ Aspose.Email .NET
 
 ## การแนะนำ
@@ -155,11 +150,3 @@ A: Aspose.Email รองรับรูปแบบ PST หลากหลา�
 - **สนับสนุน**:สำหรับความช่วยเหลือเพิ่มเติม โปรดมีส่วนร่วมกับชุมชนบน [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/email/10). 
 
 ด้วยการใช้ Aspose.Email สำหรับ .NET คุณสามารถปรับปรุงความสามารถในการจัดการและค้นหาไฟล์ PST ได้อย่างมีประสิทธิภาพ สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

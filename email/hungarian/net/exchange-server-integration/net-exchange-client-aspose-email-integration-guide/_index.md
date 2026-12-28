@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET Exchange kliens integrálása az Aspose.Email-lel: Átfogó útmutató fejlesztőknek
 
 ## Bevezetés
@@ -197,11 +192,3 @@ V5: Ellenőrizze a mappa jogosultságait, és győződjön meg arról, hogy a me
 - **Támogatási fórum**: [Aspose támogatás](https://forum.aspose.com/c/email/10)
 
 Ez az átfogó útmutató felvértezi Önt az e-mailek hatékony integrálásához és kezeléséhez az Aspose.Email for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

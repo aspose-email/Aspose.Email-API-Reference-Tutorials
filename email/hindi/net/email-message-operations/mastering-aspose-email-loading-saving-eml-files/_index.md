@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ EML फ़ाइलें कैसे लोड और सेव करें: एक व्यापक गाइड
 
 ## परिचय
@@ -189,11 +184,3 @@ Aspose.Email के साथ काम करते समय इष्टत�
 - **दस्तावेज़ीकरण:** [Aspose ईमेल .NET संदर्भ](https://reference.aspose.com/email/net/)
 - **डाउनलोड करना:** [नवीनतम रिलीज़](https://releases.aspose.com/email/net/)
 - **खरीदना:** [.NET के लिए Aspose.Email खरीदें]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

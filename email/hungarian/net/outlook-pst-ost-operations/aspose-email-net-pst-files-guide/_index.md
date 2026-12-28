@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PST fájlok elsajátítása az Aspose.Email for .NET segítségével: Átfogó útmutató az Outlook adatok betöltéséhez és eléréséhez
 
 ## Bevezetés
@@ -134,11 +129,3 @@ Most már elsajátítottad a PST fájlok betöltésének és elérésének alapj
 - **Vásárlás**: [Vásárolja meg az Aspose.Email-t](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**: [Aspose Email ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

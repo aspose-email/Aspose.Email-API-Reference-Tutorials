@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Omfattande guide till implementering av Aspose.Email för .NET: Hantera Google-kalendrar med OAuth
 
 ## Introduktion
@@ -185,11 +180,3 @@ I den här handledningen har du lärt dig hur du integrerar Aspose.Email för .N
 - **Gratis provperiod**Börja med en gratis provperiod [här](https://releases.aspose.com/email/net/).
 - **Tillfällig licens**: Skaffa ett tillfälligt körkort [här](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Besök Aspose-forumet för support på [den här länken](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

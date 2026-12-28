@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como adicionar anexos a eventos do calendário do Outlook usando Aspose.Email para .NET
 
 ## Introdução
@@ -168,11 +163,3 @@ O Aspose.Email suporta diversos clientes de e-mail, mas as funcionalidades espec
 - **Apoiar**: [Fórum de e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Explore estes recursos para obter suporte e informações adicionais enquanto você implementa esta solução em seus aplicativos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

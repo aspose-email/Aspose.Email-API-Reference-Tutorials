@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering email Automation med Aspose.Email för Java: Skicka och synkronisera meddelanden
 
 ## Introduktion
@@ -163,11 +158,3 @@ Redo att ta dina Java-kunskaper inom e-postautomation till nästa nivå? Gå vid
 - [Gratis provperiod och tillfällig licens](https://releases.aspose.com/email/java/)
 
 Genom att följa den här guiden kan du utnyttja Aspose.Email Javas fulla potential för att automatisera dina e-postprocesser effektivt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

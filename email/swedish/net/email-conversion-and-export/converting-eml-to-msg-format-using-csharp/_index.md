@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konvertera EML till MSG-format med hjälp av C#
-
 
 ## Introduktion
 
@@ -92,11 +85,3 @@ Ja, den angivna koden behåller bilagor vid konvertering av EML till MSG-format.
 ### Kan jag anpassa MSG-utdataformatet med Aspose.Email?
 
 Aspose.Email för .NET erbjuder naturligtvis olika alternativ för att anpassa utdataformatet för MSG baserat på dina behov.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

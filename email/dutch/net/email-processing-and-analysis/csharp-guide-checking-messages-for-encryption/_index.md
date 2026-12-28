@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#-handleiding - Berichten controleren op versleuteling
-
 
 In het huidige digitale tijdperk is de beveiliging van gevoelige informatie van het grootste belang. Encryptie speelt een cruciale rol bij het beschermen van gegevens tegen nieuwsgierige blikken. Als .NET-ontwikkelaar die met e-mailcommunicatie werkt, zult u blij zijn te horen dat Aspose.Email krachtige tools biedt om berichtversleuteling te vergemakkelijken. In deze handleiding nemen we u stapsgewijs mee door het proces van het controleren van berichten op encryptie met Aspose.Email voor .NET. Laten we beginnen!
 
@@ -164,11 +157,3 @@ Ja, met Aspose.Email kunt u bepaalde delen van een e-mailbericht selectief versl
 ### Waar kan ik meer informatie vinden over Aspose.Email voor .NET?
 
 Voor meer gedetailleerde informatie, voorbeelden en documentatie, bezoek de [Aspose.Email voor .NET-documentatie](https://reference.aspose.com/email/net) pagina.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

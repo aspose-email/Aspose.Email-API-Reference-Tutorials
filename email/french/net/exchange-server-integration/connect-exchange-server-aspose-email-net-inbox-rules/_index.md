@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiser la gestion des e-mails : connectez-vous à Exchange Server avec Aspose.Email pour .NET
 
 **Automatisez les tâches de messagerie de manière transparente sur votre serveur Exchange à l'aide d'Aspose.Email pour .NET et créez des règles de boîte de réception pour améliorer la productivité.**
@@ -171,11 +166,3 @@ Explorez davantage en personnalisant les règles en fonction de conditions plus 
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 L’utilisation d’Aspose.Email pour .NET peut transformer la façon dont vous gérez votre serveur Exchange, ce qui en fait un outil puissant dans votre arsenal de développement.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

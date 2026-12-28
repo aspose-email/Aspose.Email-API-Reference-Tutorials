@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak MBOX Mesaj Boyutlarını Okuyun: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -163,11 +158,3 @@ C5: Kapsamlı API'si sayesinde platformlar arası kesintisiz veri alışverişi 
 - **Destek Forumu:** [Aspose Desteği](https://forum.aspose.com/c/email/10)
 
 .NET uygulamalarınızı Aspose.Email for .NET ile bir üst seviyeye taşıyın ve e-postalarınızı bugünden itibaren verimli bir şekilde işlemeye başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

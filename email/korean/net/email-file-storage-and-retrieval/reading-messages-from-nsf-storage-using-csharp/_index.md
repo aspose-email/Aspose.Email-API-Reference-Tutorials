@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#을 사용하여 NSF 저장소에서 메시지 읽기
-
 
 ## C#을 사용하여 NSF 저장소에서 메시지 읽기 소개
 
@@ -26,7 +19,6 @@
 
 1. Visual Studio 또는 선호하는 C# 개발 환경.
 2. Aspose.Email for .NET 라이브러리입니다. 다음에서 다운로드할 수 있습니다. [여기](https://releases.aspose.com/email/net).
-
 
 ## 필요한 라이브러리 가져오기
 - C# 프로젝트에서 Aspose.Email 및 Aspose.Email.Storage.Nsf 네임스페이스를 가져옵니다.
@@ -81,11 +73,3 @@ Aspose.Email의 API 메서드를 사용하여 이메일 첨부 파일에 액세�
 
 ### 5. Aspose.Email for .NET을 사용하여 Zimbra TGZ 저장소를 사용할 때 제한 사항이 있습니까?
 .NET용 Aspose.Email은 Zimbra TGZ 저장소 작업에 필요한 강력한 기능을 제공하지만, 설명서에 언급된 특정 제한 사항을 알고 있어야 합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

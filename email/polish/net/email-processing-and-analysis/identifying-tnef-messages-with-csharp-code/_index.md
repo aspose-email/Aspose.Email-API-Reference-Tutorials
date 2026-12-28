@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identyfikowanie komunikatów TNEF za pomocą kodu C#
-
 
 Aspose.Email for .NET to potężna biblioteka, która zapewnia kompleksowe wsparcie dla pracy z różnymi formatami i protokołami poczty e-mail w języku C#. W tym przewodniku krok po kroku zbadamy, jak identyfikować wiadomości TNEF (Transport Neutral Encapsulation Format) przy użyciu kodu C# i biblioteki Aspose.Email. TNEF to zastrzeżony format poczty e-mail używany przez program Microsoft Outlook do enkapsulacji tekstu sformatowanego i załączników w wiadomościach e-mail.
 
@@ -56,7 +49,6 @@ else
 }
 ```
 
-
 ## Obsługa załączników w wiadomościach TNEF
 
 Wiadomości TNEF często zawierają załączniki. Aby wyodrębnić i zapisać te załączniki, możesz użyć następującego kodu:
@@ -94,7 +86,6 @@ if (message.IsTnef)
 
 tym przewodniku sprawdziliśmy, jak identyfikować wiadomości TNEF za pomocą kodu C# i biblioteki Aspose.Email dla .NET. Dowiedzieliśmy się, jak ładować wiadomości e-mail, określać, czy są to wiadomości TNEF, wyodrębniać tekst i załączniki, a nawet konwertować TNEF do standardowych formatów. Postępując zgodnie z tymi krokami, możesz efektywnie pracować z wiadomościami TNEF i zapewnić zgodność między różnymi klientami poczty e-mail.
 
-
 ## Często zadawane pytania
 
 ### Jak zainstalować bibliotekę Aspose.Email dla .NET?
@@ -112,11 +103,3 @@ Tak, szczegółową dokumentację i przykłady kodu dotyczące korzystania z Asp
 ### Czy Aspose.Email może przetwarzać wiadomości e-mail na różnych platformach?
 
 Oczywiście, Aspose.Email to wieloplatformowa biblioteka, która może służyć do tworzenia aplikacji na różnych platformach, w tym Windows, macOS i Linux.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

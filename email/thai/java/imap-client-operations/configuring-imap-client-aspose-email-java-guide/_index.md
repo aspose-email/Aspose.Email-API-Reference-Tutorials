@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การกำหนดค่าไคลเอนต์ IMAP ด้วย Aspose.Email สำหรับ Java: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -146,11 +141,3 @@ imapClient.setSecurityOptions(SecurityOptions.SSLImplicit); // เปิดใ�
 - [สนับสนุน](https://forum.aspose.com/c/email/10)
 
 คู่มือนี้ให้คำแนะนำโดยละเอียดเกี่ยวกับการกำหนดค่าไคลเอนต์ IMAP โดยใช้ Aspose.Email ใน Java เพื่อให้แน่ใจว่าคุณจะพร้อมที่จะจัดการกับงานการรวมอีเมลด้วยความมั่นใจและมีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

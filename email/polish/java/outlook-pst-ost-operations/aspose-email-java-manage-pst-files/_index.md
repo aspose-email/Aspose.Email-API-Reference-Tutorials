@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć i zarządzać plikami Outlook PST za pomocą Aspose.Email dla Java
 
 ## Wstęp
@@ -177,11 +172,3 @@ Opanowując te techniki, możesz zwiększyć możliwości zarządzania pocztą e
 - **Bezpłatna wersja próbna**: [Bezpłatne wersje próbne Aspose](https://releases.aspose.com/email/java/)
 - **Licencja tymczasowa**: [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Wsparcie e-mailowe Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

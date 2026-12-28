@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lưu email từ tệp PST vào MemoryStream trong .NET bằng Aspose.Email
 ## Giới thiệu
 Trích xuất email từ các tệp PST mà không lưu chúng vào đĩa có thể hợp lý hóa đáng kể việc lưu trữ và xử lý dữ liệu. Hướng dẫn này trình bày cách sử dụng Aspose.Email cho .NET để lưu tin nhắn trực tiếp vào `MemoryStream`, nâng cao cả hiệu quả và tính linh hoạt.
@@ -135,11 +130,3 @@ Bạn đã học cách lưu email từ các tệp PST vào `MemoryStream` sử d
 - [Dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

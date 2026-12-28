@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके CC/BCC के साथ ईमेल कैसे भेजें
 
 आज की परस्पर जुड़ी दुनिया में, ईमेल संचार को कुशलतापूर्वक प्रबंधित करना महत्वपूर्ण है। चाहे वह किसी प्रोजेक्ट का समन्वय करना हो या न्यूज़लेटर वितरित करना हो, ईमेल को कई प्राप्तकर्ताओं तक सहजता से पहुंचना चाहिए। .NET के लिए Aspose.Email की शक्ति के साथ, आप CC और BCC विकल्पों के साथ व्यक्तिगत संदेश भेजकर इस प्रक्रिया को सुव्यवस्थित कर सकते हैं, यह सुनिश्चित करते हुए कि आपके ईमेल सुरक्षित और विश्वसनीय रूप से भेजे जाते हैं। यह ट्यूटोरियल आपको .NET के लिए Aspose.Email का उपयोग करके ईमेल संदेश सेट अप करने और SMTP क्लाइंट को कॉन्फ़िगर करने के बारे में मार्गदर्शन करेगा।
@@ -179,11 +174,3 @@ catch (Exception ex)
 - **सहयता मंच**: [Aspose ईमेल समर्थन](https://forum.aspose.com/c/email/10)
 
 अब, इस समाधान को लागू करने और .NET के लिए Aspose.Email की विशाल क्षमताओं का पता लगाने की बारी आपकी है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Validate Email Addresses Using Aspose.Email for .NET: A Comprehensive Guide
 
 ## Introduction
@@ -167,11 +162,3 @@ Ready to put this into practice? Start by trying out a simple implementation tod
 - **Support**: [Aspose Email Forum](https://forum.aspose.com/c/email/10)
 
 This guide provides you with the tools to effectively implement and leverage email validation in your .NET applications using Aspose.Email. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

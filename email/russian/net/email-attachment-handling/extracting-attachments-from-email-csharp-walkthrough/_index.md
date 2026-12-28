@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение вложений из электронной почты — пошаговое руководство по C#
-
 
 ## Введение в извлечение вложений из электронной почты — пошаговое руководство на C# с использованием Aspose.Email для .NET
 
@@ -122,11 +115,3 @@ Aspose.Email поддерживает .NET Framework и .NET Core.
 ### Где я могу найти более подробную информацию об Aspose.Email?
 
 Подробную документацию и примеры см. [Документация Aspose.Email](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

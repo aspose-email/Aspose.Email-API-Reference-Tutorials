@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Доступ к почтовым ящикам и их настройка с помощью Aspose.Email для .NET
 
 ## Введение
@@ -164,11 +159,3 @@ Console.WriteLine($"Output Directory: {outputDirectory}");
 - **Форум поддержки:** [Сообщество Aspose](https://forum.aspose.com/c/email/10)
 
 Изучите эти ресурсы, чтобы углубить свое понимание и реализацию Aspose.Email для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

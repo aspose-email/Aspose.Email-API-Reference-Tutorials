@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแยกข้อความและลิงก์จากแท็กสมอ HTML โดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -182,11 +177,3 @@ Console.WriteLine(plainText); // ผลลัพธ์: ตัวอย่าง
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 เมื่อปฏิบัติตามคู่มือนี้ คุณก็มีความรู้ในการแยกและจัดการข้อมูลไฮเปอร์ลิงก์ในแอปพลิเคชัน .NET อย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

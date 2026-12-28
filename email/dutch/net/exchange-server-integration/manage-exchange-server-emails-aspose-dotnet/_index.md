@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mails verbinden en beheren op een Exchange-server met Aspose.Email .NET
 
 In de huidige, snelle zakelijke omgeving is het effectief beheren van e-mails via een Exchange-server cruciaal voor gestroomlijnde communicatie en productiviteit. Deze tutorial begeleidt u stapsgewijs bij het maken van verbinding met een Exchange-server met behulp van de Aspose.Email .NET-bibliotheek. We richten ons specifiek op het verplaatsen van e-mails in uw inbox op basis van specifieke criteria.
@@ -194,11 +189,3 @@ U hebt geleerd hoe u e-mails kunt verbinden, weergeven en verplaatsen op een Exc
 - **Ondersteuningsforum**: [Aspose Ondersteuningscommunity](https://forum.aspose.com/c/email/10)
 
 Neem deze concepten en pas ze aan jouw unieke omgeving aan. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Email Java để xử lý tin nhắn IMAP hiệu quả
 
 ## Giới thiệu
@@ -187,11 +182,3 @@ Khi làm việc với khối lượng email lớn, hãy cân nhắc những mẹ
 
 ## Phần kết luận
 Hướng dẫn này cung cấp cho bạn kiến thức để khai thác Aspose.Email Java để xử lý các hoạt động tin nhắn IMAP một cách hiệu quả. Bằng cách nắm vững các kỹ thuật này, bạn có thể tự động hóa và hợp lý hóa các quy trình quản lý email của mình, nâng cao năng suất và khả năng tích hợp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

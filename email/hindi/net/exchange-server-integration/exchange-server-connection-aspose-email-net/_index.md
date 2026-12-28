@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके Exchange सर्वर से कैसे कनेक्ट करें
 
 ## परिचय
@@ -184,11 +179,3 @@ Aspose.Email के साथ काम करते समय प्रदर�
 - **सहायता:** [Aspose ईमेल फोरम](https://forum.aspose.com/c/email/10)
 
 यह ट्यूटोरियल आपको कुशलतापूर्वक आरंभ करने के लिए डिज़ाइन किया गया है, लेकिन अधिक विस्तृत मार्गदर्शन और अपडेट के लिए हमेशा आधिकारिक दस्तावेज़ देखें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

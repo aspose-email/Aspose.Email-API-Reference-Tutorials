@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailek konvertálása MHT fájlokká az Aspose.Email .NET használatával: Átfogó útmutató
 
 ÚTMUTATÓ KATEGÓRIA: E-mail konvertálás és renderelés
@@ -205,11 +200,3 @@ A: Állítsa be `MhtFormatOptions` a fejlécek szükség szerinti kizárásához
 - **Támogatás**: [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
 
 Kísérletezz ezekkel a funkciókkal, és nézd meg, hogyan egyszerűsíthetik az e-mail-kezelési folyamataidat. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

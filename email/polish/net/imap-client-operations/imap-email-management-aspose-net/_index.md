@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie zarządzania pocztą IMAP za pomocą Aspose.Email .NET: łączenie i pobieranie informacji o skrzynce pocztowej
 
 ## Wstęp
@@ -166,11 +161,3 @@ Gotowy, aby pójść dalej? Spróbuj wdrożyć te rozwiązania w swoich projekta
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
 
 Korzystając z tych zasobów, możesz lepiej poznać możliwości pakietu Aspose.Email i w pełni wykorzystać jego potencjał w rozwiązaniach do zarządzania pocztą e-mail.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

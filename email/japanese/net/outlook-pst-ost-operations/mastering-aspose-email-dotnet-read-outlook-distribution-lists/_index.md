@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して Outlook 配布リストを読み取る方法: 完全ガイド
 
 メール管理と自動化のダイナミックな環境において、Microsoft Outlook 内で配布リスト、特に PST ファイルから配布リストを効率的に処理することは、容易ではありません。エンタープライズ開発者であっても、.NET 開発の初心者であっても、このタスクを習得することは、シームレスなコミュニケーションワークフローを実現するために不可欠です。この包括的なガイドでは、Aspose.Email for .NET を使用して PST ファイルから配布リストを効率的に読み取る方法を解説します。
@@ -58,11 +53,3 @@ Aspose.Email をインストールしたら、プロジェクト内での初期�
    - 入力ディレクトリと出力ディレクトリを定義し、それらが存在することを確認します。
      ```csharp
      string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

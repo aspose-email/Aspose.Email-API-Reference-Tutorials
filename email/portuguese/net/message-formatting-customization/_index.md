@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriais de formatação e personalização de e-mail para Aspose.Email Java
 
 Domine a formatação de conteúdo de e-mail com nossos tutoriais detalhados de Java do Aspose.Email. Estes guias passo a passo demonstram como criar e-mails em HTML com formatação avançada, definir conteúdo de texto alternativo, manipular cabeçalhos de e-mail e personalizar a aparência das mensagens. Cada tutorial inclui exemplos práticos de código Java, notas de implementação e práticas recomendadas para ajudar você a criar aplicativos que geram mensagens de e-mail com aparência profissional, com formatação e personalização adequadas.
@@ -69,11 +64,3 @@ Aprenda a garantir uma codificação de texto consistente para e-mails em .NET u
 - [Fórum Aspose.Email](https://forum.aspose.com/c/email)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

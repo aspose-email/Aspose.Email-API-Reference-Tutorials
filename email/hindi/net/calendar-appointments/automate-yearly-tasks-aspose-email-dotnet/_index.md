@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके वार्षिक आवर्ती कार्यों को स्वचालित करें
 
 वार्षिक कार्यों को स्वचालित करने से समय की बचत हो सकती है और समय-सीमा छूटने से बचा जा सकता है। इस ट्यूटोरियल में, आप सीखेंगे कि .NET के लिए Aspose.Email का उपयोग करके वार्षिक आवर्ती कार्य कैसे सेट करें।
@@ -169,11 +164,3 @@ Aspose.Email की आगे की कार्यक्षमताओं क
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
 
 यह व्यापक गाइड आपको .NET के लिए Aspose.Email के साथ वार्षिक आवर्ती कार्य को कुशलतापूर्वक सेट करने में मदद करेगी। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

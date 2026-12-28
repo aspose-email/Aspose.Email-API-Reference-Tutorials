@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailek küldése SMTP kliens és SOCKS proxy használatával az Aspose.Email for .NET segítségével
 
 ## Bevezetés
@@ -197,11 +192,3 @@ V5: Nem, az Aspose.Email más biztonsági beállításokat is támogat, példáu
 - [Az Aspose.Email ingyenes próbaverziója](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - [Aspose e-mail támogatási fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

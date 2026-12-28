@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Email Java: Αποτελεσματική διαχείριση email με EWS
 
 ## Εισαγωγή
@@ -184,11 +179,3 @@ for (ExchangeMessageInfo msgInfo : msgCollection) {
 - Δωρεάν δοκιμή: [Προσωρινή Άδεια και Δοκιμές](https://releases.aspose.com/email/java/)
 - Προσωρινή Άδεια: [Αίτηση για προσωρινή άδεια](https://purchase.aspose.com/temporary-license/)
 - Υποστήριξη: [Φόρουμ Aspose](https://forum.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

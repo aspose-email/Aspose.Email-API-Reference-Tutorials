@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Átfogó útmutató e-mailek létrehozásához és küldéséhez az Aspose.Email for Java használatával
 ## Bevezetés
 Az e-mailek programozott küldése Java alkalmazásból kulcsfontosságú számos feladathoz, például a marketingkampányok kezeléséhez vagy az ügyfélkommunikáció automatizálásához. Ez az oktatóanyag a következők használatát ismerteti: **Aspose.Email Java-hoz** SMTP-n keresztül e-mail üzenetek létrehozásához és küldéséhez, lehetővé téve a környezet beállítását, az üzenettulajdonságok konfigurálását és a küldési műveletek hatékony kezelését.
@@ -170,11 +165,3 @@ Ebben az útmutatóban megtanultad, hogyan hozhatsz létre és küldhetsz e-mail
 - **Ingyenes próbaverzió:** [Ingyenes próbaverziók](https://releases.aspose.com/email/java/)
 - **Ideiglenes engedély:** [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 高效率的電子郵件管理：使用 Aspose.Email for .NET 在 EWS 中透過分頁列舉訊息
 
 ## 介紹
@@ -147,11 +142,3 @@ while (!pagedMessageInfoCol.LastPage)
 - **支援**：訪問 [Aspose 電子郵件論壇](https://forum.aspose.com/c/email/10)
 
 使用 Aspose.Email for .NET 開始掌握電子郵件管理的旅程，並改變您在應用程式中處理大型資料集的方式。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

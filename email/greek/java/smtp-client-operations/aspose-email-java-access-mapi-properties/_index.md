@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κύριος αυτοματισμός email: Πρόσβαση και χειρισμός ιδιοτήτων MAPI του Outlook χρησιμοποιώντας το Aspose.Email Java
 
 ## Εισαγωγή
@@ -204,11 +199,3 @@ System.out.println("Reloaded = " + mapi2.getAttachments().get_Item(mapi2.getAtta
    - Το Aspose.Email εστιάζει κυρίως σε αρχεία MSG του Microsoft Outlook.
 5. **Πώς μπορώ να το ενσωματώσω σε υπάρχοντα συστήματα;**
    - Χρησιμοποιήστε API για σύνδεση με CRM ή άλλες πλατφόρμες, αξιοποιώντας τις δυνατότητες ενσωμάτωσης της Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

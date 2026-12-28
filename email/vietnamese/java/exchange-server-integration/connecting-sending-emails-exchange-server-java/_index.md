@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kết nối và gửi email qua Exchange Server bằng Java với Aspose.Email
 
 Trong thế giới kết nối ngày nay, việc quản lý hiệu quả các luồng công việc email là rất quan trọng đối với các doanh nghiệp ở mọi quy mô. Cho dù đó là gửi bản tin, xử lý các yêu cầu của khách hàng hay giao tiếp nội bộ, email đóng vai trò then chốt trong giao tiếp của tổ chức. Tuy nhiên, việc thiết lập một hệ thống email tự động tích hợp liền mạch với cơ sở hạ tầng hiện có của bạn có thể là một thách thức. Hướng dẫn này sẽ hướng dẫn bạn quy trình kết nối và gửi email qua Exchange Server bằng Aspose.Email for Java.
@@ -184,11 +179,3 @@ Khám phá thêm các chức năng do Aspose.Email cung cấp, chẳng hạn nh�
 - [Tài liệu](https://reference.aspose.com/email/java/)
 - [Tải xuống Aspose.Email](https://releases.aspose.com/email/java/)
 - [Mua giấy phép](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

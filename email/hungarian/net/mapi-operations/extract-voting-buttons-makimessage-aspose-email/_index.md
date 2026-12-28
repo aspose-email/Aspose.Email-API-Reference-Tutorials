@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Szavazógombok kinyerése a MapiMessage-ből az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -197,11 +192,3 @@ V: Igen, a fórumokon keresztül is elérheti az ügyfélszolgálatot, vagy köz
 - **Támogatás**: [Aspose e-mail támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Ezen források felhasználásával mindent megkapsz, amire szükséged van az Aspose.Email for .NET elsajátításához és az e-mail-feldolgozási munkafolyamatok fejlesztéséhez. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

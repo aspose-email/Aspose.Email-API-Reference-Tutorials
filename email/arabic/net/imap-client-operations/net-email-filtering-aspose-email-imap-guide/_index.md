@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تصفية البريد الإلكتروني في .NET باستخدام Aspose.Email: دليل IMAP شامل للمطورين
 
 ## مقدمة
@@ -176,12 +171,3 @@ client.Dispose();
    - تحقق من اتصال الشبكة، وتحقق من تفاصيل الخادم وبيانات الاعتماد، وتأكد من عدم وجود قيود جدار الحماية التي تمنع المنفذ (عادةً 143 لـ IMAP).
 4. **هل يمكن لـ Aspose.Email التعامل مع كميات كبيرة من رسائل البريد الإلكتروني بكفاءة؟**
    - نعم، من خلال استخدام تقنيات فعالة لبناء الاستعلامات وإدارة الموارد.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

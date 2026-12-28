@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างอีเมลในรูปแบบ HTML ด้วย Aspose.Email
-
 
 ## การแนะนำ
 
@@ -128,13 +121,3 @@ Aspose.Email สำหรับ Java มีความสามารถใน�
 Aspose.Email สำหรับ Java นำเสนอฟีเจอร์สำหรับการจัดการการแจ้งเตือนสถานะการจัดส่งอีเมล (DSN) และการติดตามการจัดส่งอีเมล คุณสามารถใช้ตรรกะเพื่อติดตามการเปิดอีเมล การตีกลับ และเหตุการณ์ที่เกี่ยวข้องกับการจัดส่งอื่นๆ
 ### ฉันสามารถค้นหาทรัพยากรและเอกสารเพิ่มเติมสำหรับ Aspose.Email สำหรับ Java ได้จากที่ใด
 คุณสามารถค้นหาเอกสารประกอบ บทช่วยสอน และตัวอย่างที่ครอบคลุมได้ที่หน้าเอกสารประกอบ API ของ Aspose.Email สำหรับ Java: [เอกสารประกอบ API ของ Aspose.Email สำหรับ Java](https://reference.aspose.com/email/java/)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

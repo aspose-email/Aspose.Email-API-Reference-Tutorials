@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Integrasi Google OAuth dan Kalender Gmail dengan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -181,11 +176,3 @@ Anda telah mempelajari cara menerapkan autentikasi Google OAuth dan menjalankan 
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Mulailah perjalanan Anda dengan Aspose.Email untuk .NET hari ini untuk menyederhanakan operasi email dan kalender Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook-PST-Dateien mit Aspose.Email für .NET meistern
 
 ## Einführung
@@ -204,11 +199,3 @@ A5: Aspose.Email unterstützt sowohl ANSI- als auch Unicode-PST-Dateien. Überpr
 - **Kostenlose Testversion:** [Kostenlose Testversion von Aspose Email](https://releases.aspose.com/email/net/)
 - **Temporäre Lizenz:** [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose-Forum – Support und Community-Diskussionen](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile Outlook Şablonları Oluşturun
 
 E-posta şablonlarını etkin bir şekilde yönetmek zamandan tasarruf sağlayabilir ve iletişimde tutarlılığı koruyabilir. Aspose.Email for .NET kullanarak Outlook'ta e-posta şablonları oluşturma ve değiştirme sürecini otomatikleştirin.
@@ -151,11 +146,3 @@ Bu özellikleri daha büyük uygulamalara entegre ederek veya e-posta iş akış
 - [Ücretsiz Deneme](https://releases.aspose.com/email/net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bezpečné načítání e-mailů pomocí klienta .NET IMAP s využitím Aspose.Email
 
 ## Zavedení
@@ -170,11 +165,3 @@ Další kroky: Experimentujte s integrací nastavení klienta IMAP do stávajíc
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
 
 Využijte sílu Aspose.Email pro .NET a zrevolucionizujte způsob, jakým zpracováváte e-mailovou komunikaci ve svých aplikacích!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

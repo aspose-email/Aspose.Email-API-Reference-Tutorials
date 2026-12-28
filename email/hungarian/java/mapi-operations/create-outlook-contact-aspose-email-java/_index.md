@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook-névjegy létrehozása az Aspose.Email for Java használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -160,11 +155,3 @@ A5: Használjon Maven vagy Gradle függőségeket az Aspose.Email projektbe val�
 - **Vásárlás**Licenc vásárlásához látogasson el a következő oldalra: [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc**: Próbálja ki a korlátozott funkcionalitású funkciókat a [Ingyenes próbaverzió](https://releases.aspose.com/email/java/) vagy szerezzen ideiglenes jogosítványt a [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Bármilyen kérdés esetén látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

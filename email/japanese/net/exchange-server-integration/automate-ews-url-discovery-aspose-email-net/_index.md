@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET による EWS URL 検出の自動化: 包括的なガイド
 
 今日の急速に変化するビジネス環境において、メールコミュニケーションを効率的に管理することは極めて重要です。ITプロフェッショナルが直面する共通の課題の一つは、アプリケーションをMicrosoft Exchangeサーバーにシームレスに接続するための正しいExchange Web Services（EWS）URLを特定することです。このチュートリアルでは、EWS URLの使用方法を説明します。 **Aspose.Email for .NET** 外部 EWS URL を自動的に検出します。これは、電子メール統合プロジェクトでの時間を節約し、エラーを最小限に抑える強力な機能です。
@@ -168,11 +163,3 @@ Aspose.Email for .NET を活用して外部 EWS URL を自動検出し、メー�
 - [無料トライアルダウンロード](https://releases.aspose.com/email/net/)
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

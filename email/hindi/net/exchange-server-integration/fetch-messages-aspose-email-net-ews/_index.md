@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET का उपयोग करके Exchange वेब सेवा से संदेश कैसे प्राप्त करें
 
 ## परिचय
@@ -201,11 +196,3 @@ Aspose.Email का उपयोग करते समय इष्टतम �
 - **सहयता मंच:** [Aspose ईमेल समर्थन](https://forum.aspose.com/c/email/10)
 
 इस गाइड का पालन करके, अब आप .NET में Aspose.Email का उपयोग करके एक्सचेंज सर्वर से संदेश प्राप्त करने के लिए एक मजबूत समाधान को लागू करने में सक्षम हो जाएंगे। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเพิ่มไฟล์แนบอีเมลโดยใช้ C#
-
 
 ## บทนำเกี่ยวกับไฟล์แนบอีเมลและ Aspose.Email สำหรับ .NET
 
@@ -100,11 +93,3 @@ client.Send(message);
 ### มี Aspose.Email สำหรับ .NET เวอร์ชันทดลองใช้งานฟรีหรือไม่
 
 ใช่ คุณสามารถดาวน์โหลดเวอร์ชันทดลองใช้งานฟรีของ Aspose.Email สำหรับ .NET เพื่อสำรวจฟีเจอร์ต่าง ๆ ก่อนตัดสินใจซื้อได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

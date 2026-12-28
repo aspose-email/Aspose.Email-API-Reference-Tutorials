@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Mengirim Permintaan Rapat melalui Exchange Server Menggunakan Aspose.Email untuk .NET
 
 Dalam lingkungan bisnis yang serba cepat saat ini, komunikasi yang efisien sangatlah penting. Mengelola rapat melalui server Exchange dapat memperlancar alur kerja Anda secara signifikan. Tutorial ini akan memandu Anda tentang cara terhubung ke server Exchange menggunakan protokol WebDAV dan membuat/mengirim permintaan rapat menggunakan Aspose.Email untuk .NET.
@@ -208,11 +203,3 @@ Kami menganjurkan Anda untuk mencoba menerapkan solusi ini dalam proyek Anda dan
 - [Mendukung](https://forum.aspose.com/c/email/10)
 
 Dengan sumber daya ini, Anda dapat menjelajahi lebih jauh dan menerapkan kemampuan Aspose.Email dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

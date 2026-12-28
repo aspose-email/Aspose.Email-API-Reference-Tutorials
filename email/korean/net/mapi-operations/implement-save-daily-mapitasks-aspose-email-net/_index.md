@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET에서 Aspose.Email을 사용하여 매일 반복되는 MapiTask 구현 및 저장
 
 ## 소개
@@ -213,11 +208,3 @@ A4: 물론입니다. 업데이트할 수 있습니다. `Recurrence` 기존 MapiT
 
 **질문 5: 다양한 .NET 환경에서 호환성을 어떻게 보장할 수 있나요?**
 A5: 각 대상 환경에서 구현을 테스트하고 필요한 경우 조건부 컴파일을 사용합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

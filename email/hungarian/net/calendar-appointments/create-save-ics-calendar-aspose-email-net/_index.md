@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Naptárelemek létrehozása és mentése ICS-fájlként az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -161,11 +156,3 @@ Ebben az oktatóanyagban megtanultad, hogyan hozhatsz létre és menthetsz napt�
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Reméljük, hogy ez az útmutató segít Önnek a naptárkezelés fejlesztésében az Aspose.Email for .NET segítségével. Próbálja ki ezeket a lépéseket, és fedezze fel a könyvtár teljes potenciálját!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-Mail-Automatisierung mit Aspose.Email für .NET meistern
 
 ## Einführung
@@ -161,11 +156,3 @@ Sie beherrschen nun das Erstellen und Versenden von E-Mails mit Zustellbenachric
 - **Kostenlose Testversion**: [Versuchen Sie Aspose.Email](https://releases.aspose.com/email/net/)
 - **Temporäre Lizenz**: [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose E-Mail-Community](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

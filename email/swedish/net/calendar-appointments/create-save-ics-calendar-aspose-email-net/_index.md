@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och sparar kalenderobjekt som ICS-filer med Aspose.Email för .NET
 
 ## Introduktion
@@ -161,11 +156,3 @@ I den här handledningen har du lärt dig hur du skapar och sparar kalendermöte
 - [Supportforum](https://forum.aspose.com/c/email/10)
 
 Vi hoppas att den här guiden ger dig möjlighet att förbättra din kalenderhantering med Aspose.Email för .NET. Försök att implementera dessa steg och utforska bibliotekets fulla potential!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

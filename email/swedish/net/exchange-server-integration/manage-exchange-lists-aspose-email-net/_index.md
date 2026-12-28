@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man hanterar Exchange-distributionslistor med Aspose.Email för .NET
 
 I dagens snabba digitala värld är det avgörande för organisationer som förlitar sig på kommunikationsverktyg som Microsoft Exchange Server att hantera e-postdistributionslistor effektivt. Oavsett om du är IT-proffs eller utvecklare som vill effektivisera ditt arbetsflöde kan integrationen av Aspose.Email för .NET förenkla processen avsevärt. Den här omfattande guiden guidar dig genom hur du ansluter till en Exchange-server, skapar och konfigurerar distributionslistor och hanterar deras medlemmar med hjälp av Aspose.Email för .NET.
@@ -187,11 +182,3 @@ Redo att dyka djupare? Testa att implementera den här lösningen i en testmilj�
 - **Köpa**Överväg att köpa en licens för långvarig användning på [Aspose-köp](https://purchase.aspose.com/buy)
 - **Gratis provperiod**Börja med en 30-dagars provperiod från [Aspose Gratis Provperiod](https://releases.aspose.com/email/net/)
 - **Tillfällig licens**Ansök om tillfällig licens på [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aumente a velocidade de recuperação de e-mail: Modo de conexão múltipla POP3 do Aspose.Email .NET
 
 ## Introdução
@@ -154,11 +149,3 @@ Os próximos passos incluem aprofundar-se nos recursos avançados do Aspose.Emai
    
 2. **Como instalo o Aspose.Email para .NET?**
    - Use os comandos de instalação fornecidos via .NET CLI ou Gerenciador de Pacotes para adicionar Aspose.Email ao seu projeto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

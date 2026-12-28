@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man hämtar Exchange-meddelanden med Aspose.Email för .NET: En komplett guide
 
 ## Introduktion
@@ -175,11 +170,3 @@ Säkerställ kompatibilitet mellan din e-postdatastruktur och CRM-fält, och tes
 - **Gratis provperiod:** [Börja med en gratis provperiod](https://releases.aspose.com/email/net/)
 - **Tillfällig licens:** [Begär en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Aspose e-postsupportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

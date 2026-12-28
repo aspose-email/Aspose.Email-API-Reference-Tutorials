@@ -63,10 +63,6 @@ url: /cs/java/attachments-handling/manage-eml-attachments-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Analyzovat soubor EML v Javě – extrahovat přílohy e‑mailu pomocí Aspose.Email
 
 ## Úvod
@@ -273,11 +269,3 @@ A: Navštivte [Aspose's Purchase Page](https://purchase.aspose.com/buy) a zakupt
 - [Číst soubor EML a zobrazit pomocí Aspose.Email for Java](/email/java/email-message-operations/load-display-eml-emails-aspose-java/)
 - [Převést EML na MSG pomocí Aspose.Email for Java – krok za krokem](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
 - [Maven Aspose Email: Zachovat TNEF přílohy v EML (Java)](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

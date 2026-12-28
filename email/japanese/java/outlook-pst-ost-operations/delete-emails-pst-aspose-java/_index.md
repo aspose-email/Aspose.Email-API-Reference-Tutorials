@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook PST ファイルからメールを削除するために Aspose.Email for Java を実装する方法
 
 ## 導入
@@ -156,11 +151,3 @@ A: ライセンスを購入するか、評価目的で一時的なライセン�
 - **無料トライアル:** [Aspose Email 無料トライアル](https://releases.aspose.com/email/java/)
 - **一時ライセンス:** [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポート：** [Asposeフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

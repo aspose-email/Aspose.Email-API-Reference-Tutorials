@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Actualización masiva de mensajes PST con Aspose.Email para Java: una guía completa
 
 ## Introducción
@@ -120,11 +115,3 @@ newProperties.add(MapiPropertyTag.PR_ORG_EMAIL_ADDR_W,
 long itemIdTag = generateNamedPropertyTag((long) 0, (int) MapiPropertyType.PT_LONG);
 MapiProperty namedProperty1 = new MapiNamedProperty(itemIdTag, "ITEM_ID\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

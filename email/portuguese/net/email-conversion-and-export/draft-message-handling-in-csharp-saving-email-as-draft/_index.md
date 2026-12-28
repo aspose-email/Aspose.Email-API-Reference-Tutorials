@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tratamento de rascunhos de mensagens em C# - Salvando e-mail como rascunho
-
 
 ## Introdução
 
@@ -111,11 +104,3 @@ Com certeza, seguindo os passos fornecidos neste guia, você pode integrar perfe
 ### A biblioteca Aspose.Email oferece suporte a outras funcionalidades relacionadas a e-mail?
 
 Sim, a biblioteca Aspose.Email oferece uma ampla gama de recursos para trabalhar com mensagens de e-mail, incluindo envio, recebimento e manipulação de e-mails e anexos. Você pode consultar a documentação para mais detalhes: [aqui](https://reference.aspose.com)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een ExchangeClient-instantie maken met Aspose.Email voor Java: een stapsgewijze handleiding
 
 ## Invoering
@@ -165,11 +160,3 @@ Klaar om deze oplossing te implementeren? Probeer het uit en ontdek hoe het je e
 - **Gratis proefperiode:** [Probeer Aspose.Email voor Java](https://releases.aspose.com/email/java/)
 - **Tijdelijke licentie:** [Vraag een tijdelijke vergunning aan](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

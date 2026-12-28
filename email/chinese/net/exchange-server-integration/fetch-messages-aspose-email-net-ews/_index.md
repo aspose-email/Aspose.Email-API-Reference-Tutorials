@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email .NET 从 Exchange Web 服务获取消息
 
 ## 介绍
@@ -201,11 +196,3 @@ public static class DirectoryPaths
 - **支持论坛：** [Aspose 电子邮件支持](https://forum.aspose.com/c/email/10)
 
 按照本指南操作，您现在应该能够使用 .NET 中的 Aspose.Email 实现一个强大的解决方案，用于从 Exchange 服务器获取邮件。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

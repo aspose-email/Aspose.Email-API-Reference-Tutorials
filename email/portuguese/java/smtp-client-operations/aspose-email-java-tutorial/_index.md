@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a automação de e-mail com Aspose.Email para Java: um tutorial abrangente sobre envio de e-mail
 
 ## Introdução
@@ -187,11 +182,3 @@ A adesão às melhores práticas garante que seu aplicativo permaneça responsiv
 
 ## Conclusão
 Agora você domina os conceitos básicos de envio de e-mails usando o Aspose.Email para Java. Com esse conhecimento, você pode automatizar diversas tarefas que envolvem comunicação por e-mail em seus aplicativos. Experimente ainda mais explorando recursos avançados, como anexos, ou integrando-os com outros serviços.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

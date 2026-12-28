@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 的電子郵件日曆和約會教程
 
 透過我們全面的 Aspose.Email Java 教程，了解如何在您的應用程式中管理日曆功能。這些逐步指南將教您如何建立和操作日曆專案、產生會議請求、處理預約回覆以及使用 ICS 行事曆文件。每個教程都提供了常見日曆操作的實用 Java 程式碼範例，幫助您建立更有效率的應用程序，以專業的方式處理日程安排和預約管理。
@@ -144,11 +139,3 @@ Aspose.Email Net 代碼教程
 - [Aspose.Email論壇](https://forum.aspose.com/c/email)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

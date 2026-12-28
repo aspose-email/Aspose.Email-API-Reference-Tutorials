@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí správy e-mailů v .NET s Aspose.Email: Komplexní průvodce ImapClientem
 
 ## Zavedení
@@ -163,11 +158,3 @@ Aspose nabízí komplexní dokumentaci a komunitní fórum pro řešení problé
 ## Zdroje
 - **Dokumentace**: [Dokumentace k Aspose.Email](https://reference.aspose.com/email/net/)
 - **Stáhnout**: [Aspose.Emailové zprávy](https://releases.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

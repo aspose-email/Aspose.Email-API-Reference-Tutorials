@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Quản lý Lịch .NET EWS với Tích hợp Aspose.Email cho Exchange Server
 
 ## Giới thiệu
@@ -215,11 +210,3 @@ Mã này hủy cuộc hẹn đầu tiên được liệt kê trong thư mục l�
 ## Phần kết luận
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có các công cụ và kiến thức để quản lý hiệu quả lịch Exchange Web Services bằng Aspose.Email for .NET. Cho dù đó là tạo cuộc hẹn mới, cập nhật cuộc hẹn hiện có hay quản lý thư mục lịch, những kỹ năng này sẽ giúp hợp lý hóa quy trình làm việc của bạn và nâng cao năng suất trong môi trường doanh nghiệp. Để khám phá thêm, hãy cân nhắc tìm hiểu sâu hơn về các tính năng nâng cao hơn của Aspose.Email và EWS.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

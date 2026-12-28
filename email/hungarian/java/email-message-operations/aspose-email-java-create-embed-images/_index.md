@@ -78,11 +78,6 @@ url: /hu/java/email-message-operations/aspose-email-java-create-embed-images/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Képek beágyazása e-mailben az Aspose.Email for Java segítségével – Teljes útmutató
 
 ## Bevezetés
@@ -258,12 +253,3 @@ public class SaveEmailInDifferentFormats {
 - [Hogyan töltsük be és mentsük el az EML fájlokat Java-ban az Aspose.Email segítségével: Teljes útmutató](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [EML konvertálása MSG-re az Aspose.Email for Java használatával: Átfogó útmutató](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
 - [Beágyazott mellékletek kinyerése Java-ban – MSG fájlok az Aspose.Email segítségével](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

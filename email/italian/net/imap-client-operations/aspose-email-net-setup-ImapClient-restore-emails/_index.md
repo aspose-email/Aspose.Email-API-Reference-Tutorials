@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Email .NET: configurazione di ImapClient e ripristino delle email dai file PST
 
 ## Introduzione
@@ -163,11 +158,3 @@ Pronti a portare le vostre competenze di automazione delle email a un livello su
 - **Prova gratuita**: [Inizia una prova gratuita](https://releases.aspose.com/email/net/)
 - **Licenza temporanea**: [Richiedi ora](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto**: [Supporto e-mail Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

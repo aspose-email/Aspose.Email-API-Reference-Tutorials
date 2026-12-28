@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java ile SMTP E-posta Gönderme Eğitimleri
 
 SMTP istemci eğitimlerimiz, Java'da Aspose.Email kullanarak programatik olarak e-posta göndermeyi gösterir. Bu adım adım kılavuzlar, basit ve karmaşık mesajlar göndermeyi, SMTP sunucularını yapılandırmayı, güvenli bağlantılar uygulamayı, teslimat bildirimlerini yönetmeyi ve toplu e-posta işlemleri oluşturmayı kapsar. Her eğitim, yaygın e-posta gönderme senaryoları için pratik Java kod örnekleri içerir ve profesyonel özellikler ve uygun sunucu yapılandırmasıyla e-posta mesajlarını güvenilir şekilde iletebilen uygulamalar oluşturmanıza yardımcı olur.
@@ -165,11 +160,3 @@ Aspose.Email kullanarak bir .NET SMTP istemcisinin nasıl kurulacağını ve yap
 - [Aspose.E-posta Forumu](https://forum.aspose.com/c/email)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

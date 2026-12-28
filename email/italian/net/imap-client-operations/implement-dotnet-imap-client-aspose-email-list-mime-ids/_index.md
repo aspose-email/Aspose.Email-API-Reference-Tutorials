@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come implementare un client IMAP .NET con Aspose.Email per elencare gli ID dei messaggi MIME
 
 ## Introduzione
@@ -184,11 +179,3 @@ Prova a implementare questa soluzione oggi stesso per semplificare i processi di
 - [Accesso di prova gratuito](https://releases.aspose.com/email/net/)
 - [Informazioni sulla licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

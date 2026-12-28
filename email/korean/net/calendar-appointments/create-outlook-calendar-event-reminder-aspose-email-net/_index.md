@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 미리 알림이 포함된 Outlook 일정 이벤트를 만들고 저장하는 방법
 
 ## 소개
@@ -166,11 +161,3 @@ calendar.Save(savedFile, AppointmentSaveFormat.Ics);
 - [지원하다](https://forum.aspose.com/c/email/10)
 
 오늘 Aspose.Email for .NET으로 효율적인 일정 관리 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

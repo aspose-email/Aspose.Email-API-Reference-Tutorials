@@ -91,10 +91,6 @@ url: /ko/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email for Java를 사용하여 .ics 파일을 Java에서 생성하는 방법
 
 이 튜토리얼에서는 Aspose.Email을 사용하여 **.ics 파일을 Java에서 생성하는 방법**을 알아보고, 초대를 이메일에 첨부하며, 선택적으로 서명하거나 암호화할 수 있습니다. 내부 일정 관리 도구를 만들든 대규모 알림 서비스를 구축하든, 아래 단계는 Windows, Linux 및 macOS Java 런타임에서 실행되는 프로덕션 준비 솔루션을 제공합니다.
@@ -273,10 +269,3 @@ A: 수신자의 공개 인증서를 확보하고 `mailMessage.encrypt(publicCert
 - [Aspose Email Java로 캘린더 초대 생성 및 전송](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [Aspose Email Java로 다중 Ics 이벤트 읽기](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [Aspose.Email을 사용하여 Java에서 캘린더 항목 생성 방법](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

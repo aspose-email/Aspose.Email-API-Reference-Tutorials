@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 대체 텍스트가 포함된 이메일 보내기: 종합 가이드
 
 ## 소개
@@ -201,11 +196,3 @@ Aspose.Email for .NET을 사용하여 이메일을 보낼 때 다음과 같은 �
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
 
 이제 관련 지식을 갖추셨으니 Aspose.Email for .NET을 사용하여 이메일 기능을 더욱 강화해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

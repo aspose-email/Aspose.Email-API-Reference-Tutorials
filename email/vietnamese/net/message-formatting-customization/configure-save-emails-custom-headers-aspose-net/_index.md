@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách cấu hình và lưu tin nhắn email với tiêu đề tùy chỉnh bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -161,11 +156,3 @@ Khám phá thêm nhiều tính năng của Aspose.Email bằng cách tìm hiểu
 - [Dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meningkatkan Kecepatan Pengambilan Email: Mode Multi-Koneksi POP3 Aspose.Email .NET
 
 ## Perkenalan
@@ -154,11 +149,3 @@ Langkah berikutnya termasuk mendalami lebih jauh fitur-fitur lanjutan Aspose.Ema
    
 2. **Bagaimana cara menginstal Aspose.Email untuk .NET?**
    - Gunakan perintah instalasi yang disediakan melalui .NET CLI atau Package Manager untuk menambahkan Aspose.Email ke proyek Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

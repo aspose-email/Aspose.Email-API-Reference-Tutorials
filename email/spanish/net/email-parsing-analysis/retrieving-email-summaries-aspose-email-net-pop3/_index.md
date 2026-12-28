@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Recuperación eficiente de resúmenes de correo electrónico con Aspose.Email para .NET y POP3
 
 ## Introducción
@@ -155,11 +150,3 @@ Aprendió a recuperar resúmenes de correo electrónico con el cliente POP3 de A
 - [Obtenga una prueba gratuita](https://releases.aspose.com/email/net/)
 - [Solicitar una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte por correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

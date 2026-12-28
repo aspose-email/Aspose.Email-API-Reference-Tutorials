@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI 작업을 위해 Aspose.Email을 사용하여 .NET에서 사용자 지정 TestUser 클래스 만들기
 
 ## 소개
@@ -211,11 +206,3 @@ Aspose.Email을 사용할 때 성능을 최적화하려면 `TestUser` 수업:
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/email/10)
 
 이러한 단계를 구현하면 Aspose.Email의 강력한 기능을 활용하여 향상된 이메일 작업을 수행하는 동시에 .NET에서 사용자 정의 사용자 클래스를 효과적으로 만들고 관리할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

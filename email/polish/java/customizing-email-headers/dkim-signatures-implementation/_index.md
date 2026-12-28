@@ -14,12 +14,6 @@ url: /pl/java/customizing-email-headers/dkim-signatures-implementation/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Uwierzytelnianie e‑maili DKIM: Implementacja podpisów przy użyciu Aspose.Email
 
 ## Jak podpisać e‑mail przy użyciu DKIM i Aspose.Email
@@ -143,11 +137,3 @@ Teraz wiesz, **jak podpisać e‑mail** przy użyciu DKIM i Aspose.Email dla Jav
 **Ostatnia aktualizacja:** 2026-04-05  
 **Testowano z:** Aspose.Email for Java 24.12 (najnowsza)  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

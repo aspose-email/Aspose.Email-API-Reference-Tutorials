@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 通过 Exchange Server 创建和发送会议请求
 
 在当今快节奏的商业环境中，高效的沟通至关重要。通过 Exchange 服务器管理会议可以显著简化您的工作流程。本教程将指导您如何使用 WebDAV 协议连接到 Exchange 服务器，并使用 Aspose.Email for .NET 创建/发送会议请求。
@@ -208,11 +203,3 @@ client.Send(msg);
 - [支持](https://forum.aspose.com/c/email/10)
 
 利用这些资源，您可以进一步探索并在项目中实现 Aspose.Email 的功能。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

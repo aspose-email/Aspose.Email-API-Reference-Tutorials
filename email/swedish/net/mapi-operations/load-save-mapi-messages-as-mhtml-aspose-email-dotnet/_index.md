@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man laddar och sparar MAPI-meddelanden som MHTML med Aspose.Email för .NET
 
 ## Introduktion
@@ -172,11 +167,3 @@ I den här handledningen har du lärt dig hur du laddar MAPI-meddelanden från f
    - Använd minneseffektiva tekniker som strömning för att läsa/skriva stora filer.
 4. **Kan jag integrera den här funktionen i en webbapplikation?**
    - Absolut! Den här funktionen är idealisk för webbapplikationer som kräver funktioner för e-posthantering.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

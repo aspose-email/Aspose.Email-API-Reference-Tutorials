@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gửi yêu cầu họp EWS bằng Aspose.Email .NET: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -75,11 +70,3 @@ Bắt đầu bằng cách thiết lập cuộc hẹn của bạn:
 ```csharp
 // Khởi tạo máy khách EWS\IEWSClient client = EWSClient.GetEWSClient("https://outlook.office365.com/ews/exchange.asmx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

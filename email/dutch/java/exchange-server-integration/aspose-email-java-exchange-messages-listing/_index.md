@@ -68,10 +68,6 @@ url: /nl/java/exchange-server-integration/aspose-email-java-exchange-messages-li
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe Exchange te verbinden en openbare mappen in Java te vermelden
 
 ## Introductie
@@ -273,11 +269,3 @@ Je hebt nu een volledige, productie‑klare handleiding voor **hoe exchange te v
 - [Hoe verbinding maken met Exchange Server met Aspose.Email in Java: Stapsgewijze gids](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Hoe verbinden en Exchange Server-mappen weergeven met Aspose.Email voor Java](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
 - [Exchange Server-mappen beheren met Aspose.Email voor Java: Een uitgebreide gids](/email/java/exchange-server-integration/exchange-server-folders-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

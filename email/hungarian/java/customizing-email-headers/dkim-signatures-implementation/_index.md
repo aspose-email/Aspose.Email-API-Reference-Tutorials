@@ -14,12 +14,6 @@ url: /hu/java/customizing-email-headers/dkim-signatures-implementation/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # DKIM e-mail hitelesítés: Aláírások megvalósítása az Aspose.Email segítségével
 
 ## Hogyan írjunk alá e-mailt DKIM-mel az Aspose.Email használatával
@@ -143,11 +137,3 @@ Most már tudja, **hogyan írjon alá e-mailt** DKIM-mel az Aspose.Email for Jav
 **Utoljára frissítve:** 2026-04-05  
 **Tesztelve:** Aspose.Email for Java 24.12 (legújabb)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

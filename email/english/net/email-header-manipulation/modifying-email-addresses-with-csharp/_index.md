@@ -7,19 +7,11 @@ weight: 10
 url: /net/email-header-manipulation/modifying-email-addresses-with-csharp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modifying Email Addresses with C#
-
 
 ## Introduction
 
 In the realm of modern software development, email addresses play a pivotal role in communication and data processing. Being able to manipulate and modify email addresses programmatically can offer significant advantages. In this comprehensive guide, we will delve into the process of modifying email addresses using C# programming language, leveraging the power of Aspose.Email for .NET. Whether you are developing an email management system or dealing with large sets of email data, this guide will equip you with the knowledge and source code needed to efficiently handle email address modifications.
-
 
 ## 1. Setting Up the Development Environment
 
@@ -140,11 +132,3 @@ While Aspose.Email is a robust choice, other libraries like MimeKit and OpenPop.
 ## Conclusion
 
 In this guide, we embarked on a journey to explore the world of email address modification using C# and Aspose.Email for .NET. By following the step-by-step instructions and utilizing the provided source code, you now possess the skills to effectively modify email addresses in your applications. Aspose.Email's capabilities combined with your newfound knowledge will undoubtedly streamline your email manipulation endeavors.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email voor .NET: Beheers HTML, MHTML en manipulatie van e-maileigenschappen
 
 ## Invoering
@@ -192,11 +187,3 @@ begrijpt nu goed hoe u Aspose.Email voor .NET kunt gebruiken om e-mailfunctional
 - [Gratis proefversie](https://releases.aspose.com/email/net/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

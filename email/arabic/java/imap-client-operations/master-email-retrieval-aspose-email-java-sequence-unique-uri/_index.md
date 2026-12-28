@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان استرداد البريد الإلكتروني باستخدام Aspose.Email Java: استخدام أرقام التسلسل ومعرفات URI الفريدة
 
 ## مقدمة
@@ -172,11 +167,3 @@ for (int i = 1; i < iMessageCount; i++) {
 2. **نقل البيانات**:نقل رسائل البريد الإلكتروني بين الخوادم أو المنصات، مع الحفاظ على بنيتها وبياناتها الوصفية.
 3. **أنظمة تصفية البريد العشوائي**:قم بمعالجة رسائل البريد الإلكتروني مسبقًا لتحديد الرسائل غير المرغوب فيها وتصفيتها قبل وصولها إلى المستخدمين.
 4. **أتمتة دعم العملاء**:استخراج البيانات اللازمة من رسائل البريد الإلكتروني لتبسيط عمليات دعم العملاء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

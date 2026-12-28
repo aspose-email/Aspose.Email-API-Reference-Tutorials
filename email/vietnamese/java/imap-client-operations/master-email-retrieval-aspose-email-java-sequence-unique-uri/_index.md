@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thu thập Email chính với Aspose.Email Java: Sử dụng số thứ tự và URI duy nhất
 
 ## Giới thiệu
@@ -172,11 +167,3 @@ Triển khai chức năng thu thập email bằng Aspose.Email Java có một s�
 2. **Di chuyển dữ liệu**Chuyển email giữa các máy chủ hoặc nền tảng, đồng thời bảo toàn cấu trúc và siêu dữ liệu của chúng.
 3. **Hệ thống lọc thư rác**: Xử lý trước email để xác định và lọc ra những tin nhắn không mong muốn trước khi chúng đến tay người dùng.
 4. **Tự động hóa hỗ trợ khách hàng**: Trích xuất dữ liệu cần thiết từ email để hợp lý hóa quy trình hỗ trợ khách hàng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

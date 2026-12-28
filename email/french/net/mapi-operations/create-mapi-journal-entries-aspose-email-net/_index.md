@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer des entrées de journal MAPI avec pièces jointes en C# avec Aspose.Email .NET
 
 ## Introduction
@@ -145,11 +140,3 @@ En suivant ce tutoriel, vous avez appris à créer un journal MAPI avec Aspose.E
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 En maîtrisant Aspose.Email .NET, vous serez prêt à optimiser vos flux de travail liés aux e-mails grâce à une automatisation et une organisation optimisées. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

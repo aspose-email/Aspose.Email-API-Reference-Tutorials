@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine la gestión de carpetas de Exchange Server con Aspose.Email para .NET
 
 Administrar eficazmente las carpetas en un buzón de Exchange Server es esencial para una comunicación por correo electrónico organizada y una mayor productividad. Esta guía completa le mostrará cómo usar la biblioteca Aspose.Email para .NET para crear, administrar y eliminar carpetas en su servidor Exchange, aprovechando sus potentes funciones.
@@ -246,11 +241,3 @@ Para optimizar el rendimiento al utilizar Aspose.Email para .NET:
 - **Procesamiento por lotes:** Maneje las operaciones de carpeta en lotes para reducir la carga del servidor.
 - **Manejo de errores:** Implementar un manejo robusto de errores para problemas de red y acceso no autorizado.
 - **Gestión de la memoria:** Deshágase de los objetos no utilizados lo antes posible para liberar recursos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

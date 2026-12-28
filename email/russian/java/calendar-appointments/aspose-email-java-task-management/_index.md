@@ -88,10 +88,6 @@ url: /ru/java/calendar-appointments/aspose-email-java-task-management/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как вывести список задач с помощью Aspose.Email для Java
 
 ## Введение
@@ -300,10 +296,3 @@ A: Посетите [официальную документацию](https://re
 - [Создание задач в Microsoft Exchange с помощью Aspose.Email для Java: Полное руководство](/email/java/exchange-server-integration/create-tasks-exchange-aspose-email-java/)
 - [Как подключиться к серверу Exchange с помощью Aspose.Email в Java: Пошаговое руководство](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Управление встречами Exchange с Aspose.Email для Java: Полное руководство](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

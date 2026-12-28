@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crea attività ricorrenti settimanali utilizzando Aspose.Email .NET per calendario e appuntamenti
 
 ## Introduzione
@@ -196,11 +191,3 @@ Seguendo questa guida, hai imparato come automatizzare in modo efficiente le att
 - Sperimenta diversi modelli di ricorrenza.
 - Per funzionalità aggiuntive, esplora le altre funzionalità di Aspose.Email.
 - Condividi questa soluzione con il tuo team o la tua organizzazione per aumentarne l'impatto.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

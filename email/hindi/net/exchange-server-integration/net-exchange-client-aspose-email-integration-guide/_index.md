@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET Exchange क्लाइंट को Aspose.Email के साथ एकीकृत करना: डेवलपर्स के लिए एक व्यापक गाइड
 
 ## परिचय
@@ -197,11 +192,3 @@ A5: फ़ोल्डर अनुमतियों की जाँच कर
 - **सहयता मंच**: [Aspose समर्थन](https://forum.aspose.com/c/email/10)
 
 यह व्यापक गाइड आपको .NET के लिए Aspose.Email का उपयोग करके ईमेल को प्रभावी ढंग से एकीकृत और प्रबंधित करने के ज्ञान से लैस करेगी। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

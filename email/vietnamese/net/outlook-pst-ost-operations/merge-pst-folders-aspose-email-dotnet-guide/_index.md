@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách hợp nhất các thư mục PST bằng Aspose.Email cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -166,11 +161,3 @@ Mặc dù hướng dẫn này tập trung vào .NET, Aspose.Email cũng có sẵ
 - **Diễn đàn hỗ trợ**: [Cộng đồng Aspose](https://forum.aspose.com/c/email/10)
 
 Chúng tôi hy vọng hướng dẫn này giúp bạn quản lý hiệu quả các tệp PST của mình bằng Aspose.Email cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

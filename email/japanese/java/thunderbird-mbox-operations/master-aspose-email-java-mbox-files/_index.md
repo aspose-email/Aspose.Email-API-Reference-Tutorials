@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java をマスターして MBOX ファイルを扱う: アプリケーションで効率的に読み書きする
 
 ## 導入
@@ -201,11 +196,3 @@ Java 電子メール処理を次のレベルに引き上げる準備はできま
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 これらのリソースを参照して理解を深め、Aspose.Email を使用した Java 電子メール処理機能を強化してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

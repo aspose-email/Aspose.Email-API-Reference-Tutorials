@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Reenvío de correo electrónico SMTP con Aspose.Email para Java: una guía completa
 
 En la era digital, la gestión programática de correos electrónicos es esencial para los desarrolladores que trabajan en sistemas de comunicación empresariales o con clientes. Esta guía ofrece una guía detallada sobre cómo configurar un cliente SMTP con Aspose.Email para Java para reenviar correos electrónicos de forma eficiente sin usar... `MailMessage`Exploremos cómo esta potente herramienta puede satisfacer sus necesidades de automatización de correo electrónico.
@@ -128,11 +123,3 @@ try {
     // Reenvíe el correo electrónico utilizando la instancia SmtpClient y la colección de destinatarios.
     client.forward("Sender@domain.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET के साथ Exchange सर्वर पर ईमेल प्रबंधित करना
 
 ## परिचय
@@ -172,11 +167,3 @@ foreach (ExchangeMessagePageInfo pageCol in pages) {
 - **क्रय लाइसेंस:** के माध्यम से स्थायी लाइसेंस प्राप्त करें [खरीद पृष्ठ](https://purchase.aspose.com/buy).
 - **मुफ्त परीक्षण:** सुविधाओं का मूल्यांकन करने के लिए निःशुल्क परीक्षण से शुरुआत करें [निःशुल्क परीक्षण](https://releases.aspose.com/email/net/).
 - **अस्थायी लाइसेंस:** मूल्यांकन के दौरान पूर्ण पहुँच के लिए अस्थायी लाइसेंस का अनुरोध करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

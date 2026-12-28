@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java Kullanarak EWS'ye Nasıl Bağlanılır ve Özel E-posta Özellikleri Nasıl Ayarlanır
 
 ## giriiş
@@ -186,11 +181,3 @@ Artık, EWS'ye bağlanma ve Aspose.Email for Java kullanarak özel e-posta özel
 ## Kaynaklar
 - [Belgeleme](https://reference.aspose.com/email/java/)
 - [Java için Aspose.Email'i indirin](https://releases.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

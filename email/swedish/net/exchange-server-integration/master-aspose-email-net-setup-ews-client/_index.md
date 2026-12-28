@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Email för .NET: Konfigurera en EWS-klient för Exchange Server-integration
 
 ## Introduktion
@@ -205,11 +200,3 @@ Redo att ta dina kunskaper vidare? Försök att implementera den här lösningen
 - [Gratis provversion nedladdning](https://releases.aspose.com/email/net/)
 - [Tillfällig licensinhämtning](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

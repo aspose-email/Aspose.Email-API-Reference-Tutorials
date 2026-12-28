@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser le filtrage des e-mails .NET avec Aspose.Email : un guide IMAP complet pour les développeurs
 
 ## Introduction
@@ -176,12 +171,3 @@ Prêt à essayer ? Mettez en œuvre ces techniques dans votre prochain projet e
    - Vérifiez la connectivité réseau, vérifiez les détails et les informations d'identification du serveur et assurez-vous qu'aucune restriction de pare-feu ne bloque le port (généralement 143 pour IMAP).
 4. **Aspose.Email peut-il gérer efficacement de gros volumes d'e-mails ?**
    - Oui, en utilisant des techniques efficaces de création de requêtes et de gestion des ressources.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

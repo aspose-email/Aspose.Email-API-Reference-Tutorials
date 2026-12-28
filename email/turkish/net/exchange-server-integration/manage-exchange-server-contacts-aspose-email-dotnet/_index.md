@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile Exchange Server Kişilerini Verimli Şekilde Yönetin
 
 ## giriiş
@@ -187,11 +182,3 @@ Artık, Aspose.Email for .NET kullanarak bir Exchange sunucusuna nasıl bağlana
 
 ### Eyleme Çağrı
 İletişim yönetimi süreçlerinizi geliştirmeye hazır mısınız? Bu çözümleri bugün uygulamaya çalışın ve Aspose.Email for .NET'in iş akışınızı nasıl dönüştürebileceğini görün.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

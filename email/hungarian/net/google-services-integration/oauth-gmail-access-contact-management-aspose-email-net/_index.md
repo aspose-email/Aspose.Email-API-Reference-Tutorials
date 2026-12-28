@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az OAuth Gmail hozzáférés- és kapcsolatkezelés integrálása az Aspose.Email for .NET szolgáltatással
 
 ## Bevezetés
@@ -176,11 +171,3 @@ Az útmutató követésével elsajátítottad az OAuth Gmail-hozzáférés és -
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Kezdje el alkalmazni ezeket a technikákat projektjeiben még ma, és javítsa .NET alkalmazásai funkcionalitását biztonságos, hatékony e-mail-kezeléssel!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

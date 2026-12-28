@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java meistern: PST-Dateien aufteilen und zusammenführen für effizientes E-Mail-Management
 
 ## Einführung
@@ -225,11 +220,3 @@ Entdecken Sie die erweiterten Funktionen von Aspose.Email und ziehen Sie die Int
 ## FAQ-Bereich
 **F1: Wie stelle ich sicher, dass die zusammengeführte PST-Datei nicht beschädigt ist?**
 A1: Validieren Sie die PST-Quelldateien immer vor dem Zusammenführen. Verwenden Sie die Validierungstools von Aspose.Email, um nach Fehlern oder Beschädigungen zu suchen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

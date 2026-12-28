@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u .NET-prefetching van berichtgroottes implementeert met behulp van Aspose.Email
 
 ## Invoering
@@ -148,11 +143,3 @@ A5: Ja, het is ontworpen om grote hoeveelheden e-mailgegevens efficiënt te verw
 - **Gratis proefperiode**: [Probeer gratis](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose E-mail Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

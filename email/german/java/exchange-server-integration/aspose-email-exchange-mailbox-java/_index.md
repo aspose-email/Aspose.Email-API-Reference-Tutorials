@@ -58,11 +58,6 @@ url: /de/java/exchange-server-integration/aspose-email-exchange-mailbox-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange-Postfächer in Java mit Aspose.Email zugreifen
 
 ## Einführung
@@ -281,12 +276,3 @@ Durch das Befolgen dieser Anleitung haben Sie nun eine solide Grundlage für **a
 - [Wie man eine EWSClient‑Instanz mit Aspose.Email für Java erstellt: Leitfaden zur Exchange‑Server‑Integration](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Wie man sich mit Aspose.Email in Java mit dem Exchange‑Server verbindet: Schritt‑für‑Schritt‑Anleitung](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Wie man freigegebene Postfächer mit Aspose.Email für Java nutzt: Ein vollständiger Leitfaden](/email/java/exchange-server-integration/aspose-email-java-access-shared-mailbox/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

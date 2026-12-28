@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar veckovis återkommande MapiTasks i .NET med hjälp av Aspose.Email
 
 ## Introduktion
@@ -190,11 +185,3 @@ A: En MapiTask representerar en Outlook-uppgift med egenskaper som ämne, förfa
 
 **F: Kan jag anpassa återkommande mönster ytterligare?**
 A: Ja, du kan använda olika återkommande typer, som dagligen eller månadsvis, genom att justera `PatternType` egendom av `MapiCalendarRecurrencePattern`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

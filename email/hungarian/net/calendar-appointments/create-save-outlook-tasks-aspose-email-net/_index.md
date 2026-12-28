@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook-feladatok létrehozása és mentése az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -172,11 +167,3 @@ Ebben az útmutatóban azt vizsgáltuk meg, hogyan hozhat létre és menthet Out
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/email/10)
 
 Ezekkel az anyagokkal készen állsz arra, hogy kihasználd az Aspose.Email for .NET erejét a feladatkezelési munkafolyamataidban!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

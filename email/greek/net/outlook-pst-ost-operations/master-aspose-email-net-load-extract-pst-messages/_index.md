@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Email .NET: Φόρτωση και εξαγωγή μηνυμάτων ηλεκτρονικού ταχυδρομείου από αρχεία PST
 
 ## Εισαγωγή
@@ -152,11 +147,3 @@ foreach (var calendar in /* συλλογή ημερολογίων από το π
 - **Υποστήριξη:** [Υποστήριξη Φόρουμ Aspose](https://forum.aspose.com/c/email/10)
 
 Ξεκινήστε το ταξίδι σας για να τελειοποιήσετε τη διαχείριση email με το Aspose.Email για .NET σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

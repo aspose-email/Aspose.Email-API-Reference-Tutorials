@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用してメールの添付ファイルを抽出して保存する方法: ステップバイステップガイド
 
 ## 導入
@@ -200,11 +195,3 @@ A5: 訪問 [Asposeのライセンスページ](https://purchase.aspose.com/buy) 
 - **サポート：** [Aspose メールフォーラム](https://forum.aspose.com/c/email/10)
 
 このガイドに従うことで、Aspose.Email for .NET のパワーを活用してメール添付ファイルを効果的に管理できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

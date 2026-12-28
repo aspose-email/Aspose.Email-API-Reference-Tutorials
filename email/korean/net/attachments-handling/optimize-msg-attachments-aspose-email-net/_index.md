@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET에서 속성을 제거하여 MSG 첨부 파일 최적화
 
 ## 소개
@@ -176,11 +171,3 @@ A5: 장점으로는 이메일 처리 기능에 대한 강력한 지원, 높은 �
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET을 사용하여 이메일 처리를 마스터하는 다음 단계를 밟고 오늘부터 첨부 파일을 간소화하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تصفية المواعيد في خدمة Exchange Web Service (EWS) باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -178,11 +173,3 @@ Install-Package Aspose.Email
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 بفضل هذه الموارد والمعرفة، ستكون جاهزًا تمامًا لتطبيق حلول فعّالة لتصفية المواعيد باستخدام Aspose.Email لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

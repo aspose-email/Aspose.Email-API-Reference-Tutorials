@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odeslat e-mail pomocí Aspose.Email .NET: Kompletní průvodce
 
 ## Zavedení
@@ -174,11 +169,3 @@ Jako další krok zvažte prozkoumání pokročilejších funkcí Aspose.Email n
 - **Bezplatná zkušební verze:** [Vyzkoušejte Aspose Email .NET](https://releases.aspose.com/email/net/)
 - **Dočasná licence:** [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [E-mailové fórum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

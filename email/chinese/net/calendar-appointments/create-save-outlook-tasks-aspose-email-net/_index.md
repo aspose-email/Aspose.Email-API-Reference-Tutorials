@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 创建和保存 Outlook 任务
 
 ## 介绍
@@ -172,11 +167,3 @@ task.Save(outputPath, TaskSaveFormat.Msg);
 - **支持：** [Aspose 论坛](https://forum.aspose.com/c/email/10)
 
 有了这些资源，您就可以在任务管理工作流程中利用 Aspose.Email for .NET 的强大功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

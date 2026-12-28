@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phát hiện nhiều định dạng tệp khác nhau bằng mã C#
-
 
 Là một nhà phát triển, việc xác định định dạng của tệp là rất quan trọng để xử lý và thao tác. Với Aspose.Email for .NET, bạn có thể phát hiện chính xác các định dạng tệp. Hướng dẫn này cung cấp hướng dẫn từng bước, hoàn chỉnh với mã nguồn, về cách phát hiện các định dạng tệp khác nhau bằng C# và Aspose.Email for .NET.
 
@@ -127,11 +120,3 @@ Hoàn toàn có thể, Aspose.Email có thể được tích hợp liền mạch
 ### Tôi có thể tìm tài liệu chi tiết về Aspose.Email cho .NET ở đâu?
 
 Để có tài liệu toàn diện, mẫu mã và tài nguyên, hãy truy cập [Tài liệu tham khảo API Aspose.Email cho .NET](https://reference.aspose.com/email/net) trang.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,11 +71,6 @@ url: /zh/java/exchange-server-integration/aspose-email-java-access-shared-mailbo
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 访问共享邮箱（Java）– 指南
 
 ## 介绍
@@ -243,15 +238,6 @@ for (String item : items) {
 - [如何在 Java 中使用 Aspose.Email 连接 Exchange Server：分步指南](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [如何使用 Aspose.Email for Java 创建 EWSClient 实例：Exchange Server 集成指南](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [使用 Aspose.Email for Java 高效连接并列出 Exchange 消息：综合指南](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```xml
 <dependency>

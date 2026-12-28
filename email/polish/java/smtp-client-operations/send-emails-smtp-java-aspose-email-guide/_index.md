@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wysyłać wiadomości e-mail za pomocą SMTP w Javie przy użyciu Aspose.Email
 
 ## Wstęp
@@ -68,11 +63,3 @@ import com.aspose.email.SmtpClient;
 // Zainicjuj SmtpClient.
 SmtpClient client = new SmtpClient("smtp.gmail.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

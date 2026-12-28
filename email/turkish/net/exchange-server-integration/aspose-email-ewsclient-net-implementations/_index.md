@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email'i EWSClient ve Impersonation ile .NET for Exchange Server Entegrasyonuna Uygulama
 
 ## giriiş
@@ -197,11 +192,3 @@ Sonraki adımlar arasında Aspose.Email kütüphanesinin gelişmiş özellikleri
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kılavuzla, projelerinizde Aspose.Email for .NET'i kullanmaya başlamak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

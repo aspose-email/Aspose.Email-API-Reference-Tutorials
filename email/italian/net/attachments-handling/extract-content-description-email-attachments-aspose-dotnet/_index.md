@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come estrarre la descrizione del contenuto dagli allegati e-mail utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -131,11 +126,3 @@ Questo tutorial ti ha guidato nell'estrazione dell'intestazione "Content-Descrip
 - **Prova gratuita**: [Prova Aspose.Email versione di prova gratuita](https://releases.aspose.com/email/net/)
 - **Licenza temporanea**: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum di supporto e-mail di Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

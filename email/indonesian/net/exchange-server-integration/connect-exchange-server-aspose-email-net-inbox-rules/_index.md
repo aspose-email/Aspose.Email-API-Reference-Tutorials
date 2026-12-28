@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatiskan Manajemen Email: Hubungkan ke Exchange Server dengan Aspose.Email untuk .NET
 
 **Otomatisasi tugas email dengan lancar di server Exchange Anda menggunakan Aspose.Email untuk .NET dan buat aturan kotak masuk untuk meningkatkan produktivitas.**
@@ -171,11 +166,3 @@ Jelajahi lebih jauh dengan menyesuaikan aturan berdasarkan kondisi yang lebih ko
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Memanfaatkan Aspose.Email untuk .NET dapat mengubah cara Anda mengelola server Exchange, menjadikannya alat yang hebat dalam gudang pengembangan Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

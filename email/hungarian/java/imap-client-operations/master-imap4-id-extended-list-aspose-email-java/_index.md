@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP4 ID és kibővített lista funkciók elsajátítása az Aspose.Email Java-ban
 
 ## Bevezetés
@@ -168,11 +163,3 @@ Készen állsz mélyebbre merülni? Próbáld ki ezeket a koncepciókat egy proj
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/java/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

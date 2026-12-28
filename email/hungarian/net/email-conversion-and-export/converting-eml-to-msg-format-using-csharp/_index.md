@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EML konvertálása MSG formátumba C# használatával
-
 
 ## Bevezetés
 
@@ -92,11 +85,3 @@ Igen, a megadott kód megőrzi a mellékleteket, miközben az EML-t MSG formátu
 ### Testreszabhatom az MSG kimeneti formátumát az Aspose.Email használatával?
 
 Az Aspose.Email for .NET természetesen számos lehetőséget kínál a kimeneti MSG formátum testreszabására az Ön igényei szerint.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

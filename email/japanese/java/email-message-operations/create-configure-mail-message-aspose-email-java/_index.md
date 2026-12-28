@@ -47,10 +47,6 @@ url: /ja/java/email-message-operations/create-configure-mail-message-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java と Aspose.Email ライブラリを使用したメール送信方法
 
 ## はじめに
@@ -237,12 +233,3 @@ A: コミュニティの専門家や Aspose スタッフが参加する [Aspose 
 - [Configure SMTP Server Java with Aspose.Email for Java](/email/java/configuring-smtp-servers/)
 - [How to Configure Multiple SMTP Servers with Aspose.Email for Java](/email/java/configuring-smtp-servers/integrating-multiple-smtp-servers/)
 - [Mastering Aspose.Email Java: Set Custom Email Headers and Send Emails Using SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

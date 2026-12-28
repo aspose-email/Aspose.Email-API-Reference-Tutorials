@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hóa quản lý email trong .NET: Hướng dẫn tích hợp Aspose.Email cho Exchange Server
 
 ## Giới thiệu
@@ -167,11 +162,3 @@ A5: Phiên bản miễn phí có thể có giới hạn sử dụng; hãy tham k
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
 
 Với những tài nguyên này và các kỹ năng mới học được, bạn đã được trang bị đầy đủ để khai thác sức mạnh của Aspose.Email cho .NET. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

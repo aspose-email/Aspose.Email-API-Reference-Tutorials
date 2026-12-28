@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Polling Interaktif dalam Email Menggunakan Aspose.Email Java dan Pesan MAPI
 
 ## Perkenalan
@@ -184,11 +179,3 @@ Siap untuk menyempurnakan email Anda? Mulailah menerapkan fitur-fitur hebat ini 
 - **Forum Dukungan dan Komunitas**: [Dukungan Email Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan memanfaatkan Aspose.Email untuk Java, Anda dapat membuat komunikasi email yang interaktif dan menarik yang menghasilkan hasil. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Email का उपयोग करके Outlook PST फ़ाइलों को कुशलतापूर्वक लोड और प्रोसेस करें
 
 ## परिचय
@@ -230,11 +225,3 @@ A5: दूषित फ़ाइलें या असमर्थित प्
 - **मुफ्त परीक्षण:** [Aspose ईमेल निःशुल्क परीक्षण](https://releases.aspose.com/email/java/)
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच:** [Aspose समुदाय समर्थन](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

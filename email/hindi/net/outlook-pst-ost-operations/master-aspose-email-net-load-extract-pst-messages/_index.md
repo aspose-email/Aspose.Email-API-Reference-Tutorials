@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET में महारत हासिल करना: PST फ़ाइलों से ईमेल लोड करना और निकालना
 
 ## परिचय
@@ -152,11 +147,3 @@ foreach (var calendar in /* पिछले चरण से कैलेंड�
 - **सहायता:** [Aspose फ़ोरम समर्थन](https://forum.aspose.com/c/email/10)
 
 आज ही Aspose.Email for .NET के साथ ईमेल प्रबंधन में महारत हासिल करने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

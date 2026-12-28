@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET で予定を作成および構成する: ステップバイステップガイド
 
 ## 導入
@@ -154,11 +149,3 @@ Aspose.Email for .NET を使用する場合:
 - **サポートフォーラム:** [Aspose メールサポート](https://forum.aspose.com/c/email/10)
 
 この包括的なガイドを読めば、Aspose.Email for .NET のパワーをアプリケーションで活用できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

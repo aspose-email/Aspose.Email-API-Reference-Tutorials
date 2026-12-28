@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý Email trên Exchange Server với Aspose.Email .NET
 
 ## Giới thiệu
@@ -172,11 +167,3 @@ Khám phá thêm các tính năng của Aspose.Email như tích hợp lịch ho�
 - **Mua giấy phép:** Có được giấy phép vĩnh viễn thông qua [Trang mua hàng](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí:** Bắt đầu với bản dùng thử miễn phí để đánh giá các tính năng tại [Dùng thử miễn phí](https://releases.aspose.com/email/net/).
 - **Giấy phép tạm thời:** Yêu cầu cấp giấy phép tạm thời để có quyền truy cập đầy đủ trong quá trình đánh giá.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak utworzyć nowe zadanie w programie Microsoft Exchange przy użyciu Aspose.Email dla języka Java
 
 ## Wstęp
@@ -162,11 +157,3 @@ Gotowy, aby rozwinąć swój projekt? Wdróż te koncepcje już dziś i zobacz w
 - [Bezpłatna wersja próbna](https://releases.aspose.com/email/java/)
 - [Informacje o licencji tymczasowej](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

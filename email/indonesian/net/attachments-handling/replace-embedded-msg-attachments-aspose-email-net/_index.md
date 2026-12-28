@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengganti Lampiran MSG yang Tertanam Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -168,11 +163,3 @@ Siap menerapkan solusi ini? Kunjungi bagian sumber daya kami, dan mulailah berek
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Mulailah perjalanan Anda untuk menguasai pemrosesan email dalam .NET dengan Aspose.Email, dan tingkatkan keterampilan pengembangan aplikasi Anda ke tingkat berikutnya!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

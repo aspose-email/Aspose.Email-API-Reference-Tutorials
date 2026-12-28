@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimiser les pièces jointes MSG en supprimant les propriétés avec Aspose.Email pour .NET
 
 ## Introduction
@@ -176,11 +171,3 @@ A5 : Les avantages incluent une prise en charge robuste des fonctionnalités de
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Passez à l’étape suivante dans la maîtrise du traitement des e-mails avec Aspose.Email pour .NET et rationalisez vos pièces jointes dès aujourd’hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

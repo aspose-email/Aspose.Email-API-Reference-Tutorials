@@ -47,10 +47,6 @@ url: /zh/java/calendar-appointments/mastering-exchange-calendar-management-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Email 创建 Exchange 日历 Java
 
 ## 介绍
@@ -308,11 +304,3 @@ A: 限制由 Exchange 服务器配置决定，而非 Aspose.Email。确保您的
 - [使用 Aspose.Email for Java 连接 Exchange 日历指南 | Exchange Server 集成](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Aspose Email Java Exchange 约会管理](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
 - [使用 Aspose.Email for Java 管理 Exchange 文件夹权限：分步指南](/email/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

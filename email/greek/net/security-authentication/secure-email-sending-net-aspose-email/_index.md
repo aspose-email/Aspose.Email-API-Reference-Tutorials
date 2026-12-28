@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να στέλνετε ασφαλή email στο .NET χρησιμοποιώντας το Aspose.Email: Ένας οδηγός προγράμματος-πελάτη SSL SMTP
 
 ## Εισαγωγή
@@ -188,11 +183,3 @@ catch (Exception ex)
 - **Φόρουμ υποστήριξης:** [Υποστήριξη μέσω email από την Aspose](https://forum.aspose.com/c/email/10)
 
 Ξεκινήστε το ασφαλές ταξίδι σας μέσω email με το Aspose.Email για .NET σήμερα και βελτιώστε την ασφάλεια των εφαρμογών σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

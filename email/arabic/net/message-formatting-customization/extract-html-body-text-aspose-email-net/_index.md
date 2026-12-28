@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # استخراج نص HTML كنص عادي باستخدام Aspose.Email .NET لمعالجة بيانات البريد الإلكتروني
 
 ## مقدمة
@@ -149,11 +144,3 @@ string body_without_url = mail.GetHtmlBodyText(false); // 'false' لاستبعا
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/email/10)
 
 ابدأ رحلتك مع Aspose.Email .NET اليوم وقم بتبسيط مهام معالجة البريد الإلكتروني لديك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

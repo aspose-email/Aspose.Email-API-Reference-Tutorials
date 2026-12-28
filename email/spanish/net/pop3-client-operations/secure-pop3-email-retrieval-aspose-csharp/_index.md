@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementar la recuperación segura de correo electrónico POP3 en C# usando Aspose.Email para .NET
 
 ## Introducción
@@ -169,11 +164,3 @@ En este tutorial, exploramos cómo usar Aspose.Email para .NET para crear una co
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
 
 Con esta guía completa, ya está listo para implementar y optimizar una conexión de cliente POP3 con Aspose.Email para .NET. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@ weight: 13
 url: "/net/google-services-integration/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Google Email Service Integration Tutorials for Aspose.Email Java
 
 Learn to integrate with Google email services using our Aspose.Email tutorials for Java. These comprehensive guides walk you through connecting to Gmail, Google Calendar, Google Contacts, and other Google services, implementing OAuth authentication, accessing specialized API features, and handling service-specific requirements programmatically. Each tutorial includes working Java code examples for service integration scenarios, helping you build applications that seamlessly connect with Google platforms while maintaining proper authentication and API compliance.
@@ -72,11 +67,3 @@ Learn how to manage Gmail contacts efficiently using Aspose.Email for .NET. This
 - [Aspose.Email Forum](https://forum.aspose.com/c/email)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

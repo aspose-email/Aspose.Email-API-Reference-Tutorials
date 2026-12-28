@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengirim Email dengan Teks Alternatif Menggunakan Aspose.Email untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -201,11 +196,3 @@ Siap menerapkan solusi ini dalam proyek Anda? Kunjungi bagian sumber daya di baw
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Sekarang setelah Anda dibekali dengan pengetahuan, mulailah bereksperimen dengan Aspose.Email for .NET untuk meningkatkan fungsionalitas email Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

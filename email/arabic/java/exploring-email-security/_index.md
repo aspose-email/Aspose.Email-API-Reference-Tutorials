@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استكشاف أمان البريد الإلكتروني باستخدام Aspose.Email لـ Java
-
 
 يُعدّ أمان البريد الإلكتروني أمرًا بالغ الأهمية في عصرنا الرقمي. ومع تزايد تعقيد التهديدات الإلكترونية، تُعدّ حماية المعلومات الحساسة وضمان سرية المراسلات عبر البريد الإلكتروني أمرًا بالغ الأهمية. في هذه المقالة، سنتعمق في عالم دروس أمان البريد الإلكتروني باستخدام Aspose.Email لـ Java، وهي واجهة برمجة تطبيقات فعّالة تُقدّم حلولًا شاملة لإدارة البريد الإلكتروني وأمانه.
 
@@ -35,11 +28,3 @@
 ## استكشاف أمان البريد الإلكتروني باستخدام دروس Aspose.Email لـ Java
 ### [تشفير البريد الإلكتروني وفك تشفيره باستخدام Aspose.Email](./email-encryption-and-decryption/)
 تعرّف على كيفية تأمين رسائل بريدك الإلكتروني باستخدام تشفير البريد الإلكتروني وفك تشفيره باستخدام Aspose.Email لجافا. يتضمن دليلًا خطوة بخطوة، وشيفرة المصدر، والأسئلة الشائعة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

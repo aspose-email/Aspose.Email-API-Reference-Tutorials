@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý Email hiệu quả: Liệt kê tin nhắn với Phân trang trong EWS bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -147,11 +142,3 @@ Cập nhật của bạn `IEWSClient` trường hợp có URL mới để duy tr
 - **Ủng hộ**: Ghé thăm [Diễn đàn Aspose cho Email](https://forum.aspose.com/c/email/10)
 
 Bắt đầu hành trình làm chủ quản lý email với Aspose.Email cho .NET và thay đổi cách bạn xử lý các tập dữ liệu lớn trong ứng dụng của mình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

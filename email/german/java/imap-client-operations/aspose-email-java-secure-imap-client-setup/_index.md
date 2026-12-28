@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So richten Sie einen sicheren IMAP-Client mit Aspose.Email für Java ein
 
 ## Einführung
@@ -185,11 +180,3 @@ Als nächste Schritte können Sie weitere Funktionen der Aspose.Email-Bibliothek
 ## Ressourcen
 Für weitere Hilfe und ausführlichere Informationen:
 - **Dokumentation**: [Aspose.Email Java-Dokumentation](https://reference.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

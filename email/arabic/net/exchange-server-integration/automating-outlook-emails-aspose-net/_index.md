@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة رسائل البريد الإلكتروني في Outlook باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -170,11 +165,3 @@ autlookMsg.Save(dataDir + "/YOUR_OUTPUT_DIRECTORY/" + strMsgFile);
 - **منتدى الدعم**: [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
 
 استكشف هذه الموارد لتعميق فهمك وتوسيع إمكانيات Aspose.Email في مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

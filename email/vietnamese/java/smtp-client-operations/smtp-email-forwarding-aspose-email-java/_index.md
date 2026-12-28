@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển tiếp email SMTP bằng Aspose.Email cho Java: Hướng dẫn toàn diện
 
 Trong kỷ nguyên số, việc quản lý email theo chương trình là điều cần thiết đối với các nhà phát triển làm việc trên hệ thống liên lạc doanh nghiệp hoặc khách hàng. Hướng dẫn này cung cấp hướng dẫn chi tiết về cách thiết lập máy khách SMTP với Aspose.Email for Java để chuyển tiếp email hiệu quả mà không cần sử dụng `MailMessage`. Hãy cùng khám phá xem công cụ mạnh mẽ này có thể đáp ứng nhu cầu tự động hóa email của bạn như thế nào.
@@ -128,11 +123,3 @@ try {
     // Chuyển tiếp email bằng cách sử dụng bộ sưu tập người nhận và phiên bản SmtpClient.
     client.forward("Sender@domain.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κύριος έλεγχος λειτουργιών IMAP σε Java χρησιμοποιώντας τη βιβλιοθήκη Aspose.Email
 
 ## Εισαγωγή
@@ -245,11 +240,3 @@ public class DeleteFolder {
 - "Λειτουργίες IMAP σε Java"
 - "Aspose.Email για Java"
 - "Διαχείριση ηλεκτρονικού ταχυδρομείου Java"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

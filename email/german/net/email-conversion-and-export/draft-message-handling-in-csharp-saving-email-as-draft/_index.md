@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nachrichtenentwurfsbehandlung in C# – E-Mail als Entwurf speichern
-
 
 ## Einführung
 
@@ -111,11 +104,3 @@ Wenn Sie die in diesem Handbuch beschriebenen Schritte befolgen, können Sie die
 ### Unterstützt die Aspose.Email-Bibliothek andere E-Mail-bezogene Funktionen?
 
 Ja, die Aspose.Email-Bibliothek bietet zahlreiche Funktionen für die Arbeit mit E-Mail-Nachrichten, einschließlich des Sendens, Empfangens und Bearbeitens von E-Mails und Anhängen. Weitere Informationen finden Sie in der Dokumentation: [Hier](https://reference.aspose.com)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

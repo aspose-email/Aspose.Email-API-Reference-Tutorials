@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Recuperar el recuento de correos electrónicos con Aspose.Email .NET mediante POP3: una guía completa
 
 ## Introducción
@@ -78,11 +73,3 @@ Crear una instancia de `Pop3Client` con los detalles de su servidor POP3:
 ```csharp
 Pop3Client client = new Pop3Client("pop3.server.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

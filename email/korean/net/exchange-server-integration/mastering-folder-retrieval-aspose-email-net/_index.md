@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Exchange Server에서 효율적인 폴더 검색
 ## 소개
 .NET을 사용하여 Exchange Server에서 폴더 정보를 효율적으로 관리하고 검색하고 싶으신가요? 엔터프라이즈급 이메일 솔루션을 관리하는 개발자이든, 단순히 시스템 성능을 최적화하려는 개발자이든, 페이징 기능을 지원하는 폴더를 검색하면 워크플로를 간소화할 수 있습니다. 이 가이드에서는 Aspose.Email for .NET을 사용하여 폴더 정보를 효율적으로 검색하는 방법을 중점적으로 살펴보겠습니다.
@@ -126,11 +121,3 @@ Aspose.Email을 사용할 때는 성능 최적화를 고려하는 것이 중요�
 - [무료 체험](https://releases.aspose.com/email/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

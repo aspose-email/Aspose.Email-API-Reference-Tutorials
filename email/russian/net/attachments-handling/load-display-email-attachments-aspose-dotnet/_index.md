@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как загружать и отображать вложения электронной почты с помощью Aspose.Email для .NET
 
 ## Введение
@@ -136,11 +131,3 @@ The `Attachments` свойство возвращает коллекцию вс�
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Изучите эти ресурсы, чтобы еще больше расширить свои знания и возможности с Aspose.Email для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

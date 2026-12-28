@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать журнал MAPI в .NET с помощью Aspose.Email: пошаговое руководство
 
 ## Введение
@@ -170,11 +165,3 @@ using (PersonalStorage personalStorage = PersonalStorage.Create(
 - **Форум поддержки:** [Задавайте вопросы](https://forum.aspose.com/c/email/10)
 
 Следуя этому руководству, вы теперь готовы эффективно управлять журналами MAPI в приложениях .NET. Погрузитесь в ресурсы, предоставленные для дальнейшего обучения и исследования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

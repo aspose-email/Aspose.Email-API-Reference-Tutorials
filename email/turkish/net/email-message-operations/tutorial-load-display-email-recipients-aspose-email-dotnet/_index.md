@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak E-posta Alıcılarını Yükleme ve Görüntüleme
 ## giriiş
 Günümüzün dijital dünyasında, e-posta verilerini etkili bir şekilde yönetmek işletmeler ve geliştiriciler için olmazsa olmazdır. İster dahili bir araç geliştiriyor olun ister e-posta iş akışlarını otomatikleştiriyor olun, e-postalardan alıcı bilgilerini çıkarmak ve görüntülemek üretkenliği artırabilir. Bu kapsamlı kılavuz, bir e-posta mesajını yüklemek ve alıcılarının ayrıntılarını görüntülemek için Aspose.Email for .NET'i kullanma konusunda size yol gösterecektir.
@@ -131,11 +126,3 @@ Sonraki adımlar olarak, Aspose.Email for .NET'in e-posta gönderme veya farklı
 - **Geçici Lisans**: [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose E-posta Desteği](https://forum.aspose.com/c/email/10)
 Bu kılavuzun, e-posta alıcısı bilgilerini yönetmek için Aspose.Email for .NET'in nasıl kullanılacağını göstermede yardımcı olduğunu umuyoruz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

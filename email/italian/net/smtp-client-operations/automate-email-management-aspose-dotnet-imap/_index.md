@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizza la gestione della posta elettronica con Aspose.Email .NET: connetti e cerca i server IMAP in modo efficiente
 
 ## Introduzione
@@ -154,11 +149,3 @@ Utilizza l'elaborazione in batch e ottimizza le tue query per elaborare le email
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
 
 Inizia subito ad automatizzare le tue attività di gestione della posta elettronica con Aspose.Email per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

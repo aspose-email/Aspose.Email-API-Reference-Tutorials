@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Interaktív MAPI üzenetek létrehozása szavazásokkal az Aspose.Email for .NET használatával
 
 professzionális e-mailek interaktív funkciókkal, például szavazásokkal történő létrehozása jelentősen javíthatja a szervezeti kommunikációt. Ebben az átfogó útmutatóban megvizsgáljuk, hogyan hozhat létre és menthet MAPI üzeneteket beágyazott szavazási lehetőségekkel az Aspose.Email for .NET használatával. Ez a funkció lehetővé teszi a címzettek számára, hogy közvetlenül az e-mailben szavazzanak bizonyos témákban.
@@ -170,11 +165,3 @@ V5: Igen, a MAPI üzenetek integrálhatók különféle rendszerekbe, például 
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/email/10)
 
 Reméljük, hogy ez az útmutató hasznos volt. Ha bármilyen kérdése van, vagy további segítségre van szüksége, forduljon hozzánk bizalommal az Aspose közösségi fórumokon!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

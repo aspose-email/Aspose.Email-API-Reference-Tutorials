@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailontvangstbewijzen ophalen met Aspose.Email voor .NET: een uitgebreide handleiding voor POP3-clientbewerkingen
 
 ## Invoering
@@ -173,11 +168,3 @@ Ja, maar Aspose.Email staat bekend om zijn uitgebreide functieset en gebruiksgem
 - **Gratis proefperiode**: [Aspose gratis proefperiode](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

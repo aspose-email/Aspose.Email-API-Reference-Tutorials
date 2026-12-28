@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Email का उपयोग करके ExchangeClient इंस्टेंस कैसे बनाएं: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -165,11 +160,3 @@ Java के लिए Aspose.Email का उपयोग करते समय
 - **मुफ्त परीक्षण:** [Java के लिए Aspose.Email आज़माएँ](https://releases.aspose.com/email/java/)
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस के लिए आवेदन करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man extraherar röstningsknappar från MapiMessage med hjälp av Aspose.Email för .NET
 
 ## Introduktion
@@ -197,11 +192,3 @@ A: Ja, du kan få support via deras forum eller kontakta kundtjänst direkt via 
 - **Stöd**: [Aspose e-postsupportforum](https://forum.aspose.com/c/email/10)
 
 Genom att utnyttja dessa resurser får du allt du behöver för att bemästra Aspose.Email för .NET och förbättra dina arbetsflöden för e-posthantering. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java で Exchange Server の連絡先を管理する
 
 Java を使用して Exchange サーバー上の連絡先にシームレスに接続し、管理することで、電子メール管理を強化したいとお考えですか? この包括的なガイドでは、強力な Aspose.Email ライブラリを活用してこれらのタスクを効果的に達成する方法を説明します。
@@ -29,7 +24,6 @@ Exchange の連絡先管理ワークフローを強化しましょう。
 ### 必要なライブラリとバージョン
 - **Aspose.Email for Java** ライブラリ バージョン 25.4 (またはそれ以降)。
   
-
 ### 環境設定
 - Java 開発キット (JDK) がインストールされていることを確認します。依存関係の構成と一致するように、JDK16 が推奨されます。
 - 好みの IDE で Maven プロジェクトを設定します。
@@ -65,11 +59,3 @@ public class Main {
         IEWSClient client = EWSClient.getEWSClient(
             "https://exchange.domain.com/exchangeews/Exchange.asmx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

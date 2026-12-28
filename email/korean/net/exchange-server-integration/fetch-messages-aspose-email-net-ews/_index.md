@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용하여 Exchange 웹 서비스에서 메시지를 가져오는 방법
 
 ## 소개
@@ -201,11 +196,3 @@ Aspose.Email을 사용할 때 최적의 성능을 보장하려면:
 - **지원 포럼:** [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
 
 이 가이드를 따라 하면 이제 .NET에서 Aspose.Email을 사용하여 Exchange 서버에서 메시지를 가져오는 강력한 솔루션을 구현할 수 있게 됩니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

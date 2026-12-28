@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sima szöveges e-mailek küldése az Aspose.Email segítségével
-
 
 ## Bevezetés
 
@@ -117,11 +110,3 @@ public class PlainTextEmail {
 
 ### 6. Vannak-e korlátozások az Aspose.Email for Java segítségével küldött sima szöveges e-mailek esetén?
    - korlátozások az e-mail szolgáltatódtól és az SMTP-kiszolgálódtól függhetnek. Győződj meg róla, hogy betartod a küldési korlátozásokat és az e-mail-küldési szabályzatokat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

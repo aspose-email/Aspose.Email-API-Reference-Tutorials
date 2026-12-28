@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер извлечения электронной почты с помощью Aspose.Email для .NET: полное руководство по интеграции POP3
 
 ## Введение
@@ -166,11 +161,3 @@ A5: Aspose.Email также поддерживает интеграцию IMAP; 
 - **Скачать**: Получите последнюю версию Aspose.Email для .NET с сайта [Страница релизов](https://releases.aspose.com/email/net/)
 - **Покупка**: Купите лицензию или получите бесплатную пробную версию на [Покупка Aspose](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**: Загрузите и протестируйте Aspose.Email для .NET по этой ссылке: [Бесплатная пробная версия](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

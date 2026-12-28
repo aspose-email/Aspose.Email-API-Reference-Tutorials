@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Contacten laden uit MSG-bestanden met Aspose.Email voor .NET
 
 ## Invoering
@@ -141,11 +136,3 @@ Klaar om de mogelijkheden van uw applicatie verder te vergroten? Probeer deze op
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Door deze uitgebreide handleiding te volgen, bent u goed toegerust om Aspose.Email voor .NET in uw applicaties te integreren en de robuuste functies ervan te benutten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

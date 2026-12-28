@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen und Konfigurieren von Terminen mit Aspose.Email .NET: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -154,11 +149,3 @@ Dieser Leitfaden vermittelt Ihnen das Wissen zum Erstellen und Konfigurieren von
 - **Support-Forum:** [Aspose E-Mail-Support](https://forum.aspose.com/c/email/10)
 
 Mit diesem umfassenden Leitfaden sind Sie nun bereit, die Leistungsfähigkeit von Aspose.Email für .NET in Ihren Anwendungen zu nutzen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

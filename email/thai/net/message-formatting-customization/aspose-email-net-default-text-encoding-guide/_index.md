@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ตั้งค่าการเข้ารหัสข้อความเริ่มต้นด้วย Aspose.Email ใน .NET: คู่มือฉบับสมบูรณ์ของคุณ
 
 ## การแนะนำ
@@ -180,11 +175,3 @@ Aspose.Email มอบเครื่องมือในการตั้ง�
 - **ใบอนุญาตชั่วคราว:** [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 เมื่อทำตามคำแนะนำนี้แล้ว คุณจะพร้อมแล้วที่จะใช้งานและเพิ่มประสิทธิภาพการเข้ารหัสข้อความในแอปพลิเคชันอีเมลของคุณโดยใช้ Aspose.Email สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

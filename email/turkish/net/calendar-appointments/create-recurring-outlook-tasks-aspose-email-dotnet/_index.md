@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanılarak Tekrarlayan Görev Nasıl Oluşturulur ve Kaydedilir
 
 ## giriiş
@@ -197,11 +192,3 @@ Sonraki adımlar, diğer sistemlerle bütünleşme veya görev bildirimlerini ö
 - **Destek Forumu**: [Aspose Topluluğu](https://forum.aspose.com/c/email/10)
 
 Kodla deney yapmaktan ve özel ihtiyaçlarınıza uyacak şekilde özelleştirmekten çekinmeyin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

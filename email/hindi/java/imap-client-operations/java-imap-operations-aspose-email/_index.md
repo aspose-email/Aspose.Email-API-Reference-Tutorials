@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email का उपयोग करके जावा में IMAP संचालन में महारत हासिल करें
 
 ## परिचय
@@ -205,11 +200,3 @@ Aspose.Email for Java के साथ इन IMAP कार्यक्षम�
 ## अक्सर पूछे जाने वाले प्रश्न अनुभाग
 1. **Aspose.Email क्या है?**
    - एक लाइब्रेरी जो IMAP परिचालनों सहित व्यापक ईमेल हेरफेर और प्रबंधन सुविधाएं प्रदान करती है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

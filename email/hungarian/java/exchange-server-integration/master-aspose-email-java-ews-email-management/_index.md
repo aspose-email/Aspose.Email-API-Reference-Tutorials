@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java elsajátítása: Hatékony e-mail-kezelés EWS-sel
 
 ## Bevezetés
@@ -184,11 +179,3 @@ Ebben az oktatóanyagban megtanultad, hogyan csatlakozhatsz a Microsoft Exchange
 - Ingyenes próbaverzió: [Ideiglenes engedély és próbaverziók](https://releases.aspose.com/email/java/)
 - Ideiglenes engedély: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - Támogatás: [Aspose Fórum](https://forum.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

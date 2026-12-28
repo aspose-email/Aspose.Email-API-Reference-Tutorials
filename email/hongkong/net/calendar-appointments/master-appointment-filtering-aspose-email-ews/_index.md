@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 Exchange Web 服務（EWS）中的預約過濾
 
 ## 介紹
@@ -178,11 +173,3 @@ Install-Package Aspose.Email
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 有了這些資源和知識，您就能使用 Aspose.Email for .NET 實現高效率的預約過濾解決方案。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

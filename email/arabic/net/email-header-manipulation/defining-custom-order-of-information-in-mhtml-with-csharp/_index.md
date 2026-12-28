@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحديد ترتيب مخصص للمعلومات في MHTML باستخدام C#
-
 
 في مجال إدارة البريد الإلكتروني، تُعد إمكانية تخصيص ترتيب المعلومات في رسائل البريد الإلكتروني بتنسيق MHTML ميزةً قيّمة. يُقدم Aspose.Email لـ .NET حلاً فعّالاً لتحقيق ذلك. في هذه المقالة، سنرشدك خلال العملية خطوة بخطوة.
 
@@ -88,12 +81,3 @@ eml.Save(dataDir + "CustomOrderOfInformationInMHTML_3.mhtml", opt);
 ### 5. أين يمكنني العثور على موارد ودعم إضافي لـ Aspose.Email لـ .NET؟
 
 - يمكنك الوصول إلى وثائق موسعة وأمثلة برمجية ودعم على [توثيق واجهة برمجة تطبيقات Aspose.Email لـ .NET](https://reference.aspose.com/email/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

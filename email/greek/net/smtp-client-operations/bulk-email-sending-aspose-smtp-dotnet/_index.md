@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να στείλετε μαζικά email χρησιμοποιώντας Aspose.Email και SMTP σε C#
 
 Η αποτελεσματική αποστολή μαζικών email μπορεί να αλλάξει τα δεδομένα για τις επιχειρήσεις, τους επαγγελματίες του μάρκετινγκ και τους προγραμματιστές. Είτε επικοινωνείτε με πελάτες, είτε στέλνετε ενημερωτικά δελτία είτε διαχειρίζεστε επικοινωνίες σε μεγάλη κλίμακα, το σωστό εργαλείο μπορεί να κάνει τη διαφορά. Αυτό το σεμινάριο θα σας καθοδηγήσει στη χρήση του Aspose.Email για .NET για την αποστολή πολλαπλών email μαζικά με έναν πελάτη SMTP.
@@ -199,11 +194,3 @@ catch (Exception ex)
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη μέσω email από την Aspose](https://forum.aspose.com/c/email/10)
 
 Ακολουθώντας αυτό το σεμινάριο, είστε πλέον εξοπλισμένοι για να εφαρμόσετε ισχυρές λύσεις μαζικής αποστολής email χρησιμοποιώντας το Aspose.Email για .NET. Καλή αποστολή email!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

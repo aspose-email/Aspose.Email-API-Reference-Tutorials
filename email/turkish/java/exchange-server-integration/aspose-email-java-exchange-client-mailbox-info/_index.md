@@ -62,10 +62,6 @@ url: /tr/java/exchange-server-integration/aspose-email-java-exchange-client-mail
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ExchangeClient Java'yı Başlatma ve Posta Kutusu Bilgilerini Getirme
 
 ## Giriş
@@ -284,10 +280,3 @@ C: [temporary license](https://purchase.aspose.com/temporary-license/) sayfasın
 - [Aspose.Email for Java ve EWS Kullanarak Microsoft Exchange Sunucusuna Nasıl Bağlanılır](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-ews-java/)
 - [Aspose.Email for Java Kullanarak Exchange Mesajlarını Verimli Bir Şekilde Bağlanma ve Listeleme: Kapsamlı Rehber](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Aspose.Email for Java Kullanarak Exchange Sunucu Klasörlerine Nasıl Bağlanılır ve Listelenir](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

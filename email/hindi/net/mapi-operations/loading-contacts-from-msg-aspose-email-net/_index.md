@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके MSG फ़ाइलों से संपर्क कैसे लोड करें
 
 ## परिचय
@@ -141,11 +136,3 @@ MSG फ़ाइलों की बड़ी मात्रा के सा�
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/email/10)
 
 इस व्यापक गाइड का पालन करके, आप अपने अनुप्रयोगों में .NET के लिए Aspose.Email को एकीकृत करने और इसकी मजबूत सुविधाओं का लाभ उठाने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

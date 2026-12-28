@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak skonfigurować klienta SMTP do wysyłania wiadomości e-mail za pomocą wielu połączeń przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -189,11 +184,3 @@ Gotowy, aby wykorzystać nową wiedzę w praktyce? Zanurz się w bardziej złoż
    - Wiele połączeń może skrócić czas potrzebny do wysłania dużej liczby wiadomości e-mail, umożliwiając ich równoczesne wysyłanie.
 2. **Czy mogę używać Aspose.Email w aplikacjach wykraczających poza platformę .NET?**
    - Tak, Aspose oferuje biblioteki dla Java, C++ i innych platform, z których każda ma podobne funkcje.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

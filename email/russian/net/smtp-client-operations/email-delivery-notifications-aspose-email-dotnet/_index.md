@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как отправлять электронные письма с уведомлениями о доставке с помощью Aspose.Email .NET
 
 ## Введение
@@ -192,11 +187,3 @@ A5: В библиотеке нет внутренних ограничений, 
 - **Поддерживать**: [Форум электронной почты Aspose](https://forum.aspose.com/c/email/10)
 
 Надеемся, этот урок оказался для вас познавательным. Приятного кодирования и не стесняйтесь изучать дополнительные функции, предлагаемые Aspose.Email .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

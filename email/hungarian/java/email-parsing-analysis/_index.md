@@ -8,12 +8,6 @@ url: /hu/java/email-parsing-analysis/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-mail Feldolgozási és Elemzési Oktatóanyagok az Aspose.Email Java-hoz
 
 Az e‑mail feldolgozási és elemzési oktatóanyagaink megmutatják, hogyan **ellenőrizheted az e‑mail visszapattanás** állapotát, hogyan nyerhetsz ki értékes információkat, és hogyan építhetsz intelligens e‑mail feldolgozó megoldásokat az Aspose.Email segítségével Java-ban. Akár a kézbesítési problémák diagnosztizálására, archívumok adatainak kinyerésére vagy az üzenettörzsek elemzésére van szükséged, ezek a lépésről‑lépésre útmutatók biztosítják a kódot és a kontextust a sikerhez.
@@ -66,11 +60,3 @@ Ismerd meg, hogyan használhatod az Aspose.Email for Java‑t e‑mail összefog
 
 **Utoljára frissítve:** 2026-03-09  
 **Szerző:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

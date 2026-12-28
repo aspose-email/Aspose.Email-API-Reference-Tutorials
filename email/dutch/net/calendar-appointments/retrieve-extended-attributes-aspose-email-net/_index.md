@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Uitgebreide kenmerken ophalen in agenda-items met Aspose.Email voor .NET | EWS-integratiehandleiding
 
 ## Invoering
@@ -154,11 +149,3 @@ Bezoek [De website van Aspose](https://purchase.aspose.com/temporary-license/) o
 - **Ondersteuningsforum:** https://forum.aspose.com/c/email/10
 
 Ontdek deze bronnen om je begrip van Aspose.Email en de mogelijkheden ervan te verdiepen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

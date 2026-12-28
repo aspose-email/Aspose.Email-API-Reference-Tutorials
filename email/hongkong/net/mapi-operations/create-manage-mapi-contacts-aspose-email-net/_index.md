@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 建立和管理 MAPI 聯絡人：逐步指南
 
 ## 介紹
@@ -167,11 +162,3 @@ contact1.Save(dataDir + "SebastianWright.vcf", ContactSaveFormat.VCard);
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 利用這些資源加深您對 Aspose.Email for .NET 的理解，並增強其在管理 MAPI 聯絡人方面的應用。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

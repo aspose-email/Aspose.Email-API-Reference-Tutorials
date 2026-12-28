@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java を使用した SMTP メール送信チュートリアル
 
 SMTPクライアントチュートリアルでは、JavaでAspose.Emailを使用してプログラム的にメールを送信する方法を解説します。これらのステップバイステップガイドでは、単純なメッセージから複雑なメッセージの送信、SMTPサーバーの設定、安全な接続の実装、配信通知の処理、そして一括メール送信処理の作成までを網羅しています。各チュートリアルには、一般的なメール送信シナリオに対応した実用的なJavaコード例が含まれており、プロフェッショナルな機能と適切なサーバー構成を備え、メールを確実に配信できるアプリケーションの構築に役立ちます。
@@ -165,11 +160,3 @@ Aspose.Email を使用して .NET SMTP クライアントをセットアップ�
 - [Aspose.Email フォーラム](https://forum.aspose.com/c/email)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

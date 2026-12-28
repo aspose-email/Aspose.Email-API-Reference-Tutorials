@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar e salvar um evento de calendário do Outlook com lembrete usando Aspose.Email para .NET
 
 ## Introdução
@@ -166,11 +161,3 @@ Pronto para levar suas habilidades de gerenciamento de calendário para o próxi
 - [Apoiar](https://forum.aspose.com/c/email/10)
 
 Embarque hoje mesmo em sua jornada para um gerenciamento eficiente de calendário com o Aspose.Email para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

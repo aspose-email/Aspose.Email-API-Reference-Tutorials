@@ -71,10 +71,6 @@ url: /zh-hant/java/calendar-appointments/aspose-email-java-set-participant-statu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中建立 iCalendar 檔案 – 使用 Aspose.Email 匯出 ICS
 
 跨時區管理會議行程可能相當頭痛，尤其當需要向數十位參與者發送邀請時。本教學將教您使用 Aspose.Email for Java **在 Java 中建立 iCalendar 檔案**、設定與會者狀態，並將多個行事曆事件寫入單一 `.ics` 檔案。逐步的程式碼片段可直接複製到您的專案中，說明則說明每個部分的意義。
@@ -297,11 +293,3 @@ A: 臨時授權可移除評估限制；正式部署則需完整授權。
 - [產生 .ics 檔案 Java – 使用 Aspose.Email for Java 建立行事曆邀請 – 完整教學](/email/java/)
 - [解析 ics 檔案 Java – 使用 Aspose.Email 讀取行事曆事件](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [使用 Aspose.Email for Java 建立行事曆共享邀請](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

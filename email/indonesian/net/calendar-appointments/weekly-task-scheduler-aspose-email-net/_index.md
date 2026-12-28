@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Penjadwal Tugas Mingguan dengan Aspose.Email .NET: Menguasai Kalender & Janji Temu
 
 ## Perkenalan
@@ -144,11 +139,3 @@ A: Kesalahan konfigurasi zona waktu atau penggunaan sintaksis RRULE yang salah d
 - **Mendukung:** Bergabunglah dalam diskusi atau cari bantuan di [Forum Aspose](https://forum.aspose.com/c/email/10).
 
 Dengan memanfaatkan Aspose.Email untuk .NET, Anda dapat membuat aplikasi penjadwalan canggih yang meningkatkan produktivitas dan menyederhanakan pengelolaan tugas. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verbinding maken met EWS en aangepaste e-maileigenschappen instellen met Aspose.Email voor Java
 
 ## Invoering
@@ -186,11 +181,3 @@ U zou nu een gedegen begrip moeten hebben van het verbinden met EWS en het beher
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/java/)
 - [Download Aspose.Email voor Java](https://releases.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email EWS 在 .NET 中管理電子郵件：Exchange Server 整合綜合指南
 
 ## 介紹
@@ -187,11 +182,3 @@ public static void CopyEmailMessage(IEWSClient client, string messageUri)
 - [免費試用版](https://releases.aspose.com/email/net/)
 - [臨時許可證申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

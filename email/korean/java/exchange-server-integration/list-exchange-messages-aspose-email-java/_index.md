@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email을 사용하여 Exchange 메시지를 나열하는 방법: 완전한 가이드
 
 ## 소개
@@ -199,11 +194,3 @@ Exchange 메시지를 나열하는 것이 유익할 수 있는 몇 가지 실제
 - **지원 포럼**: [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for Java로 이메일 관리를 간소화하는 여정을 시작하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

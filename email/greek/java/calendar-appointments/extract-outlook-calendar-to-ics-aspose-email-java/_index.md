@@ -12,11 +12,6 @@ url: /el/java/calendar-appointments/extract-outlook-calendar-to-ics-aspose-email
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μετατροπή PST σε ICS χρησιμοποιώντας το Aspose.Email για Java
 
 ## Εισαγωγή: Μετατροπή PST σε ICS
@@ -197,11 +192,3 @@ for (Object messageInfo : messageInfoCollection) {
 **Τελευταία ενημέρωση:** 2026-03-23  
 **Δοκιμάστηκε με:** Aspose.Email for Java 25.4 (jdk16)  
 **Συγγραφέας:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

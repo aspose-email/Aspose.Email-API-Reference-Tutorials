@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kapsamlı Kılavuz: Aspose.Email Kullanarak .NET'te Programatik Olarak E-posta Gönderme
 
 ## giriiş
@@ -163,11 +158,3 @@ C5: Kesinlikle! Aspose.Email, çeşitli uygulama türlerinde kullanılan .NET Fr
 - **Destek Forumu**: [Aspose E-posta Desteği](https://forum.aspose.com/c/email/10)
 
 Bu kılavuzla, Aspose.Email kullanarak .NET uygulamalarında e-posta işlevlerinde ustalaşma yolunda iyi bir mesafe kat edeceksiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

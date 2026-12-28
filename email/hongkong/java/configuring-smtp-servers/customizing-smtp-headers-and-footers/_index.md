@@ -74,10 +74,6 @@ url: /zh-hant/java/configuring-smtp-servers/customizing-smtp-headers-and-footers
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中添加頁腳並自訂 SMTP 標頭
 
 ## 介紹
@@ -215,11 +211,3 @@ A: 請使用您的電子郵件服務提供者或公司 IT 部門提供的 SMTP �
 - [如何在 Java 電子郵件中添加標頭（使用 Aspose.Email）](/email/java/customizing-email-headers/)
 - [如何使用 Aspose.Email 在 Java 中發送電子郵件：SMTP 客戶端操作完整指南](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [建立與設定 Aspose Email Java 郵件訊息](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

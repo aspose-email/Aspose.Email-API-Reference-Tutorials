@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementando um cliente .NET IMAP com Aspose.Email: um guia passo a passo para desenvolvedores
 
 No cenário digital atual, o gerenciamento programático de e-mails é essencial para empresas e desenvolvedores. Seja para criar um cliente de e-mail ou integrar funcionalidades de e-mail ao seu aplicativo, a biblioteca Aspose.Email simplifica significativamente esse processo. Este guia completo orientará você na inicialização e configuração de um cliente .NET IMAP usando o Aspose.Email e na listagem recursiva de mensagens de um servidor IMAP.
@@ -196,11 +191,3 @@ Explore outros recursos do Aspose.Email ou integre-o a outros sistemas para obte
 - [Documentação do Aspose.Email](https://reference.aspose.com/email/net/)
 - [Baixe o Aspose.Email para .NET](https://releases.aspose.com/email/net/)
 - [Comprar uma licença](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

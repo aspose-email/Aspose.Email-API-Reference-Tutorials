@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come estrarre allegati e-mail nidificati utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -188,11 +183,3 @@ Agisci oggi stesso e inizia a implementare queste soluzioni nelle tue applicazio
 
 5. **Esiste un limite alla dimensione delle email che posso elaborare con questo metodo?**
    - Sebbene Aspose.Email sia robusto, le email di grandi dimensioni potrebbero richiedere strategie di gestione della memoria aggiuntive.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

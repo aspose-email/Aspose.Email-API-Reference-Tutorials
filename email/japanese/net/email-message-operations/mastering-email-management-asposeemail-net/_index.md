@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET でメール管理をマスター: IMAP メールボックスにカスタム フラグを作成、追加、管理する
 
 今日の急速に変化するデジタル世界において、IMAPサーバーを介したメールの効率的な管理は、個人にとっても企業にとっても不可欠です。このチュートリアルでは、Aspose.Email for .NETの機能を活用して、IMAPメールボックス内のメールメッセージにカスタムフラグを作成、追加、管理する方法を解説します。メールワークフローの自動化からシームレスなコミュニケーションの確保まで、このガイドは実用的な例を交えながら、包括的な手順を解説します。
@@ -206,11 +201,3 @@ A5: 訪問 [Aspose.Email .NET ドキュメント](https://reference.aspose.com/e
 - **サポートフォーラム**： [Aspose メールサポート](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET を使用して電子メール管理をマスターし、組織内での電子メールの処理方法を変革しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

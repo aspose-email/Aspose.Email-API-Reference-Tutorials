@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java के साथ SMTP ईमेल भेजने का ट्यूटोरियल
 
 हमारे SMTP क्लाइंट ट्यूटोरियल आपको जावा में Aspose.Email का उपयोग करके प्रोग्रामेटिक रूप से ईमेल भेजने का तरीका दिखाते हैं। ये चरण-दर-चरण मार्गदर्शिकाएँ सरल और जटिल संदेश भेजना, SMTP सर्वर कॉन्फ़िगर करना, सुरक्षित कनेक्शन लागू करना, डिलीवरी सूचनाएँ संभालना और बल्क ईमेल ऑपरेशन बनाना शामिल करती हैं। प्रत्येक ट्यूटोरियल में सामान्य ईमेल भेजने के परिदृश्यों के लिए व्यावहारिक जावा कोड उदाहरण शामिल हैं, जो आपको ऐसे एप्लिकेशन बनाने में मदद करते हैं जो पेशेवर सुविधाओं और उचित सर्वर कॉन्फ़िगरेशन के साथ ईमेल संदेश विश्वसनीय रूप से वितरित कर सकते हैं।
@@ -165,11 +160,3 @@ Aspose.Email का उपयोग करके .NET SMTP क्लाइंट
 - [Aspose.ईमेल फोरम](https://forum.aspose.com/c/email)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용하여 Exchange 서버에서 작업 관리 마스터하기
 
 오늘날처럼 빠르게 변화하는 비즈니스 환경에서 효율적인 작업 관리는 생산성 유지와 목표 달성에 매우 중요합니다. Microsoft Exchange와 같은 이메일 서버와 프로그래밍 방식으로 상호 작용하는 기능을 활용하면 작업 관리 역량을 크게 향상시킬 수 있습니다. 이 튜토리얼에서는 강력한 Aspose.Email Java 라이브러리를 사용하여 Exchange 클라이언트 인스턴스를 생성하고, 작업 시간대를 설정하고, 특정 상태에 따라 작업을 검색하는 등의 방법을 안내합니다. 이러한 기능을 활용하면 워크플로를 원활하게 자동화할 수 있습니다.
@@ -199,11 +194,3 @@ Aspose.Email에서 제공하는 추가 기능을 살펴보고 프로젝트에 �
 
 2. **내 프로젝트에 Aspose.Email을 어떻게 설정하나요?**  
    Maven 종속성을 추가하세요 `pom.xml` 위에 설명한 대로 환경을 구성하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

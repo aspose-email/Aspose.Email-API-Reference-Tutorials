@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления файлами MBOX с помощью Aspose.Email для .NET
 
 ## Введение
@@ -192,11 +187,3 @@ A5: Проверьте [Форум поддержки Aspose](https://forum.aspo
 - **Бесплатная пробная версия**: Тестируйте функции с помощью бесплатной пробной версии [здесь](https://releases.aspose.com/email/net/).
 - **Временная лицензия**: Получить временную лицензию на комплексное тестирование [здесь](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Посетите [Форум поддержки Aspose](https://forum.aspose.com/c/email/10) за помощь.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

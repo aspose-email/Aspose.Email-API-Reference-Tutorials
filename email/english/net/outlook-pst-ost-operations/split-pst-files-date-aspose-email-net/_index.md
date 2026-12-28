@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guide to Splitting PST Files by Date Using Aspose.Email for .NET
 
 ## Introduction
@@ -197,11 +192,3 @@ For further exploration, consider experimenting with additional query criteria o
 - [Support Forum](https://forum.aspose.com/c/email/10)
 
 Embark on your journey to efficient email management with Aspose.Email for .NET today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

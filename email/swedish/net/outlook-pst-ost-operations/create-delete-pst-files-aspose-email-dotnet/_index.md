@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och tar bort PST-filer med Aspose.Email för .NET: En komplett guide
 
 ## Introduktion
@@ -193,11 +188,3 @@ A: Ja, Aspose.Email stöder olika format och kan fungera tillsammans med populä
 - **Gratis provperiod**Testa Aspose.Email gratis med en testperiod från [här](https://releases.aspose.com/email/net/).
 - **Tillfällig licens**Ansök om tillfällig licens på [den här länken](https://purchase.aspose.com/temporary-license/).
 - **Supportforum**Vid frågor eller problem, besök [Aspose e-postsupportforum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

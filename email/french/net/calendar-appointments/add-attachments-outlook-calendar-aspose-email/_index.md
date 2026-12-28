@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ajouter des pièces jointes aux événements du calendrier Outlook avec Aspose.Email pour .NET
 
 ## Introduction
@@ -168,11 +163,3 @@ Aspose.Email prend en charge différents clients de messagerie, mais leurs fonct
 - **Soutien**: [Forum de messagerie Aspose](https://forum.aspose.com/c/email/10)
 
 Explorez ces ressources pour obtenir une assistance et des informations supplémentaires lorsque vous implémentez cette solution dans vos applications !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

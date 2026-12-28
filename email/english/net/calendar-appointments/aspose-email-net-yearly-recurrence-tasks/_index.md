@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Email .NET: Creating Yearly Recurring Tasks
 
 Welcome to the comprehensive guide on creating yearly recurring tasks using Aspose.Email for .NET. This tutorial is designed for both seasoned developers and beginners, providing clear instructions and code examples to help you implement recurring tasks in your applications.
@@ -173,11 +168,3 @@ Ready to implement this solution? Try it out in your next project!
 - **Temporary License**: Request here [Temporary License](https://purchase.aspose.com/temporary-license/)
 
 Embrace the power of Aspose.Email for .NET to streamline your task management processes and enhance productivity in your applications. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

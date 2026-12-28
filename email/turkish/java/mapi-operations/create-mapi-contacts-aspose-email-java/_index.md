@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Kullanarak Java'da MAPI Kişileri Nasıl Oluşturulur: Adım Adım Kılavuz
 
 ## giriiş
@@ -178,11 +173,3 @@ public static void createPstAndAddContacts(MapiContact[] contacts) {
 1. **CRM Sistemleri:** Müşteri ilişkileri yönetimi yazılımında iletişim oluşturmayı otomatikleştirin.
 2. **E-posta İstemcileri:** Güçlü iletişim yönetimi özelliklerini entegre ederek e-posta istemcilerinizi geliştirin.
 3. **Adres Defteri Senkronizasyonu:** Bu işlevi kullanarak kişileri farklı platformlar ve cihazlar arasında senkronize edebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

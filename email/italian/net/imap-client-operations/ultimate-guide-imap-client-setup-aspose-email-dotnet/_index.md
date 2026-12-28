@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guida completa: configurazione di un client IMAP con Aspose.Email per .NET
 
 ## Introduzione
@@ -198,11 +193,3 @@ A5: Sì, supporta vari protocolli che possono interagire con più provider di se
 - **Forum di supporto**: [Fai domande](https://forum.aspose.com/c/email/10)
 
 Speriamo che questa guida ti aiuti a implementare e gestire le email in modo efficiente utilizzando Aspose.Email per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

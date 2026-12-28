@@ -10,12 +10,6 @@ url: /de/java/customizing-email-headers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # So fügen Sie Header in Java-E-Mails mit Aspose.Email hinzu
 
 E-Mail-Header sind das unsichtbare Rückgrat jeder Nachricht und teilen Mail-Servern und -Clients *mit, wer sie gesendet hat, wie sie geroutet werden soll und wie sie behandelt werden soll*. Wenn Sie **Header zu einer Java-E-Mail hinzufügen** müssen – sei es, um die Zustellbarkeit zu verbessern, Tracking-Daten einzufügen oder Unternehmensstandards zu erfüllen – bietet Aspose.Email für Java eine saubere, programmatische Möglichkeit, dies zu tun. In diesem Tutorial führen wir Sie durch die gängigsten Szenarien, vom Setzen standardisierter Felder wie `Priority` bis zum Einfügen benutzerdefinierter `X‑`-Header und sogar dem Anwenden von DKIM-Signaturen.
@@ -118,11 +112,3 @@ A: Technisch gibt es keine, aber halten Sie die Gesamtabmessungen vernünftig (u
 **Last Updated:** 2026-03-31  
 **Tested With:** Aspose.Email for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

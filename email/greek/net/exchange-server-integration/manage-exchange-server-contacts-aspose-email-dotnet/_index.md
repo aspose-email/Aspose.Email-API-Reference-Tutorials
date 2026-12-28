@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Διαχειριστείτε αποτελεσματικά τις επαφές του Exchange Server με το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -187,11 +182,3 @@ catch (Exception ex)
 
 ### Κάλεσμα για δράση
 Είστε έτοιμοι να βελτιώσετε τις διαδικασίες διαχείρισης επαφών σας; Δοκιμάστε να εφαρμόσετε αυτές τις λύσεις σήμερα και δείτε πώς το Aspose.Email για .NET μπορεί να μεταμορφώσει τη ροή εργασίας σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

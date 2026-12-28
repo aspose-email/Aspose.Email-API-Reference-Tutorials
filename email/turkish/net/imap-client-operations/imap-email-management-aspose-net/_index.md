@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET ile IMAP E-posta Yönetiminde Uzmanlaşma: Posta Kutusu Bilgilerini Bağlayın ve Alın
 
 ## giriiş
@@ -166,11 +161,3 @@ Daha ileri götürmeye hazır mısınız? Bu çözümleri projelerinize uygulama
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kaynakları inceleyerek Aspose.Email'in yeteneklerini daha derinlemesine inceleyebilir ve e-posta yönetimi çözümlerinizde tüm potansiyelinden yararlanabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

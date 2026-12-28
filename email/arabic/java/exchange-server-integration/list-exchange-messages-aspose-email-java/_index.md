@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إدراج رسائل Exchange باستخدام Aspose.Email لـ Java: دليل شامل
 
 ## مقدمة
@@ -199,11 +194,3 @@ ExchangeMessageInfoCollection sentMessages = client.listMessages(sentItemsUri);
 - **منتدى الدعم**: [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
 
 ابدأ رحلتك مع Aspose.Email لـ Java لتبسيط إدارة البريد الإلكتروني.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

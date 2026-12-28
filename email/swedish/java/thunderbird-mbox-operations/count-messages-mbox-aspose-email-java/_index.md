@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Räkna meddelanden i MBOX-filen med Aspose.Email Java: En omfattande guide
 
 ## Introduktion
@@ -145,11 +140,3 @@ A5: Utforska ytterligare metoder som tillhandahålls av `MboxrdStorageReader` at
 - **Gratis provperiod**: [Aspose Email Gratis provperiod](https://releases.aspose.com/email/java/)
 - **Tillfällig licens**: [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose Forum Support](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creazione di attività MAPI ricorrenti annuali utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -137,11 +132,3 @@ Ora hai imparato come creare e salvare attività MAPI con ricorrenza annuale uti
    - Ricontrolla il tuo `DayOfMonth` E `MonthOfYear` impostazioni per garantire che corrispondano alla pianificazione prevista.
 5. **Dove posso trovare altre risorse su MapiTasks?**
    - Visita il [Documentazione di Aspose.Email](https://reference.aspose.com/email/net/) per guide complete e riferimenti API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

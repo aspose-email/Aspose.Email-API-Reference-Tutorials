@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizar archivos adjuntos de correo electrónico con Aspose.Email para .NET
 ## Cómo agregar varios archivos adjuntos a un correo electrónico usando Aspose.Email para .NET
 ### Introducción
@@ -147,11 +142,3 @@ R: El límite práctico depende de su entorno, pero generalmente es aconsejable 
 - **Prueba gratuita**: [Descargar versión gratuita](https://releases.aspose.com/email/net/)
 - **Licencia temporal**: [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

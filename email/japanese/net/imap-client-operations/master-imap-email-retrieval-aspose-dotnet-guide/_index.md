@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET で IMAP メール取得をマスターする: ステップバイステップガイド
 
 ## 導入
@@ -171,11 +166,3 @@ A5: 必要なデータのみを取得し、フィルターを使用して結果�
 - **サポートフォーラム**： [Aspose メールサポート](https://forum.aspose.com/c/email/10) 
 
 これらのリソースがあれば、.NET プロジェクトで Aspose.Email を使い始める準備が整います。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تعيين ترميز النص الافتراضي باستخدام Aspose.Email في .NET: دليلك الكامل
 
 ## مقدمة
@@ -180,11 +175,3 @@ msg.Save(fileName + "SetDefaultTextEncoding_out.msg", SaveOptions.DefaultMsg);
 - **رخصة مؤقتة:** [الحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 
 باتباع هذا الدليل، أصبحتَ الآن جاهزًا تمامًا لتنفيذ وتحسين ترميز النصوص في تطبيقات البريد الإلكتروني لديك باستخدام Aspose.Email لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

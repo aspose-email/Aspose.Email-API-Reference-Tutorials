@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการดึงความสามารถของเซิร์ฟเวอร์ SMTP โดยใช้ Aspose.Email สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -187,11 +182,3 @@ catch (Exception ex)
 - **เอกสารประกอบ**:สำรวจคำแนะนำที่ครอบคลุมและการอ้างอิง API ได้ที่ [เอกสารประกอบอีเมล Aspose](https://reference-aspose.com/email/net/).
 - **ดาวน์โหลด Aspose.Email สำหรับ .NET**: เข้าถึงเวอร์ชั่นล่าสุดได้จาก [หน้าเผยแพร่](https://releases-aspose.com/email/net/).
 - **ซื้อใบอนุญาต**:รับใบอนุญาตของคุณผ่านทาง [พอร์ทัลการซื้อ Aspose](https://purchase-aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して Exchange Web サービスに接続し、構成を読み取る方法
 
 ## 導入
@@ -196,11 +191,3 @@ Aspose.Email を EWS と共に使用する場合、アプリケーションの�
 - **購入**フル機能のライセンスを購入する [購入ページ](https://purchase.aspose.com/buy)
 - **無料トライアル**無料トライアルでぜひお試しください。 [Aspose ダウンロード](https://releases.aspose.com/email/net/)
 - **一時ライセンス**より広範なテストのために Aspose の Web サイトから入手してください
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

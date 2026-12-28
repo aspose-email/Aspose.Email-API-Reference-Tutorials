@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизируйте ежедневные повторяющиеся задачи с помощью Aspose.Email для .NET
 
 ## Введение
@@ -205,11 +200,3 @@ task.Save(@"YOUR_OUTPUT_DIRECTORY\SetRecurrenceEveryDayInterval_out.msg", TaskSa
 
 4. **Что делать, если мои задачи не сохраняются корректно в Outlook?**
    Убедитесь, что ваш клиент Outlook поддерживает задачи MAPI, и проверьте правильность пути к файлу при сохранении.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

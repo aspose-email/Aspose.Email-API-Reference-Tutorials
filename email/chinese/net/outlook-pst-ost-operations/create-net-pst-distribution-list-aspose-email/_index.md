@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email 创建 .NET PST 分发列表：分步指南
 
 ## 介绍
@@ -150,11 +145,3 @@ using (PersonalStorage pst = PersonalStorage.Create(path, FileFormatVersion.Unic
 - **支持**：访问 [Aspose 论坛](https://forum.aspose.com/c/email/10) 获得更多帮助。
 
 有了本指南，您应该能够使用 Aspose.Email for .NET 实现 PST 分发列表。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

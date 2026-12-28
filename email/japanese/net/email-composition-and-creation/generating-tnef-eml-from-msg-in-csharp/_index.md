@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#でMSGからTNEF EMLを生成する
-
 
 ## 導入
 
@@ -105,11 +98,3 @@ Aspose.Email for .NET は、.NET Framework だけでなく、.NET Core や .NET 
 
 ### 5. さらに詳しいドキュメントはどこで入手できますか?
 詳細なAPIドキュメントはAspose.Email for .NETでご覧いただけます。 [ここ](https://reference。aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

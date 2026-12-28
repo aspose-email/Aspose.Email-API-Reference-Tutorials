@@ -52,11 +52,6 @@ url: /el/java/email-message-operations/load-display-eml-emails-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να φορτώσετε και να εμφανίσετε email σε μορφή EML χρησιμοποιώντας το Aspose.Email για Java
 
 ## Εισαγωγή
@@ -262,12 +257,3 @@ System.out.println("HtmlBodyText: " + message.getHtmlBodyText());
 - [Εξαγωγή Κειμένου Σώματος HTML από Emails χρησιμοποιώντας Aspose.Email για Java](/email/java/message-formatting-customization/mastering-email-html-extraction-aspose-java/)
 - [Ανάγνωση αρχείου eml java και έλεγχος συνημμένων με Aspose.Email](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
 - [Μετατροπή EML σε MSG χρησιμοποιώντας Aspose.Email για Java: Ολοκληρωμένος Οδηγός](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

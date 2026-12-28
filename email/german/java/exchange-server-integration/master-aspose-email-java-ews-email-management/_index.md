@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java meistern: Effizientes E-Mail-Management mit EWS
 
 ## Einführung
@@ -184,11 +179,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Email für Java eine Ve
 - Kostenlose Testversion: [Temporäre Lizenz und Testversionen](https://releases.aspose.com/email/java/)
 - Temporäre Lizenz: [Beantragen Sie eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - Unterstützung: [Aspose Forum](https://forum.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

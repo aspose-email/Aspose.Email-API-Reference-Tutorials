@@ -49,10 +49,6 @@ url: /nl/java/attachments-handling/mastering-attachment-manipulation-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # MSG-bijlagen invoegen & vervangen met Aspose.Email Java: een uitgebreide gids
 
 E‑mailworkflows die afhankelijk zijn van Outlook *.MSG*-bestanden hebben vaak programmeerbare controle nodig over ingesloten bijlagen. Of je nu een geautomatiseerde archiveringsservice bouwt of een compliance‑gedreven berichtgenerator, **hoe een bijlage in te voegen** en **hoe een bijlage te vervangen** zijn essentiële vaardigheden. Deze tutorial laat je stap voor stap zien hoe je een nieuwe bijlage toevoegt en een bestaande vervangt met Aspose.Email voor Java, met real‑world scenario’s, prestatietips en veelvoorkomende valkuilen.
@@ -288,11 +284,3 @@ Verdiep je verder door verschillende e‑mailformaten als bijlage te proberen en
 - [How to extract attachments from msg files using Aspose.Email for Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
 - [Automate Outlook MSG Creation in Java with Aspose.Email: A Complete Guide](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
 - [How to Load and Parse Outlook MSG Files Using Aspose.Email for Java: A Comprehensive Guide](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

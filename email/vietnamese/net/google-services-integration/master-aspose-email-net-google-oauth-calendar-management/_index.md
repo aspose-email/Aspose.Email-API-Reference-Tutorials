@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Email .NET cho Google OAuth và Quản lý Lịch
 
 ## Giới thiệu
@@ -193,11 +188,3 @@ Hướng dẫn này bao gồm thiết lập Aspose.Email cho .NET, triển khai 
 ## Tài nguyên
 - **Tài liệu:** [Tài liệu Email Aspose](https://reference.aspose.com/email/net/)
 - **Tải xuống:** [Ghi chú phát hành Email Aspose](https://downloads.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

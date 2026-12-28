@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Task Management on Exchange Server Using Aspose.Email for .NET
 
 Managing tasks effectively is essential in any business setting, especially when handling extensive email communication and scheduling. This comprehensive guide will demonstrate how to use Aspose.Email for .NET to streamline task management on an Exchange server.
@@ -181,11 +176,3 @@ Ready to implement these solutions? Head over to [Aspose’s documentation](http
 - **Free Trial**: Start with a free trial to evaluate features at [this link](https://releases.aspose.com/email/net/).
 - **Temporary License**: Obtain a temporary license for extended testing from [here](https://purchase.aspose.com/temporary-license/).
 - **Support**: Need help? Join the Aspose community forums or contact support directly.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

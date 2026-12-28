@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java और MAPI संदेशों का उपयोग करके ईमेल में इंटरैक्टिव पोल कैसे बनाएं
 
 ## परिचय
@@ -184,11 +179,3 @@ Aspose.Email का उपयोग करते समय, इष्टतम �
 - **समर्थन और सामुदायिक मंच**: [Aspose ईमेल समर्थन](https://forum.aspose.com/c/email/10)
 
 Java के लिए Aspose.Email का लाभ उठाकर, आप ऐसे इंटरैक्टिव और आकर्षक ईमेल संचार बना सकते हैं जो परिणाम देते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

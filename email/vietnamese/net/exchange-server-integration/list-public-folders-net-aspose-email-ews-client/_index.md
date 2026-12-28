@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách liệt kê các thư mục công khai trong .NET bằng cách sử dụng Aspose.Email's EWS Client
 
 ## Giới thiệu
@@ -175,11 +170,3 @@ Sẵn sàng triển khai các giải pháp này? Hãy thử mã trên hệ thố
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Hãy bắt đầu quản lý thư mục công cộng của bạn một cách dễ dàng bằng Aspose.Email cho .NET và tăng năng suất làm việc ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

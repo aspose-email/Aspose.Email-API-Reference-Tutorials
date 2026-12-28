@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 连接到 IMAP 服务器：完整指南
 ## 介绍
 以编程方式管理电子邮件可能是一项艰巨的任务，尤其是在处理服务器连接时。然而，使用合适的工具，您可以高效、安全地简化电子邮件管理任务。本教程将指导您使用 .NET 中强大的 Aspose.Email 库连接到 IMAP 服务器。
@@ -120,11 +115,3 @@ Aspose.Email 的 IMAP 功能可以在各种场景中使用：
 - **临时执照**： [获取临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/email/10)
 有了这份全面的指南，您现在就可以使用 Aspose.Email 在 .NET 项目中实现 IMAP 服务器连接了。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

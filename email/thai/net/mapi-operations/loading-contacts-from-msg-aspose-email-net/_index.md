@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีโหลดรายชื่อติดต่อจากไฟล์ MSG โดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -141,11 +136,3 @@ MapiContact mapiContact = (MapiContact)msg.ToMapiMessageItem();
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/email/10)
 
 หากปฏิบัติตามคำแนะนำที่ครอบคลุมนี้ คุณก็พร้อมที่จะบูรณาการ Aspose.Email สำหรับ .NET เข้ากับแอปพลิเคชันของคุณและใช้ประโยชน์จากคุณสมบัติอันแข็งแกร่งของมัน ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

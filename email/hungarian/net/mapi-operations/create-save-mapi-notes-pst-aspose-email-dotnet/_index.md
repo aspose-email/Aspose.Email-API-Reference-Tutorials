@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI-jegyzetek létrehozása és mentése PST-fájlokba az Aspose.Email for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -172,11 +167,3 @@ Készen állsz arra, hogy továbbfejleszd a képességeidet? Vezesd be ezt a meg
 - **Támogatási fórum**: [Csatlakozz a beszélgetéshez](https://forum.aspose.com/c/email/10)
 
 Most már rendelkezel a szükséges tudással ahhoz, hogy az Aspose.Email for .NET segítségével kezelhesd a MAPI jegyzeteket PST fájlokban. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

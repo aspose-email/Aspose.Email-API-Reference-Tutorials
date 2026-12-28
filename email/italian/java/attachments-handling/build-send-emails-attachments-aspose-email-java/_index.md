@@ -74,11 +74,6 @@ url: /it/java/attachments-handling/build-send-emails-attachments-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Invia Email HTML Java con Allegati Utilizzando Aspose.Email
 
 ## Introduzione
@@ -287,11 +282,3 @@ Adesso hai un flusso di lavoro completo e pronto per la produzione per **send HT
 - [Come Inviare Email Usando Aspose.Email in Java: Guida Completa per Operazioni del Client SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [Padroneggiare Aspose.Email Java: Impostare Header Email Personalizzati e Inviare Email Usando SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [Come Estrarre Allegati Email da Messaggi Email Usando Aspose.Email per Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Keamanan Email dan Tanda Tangan
-
 
 ## Perkenalan
 
@@ -28,16 +21,7 @@ Tutorial keamanan email membahas seluk-beluk penerapan fitur keamanan email meng
 
 Tutorial tanda tangan email berfokus pada pemberian kemampuan kepada pengembang untuk membuat dan mengelola tanda tangan email yang dipersonalisasi menggunakan Aspose.Email untuk .NET. Pengembang dapat mengeksplorasi teknik untuk memasukkan elemen pencitraan merek, informasi kontak, dan pernyataan sanggahan dalam tanda tangan email. Tutorial ini menawarkan petunjuk langkah demi langkah tentang cara menyiapkan templat tanda tangan email, menyematkan gambar dan tautan, serta mengotomatiskan penyisipan tanda tangan. Aspose.Email untuk .NET menyederhanakan pengelolaan tanda tangan email, sehingga pengembang dapat menyempurnakan aplikasi mereka dengan pencitraan merek email yang profesional dan konsisten.
 
-
 ## Tutorial Keamanan Email dan Tanda Tangan
 
 ### [Menandatangani Email dengan DKIM menggunakan Kode C#](./signing-emails-with-dkim-using-csharp-code/)
 Pelajari cara mengamankan email dengan DKIM menggunakan C# & Aspose.Email untuk .NET. Panduan langkah demi langkah dengan kode sumber. Tingkatkan kepercayaan & keaslian email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

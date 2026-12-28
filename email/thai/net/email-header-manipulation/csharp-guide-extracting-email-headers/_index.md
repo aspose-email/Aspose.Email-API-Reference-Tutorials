@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # คู่มือ C# - การแยกส่วนหัวอีเมล
-
 
 คุณเคยสงสัยไหมว่าจะดึงข้อมูลส่วนหัวอีเมลโดยใช้ C# ได้อย่างไร ส่วนหัวอีเมลประกอบด้วยข้อมูลอันมีค่าเกี่ยวกับผู้ส่ง ผู้รับ หัวเรื่อง และรายละเอียดอื่นๆ อีกมากมาย ในคู่มือนี้ เราจะแนะนำคุณทีละขั้นตอนในการดึงข้อมูลส่วนหัวอีเมลโดยใช้ไลบรารี Aspose.Email for .NET ที่มีประสิทธิภาพ ไลบรารีนี้มีคุณสมบัติครบถ้วนสำหรับการทำงานกับอีเมลในแอปพลิเคชัน .NET ของคุณ
 
@@ -171,11 +164,3 @@ if (subject.Contains("urgent"))
 ### ฉันสามารถเข้าถึงเอกสาร Aspose.Email และดาวน์โหลดไลบรารีได้ที่ไหน
 
 คุณสามารถหาเอกสารประกอบได้ที่ [https://reference.aspose.com/อีเมล/เน็ต/](https://reference.aspose.com/email/net/). หากต้องการดาวน์โหลดไลบรารี กรุณาไปที่ [https://releases.aspose.com/อีเมล/เน็ต/](https://releases-aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

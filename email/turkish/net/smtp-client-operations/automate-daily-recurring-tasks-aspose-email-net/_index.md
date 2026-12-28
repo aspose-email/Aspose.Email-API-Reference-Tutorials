@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile Günlük Tekrarlayan Görevleri Otomatikleştirin
 
 ## giriiş
@@ -205,11 +200,3 @@ Bunu uygulamaya koymaya hazır mısınız? Bir sonraki projenizde günlük tekra
 
 4. **Outlook'ta görevlerim doğru şekilde kaydedilmiyorsa ne yapmalıyım?**
    Outlook istemcinizin MAPI görevlerini desteklediğinden emin olun ve kaydederken dosya yolunun doğru olduğundan emin olun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

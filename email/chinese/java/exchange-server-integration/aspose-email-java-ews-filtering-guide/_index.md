@@ -44,11 +44,6 @@ url: /zh/java/exchange-server-integration/aspose-email-java-ews-filtering-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 精通 Aspose.Email Java 与 EWS 的邮件过滤：完整指南
 
 ## 介绍
@@ -226,15 +221,6 @@ SearchFilter.Or 合并过滤器，使任意一个条件匹配即可。
 - [如何使用 Aspose.Email for Java 创建 EWSClient 实例：Exchange Server 集成指南](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [如何使用 Aspose.Email Java 从 Exchange Server 下载邮件](/email/java/exchange-server-integration/aspose-email-java-exchange-server-download/)
 - [使用 Aspose.Email for Java 管理 EWS 邮箱信息：完整指南](/email/java/exchange-server-integration/manage-ews-mailbox-info-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.email.MailQueryBuilder;

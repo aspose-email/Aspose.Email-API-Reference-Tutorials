@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la gestion du calendrier Gmail avec Aspose.Email .NET : récupération des jetons d'accès et suppression automatique
 
 ## Introduction
@@ -166,11 +161,3 @@ Découvrez les fonctionnalités supplémentaires offertes par Aspose.Email pour 
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 En suivant ce guide, vous serez bien équipé pour exploiter la puissance d'Aspose.Email pour .NET et optimiser vos tâches de gestion Gmail. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

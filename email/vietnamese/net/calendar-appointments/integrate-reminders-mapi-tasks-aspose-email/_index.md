@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ lời nhắc tác vụ MAPI với Aspose.Email cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -139,11 +134,3 @@ Khám phá thêm các tính năng của Aspose.Email cho .NET và cân nhắc t�
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
 
 Hãy bắt đầu hành trình nâng cao khả năng quản lý tác vụ với Aspose.Email cho .NET ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailberichten laden en opslaan als MHTML met Aspose.Email voor .NET
 
 ## Invoering
@@ -181,11 +176,3 @@ Om uw kennis verder te vergroten, kunt u de aanvullende functies van Aspose.Emai
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Verken deze bronnen om uw begrip te verdiepen en uw implementatie van Aspose.Email voor .NET te verbeteren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

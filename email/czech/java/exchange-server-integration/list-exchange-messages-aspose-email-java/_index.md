@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zobrazit seznam zpráv Exchange pomocí Aspose.Email pro Javu: Kompletní průvodce
 
 ## Zavedení
@@ -199,11 +194,3 @@ Rozhodně. Ujistěte se, že je adresa URL serveru aktualizována tak, aby odrá
 - **Fórum podpory**: [Podpora e-mailem od Aspose](https://forum.aspose.com/c/email/10)
 
 Začněte svou cestu s Aspose.Email pro Javu a zefektivnite správu e-mailů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

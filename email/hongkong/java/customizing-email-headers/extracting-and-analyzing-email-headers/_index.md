@@ -15,12 +15,6 @@ url: /zh-hant/java/customizing-email-headers/extracting-and-analyzing-email-head
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Email 提取電子郵件標頭 – Java 教程
 
 ## 使用 Aspose.Email 提取與分析電子郵件標頭的簡介
@@ -147,11 +141,3 @@ A: 當然可以。此函式庫的 API 完全程式化，讓您能將標頭提取
 **最後更新：** 2026-04-05  
 **測試環境：** Aspose.Email for Java 23.12 (latest at time of writing)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

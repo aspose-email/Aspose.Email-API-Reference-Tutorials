@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение извлечения электронной почты IMAP с помощью Aspose.Email .NET: пошаговое руководство
 
 ## Введение
@@ -171,11 +166,3 @@ A5: Извлекайте только необходимые данные, ис�
 - **Форум поддержки**: [Поддержка по электронной почте Aspose](https://forum.aspose.com/c/email/10) 
 
 С этими ресурсами вы хорошо подготовлены к использованию Aspose.Email для ваших .NET проектов. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

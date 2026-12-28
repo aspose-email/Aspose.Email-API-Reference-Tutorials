@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 .NET에서 MAPI 메시지 속성 마스터하기: 단계별 가이드
 
 ## 소개
@@ -191,11 +186,3 @@ mapiMsg.Save("output_message.msg");
 - **무료 체험:** [무료 체험판으로 시작하세요](https://releases.aspose.com/email/net/)
 - **임시 면허:** [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - **지원하다:** [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

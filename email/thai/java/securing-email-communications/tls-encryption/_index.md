@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเข้ารหัส TLS ด้วย Aspose.Email
-
 
 ในคู่มือฉบับสมบูรณ์นี้ เราจะแนะนำคุณเกี่ยวกับขั้นตอนการใช้งานการเข้ารหัส TLS (Transport Layer Security) โดยใช้ Aspose.Email for Java API ที่หลากหลาย การเข้ารหัส TLS ช่วยให้การสื่อสารทางอีเมลมีความปลอดภัยและเป็นส่วนตัว ช่วยปกป้องข้อมูลสำคัญของคุณ
 
@@ -87,11 +80,3 @@ TLS (Transport Layer Security) คือโปรโตคอลการเข�
 ---
 
 คู่มือทีละขั้นตอนนี้ซึ่งประกอบไปด้วยตัวอย่างโค้ดต้นฉบับและคำถามที่พบบ่อย ควรช่วยให้คุณใช้การเข้ารหัส TLS กับ Aspose.Email สำหรับ Java ได้อย่างง่ายดาย ปกป้องการสื่อสารทางอีเมลของคุณด้วยการรักษาความปลอดภัยที่แข็งแกร่งที่มอบให้โดยการเข้ารหัส TLS
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

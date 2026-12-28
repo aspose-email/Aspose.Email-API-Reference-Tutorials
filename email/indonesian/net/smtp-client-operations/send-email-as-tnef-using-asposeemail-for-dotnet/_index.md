@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengirim Email sebagai TNEF Menggunakan Aspose.Email untuk .NET: Panduan Pengembang
 
 ## Perkenalan
@@ -184,11 +179,3 @@ Anda kini telah menguasai pengiriman email sebagai TNEF dengan Aspose.Email untu
 - **Lisensi Sementara**: Dapatkan lisensi sementara melalui [Halaman Lisensi Sementara Aspose](https://purchase.aspose.com/temporary-license/)
 
 Siap untuk mencobanya? Menerapkan solusi ini dalam proyek Anda akan meningkatkan cara Anda menangani komunikasi email, memastikan konten yang kaya tersampaikan secara akurat dan efektif.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

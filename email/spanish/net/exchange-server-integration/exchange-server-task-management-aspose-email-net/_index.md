@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Administración de tareas maestras en Exchange Server con Aspose.Email para .NET
 
 Gestionar tareas eficazmente es esencial en cualquier entorno empresarial, especialmente al gestionar una gran cantidad de correos electrónicos y programarlos. Esta guía completa le mostrará cómo usar Aspose.Email para .NET para optimizar la gestión de tareas en un servidor Exchange.
@@ -176,11 +171,3 @@ Siguiendo esta guía, ha aprendido a administrar tareas en un servidor Exchange 
 - **Prueba gratuita**:Comience con una prueba gratuita para evaluar las funciones en [este enlace](https://releases.aspose.com/email/net/).
 - **Licencia temporal**:Obtener una licencia temporal para realizar pruebas extendidas de [aquí](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**¿Necesitas ayuda? Únete a los foros de la comunidad de Aspose o contacta directamente con el soporte.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

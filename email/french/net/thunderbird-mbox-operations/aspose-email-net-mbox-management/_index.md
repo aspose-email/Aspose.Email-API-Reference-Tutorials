@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la gestion des fichiers MBOX avec Aspose.Email pour .NET
 
 ## Introduction
@@ -192,11 +187,3 @@ A5 : Vérifiez le [Forum d'assistance Aspose](https://forum.aspose.com/c/email/1
 - **Essai gratuit**: Testez les fonctionnalités avec un essai gratuit [ici](https://releases.aspose.com/email/net/).
 - **Licence temporaire**:Obtenir une licence temporaire pour des tests complets [ici](https://purchase.aspose.com/temporary-license/).
 - **Soutien**: Visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10) pour obtenir de l'aide.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

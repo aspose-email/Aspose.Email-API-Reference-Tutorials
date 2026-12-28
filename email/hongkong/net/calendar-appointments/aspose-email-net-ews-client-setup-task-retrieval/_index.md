@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握任務管理
 ## 介紹
 在當今快節奏的工作環境中，高效的任務管理至關重要，尤其是在與 Microsoft Exchange Server 互動時。本教學課程示範如何使用 Aspose.Email for .NET 自動擷取任務，具體方法是設定 EWS 用戶端並根據特定條件取得任務。
@@ -195,11 +190,3 @@ Aspose.Email 的 EWS 用戶端可用於各種場景：
 - [下載](https://releases.aspose.com/email/net/)
 - [購買](https://purchase.aspose.com/buy)
 - [免費試用](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

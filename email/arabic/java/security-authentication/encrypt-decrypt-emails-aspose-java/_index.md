@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تشفير وفك تشفير رسائل البريد الإلكتروني باستخدام Aspose.Email لـ Java
 
 ## مقدمة
@@ -228,11 +223,3 @@ if (dMsg != null && !dMsg.isEncrypted()) {
 في هذا البرنامج التعليمي، تعلمت كيفية تشفير رسائل البريد الإلكتروني وفك تشفيرها باستخدام Aspose.Email لجافا. استكشفت عملية الإعداد، وخطوات التنفيذ المفصلة، والتطبيقات العملية، واعتبارات الأداء. 
 
 لتعزيز مهاراتك بشكل أكبر، حاول دمج هذه الوظائف في تطبيق واقعي أو استكشف الميزات الإضافية التي يوفرها Aspose.Email لـ Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server-verbindingen onder de knie krijgen met Aspose.Email voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -159,11 +154,3 @@ Klaar om te implementeren? [Download Aspose.E-mail](https://releases.aspose.com/
 - [Gratis proefperiode](https://releases.aspose.com/email/net/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

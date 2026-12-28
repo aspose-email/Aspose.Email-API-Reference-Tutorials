@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektivní správa nedoručených e-mailů s Aspose.Email pro .NET
 
 ## Zavedení
@@ -172,11 +167,3 @@ A: Ano, proces můžete automatizovat integrací Aspose.Email do vašich systém
 - [Fórum podpory Aspose](https://forum.aspose.com/c/email/10)
 
 Doufáme, že vám tento tutoriál pomohl. Začněte implementovat Aspose.Email pro .NET ještě dnes a převezměte kontrolu nad procesem správy e-mailů!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

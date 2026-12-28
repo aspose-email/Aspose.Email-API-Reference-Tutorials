@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konfigurowanie klienta IMAP Aspose.Email w języku C#: kompletny przewodnik dla programistów .NET
 
 ## Wstęp
@@ -101,11 +96,3 @@ static void Main()
 {
     using (ImapClient client = new ImapClient("imap.gmail.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

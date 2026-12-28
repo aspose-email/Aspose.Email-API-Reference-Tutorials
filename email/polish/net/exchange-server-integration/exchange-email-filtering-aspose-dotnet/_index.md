@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie filtrowania wiadomości e-mail z uwzględnieniem wielkości liter w środowisku .NET za pomocą Aspose.Email dla serwerów Exchange
 
 ## Wstęp
@@ -173,11 +168,3 @@ Aby jeszcze bardziej rozwinąć swoje umiejętności, zapoznaj się z dodatkowym
 - **Bezpłatna wersja próbna**: [Wypróbuj Aspose.Email](https://releases.aspose.com/email/net/)
 - **Licencja tymczasowa**: [Zapytaj tutaj](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum społeczności Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET'te Ustalaşma: Exchange Görevlerini Kolayca Bağlayın ve Yönetin
 
 ## giriiş
@@ -227,11 +222,3 @@ Büyük miktarda e-posta verisiyle uğraşırken performansı optimize etmek kri
 - Yanıt sürelerini optimize etmek için ağ gecikmesini ve sunucu yükünü izleyin.
 
 Görev yönetimi çözümlerinizin ölçeklenebilirliğini ve güvenilirliğini artırmak için bu uygulamaları uygulayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

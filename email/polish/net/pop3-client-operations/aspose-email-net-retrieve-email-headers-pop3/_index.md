@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak pobrać nagłówki wiadomości e-mail za pomocą Aspose.Email i POP3 w .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -75,11 +70,3 @@ using Aspose.Email.Clients.Pop3;
 // Zainicjuj instancję Pop3Client
 Pop3Client client = new Pop3Client("pop.gmail.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

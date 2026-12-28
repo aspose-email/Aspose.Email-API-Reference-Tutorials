@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة البريد الإلكتروني باستخدام Aspose.Email .NET: دليل شامل لاستخدام ExchangeClient
 
 في عالمنا الرقمي المتسارع، تُعدّ إدارة البريد الإلكتروني بكفاءة أمرًا بالغ الأهمية لزيادة الإنتاجية الشخصية والنجاح المهني. سيوضح لك هذا الدليل كيفية تصفية رسائل البريد الإلكتروني بفعالية باستخدام ميزة ExchangeClient القوية في Aspose.Email لـ .NET.
@@ -196,11 +191,3 @@ messages = client.ListMessages(client.MailboxInfo.InboxUri, query, false);
    - نعم، باستخدام منشئي الاستعلامات مثل `ExchangeQueryBuilder`يمكنك تحديد أنواع المحتوى بما في ذلك إشعارات التسليم.
 5. **ماذا لو تعطل تطبيقي عند الوصول إلى صناديق البريد الكبيرة؟**
    - تأكد من إدارة الذاكرة والتعامل مع الاتصال بكفاءة كما هو موضح في قسم اعتبارات الأداء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

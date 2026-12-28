@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Accessing MAPI Properties in .NET with Aspose.Email: A Comprehensive Guide
 
 ## Introduction
@@ -200,11 +195,3 @@ Yes, manage file operations efficiently and use proper memory management techniq
 ## Resources
 - **Documentation**: [Aspose.Email for .NET Documentation](https://reference.aspose.com/email/net/)
 - **Download**: [Aspose.Email Releases](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

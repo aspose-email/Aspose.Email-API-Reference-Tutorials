@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在.NET中使用Aspose.Email加载电子邮件时保留嵌入的消息格式
 
 ## 介绍
@@ -145,11 +140,3 @@ MailMessage mail = MailMessage.Load(dataDir + "/tnefWithMsgInside.eml");
 - **免费试用**：下载并试用 Aspose.Email 免费试用版 [这里](https://releases。aspose.com/email/net/).
 - **临时执照**：申请临时许可证以探索所有功能 [这里](https://purchase。aspose.com/temporary-license/).
 - **支持**：如有任何疑问或问题，请访问 [支持论坛](https://forum。aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

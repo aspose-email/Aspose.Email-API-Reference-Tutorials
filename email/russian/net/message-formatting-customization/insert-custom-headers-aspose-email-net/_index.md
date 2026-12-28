@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как вставлять пользовательские заголовки в электронные письма с помощью Aspose.Email для .NET: подробное руководство
 
 ## Введение
@@ -176,11 +171,3 @@ eml.Save(outputDir + "/Updated-MessageHeaders_out.eml");
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Это руководство должно предоставить вам все инструменты и знания, необходимые для эффективного управления пользовательскими заголовками в ваших электронных письмах с помощью Aspose.Email для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

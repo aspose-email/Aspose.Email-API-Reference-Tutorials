@@ -61,11 +61,6 @@ url: /ar/java/email-message-operations/aspose-email-java-move-pst-messages-folde
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية نقل مجلدات PST والرسائل باستخدام Aspose.Email Java
 
 إدارة البريد الإلكتروني الفعّالة أمر حيوي عندما تحتاج إلى إعادة تنظيم ملفات PST الكبيرة في Outlook. في هذا الدرس ستتعلم **كيفية نقل pst** المجلدات والرسائل برمجيًا باستخدام Aspose.Email for Java، مما يتيح تنظيفًا تلقائيًا، وترحيلًا، وأرشفةً دون تشغيل Outlook. للحصول على تفاصيل كاملة عن API، راجع [Aspose Email Java Reference](https://reference.aspose.com/email/java/).
@@ -265,17 +260,8 @@ CODE_BLOCK_PLACEHOLDER_19_END
 **تم الاختبار مع:** Aspose.Email for Java 25.4 (JDK 16)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [تحديث جماعي لرسائل PST باستخدام Aspose.Email for Java: دليل شامل](/email/java/outlook-pst-ost-operations/aspose-email-java-bulk-update-pst-messages/)
 - [كيفية استخراج رسائل Outlook PST باستخدام Aspose.Email for Java: دليل كامل](/email/java/outlook-pst-ost-operations/extract-outlook-pst-messages-aspose-email-java/)
 - [نقل الرسائل بين ملفات PST باستخدام Aspose.Email for Java: دليل شامل](/email/java/outlook-pst-ost-operations/transfer-messages-between-pst-files-using-aspose-email-for-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

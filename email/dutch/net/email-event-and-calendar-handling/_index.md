@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efficiënte verwerking van e-mailgebeurtenissen en agenda's
-
 
 ## Invoering
 
@@ -40,11 +33,3 @@ Leer hoe u de status van deelnemers aan afspraken kunt beheren met C# en Aspose.
 Leer hoe u Aspose.Email voor .NET gebruikt om concept-e-mails met afspraakverzoeken te maken in C#. Verbeter de zakelijke communicatie en efficiëntie.
 ### [ProdID wijzigen in ICS-bestanden met C#](./altering-prodid-in-ics-files-with-csharp/)
 Leer hoe u ProdID's in ICS-bestanden kunt wijzigen met C# en Aspose.Email voor .NET. Stapsgewijze handleiding en code. Zorg voor data-integriteit en compatibiliteit. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

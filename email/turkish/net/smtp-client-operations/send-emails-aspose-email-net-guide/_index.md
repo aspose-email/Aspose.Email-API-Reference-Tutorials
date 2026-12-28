@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET Kullanarak E-posta Nasıl Gönderilir: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -174,11 +169,3 @@ Bir sonraki adım olarak Aspose.Email'in daha gelişmiş özelliklerini keşfetm
 - **Ücretsiz Deneme:** [Aspose Email .NET'i deneyin](https://releases.aspose.com/email/net/)
 - **Geçici Lisans:** [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek:** [Aspose E-posta Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

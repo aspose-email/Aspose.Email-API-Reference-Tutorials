@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí připojení k Exchange Serveru a správy složek pomocí Aspose.Email .NET
 
 ## Zavedení
@@ -211,11 +206,3 @@ Jste připraveni udělat další krok? Zkuste implementovat toto řešení ve sv
 - **Stáhnout**: [Aspose.Emailové zprávy](https://releases.aspose.com/email/net/)
 - **Nákup**: [Koupit Aspose.Email](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**: [Bezplatná zkušební verze Aspose.Email](https://www.aspose.com/purchase/pricing.aspx?id=119)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

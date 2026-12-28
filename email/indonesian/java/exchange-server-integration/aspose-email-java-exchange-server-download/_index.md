@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengunduh Email dari Exchange Server Menggunakan Aspose.Email Java
 
 ## Perkenalan
@@ -177,11 +172,3 @@ Untuk informasi dan dukungan lebih rinci, lihat sumber daya di bawah ini.
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Terapkan solusi ini hari ini dan sederhanakan alur kerja pengelolaan email Anda dengan mudah!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة صناديق بريد Exchange بكفاءة باستخدام Aspose.Email لـ Java: دليل شامل
 
 ## مقدمة
@@ -201,11 +196,3 @@ A5: قم باستيراد Aspose.Email كتبعية، وقم بتكوينه با
 - **شراء:** [شراء Aspose.Email](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية:** [تجارب مجانية لبريد Aspose الإلكتروني](https://releases.aspose.com/email/java/)
 - **رخصة مؤقتة:** [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

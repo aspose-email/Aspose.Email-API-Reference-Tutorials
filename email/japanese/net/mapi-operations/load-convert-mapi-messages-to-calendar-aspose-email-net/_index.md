@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して MAPI メッセージをカレンダー イベントに変換する
 
 ## 導入
@@ -165,11 +160,3 @@ A: [Asposeフォーラム](https://forum.aspose.com/c/email/10) コミュニテ�
 - **無料トライアル**試用版をダウンロードするには [Aspose 無料トライアル](https://releases。aspose.com/email/net/).
 - **一時ライセンス**リクエストはこちら [一時ライセンスページ](https://purchase。aspose.com/temporary-license/).
 - **サポートフォーラム**コミュニティに参加する [Aspose フォーラム](https://forum。aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

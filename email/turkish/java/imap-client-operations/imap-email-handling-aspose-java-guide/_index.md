@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email kullanarak Java'da Verimli IMAP E-posta İşleme: Sayfalandırılmış Alma ve Görüntüleme Kılavuzu
 
 ## giriiş
@@ -166,11 +161,3 @@ Denemeye hazır mısınız? Bugün öğrendiklerinizi bir test projesinde uygula
 - **Ücretsiz Deneme**: [Aspose Ücretsiz Denemeler](https://releases.aspose.com/email/java/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Destek için Aspose Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Различение встроенных и обычных вложений — подход C#
-
 
 ## Введение в различие встроенных и обычных вложений — подход C#
 
@@ -115,11 +108,3 @@ foreach (Attachment attachment in attachments)
 ### Можно ли сохранять обычные вложения в определенном месте на диске?
 
 Конечно! Вы можете сохранять обычные вложения в определенном месте на диске, используя `Save` метод объекта вложения и указание желаемого пути к файлу.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailek kezelése Exchange Serveren az Aspose.Email .NET segítségével
 
 ## Bevezetés
@@ -172,11 +167,3 @@ Fedezze fel az Aspose.Email további funkcióit, például a naptárintegráció
 - **Licencek vásárlása:** Szerezzen állandó jogosítványt a következőn keresztül: [Vásárlási oldal](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió:** Kezdje egy ingyenes próbaverzióval, hogy kiértékelhesse a funkciókat a következő címen: [Ingyenes próbaverziók](https://releases.aspose.com/email/net/).
 - **Ideiglenes engedély:** Kérjen ideiglenes licencet a teljes hozzáféréshez az értékelés idejére.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

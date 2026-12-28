@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie automatyzacji serwera Exchange z Aspose.Email dla Java: Łączenie i archiwizowanie wiadomości e-mail w sposób efektywny
 
 ## Wstęp
@@ -206,11 +201,3 @@ A5: Odwiedź [Forum Aspose](https://forum.aspose.com/c/email/10) aby nawiązać 
 
 - **Dokumentacja**:Przeglądaj szczegółowe przewodniki i odniesienia do API na stronie [Dokumentacja poczty e-mail Aspose](https://reference.aspose.com/email/java/).
 - **Pobierać**: Pobierz najnowszą wersję Aspose.Email z [Wydania](https://releases.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

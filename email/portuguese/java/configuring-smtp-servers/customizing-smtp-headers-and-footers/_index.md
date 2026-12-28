@@ -76,10 +76,6 @@ url: /pt/java/configuring-smtp-servers/customizing-smtp-headers-and-footers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como adicionar rodapé e personalizar cabeçalhos SMTP em Java
 
 ## Introdução
@@ -217,10 +213,3 @@ R: Use as configurações SMTP fornecidas pelo seu provedor de serviço de email
 - [Como adicionar cabeçalhos em email Java com Aspose.Email](/email/java/customizing-email-headers/)
 - [Como enviar emails usando Aspose.Email em Java: Um guia abrangente para operações do cliente SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [Criar e configurar mensagem de email Aspose Email Java](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

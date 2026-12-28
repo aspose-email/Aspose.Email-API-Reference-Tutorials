@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение обработки электронной почты POP3 с помощью Aspose.Email для .NET: подробное руководство
 
 ## Введение
@@ -192,11 +187,3 @@ IList<MailMessage> fetchedMessagesByUidMC = pop3Client.FetchMessages(uniqueIdAr)
 - [Загрузить Aspose.Email для .NET](https://releases.aspose.com/email/net/)
 - [Купить лицензию](https://purchase.aspose.com/buy)
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

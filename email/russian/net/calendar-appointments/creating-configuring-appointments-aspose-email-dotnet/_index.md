@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание и настройка встреч с помощью Aspose.Email .NET: пошаговое руководство
 
 ## Введение
@@ -154,11 +149,3 @@ app.Save(directory + "Appointment.ics", AppointmentSaveFormat.Ics);
 - **Форум поддержки:** [Поддержка по электронной почте Aspose](https://forum.aspose.com/c/email/10)
 
 С этим всеобъемлющим руководством вы теперь готовы использовать мощь Aspose.Email для .NET в своих приложениях. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

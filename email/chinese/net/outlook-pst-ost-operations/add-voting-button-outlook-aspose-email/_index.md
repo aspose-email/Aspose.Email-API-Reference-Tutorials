@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 向 Outlook 电子邮件添加投票按钮
 
 ## 介绍
@@ -165,11 +160,3 @@ mapi.Save(dataDir + "/UpdatedMessage_out.msg");
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 有了这些资源和新技能，您就可以使用 Aspose.Email for .NET 增强您的电子邮件通信功能。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

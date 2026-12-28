@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man implementerar Aspose.Email för Java för att ta bort e-postmeddelanden från Outlook PST-filer
 
 ## Introduktion
@@ -156,11 +151,3 @@ A: Besök Asposes webbplats för att köpa en licens eller begära en tillfälli
 - **Gratis provperiod:** [Aspose Email Gratis Testperioder](https://releases.aspose.com/email/java/)
 - **Tillfällig licens:** [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

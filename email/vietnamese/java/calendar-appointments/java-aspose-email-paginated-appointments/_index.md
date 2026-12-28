@@ -89,11 +89,6 @@ url: /vi/java/calendar-appointments/java-aspose-email-paginated-appointments/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách phân trang các cuộc hẹn trong Java với Aspose.Email
 
 ## Giới thiệu
@@ -353,11 +348,3 @@ while (!pagedAppointmentCol.getLastPage()) {
 - [Phân trang các thư mục con Exchange bằng Aspose.Email Java: Hướng dẫn hiệu quả](/email/java/exchange-server-integration/paginate-exchange-subfolders-aspose-email-java/)
 - [Quản lý các cuộc hẹn Exchange với Aspose.Email cho Java: Hướng dẫn toàn diện](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
 - [Tạo lịch Exchange Java với Aspose.Email – Hướng dẫn đầy đủ](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

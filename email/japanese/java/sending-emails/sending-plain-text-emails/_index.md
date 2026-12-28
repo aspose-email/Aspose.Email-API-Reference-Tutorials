@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email でプレーンテキストメールを送信する
-
 
 ## 導入
 
@@ -117,11 +110,3 @@ public class PlainTextEmail {
 
 ### 6. Aspose.Email for Java を使用してプレーンテキスト メールを送信する場合、制限はありますか?
    - 制限事項は、ご利用のメールサービスプロバイダーとSMTPサーバーによって異なります。送信制限とメール送信ポリシーを遵守していることを確認してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

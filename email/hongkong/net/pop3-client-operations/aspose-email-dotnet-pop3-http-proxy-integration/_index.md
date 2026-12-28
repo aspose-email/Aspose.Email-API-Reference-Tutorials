@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 透過 HTTP 代理程式存取 POP3 信箱：逐步指南
 
 ## 介紹
@@ -164,11 +159,3 @@ fine
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 透過整合本指南中的見解和程式碼片段，您可以在 .NET 應用程式中有效地透過 HTTP 代理實現 POP3 存取。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

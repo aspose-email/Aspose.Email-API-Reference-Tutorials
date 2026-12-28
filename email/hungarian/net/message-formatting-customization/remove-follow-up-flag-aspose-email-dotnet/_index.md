@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan távolítsuk el a nyomon követési jelzőt az Outlook e-mailekből az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -172,11 +167,3 @@ Következő lépésként integrálja ezeket a készségeket a projektjeibe, vagy
 - **Ingyenes próbaverzió**Kezdje egy próbaverzióval itt: [Aspose ingyenes próbaverziók](https://releases.aspose.com/email/net/).
 - **Ideiglenes engedély**Kérelem itt: [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Csatlakozz a beszélgetésekhez a következő oldalon: [Aspose Fórum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

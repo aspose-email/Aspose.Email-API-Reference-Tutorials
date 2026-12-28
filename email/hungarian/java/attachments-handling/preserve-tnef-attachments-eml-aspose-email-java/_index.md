@@ -67,10 +67,6 @@ url: /hu/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TNEF mellékletek megőrzése EML-ben Maven Aspose Email segítségével
 
 ## Bevezetés
@@ -240,10 +236,3 @@ A: Természetesen. Miután rendelkezik a `MailMessage` objektummal, használhatj
 - [Aspose Email Java Tnef Mellékletek Útmutató](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
 - [EML mentése TNEF‑vel az Aspose.Email for Java‑val – Teljes oktatóanyag](/email/java/attachments-handling/aspose-email-java-eml-tnef-handling/)
 - [E‑mail mellékletek kinyerése Java‑val az Aspose.Email‑lel – Teljes útmutató](/email/java/attachments-handling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

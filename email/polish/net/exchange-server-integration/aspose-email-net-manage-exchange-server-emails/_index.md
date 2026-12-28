@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zarządzanie wiadomościami e-mail na serwerze Exchange za pomocą Aspose.Email .NET
 
 ## Wstęp
@@ -172,11 +167,3 @@ Poznaj inne funkcje Aspose.Email, takie jak integracja kalendarza czy zarządzan
 - **Zakup licencji:** Uzyskaj stałą licencję za pośrednictwem [Strona zakupu](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna:** Zacznij od bezpłatnego okresu próbnego, aby ocenić funkcje na [Bezpłatne wersje próbne](https://releases.aspose.com/email/net/).
 - **Licencja tymczasowa:** Poproś o tymczasową licencję zapewniającą pełny dostęp na czas trwania oceny.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

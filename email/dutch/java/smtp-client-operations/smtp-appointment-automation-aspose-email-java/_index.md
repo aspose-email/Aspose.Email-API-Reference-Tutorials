@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SMTP- en afspraakautomatisering implementeren in Java met Aspose.Email
 
 ## Invoering
@@ -234,11 +229,3 @@ Hier zijn een paar praktijkvoorbeelden waarin u deze functies kunt toepassen:
 3. **HR-softwareoplossingen**: Verbeter HR-hulpmiddelen met automatische afspraakplanning voor sollicitatiegesprekken of beoordelingsgesprekken.
 
 Met Aspose.Email voor Java kunt u e-mailcommunicatie en afspraakbeheer in uw toepassingen stroomlijnen, wat leidt tot efficiëntere workflows en een hogere productiviteit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 .NET IMAP 클라이언트로 이메일을 안전하게 검색
 
 ## 소개
@@ -170,11 +165,3 @@ catch (Exception ex)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET의 힘을 활용하여 애플리케이션에서 이메일 통신을 처리하는 방식을 혁신해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

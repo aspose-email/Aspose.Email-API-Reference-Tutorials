@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementatie van Metered Licensing in Aspose.Email voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -174,11 +169,3 @@ Overweeg vervolgens om meer geavanceerde functies te verkennen, zoals e-mailconv
 - **Gratis proefperiode**: [Start uw gratis proefperiode](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

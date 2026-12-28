@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kết nối và truy vấn máy chủ IMAP với Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -238,11 +233,3 @@ Chúng tôi khuyến khích bạn thử triển khai các giải pháp này vào
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Bằng cách làm theo hướng dẫn này, bạn đã được trang bị đầy đủ để bắt đầu tích hợp các chức năng IMAP vào các ứng dụng .NET của mình bằng Aspose.Email. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

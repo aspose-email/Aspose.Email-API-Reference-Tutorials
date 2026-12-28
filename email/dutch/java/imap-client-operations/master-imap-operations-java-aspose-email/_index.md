@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Leer IMAP-bewerkingen in Java met behulp van de Aspose.Email-bibliotheek
 
 ## Invoering
@@ -245,11 +240,3 @@ Voor optimale prestaties tijdens het gebruik van Aspose.E-mail:
 - "IMAP-bewerkingen in Java"
 - "Aspose.Email voor Java"
 - "Java e-mailbeheer"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

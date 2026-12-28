@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hướng dẫn C# - Kiểm tra tin nhắn để mã hóa
-
 
 Trong thời đại kỹ thuật số ngày nay, việc đảm bảo an toàn cho thông tin nhạy cảm là điều tối quan trọng. Mã hóa đóng vai trò then chốt trong việc bảo vệ dữ liệu khỏi những con mắt tò mò. Nếu bạn là nhà phát triển .NET làm việc với giao tiếp qua email, bạn sẽ vui mừng khi biết rằng Aspose.Email cung cấp các công cụ mạnh mẽ để tạo điều kiện mã hóa tin nhắn. Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn từng bước trong quy trình kiểm tra tin nhắn để mã hóa bằng Aspose.Email cho .NET. Vậy, hãy cùng tìm hiểu nhé!
 
@@ -164,11 +157,3 @@ Có, Aspose.Email cho phép bạn mã hóa có chọn lọc một số phần nh
 ### Tôi có thể tìm thêm thông tin về Aspose.Email cho .NET ở đâu?
 
 Để biết thêm thông tin chi tiết, ví dụ và tài liệu, hãy truy cập [Tài liệu Aspose.Email cho .NET](https://reference.aspose.com/email/net) trang.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la monitorización inactiva de IMAP en Java con Aspose.Email
 
 ## Introducción
@@ -186,11 +181,3 @@ Ya domina la configuración de la monitorización de inactividad de IMAP y la si
 - Explorar posibilidades de integración con otros sistemas o servicios.
 
 ¿Listo para llevar tus aplicaciones Java al siguiente nivel? ¡Implementa estas soluciones hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

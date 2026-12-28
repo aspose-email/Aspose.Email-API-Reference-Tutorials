@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# Kodunda E-posta Doğrulama Teknikleri
 
-
 E-posta doğrulaması, yazılım geliştirmenin önemli bir yönüdür ve kullanıcıların girdiği e-posta adreslerinin doğru ve düzgün biçimlendirilmiş olmasını sağlar. Aspose.Email for .NET, C# kodunda etkili e-posta doğrulama tekniklerini uygulamak için güçlü araçlar sağlar. Bu makalede, kod parçacıkları ve örnekler kullanarak sizi adım adım süreçte yönlendireceğiz.
-
 
 ## E-posta Doğrulamasına Giriş
 
@@ -230,11 +222,3 @@ Sözdizimi doğrulaması bir
 ### E-posta doğrulama özelliğinin kötüye kullanılmasını nasıl önleyebilirim?
 
 E-posta doğrulama hizmetinizin kötüye kullanılmasını önlemek ve meşru kullanımını sağlamak için hız sınırlama ve CAPTCHA mekanizmalarını uygulayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

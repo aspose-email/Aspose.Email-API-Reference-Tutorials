@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Полное руководство: программная отправка писем в .NET с использованием Aspose.Email
 
 ## Введение
@@ -163,11 +158,3 @@ A5: Конечно! Aspose.Email совместим с .NET Frameworks, испо
 - **Форум поддержки**: [Поддержка по электронной почте Aspose](https://forum.aspose.com/c/email/10)
 
 С этим руководством вы на пути к освоению функций электронной почты в приложениях .NET с использованием Aspose.Email. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

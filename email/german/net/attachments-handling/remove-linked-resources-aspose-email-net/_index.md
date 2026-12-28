@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So entfernen Sie verknüpfte Ressourcen aus dem E-Mail-Nachrichtentext mit Aspose.Email .NET
 
 ## Einführung
@@ -34,7 +29,6 @@ Bevor wir beginnen, stellen Sie sicher, dass Sie Folgendes haben:
 ### Erforderliche Bibliotheken und Versionen
 - **Aspose.Email für .NET**: Version 21.11 oder höher wird empfohlen.
   
-
 ### Anforderungen für die Umgebungseinrichtung
 - Eine Entwicklungsumgebung mit installiertem .NET (z. B. Visual Studio).
 - Grundkenntnisse der C#-Programmierung.
@@ -146,11 +140,3 @@ Erwägen Sie für weitere Untersuchungen die Integration dieser Vorgehensweisen 
 - [Support-Forum](https://forum.aspose.com/c/email/10)
 
 Wir hoffen, dieses Tutorial war hilfreich. Lesen Sie die Ressourcen und die Dokumentation, um detailliertere Anleitungen zur Verwendung von Aspose.Email mit .NET zu erhalten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

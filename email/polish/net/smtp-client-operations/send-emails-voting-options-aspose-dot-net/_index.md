@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć i wysyłać wiadomości z opcjami głosowania przy użyciu Aspose.Email dla .NET
 
 Witamy w tym kompleksowym przewodniku na temat wykorzystania biblioteki Aspose.Email dla .NET do tworzenia i wysyłania wiadomości e-mail z opcjami głosowania. W dzisiejszym dynamicznym środowisku biznesowym skuteczne zbieranie opinii ma kluczowe znaczenie. Niezależnie od tego, czy przeprowadzasz ankietę, czy szukasz zgody zespołu, integrowanie przycisków głosowania z wiadomościami e-mail może usprawnić procesy podejmowania decyzji.
@@ -149,11 +144,3 @@ Teraz wiesz, jak tworzyć i wysyłać wiadomości e-mail z opcjami głosowania z
 - [Bezpłatna wersja próbna](https://releases.aspose.com/email/net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

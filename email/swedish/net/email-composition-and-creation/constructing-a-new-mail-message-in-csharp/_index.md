@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa ett nytt e-postmeddelande i C#
-
 
 Vill du förbättra din C#-applikation genom att lägga till möjligheten att skicka e-postmeddelanden programmatiskt? Med kraften i Aspose.Email för .NET kan du sömlöst integrera e-postfunktioner i din applikation. I den här steg-för-steg-guiden guidar vi dig genom processen att skapa ett nytt e-postmeddelande med Aspose.Email för .NET, komplett med exempel på källkod.
 
@@ -131,11 +124,3 @@ Grattis! Du har nu lärt dig hur man skapar ett nytt e-postmeddelande med Aspose
    Du hittar omfattande dokumentation och kodexempel på [Aspose.Email API-referens](https://reference.aspose.com/email/net/).
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

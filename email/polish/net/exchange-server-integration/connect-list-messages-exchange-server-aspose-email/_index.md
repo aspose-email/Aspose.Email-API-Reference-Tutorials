@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak połączyć się i wyświetlić wiadomości z serwera Exchange przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -157,11 +152,3 @@ Spróbuj zastosować te rozwiązania w swoim kolejnym projekcie!
 - **Licencja tymczasowa:** Uzyskaj tymczasową licencję od [Nabycie licencji](https://purchase.aspose.com/temporary-license/)
 
 Ten przewodnik pomaga zintegrować Aspose.Email z aplikacjami Java, wykorzystując jego potężne funkcje do zarządzania i przetwarzania wiadomości e-mail na serwerach Exchange. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

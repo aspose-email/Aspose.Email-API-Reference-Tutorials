@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用して .NET PST 配布リストを作成する方法: ステップバイステップガイド
 
 ## 導入
@@ -150,11 +145,3 @@ A: システムが Aspose.Email で指定された .NET Framework バージョ�
 - **サポート**訪問 [Asposeフォーラム](https://forum.aspose.com/c/email/10) さらに詳しいヘルプについては、こちらをご覧ください。
 
 このガイドを読めば、Aspose.Email for .NET を使用して PST 配布リストを実装する準備が整います。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

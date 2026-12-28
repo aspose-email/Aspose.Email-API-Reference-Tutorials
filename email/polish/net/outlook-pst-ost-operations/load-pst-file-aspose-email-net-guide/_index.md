@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak załadować plik PST w .NET za pomocą Aspose.Email: kompleksowy przewodnik dla programistów
 
 ## Wstęp
@@ -145,11 +140,3 @@ Gotowy, aby to wypróbować? Zacznij wdrażać te rozwiązania w swoich projekta
 - **Pobierać**:Pobierz najnowszą wersję Aspose.Email z [Wydania Aspose](https://releases.aspose.com/email/net/).
 - **Zakup i licencjonowanie**:Uzyskaj licencję lub wersję próbną za pośrednictwem [Zakup Aspose](https://purchase.aspose.com/buy) I [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:W przypadku pytań odwiedź stronę [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

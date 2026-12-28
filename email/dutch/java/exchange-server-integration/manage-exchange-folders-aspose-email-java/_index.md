@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange-mappen maken en beheren met Aspose.Email voor Java
 
 ### Invoering
@@ -171,11 +166,3 @@ In deze tutorial hebt u geleerd hoe u Aspose.Email voor Java kunt gebruiken om e
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Deze uitgebreide handleiding geeft je de tools en kennis die je nodig hebt om Exchange-mappen efficiënt te beheren met Aspose.Email voor Java. Veel plezier met programmeren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -79,10 +79,6 @@ url: /zh/java/attachments-handling/aspose-email-java-master-msg-attachments-pars
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在电子邮件中嵌入电子邮件 – 使用 Aspose.Email for Java 将 MSG 转换为 EML
 
 ## 介绍
@@ -328,10 +324,3 @@ msg.save("output.eml", SaveOptions.getDefaultEml());
 License license = new License();
 license.setLicense("path/to/your/license/file");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

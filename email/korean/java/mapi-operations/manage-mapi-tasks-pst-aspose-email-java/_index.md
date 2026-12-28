@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용하여 PST에서 MAPI 작업 관리
 
 Microsoft Outlook MAPI 작업을 효율적으로 관리하는 것은 개인 생산성과 기업 프로젝트 성공 모두에 매우 중요합니다. 이 종합 가이드는 강력한 Aspose.Email for Java 라이브러리를 사용하여 MAPI 작업을 생성하고 관리하는 방법을 안내합니다.
@@ -178,11 +173,3 @@ Aspose.Email을 사용하는 동안 성능을 최적화하려면:
 - [무료 체험](https://releases.aspose.com/email/java/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

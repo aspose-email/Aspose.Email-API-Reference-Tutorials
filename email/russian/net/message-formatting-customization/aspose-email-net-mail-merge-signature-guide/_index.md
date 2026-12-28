@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как реализовать Aspose.Email .NET Mail Merge с руководством по подписи
 
 В конкурентной цифровой среде отправка персонализированных писем в больших масштабах имеет решающее значение для компаний, стремящихся повысить вовлеченность клиентов и оптимизировать коммуникацию. С Aspose.Email для .NET вы можете автоматизировать операции по слиянию писем с помощью шаблонизатора подписей. Это руководство поможет вам создать эффективную систему автоматизации электронной почты, которая персонализирует сообщения без особых усилий.
@@ -182,11 +177,3 @@ static object GetSignature(object[] args)
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Реализация функции слияния писем Aspose.Email с функцией подписи не только экономит время, но и обеспечивает согласованность и персонализацию ваших сообщений электронной почты. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

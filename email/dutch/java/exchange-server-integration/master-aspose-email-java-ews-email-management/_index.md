@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java onder de knie krijgen: efficiënt e-mailbeheer met EWS
 
 ## Invoering
@@ -184,11 +179,3 @@ In deze tutorial heb je geleerd hoe je verbinding kunt maken met Microsoft Excha
 - Gratis proefperiode: [Tijdelijke licentie en proefversies](https://releases.aspose.com/email/java/)
 - Tijdelijke licentie: [Vraag een tijdelijke vergunning aan](https://purchase.aspose.com/temporary-license/)
 - Steun: [Aspose Forum](https://forum.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vkládat vlastní záhlaví do e-mailů pomocí Aspose.Email pro .NET: Komplexní tutoriál
 
 ## Zavedení
@@ -176,11 +171,3 @@ Jste připraveni implementovat toto řešení? Vyzkoušejte ho ještě dnes!
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
 
 Tato příručka by vám měla poskytnout všechny nástroje a znalosti potřebné k efektivní správě vlastních záhlaví ve vašich e-mailech pomocí Aspose.Email pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

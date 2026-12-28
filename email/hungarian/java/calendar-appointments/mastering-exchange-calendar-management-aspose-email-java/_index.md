@@ -49,10 +49,6 @@ url: /hu/java/calendar-appointments/mastering-exchange-calendar-management-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exchange naptár létrehozása Java-val az Aspose.Email segítségével
 
 ## Bevezetés
@@ -293,10 +289,3 @@ Most már rendelkezik egy teljes, vég‑től‑végig példával arra, hogyan k
 - [Útmutató az Exchange naptár csatlakoztatásához az Aspose.Email for Java‑val | Exchange Server integráció](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Aspose Email Java Exchange időpontok kezelése](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
 - [Exchange mappa jogosultságok kezelése az Aspose.Email for Java‑val: lépésről‑lépésre útmutató](/email/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,11 +62,6 @@ url: /cs/java/email-message-operations/aspose-email-java-create-save-emails/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mistrovská správa e‑mailů v Javě s Aspose.Email: Vytvářejte a ukládejte e‑maily snadno
 
 ## Úvod
@@ -274,12 +269,3 @@ A: Aspose.Email pro Javu podporuje JDK 8 až JDK 21; JDK 16+ je doporučen
 - [Vytváření a konfigurace e‑mailových zpráv s Aspose.Email pro Javu: Kompletní průvodce](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)
 - [Jak načíst a uložit soubory EML v Javě s Aspose.Email: Kompletní průvodce](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [Převod EML na MSG pomocí Aspose.Email pro Javu: Kompletní průvodce](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

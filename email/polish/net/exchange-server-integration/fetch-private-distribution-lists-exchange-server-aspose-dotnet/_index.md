@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak pobierać prywatne listy dystrybucyjne z serwera Exchange przy użyciu Aspose.Email dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -69,11 +64,3 @@ Najpierw utwórz instancję `IEWSClient` podając adres URL serwera i dane uwier
 ```csharp
 IEWSClient client = EWSClient.GetEwsClient("https://outlook.office365.com/ews/exchange.asmx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

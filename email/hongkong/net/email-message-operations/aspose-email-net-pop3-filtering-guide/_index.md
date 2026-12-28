@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握電子郵件管理：使用 Aspose.Email for .NET 連線和篩選電子郵件
 ## 介紹
 在當今快節奏的數位世界中，有效率地管理電子郵件對於個人生產力和業務運作都至關重要。無論您是處理源源不絕的新聞通訊，還是整理重要的客戶通訊，手動篩選收件匣都可能非常耗時。本指南將向您展示如何使用 Aspose.Email for .NET 自動化此流程，從而實現與 POP3 伺服器的無縫連接以及先進的電子郵件過濾技術。
@@ -123,11 +118,3 @@ Pop3MessageInfoCollection messages = client.ListMessages(query);
 - [購買許可證](https://purchase.aspose.com/buy)
 - [免費試用和臨時許可證](https://releases.aspose.com/email/net/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

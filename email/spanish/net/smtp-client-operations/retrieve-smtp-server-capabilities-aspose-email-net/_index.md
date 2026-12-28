@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo recuperar las capacidades del servidor SMTP con Aspose.Email para .NET: guía paso a paso
 
 ## Introducción
@@ -187,11 +182,3 @@ En este tutorial, explicamos cómo conectarse a un servidor SMTP mediante Aspose
 - **Documentación**:Explore guías completas y referencias de API en [Documentación de Aspose.Email](https://reference.aspose.com/email/net/).
 - **Descargar Aspose.Email para .NET**:Acceda a la última versión desde [Página de lanzamientos](https://releases.aspose.com/email/net/).
 - **Comprar una licencia**:Obtenga su licencia a través de [Portal de compras de Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

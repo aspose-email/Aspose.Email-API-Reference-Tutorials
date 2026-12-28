@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で複数接続メール送信用の SMTP クライアントを構成する方法
 
 ## 導入
@@ -189,11 +184,3 @@ Aspose.Email for .NET を使用して、マルチ接続機能を備えたSMTPク
    - 複数の接続により同時送信が可能になり、大量の電子メールの送信に必要な時間を短縮できます。
 2. **Aspose.Email を .NET 以外のアプリケーションでも使用できますか?**
    - はい、Aspose は Java、C++、およびその他のプラットフォーム用のライブラリを提供しており、それぞれに同様の機能があります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان اتصالات Exchange Server وإدارة المجلدات باستخدام Aspose.Email .NET
 
 ## مقدمة
@@ -211,11 +206,3 @@ foreach (ExchangeFolderInfo folderInfo in folderInfoCol)
 - **تحميل**: [إصدارات Aspose.Email](https://releases.aspose.com/email/net/)
 - **شراء**: [شراء Aspose.Email](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**: [تجربة مجانية لـ Aspose.Email](https://www.aspose.com/purchase/pricing.aspx?id=119)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

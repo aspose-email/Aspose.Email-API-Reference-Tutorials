@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestire le informazioni della casella di posta EWS con Aspose.Email per Java
 
 ## Introduzione
@@ -151,11 +146,3 @@ Per esplorare ulteriormente le funzionalità di Aspose.Email, valuta la possibil
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
 
 Seguendo questa guida, sarai pronto a sfruttare al meglio la potenza di Aspose.Email per Java per gestire e automatizzare in modo efficiente i tuoi flussi di lavoro email. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

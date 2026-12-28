@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan exportálhatunk e-maileket MHTML-be egyéni időzónákkal az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -163,11 +158,3 @@ V5: Ellenőrizze a fájlelérési utakat, győződjön meg az érvényes EML for
 - **Ingyenes próbaverzió:** [Kezdés](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély:** [Jelentkezzen itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

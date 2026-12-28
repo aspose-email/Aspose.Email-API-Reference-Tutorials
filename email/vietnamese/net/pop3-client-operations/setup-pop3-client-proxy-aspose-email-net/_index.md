@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập máy khách POP3 với Proxy bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -157,11 +152,3 @@ A5: Sử dụng thiết lập máy chủ email cục bộ như hMailServer hoặ
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/email/net/)
 
 Hãy bắt đầu hành trình cùng Aspose.Email ngay hôm nay và khai thác toàn bộ tiềm năng của giao tiếp email trong các ứng dụng .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

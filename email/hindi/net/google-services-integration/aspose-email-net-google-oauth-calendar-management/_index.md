@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email को लागू करने के लिए व्यापक गाइड: OAuth के साथ Google कैलेंडर प्रबंधित करना
 
 ## परिचय
@@ -185,11 +180,3 @@ Aspose.Email का उपयोग करके अपने जीमेल �
 - **मुफ्त परीक्षण**: निःशुल्क परीक्षण के साथ शुरुआत करें [यहाँ](https://releases.aspose.com/email/net/).
 - **अस्थायी लाइसेंस**: अस्थायी लाइसेंस प्राप्त करें [यहाँ](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: समर्थन के लिए Aspose फोरम पर जाएँ [इस लिंक](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

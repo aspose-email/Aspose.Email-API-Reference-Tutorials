@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimalkan Performa POP3 di Java dengan Aspose.Email: Panduan Koneksi Ganda vs. Koneksi Tunggal
 
 ## Perkenalan
@@ -164,11 +159,3 @@ Langkah selanjutnya dapat mencakup mengintegrasikan pengoptimalan ini ke dalam s
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Cobalah menerapkan strategi ini hari ini untuk mengoptimalkan proses pengambilan email Anda dan meningkatkan kinerja!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

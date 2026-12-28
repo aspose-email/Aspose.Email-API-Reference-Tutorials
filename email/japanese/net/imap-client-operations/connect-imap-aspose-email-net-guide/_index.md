@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して IMAP サーバーに接続する: 開発者ガイド
 
 ## 導入
@@ -163,11 +158,3 @@ Aspose.Email の使用中にパフォーマンスを最適化するには:
 - **サポートフォーラム:** [Asposeフォーラムで質問する](https://forum.aspose.com/c/email/10)
 
 この包括的なガイドを活用すれば、Aspose.Email for .NET のパワーをアプリケーションで活用できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

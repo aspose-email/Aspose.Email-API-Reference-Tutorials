@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용한 .NET에서의 이메일 암호화: 개발자를 위한 종합 가이드
 
 ## 소개
@@ -171,11 +166,3 @@ Aspose.Email을 사용하여 이메일을 암호화하는 것은 데이터 보�
 - **무료 체험:** [Aspose 무료 체험판](https://releases.aspose.com/email/net/)
 - **임시 면허:** [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼:** [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak číst pojmenované vlastnosti MAPI pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -158,11 +153,3 @@ Jste připraveni tyto dovednosti uvést do praxe? Zkuste toto řešení implemen
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
 
 Zvládnutím techniky čtení pojmenovaných vlastností MAPI jste nyní vybaveni k efektivnímu zvládání složitých úloh zpracování e-mailů. Přejeme vám hodně štěstí při programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

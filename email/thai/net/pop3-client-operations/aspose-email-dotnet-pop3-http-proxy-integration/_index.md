@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเข้าถึงกล่องจดหมาย POP3 ผ่านพร็อกซี HTTP โดยใช้ Aspose.Email สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -164,11 +159,3 @@ fine
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 ด้วยการรวมข้อมูลเชิงลึกและตัวอย่างโค้ดจากคู่มือนี้ คุณสามารถนำการเข้าถึง POP3 ผ่านพร็อกซี HTTP ไปใช้ในแอปพลิเคชัน .NET ได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

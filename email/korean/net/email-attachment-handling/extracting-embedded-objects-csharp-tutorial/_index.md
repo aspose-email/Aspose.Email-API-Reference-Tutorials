@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 내장 객체 추출 - C# 튜토리얼
-
 
 ## 내장 객체 추출 소개 - C# 튜토리얼
 
@@ -113,11 +106,3 @@ Visual Studio에서 NuGet 패키지 관리자를 사용하여 .NET용 Aspose.Ema
 ### Aspose.Email에 대한 추가 문서는 어디에서 찾을 수 있나요?
 
 Aspose.Email에 대한 자세한 설명서와 코드 예제는 다음에서 찾을 수 있습니다. [.NET API 참조용 Aspose.Email](https://reference.aspose.com/email/net/) 페이지.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

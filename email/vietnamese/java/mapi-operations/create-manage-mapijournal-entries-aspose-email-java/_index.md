@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và quản lý mục nhật ký MAPI bằng Aspose.Email cho Java
 
 Quản lý các tác vụ liên quan đến email theo chương trình có thể là một thách thức, đặc biệt là khi xử lý các tính năng phức tạp như tạo và quản lý các mục nhật ký trong tệp PST. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng thư viện Aspose.Email trong Java để tạo và quản lý các mục Nhật ký MAPI và tệp đính kèm một cách hiệu quả. Bằng cách tận dụng Aspose.Email cho Java, bạn sẽ hợp lý hóa các quy trình quản lý email của mình.
@@ -195,11 +190,3 @@ Hãy cân nhắc khám phá các tính năng khác của Aspose.Email, chẳng h
 - **Mua giấy phép**: [Mua Aspose.Email](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: [Giấy phép tạm thời để đánh giá](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Diễn đàn Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

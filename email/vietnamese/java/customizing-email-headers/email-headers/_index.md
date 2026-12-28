@@ -15,12 +15,6 @@ url: /vi/java/customizing-email-headers/email-headers/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đọc Header và Tạo Header Tùy Chỉnh cho Email với Aspose.Email
 
 ## Giới thiệu về Header Email
@@ -112,11 +106,3 @@ A: Sử dụng `MailMessage.load` của Aspose.Email trong vòng lặp hoặc t�
 **Cập nhật lần cuối:** 2026-04-02  
 **Đã kiểm tra với:** Aspose.Email cho Java 24.11 (2024‑2026)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

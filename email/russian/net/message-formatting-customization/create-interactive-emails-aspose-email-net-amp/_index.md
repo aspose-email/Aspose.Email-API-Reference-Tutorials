@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание интерактивных писем с помощью Aspose.Email .NET AMP: подробное руководство
 
 ## Введение
@@ -301,11 +296,3 @@ msgWithTimer.Save(dataDir + "AmpEmailWithTimer.eml");
 - Поэкспериментируйте с различными компонентами AMP, чтобы найти наиболее подходящий для ваших кампаний.
 - Протестируйте свои электронные письма на разных устройствах и в разных почтовых клиентах, чтобы убедиться в совместимости.
 - Отслеживайте показатели вовлеченности, чтобы оценить эффективность ваших интерактивных писем.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -69,11 +69,6 @@ url: /th/java/calendar-appointments/create-customize-outlook-notes-aspose-email-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีสร้าง Outlook Notes ด้วย Java ด้วย Aspose.Email for Java
 
 ## บทนำ
@@ -273,11 +268,3 @@ A: ห่อการดำเนินการในบล็อก try‑catc
 - [อัตโนมัติการสร้าง Outlook MSG ด้วย Java ด้วย Aspose.Email: คู่มือครบถ้วน](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
 - [วิธีโหลดและแยกวิเคราะห์ไฟล์ Outlook MSG ด้วย Aspose.Email for Java: คู่มือเชิงลึก](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [วิธีสร้าง Outlook Contact ด้วย Aspose.Email for Java: คู่มือขั้นตอน](/email/java/mapi-operations/create-outlook-contact-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

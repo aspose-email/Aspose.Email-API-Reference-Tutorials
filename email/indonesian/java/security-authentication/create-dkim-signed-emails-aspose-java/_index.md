@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Email Bertanda DKIM Menggunakan Aspose.Email untuk Java: Panduan Lengkap
 
 Di era digital saat ini, memastikan keaslian email sangat penting untuk komunikasi pribadi dan profesional. Salah satu metode efektif untuk memverifikasi keabsahan email adalah dengan menerapkan DomainKeys Identified Mail (DKIM). Panduan lengkap ini akan menunjukkan kepada Anda cara membuat dan mengirim email bertanda DKIM menggunakan Aspose.Email untuk Java.
@@ -85,11 +80,3 @@ Pembuatan tanda tangan DKIM melibatkan penentuan domain dan pemilih, beserta hea
 ```java
 DKIMSignatureInfo signInfo = new DKIMSignatureInfo("test\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

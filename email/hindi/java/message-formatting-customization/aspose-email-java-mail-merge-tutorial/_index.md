@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा में मेल मर्ज में महारत हासिल करें: Aspose.Email के साथ व्यक्तिगत ईमेल बनाएं
 
 ## परिचय
@@ -225,11 +220,3 @@ try {
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/email/10)
 
 अगला कदम उठाएं और आज ही Aspose.Email for Java के साथ व्यक्तिगत ईमेल समाधान लागू करना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

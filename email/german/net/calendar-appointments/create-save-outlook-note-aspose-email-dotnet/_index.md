@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen und speichern Sie Outlook-Notizen mit Aspose.Email für .NET
 
 ## Einführung
@@ -152,11 +147,3 @@ Erkunden Sie gerne weitere Funktionen der Aspose.Email-Bibliothek, wie z. B. E-M
 - [Support-Forum](https://forum.aspose.com/c/email/10)
 
 Setzen Sie diese Lösung jetzt in Ihrem Projekt um!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

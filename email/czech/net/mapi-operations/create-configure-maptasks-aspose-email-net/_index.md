@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvoření a konfigurace MapiTasks pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -144,11 +139,3 @@ Pro více informací a podporu:
 - **Fórum podpory:** [Připojte se k e-mailové komunitě Aspose](https://forum.aspose.com/c/email/10)
 
 Implementace úkolů s Aspose.Email pro .NET může zvýšit vaši produktivitu. Ponořte se do tohoto výkonného nástroje a prozkoumejte jeho plný potenciál ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

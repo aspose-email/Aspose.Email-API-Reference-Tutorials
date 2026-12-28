@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile Exchange Klasörleri Nasıl Yedeklenir
 
 ## giriiş
@@ -170,11 +165,3 @@ C5: Deneme sürümü tüm özellikleri test etmenize izin verir ancak PST'ler gi
 - **Lisans Satın Al**: [Aspose.E-posta satın al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: [Ücretsiz Denemeye Başlayın](https://releases.aspose.com/email/net/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchaselicense.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,11 +51,6 @@ url: /pl/java/email-message-operations/email-automation-java-aspose-email-replie
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Parsowanie pliku MSG w Javie – Automatyzacja e‑maili z Aspose.Email
 
 ## Wprowadzenie
@@ -279,11 +274,3 @@ A: Otocz sekwencję load‑process‑save wywołaniem `System.nanoTime()` lub u�
 - [Jak wczytać i parsować pliki Outlook MSG przy użyciu Aspose.Email dla Javy: Kompletny przewodnik](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [Wyodrębnianie wbudowanych załączników w Javie – pliki MSG z Aspose.Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Automatyzacja tworzenia Outlook MSG w Javie z Aspose.Email: Kompletny przewodnik](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

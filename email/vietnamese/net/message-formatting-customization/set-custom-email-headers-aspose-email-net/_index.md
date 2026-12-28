@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập tiêu đề email tùy chỉnh bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -172,11 +167,3 @@ A: Hoàn toàn đúng! Bạn có thể thêm tệp đính kèm bằng cách sử
 - **Ủng hộ**: [Diễn đàn Email Aspose](https://forum.aspose.com/c/email/10)
 
 Với hướng dẫn này, bạn sẽ được trang bị đầy đủ để xử lý tiêu đề email tùy chỉnh bằng Aspose.Email cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

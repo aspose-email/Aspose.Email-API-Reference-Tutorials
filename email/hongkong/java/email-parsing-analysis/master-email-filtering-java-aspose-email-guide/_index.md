@@ -57,11 +57,6 @@ url: /zh-hant/java/email-parsing-analysis/master-email-filtering-java-aspose-ema
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Java 中使用 Aspose.Email 过滤电子邮件 – 开发者指南
 
 ## 简介
@@ -353,12 +348,3 @@ A: 臨時授權可移除評估水印與限制；正式授權則是生產部署�
 - [使用 Aspose.Email for Java 從 IMAP 伺服器擷取電子郵件：逐步指南](/email/java/imap-client-operations/fetch-emails-imap-aspose-java/)
 - [精通使用 Aspose.Email 在 Java 中初始化 IMAP 客戶端：完整指南](/email/java/imap-client-operations/imap-client-initialization-java-aspose-email/)
 - [如何使用 Aspose.Email for Java 備份 IMAP 電子郵件：逐步指南](/email/java/imap-client-operations/imap-backup-aspose-email-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

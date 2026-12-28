@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan listázhatjuk a nyilvános mappákat .NET-ben az Aspose.Email EWS kliensével
 
 ## Bevezetés
@@ -175,11 +170,3 @@ Készen áll a megoldások megvalósítására? Próbálja ki a kódot a rendsze
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Kezdje el könnyedén kezelni nyilvános mappáit az Aspose.Email for .NET segítségével, és növelje termelékenységét még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การกรองอีเมล .NET ด้วย Aspose.Email: คู่มือ IMAP ที่ครอบคลุมสำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -176,12 +171,3 @@ client.Dispose();
    - ตรวจสอบการเชื่อมต่อเครือข่าย ยืนยันรายละเอียดเซิร์ฟเวอร์และข้อมูลประจำตัว และตรวจสอบให้แน่ใจว่าไม่มีข้อจำกัดของไฟร์วอลล์ที่บล็อกพอร์ตอยู่ (ปกติคือ 143 สำหรับ IMAP)
 4. **Aspose.Email จัดการอีเมล์ปริมาณมากได้อย่างมีประสิทธิภาพหรือไม่?**
    - ใช่ โดยการใช้เทคนิคการสร้างแบบสอบถามและการจัดการทรัพยากรที่มีประสิทธิภาพ
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

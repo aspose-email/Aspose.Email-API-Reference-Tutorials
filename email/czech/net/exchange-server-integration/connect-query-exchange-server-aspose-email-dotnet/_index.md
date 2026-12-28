@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak se připojit a dotazovat Exchange Server pomocí Aspose.Email pro .NET
 
 Vítejte v našem komplexním průvodci připojením k webové službě Exchange (EWS) pomocí Aspose.Email pro .NET. Tento tutoriál je ideální pro vývojáře, kteří chtějí automatizovat e-mailové úlohy, nebo pro systémové administrátory, kteří chtějí vylepšit funkce serveru.
@@ -184,11 +179,3 @@ Chcete-li pokračovat ve své cestě s Aspose.Email, prozkoumejte další funkce
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 
 Doufáme, že vám tento návod pomohl. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

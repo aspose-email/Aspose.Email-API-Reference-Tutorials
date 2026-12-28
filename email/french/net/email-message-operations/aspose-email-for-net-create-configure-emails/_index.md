@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer et configurer des messages électroniques avec Aspose.Email pour .NET : Guide du développeur
 
 ## Introduction
@@ -165,11 +160,3 @@ A5 : Optimisez l’utilisation de la mémoire en supprimant correctement les ob
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 Ce guide complet fournit tous les outils nécessaires pour utiliser efficacement Aspose.Email pour .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

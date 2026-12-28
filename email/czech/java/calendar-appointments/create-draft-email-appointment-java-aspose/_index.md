@@ -63,11 +63,6 @@ url: /cs/java/calendar-appointments/create-draft-email-appointment-java-aspose/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Generování souboru ics v Javě a koncepty schůzek s Aspose
 
 ## Úvod
@@ -259,12 +254,3 @@ A: Navštivte oficiální dokumentaci na [Stránce dokumentace Aspose](https://r
 - [Jak číst více kalendářových událostí z ICS souboru pomocí Aspose.Email v Javě](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [Vytvořit pozvánku ke sdílení kalendáře s Aspose.Email pro Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [Jak extrahovat položky Outlook kalendáře do ICS pomocí Aspose.Email pro Java](/email/java/calendar-appointments/extract-outlook-calendar-to-ics-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET AMP를 사용하여 대화형 이메일 만들기: 포괄적인 가이드
 
 ## 소개
@@ -301,11 +296,3 @@ msgWithTimer.Save(dataDir + "AmpEmailWithTimer.eml");
 - 다양한 AMP 구성 요소를 실험해 보고 캠페인에 가장 적합한 구성 요소를 찾으세요.
 - 다양한 기기와 이메일 클라이언트에서 이메일을 테스트하여 호환성을 확인하세요.
 - 대화형 이메일의 영향을 측정하기 위해 참여 지표를 모니터링합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

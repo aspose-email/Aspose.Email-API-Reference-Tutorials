@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MSG konvertálása TNEF-be az Aspose.Email használatával .NET-hez: Átfogó útmutató
 
 ## Bevezetés
@@ -151,11 +146,3 @@ Ez az útmutató az MSG fájlok TNEF formátumra konvertálását mutatta be az 
 - **Dokumentáció:** Részletes útmutatók megtekintése itt: [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/).
 - **Letöltés:** Szerezd meg a legújabb verziót innen: [Aspose kiadások](https://releases.aspose.com/email/net/).
 - **Vásárlás és próbaverzió:** Tudjon meg többet a licencelési lehetőségekről a következő címen: [Aspose vásárlás](https://purchase.aspose.com/buy) és [Ingyenes próbaverziók](https://releases.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية الحفاظ على تنسيقات الرسائل المضمنة عند تحميل رسائل البريد الإلكتروني في .NET باستخدام Aspose.Email
 
 ## مقدمة
@@ -145,11 +140,3 @@ MailMessage mail = MailMessage.Load(dataDir + "/tnefWithMsgInside.eml");
 - **نسخة تجريبية مجانية**:اختبر Aspose.Email باستخدام نسخة تجريبية مجانية عن طريق تنزيله [هنا](https://releases.aspose.com/email/net/).
 - **رخصة مؤقتة**:اطلب ترخيصًا مؤقتًا لاستكشاف جميع الميزات [هنا](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:لأي أسئلة أو مشكلات، قم بزيارة [منتدى الدعم](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

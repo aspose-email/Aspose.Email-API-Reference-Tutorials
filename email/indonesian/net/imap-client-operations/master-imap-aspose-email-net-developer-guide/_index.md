@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Operasi Klien IMAP dengan Aspose.Email untuk .NET: Panduan Pengembang
 
 ## Perkenalan
@@ -234,11 +229,3 @@ Berikut adalah beberapa skenario dunia nyata di mana fitur-fitur ini dapat diter
 1. **Pengarsipan Email Otomatis**: Simpan email penting secara lokal sebagai bagian dari strategi pencadangan.
 2. **Sistem Manajemen Email**: Mengembangkan alat untuk mengelola email bervolume besar secara efisien.
 3. **Analisis Data dan Pelaporan**Ekstrak dan analisis data email untuk tujuan intelijen bisnis.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

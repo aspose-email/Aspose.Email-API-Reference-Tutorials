@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiseer e-mailbeheer in .NET met Aspose.Email: een uitgebreide handleiding voor Exchange Server-integratie
 
 ## Invoering
@@ -194,11 +189,3 @@ Voor meer informatie over de functionaliteiten van Aspose.Email kunt u de volgen
 - **Download**: Download de nieuwste versie van [Aspose-downloads](https://releases.aspose.com/email/net/)
 - **Aankoop**: Overweeg een licentie aan te schaffen bij [Aspose Aankooppagina](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: Begin met een gratis proefperiode via [Aspose Free Release](https://releases.aspose.com/email/ne
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

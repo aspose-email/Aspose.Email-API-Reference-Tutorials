@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية ربط رسائل البريد الإلكتروني POP3 والبحث فيها باستخدام Aspose.Email لـ .NET
 
 **إتقان إدارة البريد الإلكتروني باستخدام Aspose.Email لـ .NET: دليل شامل حول الاتصال والبحث عبر بروتوكول POP3**
@@ -210,11 +205,3 @@ namespace EmailSearchExample
    - إنه يدعم الاتصالات الآمنة (POP3S) ويلتزم بأفضل الممارسات المتعلقة بالأمان وحماية البيانات.
 5. **أين يمكنني العثور على المزيد من الموارد أو الدعم؟**
    - قم بزيارة [وثائق Aspose](https://docs.aspose.com/email/net/) ومنتديات المجتمع للحصول على المزيد من المساعدة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bezpečná konfigurace klienta IMAP v Javě pomocí Aspose.Email
 
 ## Zavedení
@@ -161,11 +156,3 @@ Zkuste tato řešení implementovat ve svém projektu ještě dnes!
 - **Bezplatná zkušební verze**: [Bezplatná zkušební verze Aspose](https://releases.aspose.com/email/java/)
 - **Dočasná licence**: [Získat dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum podpory e-mailů Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

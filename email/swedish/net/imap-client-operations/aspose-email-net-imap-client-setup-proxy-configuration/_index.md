@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man ansluter och konfigurerar en IMAP-klient med Aspose.Email för .NET
 
 ## Introduktion
@@ -178,11 +173,3 @@ Genom att följa den här guiden har du lärt dig hur du ansluter till en IMAP-s
 - Dokumentation: [Aspose Email .NET-dokumentation](https://reference.aspose.com/email/net/)
 - Ladda ner: [Nedladdningar av senaste versionen](https://releases.aspose.com/email/net/)
 - Köpa: [Köp Aspose.Email](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

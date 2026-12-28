@@ -61,10 +61,6 @@ url: /hi/java/exchange-server-integration/aspose-email-java-exchange-client-mail
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ExchangeClient Java को इनिशियलाइज़ करें और मेलबॉक्स जानकारी प्राप्त करें
 
 ## परिचय
@@ -286,11 +282,3 @@ A: परीक्षण के लिए एक अस्थायी लाइ
 - [Aspose.Email for Java और EWS का उपयोग करके Microsoft Exchange Server से कनेक्ट कैसे करें](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-ews-java/)
 - [Aspose.Email for Java का उपयोग करके एक्सचेंज संदेशों को कुशलतापूर्वक कनेक्ट और सूचीबद्ध करें: एक व्यापक गाइड](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Aspose.Email for Java का उपयोग करके एक्सचेंज सर्वर फ़ोल्डर को कनेक्ट और सूचीबद्ध कैसे करें](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

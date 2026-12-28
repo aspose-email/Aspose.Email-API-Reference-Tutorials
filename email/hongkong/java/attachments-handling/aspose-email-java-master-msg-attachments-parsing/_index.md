@@ -79,10 +79,6 @@ url: /zh-hant/java/attachments-handling/aspose-email-java-master-msg-attachments
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在電郵中嵌入電郵 – 使用 Aspose.Email for Java 將 MSG 轉換為 EML
 
 ## 簡介
@@ -326,20 +322,11 @@ A: 確認引用正確的附件索引，並驗證嵌入內容為有效的 MSG 檔
 **測試環境:** Aspose.Email 25.4 for Java (JDK 16)  
 **作者:** Aspose
 
-
-
 ## 相關教學
 
 - [如何使用 Aspose.Email for Java 載入與解析 Outlook MSG 檔案：完整指南](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [如何使用 Aspose.Email for Java 從電郵訊息中提取附件](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
 - [如何使用 Aspose.Email for Java 在 MSG 檔案中插入附件](/email/java/attachments-handling/mastering-attachment-manipulation-aspose-email-java/)
-
-
-
-
-
-
-
 
 ```java
 // Direct answer: Convert MSG to EML in two lines
@@ -351,10 +338,3 @@ msg.save("output.eml", SaveOptions.getDefaultEml());
 License license = new License();
 license.setLicense("path/to/your/license/file");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

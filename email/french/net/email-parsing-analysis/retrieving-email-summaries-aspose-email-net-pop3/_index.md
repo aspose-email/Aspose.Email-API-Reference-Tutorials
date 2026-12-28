@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Récupération efficace des résumés d'e-mails avec Aspose.Email pour .NET et POP3
 
 ## Introduction
@@ -155,11 +150,3 @@ Vous avez appris à récupérer des résumés d'e-mails avec le client POP3 d'As
 - [Obtenez un essai gratuit](https://releases.aspose.com/email/net/)
 - [Demander un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance par e-mail Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment charger et afficher les propriétés d'un e-mail avec Aspose.Email pour .NET
 
 ## Introduction
@@ -157,11 +152,3 @@ A5 : Absolument ! Aspose.Email gère efficacement les opérations par lots, ce
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 N'hésitez pas à explorer ces ressources au fur et à mesure que vous poursuivez votre voyage avec Aspose.Email pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

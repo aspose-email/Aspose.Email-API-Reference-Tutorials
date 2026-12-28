@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#-Anleitung – Extrahieren von E-Mail-Headern
-
 
 Haben Sie sich schon einmal gefragt, wie man E-Mail-Header mit C# extrahiert? E-Mail-Header enthalten wertvolle Informationen über Absender, Empfänger, Betreff und weitere Details. In dieser Anleitung führen wir Sie Schritt für Schritt durch die Extraktion von E-Mail-Headern mit der leistungsstarken Bibliothek Aspose.Email für .NET. Diese Bibliothek bietet umfassende Funktionen für die Arbeit mit E-Mails in Ihren .NET-Anwendungen.
 
@@ -171,11 +164,3 @@ if (subject.Contains("urgent"))
 ### Wo kann ich auf die Aspose.Email-Dokumentation zugreifen und die Bibliothek herunterladen?
 
 Die Dokumentation finden Sie unter [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/)Um die Bibliothek herunterzuladen, besuchen Sie [https://releases.aspose.com/email/net/](https://releases.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

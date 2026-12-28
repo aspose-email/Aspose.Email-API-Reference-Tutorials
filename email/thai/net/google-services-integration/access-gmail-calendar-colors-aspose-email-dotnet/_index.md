@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เข้าถึงสีปฏิทิน Gmail ด้วย Aspose.Email สำหรับ .NET: คู่มือที่ครอบคลุม
 
 บูรณาการและจัดการข้อมูลสีปฏิทินจากบัญชี Gmail ของผู้ใช้ได้อย่างราบรื่นโดยใช้ Aspose.Email สำหรับ .NET
@@ -175,11 +170,3 @@ A5: ฟังก์ชันการทำงานของไลบราร�
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/email/10)
 
 เริ่มต้นการเดินทางของคุณเพื่อรวมสีปฏิทินของ Gmail เข้ากับแอปพลิเคชันของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

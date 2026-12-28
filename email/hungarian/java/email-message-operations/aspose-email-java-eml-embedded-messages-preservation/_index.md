@@ -56,11 +56,6 @@ url: /hu/java/email-message-operations/aspose-email-java-eml-embedded-messages-p
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan őrizhetők meg a beágyazott üzenetek az EML fájlokban az Aspose.Email for Java használatával
 
 ## Bevezetés
@@ -219,12 +214,3 @@ A: Győződjön meg róla, hogy a melléklet tartalomfolyama elérhető, és fri
 - [Hogyan töltsünk be és mentsünk EML fájlokat Java-ban az Aspose.Email‑el: Teljes útmutató](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [TNEF mellékletek megőrzése EML fájlokban az Aspose.Email for Java használatával – Átfogó útmutató](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
 - [Mesteri e‑mail feldolgozás Java‑ban: EML fájlok betöltése az Aspose.Email‑el](/email/java/email-message-operations/master-email-processing-java-aspose-email/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

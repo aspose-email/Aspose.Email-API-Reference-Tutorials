@@ -43,11 +43,6 @@ url: /zh/java/email-message-operations/aspose-email-java-load-emails/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 加载 EML 提取电子邮件标题
 
 ## 简介
@@ -260,17 +255,8 @@ MailMessage htmlMailMessage = MailMessage.load("YOUR_DOCUMENT_DIRECTORY/test.htm
 **测试环境：** Aspose.Email for Java 25.4 (JDK 16)  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [使用 Aspose.Email for Java 高效加载和显示 EML 邮件](/email/java/email-message-operations/load-display-eml-emails-aspose-java/)
 - [精通 Java 邮件处理：使用 Aspose.Email 加载 EML 文件](/email/java/email-message-operations/master-email-processing-java-aspose-email/)
 - [使用 Aspose.Email for Java 将 EML 转换为 MSG – 综合指南](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

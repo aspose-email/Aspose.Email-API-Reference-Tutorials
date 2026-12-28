@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Connect & Retrieve Mailbox Information Using Aspose.Email .NET
 
 ## Introduction
@@ -161,11 +156,3 @@ For further exploration, consider diving into additional features offered by Asp
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
 
 Start implementing your email management solutions with Aspose.Email .NET today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

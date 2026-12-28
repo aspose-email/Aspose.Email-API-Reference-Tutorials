@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementacja dostępu do tokena odświeżania w .NET za pomocą Aspose.Email
 
 ## Wstęp
@@ -210,11 +205,3 @@ Upewnij się, że przechwytujesz wyjątki podczas wykonywania żądań HTTP. W r
 
 ### Czy Aspose.Email można używać zarówno do wysyłania, jak i odbierania wiadomości e-mail?
 Tak! Obsługuje szeroki zakres protokołów, w tym SMTP, IMAP i POP3.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

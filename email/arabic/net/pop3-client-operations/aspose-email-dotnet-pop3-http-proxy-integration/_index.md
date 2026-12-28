@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # الوصول إلى صناديق بريد POP3 عبر وكيل HTTP باستخدام Aspose.Email لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -164,11 +159,3 @@ fine
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 من خلال دمج الأفكار ومقاطع التعليمات البرمجية من هذا الدليل، يمكنك تنفيذ وصول POP3 بفعالية عبر وكيل HTTP في تطبيقات .NET الخاصة بك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

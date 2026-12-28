@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och sparar en e-postdistributionslista med Aspose.Email för .NET
 
 ## Introduktion
@@ -156,11 +151,3 @@ För att ytterligare förbättra dina kunskaper, utforska ytterligare funktioner
 - **Gratis provperiod**: [Börja med en gratis provperiod](https://releases.aspose.com/email/net/)
 - **Tillfällig licens**: [Ansök om en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Diskutera problem och lösningar här](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

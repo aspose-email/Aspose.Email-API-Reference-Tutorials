@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Integratie van Google OAuth en Gmail-contacten met Aspose.Email voor .NET
 
 ## Invoering
@@ -177,11 +172,3 @@ A5: Ontdek de [Aspose-documentatie](https://reference.aspose.com/email/net/) voo
 - **Ondersteuningsforum**: [Aspose-ondersteuning](https://forum.aspose.com/c/email/10)
 
 Door deze handleiding te volgen, kunt u OAuth-tokenophaling en Gmail-contactupdates effectief integreren in uw .NET-toepassingen met behulp van Aspose.Email. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

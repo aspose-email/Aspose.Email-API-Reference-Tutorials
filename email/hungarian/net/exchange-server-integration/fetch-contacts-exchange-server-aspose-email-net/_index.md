@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Névjegyek lekérése az Exchange Serverről az Aspose.Email for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -162,11 +157,3 @@ Készen állsz a továbblépésre? Böngészd át a hivatalos dokumentációt, h
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Tedd meg a következő lépést az Aspose.Email for .NET segítségével, és tárd fel az e-mail-kezelés új lehetőségeit még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-mailconversie en -export verkennen
-
 
 ## Invoering
 
@@ -47,11 +40,3 @@ Leer hoe u concept-e-mailverwerking implementeert in C# met Aspose.Email voor .N
 Leer hoe u HTML-e-mailbestanden maakt met C# en Aspose.Email voor .NET. Stapsgewijze handleiding met broncode voor naadloze e-mailaanpassing.
 ### [OFT-bestanden genereren uit berichten - C#-zelfstudie](./generating-oft-files-from-messages-csharp-tutorial/)
 Leer hoe u OFT-bestanden van berichten kunt maken met Aspose.Email voor .NET. Stapsgewijze handleiding met broncode voor het efficiënt genereren van e-mailsjablonen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

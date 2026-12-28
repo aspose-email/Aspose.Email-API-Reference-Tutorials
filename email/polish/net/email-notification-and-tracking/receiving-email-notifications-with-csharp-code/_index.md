@@ -7,15 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odbieranie powiadomień e-mail za pomocą kodu C#
-
-
 
 W erze cyfrowej komunikacja jest niezbędna, a e-mail pozostaje jednym z najpopularniejszych sposobów wymiany informacji. Jako programista możesz potrzebować wysyłać i odbierać powiadomienia e-mail w swoich aplikacjach. W tym samouczku krok po kroku pokażemy, jak odbierać powiadomienia e-mail za pomocą języka C#, korzystając z Aspose.Email dla .NET.
 
@@ -96,11 +88,3 @@ Postępując zgodnie z poniższymi krokami, możesz bezproblemowo zintegrować p
    Aspose.Email nie nakłada ścisłych ograniczeń na liczbę wiadomości e-mail, które możesz wysłać lub odebrać, ale mogą one podlegać ograniczeniom Twojego serwera pocztowego.
 
 To kończy nasz samouczek dotyczący otrzymywania powiadomień e-mail za pomocą języka C# przy użyciu Aspose.Email dla .NET. Mamy nadzieję, że ten przewodnik okazał się pomocny w implementacji powiadomień e-mail w Twoich aplikacjach. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Komplexní průvodce nastavením a optimalizací klienta Aspose.Email .NET IMAP
 
 ## Zavedení
@@ -151,11 +146,3 @@ Pokračujte v prozkoumávání dalších funkcí v rámci Aspose.Email pro .NET 
    - Zkontrolujte nastavení sítě a ujistěte se, že jsou údaje o serveru správné. Projděte si protokoly, zda neobsahují konkrétní chybové zprávy.
 ## Zdroje
 - **Dokumentace**: [Dokumentace k Aspose.Email .NET](https://reference.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دليل شامل لإرسال رسائل البريد الإلكتروني باستخدام Aspose.Email Java
 
 في عالمنا الرقمي اليوم، تُعدّ أتمتة مراسلات البريد الإلكتروني أمرًا بالغ الأهمية للشركات التي تسعى إلى تبسيط عمليات مثل إشعارات المستخدمين أو النشرات الإخبارية. تُسهّل مكتبة Aspose.Email في جافا دمج هذه الوظيفة في تطبيقاتك. سيرشدك هذا الدليل الشامل إلى كيفية إعداد وتكوين Aspose.Email لجافا لإرسال رسائل البريد الإلكتروني باستخدام SMTP.
@@ -159,11 +154,3 @@ try {
 - [نسخة تجريبية مجانية](https://releases.aspose.com/email/java/)
 - [الحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 创建和发送带有投票选项的消息
 
 欢迎阅读这份关于如何利用 Aspose.Email for .NET 库创建和发送带有投票选项的电子邮件的全面指南。在当今瞬息万变的商业环境中，有效地收集反馈至关重要。无论是进行调查还是寻求团队批准，将投票按钮集成到您的电子邮件中都可以简化决策流程。
@@ -149,11 +144,3 @@ client.Send(message, options);
 - [免费试用](https://releases.aspose.com/email/net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

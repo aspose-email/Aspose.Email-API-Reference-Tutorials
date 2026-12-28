@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان عمليات IMAP في Java باستخدام Aspose.Email
 
 ## مقدمة
@@ -205,11 +200,3 @@ ImapClient client = new ImapClient("exchange.domain.com", "username", "password"
 ## قسم الأسئلة الشائعة
 1. **ما هو Aspose.Email؟**
    - مكتبة توفر ميزات شاملة لإدارة البريد الإلكتروني والتلاعب به، بما في ذلك عمليات IMAP.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

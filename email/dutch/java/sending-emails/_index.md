@@ -7,15 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-mails verzenden met Aspose.Email voor Java
-
-
 
 ## Aan de slag met Aspose.Email voor Java
 
@@ -46,11 +38,3 @@ Leer hoe u efficiënt bulk-e-mails kunt versturen met Aspose.Email voor Java. Ee
 Leer hoe u uw e-mailberichten kunt verbeteren door aangepaste headers toe te voegen met Aspose.Email voor Java. Verbeter de metadata en organisatie van e-mails.
 ### [E-mailmeldingen verzenden met Aspose.Email](./sending-email-notifications/)
 Leer effectief e-mailmeldingen te versturen met Aspose.Email voor Java. Een uitgebreide handleiding met codevoorbeelden en veelgestelde vragen voor naadloze communicatie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

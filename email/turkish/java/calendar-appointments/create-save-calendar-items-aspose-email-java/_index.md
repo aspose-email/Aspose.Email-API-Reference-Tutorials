@@ -66,11 +66,6 @@ url: /tr/java/calendar-appointments/create-save-calendar-items-aspose-email-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Kullanarak Java'da Takvim Öğesi Oluşturma
 
 Modern kurumsal uygulamalarda, toplantı davetlerinin ve takvim girişlerinin otomatikleştirilmesi sayısız saat tasarruf sağlar. Bu öğreticide Aspose.Email ile **java ile takvim öğesi oluşturma** gösterilmekte, nesne başlatmadan bir randevuyu *.ics* dosyası olarak kaydetmeye, görsel ve sesli hatırlatıcılar eklemeye ve MAPI mesajlarından alıcı durumlarını çıkarmaya kadar her şey ele alınmaktadır. Sonunda, Java servislerinize tam özellikli takvim işlevselliğini doğrudan entegre edebileceksiniz.
@@ -218,12 +213,3 @@ A: Akış API'leri sayesinde performans düşüşü olmadan dosya başına **2�
 - [Manage Calendar Sharing - Aspose.Email for Java Guide](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [How to Extract Outlook Calendar Items to ICS Using Aspose.Email for Java](/email/java/calendar-appointments/extract-outlook-calendar-to-ics-aspose-email-java/)
 - [How to Read Multiple Calendar Events from an ICS File Using Aspose.Email in Java](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,11 +62,6 @@ url: /fr/java/email-conversion-rendering/convert-vcf-mhtml-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment convertir des contacts VCF en MHTML à l'aide d'Aspose.Email pour Java
 
 ## Introduction
@@ -224,15 +219,6 @@ R : Traitez les contacts par lots, utilisez l'I/O asynchrone, et réutilisez l
 - [Converting EML to MHT/MHTML Using Aspose.Email for Java: A Comprehensive Guide](/email/java/email-conversion-rendering/email-conversion-eml-to-mht-aspose-email-java/)
 - [How to Load and Save Emails as MHTML Using Aspose.Email for Java: A Comprehensive Guide](/email/java/email-message-operations/load-save-emails-mhtml-aspose-java/)
 - [Manage Exchange Server Contacts with Aspose.Email for Java: A Complete Guide](/email/java/exchange-server-integration/exchange-server-contact-management-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 MhtSaveOptions mhtSaveOptions = new MhtSaveOptions();

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och sparar en VCard-kontakt med Aspose.Email för .NET
 
 ## Introduktion
@@ -208,11 +203,3 @@ den här handledningen har vi utforskat hur man skapar och sparar en vCard-konta
 
 5. **Vad ska jag göra om jag stöter på fel under installationen?**
    - Se till att du har rätt version av .NET installerad och att Aspose.Email är korrekt tillagd i dina projektberoenden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

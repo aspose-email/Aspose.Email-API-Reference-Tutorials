@@ -10,12 +10,6 @@ url: /hi/java/customizing-email-headers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java Email में हेडर कैसे जोड़ें Aspose.Email के साथ
 
 ईमेल हेडर किसी भी संदेश की अदृश्य रीढ़ की हड्डी होते हैं, जो मेल सर्वर और क्लाइंट को यह बताते हैं कि *किसने भेजा, इसे कैसे रूट किया जाना चाहिए, और इसे कैसे संभालना चाहिए*। यदि आपको Java ईमेल में **हेडर कैसे जोड़ें** की आवश्यकता है—चाहे डिलीवरी सुधारने, ट्रैकिंग डेटा डालने, या कॉर्पोरेट मानकों को पूरा करने के लिए—Aspose.Email for Java आपको एक साफ़, प्रोग्रामेटिक तरीका प्रदान करता है। इस ट्यूटोरियल में हम सबसे सामान्य परिदृश्यों को देखेंगे, जैसे `Priority` जैसे मानक फ़ील्ड सेट करना, कस्टम `X‑` हेडर डालना और यहाँ तक कि DKIM सिग्नेचर लागू करना।
@@ -113,11 +107,3 @@ Java के लिए Aspose.Email के साथ ईमेल मेटाड
 **अंतिम अपडेट:** 2026-03-31  
 **परीक्षित संस्करण:** Aspose.Email for Java 24.12  
 **लेखक:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Pobieranie wiadomości e-mail z serwera IMAP przy użyciu Aspose.Email dla Java: przewodnik krok po kroku
 
 ## Wstęp
@@ -168,11 +163,3 @@ Rozważ zbadanie bardziej zaawansowanych funkcji Aspose.Email, takich jak obsłu
 - [Bezpłatna wersja próbna](https://releases.aspose.com/email/java/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

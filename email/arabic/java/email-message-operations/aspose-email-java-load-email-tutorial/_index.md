@@ -69,11 +69,6 @@ url: /ar/java/email-message-operations/aspose-email-java-load-email-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل رسائل البريد الإلكتروني باستخدام Aspose.Email للـ Java – كيفية تحميل البريد الإلكتروني
 
 ## مقدمة
@@ -237,12 +232,3 @@ MailMessage originalMsg = MailMessage.load(dataDir + "Message.msg", loadOptions)
 - [كيفية تحميل وحفظ ملفات EML في Java باستخدام Aspose.Email: دليل كامل](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [قراءة ملف eml في Java وفحص المرفقات باستخدام Aspose.Email](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
 - [تحويل EML إلى MSG باستخدام Aspose.Email للـ Java: دليل شامل](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

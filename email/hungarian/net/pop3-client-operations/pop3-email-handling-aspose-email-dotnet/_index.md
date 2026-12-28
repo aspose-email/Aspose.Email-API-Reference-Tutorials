@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # POP3 e-mail kezelés elsajátítása az Aspose.Email for .NET segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -192,11 +187,3 @@ Bátran forduljon a [Aspose támogatói fórum](https://forum.aspose.com/c/email
 - [Aspose.Email letöltése .NET-hez](https://releases.aspose.com/email/net/)
 - [Licenc vásárlása](https://purchase.aspose.com/buy)
 - [Ingyenes próbaverzió és ideiglenes licenc opciók](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

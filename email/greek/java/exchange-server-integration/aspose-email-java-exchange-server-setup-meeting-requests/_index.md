@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ρυθμίσετε και να χρησιμοποιήσετε το Aspose.Email για Java με Microsoft Exchange Server
 
 ## Εισαγωγή
@@ -199,11 +194,3 @@ import com.aspose.email.Appointment;
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
 
 Ξεκινήστε το ταξίδι σας προς την τελειοποίηση του αυτοματισμού email με το Aspose.Email για Java σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

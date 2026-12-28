@@ -87,10 +87,6 @@ url: /tr/java/attachments-handling/aspose-email-java-eml-tnef-handling/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Outlook e-postasını TNEF ile EML içinde Aspose.Email kullanarak arşivleme
 
 ## Giriş
@@ -372,10 +368,3 @@ C: Evet—`PreserveTnefAttachments` ile kaydedildiğinde Outlook TNEF bölümün
 - [Aspose.Email for Java kullanarak EML dosyalarında TNEF eklerini koruma – kapsamlı rehber](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)  
 - [msg'yi java ile eml'ye dönüştür – Aspose.Email TNEF ekleri rehberi](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)  
 - [Java ile eml dosyasını okuyun ve Aspose.Email ile ekleri inceleyin](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

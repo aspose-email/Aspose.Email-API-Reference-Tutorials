@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verbinding maken en berichten weergeven vanaf een Exchange-server met Aspose.Email voor .NET
 
 ## Invoering
@@ -157,11 +152,3 @@ Probeer deze oplossingen eens in uw volgende project!
 - **Tijdelijke licentie:** Vraag een tijdelijke licentie aan bij [Licentieverwerving](https://purchase.aspose.com/temporary-license/)
 
 Deze handleiding helpt je bij het integreren van Aspose.Email in je Java-applicaties en het benutten van de krachtige functies voor het beheren en verwerken van e-mails op Exchange-servers. Veel plezier met programmeren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

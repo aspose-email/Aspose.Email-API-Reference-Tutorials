@@ -14,11 +14,6 @@ url: /ru/java/email-conversion-rendering/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Руководства по конвертации и рендерингу электронной почты для Aspose.Email Java
 
 Если вам нужно быстро **конвертировать EML в MSG** и сохранить каждое вложение, детали форматирования и метаданные, вы попали по адресу. В этом руководстве мы рассмотрим наиболее распространённые сценарии **конвертации Aspose.Email**, объясним, почему разработчики выбирают эту библиотеку, и покажем, как при необходимости рендерить письма в HTML или MHTML. К концу вы сможете интегрировать надёжную конвертацию электронной почты в любое Java‑приложение.
@@ -105,11 +100,3 @@ A: API копирует каждый поток вложения в коллек
 **Последнее обновление:** 2026-04-11  
 **Тестировано с:** Aspose.Email for Java 24.12  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

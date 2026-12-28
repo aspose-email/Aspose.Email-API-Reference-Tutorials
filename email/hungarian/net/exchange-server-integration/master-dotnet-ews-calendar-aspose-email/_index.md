@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET EWS naptárkezelés elsajátítása az Aspose.Email segítségével Exchange Server integrációhoz
 
 ## Bevezetés
@@ -215,11 +210,3 @@ Ez a kód a naptármappában szereplő első időpontot törli. Rendkívül font
 ## Következtetés
 
 Az útmutató követésével olyan eszközökkel és ismeretekkel rendelkezel, amelyekkel hatékonyan kezelheted az Exchange Web Services naptárakat az Aspose.Email for .NET segítségével. Akár új találkozók létrehozásáról, akár meglévők frissítéséről, akár naptármappák kezeléséről van szó, ezek a készségek segítenek egyszerűsíteni a munkafolyamatokat és növelni a termelékenységet vállalati környezetben. További információkért érdemes lehet megismerkedni az Aspose.Email és az EWS speciális funkcióival.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

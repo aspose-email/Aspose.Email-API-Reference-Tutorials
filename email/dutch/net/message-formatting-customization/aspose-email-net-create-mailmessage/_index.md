@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een e-mailbericht maken en configureren met Aspose.Email voor .NET
 
 Welkom bij deze uitgebreide handleiding over het maken en configureren van een `MailMessage` Met de krachtige Aspose.Email voor .NET-bibliotheek. Of u nu e-mailcommunicatie programmatisch beheert of e-mailfunctionaliteiten in uw applicaties integreert, het is cruciaal om te leren hoe u e-mails efficiënt configureert. Deze tutorial begeleidt u bij het instellen van een e-mailbericht, compleet met ontvangers, CC's en BCC's, zodat uw communicatiestroom soepel en georganiseerd verloopt.
@@ -182,11 +177,3 @@ Voor verdere verkenning:
 - **Ondersteuningsforum**: [Aspose.E-mailondersteuning](https://forum.aspose.com/c/email/10)
 
 Neem gerust contact met ons op voor ondersteuning of neem deel aan de discussies in de Aspose-community als je nog vragen hebt. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

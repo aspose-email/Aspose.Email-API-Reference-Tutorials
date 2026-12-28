@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # TNEF-bijlagen bewaren met Aspose.Email voor .NET: een complete handleiding
 
 Hebt u problemen met het behouden van de integriteit van TNEF-bijlagen tijdens e-mailconversie? Veel ontwikkelaars worstelen met beschadigde of onvolledige bestanden vanwege verloren originele grenzen. Deze handleiding laat u zien hoe u Aspose.Email voor .NET kunt gebruiken om deze cruciale bijlagegrenzen naadloos te behouden.
@@ -147,11 +142,3 @@ Klaar om dit in de praktijk te brengen? Probeer deze oplossingen eens en zie hoe
 - **Steun**: [Aspose E-mail Forum](https://forum.aspose.com/c/email/10)
 
 We hopen dat deze handleiding u helpt om TNEF-bijlagen in uw .NET-projecten effectief te beheren met Aspose.Email. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

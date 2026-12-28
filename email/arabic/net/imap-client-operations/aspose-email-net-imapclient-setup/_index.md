@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تكوين ImapClient مع Aspose.Email لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -185,11 +180,3 @@ imapClient.AppendMessages(messages);
 - **نسخة تجريبية مجانية**:ابدأ رحلتك مع تجربة مجانية في [تجارب مجانية لـ Aspose](https://releases.aspose.com/email/net/)
 
 سيمنحك تطبيق هذه الخطوات أساسًا متينًا لإدارة رسائل البريد الإلكتروني في تطبيقات .NET باستخدام Aspose.Email. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

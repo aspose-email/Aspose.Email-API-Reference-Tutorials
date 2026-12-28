@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zapisywać wiadomości e-mail w formacie MHTML z zaawansowanymi opcjami renderowania przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -167,11 +162,3 @@ Nauczyłeś się, jak ładować i zapisywać wiadomości e-mail jako pliki MHT p
 - [Bezpłatna wersja próbna](https://releases.aspose.com/email/net/)
 - [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 解析 Outlook 邮件：完整指南
 
 在当今快节奏的数字世界中，有效管理电子邮件数据对于个人和企业运营都至关重要。无论您是要自动化工作流程还是将电子邮件集成到更大的系统中，高效地解析 Outlook 邮件都可以节省时间和资源。本指南将指导您使用 Aspose.Email for .NET 轻松加载和解析 Outlook 邮件文件。
@@ -157,11 +152,3 @@ public class Feature2
 - **支持论坛：** [Aspose 支持](https://forum.aspose.com/c/email/10)
 
 现在您已经全面了解了使用 Aspose.Email for .NET 解析 Outlook 消息，请继续在您的项目中实现这些技术！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

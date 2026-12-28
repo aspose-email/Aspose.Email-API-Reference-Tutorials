@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser l'automatisation SMTP avec Aspose.Email .NET : un guide complet
 
 ## Introduction
@@ -183,11 +178,3 @@ Vous maîtrisez désormais la configuration d'un client SMTP avec Aspose.Email .
 - **Soutien**: [Forum de messagerie Aspose](https://forum.aspose.com/c/email/10)
 
 Grâce à ce guide, vous serez parfaitement équipé pour implémenter une automatisation efficace des e-mails dans vos applications .NET avec Aspose.Email. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

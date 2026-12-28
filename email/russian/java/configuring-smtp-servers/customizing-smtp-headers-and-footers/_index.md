@@ -77,10 +77,6 @@ url: /ru/java/configuring-smtp-servers/customizing-smtp-headers-and-footers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить нижний колонтитул и настроить заголовки SMTP в Java
 
 ## Введение
@@ -218,11 +214,3 @@ A: Используйте настройки SMTP, предоставленны�
 - [Как добавить заголовки в Java Email с Aspose.Email](/email/java/customizing-email-headers/)
 - [Как отправлять письма с помощью Aspose.Email в Java: Полное руководство по операциям SMTP‑клиента](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [Создание и настройка MailMessage Aspose Email Java](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

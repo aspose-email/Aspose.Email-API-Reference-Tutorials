@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här initierar och hämtar du Unified Messaging-konfigurationen med Aspose.Email .NET
 
 ## Introduktion
@@ -169,11 +164,3 @@ För mer information och resurser:
 - **Stöd**: [Aspose e-postforum](https://forum.aspose.com/c/email/10)
 
 Börja implementera dessa funktioner idag och lås upp den fulla potentialen av e-postintegration i dina applikationer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

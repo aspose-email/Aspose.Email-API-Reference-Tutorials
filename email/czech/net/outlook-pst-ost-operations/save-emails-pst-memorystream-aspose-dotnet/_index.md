@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ukládat e-maily ze souborů PST do MemoryStream v .NET pomocí Aspose.Email
 ## Zavedení
 Extrakce e-mailů ze souborů PST bez jejich uložení na disk může výrazně zefektivnit archivaci a zpracování dat. Tento tutoriál ukazuje, jak používat Aspose.Email pro .NET k ukládání zpráv přímo do `MemoryStream`, čímž se zvyšuje jak efektivita, tak flexibilita.
@@ -135,11 +130,3 @@ Naučili jste se, jak ukládat e-maily ze souborů PST do `MemoryStream` pomocí
 - [Bezplatná zkušební verze](https://releases.aspose.com/email/net/)
 - [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

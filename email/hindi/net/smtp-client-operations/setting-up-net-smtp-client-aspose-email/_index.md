@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email के साथ .NET SMTP क्लाइंट कैसे सेट करें: एक व्यापक गाइड
 
 ## परिचय
@@ -167,11 +162,3 @@ SmtpClient client = new SmtpClient("smtp.domain.com", 25);
 - **सहायता**: [Aspose समर्थन मंच](https://forum.aspose.com/c/email/10)
 
 अब जब आप ज्ञान और उपकरणों से लैस हैं, तो सहज ईमेल एकीकरण के लिए अपने .NET प्रोजेक्ट्स में Aspose.Email को लागू करना शुरू करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

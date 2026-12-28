@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Эффективное управление возвратами электронной почты с помощью Aspose.Email для .NET
 
 ## Введение
@@ -172,11 +167,3 @@ A: Да, вы можете автоматизировать этот проце�
 - [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
 
 Надеемся, этот урок оказался для вас полезным. Начните внедрять Aspose.Email для .NET сегодня и возьмите под контроль процесс управления электронной почтой!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

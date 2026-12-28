@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So richten Sie einen IMAP-Client mit Aspose.Email für Java ein
 
 ## Einführung
@@ -167,11 +162,3 @@ Zu den nächsten Schritten gehört das Erkunden der erweiterten Funktionen von A
 - **Kostenlose Testversion**: [Kostenlose Testversion](https://releases.aspose.com/email/java/)
 - **Temporäre Lizenz**: [Beantragen Sie eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose E-Mail-Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 操作 PST 文件
 
 ## 介绍
@@ -177,11 +172,3 @@ String dataDir = Utils.getSharedDataDir(ChangeAFoldersContainerClass.class) + "o
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/email/10)
 
 利用 Aspose.Email 库，您可以用 Java 高效地管理 PST 文件。立即体验并将这些强大的功能集成到您的应用程序中！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

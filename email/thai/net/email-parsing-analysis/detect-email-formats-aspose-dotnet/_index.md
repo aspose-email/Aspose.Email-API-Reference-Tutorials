@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การตรวจจับรูปแบบไฟล์อีเมลด้วย Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -178,11 +173,3 @@ A5: ใช่ รองรับ .NET Core และสภาพแวดล้�
 - **ทดลองใช้งานฟรี**- [ทดลองใช้ Aspose.Email ฟรี](https://releases.aspose.com/email/net/)
 - **ใบอนุญาตชั่วคราว**- [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [เยี่ยมชมฟอรั่ม Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

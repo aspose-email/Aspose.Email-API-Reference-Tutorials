@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างและจัดการผู้ติดต่อ MAPI ด้วย Aspose.Email สำหรับ .NET: คู่มือสำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -227,11 +222,3 @@ contact.Save(dataDir + "/MapiContact_out.vcf", ContactSaveFormat.VCard);
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว**:ทดลองใช้คุณสมบัติฟรีหรือขอใบอนุญาตชั่วคราวได้ที่ [ดาวน์โหลด Aspose](https://releases-aspose.com/email/net/). 
 
 เริ่มก้าวแรกในวันนี้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して投票オプション付きのメッセージを作成し送信する方法
 
 Aspose.Email for .NETライブラリを活用して投票オプション付きのメールを作成し、送信する方法を解説する包括的なガイドへようこそ。今日の変化の激しいビジネス環境において、効果的なフィードバック収集は不可欠です。アンケート調査の実施やチームの承認を求める際など、メールに投票ボタンを組み込むことで、意思決定プロセスを効率化できます。
@@ -149,11 +144,3 @@ Aspose.Email for .NET を使用して、投票オプション付きのメール�
 - [無料トライアル](https://releases.aspose.com/email/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

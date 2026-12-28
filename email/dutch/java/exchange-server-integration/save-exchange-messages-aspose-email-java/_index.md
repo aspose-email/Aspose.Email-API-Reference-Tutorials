@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u Exchange-berichten kunt opslaan als EML en MSG met Aspose.Email voor Java
 
 ## Invoering
@@ -182,12 +177,3 @@ A: Controleer of de bericht-URI's en -mappen bestaan en correct zijn gespecifice
 - **Download**: [Nieuwste release](https://releases.aspose.com/email/java/)
 - **Aankoop**: [Koop Aspose.Email](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: [Ontvang een gratis proefperiode](https://releases.aspose.com/email/java/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

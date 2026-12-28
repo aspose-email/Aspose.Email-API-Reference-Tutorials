@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία αρχείων OFT από μηνύματα - Εκμάθηση C#
-
 
 ## Εισαγωγή στη δημιουργία αρχείων OFT
 
@@ -122,11 +115,3 @@ template.Save("path/to/generated_email.oft", SaveOptions.DefaultOft);
 ### Πώς μπορώ να διασφαλίσω ότι τα email που δημιουργώ δεν θα καταλήξουν στον φάκελο ανεπιθύμητης αλληλογραφίας του παραλήπτη;
 
 Για να αποφύγετε την επισήμανση των μηνυμάτων ηλεκτρονικού ταχυδρομείου ως ανεπιθύμητα, φροντίστε να ακολουθείτε τις βέλτιστες πρακτικές για την παράδοση των μηνυμάτων ηλεκτρονικού ταχυδρομείου. Χρησιμοποιήστε νόμιμες πρακτικές αποστολής, αποφύγετε τους υπερβολικούς συνδέσμους και συμπεριλάβετε τα σωστά στοιχεία αποστολέα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

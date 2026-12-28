@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wysyłanie wiadomości e-mail w zwykłym tekście za pomocą Aspose.Email
-
 
 ## Wstęp
 
@@ -117,11 +110,3 @@ public class PlainTextEmail {
 
 ### 6. Czy istnieją jakieś ograniczenia przy wysyłaniu wiadomości e-mail w formacie zwykłego tekstu przy użyciu Aspose.Email dla Java?
    - Ograniczenia mogą zależeć od dostawcy usług poczty e-mail i serwera SMTP. Upewnij się, że przestrzegasz wszelkich limitów wysyłania i zasad wysyłania wiadomości e-mail.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

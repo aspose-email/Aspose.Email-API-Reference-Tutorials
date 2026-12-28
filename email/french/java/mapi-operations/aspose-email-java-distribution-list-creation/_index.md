@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer une liste de distribution avec Aspose.Email pour Java
 
 ## Introduction
@@ -156,11 +151,3 @@ Vous devriez maintenant comprendre comment créer et enregistrer une liste de di
 - **Achat**:Envisagez d'acheter une licence complète pour une utilisation commerciale sur [Page d'achat d'Aspose](https://purchase.aspose.com/buy).
 - **Essai gratuit et licence temporaire**:Essayez avec une licence gratuite ou temporaire disponible à partir de leurs liens respectifs.
 - **Soutien**:Rejoignez la communauté et obtenez du soutien sur le [Forum Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

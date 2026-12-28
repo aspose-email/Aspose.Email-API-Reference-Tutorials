@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo guardar correos electrónicos de Exchange como MSG con Aspose.Email .NET: una guía completa
 
 ## Introducción
@@ -167,11 +162,3 @@ En este tutorial, exploramos cómo configurar un cliente Exchange con Aspose.Ema
 - **Compra**:Comprar licencias directamente a través de [Página de compra de Aspose](https://purchase.aspose.com/buy)
 - **Prueba gratuita**:Empiece con una prueba gratuita en [Prueba gratuita de Aspose](https://releases.aspose.com/email/net/)
 - **Apoyo**: Busque ayuda y comparta conocimientos sobre el [Foro de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

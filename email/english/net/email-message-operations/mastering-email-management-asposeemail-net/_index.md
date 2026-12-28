@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Email Management with Aspose.Email .NET: Create, Append, and Manage Custom Flags in IMAP Mailboxes
 
 In today's fast-paced digital world, efficiently managing emails through an IMAP server is crucial for both individuals and businesses. This tutorial guides you on leveraging the power of Aspose.Email for .NET to create, append, and manage custom flags in email messages within an IMAP mailbox. Whether automating your email workflow or ensuring seamless communication, this guide provides comprehensive steps with practical examples.
@@ -211,11 +206,3 @@ A5: Visit the [Aspose.Email .NET documentation](https://reference.aspose.com/ema
 - **Support Forum**: [Aspose Email Support](https://forum.aspose.com/c/email/10)
 
 Embark on your journey to mastering email management with Aspose.Email for .NET and transform how you handle emails in your organization.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

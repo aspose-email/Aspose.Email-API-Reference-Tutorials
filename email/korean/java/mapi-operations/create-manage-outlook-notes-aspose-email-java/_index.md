@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email을 사용하여 Outlook 메모 만들기 및 관리
 
 ## 소개
@@ -193,11 +188,3 @@ Aspose.Email을 사용할 때 성능을 최적화하려면 다음 팁을 고려�
 - **무료 체험**제한 없이 라이브러리를 다운로드하고 테스트하세요. [Aspose 무료 체험판](https://releases.aspose.com/email/java/)
 - **임시 면허**: 임시 면허 신청 [Aspose의 라이선스 페이지](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: 토론에 참여하거나 도움을 요청하세요. [Aspose 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

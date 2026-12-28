@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master .NET PST File Management with Aspose.Email
 
 ## Introduction
@@ -96,11 +91,3 @@ using (PersonalStorage personalStorage = PersonalStorage.Create(pstFilePath, Fil
 {
     FolderInfo inboxFolder = personalStorage.CreatePredefinedFolder("Inbox\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

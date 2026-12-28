@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak VCard Kişisi Nasıl Oluşturulur ve Kaydedilir
 
 ## giriiş
@@ -208,11 +203,3 @@ Bu eğitim boyunca, Aspose.Email for .NET kullanarak bir vCard kişisinin nasıl
 
 5. **Kurulum sırasında hatalarla karşılaşırsam ne yapmalıyım?**
    - Doğru .NET sürümünün yüklü olduğundan ve Aspose.Email'in proje bağımlılıklarınıza düzgün şekilde eklendiğinden emin olun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

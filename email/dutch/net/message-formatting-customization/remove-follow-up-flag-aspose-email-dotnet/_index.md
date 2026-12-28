@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # De opvolgvlag in Outlook-e-mails verwijderen met Aspose.Email voor .NET
 
 ## Invoering
@@ -172,11 +167,3 @@ Integreer vervolgens deze vaardigheden in uw projecten of automatiseer meer aspe
 - **Gratis proefperiode**: Begin met een proefperiode bij [Aspose gratis proefversies](https://releases.aspose.com/email/net/).
 - **Tijdelijke licentie**: Hier aanvragen: [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Neem deel aan discussies op de [Aspose Forum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

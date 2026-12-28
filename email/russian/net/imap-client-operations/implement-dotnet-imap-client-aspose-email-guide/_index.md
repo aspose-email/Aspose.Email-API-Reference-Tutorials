@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Реализация клиента .NET IMAP с Aspose.Email: пошаговое руководство для разработчиков
 
 В современном цифровом ландшафте программное управление электронной почтой имеет важное значение для предприятий и разработчиков. Независимо от того, создаете ли вы почтовый клиент или интегрируете функции электронной почты в свое приложение, библиотека Aspose.Email значительно упрощает этот процесс. Это всеобъемлющее руководство проведет вас через инициализацию и настройку клиента .NET IMAP с помощью Aspose.Email и рекурсивный список сообщений с сервера IMAP.
@@ -196,11 +191,3 @@ public static void ListMessagesInFolder(ImapFolderInfo folderInfo, string rootFo
 - [Документация Aspose.Email](https://reference.aspose.com/email/net/)
 - [Загрузить Aspose.Email для .NET](https://releases.aspose.com/email/net/)
 - [Купить лицензию](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

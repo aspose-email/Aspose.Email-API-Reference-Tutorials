@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kết nối và đọc cấu hình từ dịch vụ web Exchange bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -196,11 +191,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách kết nối v
 - **Mua**: Mua giấy phép cho đầy đủ tính năng trên [trang mua hàng](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: Bắt đầu thử nghiệm với bản dùng thử miễn phí có sẵn tại [Tải xuống Aspose](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời**Lấy một cái để thử nghiệm rộng rãi hơn từ trang web Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

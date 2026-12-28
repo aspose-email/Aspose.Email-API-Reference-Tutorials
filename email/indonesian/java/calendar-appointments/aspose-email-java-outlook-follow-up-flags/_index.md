@@ -88,11 +88,6 @@ url: /id/java/calendar-appointments/aspose-email-java-outlook-follow-up-flags/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Atur Bendera Outlook Java menggunakan Aspose.Email untuk Java
 
 ## Pendahuluan
@@ -316,17 +311,8 @@ J: Loop melalui koleksi pesan Anda dan panggil `FollowUpManager.clearFlag` pada 
 **Diuji Dengan:** Aspose.Email untuk Java 25.4 (JDK 16)  
 **Penulis:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Kelola Kategori Outlook dengan Aspose.Email untuk Java - Panduan Komprehensif](/email/java/calendar-appointments/manage-outlook-categories-aspose-email-java/)
 - [Buat catatan outlook java dengan Aspose.Email – Panduan Lengkap](/email/java/calendar-appointments/create-customize-outlook-notes-aspose-email-java/)
 - [Buat Tugas di Microsoft Exchange Menggunakan Aspose.Email untuk Java: Panduan Lengkap](/email/java/exchange-server-integration/create-tasks-exchange-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

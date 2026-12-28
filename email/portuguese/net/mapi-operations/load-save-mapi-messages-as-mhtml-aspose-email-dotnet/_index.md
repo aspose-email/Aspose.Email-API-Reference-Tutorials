@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como carregar e salvar mensagens MAPI como MHTML usando Aspose.Email para .NET
 
 ## Introdução
@@ -172,11 +167,3 @@ Neste tutorial, você aprendeu a carregar mensagens MAPI de arquivos e salvá-la
    - Use técnicas de eficiência de memória, como streaming, para ler/gravar arquivos grandes.
 4. **Posso integrar esse recurso em um aplicativo web?**
    - Com certeza! Essa funcionalidade é ideal para aplicações web que exigem recursos de gerenciamento de e-mail.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

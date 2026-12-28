@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Javy: Odczyt Plików OLM z Aspose.Email — Kompleksowy Przewodnik
 
 ## Wstęp
@@ -190,11 +185,3 @@ Poznaj dalsze funkcjonalności biblioteki Aspose.Email, odwiedzając jej stronę
    - Zapewnij właściwą obsługę wyjątków i ich wykorzystanie `try-finally` bloki umożliwiające efektywne zarządzanie zasobami.
 5. **Jak zaktualizować wersję biblioteki w Maven?**
    - Modyfikuj `<version>` oznacz w swoim `pom.xml` plik z najnowszym dostępnym numerem wersji od Aspose [Repozytorium Maven](https://repository.aspose.com/webapp/#/artifacts/browse/tree/General/repo/com/aspose).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

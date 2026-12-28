@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanılarak POP3 E-postalarının Silinmesi ve Silinmesinin Geri Alınması
 
 Günümüzün dijital çağında, üretkenliği ve güvenliği korumak için etkili e-posta yönetimi hayati önem taşır. E-postaları yönetmek, özellikle önemli mesajların silinmesi ve kurtarılması söz konusu olduğunda karmaşık olabilir. Bu eğitim, Aspose.Email for .NET kullanarak bir POP3 sunucusuna bağlanma, e-postaları silme ve daha sonra bu silmeleri iptal etme konusunda size rehberlik edecektir. Bu makalenin sonunda, bu işlevleri sorunsuz bir şekilde nasıl uygulayacağınızı öğrenmiş olacaksınız.
@@ -86,11 +81,3 @@ using Aspose.Email.Clients.Pop3;
 
 Pop3Client client = new Pop3Client("mail.aspose.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

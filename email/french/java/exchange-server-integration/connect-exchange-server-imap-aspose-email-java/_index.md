@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Connexion à Exchange Server avec IMAP à l'aide d'Aspose.Email pour Java
 
 ## Introduction
@@ -203,11 +198,3 @@ Ce guide vous a fourni les connaissances nécessaires pour vous connecter à un 
 - [Accès d'essai gratuit](https://releases.aspose.com/email/java/)
 - [Demande de permis temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum de soutien communautaire](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Προώθηση email SMTP χρησιμοποιώντας το Aspose.Email για Java: Ένας πλήρης οδηγός
 
 Στην ψηφιακή εποχή, η διαχείριση email μέσω προγραμματισμού είναι απαραίτητη για τους προγραμματιστές που εργάζονται σε συστήματα επικοινωνίας επιχειρήσεων ή πελατών. Αυτός ο οδηγός παρέχει μια λεπτομερή επεξήγηση της ρύθμισης ενός προγράμματος-πελάτη SMTP με το Aspose.Email για Java για την αποτελεσματική προώθηση email χωρίς τη χρήση... `MailMessage`Ας εξερευνήσουμε πώς αυτό το ισχυρό εργαλείο μπορεί να καλύψει τις ανάγκες αυτοματοποίησης email σας.
@@ -128,11 +123,3 @@ try {
     // Προωθήστε το email χρησιμοποιώντας την παρουσία SmtpClient και τη συλλογή παραληπτών.
     client.forward("Sender@domain.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak implementovat a spravovat opakující se úlohy MAPI v .NET pomocí Aspose.Email
 
 ## Zavedení
@@ -223,11 +218,3 @@ Nyní jste zvládli vytváření úloh MAPI s různými vzorci opakování pomoc
 ### Další kroky
 - Experimentujte s různými konfiguracemi opakování.
 - Pro pokročilejší funkce si prohlédněte rozsáhlou dokumentaci k Aspose.Email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

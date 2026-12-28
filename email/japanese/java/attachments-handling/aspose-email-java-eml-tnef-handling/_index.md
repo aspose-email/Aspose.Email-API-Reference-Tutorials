@@ -85,10 +85,6 @@ url: /ja/java/attachments-handling/aspose-email-java-eml-tnef-handling/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email を使用した TNEF を含む EML の Outlook メールのアーカイブ
 
 ## はじめに
@@ -371,10 +367,3 @@ A: はい—`PreserveTnefAttachments` で保存すれば、Outlook は TNEF 部�
 - [Aspose.Email for Java を使用した EML ファイルで TNEF 添付を保持する – 包括的ガイド](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
 - [msg を eml に変換 Java – Aspose.Email TNEF 添付ガイド](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
 - [Java で eml ファイルを読み取り Aspose.Email で添付を検査](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

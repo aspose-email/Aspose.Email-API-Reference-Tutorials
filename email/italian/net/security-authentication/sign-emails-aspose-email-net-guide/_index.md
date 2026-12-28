@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come firmare le email con Aspose.Email per .NET: una guida passo passo
 
 ## Introduzione
@@ -144,11 +139,3 @@ In questo tutorial abbiamo spiegato come caricare certificati X.509 e firmare le
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
 
 Pronti a portare la sicurezza della vostra email a un livello superiore? Scoprite Aspose.Email per .NET e iniziate a implementare soluzioni di email sicure oggi stesso!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

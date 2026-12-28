@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके MapiTasks बनाएं और कॉन्फ़िगर करें
 
 ## परिचय
@@ -144,11 +139,3 @@ A5: कार्य प्रबंधन को बाहरी डेटाब
 - **सहयता मंच:** [Aspose ईमेल समुदाय में शामिल हों](https://forum.aspose.com/c/email/10)
 
 .NET के लिए Aspose.Email के साथ कार्यों को क्रियान्वित करने से आपके उत्पादकता समाधान बढ़ सकते हैं। इस शक्तिशाली उपकरण में गोता लगाएँ और आज इसकी पूरी क्षमता का पता लगाएँ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

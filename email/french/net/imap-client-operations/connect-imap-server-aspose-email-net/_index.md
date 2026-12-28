@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Connexion à un serveur IMAP avec Aspose.Email pour .NET : guide complet
 
 ## Introduction
@@ -162,11 +157,3 @@ Ensuite, essayez d’implémenter ces concepts dans un projet et explorez les re
 - **Soutien:** [Forum de messagerie Aspose](https://forum.aspose.com/c/email/10)
 
 En utilisant ces ressources, vous pouvez améliorer davantage votre compréhension et vos capacités avec Aspose.Email pour .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

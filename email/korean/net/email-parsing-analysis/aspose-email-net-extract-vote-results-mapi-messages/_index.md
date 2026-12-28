@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 MAPI 메시지에서 투표 결과 추출
 
 이메일 메시지에서 바로 투표 결과를 읽는 과정을 간소화하고 싶으신가요? 오늘날의 디지털 커뮤니케이션 환경에서 응답을 효율적으로 관리하고 분석하는 것은 매우 중요한 변화입니다. 이 종합 가이드는 Aspose.Email for .NET을 사용하여 MAPI 메시지에서 투표 정보를 손쉽게 추출하는 방법을 안내합니다.
@@ -140,11 +135,3 @@ foreach (MapiRecipient recipient in msg.Recipients)
 - **무료 체험**: [Aspose 이메일 무료 체험판](https://releases.aspose.com/email/net/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 커뮤니티 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

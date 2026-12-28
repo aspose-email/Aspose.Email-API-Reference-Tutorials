@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So extrahieren Sie Abstimmungsschaltflächen aus MapiMessage mit Aspose.Email für .NET
 
 ## Einführung
@@ -197,11 +192,3 @@ A: Ja, Sie können über die Foren auf Support zugreifen oder den Kundendienst d
 - **Unterstützung**: [Aspose E-Mail-Supportforum](https://forum.aspose.com/c/email/10)
 
 Mit diesen Ressourcen verfügen Sie über alles, was Sie brauchen, um Aspose.Email für .NET zu beherrschen und Ihre E-Mail-Verarbeitungs-Workflows zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hirarki OLM Master Load dan Print Menggunakan Aspose.Email untuk Java
 
 ## Perkenalan
@@ -158,11 +153,3 @@ Jelajahi lebih jauh dengan bereksperimen dengan fitur-fitur Aspose.Email lainnya
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Kami harap tutorial ini membantu Anda menerapkan hierarki OLM untuk memuat dan mencetak dengan Aspose.Email untuk Java. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

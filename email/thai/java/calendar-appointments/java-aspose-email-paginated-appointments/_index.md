@@ -87,11 +87,6 @@ url: /th/java/calendar-appointments/java-aspose-email-paginated-appointments/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีแบ่งหน้า (paginate) การนัดหมายใน Java ด้วย Aspose.Email
 
 ## บทนำ
@@ -350,11 +345,3 @@ while (!pagedAppointmentCol.getLastPage()) {
 - [แบ่งหน้า Subfolders ของ Exchange ด้วย Aspose.Email Java: คู่มือที่มีประสิทธิภาพ](/email/java/exchange-server-integration/paginate-exchange-subfolders-aspose-email-java/)
 - [จัดการการนัดหมาย Exchange ด้วย Aspose.Email สำหรับ Java: คู่มือครบวงจร](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
 - [สร้างปฏิทิน Exchange ด้วย Java และ Aspose.Email – คู่มือเต็มรูปแบบ](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email ile .NET'te E-posta Yönetiminde Ustalaşma: Kapsamlı Bir ImapClient Kılavuzu
 
 ## giriiş
@@ -163,11 +158,3 @@ Aspose, sorun giderme ve destek için kapsamlı dokümantasyon ve bir topluluk f
 ## Kaynaklar
 - **Belgeleme**: [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/)
 - **İndirmek**: [Aspose.E-posta Bültenleri](https://releases.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

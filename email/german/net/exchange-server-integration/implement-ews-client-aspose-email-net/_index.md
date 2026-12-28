@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So implementieren und konfigurieren Sie den EWS-Client mit Aspose.Email .NET für die Exchange Server-Integration
 
 ## Einführung
@@ -66,11 +61,3 @@ using Aspose.Email.Clients.Exchange.WebService;
 // Initialisieren Sie den EWS-Client mit Anmeldeinformationen.\IEWSClient client = EWSClient.GetEWSClient(
     "https://outlook.office365.com/ews/exchange.asmx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

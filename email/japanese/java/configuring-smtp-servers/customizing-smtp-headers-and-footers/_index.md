@@ -73,10 +73,6 @@ url: /ja/java/configuring-smtp-servers/customizing-smtp-headers-and-footers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでフッターを追加し、SMTPヘッダーをカスタマイズする方法
 
 ## はじめに
@@ -215,11 +211,3 @@ A: ご利用のメールサービスプロバイダーまたは組織の IT 部�
 - [Java Emailでヘッダーを追加する方法（Aspose.Email）](/email/java/customizing-email-headers/)
 - [Aspose.Email を使用した Java でのメール送信方法：SMTP クライアント操作の包括的ガイド](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [メールメッセージの作成と構成（Aspose Email Java）](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan menthetünk e-maileket PST fájlokból MemoryStreambe .NET-ben az Aspose.Email használatával
 ## Bevezetés
 A PST fájlokból e-mailek lemezre mentés nélküli kinyerése jelentősen leegyszerűsítheti az adatarchiválást és -feldolgozást. Ez az oktatóanyag bemutatja, hogyan lehet az Aspose.Email for .NET segítségével üzeneteket közvetlenül egy... `MemoryStream`, növelve mind a hatékonyságot, mind a rugalmasságot.
@@ -135,11 +130,3 @@ Megtanultad, hogyan menthetsz e-maileket PST fájlokból `MemoryStream` az Aspos
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

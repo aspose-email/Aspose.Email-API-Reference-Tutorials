@@ -49,10 +49,6 @@ url: /es/java/calendar-appointments/mastering-exchange-calendar-management-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crear calendario de Exchange java con Aspose.Email
 
 ## Introducción
@@ -293,11 +289,3 @@ Ahora tienes un ejemplo completo, de extremo a extremo, de cómo crear aplicacio
 - [Guía para conectar el calendario de Exchange con Aspose.Email para Java | Integración de Server Exchange](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Gestión de citas de Exchange en Aspose Email Java](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
 - [Administrar permisos de carpetas de Exchange con Aspose.Email para Java: Guía paso a paso](/email/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

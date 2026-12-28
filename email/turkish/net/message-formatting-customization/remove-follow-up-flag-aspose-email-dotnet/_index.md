@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanılarak Outlook E-postalarındaki Takip Bayrağı Nasıl Kaldırılır
 
 ## giriiş
@@ -172,11 +167,3 @@ Bir sonraki adım olarak, bu becerileri projelerinize entegre edin veya e-posta 
 - **Ücretsiz Deneme**: Bir denemeyle başlayın [Aspose Ücretsiz Denemeler](https://releases.aspose.com/email/net/).
 - **Geçici Lisans**: İsteği buradan yapın: [Aspose Geçici Lisans](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Tartışmalara katılın [Aspose Forum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

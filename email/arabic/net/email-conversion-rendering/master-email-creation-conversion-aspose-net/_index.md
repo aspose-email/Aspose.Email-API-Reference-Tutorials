@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إنشاء البريد الإلكتروني وتحويله باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -124,11 +119,3 @@ email.Save(Path.Combine(outputDirectory, "email.msg"), SaveOptions.DefaultMsgUni
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
 
 نأمل أن يكون هذا الدليل مفيدًا وأن تجد Aspose.Email لـ .NET أداةً لا غنى عنها في مجموعة أدوات التطوير لديك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

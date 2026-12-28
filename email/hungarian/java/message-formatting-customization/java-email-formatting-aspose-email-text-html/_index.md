@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java e-mail formázás elsajátítása az Aspose.Email segítségével: Egyéni szöveg- és HTML-beállítások
 
 ## Bevezetés
@@ -170,11 +165,3 @@ Készen állsz a továbblépésre? Merülj el az alábbi forrásokban további i
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Ezzel az átfogó útmutatóval készen állsz arra, hogy kihasználd az Aspose.Email for Java erejét, és profi módon formázd az e-mailes találkozóidat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

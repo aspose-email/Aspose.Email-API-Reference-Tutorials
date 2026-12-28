@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládněte připojení a dotazy IMAP s Aspose.Email pro .NET
 
 ## Zavedení
@@ -233,11 +228,3 @@ A: Ano, po načtení zpráv použijte `DownloadAttachment()` metoda poskytovaná
 - **Stáhnout knihovnu**: [E-mailové zprávy Aspose](https://releases.aspose.com/email/net/)
 - **Zakoupit licenci**: [Koupit Aspose.Email](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze a dočasná licence**: [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

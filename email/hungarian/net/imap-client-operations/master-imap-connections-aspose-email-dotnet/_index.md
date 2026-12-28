@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP-kapcsolatok és -lekérdezések elsajátítása az Aspose.Email for .NET segítségével
 
 ## Bevezetés
@@ -233,11 +228,3 @@ V: Igen, az üzenetek lekérése után használja a `DownloadAttachment()` a kö
 - **Letöltési könyvtár**: [Aspose e-mailes közlemények](https://releases.aspose.com/email/net/)
 - **Licenc vásárlása**: [Vásárolja meg az Aspose.Email-t](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió és ideiglenes licencelés**: [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

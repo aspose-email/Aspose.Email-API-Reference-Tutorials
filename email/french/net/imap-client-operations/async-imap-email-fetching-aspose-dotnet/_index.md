@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Récupération asynchrone d'e-mails IMAP avec Aspose.Email .NET : guide complet
 
 ## Introduction
@@ -206,11 +201,3 @@ R : Bien qu'il n'y ait pas de limite stricte, il est essentiel de gérer l'utili
 - **Télécharger**: [Communiqués de presse d'Aspose](https://releases.aspose.com/email/net/)
 - **Licence d'achat**: [Page d'achat d'Aspose](https://purchase.aspose.com/buy)
 - **Essai gratuit**: [Essais gratuits d'Aspose](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

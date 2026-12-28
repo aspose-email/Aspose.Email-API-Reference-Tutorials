@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Connect and List Exchange Server Folders Using Aspose.Email for Java
 
 In today's digital workplace, efficiently managing emails is crucial for productivity. Whether you're a developer automating email tasks or an IT professional seeking better control over email management, connecting to an Exchange server can be transformative. This tutorial guides you through using Aspose.Email for Java to connect and list folders within an Exchange server, streamlining your email management workflow.
@@ -201,11 +196,3 @@ When working with Aspose.Email, consider these tips to optimize performance:
 
 ## Conclusion
 By now, you should have a solid understanding of how to connect to and list folders within an Exchange server using Aspose.Email for Java. This skill can greatly enhance your ability to manage email data programmatically, providing numerous benefits in both development and IT operations contexts.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

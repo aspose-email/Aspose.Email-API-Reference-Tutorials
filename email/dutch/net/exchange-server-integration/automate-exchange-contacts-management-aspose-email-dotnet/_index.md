@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiseer Exchange-contactbeheer met Aspose.Email voor .NET
 
 ## Exchange-contacten verwijderen en beheren met Aspose.Email voor .NET
@@ -190,11 +185,3 @@ A5: Gebruik de API's van Aspose.Email om contactgegevens te exporteren in format
 - **Aankoop**: [Koop Aspose E-mail](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: [Aspose E-mail Gratis Proefversies](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

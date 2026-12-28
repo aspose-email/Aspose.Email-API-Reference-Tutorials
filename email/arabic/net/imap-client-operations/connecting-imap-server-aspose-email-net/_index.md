@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية الاتصال بخادم IMAP باستخدام Aspose.Email لـ .NET: دليل شامل
 ## مقدمة
 قد تكون إدارة رسائل البريد الإلكتروني برمجيًا مهمة شاقة، خاصةً عند التعامل مع اتصالات الخادم. مع ذلك، باستخدام الأدوات المناسبة، يمكنك تبسيط مهام إدارة البريد الإلكتروني بكفاءة وأمان. يرشدك هذا البرنامج التعليمي خلال عملية الاتصال بخادم IMAP باستخدام مكتبة Aspose.Email القوية في .NET.
@@ -120,11 +115,3 @@ catch (Exception ex)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/email/10)
 بفضل هذا الدليل الشامل، أصبحتَ الآن جاهزًا لتنفيذ اتصالات خادم IMAP في مشاريع .NET الخاصة بك باستخدام Aspose.Email. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

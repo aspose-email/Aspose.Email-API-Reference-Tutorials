@@ -12,11 +12,6 @@ url: /vi/java/email-parsing-analysis/aspose-email-java-advanced-filtering-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lọc email theo tiêu đề với Aspose.Email cho Java
 
 ## Giới thiệu
@@ -245,11 +240,3 @@ Tối ưu hóa hiệu năng là rất quan trọng khi xử lý khối lượng 
 **Cập nhật lần cuối:** 2026-04-11  
 **Kiểm tra với:** Aspose.Email cho Java 25.4 (JDK 16)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

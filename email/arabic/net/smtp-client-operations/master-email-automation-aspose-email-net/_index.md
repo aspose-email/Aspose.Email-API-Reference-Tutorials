@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان أتمتة البريد الإلكتروني: ربط قوائم Exchange وإدارتها باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -148,11 +143,3 @@ Install-Package Aspose.Email
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 انغمس في عالم أتمتة البريد الإلكتروني باستخدام Aspose.Email لـ .NET وقم بترقية قدرات تطبيقك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

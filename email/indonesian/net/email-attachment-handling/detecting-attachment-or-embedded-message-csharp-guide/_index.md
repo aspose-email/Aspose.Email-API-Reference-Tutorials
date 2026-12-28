@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mendeteksi Lampiran atau Pesan Tertanam - Panduan C#
-
 
 ## Pengantar Mendeteksi Lampiran atau Pesan Tertanam - Panduan C#
 
@@ -114,11 +107,3 @@ Anda harus menerapkan mekanisme penanganan kesalahan yang tepat menggunakan blok
 ### Dapatkah saya menyesuaikan pemrosesan lampiran dan pesan yang disematkan?
 
 Tentu saja, Anda dapat menyesuaikan pemrosesan lampiran dan pesan yang disematkan untuk memenuhi kebutuhan aplikasi spesifik Anda. Aspose.Email menyediakan API yang fleksibel untuk tujuan ini.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して Outlook カレンダー イベントに添付ファイルを追加する方法
 
 ## 導入
@@ -168,11 +163,3 @@ Aspose.Email は様々なメールクライアントをサポートしていま�
 - **サポート**： [Aspose メールフォーラム](https://forum.aspose.com/c/email/10)
 
 アプリケーションにこのソリューションを実装する際には、追加のサポートと情報についてはこれらのリソースを参照してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

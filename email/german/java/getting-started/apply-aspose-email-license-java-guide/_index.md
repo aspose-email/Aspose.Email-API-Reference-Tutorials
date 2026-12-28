@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So wenden Sie eine Aspose.Email-Lizenz in Java an
 
 ## Einführung
@@ -171,11 +166,3 @@ A5: Besuchen Sie die [Aspose-Dokumentation](https://reference.aspose.com/email/j
 - **Kostenlose Testversion**: Testen Sie Funktionen mit dem [kostenlose Testversion](https://releases.aspose.com/email/java/).
 - **Temporäre Lizenz**: Beantragen Sie eine vorläufige Lizenz am [Asposes Website](https://purchase.aspose.com/temporary-license/).
 - **Unterstützung**: Holen Sie sich Hilfe aus den Aspose-Supportforen oder der Dokumentation, wenn Sie auf Probleme stoßen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,10 +68,6 @@ url: /hi/java/exchange-server-integration/aspose-email-java-exchange-messages-li
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # एक्सचेंज से कनेक्ट कैसे करें और जावा में सार्वजनिक फ़ोल्डर सूचीबद्ध करें
 
 ## परिचय
@@ -275,10 +271,3 @@ void listMessagesFromSubFolders(IEWSClient client, ExchangeFolderInfo folder) {
 - [जावा में Aspose.Email का उपयोग करके एक्सचेंज सर्वर से कनेक्ट करने का चरण-दर-चरण गाइड](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Aspose.Email for Java का उपयोग करके एक्सचेंज सर्वर फ़ोल्डर कनेक्ट और सूचीबद्ध करना](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
 - [Aspose.Email for Java का उपयोग करके एक्सचेंज सर्वर फ़ोल्डर प्रबंधन: एक व्यापक गाइड](/email/java/exchange-server-integration/exchange-server-folders-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

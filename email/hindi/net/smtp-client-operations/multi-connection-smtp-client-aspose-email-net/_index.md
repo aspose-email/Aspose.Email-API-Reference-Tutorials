@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ मल्टी-कनेक्शन ईमेल भेजने के लिए SMTP क्लाइंट को कैसे कॉन्फ़िगर करें
 
 ## परिचय
@@ -189,11 +184,3 @@ The `Send` विधि आपके मल्टी-कनेक्शन स�
    - एकाधिक कनेक्शनों से समवर्ती प्रेषण की अनुमति देकर बड़ी मात्रा में ईमेल भेजने में लगने वाले समय को कम किया जा सकता है।
 2. **क्या मैं .NET से परे अनुप्रयोगों के लिए Aspose.Email का उपयोग कर सकता हूँ?**
    - हां, Aspose जावा, C++ और अन्य प्लेटफार्मों के लिए लाइब्रेरी प्रदान करता है, जिनमें से प्रत्येक में समान विशेषताएं हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

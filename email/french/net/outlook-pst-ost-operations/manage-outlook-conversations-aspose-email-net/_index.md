@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment connecter et gérer les conversations Outlook avec Aspose.Email .NET
 
 ## Introduction
@@ -178,11 +173,3 @@ Pour les prochaines étapes, envisagez d'explorer d'autres fonctionnalités d'As
 - **Essai gratuit :** [Essai gratuit d'Aspose](https://releases.aspose.com/email/net/)
 - **Licence temporaire :** [Licence temporaire Aspose](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

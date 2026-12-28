@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mail Merge in Java onder de knie krijgen: gepersonaliseerde e-mails maken met Aspose.Email
 
 ## Invoering
@@ -225,11 +220,3 @@ Door deze tutorial te volgen, hebt u geleerd hoe u Aspose.Email instelt voor Jav
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Zet vandaag nog de volgende stap en begin met het implementeren van gepersonaliseerde e-mailoplossingen met Aspose.Email voor Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

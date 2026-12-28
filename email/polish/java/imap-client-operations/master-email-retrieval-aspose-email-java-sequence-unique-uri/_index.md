@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Email Retrieval with Aspose.Email Java: Korzystanie z numerów sekwencyjnych i unikalnych identyfikatorów URI
 
 ## Wstęp
@@ -172,11 +167,3 @@ Implementacja pobierania poczty elektronicznej za pomocą Aspose.Email Java ma k
 2. **Migracja danych**Przesyłaj wiadomości e-mail pomiędzy serwerami lub platformami, zachowując ich strukturę i metadane.
 3. **Systemy filtrowania spamu**:Wstępnie przetwarzaj wiadomości e-mail, aby identyfikować i filtrować niechciane wiadomości zanim dotrą do użytkowników.
 4. **Automatyzacja obsługi klienta**:Wyodrębnij niezbędne dane z wiadomości e-mail, aby usprawnić procesy obsługi klienta.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

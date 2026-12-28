@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách quản lý máy khách EWS bằng Aspose.Email cho Java
 
 ## Giới thiệu
@@ -164,11 +159,3 @@ Tối ưu hóa mã của bạn bằng cách quản lý vòng đời đối tư�
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Java Aspose.Email](https://reference.aspose.com/email/java/)
 - **Tải về**: [Phiên bản mới nhất của Aspose.Email cho Java](https://releases.aspose.com/email/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

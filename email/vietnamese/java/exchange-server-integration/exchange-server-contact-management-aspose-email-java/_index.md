@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý danh bạ Exchange Server với Aspose.Email cho Java
 
 Bạn đang muốn nâng cao khả năng quản lý email của mình bằng cách kết nối và quản lý danh bạ trên máy chủ Exchange bằng Java? Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách tận dụng thư viện Aspose.Email mạnh mẽ để thực hiện các tác vụ này một cách hiệu quả.
@@ -29,7 +24,6 @@ Trước khi bắt đầu triển khai, hãy đảm bảo bạn có:
 ### Thư viện và phiên bản bắt buộc
 - **Aspose.Email cho Java** phiên bản thư viện 25.4 (hoặc mới hơn).
   
-
 ### Thiết lập môi trường
 - Đảm bảo Java Development Kit (JDK) đã được cài đặt, tốt nhất là JDK16 để phù hợp với cấu hình phụ thuộc của chúng tôi.
 - Thiết lập dự án Maven trong IDE mà bạn thích.
@@ -65,11 +59,3 @@ public class Main {
         IEWSClient client = EWSClient.getEWSClient(
             "https://exchange.domain.com/exchangeews/Exchange.asmx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

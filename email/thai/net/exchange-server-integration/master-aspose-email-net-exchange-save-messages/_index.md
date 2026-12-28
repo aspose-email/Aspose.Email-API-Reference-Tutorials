@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีบันทึกอีเมล Exchange เป็น MSG โดยใช้ Aspose.Email .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -167,11 +162,3 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 - **ซื้อ**:ซื้อลิขสิทธิ์โดยตรงผ่าน [หน้าสั่งซื้อ Aspose](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีได้ที่ [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/email/net/)
 - **สนับสนุน**:ขอความช่วยเหลือและแบ่งปันข้อมูลเชิงลึกเกี่ยวกับ [ฟอรั่ม Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

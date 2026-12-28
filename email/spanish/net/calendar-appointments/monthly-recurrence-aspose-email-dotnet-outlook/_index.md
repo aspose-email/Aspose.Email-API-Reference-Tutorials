@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo configurar patrones de recurrencia mensual en las tareas de Outlook con Aspose.Email .NET
 
 ## Introducción
@@ -193,11 +188,3 @@ Explore características adicionales de Aspose.Email o experimente con diferente
 - **Foro de soporte:** [Únase a la comunidad para obtener ayuda y consejos.](https://forum.aspose.com/c/email/10)
 
 Este tutorial proporciona una base sólida para implementar patrones de recurrencia mensual en tareas de Outlook con Aspose.Email .NET. Profundice en la documentación para explorar más funciones y mejorar las capacidades de programación de su aplicación.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

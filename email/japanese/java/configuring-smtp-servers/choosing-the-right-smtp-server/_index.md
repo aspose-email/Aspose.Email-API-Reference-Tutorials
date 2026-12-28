@@ -9,12 +9,6 @@ url: /ja/java/configuring-smtp-servers/choosing-the-right-smtp-server/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Javaでメール送信: Aspose.Emailで適切なSMTPサーバーを選択する
 
 ## はじめに
@@ -161,11 +155,3 @@ A: はい。ただし、プロバイダーのレートリミットに注意し�
 **最終更新日:** 2026-03-31  
 **テスト環境:** Aspose.Email for Java 24.11 (latest)  
 **作者:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn toàn diện về cách gửi email bằng Aspose.Email Java
 
 Trong thế giới kỹ thuật số ngày nay, việc tự động hóa giao tiếp qua email là điều cần thiết đối với các doanh nghiệp muốn hợp lý hóa các quy trình như thông báo người dùng hoặc bản tin. Thư viện Aspose.Email trong Java giúp đơn giản hóa việc tích hợp chức năng này vào các ứng dụng của bạn. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách thiết lập và cấu hình Aspose.Email cho Java để gửi email bằng SMTP.
@@ -159,11 +154,3 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng bổ su
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/email/java/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

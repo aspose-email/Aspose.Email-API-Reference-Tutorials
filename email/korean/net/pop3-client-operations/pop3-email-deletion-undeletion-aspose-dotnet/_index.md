@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 POP3 이메일을 삭제하고 삭제 취소하는 방법
 
 오늘날의 디지털 시대에 효율적인 이메일 관리는 생산성과 보안 유지에 필수적입니다. 이메일 관리는 복잡할 수 있으며, 특히 중요한 메시지의 삭제 및 복구와 관련된 경우 더욱 그렇습니다. 이 튜토리얼에서는 Aspose.Email for .NET을 사용하여 POP3 서버에 연결하고, 이메일을 삭제하고, 삭제된 이메일을 취소하는 방법을 안내합니다. 이 글을 끝까지 읽으면 이러한 기능을 원활하게 구현하는 방법을 배우게 될 것입니다.
@@ -86,11 +81,3 @@ using Aspose.Email.Clients.Pop3;
 
 Pop3Client client = new Pop3Client("mail.aspose.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

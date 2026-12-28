@@ -52,11 +52,6 @@ schemas:
       credentials; enable `client.setDebug(true)` for detailed logs.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Send Email in Java Using Aspose.Email
 
 ## Introduction
@@ -207,12 +202,3 @@ A: Verify network firewall rules, confirm SMTP port accessibility, and double‑
 - [Mastering Aspose.Email for Java: Comprehensive Guide to Email Automation and SMTP Client Operations](/email/java/smtp-client-operations/aspose-email-java-automation-guide/)
 - [Send Emails via Exchange Server Using Aspose.Email for Java: A Comprehensive Guide](/email/java/exchange-server-integration/send-emails-exchange-server-aspose-java/)
 - [Send Emails with Voting Options using Aspose.Email for Java: A Comprehensive Guide](/email/java/smtp-client-operations/send-emails-voting-options-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

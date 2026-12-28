@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI-berichten beheersen met Aspose.Email voor .NET
 
 In het huidige digitale tijdperk is effectief e-mailbeheer cruciaal voor naadloze communicatie binnen bedrijven en privé. Heb je ooit e-mails programmatisch moeten opstellen met specifieke vervolgopties of stemknoppen? Deze tutorial begeleidt je bij het gebruik van de krachtige **Aspose.E-mail** bibliotheek in .NET om precies dat te bereiken.
@@ -192,11 +187,3 @@ Zet de volgende stap door deze oplossingen in uw projecten te integreren of ontd
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Versterk vandaag nog uw e-mailverwerkingsmogelijkheden met Aspose.Email voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

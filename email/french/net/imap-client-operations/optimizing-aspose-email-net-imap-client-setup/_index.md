@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guide complet pour la configuration et l'optimisation du client IMAP Aspose.Email .NET
 
 ## Introduction
@@ -151,11 +146,3 @@ Continuez à explorer les fonctionnalités supplémentaires d'Aspose.Email pour 
    - Vérifiez vos paramètres réseau et assurez-vous que les informations du serveur sont correctes. Consultez les journaux pour détecter les messages d'erreur spécifiques.
 ## Ressources
 - **Documentation**: [Documentation Aspose.Email .NET](https://reference.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

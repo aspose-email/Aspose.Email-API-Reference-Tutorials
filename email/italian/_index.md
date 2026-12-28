@@ -56,10 +56,6 @@ url: /it/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Crea appuntamento di calendario Aspose.Email per .NET e Java
 
 In questo tutorial **creerai oggetti calendar appointment Aspose.Email** utilizzando sia gli SDK .NET che Java. Che tu debba aggiungere inviti a riunioni a un flusso di lavoro aziendale, mantenere sincronizzati i calendari Outlook ed Exchange, o semplicemente generare file iCalendar (ICS) per sistemi downstream, questa guida ti mostra ogni passaggio—dalla costruzione dell'oggetto appuntamento all'invio tramite SMTP o al salvataggio come file.
@@ -120,9 +116,8 @@ Il metodo `Save` su `MailMessage` scrive il messaggio su un file nel formato spe
 
 ### Aspose.Email per .NET: tutorial completi sull'API di elaborazione email
 
-{{% alert color="primary" %}}
-Scopri la potenza di **Aspose.Email per .NET** con i nostri tutorial approfonditi. Queste guide forniscono istruzioni passo‑a‑passo ed esempi pratici di codice C# per sviluppare soluzioni robuste di gestione email. Impara a comporre, inviare, ricevere, convertire, analizzare e proteggere le email, integrare con Exchange Server e gestire vari formati email come PST, MSG ed EML, migliorando le tue applicazioni .NET e semplificando le attività centrate sulle email.
-{{% /alert %}}
+> [!NOTE]
+> Scopri la potenza di **Aspose.Email per .NET** con i nostri tutorial approfonditi. Queste guide forniscono istruzioni passo‑a‑passo ed esempi pratici di codice C# per sviluppare soluzioni robuste di gestione email. Impara a comporre, inviare, ricevere, convertire, analizzare e proteggere le email, integrare con Exchange Server e gestire vari formati email come PST, MSG ed EML, migliorando le tue applicazioni .NET e semplificando le attività centrate sulle email.
 
 Esplora i nostri tutorial Aspose.Email per .NET:
 - [Getting Started with Aspose.Email for .NET](./net/getting-started/)
@@ -149,9 +144,8 @@ Esplora i nostri tutorial Aspose.Email per .NET:
 
 ### Aspose.Email per Java: tutorial potenti per la gestione delle email
 
-{{% alert color="primary" %}}
-Sblocca il pieno potenziale di **Aspose.Email per Java** con la nostra libreria completa di tutorial. Queste guide offrono esempi pratici di codice Java e spiegazioni chiare per costruire applicazioni potenti di gestione email. Esplora argomenti come invio e ricezione di email, configurazione di server SMTP, gestione degli allegati, sicurezza delle comunicazioni e integrazione con servizi email, potenziando i tuoi progetti Java con funzionalità email robuste.
-{{% /alert %}}
+> [!NOTE]
+> Sblocca il pieno potenziale di **Aspose.Email per Java** con la nostra libreria completa di tutorial. Queste guide offrono esempi pratici di codice Java e spiegazioni chiare per costruire applicazioni potenti di gestione email. Esplora argomenti come invio e ricezione di email, configurazione di server SMTP, gestione degli allegati, sicurezza delle comunicazioni e integrazione con servizi email, potenziando i tuoi progetti Java con funzionalità email robuste.
 
 Esplora i nostri tutorial Aspose.Email per Java:
 - [Getting Started with Aspose.Email for Java](./java/getting-started/)
@@ -207,10 +201,3 @@ A: Assolutamente. Usa `MailMessage.Save("output.pdf", SaveOptions.CreateSaveOpti
 **Last Updated:** 2026-12-12  
 **Tested With:** Aspose.Email 24.11 for .NET & Java  
 **Author:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

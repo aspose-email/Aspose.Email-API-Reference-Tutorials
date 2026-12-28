@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء مثيل ExchangeClient باستخدام Aspose.Email لـ Java: دليل خطوة بخطوة
 
 ## مقدمة
@@ -165,11 +160,3 @@ ExchangeClient client = new ExchangeClient(mailboxUri, username, password);
 - **نسخة تجريبية مجانية:** [جرب Aspose.Email لـ Java](https://releases.aspose.com/email/java/)
 - **رخصة مؤقتة:** [التقدم بطلب للحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتدى أسبوزي](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

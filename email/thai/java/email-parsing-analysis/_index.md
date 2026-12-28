@@ -7,12 +7,6 @@ url: /th/java/email-parsing-analysis/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสอนการแยกวิเคราะห์อีเมลและการวิเคราะห์สำหรับ Aspose.Email Java
 
 บทแนะนำการแยกวิเคราะห์อีเมลของเราจะแสดงให้คุณทราบวิธี **ตรวจสอบการ bounce ของอีเมล** สถานะ, ดึงข้อมูลที่มีคุณค่า, และสร้างโซลูชันการประมวลผลอีเมลอัจฉริยะด้วย Aspose.Email ใน Java ไม่ว่าคุณจะต้องการวินิจฉัยปัญหาการส่ง, ดึงข้อมูลจากคลังเก็บ, หรือวิเคราะห์เนื้อความของข้อความ, คู่มือแบบขั้นตอนเหล่านี้จะให้โค้ดและบริบทที่คุณต้องการเพื่อประสบความสำเร็จ
@@ -65,11 +59,3 @@ weight: 14
 
 **อัปเดตล่าสุด:** 2026-03-09  
 **ผู้เขียน:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

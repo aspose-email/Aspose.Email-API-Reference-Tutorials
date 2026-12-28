@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la stampa unione in Java: creare e-mail personalizzate con Aspose.Email
 
 ## Introduzione
@@ -225,11 +220,3 @@ Seguendo questo tutorial, hai imparato a configurare Aspose.Email per Java ed es
 - [Forum di supporto Aspose](https://forum.aspose.com/c/email/10)
 
 Fai il passo successivo e inizia subito a implementare soluzioni email personalizzate con Aspose.Email per Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

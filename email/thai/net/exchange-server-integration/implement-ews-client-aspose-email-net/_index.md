@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการนำระบบ EWS Client มาใช้งานและกำหนดค่าด้วย Aspose.Email .NET เพื่อบูรณาการ Exchange Server
 
 ## การแนะนำ
@@ -66,11 +61,3 @@ using Aspose.Email.Clients.Exchange.WebService;
 // เริ่มต้นไคลเอนต์ EWS ด้วยข้อมูลประจำตัว \IEWSClient client = EWSClient.GetEWSClient(
     "https://อีเมล: outlook.office365.com/ews/exchange.asmx
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

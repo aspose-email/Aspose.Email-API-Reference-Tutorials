@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Évente ismétlődő MAPI feladatok létrehozása az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -137,11 +132,3 @@ Most már megtanulta, hogyan hozhat létre és menthet éves ismétlődésű MAP
    - Ellenőrizze kétszer a `DayOfMonth` és `MonthOfYear` beállításokat, hogy azok biztosan megfeleljenek a kívánt ütemtervnek.
 5. **Hol találok további forrásokat a MapiTasks-szal kapcsolatban?**
    - Látogassa meg a [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/) átfogó útmutatókért és API-referenciákért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

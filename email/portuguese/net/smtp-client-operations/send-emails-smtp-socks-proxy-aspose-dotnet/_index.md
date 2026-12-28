@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como enviar e-mails usando o cliente SMTP e o proxy SOCKS com Aspose.Email para .NET
 
 ## Introdução
@@ -197,11 +192,3 @@ R5: Não, o Aspose.Email oferece suporte a outras opções de segurança, como S
 - [Teste gratuito do Aspose.Email](https://releases.aspose.com/email/net/)
 - [Obter licença temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de suporte por e-mail Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment interroger et afficher les dossiers créés par l'utilisateur dans Outlook PST à l'aide d'Aspose.Email pour Java
 
 ## Introduction
@@ -179,11 +174,3 @@ Pour explorer davantage les fonctionnalités d'Aspose.Email, consultez sa docume
 - Essai gratuit : [Télécharger la version d'essai](https://releases.aspose.com/email/java/)
 
 En suivant ce guide, vous pouvez exploiter la puissance d’Aspose.Email pour Java pour gérer vos fichiers Outlook PST plus efficacement !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

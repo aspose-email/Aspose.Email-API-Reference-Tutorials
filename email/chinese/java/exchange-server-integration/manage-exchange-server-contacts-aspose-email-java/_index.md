@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 管理 Exchange Server 联系人：完整指南
 
 在当今互联互通的世界里，高效地管理联系人对于企业和个人都至关重要。以电子邮件为中心的沟通需要在 Exchange 服务器上实现无缝的联系人管理。本指南将指导您使用 Aspose.Email for Java 连接到 Exchange 服务器，创建新的联系人，并向其中填充电话号码、联系人、URL 和电子邮件等详细信息。
@@ -262,11 +257,3 @@ try {
 - “管理 Exchange 服务器联系人”
 - “Aspose.Email Java 库”
 - “Exchange 服务器集成”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

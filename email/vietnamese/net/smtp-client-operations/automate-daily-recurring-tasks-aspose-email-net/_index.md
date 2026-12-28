@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hóa các tác vụ định kỳ hàng ngày với Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -205,11 +200,3 @@ Bạn đã sẵn sàng thực hiện điều này chưa? Hãy thử triển khai
 
 4. **Tôi phải làm gì nếu nhiệm vụ của tôi không được lưu đúng cách trong Outlook?**
    Đảm bảo rằng máy khách Outlook của bạn hỗ trợ tác vụ MAPI và xác minh đường dẫn tệp là chính xác khi lưu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

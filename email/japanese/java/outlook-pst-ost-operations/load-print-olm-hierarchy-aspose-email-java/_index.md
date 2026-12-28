@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して OLM 階層をロードおよび印刷するマスター
 
 ## 導入
@@ -158,11 +153,3 @@ OLMファイルからフォルダ階層を読み込み、印刷する方法を�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 このチュートリアルが、Aspose.Email for Java を使用した OLM 階層の読み込みと印刷の実装に役立つことを願っています。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

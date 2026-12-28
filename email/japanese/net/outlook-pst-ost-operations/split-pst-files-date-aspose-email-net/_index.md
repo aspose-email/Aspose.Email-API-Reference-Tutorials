@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して日付で PST ファイルを分割する方法
 
 ## 導入
@@ -192,11 +187,3 @@ CRM や HR プラットフォームなどの他のシステムとの統合でも
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 今すぐ Aspose.Email for .NET を使用して、効率的な電子メール管理への道を歩み始めましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

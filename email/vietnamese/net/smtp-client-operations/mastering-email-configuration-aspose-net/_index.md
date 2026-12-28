@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Email cho .NET: Cấu hình Thuộc tính Email một cách Dễ dàng
 
 ## Giới thiệu
@@ -213,11 +208,3 @@ Bạn có thể thiết lập mức độ ưu tiên của email bằng cách ch�
 
 ### Tôi có thể cấu hình thông báo gửi cho email không?
 Có, bạn có thể bật các tùy chọn thông báo giao hàng như `OnSuccess` Và `OnError` sử dụng `DeliveryNotificationOptions` tài sản.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

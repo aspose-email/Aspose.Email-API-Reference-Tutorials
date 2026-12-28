@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange-kapcsolatok összekapcsolása és kezelése az Aspose.Email for Java használatával
 
 ## Bevezetés
@@ -163,11 +158,3 @@ Gratulálunk! Megtanulta, hogyan csatlakozhat egy Exchange Serverhez, hogyan hoz
 - **Támogatás:** [Aspose Fórumok](https://forum.aspose.com/c/email/10)
 
 Fedezd fel ezeket az anyagokat, hogy bővítsd az Aspose.Email for Java ismereteidet és képességeidet. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

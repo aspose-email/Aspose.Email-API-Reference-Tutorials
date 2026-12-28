@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 掌握電子郵件自動化：全面的發送電子郵件教學
 
 ## 介紹
@@ -187,11 +182,3 @@ try {
 
 ## 結論
 現在您已經掌握了使用 Aspose.Email for Java 發送電子郵件的基礎知識。憑藉這些知識，您可以自動化應用程式中涉及電子郵件通訊的各種任務。您可以進一步探索附件等高級功能或與其他服務整合。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,11 +56,6 @@ url: /ja/java/exchange-server-integration/aspose-email-exchange-mailbox-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JavaでAspose.Emailを使用してExchangeメールボックスにアクセスする
 
 ## はじめに
@@ -279,12 +274,3 @@ A: 開発者またはサーバーライセンス 1 つで、ライセンスが�
 - [Aspose.Email for Java で EWSClient インスタンスを作成する方法: Exchange Server 統合ガイド](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Aspose.Email を使用して Java で Exchange Server に接続する方法: ステップバイステップガイド](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Aspose.Email for Java で共有メールボックスにアクセスする方法: 完全ガイド](/email/java/exchange-server-integration/aspose-email-java-access-shared-mailbox/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

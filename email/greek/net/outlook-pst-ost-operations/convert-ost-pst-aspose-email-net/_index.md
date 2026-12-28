@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πλήρης οδηγός για τη μετατροπή OST σε PST χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -148,11 +143,3 @@ personalStorage.SaveAs(targetFilePath, FileFormat.Pst);
 - **Υποστήριξη**: [Φόρουμ ηλεκτρονικού ταχυδρομείου Aspose](https://forum.aspose.com/c/email/10)
 
 Ελπίζουμε ότι αυτό το σεμινάριο σας βοήθησε στη διαδικασία μετατροπής OST σε PST με το Aspose.Email για .NET. Εάν έχετε περαιτέρω ερωτήσεις, μη διστάσετε να εξερευνήσετε τα φόρουμ υποστήριξής μας ή να επικοινωνήσετε απευθείας μαζί μας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

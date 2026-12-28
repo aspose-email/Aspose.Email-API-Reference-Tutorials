@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使って .NET で定期的なイベントを実装する方法: ステップバイステップガイド
 
 ## 導入
@@ -147,11 +142,3 @@ Aspose.Emailライブラリを使用して、.NETアプリケーションで定�
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 このチュートリアルでは、.NET プロジェクトで Aspose.Email ライブラリを使用して定期的なイベントを実装する方法について説明します。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

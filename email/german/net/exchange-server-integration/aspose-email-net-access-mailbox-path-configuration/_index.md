@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zugriff auf und Konfiguration von Postfachpfaden mit Aspose.Email für .NET
 
 ## Einführung
@@ -164,11 +159,3 @@ Sie haben nun gelernt, wie Sie mit EWS auf ein anderes Postfach zugreifen und Pf
 - **Support-Forum:** [Aspose Gemeinschaft](https://forum.aspose.com/c/email/10)
 
 Entdecken Sie diese Ressourcen, um Ihr Verständnis und Ihre Implementierung von Aspose.Email für .NET zu vertiefen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Google OAuth en Gmail-agenda-integratie onder de knie krijgen met Aspose.Email voor .NET
 
 ## Invoering
@@ -181,11 +176,3 @@ hebt geleerd hoe u Google OAuth-authenticatie implementeert en agendabewerkingen
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Begin vandaag nog met Aspose.Email voor .NET en stroomlijn uw e-mail- en agendabeheer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

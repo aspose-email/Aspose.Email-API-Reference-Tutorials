@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan küldjünk kézbesítési értesítéssel ellátott e-maileket az Aspose.Email .NET használatával
 
 ## Bevezetés
@@ -192,11 +187,3 @@ V5: A függvénytáron belül nincsenek inherens korlátozások, de vegye figyel
 - **Támogatás**: [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
 
 Reméljük, hasznosnak találtad ezt az oktatóanyagot. Jó kódolást, és ne habozz felfedezni az Aspose.Email .NET további funkcióit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

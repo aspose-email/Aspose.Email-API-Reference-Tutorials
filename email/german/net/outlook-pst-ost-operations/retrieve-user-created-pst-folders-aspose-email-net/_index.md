@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So rufen Sie benutzererstellte PST-Ordner mit Aspose.Email für .NET ab
 
 ## Einführung
@@ -160,11 +155,3 @@ Um die Funktionen von Aspose.Email noch weiter zu vertiefen, können Sie es auch
 - **Kostenlose Testversion**: [Testen Sie Aspose.Email kostenlos](https://releases.aspose.com/email/net/)
 - **Temporäre Lizenz**: [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose Support-Community](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

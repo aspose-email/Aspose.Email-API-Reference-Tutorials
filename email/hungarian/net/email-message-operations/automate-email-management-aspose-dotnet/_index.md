@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizálja az e-mail-kezelést .NET-ben az Aspose.Email segítségével: Átfogó útmutató az Exchange Server integrációjához
 
 ## Bevezetés
@@ -194,11 +189,3 @@ Az Aspose.Email funkcióinak mélyebb megismeréséhez tekintse meg a következ�
 - **Letöltés**: Szerezd meg a legújabb verziót innen: [Aspose letöltések](https://releases.aspose.com/email/net/)
 - **Vásárlás**Fontolja meg a licenc megvásárlását a következő címen: [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**Kezdj egy ingyenes próbaverzióval az [Aspose Free Release]-en keresztül (https://releases.aspose.com/email/ne)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

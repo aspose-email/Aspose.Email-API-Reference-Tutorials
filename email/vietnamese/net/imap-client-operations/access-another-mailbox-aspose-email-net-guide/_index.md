@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Truy cập hộp thư khác bằng Aspose.Email .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -76,11 +71,3 @@ using Aspose.Email.Clients.Exchange;
 ExchangeClient client = new ExchangeClient(
     "http://Tên máy/trao đổi/Tên người dùng\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

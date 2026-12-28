@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Email Java: Dela och sammanfoga PST-filer för effektiv e-posthantering
 
 ## Introduktion
@@ -225,11 +220,3 @@ Utforska mer avancerade funktioner i Aspose.Email och överväg att integrera de
 ## FAQ-sektion
 **F1: Hur säkerställer jag att den sammanslagna PST-filen inte är skadad?**
 A1: Validera alltid käll-PST-filer innan du sammanfogar dem. Använd Aspose.Emails valideringsverktyg för att kontrollera om det finns fel eller korruption.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

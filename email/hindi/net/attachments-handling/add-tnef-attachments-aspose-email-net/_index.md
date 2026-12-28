@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके ईमेल में TNEF अनुलग्नक कैसे जोड़ें
 
 ## परिचय
@@ -144,11 +139,3 @@ Aspose.Email के बारे में अधिक जानकारी �
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस](https://releases.aspose.com/email/net/)
 
 समुदाय के साथ जुड़ें या समर्थन मांगें [एस्पोज फोरम](https://forum.aspose.com/c/email/10) किसी भी प्रश्न के लिए धन्यवाद। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

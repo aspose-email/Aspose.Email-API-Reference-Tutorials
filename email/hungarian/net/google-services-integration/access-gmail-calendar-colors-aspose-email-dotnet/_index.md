@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gmail naptárszínek elérése az Aspose.Email for .NET segítségével: Átfogó útmutató
 
 Az Aspose.Email for .NET segítségével zökkenőmentesen integrálhatja és kezelheti a felhasználók Gmail-fiókjából származó naptárszín-adatokat.
@@ -175,11 +170,3 @@ További információkért és támogatásért:
 - **Támogatási fórum:** [Aspose közösségi támogatás](https://forum.aspose.com/c/email/10)
 
 Induljon el az úton, hogy még ma integrálhassa a Gmail naptárszíneit alkalmazásaiba!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

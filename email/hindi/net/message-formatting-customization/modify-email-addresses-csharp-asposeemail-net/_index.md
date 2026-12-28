@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके C# में ईमेल पते कैसे संशोधित करें
 
 ## परिचय
@@ -166,11 +161,3 @@ message.Save("path/to/MessageWithFriendlyName_out.eml", SaveOptions.DefaultEml);
 - **सहायता**: प्रश्नों के लिए, यहां जाएं [एस्पोज फोरम](https://forum.aspose.com/c/email/10)
 
 हमें उम्मीद है कि इस ट्यूटोरियल ने आपको .NET के लिए Aspose.Email के साथ आरंभ करने में मदद की है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

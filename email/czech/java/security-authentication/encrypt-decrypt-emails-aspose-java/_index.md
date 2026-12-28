@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak šifrovat a dešifrovat e-maily pomocí Aspose.Email pro Javu
 
 ## Zavedení
@@ -228,11 +223,3 @@ Dodržování těchto osvědčených postupů vám může pomoci udržet optimá
 tomto tutoriálu jste se naučili, jak šifrovat a dešifrovat e-mailové zprávy pomocí Aspose.Email pro Javu. Prozkoumali jste proces nastavení, podrobné kroky implementace, praktické aplikace a aspekty výkonu. 
 
 Chcete-li si dále vylepšit dovednosti, zkuste tyto funkce integrovat do reálné aplikace nebo prozkoumejte další funkce, které nabízí Aspose.Email pro Javu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

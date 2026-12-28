@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kết nối với máy chủ IMAP bằng Aspose.Email cho Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -163,11 +158,3 @@ Hãy thực hiện bước tiếp theo bằng cách áp dụng giải pháp này
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Nâng cao kỹ năng tự động hóa email của bạn lên một tầm cao mới bằng cách tận dụng Aspose.Email cho Java và đừng ngần ngại liên hệ với chúng tôi nếu bạn có thắc mắc!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

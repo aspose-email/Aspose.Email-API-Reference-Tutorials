@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare e gestire le voci del diario MAPI con Aspose.Email per Java
 
 Gestire le attività relative alle email a livello di codice può essere impegnativo, soprattutto quando si tratta di funzionalità complesse come la creazione e la gestione di voci di diario all'interno di un file PST. Questo tutorial ti guiderà nell'utilizzo della libreria Aspose.Email in Java per creare e gestire in modo efficiente voci di diario MAPI e allegati. Sfruttando Aspose.Email per Java, semplificherai i tuoi processi di gestione delle email.
@@ -195,11 +190,3 @@ Si consiglia di esplorare altre funzionalità di Aspose.Email, come la manipolaz
 - **Acquista licenza**: [Acquista Aspose.Email](https://purchase.aspose.com/buy)
 - **Prova gratuita**: [Licenza temporanea per la valutazione](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto**: [Forum di posta elettronica Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

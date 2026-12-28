@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Uitgebreide handleiding voor het configureren van een SMTP-client en het doorsturen van e-mails met Aspose.Email voor Java
 
 ## Invoering
@@ -165,11 +160,3 @@ Klaar om deze oplossingen te implementeren? Begin met het opzetten van uw omgevi
 - **Gratis proefperiode**: [30 dagen gratis proefperiode](https://releases.aspose.com/email/java/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: [Aspose E-mailondersteuning](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

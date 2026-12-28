@@ -7,15 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chỉ định Tiêu đề tùy chỉnh trong C#
-
-
 
 ## Giới thiệu
 
@@ -105,11 +97,3 @@ Hoàn toàn đúng, Aspose.Email for .NET đáp ứng nhiều nhu cầu xử lý
 Trong thế giới năng động của giao tiếp qua email, tiêu đề tùy chỉnh có thể là một công cụ thay đổi cuộc chơi, cho phép tương tác hiệu quả và được điều chỉnh. Với Aspose.Email cho .NET, quy trình chỉ định tiêu đề tùy chỉnh trong C# trở nên hợp lý và hiệu quả. Bằng cách làm theo các bước được nêu trong hướng dẫn này, bạn có thể khai thác sức mạnh của tiêu đề tùy chỉnh để tăng cường phân loại, cá nhân hóa và tương tác trong các nỗ lực giao tiếp qua email của mình.
 
 Nếu bạn đã sẵn sàng đưa giao tiếp qua email của mình lên một tầm cao mới, hãy khám phá thế giới tiêu đề tùy chỉnh bằng Aspose.Email cho .NET. Bằng cách thành thạo kỹ thuật này, bạn có thể gửi email gây được tiếng vang với người nhận và mang lại trải nghiệm liền mạch và hấp dẫn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

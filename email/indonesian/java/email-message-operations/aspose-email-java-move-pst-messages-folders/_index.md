@@ -61,11 +61,6 @@ url: /id/java/email-message-operations/aspose-email-java-move-pst-messages-folde
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara memindahkan folder pst dan pesan dengan Aspose.Email Java
 
 Manajemen email yang efisien sangat penting ketika Anda perlu mengatur ulang file PST Outlook yang besar. Dalam tutorial ini Anda akan belajar **cara memindahkan pst** folder dan pesan secara programatis dengan Aspose.Email untuk Java, memungkinkan pembersihan, migrasi, dan pengarsipan otomatis tanpa membuka Outlook. Untuk detail lengkap API, lihat [Referensi Aspose Email Java](https://reference.aspose.com/email/java/).
@@ -266,17 +261,8 @@ A: Setelah memanggil `moveItem` atau `moveSubfolders`, query folder tujuan denga
 **Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutorial Terkait
 
 - [Pembaruan Massal Pesan PST dengan Aspose.Email untuk Java: Panduan Komprehensif](/email/java/outlook-pst-ost-operations/aspose-email-java-bulk-update-pst-messages/)
 - [Cara Mengekstrak Pesan Outlook PST Menggunakan Aspose.Email untuk Java: Panduan Lengkap](/email/java/outlook-pst-ost-operations/extract-outlook-pst-messages-aspose-email-java/)
 - [Transfer Pesan Antara File PST Menggunakan Aspose.Email untuk Java: Panduan Komprehensif](/email/java/outlook-pst-ost-operations/transfer-messages-between-pst-files-using-aspose-email-for-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

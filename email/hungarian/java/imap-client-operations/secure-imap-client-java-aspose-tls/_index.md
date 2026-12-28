@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Biztonságos IMAP kliens konfigurálása Java-ban az Aspose.Email használatával
 
 ## Bevezetés
@@ -161,11 +156,3 @@ Próbáld meg megvalósítani ezeket a megoldásokat a projektedben még ma!
 - **Ingyenes próbaverzió**: [Aspose ingyenes próbaverzió](https://releases.aspose.com/email/java/)
 - **Ideiglenes engedély**: [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose e-mail támogatási fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

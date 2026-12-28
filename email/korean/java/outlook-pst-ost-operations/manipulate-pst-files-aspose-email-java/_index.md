@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email을 사용하여 PST 파일 조작
 
 ## 소개
@@ -177,11 +172,3 @@ A: 네, Maven 종속성을 지원하는 모든 Java IDE와 호환됩니다.
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/email/10)
 
 Aspose.Email 라이브러리를 활용하면 Java에서 PST 파일을 효율적으로 관리할 수 있습니다. 지금 바로 이 강력한 기능들을 여러분의 애플리케이션에 통합하여 실험해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

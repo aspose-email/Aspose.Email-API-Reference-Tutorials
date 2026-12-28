@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Buat Pesan MAPI Interaktif dengan Polling Menggunakan Aspose.Email untuk .NET
 
 Membuat email profesional dengan fitur interaktif seperti jajak pendapat dapat meningkatkan komunikasi organisasi secara signifikan. Dalam panduan lengkap ini, kita akan membahas cara membuat dan menyimpan pesan MAPI dengan opsi jajak pendapat tertanam menggunakan Aspose.Email untuk .NET. Fitur ini melibatkan penerima dengan memungkinkan mereka memberikan suara pada topik tertentu langsung di dalam email.
@@ -170,11 +165,3 @@ A5: Ya, pesan MAPI dapat diintegrasikan ke dalam berbagai sistem seperti CRM ata
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Kami harap panduan ini bermanfaat. Jika Anda memiliki pertanyaan atau memerlukan bantuan lebih lanjut, jangan ragu untuk menghubungi kami di forum komunitas Aspose!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

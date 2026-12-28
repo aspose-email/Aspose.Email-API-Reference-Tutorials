@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как настроить IMAP-клиент с помощью Aspose.Email для .NET: пошаговое руководство
 
 ## Введение
@@ -170,11 +165,3 @@ foreach (ImapMessageInfo imapMessageInfo in messageInfoCol)
 - **Поддерживать:** [Форум электронной почты Aspose](https://forum.aspose.com/c/email/10)
 
 Реализуйте эти стратегии, чтобы разблокировать мощные возможности электронной почты в ваших .NET-приложениях с Aspose.Email. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

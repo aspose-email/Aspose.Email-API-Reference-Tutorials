@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guía para conectar y recuperar sugerencias de correo en Aspose.Email .NET para la integración con Exchange Server
 
 Gestionar eficientemente el correo electrónico corporativo es crucial para las empresas. Usar Aspose.Email .NET para conectarse a un servidor Exchange y obtener sugerencias de correo puede mejorar significativamente la eficiencia de su sistema de correo electrónico. Este tutorial le guiará a través del proceso, optimizando la gestión de las notificaciones por correo electrónico.
@@ -191,11 +186,3 @@ Conectarse a un servidor Exchange y obtener sugerencias de correo con Aspose.Ema
 4. **¿Cómo puedo actualizar mi paquete Aspose.Email para .NET?**
    - Utilice el Administrador de paquetes NuGet o los comandos CLI para obtener la última versión de la biblioteca.
 5. **¿Hay alguna forma de usar las sugerencias de correo en n?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

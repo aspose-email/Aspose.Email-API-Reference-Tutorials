@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 종합 가이드: Aspose.Email을 사용하여 .NET에서 프로그래밍 방식으로 이메일 보내기
 
 ## 소개
@@ -163,11 +158,3 @@ A5: 물론입니다! Aspose.Email은 다양한 애플리케이션 유형에서 �
 - **지원 포럼**: [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
 
 이 가이드를 통해 Aspose.Email을 사용하여 .NET 애플리케이션에서 이메일 기능을 완벽하게 익힐 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

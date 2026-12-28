@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI Mesajlarını Aspose.Email for .NET Kullanarak Takvim Etkinliklerine Dönüştürme
 
 ## giriiş
@@ -165,11 +160,3 @@ A: [Aspose forumları](https://forum.aspose.com/c/email/10) Topluluktan ve Aspos
 - **Ücretsiz Deneme**: Deneme sürümünü şu adresten indirin: [Aspose Ücretsiz Denemeler](https://releases.aspose.com/email/net/).
 - **Geçici Lisans**: Birini şu şekilde talep edin: [Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/).
 - **Destek Forumu**: Toplulukla etkileşim kurun [Aspose Forumları](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

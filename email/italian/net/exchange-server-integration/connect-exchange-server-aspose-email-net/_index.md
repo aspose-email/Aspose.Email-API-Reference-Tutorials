@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Connessione a Exchange Server e ricerca di conversazioni con Aspose.Email .NET: una guida passo passo
 
 ## Introduzione
@@ -173,11 +168,3 @@ Ti invitiamo a provare a implementare questa soluzione nei tuoi progetti. In cas
 - [Download di prova gratuito](https://releases.aspose.com/email/net/)
 - [Acquisizione di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

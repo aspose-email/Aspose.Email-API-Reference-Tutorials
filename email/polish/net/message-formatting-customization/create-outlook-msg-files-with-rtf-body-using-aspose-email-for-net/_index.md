@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć pliki MSG programu Outlook z treścią w formacie RTF przy użyciu Aspose.Email dla platformy .NET
 ## Wstęp
 Tworzenie plików wiadomości Outlook (MSG) z wiadomości e-mail w formacie HTML może być złożonym zadaniem bez odpowiednich narzędzi. Dzięki Aspose.Email dla .NET proces ten staje się płynny, umożliwiając wydajną konwersję wiadomości e-mail w formacie HTML do formatu MSG zgodnego z programem Outlook.
@@ -132,11 +127,3 @@ Wypróbuj to rozwiązanie w swoich projektach, aby usprawnić procesy obsługi p
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
 Zapoznaj się z tymi zasobami, aby lepiej zrozumieć możliwości Aspose.Email i zacząć tworzyć zaawansowane rozwiązania poczty e-mail już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Exchange Servers を使用した .NET での大文字と小文字を区別するメール フィルタリングの習得
 
 ## 導入
@@ -173,11 +168,3 @@ Aspose.Email for .NET は、さまざまなシナリオで電子メールを管�
 - **無料トライアル**： [Aspose.Email を試す](https://releases.aspose.com/email/net/)
 - **一時ライセンス**： [リクエストはこちら](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Aspose コミュニティフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

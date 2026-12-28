@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용하여 Exchange Server에 연결하고 대화 찾기: 단계별 가이드
 
 ## 소개
@@ -173,11 +168,3 @@ Aspose.Email for .NET은 이메일 관리 작업을 위해 다양한 시스템�
 - [무료 체험판 다운로드](https://releases.aspose.com/email/net/)
 - [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

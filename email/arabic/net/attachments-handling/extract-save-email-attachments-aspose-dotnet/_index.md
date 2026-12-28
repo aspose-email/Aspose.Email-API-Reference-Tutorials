@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استخراج مرفقات البريد الإلكتروني وحفظها باستخدام Aspose.Email لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -200,11 +195,3 @@ foreach (Attachment attachment in mailMsg.Attachments)
 - **يدعم:** [منتدى البريد الإلكتروني Aspose](https://forum.aspose.com/c/email/10)
 
 باتباع هذا الدليل، يمكنك الاستفادة من قوة Aspose.Email لـ .NET لإدارة مرفقات البريد الإلكتروني بفعالية. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

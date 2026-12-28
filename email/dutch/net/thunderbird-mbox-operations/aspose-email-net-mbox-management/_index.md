@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MBOX-bestandsbeheer onder de knie krijgen met Aspose.Email voor .NET
 
 ## Invoering
@@ -192,11 +187,3 @@ A5: Controleer de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/
 - **Gratis proefperiode**: Test functies met een gratis proefperiode [hier](https://releases.aspose.com/email/net/).
 - **Tijdelijke licentie**: Verkrijg een tijdelijke licentie voor uitgebreide tests [hier](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Bezoek de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10) om hulp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

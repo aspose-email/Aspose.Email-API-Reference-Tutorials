@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och konfigurerar e-postmeddelanden med Aspose.Email för .NET: En utvecklarguide
 
 ## Introduktion
@@ -165,11 +160,3 @@ A5: Optimera minnesanvändningen genom att kassera objekt korrekt, överväg bat
 - [Supportforum](https://forum.aspose.com/c/email/10)
 
 Den här omfattande guiden innehåller alla verktyg som behövs för att effektivt använda Aspose.Email för .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Biztonságos POP3 e-mail lekérés megvalósítása C#-ban az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -169,11 +164,3 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan használható az Aspose.Ema
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Ezzel az átfogó útmutatóval készen állsz egy POP3 klienskapcsolat megvalósítására és optimalizálására az Aspose.Email for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

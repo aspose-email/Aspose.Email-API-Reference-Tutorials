@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan mentsük el az Exchange üzeneteket EML és MSG formátumban az Aspose.Email for Java használatával
 
 ## Bevezetés
@@ -182,12 +177,3 @@ A: Ellenőrizze, hogy az üzenetek URI-jai és könyvtárai léteznek-e és hely
 - **Letöltés**: [Legújabb kiadás](https://releases.aspose.com/email/java/)
 - **Vásárlás**: [Vásárolja meg az Aspose.Email-t](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**: [Ingyenes próbaverzió igénylése](https://releases.aspose.com/email/java/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

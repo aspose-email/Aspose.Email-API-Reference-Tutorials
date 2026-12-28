@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET: Opanowanie manipulacji właściwościami MAPI w celu ulepszonego zarządzania pocztą e-mail
 
 W dynamicznym świecie komunikacji e-mailowej skuteczne zarządzanie i dostosowywanie właściwości wiadomości ma kluczowe znaczenie dla usprawnienia przepływów pracy i ulepszonej interoperacyjności danych. **Aspose.Email dla .NET**, programiści mogą ustawić wiele właściwości wartości w wiadomościach MAPI, aby spełnić różne potrzeby biznesowe. Ten samouczek zagłębia się w implementację tych możliwości za pomocą Aspose.Email, zapewniając, że wykorzystasz jego pełny potencjał.
@@ -231,11 +226,3 @@ Pamiętaj, że kluczem do efektywnego zarządzania pocztą e-mail jest zrozumien
 - „Aspose.Email .NET”
 - „Manipulacja właściwościami MAPI”
 - „Optymalizacja zarządzania pocztą elektroniczną”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

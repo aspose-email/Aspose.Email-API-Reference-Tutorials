@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kelola Informasi Kotak Surat EWS dengan Aspose.Email untuk Java
 
 ## Perkenalan
@@ -151,11 +146,3 @@ Untuk mengeksplorasi lebih jauh kemampuan Aspose.Email, pertimbangkan untuk memp
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Dengan mengikuti panduan ini, Anda akan siap memanfaatkan kekuatan Aspose.Email untuk Java dalam mengelola dan mengotomatiskan alur kerja email Anda secara efisien. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

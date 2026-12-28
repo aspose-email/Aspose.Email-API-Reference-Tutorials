@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้งานไคลเอนต์ IMAP ใน .NET ด้วย Aspose.Email
 
 ## การแนะนำ
@@ -207,11 +202,3 @@ Aspose.Email .NET สามารถรวมเข้ากับระบบ�
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 เมื่อทำตามคำแนะนำนี้แล้ว คุณจะพร้อมรับมือกับการทำงานของไคลเอนต์ IMAP ได้อย่างมั่นใจด้วยการใช้ Aspose.Email สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

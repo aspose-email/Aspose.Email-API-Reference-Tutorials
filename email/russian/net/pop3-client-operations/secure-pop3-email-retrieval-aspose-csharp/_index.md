@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Реализуйте безопасное извлечение электронной почты POP3 на C# с помощью Aspose.Email для .NET
 
 ## Введение
@@ -169,11 +164,3 @@ for (int i = 0; i < messageList.Count; i++)
 - [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
 
 С этим подробным руководством вы теперь готовы реализовать и оптимизировать клиентское соединение POP3 с помощью Aspose.Email для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

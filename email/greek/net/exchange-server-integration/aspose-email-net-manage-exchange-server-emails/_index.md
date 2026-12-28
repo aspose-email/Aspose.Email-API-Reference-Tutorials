@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Διαχείριση email στον Exchange Server με το Aspose.Email .NET
 
 ## Εισαγωγή
@@ -172,11 +167,3 @@ foreach (ExchangeMessagePageInfo pageCol in pages) {
 - **Αγορά αδειών χρήσης:** Αποκτήστε μόνιμη άδεια μέσω [Σελίδα αγοράς](https://purchase.aspose.com/buy).
 - **Δωρεάν δοκιμή:** Ξεκινήστε με μια δωρεάν δοκιμή για να αξιολογήσετε τις λειτουργίες στο [Δωρεάν Δοκιμές](https://releases.aspose.com/email/net/).
 - **Προσωρινή Άδεια:** Ζητήστε προσωρινή άδεια για πλήρη πρόσβαση κατά την αξιολόγηση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

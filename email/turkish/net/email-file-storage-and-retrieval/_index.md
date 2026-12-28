@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verimli E-posta Dosya Depolama ve Alma
-
 
 ## giriiş
 
@@ -35,11 +28,3 @@ C# ve Aspose.Email for .NET kullanarak Zimbra TGZ depolama mesajlarının nasıl
 C# ve Aspose.Email for .NET kullanarak NSF depolama mesajlarının nasıl okunacağını öğrenin. Kod örnekleriyle adım adım bir kılavuz.
 ### [C# ile Zimbra TGZ Depolamasından Mesajları Kaydetme](./saving-messages-from-zimbra-tgz-storage-with-csharp/)
 Aspose.Email for .NET kullanarak Zimbra TGZ e-postalarının nasıl çıkarılacağını öğrenin. Verimli e-posta yönetimi için kaynak kodlu adım adım kılavuz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

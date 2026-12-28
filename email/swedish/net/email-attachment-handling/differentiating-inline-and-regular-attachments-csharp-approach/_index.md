@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Att skilja mellan inline- och vanliga bilagor - C#-metoden
-
 
 ## Introduktion till att skilja mellan inline- och vanliga bilagor - C#-metoden
 
@@ -115,11 +108,3 @@ Du kan komma åt innehållet i en infogad bilaga genom att använda lämpliga eg
 ### Kan jag spara vanliga bilagor på en specifik plats på disken?
 
 Absolut! Du kan spara vanliga bilagor till en specifik plats på disken genom att använda `Save` metod för bilagsobjektet och ange önskad filsökväg.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

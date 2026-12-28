@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # OLM-hierarchia betöltése és nyomtatása Aspose.Email használatával Java-ban
 
 ## Bevezetés
@@ -158,11 +153,3 @@ Fedezze fel a lehetőségeket az Aspose.Email további funkcióival kísérletez
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Reméljük, hogy ez az oktatóanyag segít az OLM hierarchia betöltésének és kinyomtatásának megvalósításában az Aspose.Email for Java segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

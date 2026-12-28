@@ -75,11 +75,6 @@ url: /hu/java/email-parsing-analysis/java-email-spam-filter-aspose-email-trainin
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java Spam Szűrő Létrehozása Aspose.Email segítségével: Átfogó Képzési és Tesztelési Útmutató
 
 ## Bevezetés
@@ -325,12 +320,3 @@ A: A példákat az Aspose.Email 23.10 for Java verzióval validáltuk.
 - [E‑mail elemzés és feldolgozás útmutatók az Aspose.Email Java-hoz](/email/java/email-parsing-analysis/)
 - [Aspose.Email Java IMAP beállítás: Biztonságos konfiguráció és használati útmutató fejlesztőknek](/email/java/imap-client-operations/aspose-email-java-imap-setup-usage-guide/)
 - [Aspose.Email Java: Átfogó útmutató az SMTP kliens beállításához és a szerver képességek lekérdezéséhez](/email/java/smtp-client-operations/aspose-email-java-smtp-setup-server-capabilities/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

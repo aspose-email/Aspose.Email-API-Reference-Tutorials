@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheer Exchange-mailboxen efficiënt met Aspose.Email voor Java: een uitgebreide handleiding
 
 ## Invoering
@@ -201,11 +196,3 @@ A5: Importeer Aspose.Email als afhankelijkheid, configureer het met uw licentie 
 - **Aankoop:** [Koop Aspose.Email](https://purchase.aspose.com/buy)
 - **Gratis proefperiode:** [Aspose E-mail Gratis Proefversies](https://releases.aspose.com/email/java/)
 - **Tijdelijke licentie:** [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

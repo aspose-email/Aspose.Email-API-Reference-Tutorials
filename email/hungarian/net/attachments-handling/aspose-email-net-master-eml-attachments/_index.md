@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hatékony e-mail-kezelés az Aspose.Email .NET segítségével: EML-mellékletek betöltése és megjelenítése
 
 ## Bevezetés
@@ -158,11 +153,3 @@ Ebben az oktatóanyagban megtanultad, hogyan tölthetsz be és kezelhetsz haték
 - **Ingyenes próbaverzió**Kezdje egy ingyenes próbaverzióval a következő címen: [Az Aspose ingyenes próbaoldala](https://releases.aspose.com/email/net/).
 - **Ideiglenes engedély**: Ideiglenes hozzáférést kaphat a teljes funkciókhoz a következőn keresztül: [Aspose ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
 - **Támogatási fórum**Csatlakozz a közösséghez a következő oldalon: [Aspose e-mail támogatási fórum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

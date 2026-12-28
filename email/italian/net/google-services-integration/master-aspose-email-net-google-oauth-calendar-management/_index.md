@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Email .NET per Google OAuth e la gestione del calendario
 
 ## Introduzione
@@ -193,11 +188,3 @@ Per ulteriori approfondimenti, si consiglia di approfondire l'argomento [Documen
 ## Risorse
 - **Documentazione:** [Documentazione e-mail di Aspose](https://reference.aspose.com/email/net/)
 - **Scaricamento:** [Note sulla versione e-mail di Aspose](https://downloads.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

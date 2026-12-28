@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการบันทึกอีเมลเป็น MHTML พร้อมตัวเลือกการเรนเดอร์ขั้นสูงโดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -167,11 +162,3 @@ msg.Save(dataDir + "Meeting with Recurring Occurrences.mhtml", options);
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/email/net/)
 - [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

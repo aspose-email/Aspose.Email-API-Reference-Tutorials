@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Effizientes Laden und Verarbeiten von Outlook-PST-Dateien mit Aspose.Email für Java
 
 ## Einführung
@@ -230,11 +225,3 @@ A5: Es können Probleme wie beschädigte Dateien oder nicht unterstützte Format
 - **Kostenlose Testversion:** [Kostenlose Testversionen von Aspose Email](https://releases.aspose.com/email/java/)
 - **Temporäre Lizenz:** [Beantragung einer temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum:** [Aspose Community-Unterstützung](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

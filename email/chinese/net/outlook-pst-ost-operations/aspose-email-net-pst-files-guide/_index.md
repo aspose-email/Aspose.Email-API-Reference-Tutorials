@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 PST 文件：加载和访问 Outlook 数据的综合指南
 
 ## 介绍
@@ -134,11 +129,3 @@ license.SetLicense("Aspose.Total.lic");
 - **购买**： [购买 Aspose.Email](https://purchase.aspose.com/buy)
 - **免费试用**： [Aspose Email 免费试用](https://releases.aspose.com/email/net/)
 - **临时执照**： [申请临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

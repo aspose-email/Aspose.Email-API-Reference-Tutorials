@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailbeheer onder de knie krijgen met Aspose.Email voor .NET: teruggestuurde e-mails laden en controleren en POP3 configureren
 
 ## Invoering
@@ -191,11 +186,3 @@ Aspose.Email ondersteunt verschillende gegevensformaten en protocollen, waardoor
 - **Aankoop:** [Koop Aspose.Email](https://purchase.aspose.com/buy)
 - **Gratis proefperiode:** [Probeer Aspose Email gratis](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie:** [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

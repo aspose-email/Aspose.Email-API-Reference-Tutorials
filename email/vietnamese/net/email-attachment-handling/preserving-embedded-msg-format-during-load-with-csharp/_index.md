@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo toàn định dạng MSG nhúng trong quá trình tải bằng C#
-
 
 Trong thế giới kỹ thuật số ngày nay, giao tiếp qua email đóng vai trò then chốt trong cả lĩnh vực cá nhân và chuyên nghiệp. Nhiều lần, chúng ta cần làm việc với các tệp email theo chương trình và việc bảo toàn ranh giới ban đầu của tệp EML (Email) có thể rất quan trọng. Trong hướng dẫn từng bước này, chúng ta sẽ khám phá cách thực hiện điều này bằng mã C# với Aspose.Email cho .NET.
 
@@ -82,11 +75,3 @@ Bạn có thể khám phá nhiều hướng dẫn và ví dụ khác nhau trong 
 Để truy cập các bản cập nhật và phát hành mới nhất của Aspose.Email cho .NET, hãy truy cập trang phát hành: [Aspose.Email cho các bản phát hành .NET](https://releases.aspose.com/email/net/).
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como implementar o Aspose.Email Java: criar e gerenciar arquivos PST
 
 ## Introdução
@@ -208,11 +203,3 @@ R: Problemas comuns incluem caminhos de arquivo incorretos, permissões insufici
 - **Documentação**: [Referência Java do Aspose.Email](https://reference.aspose.com/email/java/)
 - **Baixe o Aspose.Email para Java**: [Página de Lançamentos](https://releases.aspose.com/email/java/)
 - **Licença de compra ou teste**: [Aspose Compra](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

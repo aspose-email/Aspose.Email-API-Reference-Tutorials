@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 .NET에서 이메일을 로드할 때 포함된 메시지 형식을 유지하는 방법
 
 ## 소개
@@ -145,11 +140,3 @@ Aspose.Email for .NET을 사용하여 이메일을 로드할 때 포함된 메�
 - **무료 체험**: Aspose.Email을 무료 체험판으로 다운로드하여 테스트해 보세요. [여기](https://releases.aspose.com/email/net/).
 - **임시 면허**: 모든 기능을 탐색하기 위한 임시 라이센스를 요청하세요 [여기](https://purchase.aspose.com/temporary-license/).
 - **지원하다**질문이나 문제가 있는 경우 다음을 방문하세요. [지원 포럼](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

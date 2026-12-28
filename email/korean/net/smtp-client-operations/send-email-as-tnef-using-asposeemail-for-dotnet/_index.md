@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 TNEF 형식으로 이메일을 보내는 방법: 개발자 가이드
 
 ## 소개
@@ -184,11 +179,3 @@ TNEF로 이메일을 보내는 몇 가지 실용적인 응용 프로그램은 �
 - **임시 면허**: 임시 면허를 취득하세요 [Aspose의 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/)
 
 사용해 보실 준비가 되셨나요? 이 솔루션을 프로젝트에 구현하면 이메일 커뮤니케이션 처리 방식이 향상되어 풍부한 콘텐츠를 정확하고 효과적으로 전달할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

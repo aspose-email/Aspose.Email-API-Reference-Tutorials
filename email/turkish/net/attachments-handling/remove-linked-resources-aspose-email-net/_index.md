@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET Kullanarak E-posta Mesajı Gövdesinden Bağlantılı Kaynaklar Nasıl Kaldırılır
 
 ## giriiş
@@ -34,7 +29,6 @@ Başlamadan önce şunlara sahip olduğunuzdan emin olun:
 ### Gerekli Kütüphaneler ve Sürümler
 - **.NET için Aspose.Email**: 21.11 veya üzeri sürüm önerilir.
   
-
 ### Çevre Kurulum Gereksinimleri
 - .NET yüklü bir geliştirme ortamı (örneğin, Visual Studio).
 - C# programlamanın temel bilgisi.
@@ -146,11 +140,3 @@ Daha detaylı araştırma için bu uygulamaları daha büyük uygulamalara enteg
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu eğitimin faydalı olduğunu umuyoruz. Aspose.Email'i .NET ile kullanma konusunda daha detaylı rehberlik için kaynaklara ve belgelere göz atmaktan çekinmeyin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

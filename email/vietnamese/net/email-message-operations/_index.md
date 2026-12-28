@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn thao tác tin nhắn email với Aspose.Email cho Java
 
 Hướng dẫn về thao tác tin nhắn email của chúng tôi cung cấp hướng dẫn toàn diện để xử lý các tệp email theo chương trình trong Java. Thực hiện theo các hướng dẫn từng bước này để tìm hiểu cách tạo tin nhắn email mới, mở các tệp hiện có từ nhiều nguồn khác nhau, lưu ở các định dạng khác nhau và chuyển đổi giữa các định dạng email phổ biến. Các hướng dẫn thực tế này bao gồm các ví dụ mã hoàn chỉnh để chuyển đổi tin nhắn, quản lý thuộc tính email và các kỹ thuật tối ưu hóa để xây dựng các ứng dụng xử lý email mạnh mẽ trong Java.
@@ -126,11 +121,3 @@ Tìm hiểu cách hợp lý hóa hoạt động email trong Microsoft Exchange b
 - [Diễn đàn Aspose.Email](https://forum.aspose.com/c/email)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

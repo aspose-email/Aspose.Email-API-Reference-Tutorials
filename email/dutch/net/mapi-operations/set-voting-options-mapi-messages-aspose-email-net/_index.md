@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Stemopties instellen in MAPI-berichten met Aspose.Email voor .NET
 
 ## Invoering
@@ -169,11 +164,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u stemopties in MAPI-bericht
 - **Gratis proefperiode**: [Aan de slag](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie**: [Solliciteer hier](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Gemeenschapsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

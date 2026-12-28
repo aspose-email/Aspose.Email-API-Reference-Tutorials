@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แปลง MSG เป็น TNEF โดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -151,11 +146,3 @@ loadedEmail.Save(outputDir + "/ConvertedEmail.msg", SaveOptions.DefaultMsgUnicod
 - **เอกสารประกอบ:** สำรวจคำแนะนำโดยละเอียดได้ที่ [เอกสารประกอบอีเมล Aspose](https://reference-aspose.com/email/net/).
 - **ดาวน์โหลด:** รับเวอร์ชันล่าสุดได้จาก [การเปิดตัว Aspose](https://releases-aspose.com/email/net/).
 - **การซื้อและทดลองใช้งาน:** เรียนรู้เพิ่มเติมเกี่ยวกับตัวเลือกการอนุญาตสิทธิ์บน [การซื้อ Aspose](https://purchase.aspose.com/buy) และ [ทดลองใช้งานฟรี](https://releases-aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

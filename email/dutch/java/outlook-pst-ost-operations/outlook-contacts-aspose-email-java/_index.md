@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook-contactpersonen maken en beheren met Aspose.Email voor Java: een uitgebreide handleiding
 
 ## Invoering
@@ -165,11 +160,3 @@ Klaar om aan de slag te gaan? Implementeer deze oplossingen in uw projecten en o
    - Zorg ervoor dat het pad naar uw licentiebestand correct is en dat het is toegepast voordat u objecten aanmaakt.
 4. **Hoe ga ik om met uitzonderingen bij het opslaan van contacten?**
    - Wikkel uw opslagbewerking in een try-catch-blok om `IOException` of andere gerelateerde uitzonderingen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

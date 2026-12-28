@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email ile .NET'te MAPI Özelliklerine Erişim: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -195,11 +190,3 @@ Evet, dosya işlemlerini etkin bir şekilde yönetin ve performansı optimize et
 ## Kaynaklar
 - **Belgeleme**: [Aspose.Email for .NET Belgeleri](https://reference.aspose.com/email/net/)
 - **İndirmek**: [Aspose.E-posta Bültenleri](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

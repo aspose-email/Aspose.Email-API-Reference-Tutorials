@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tối ưu hóa tệp đính kèm MSG bằng cách xóa thuộc tính với Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -176,11 +171,3 @@ A5: Các lợi ích bao gồm hỗ trợ mạnh mẽ cho các tính năng xử l
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
 
 Hãy thực hiện bước tiếp theo trong việc làm chủ xử lý email với Aspose.Email cho .NET và sắp xếp hợp lý các tệp đính kèm của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

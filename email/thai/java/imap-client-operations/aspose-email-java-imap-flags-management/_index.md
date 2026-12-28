@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # จัดการ IMAP Flags อย่างมีประสิทธิภาพด้วย Aspose.Email Java
 ในยุคดิจิทัลทุกวันนี้ การจัดการกล่องจดหมายอีเมลอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญ ไม่ว่าจะเป็นการทำเครื่องหมายอีเมลว่าอ่านแล้วหรือยังไม่ได้อ่านเพื่อติดตามความต้องการ การจัดการงานเหล่านี้ด้วยตนเอง โดยเฉพาะอย่างยิ่งสำหรับปริมาณอีเมลจำนวนมาก อาจเป็นเรื่องน่ากังวล **Aspose.อีเมลสำหรับ Java** ทำให้การจัดการแฟล็กข้อความ IMAP ในแอปพลิเคชันของคุณง่ายขึ้น ในบทช่วยสอนนี้ คุณจะได้เรียนรู้วิธีตั้งค่าและลบแฟล็กเหล่านี้ได้อย่างราบรื่นโดยใช้ Aspose.Email
 
@@ -137,11 +132,3 @@ client.removeMessageFlags(1, ImapMessageFlags.isRead());
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนอีเมล Aspose](https://forum.aspose.com/c/email/10)
 
 เริ่มสำรวจความสามารถของ Aspose.Email สำหรับ Java วันนี้ และปรับปรุงกระบวนการจัดการอีเมลของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

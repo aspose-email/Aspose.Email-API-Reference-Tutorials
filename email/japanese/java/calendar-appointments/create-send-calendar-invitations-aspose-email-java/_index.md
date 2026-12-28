@@ -72,10 +72,6 @@ url: /ja/java/calendar-appointments/create-send-calendar-invitations-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # カレンダー共有の管理: Aspose.Email for Java ガイド
 
 ## カレンダー共有管理の概要
@@ -290,11 +286,3 @@ A: もちろんです。必要に応じて `ExchangeDelegateFolderPermissionLeve
 - [Aspose.Email を使用した Java でのカレンダー項目の作成方法](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [Aspose Email Java で日付で Exchange の予定をフィルタリング](/email/java/calendar-appointments/aspose-email-java-filter-exchange-appointments-by-date/)
 - [Aspose.Email を使用した Java の Exchange カレンダー作成 – 完全ガイド](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

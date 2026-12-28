@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een IMAP-client verbinden en configureren met Aspose.Email voor .NET
 
 ## Invoering
@@ -178,11 +173,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u verbinding kunt maken met 
 - Documentatie: [Aspose Email .NET-documentatie](https://reference.aspose.com/email/net/)
 - Downloaden: [Downloads van de nieuwste releases](https://releases.aspose.com/email/net/)
 - Aankoop: [Koop Aspose.Email](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

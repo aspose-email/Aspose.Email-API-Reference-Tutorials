@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beibehalten von TNEF-Anhängen beim Lesen von Nachrichten – C#-Ansatz
-
 
 ## Einführung in TNEF-Anhänge
 
@@ -140,11 +133,3 @@ Absolut! Aspose.Email ist für eine breite Palette von Anwendungen konzipiert, v
 ### Wird Aspose.Email regelmäßig aktualisiert?
 
 Ja, Aspose führt regelmäßige Updates durch, um die Kompatibilität mit den neuesten Technologien und Plattformen sicherzustellen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

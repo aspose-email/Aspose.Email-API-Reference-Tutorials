@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo mẫu Outlook với Aspose.Email cho .NET
 
 Quản lý hiệu quả các mẫu email có thể tiết kiệm thời gian và duy trì tính nhất quán trong giao tiếp. Tự động hóa quy trình tạo và sửa đổi các mẫu email trong Outlook bằng Aspose.Email cho .NET.
@@ -151,11 +146,3 @@ Khám phá thêm bằng cách tích hợp các tính năng này vào các ứng 
 - [Dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

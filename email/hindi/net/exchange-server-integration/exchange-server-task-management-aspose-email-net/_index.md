@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके Exchange सर्वर पर मास्टर कार्य प्रबंधन
 
 किसी भी व्यावसायिक सेटिंग में कार्यों को प्रभावी ढंग से प्रबंधित करना आवश्यक है, खासकर जब व्यापक ईमेल संचार और शेड्यूलिंग को संभालना हो। यह व्यापक गाइड प्रदर्शित करेगा कि एक्सचेंज सर्वर पर कार्य प्रबंधन को सुव्यवस्थित करने के लिए .NET के लिए Aspose.Email का उपयोग कैसे करें।
@@ -176,11 +171,3 @@ Exchange Server जैसी ईमेल सेवा तक पहुँचन
 - **मुफ्त परीक्षण**सुविधाओं का मूल्यांकन करने के लिए निःशुल्क परीक्षण से शुरुआत करें [इस लिंक](https://releases.aspose.com/email/net/).
 - **अस्थायी लाइसेंस**: विस्तारित परीक्षण के लिए अस्थायी लाइसेंस प्राप्त करें [यहाँ](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: सहायता चाहिए? Aspose समुदाय फ़ोरम में शामिल हों या सीधे सहायता से संपर्क करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

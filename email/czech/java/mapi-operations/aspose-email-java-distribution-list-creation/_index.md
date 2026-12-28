@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvořte distribuční seznam pomocí Aspose.Email pro Javu
 
 ## Zavedení
@@ -156,11 +151,3 @@ Nyní byste měli rozumět tomu, jak vytvořit a uložit distribuční seznam po
 - **Nákup**Zvažte zakoupení plné licence pro komerční použití na adrese [Nákupní stránka Aspose](https://purchase.aspose.com/buy).
 - **Bezplatná zkušební verze a dočasná licence**Vyzkoušejte si bezplatnou nebo dočasnou licenci dostupnou na příslušných odkazech.
 - **Podpora**Připojte se ke komunitě a získejte podporu na [Fórum Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

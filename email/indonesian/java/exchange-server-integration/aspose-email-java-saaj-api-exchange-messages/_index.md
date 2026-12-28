@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengelola Pesan Exchange Menggunakan Aspose.Email Java
 
 ## Cara Menggunakan Aspose.Email Java dengan SAAJ API untuk Integrasi Exchange Server
@@ -220,11 +215,3 @@ Saat bekerja dengan Aspose.Email dan Java, pertimbangkan tips berikut untuk kine
 Dengan mengikuti panduan ini, Anda telah mempelajari cara menggunakan Aspose.Email dengan SAAJ API untuk terhubung ke server Exchange dan mengelola pesan secara efisien. Bereksperimenlah lebih jauh dengan mengintegrasikan teknik-teknik ini ke dalam aplikasi Anda atau menjelajahi fitur-fitur lain yang ditawarkan oleh Aspose.Email.
 
 **Langkah Berikutnya**: Coba perluas fungsionalitas integrasi Anda untuk alur kerja dan otomatisasi yang lebih kompleks.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

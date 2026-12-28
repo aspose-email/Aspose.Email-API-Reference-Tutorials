@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải và lưu tệp EML bằng Aspose.Email cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -189,11 +184,3 @@ Bây giờ bạn đã có nền tảng vững chắc để xử lý dữ liệu 
 - **Tài liệu:** [Tài liệu tham khảo Aspose Email .NET](https://reference.aspose.com/email/net/)
 - **Tải xuống:** [Bản phát hành mới nhất](https://releases.aspose.com/email/net/)
 - **Mua:** [Mua Aspose.Email cho .NET]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

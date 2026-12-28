@@ -65,11 +65,6 @@ url: /hu/java/calendar-appointments/aspose-email-java-filter-exchange-appointmen
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange lekérdezés Java felépítése – Időpontok szűrése dátum alapján
 
 A hatékony időpontkezelés kulcsfontosságú a mai üzleti környezetben, ahol a hatékony ütemezés növeli a szervezeti termelékenységet. Az **Aspose.Email Maven függőség hozzáadásával** és egy **exchange query java** felépítésével, amely az Exchange szerverről szűri az időpontokat meghatározott dátumtartományok alapján, egyszerűsítheti a működést és javíthatja az időgazdálkodást. Ez az útmutató végigvezeti Önt a teljes folyamaton, a környezet beállításától a lekérdezés végrehajtásáig, és megmutatja, hogyan **retrieve exchange calendar events** megbízhatóan.
@@ -266,12 +261,3 @@ Az Exchange szerveren lévő időpontok dátum szerinti szűrése az Aspose.Emai
 - [Útmutató az Exchange naptár csatlakoztatásához az Aspose.Email for Java segítségével | Exchange Server integráció](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Java lapozás legjobb gyakorlatai – Paginated időpontok megvalósítása Aspose.Email for Exchange szerverekkel](/email/java/calendar-appointments/java-aspose-email-paginated-appointments/)
 - [Exchange időpontok kezelése Aspose.Email for Java-val: Átfogó útmutató](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

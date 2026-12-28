@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Load and Display Email Recipients Using Aspose.Email for .NET
 ## Introduction
 In today's digital world, managing email data effectively is essential for businesses and developers. Whether you're developing an internal tool or automating email workflows, extracting and displaying recipient information from emails can boost productivity. This comprehensive guide will walk you through using Aspose.Email for .NET to load an email message and display its recipients' details.
@@ -136,11 +131,3 @@ As next steps, consider exploring additional features of Aspose.Email for .NET, 
 - **Temporary License**: [Request Temporary License](https://purchase.aspose.com/temporary-license/)
 - **Support Forum**: [Aspose Email Support](https://forum.aspose.com/c/email/10)
 We hope this guide has been helpful in demonstrating how to use Aspose.Email for .NET to manage email recipient information. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

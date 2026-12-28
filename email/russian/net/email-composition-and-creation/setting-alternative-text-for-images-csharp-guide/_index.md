@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка альтернативного текста для изображений — руководство по C#
-
 
 Это руководство проведет вас через процесс настройки альтернативного текста для изображений в электронных письмах с помощью Aspose.Email для .NET. Альтернативный текст, также известный как «alt text», используется для предоставления текстового описания изображения в случае, если изображение не может быть отображено. Aspose.Email для .NET — это мощная библиотека, которая позволяет вам работать с электронными письмами и вложениями в различных форматах. В этом руководстве мы сосредоточимся на настройке альтернативного текста для изображений в электронных письмах с помощью C#.
 
@@ -89,11 +82,3 @@ message.Save("output.eml", SaveOptions.DefaultEml);
 ### Где я могу найти дополнительную документацию по Aspose.Email для .NET?
 
 Более подробную документацию, руководства и примеры по работе с Aspose.Email для .NET вы можете найти в [Ссылка на API](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

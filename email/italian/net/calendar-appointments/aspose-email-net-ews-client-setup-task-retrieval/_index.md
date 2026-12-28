@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggia la gestione delle attività con Aspose.Email per .NET
 ## Introduzione
 Una gestione efficiente delle attività è fondamentale negli ambienti di lavoro frenetici di oggi, in particolare quando si interagisce con Microsoft Exchange Server. Questo tutorial illustra come automatizzare il recupero delle attività utilizzando Aspose.Email per .NET, configurando un client EWS e recuperando le attività in base a criteri specifici.
@@ -195,11 +190,3 @@ Prova a implementare queste soluzioni nei tuoi progetti oggi stesso e scopri com
 - [Scaricamento](https://releases.aspose.com/email/net/)
 - [Acquistare](https://purchase.aspose.com/buy)
 - [Prova gratuita](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

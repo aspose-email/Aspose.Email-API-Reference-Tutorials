@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إعداد نص بديل للصور - دليل C#
-
 
 سيشرح لك هذا الدليل عملية إعداد نص بديل للصور في رسائل البريد الإلكتروني باستخدام Aspose.Email لـ .NET. يُستخدم النص البديل، المعروف أيضًا باسم "النص البديل"، لتوفير وصف نصي للصورة في حال تعذر عرضها. Aspose.Email لـ .NET هي مكتبة فعّالة تتيح لك التعامل مع رسائل البريد الإلكتروني والمرفقات بتنسيقات مختلفة. في هذا الدليل، سنركز على إعداد نص بديل للصور في رسائل البريد الإلكتروني باستخدام C#.
 
@@ -89,11 +82,3 @@ message.Save("output.eml", SaveOptions.DefaultEml);
 ### أين يمكنني العثور على مزيد من الوثائق حول Aspose.Email لـ .NET؟
 
 يمكنك العثور على المزيد من الوثائق التفصيلية والبرامج التعليمية والأمثلة حول العمل مع Aspose.Email لـ .NET في [مرجع واجهة برمجة التطبيقات](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

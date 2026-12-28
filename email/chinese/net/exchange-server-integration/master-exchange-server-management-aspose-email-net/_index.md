@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 掌握 Exchange Server 连接和文件夹管理
 
 ## 介绍
@@ -211,11 +206,3 @@ foreach (ExchangeFolderInfo folderInfo in folderInfoCol)
 - **下载**： [Aspose.Email 发布](https://releases.aspose.com/email/net/)
 - **购买**： [购买 Aspose.Email](https://purchase.aspose.com/buy)
 - **免费试用**： [Aspose.Email 免费试用](https://www.aspose.com/purchase/pricing.aspx?id=119)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

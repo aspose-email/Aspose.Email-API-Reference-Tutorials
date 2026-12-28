@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용한 TNEF 형식 메시지 감지: 종합 가이드
 
 ## 소개
@@ -169,11 +164,3 @@ TNEF는 Microsoft Outlook에서 서식 있는 텍스트 형식을 유지하는 �
 - **구입**: [지금 구매하세요](https://purchase.aspose.com/buy)
 - **무료 체험**: [Aspose.Email을 무료로 사용해 보세요](https://releases.aspose.com/email/net/)
 - **임시 면허**: [여기에서 신청하세요](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

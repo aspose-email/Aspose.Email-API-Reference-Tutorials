@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET का उपयोग करके MSG को TNEF मल्टीपार्ट ईमेल में कैसे बदलें
 
 ## परिचय
@@ -163,11 +158,3 @@ MailMessage message = mapiMsg.ToMailMessage(mco);
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस के लिए आवेदन करें](https://purchase.aspose.com/temporary-license/)
 
 ईमेल रूपांतरण में निपुणता प्राप्त करने और अपने सिस्टम की अंतर-संचालनीयता को बढ़ाने की अपनी यात्रा पर आज ही आगे बढ़ें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

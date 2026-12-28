@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengekstrak Lampiran Email Bertingkat Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -188,11 +183,3 @@ Ambil tindakan hari ini dan mulailah menerapkan solusi ini dalam aplikasi Anda!
 
 5. **Apakah ada batasan ukuran email yang dapat saya proses dengan metode ini?**
    - Meskipun Aspose.Email kuat, email yang sangat besar mungkin memerlukan strategi manajemen memori tambahan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

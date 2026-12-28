@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment implémenter et gérer des tâches MAPI récurrentes dans .NET avec Aspose.Email
 
 ## Introduction
@@ -223,11 +218,3 @@ Vous maîtrisez désormais la création de tâches MAPI avec différents modèle
 ### Prochaines étapes
 - Expérimentez différentes configurations de récurrence.
 - Explorez la documentation complète d'Aspose.Email pour des fonctionnalités plus avancées.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

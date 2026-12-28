@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # حفظ رسائل PST في التدفقات والملفات باستخدام Aspose.Email لـ Java
 
 ## مقدمة
@@ -209,11 +204,3 @@ license.setLicense("path/to/your/license.lic");
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 ابدأ رحلتك مع Aspose.Email لـ Java اليوم وقم بتبسيط عمليات إدارة البريد الإلكتروني لديك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

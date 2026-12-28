@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java elsajátítása: OST fájlok olvasása és konvertálása
 
 ## Bevezetés
@@ -210,11 +205,3 @@ V1: Igen, az Aspose.Email for Java segítségével közvetlenül elérheti és o
 
 **3. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű OST fájlokat?**
 A3: Kötegelt feldolgozás, gondos memóriahasználat-kezelés, és ahol lehetséges, aszinkron műveletek megfontolása.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

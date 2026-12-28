@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment configurer un client SMTP et envoyer des e-mails en C# avec Aspose.Email pour .NET
 
 ## Introduction
@@ -186,11 +181,3 @@ Expérimentez des fonctionnalités supplémentaires d'Aspose.Email telles que le
 - **Forum d'assistance**: [Assistance par e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 En suivant ce guide, vous serez sur la bonne voie pour implémenter des solutions de messagerie efficaces dans vos applications .NET avec Aspose.Email. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriais de integração do serviço de e-mail do Google para Aspose.Email Java
 
 Aprenda a integrar com os serviços de e-mail do Google usando nossos tutoriais do Aspose.Email para Java. Estes guias abrangentes orientam você na conexão com o Gmail, Google Agenda, Google Contatos e outros serviços do Google, implementando a autenticação OAuth, acessando recursos especializados da API e lidando com requisitos específicos do serviço programaticamente. Cada tutorial inclui exemplos práticos de código Java para cenários de integração de serviços, ajudando você a criar aplicativos que se conectam perfeitamente às plataformas do Google, mantendo a autenticação adequada e a conformidade com a API.
@@ -72,11 +67,3 @@ Aprenda a gerenciar contatos do Gmail com eficiência usando o Aspose.Email para
 - [Fórum Aspose.Email](https://forum.aspose.com/c/email)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

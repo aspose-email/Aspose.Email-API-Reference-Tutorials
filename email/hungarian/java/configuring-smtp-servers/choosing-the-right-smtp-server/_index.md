@@ -11,12 +11,6 @@ url: /hu/java/configuring-smtp-servers/choosing-the-right-smtp-server/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Küldjön e‑mailt Java‑ban: Válassza ki a megfelelő SMTP szervert az Aspose.Email‑el
 
 ## Bevezetés
@@ -176,11 +170,3 @@ A megfelelő SMTP szerver kiválasztása a megbízható **send email java** megv
 **Utoljára frissítve:** 2026-03-31  
 **Tesztelve a következővel:** Aspose.Email for Java 24.11 (legújabb)  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

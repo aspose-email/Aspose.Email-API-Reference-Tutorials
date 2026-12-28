@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisera e-postbilagor med Aspose.Email för .NET
 ## Hur man lägger till flera bilagor till ett e-postmeddelande med Aspose.Email för .NET
 ### Introduktion
@@ -147,11 +142,3 @@ A: Den praktiska gränsen beror på din miljö, men att hålla den under 50 är 
 - **Gratis provperiod**: [Ladda ner gratisversionen](https://releases.aspose.com/email/net/)
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose e-postforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

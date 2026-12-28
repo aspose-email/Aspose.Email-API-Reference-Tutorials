@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengirim Email melalui SMTP Menggunakan Aspose.Email untuk Java
 
 ## Perkenalan
@@ -174,11 +169,3 @@ Untuk mengambil langkah berikutnya, jelajahi lebih banyak fitur yang ditawarkan 
 - [Unduh Uji Coba Gratis](https://releases.aspose.com/email/java/)
 - [Permintaan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Komunitas](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

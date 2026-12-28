@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat dan Memproses File MSG Outlook Menggunakan Aspose.Email untuk Java
 
 ## Perkenalan
@@ -179,11 +174,3 @@ Siap untuk memulai? Coba terapkan solusi ini di proyek Anda berikutnya!
 - **Uji Coba Gratis**: [Coba Aspose.Email](https://releases.aspose.com/email/java/)
 - **Lisensi Sementara**: [Minta di sini](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan**: [Bergabunglah dalam Diskusi](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

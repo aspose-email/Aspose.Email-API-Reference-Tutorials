@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo configurar indicadores de seguimiento en borradores de MapiMessage con Aspose.Email para .NET
 
 ## Introducción
@@ -162,11 +157,3 @@ A5: Generalmente implica el uso de la API de Aspose.Email para crear o manipular
 - **Licencia de compra:** [Comprar Aspose.Email](https://purchase.aspose.com/buy)
 - **Prueba gratuita:** [Empieza gratis](https://releases.aspose.com/email/net/)
 - **Licencia temporal:** [Solicitar acceso temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

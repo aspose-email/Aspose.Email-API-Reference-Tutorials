@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come impostare le impostazioni locali e creare un file PST utilizzando Aspose.Email per Java
 
 ## Introduzione
@@ -153,11 +148,3 @@ Pronti a implementare queste soluzioni? Provate i passaggi descritti sopra e int
 - **Prova gratuita**: Inizia con una prova gratuita da [Pagina di prova gratuita di Aspose](https://releases.aspose.com/email/java/).
 - **Licenza temporanea**: Ottenere una licenza temporanea [Qui](https://purchase.aspose.com/temporary-license/).
 - **Supporto**: Unisciti alla community o fai domande su [Forum Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

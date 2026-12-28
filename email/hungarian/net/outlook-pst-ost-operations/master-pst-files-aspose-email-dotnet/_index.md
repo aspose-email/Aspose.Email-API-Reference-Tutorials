@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # A PST fájlok mesteri kezelése az Aspose.Email for .NET segítségével
 ## PST fájlok betöltése és feldolgozása az Aspose.Email for .NET segítségével
 ### Bevezetés
@@ -164,11 +159,3 @@ Szakértelmed bővítéséhez érdemes lehet az Aspose.Email fejlettebb funkció
    - Kivételkezelés használata a fogáshoz `FolderNotFoundException` és kezelje azt elegánsan az alkalmazásán belül.
 4. **Ingyenesen használható az Aspose.Email?**
    - Ingyenes próbaverziót kínál, de hosszú távú vagy kereskedelmi használathoz licenc vásárlása szükséges.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

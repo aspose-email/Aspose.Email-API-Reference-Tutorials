@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come connettersi e leggere le configurazioni dai servizi Web di Exchange utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -196,11 +191,3 @@ Seguendo questa guida, hai imparato come connetterti ai servizi Web di Microsoft
 - **Acquistare**: Acquista una licenza per tutte le funzionalità sul loro [pagina di acquisto](https://purchase.aspose.com/buy)
 - **Prova gratuita**: Inizia a sperimentare con una prova gratuita disponibile su [Download di Aspose](https://releases.aspose.com/email/net/)
 - **Licenza temporanea**Ottienine uno per test più approfonditi dal sito Web di Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

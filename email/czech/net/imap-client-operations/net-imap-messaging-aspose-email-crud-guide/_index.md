@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zasílání zpráv .NET IMAP s Aspose.Email: Komplexní průvodce operacemi CRUD
 
 ## Zavedení
@@ -217,11 +212,3 @@ try {
 ## Závěr
 
 Dodržováním tohoto návodu můžete efektivně implementovat operace CRUD pomocí Aspose.Email pro .NET ve vašich aplikacích založených na protokolu IMAP. To nejen vylepší funkčnost, ale také zajistí efektivní správu e-mailů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

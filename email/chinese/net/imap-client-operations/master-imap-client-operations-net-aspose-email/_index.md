@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 掌握 .NET 中的 IMAP 客户端操作
 
 ## 介绍
@@ -207,11 +202,3 @@ Aspose.Email .NET可以集成到各种系统中：
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 按照本指南操作，您现在可以自信地使用 Aspose.Email for .NET 处理 IMAP 客户端操作了。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

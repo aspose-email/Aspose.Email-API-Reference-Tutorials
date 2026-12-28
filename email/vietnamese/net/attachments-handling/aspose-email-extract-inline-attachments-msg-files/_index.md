@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách trích xuất tệp đính kèm nội tuyến từ tệp MSG bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -179,11 +174,3 @@ A: Hãy cân nhắc sử dụng các phương pháp không đồng bộ và tố
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Bằng cách làm theo hướng dẫn này, bạn đã mở khóa một công cụ mạnh mẽ để quản lý dữ liệu email trong các ứng dụng .NET của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

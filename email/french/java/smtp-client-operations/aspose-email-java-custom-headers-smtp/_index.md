@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Email Java : définition d'en-têtes d'e-mail personnalisés et envoi d'e-mails via SMTP
 
 ## Introduction
@@ -102,11 +97,3 @@ message.setSubject("test mail");
 // Ajouter un en-tête personnalisé
 message.getHeaders().add("secret-header\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Email का उपयोग करके Exchange Server संपर्कों को प्रबंधित करें: एक संपूर्ण मार्गदर्शिका
 
 आज की परस्पर जुड़ी दुनिया में, व्यवसायों और व्यक्तियों दोनों के लिए संपर्कों को कुशलतापूर्वक प्रबंधित करना आवश्यक है। ईमेल-केंद्रित संचार के लिए एक्सचेंज सर्वर पर निर्बाध संपर्क प्रबंधन की आवश्यकता होती है। यह मार्गदर्शिका आपको एक्सचेंज सर्वर से कनेक्ट करने, नए संपर्क बनाने और उन्हें फ़ोन नंबर, संबद्ध व्यक्ति, URL और ईमेल जैसे विस्तृत विवरणों से भरने के लिए Aspose.Email for Java का उपयोग करने के बारे में बताएगी।
@@ -262,11 +257,3 @@ try {
 - "एक्सचेंज सर्वर संपर्क प्रबंधित करें"
 - "Aspose.Email जावा लाइब्रेरी"
 - "एक्सचेंज सर्वर एकीकरण"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Эффективная система электронной почты на Java с использованием Aspose.Email
 ## Операции SMTP-клиента
 **Текущий URL-адрес SEO:** эффективная-система-электронной-почты-java-aspose-email-smtp-настройка
@@ -161,11 +156,3 @@ A: Помимо TLS, вы можете настроить клиент для SS
 - **Поддерживать:** [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
 
 Теперь, когда вы вооружены знаниями и инструментами, начните оптимизировать процессы отправки электронной почты Java уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

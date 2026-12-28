@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP üzenetek hatékony törlése UID-k használatával az Aspose.Email for Java segítségével
 
 ## Bevezetés
@@ -211,11 +206,3 @@ Most már alaposan ismered az Aspose.Email Java-alapú hatékony IMAP üzenetkez
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/email/java/)
 
 További segítségért látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/email/10) hogy más felhasználókkal és szakértőkkel kapcsolatba léphess. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

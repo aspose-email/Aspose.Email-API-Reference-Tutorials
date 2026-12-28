@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 월별 반복을 통한 MAPI 작업 마스터하기
 
 ## 소개
@@ -162,11 +157,3 @@ A5: 커뮤니티 포럼과 전문가 지원에 액세스할 수 있습니다. [A
 - **구입:** [Aspose.Email 구매](https://purchase.aspose.com/buy)
 - **무료 체험:** [Aspose.Email을 사용해 보세요](https://releases.aspose.com/email/net/)
 - **임시 면허:** [임시 면허를 받으세요](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

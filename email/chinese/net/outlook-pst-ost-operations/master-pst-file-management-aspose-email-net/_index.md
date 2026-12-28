@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 PST 文件管理：分步指南
 
 ## 介绍
@@ -171,11 +166,3 @@ inbox.ChangeMessages(changeList, updatedProperties);
 - **支持论坛**： [Aspose 支持](https://forum.aspose.com/c/email/10)
 
 有了本指南，您就能顺利掌握使用 Aspose.Email for .NET 管理 PST 文件的方法了。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание файлов OFT из сообщений — учебник по C#
-
 
 ## Введение в создание файлов OFT
 
@@ -122,11 +115,3 @@ Aspose.Email для .NET предлагает расширенные возмо�
 ### Как гарантировать, что сгенерированные мной электронные письма не попадут в папку со спамом у получателя?
 
 Чтобы избежать пометки писем как спама, обязательно следуйте рекомендациям по доставке писем. Используйте законные методы отправки, избегайте избыточных ссылок и включайте правильную информацию об отправителе.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

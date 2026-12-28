@@ -40,12 +40,6 @@ url: /es/java/email-conversion-rendering/convert-mapi-messages-to-mht-aspose-ema
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convertir msg a mht usando Aspose.Email para Java: Guía completa
 
 Convertir **msg a mht** es una tarea frecuente cuando necesitas archivar mensajes de Outlook en un formato que los navegadores pueden renderizar sin dependencias del cliente. En esta guía verás cómo Aspose.Email para Java hace que la conversión sea sencilla: cargas un archivo MAPI (MSG), opcionalmente ajustas la salida HTML con plantillas personalizadas y lo guardas como un archivo MHT de un solo archivo listo para la visualización web o almacenamiento a largo plazo.
@@ -263,12 +257,3 @@ Ahora dispones de un flujo de trabajo completo y listo para producción para **c
 - [Cómo cargar y analizar archivos Outlook MSG usando Aspose.Email para Java: Guía completa](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [Conversión de EML a MHT/MHTML usando Aspose.Email para Java: Guía completa](/email/java/email-conversion-rendering/email-conversion-eml-to-mht-aspose-email-java/)
 - [convertir msg eml con Aspose.Email Java – Guía de adjuntos TNEF](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # คู่มือครอบคลุมสำหรับการจัดการงาน Exchange ด้วย Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -165,11 +160,3 @@ Aspose.Email สำหรับ .NET สามารถใช้ได้ใน�
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 เริ่มต้นการเดินทางของคุณในการเชี่ยวชาญการจัดการงาน Exchange ด้วย Aspose.Email สำหรับ .NET วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

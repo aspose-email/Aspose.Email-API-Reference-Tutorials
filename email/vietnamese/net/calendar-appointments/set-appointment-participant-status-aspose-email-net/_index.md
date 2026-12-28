@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thiết lập trạng thái người tham gia cuộc hẹn với Aspose.Email cho .NET
 ## Cách quản lý trạng thái người tham gia trong cuộc hẹn bằng Aspose.Email cho .NET
 Trong môi trường kinh doanh phát triển nhanh như hiện nay, việc tổ chức và quản lý các cuộc họp hiệu quả là rất quan trọng. Việc thiết lập trạng thái của người tham gia như "Đã chấp nhận" hoặc "Đã từ chối" có thể hợp lý hóa đáng kể quy trình lên lịch cuộc hẹn. Hướng dẫn này sẽ hướng dẫn bạn cách triển khai tính năng này bằng Aspose.Email cho .NET.
@@ -160,11 +155,3 @@ A: Có, Aspose.Email hỗ trợ nhiều nền tảng bao gồm Java và Python. 
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
 
 Hãy thử triển khai các giải pháp này vào dự án của bạn và trải nghiệm sức mạnh hợp lý của Aspose.Email dành cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

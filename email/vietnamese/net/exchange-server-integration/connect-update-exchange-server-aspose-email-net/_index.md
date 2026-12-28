@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kết nối và cập nhật cấu hình máy chủ Exchange với Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -73,11 +68,3 @@ using Aspose.Email.Clients.Exchange.WebService;
 
 // Khởi tạo thông tin xác thực mạng\NetworkCredential credentials = new NetworkCredential("username@domain.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

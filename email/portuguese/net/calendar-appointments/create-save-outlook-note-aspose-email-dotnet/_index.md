@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar e salvar notas do Outlook usando Aspose.Email para .NET
 
 ## Introdução
@@ -152,11 +147,3 @@ Sinta-se à vontade para explorar outros recursos da biblioteca Aspose.Email, co
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Agora, vá em frente e implemente esta solução no seu projeto!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके वार्षिक आवर्ती MAPI कार्य बनाना
 
 ## परिचय
@@ -137,11 +132,3 @@ task.Save(filePath, TaskSaveFormat.Msg);
    - अपनी जांच दोबारा करें `DayOfMonth` और `MonthOfYear` सेटिंग्स को जांचें ताकि यह सुनिश्चित हो सके कि वे आपके इच्छित शेड्यूल से मेल खाती हैं।
 5. **मैं MapiTasks पर अधिक संसाधन कहां पा सकता हूं?**
    - दौरा करना [Aspose.Email दस्तावेज़ीकरण](https://reference.aspose.com/email/net/) व्यापक गाइड और एपीआई संदर्भ के लिए.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

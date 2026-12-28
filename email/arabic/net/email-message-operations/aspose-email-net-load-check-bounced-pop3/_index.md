@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة البريد الإلكتروني باستخدام Aspose.Email لـ .NET: تحميل رسائل البريد الإلكتروني المرتدة والتحقق منها وتكوين بروتوكول POP3
 
 ## مقدمة
@@ -191,11 +186,3 @@ Console.WriteLine("Disconnected from POP3 server.");
 - **شراء:** [شراء Aspose.Email](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية:** [جرب Aspose Email مجانًا](https://releases.aspose.com/email/net/)
 - **رخصة مؤقتة:** [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

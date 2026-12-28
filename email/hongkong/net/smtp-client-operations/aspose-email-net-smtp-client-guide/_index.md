@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email .NET 建立和傳送電子郵件：全面的 SMTP 用戶端指南
 
 在當今的數位世界中，自動化電子郵件通訊對於企業和開發人員至關重要。高效率的電子郵件處理可以節省時間並提高生產力。本教學將指導您使用 Aspose.Email .NET 的強大功能以及 SMTP 用戶端設定來建立和傳送電子郵件。
@@ -165,11 +160,3 @@ catch (Exception ex)
 - **支援論壇**： [Aspose.Email支持](https://forum.aspose.com/c/email/10)
 
 立即深入了解 Aspose.Email for .NET，簡化您的電子郵件通訊流程。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Email in Java: una guida completa alle licenze a consumo e alla gestione delle e-mail
 
 Benvenuti alla guida definitiva su come sfruttare Aspose.Email per Java. Nell'attuale panorama digitale, una gestione efficiente della posta elettronica è fondamentale per le aziende che desiderano migliorare i propri processi di comunicazione. Questo tutorial illustrerà come applicare una licenza a consumo e gestire diverse operazioni di posta elettronica utilizzando Aspose.Email per Java.
@@ -158,11 +153,3 @@ Pronto a migliorare le tue competenze? Metti in pratica ciò che hai imparato og
 - **Supporto**: [Forum di supporto Aspose](https://forum.aspose.com/c/email/10)
 
 Immergiti nel mondo della gestione della posta elettronica con Aspose.Email per Java e scopri subito nuove possibilità nelle tue applicazioni!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

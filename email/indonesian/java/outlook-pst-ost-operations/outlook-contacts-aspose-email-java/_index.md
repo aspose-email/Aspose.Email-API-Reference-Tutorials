@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pembuatan dan Pengelolaan Kontak Outlook dengan Aspose.Email untuk Java: Panduan Lengkap
 
 ## Perkenalan
@@ -165,11 +160,3 @@ Siap untuk memulai? Cobalah menerapkan solusi ini dalam proyek Anda dan lihat ba
    - Pastikan jalur berkas lisensi Anda benar dan telah diterapkan sebelum membuat objek apa pun.
 4. **Bagaimana cara menangani pengecualian saat menyimpan kontak?**
    - Bungkus operasi penyimpanan Anda dalam blok coba-tangkap untuk mengelola `IOException` atau pengecualian terkait lainnya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

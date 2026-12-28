@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# コードでメール ドキュメントの変換の進行状況を追跡する
-
 
 今日のデジタル時代において、電子メールによるコミュニケーションは、プライベートでも仕事でも重要な役割を果たしています。プログラマーであれば、電子メールメッセージをプログラムで処理・操作する必要に迫られたことがあるかもしれません。よくあるタスクの一つに、電子メールドキュメントの変換の進捗状況を追跡することが挙げられます。この記事では、C#とAspose.Email for .NETを使用して、そのプロセスを段階的に解説します。
 
@@ -90,7 +83,6 @@ msg.Save(ms, opt);
 
 詳しい情報と詳細なドキュメントについては、 [Aspose.Email for .NET API リファレンス](https://reference。aspose.com/email/net/).
 
-
 ## よくある質問
 
 ### Aspose.Email for .NET とは何ですか?
@@ -109,11 +101,3 @@ Aspose.Email for .NETは、.NETアプリケーションで電子メールメッ�
 探索することができます [Aspose.Email for .NET API リファレンス](https://reference.aspose.com/email/net/) チュートリアル、例、詳細なドキュメントについては、こちらをご覧ください。
 
 これで、C#アプリケーションでメールドキュメントの変換プロセスを自信を持って処理できるようになりました。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

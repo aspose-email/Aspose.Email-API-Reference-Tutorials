@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create and Save a Recurring Task Using Aspose.Email for .NET
 
 ## Introduction
@@ -202,11 +197,3 @@ Next steps could include exploring more advanced features like integrating with 
 - **Support Forum**: [Aspose Community](https://forum.aspose.com/c/email/10)
 
 Feel free to experiment with the code and customize it to fit your specific needs. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

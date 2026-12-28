@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Připojení k webové službě Exchange pomocí Aspose.Email pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -194,11 +189,3 @@ Jste připraveni implementovat tyto koncepty? Vyzkoušejte si to a uvidíte, jak
    - Využívejte dávkové zpracování a asynchronní operace.
 3. **Mohu se připojit k různým verzím Exchange Serveru?**
    - Ano, Aspose.Email podporuje různé verze Exchange serveru prostřednictvím EWS.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

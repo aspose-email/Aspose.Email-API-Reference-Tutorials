@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用した Java メール書式設定の習得: カスタムテキストと HTML オプション
 
 ## 導入
@@ -170,11 +165,3 @@ Aspose.Email for Java を使ってメールの予定をフォーマットする�
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 この包括的なガイドを使用すると、Aspose.Email for Java のパワーを活用して、電子メールの予定をプロのようにフォーマットできるようになります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

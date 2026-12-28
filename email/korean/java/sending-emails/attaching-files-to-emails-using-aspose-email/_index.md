@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email을 사용하여 이메일에 파일 첨부
 
 ## 소개
@@ -142,11 +136,3 @@ public class EmailWithAttachments {
 
 ### 이메일 첨부 파일의 크기 제한이 있나요?
    이메일 서버와 클라이언트에 첨부 파일 크기 제한이 있을 수 있습니다. 이메일 송수신 시 문제가 발생하지 않도록 첨부 파일 크기가 허용 가능한 크기인지 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

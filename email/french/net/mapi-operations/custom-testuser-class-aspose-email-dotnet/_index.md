@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Création d'une classe TestUser personnalisée dans .NET à l'aide d'Aspose.Email pour les opérations MAPI
 
 ## Introduction
@@ -211,11 +206,3 @@ En suivant ce tutoriel, vous avez appris à concevoir un site personnalisé. `Te
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 En mettant en œuvre ces étapes, vous pouvez créer et gérer efficacement des classes d’utilisateurs personnalisées dans .NET tout en exploitant les puissantes fonctionnalités d’Aspose.Email pour des opérations de messagerie améliorées.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

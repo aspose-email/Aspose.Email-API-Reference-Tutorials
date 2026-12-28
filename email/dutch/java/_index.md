@@ -93,10 +93,6 @@ url: /nl/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe .ics-bestand genereren in Java met Aspose.Email voor Java
 
 In deze tutorial ontdek je **hoe je een .ics-bestand in Java genereert** met Aspose.Email, voeg de uitnodiging toe aan een e-mail en onderteken of versleutel het bericht optioneel. Of je nu een intern planningshulpmiddel bouwt of een grootschalige notificatieservice, de onderstaande stappen bieden een productieklare oplossing die draait op Windows-, Linux- en macOS Java-runtime‑omgevingen.
@@ -273,10 +269,3 @@ A: Verkrijg het publieke certificaat van de ontvanger en roep `mailMessage.encry
 - [Agenda-uitnodigingen maken en verzenden Aspose Email Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [Meerdere Ics‑gebeurtenissen lezen Aspose Email Java](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [Hoe een agenda‑item maken in Java met Aspose.Email](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 명명된 MAPI 속성을 읽는 방법
 
 ## 소개
@@ -158,11 +153,3 @@ emailLicense.SetLicense("Aspose.Total.lic");
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 명명된 MAPI 속성을 읽는 기술을 익혔으니, 이제 복잡한 이메일 처리 작업을 효율적으로 처리할 수 있게 되었습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

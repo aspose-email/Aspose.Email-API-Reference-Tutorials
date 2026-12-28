@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Effektiv borttagning av IMAP-meddelanden med hjälp av UID:er med Aspose.Email för Java
 
 ## Introduktion
@@ -211,11 +206,3 @@ Du har nu en gedigen förståelse för hur man använder Aspose.Email för Java 
 - [Gratis provperiod och tillfällig licens](https://releases.aspose.com/email/java/)
 
 För ytterligare hjälp, besök [Aspose-forumet](https://forum.aspose.com/c/email/10) för att få kontakt med andra användare och experter. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

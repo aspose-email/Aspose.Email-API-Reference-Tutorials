@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 활용한 Exchange Server 자동화 마스터링: 효율적인 이메일 연결 및 보관
 
 ## 소개
@@ -206,11 +201,3 @@ A5: 방문하세요 [Aspose 포럼](https://forum.aspose.com/c/email/10) 지역�
 
 - **선적 서류 비치**: 자세한 가이드와 API 참조를 살펴보세요. [Aspose 이메일 문서](https://reference.aspose.com/email/java/).
 - **다운로드**: [릴리스](https://releases.aspose.com/email/java/에서 Aspose.Email의 최신 버전을 받으세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Detección de archivos adjuntos o mensajes incrustados - Guía de C#
-
 
 ## Introducción a la detección de archivos adjuntos o mensajes incrustados - Guía de C#
 
@@ -114,11 +107,3 @@ Debe implementar mecanismos adecuados de manejo de errores utilizando bloques tr
 ### ¿Puedo personalizar el procesamiento de archivos adjuntos y mensajes incrustados?
 
 Por supuesto, puede adaptar el procesamiento de archivos adjuntos y mensajes incrustados a las necesidades específicas de su aplicación. Aspose.Email ofrece API flexibles para este fin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

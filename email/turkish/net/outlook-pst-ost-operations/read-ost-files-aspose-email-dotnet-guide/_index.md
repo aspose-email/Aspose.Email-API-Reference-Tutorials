@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET için Aspose.Email Kullanarak OST Dosyaları Nasıl Okunur: Kapsamlı Bir Geliştirici Kılavuzu
 
 ## giriiş
@@ -164,11 +159,3 @@ Bu kılavuzda, OST dosyalarını verimli bir şekilde okumak için Aspose.Email 
 - **Destek:** [Aspose E-posta Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kılavuz, Aspose.Email for .NET kullanarak OST dosyalarıyla çalışmaya başlamak için gereken bilgiyi size sağlamalıdır. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Email cho Java: Kết nối IMAP và danh sách thư mục
 
 **Mở khóa toàn bộ tiềm năng của quản lý email với Aspose.Email cho Java**
@@ -180,11 +175,3 @@ Sẵn sàng đón nhận thử thách chưa? Hãy bắt đầu thực hiện nga
 - [Dùng thử miễn phí](https://releases.aspose.com/email/java/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

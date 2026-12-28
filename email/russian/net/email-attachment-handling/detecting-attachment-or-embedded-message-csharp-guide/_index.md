@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обнаружение вложения или встроенного сообщения — руководство по C#
-
 
 ## Введение в обнаружение вложений или встроенных сообщений — руководство по C#
 
@@ -114,11 +107,3 @@ foreach (AlternateView alternateView in message.AlternateViews)
 ### Могу ли я настроить обработку вложений и встроенных сообщений?
 
 Конечно, вы можете настроить обработку вложений и встроенных сообщений в соответствии с потребностями вашего конкретного приложения. Aspose.Email предоставляет гибкие API для этой цели.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Διαχείριση μηνυμάτων Exchange χρησιμοποιώντας το Aspose.Email Java
 
 ## Πώς να χρησιμοποιήσετε το Aspose.Email Java με το SAAJ API για ενσωμάτωση με Exchange Server
@@ -220,11 +215,3 @@ public class AutoDiscoverExample {
 Ακολουθώντας αυτόν τον οδηγό, μάθατε πώς να χρησιμοποιείτε το Aspose.Email με το SAAJ API για να συνδεθείτε σε έναν διακομιστή Exchange και να διαχειριστείτε μηνύματα αποτελεσματικά. Πειραματιστείτε περαιτέρω ενσωματώνοντας αυτές τις τεχνικές στις εφαρμογές σας ή εξερευνώντας άλλες λειτουργίες που προσφέρει το Aspose.Email.
 
 **Επόμενα βήματα**Δοκιμάστε να επεκτείνετε τη λειτουργικότητα της ενσωμάτωσής σας για πιο σύνθετες ροές εργασίας και αυτοματισμούς.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

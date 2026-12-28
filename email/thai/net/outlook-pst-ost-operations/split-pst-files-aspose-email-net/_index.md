@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแยกไฟล์ PST ขนาดใหญ่ด้วย Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -161,11 +156,3 @@ using (PersonalStorage personalStorage = PersonalStorage.FromFile(dataDir))
 - **ทดลองใช้งานฟรี**- [ลองใช้ Aspose.Email](https://releases.aspose.com/email/net/)
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

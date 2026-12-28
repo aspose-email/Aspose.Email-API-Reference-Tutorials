@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI-kapcsolatok létrehozása és kezelése az Aspose.Email for .NET segítségével: Fejlesztői útmutató
 
 ## Bevezetés
@@ -227,11 +222,3 @@ További információkért érdemes lehet belemerülni az Aspose.Email által k�
 - **Ingyenes próbaverzió és ideiglenes licenc**Próbálja ki ingyenesen a funkciókat, vagy igényeljen ideiglenes licencet a következő címen: [Aspose letöltések](https://releases.aspose.com/email/net/). 
 
 Tedd meg az első lépést még ma,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

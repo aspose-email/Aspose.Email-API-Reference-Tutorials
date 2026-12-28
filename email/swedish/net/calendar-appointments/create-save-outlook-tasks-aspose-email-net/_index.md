@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och sparar Outlook-uppgifter med Aspose.Email för .NET
 
 ## Introduktion
@@ -172,11 +167,3 @@ I den här guiden har vi utforskat hur man skapar och sparar Outlook-uppgifter m
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/email/10)
 
 Med dessa resurser är du redo att utnyttja kraften hos Aspose.Email för .NET i dina arbetsflöden för uppgiftshantering!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

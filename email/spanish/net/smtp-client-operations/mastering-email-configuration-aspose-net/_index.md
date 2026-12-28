@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine Aspose.Email para .NET: Configure las propiedades del correo electrónico sin esfuerzo
 
 ## Introducción
@@ -213,11 +208,3 @@ Puede establecer la prioridad del correo electrónico asignándola `MailPriority
 
 ### ¿Puedo configurar notificaciones de entrega de correos electrónicos?
 Sí, puedes habilitar opciones de notificación de entrega como `OnSuccess` y `OnError` utilizando el `DeliveryNotificationOptions` propiedad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

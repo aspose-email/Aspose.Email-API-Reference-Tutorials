@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Melléklet vagy beágyazott üzenet észlelése - C# útmutató
-
 
 ## Bevezetés a csatolt vagy beágyazott üzenet észlelésébe - C# útmutató
 
@@ -114,11 +107,3 @@ Megfelelő hibakezelési mechanizmusokat kell bevezetni try-catch blokkok és ki
 ### Testreszabhatom a mellékletek és beágyazott üzenetek feldolgozását?
 
 Természetesen testreszabhatja a mellékletek és beágyazott üzenetek feldolgozását az alkalmazásának igényeihez. Az Aspose.Email rugalmas API-kat biztosít erre a célra.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

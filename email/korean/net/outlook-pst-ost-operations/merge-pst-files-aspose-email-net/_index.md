@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 여러 PST 파일을 하나로 병합하는 방법
 
 ## 소개
@@ -195,11 +190,3 @@ PST 파일을 병합하면 다음과 같은 여러 시나리오에서 유용할 
 - **지원 포럼:** [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
 
 다음 리소스를 탐색하여 Aspose.Email for .NET에 대한 이해를 높이고 구현을 개선해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,11 +66,6 @@ url: /hu/java/email-message-operations/aspose-email-java-save-load-amp-emails/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Interaktív AMP e‑mail létrehozása: mester e‑mail kezelés – e‑mailok mentése és betöltése AMP‑kel az Aspose.Email for Java segítségével
 
 ## Bevezetés
@@ -214,12 +209,3 @@ A: Módosítsd a Maven `<dependency>` bejegyzésben a verziószámot a legújabb
 - [Mester e‑mail kezelés Java‑ban az Aspose.Email‑vel: e‑mailok létrehozása és mentése könnyedén](/email/java/email-message-operations/aspose-email-java-create-save-emails/)  
 - [Hogyan töltsünk be e‑mail üzeneteket az Aspose.Email for Java‑val: lépésről‑lépésre útmutató](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)  
 - [Hogyan hozzunk létre interaktív szavazásokat e‑mailben az Aspose.Email Java és MAPI üzenetek használatával](/email/java/message-formatting-customization/create-polls-aspose-email-java-mapi-messages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

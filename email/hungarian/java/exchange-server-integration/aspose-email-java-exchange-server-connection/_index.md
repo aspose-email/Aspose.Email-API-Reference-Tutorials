@@ -65,10 +65,6 @@ url: /hu/java/exchange-server-integration/aspose-email-java-exchange-server-conn
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan csatlakozzunk az Exchange Serverhez az aspose email java segítségével
 
 ## Bevezetés
@@ -218,10 +214,3 @@ A: Nem. Az Aspose.Email független az Outlooktól; közvetlenül az Exchange‑s
 - [Hogyan hozzunk létre egy EWSClient példányt az Aspose.Email for Java használatával: Exchange Server integrációs útmutató](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Hatékony csatlakozás és Exchange üzenetek listázása az Aspose.Email for Java használatával: Átfogó útmutató](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Hogyan csatlakozzunk és küldjünk e‑mailt az Exchange Serveren Java-val az Aspose.Email segítségével](/email/java/exchange-server-integration/connecting-sending-emails-exchange-server-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

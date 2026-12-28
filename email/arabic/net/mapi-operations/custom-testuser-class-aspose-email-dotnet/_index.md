@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء فئة TestUser مخصصة في .NET باستخدام Aspose.Email لعمليات MAPI
 
 ## مقدمة
@@ -211,11 +206,3 @@ public override string ToString()
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/email/10)
 
 من خلال تنفيذ هذه الخطوات، يمكنك إنشاء فئات مستخدم مخصصة وإدارتها بفعالية في .NET مع الاستفادة من الميزات القوية في Aspose.Email لتحسين عمليات البريد الإلكتروني.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

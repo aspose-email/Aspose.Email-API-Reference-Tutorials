@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握使用 Aspose.Email for .NET 整合 Google OAuth 和 Gmail 日曆
 
 ## 介紹
@@ -181,11 +176,3 @@ finally
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 立即開始使用 Aspose.Email for .NET 來簡化您的電子郵件和行事曆操作！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

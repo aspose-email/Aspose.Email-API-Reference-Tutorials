@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine la gestión de tareas con Aspose.Email para .NET
 ## Introducción
 La gestión eficiente de tareas es crucial en los entornos de trabajo dinámicos actuales, especialmente al interactuar con Microsoft Exchange Server. Este tutorial muestra cómo automatizar la recuperación de tareas con Aspose.Email para .NET mediante la configuración de un cliente EWS y la recuperación de tareas según criterios específicos.
@@ -195,11 +190,3 @@ Ya aprendió a configurar un cliente EWS con Aspose.Email para .NET y a recupera
 - [Descargar](https://releases.aspose.com/email/net/)
 - [Compra](https://purchase.aspose.com/buy)
 - [Prueba gratuita](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

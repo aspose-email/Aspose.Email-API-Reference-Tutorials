@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Exchange Server Üzerinden Toplantı İstekleri Nasıl Oluşturulur ve Gönderilir
 
 Günümüzün hızlı tempolu iş ortamında, etkili iletişim hayati önem taşır. Toplantıları bir Exchange sunucusu üzerinden yönetmek iş akışınızı önemli ölçüde kolaylaştırabilir. Bu eğitim, WebDAV protokolünü kullanarak bir Exchange sunucusuna nasıl bağlanacağınızı ve Aspose.Email for .NET kullanarak toplantı istekleri nasıl oluşturacağınızı/göndereceğinizi size gösterecektir.
@@ -208,11 +203,3 @@ Bu çözümü projelerinize uygulamayı denemenizi ve iş akışı verimliliğin
 - [Destek](https://forum.aspose.com/c/email/10)
 
 Bu kaynaklarla daha fazlasını keşfedebilir ve Aspose.Email'in yeteneklerini projelerinizde uygulayabilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

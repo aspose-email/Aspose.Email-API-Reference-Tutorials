@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hatékony e-mail esemény- és naptárkezelés
-
 
 ## Bevezetés
 
@@ -40,11 +33,3 @@ Tanuld meg, hogyan kezelheted a találkozókon résztvevők állapotát C# és A
 Tanuld meg, hogyan használhatod az Aspose.Email for .NET-et időpontkérések vázlatainak létrehozásához C#-ban. Javítsd az üzleti kommunikációt és a hatékonyságot.
 ### [ProdID módosítása ICS fájlokban C#-val](./altering-prodid-in-ics-files-with-csharp/)
 Tanuld meg, hogyan módosíthatod a ProdID-t ICS fájlokban C# és Aspose.Email használatával .NET-hez. Lépésről lépésre útmutató és kód. Az adatok integritásának és kompatibilitásának biztosítása. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

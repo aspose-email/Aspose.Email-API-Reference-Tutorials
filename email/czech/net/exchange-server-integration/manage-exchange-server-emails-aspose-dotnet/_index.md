@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak se připojit a spravovat e-maily na Exchange Serveru pomocí Aspose.Email .NET
 
 V dnešním rychle se měnícím obchodním prostředí je efektivní správa e-mailů prostřednictvím serveru Exchange klíčová pro efektivní komunikaci a produktivitu. Tento tutoriál vás krok za krokem provede připojením k serveru Exchange pomocí knihovny Aspose.Email .NET. Zaměříme se konkrétně na přesun e-mailů ve vaší schránce na základě specifických kritérií.
@@ -194,11 +189,3 @@ Naučili jste se, jak propojovat, zobrazovat a přesouvat e-maily na serveru Exc
 - **Fórum podpory**: [Komunita podpory Aspose](https://forum.aspose.com/c/email/10)
 
 Vezměte si tyto koncepty a přizpůsobte je svému jedinečnému prostředí. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

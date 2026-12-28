@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение клиентов IMAP на Java с помощью Aspose.Email
 
 ## Введение
@@ -206,11 +201,3 @@ String trashFolder = mailboxInfo.getTrash();
 
 3. **Могу ли я использовать эту настройку для учетных записей Gmail?**
    Да, но убедитесь, что вы включили функцию «Разрешить менее безопасные приложения» в настройках своего аккаунта Google или используете аутентификацию OAuth 2.0.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

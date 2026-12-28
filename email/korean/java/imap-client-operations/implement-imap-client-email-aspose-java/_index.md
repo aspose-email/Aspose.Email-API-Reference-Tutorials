@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용하여 IMAP 클라이언트 구현 및 이메일 생성
 
 ## 소개
@@ -175,11 +170,3 @@ A: 예, Aspose.Email은 다음을 통해 첨부 파일 추가를 지원합니다
 - **지원 포럼:** [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
 
 오늘부터 이러한 도구와 기술을 사용해 Java 애플리케이션의 이메일 기능을 향상시켜 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mencadangkan Folder Exchange dengan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -170,11 +165,3 @@ A5: Versi uji coba memungkinkan Anda menguji semua fitur tetapi mungkin memberi 
 - **Beli Lisensi**: [Beli Aspose.Email](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**: [Mulai Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchaselicense.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

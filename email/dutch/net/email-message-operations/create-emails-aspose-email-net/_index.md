@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailberichten maken en configureren met Aspose.Email voor .NET
 
 ## Invoering
@@ -209,11 +204,3 @@ In deze tutorial hebt u geleerd hoe u e-mailberichten kunt maken en configureren
 - [Gratis proefversie downloaden](https://releases.aspose.com/email/net/)
 - [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

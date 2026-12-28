@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان استخدام Aspose.Email في Java لعمليات Outlook PST وOST
 
 في عصرنا الرقمي، تُعدّ إدارة البريد الإلكتروني الفعّالة أمرًا بالغ الأهمية للمهام الشخصية والمهنية على حد سواء. إذا كنت تتعامل مع ملفات Outlook PST في تطبيقات Java، فسيرشدك هذا الدليل الشامل إلى كيفية الوصول إلى هذه الملفات وتصفحها واستخراج البيانات منها باستخدام مكتبة Aspose.Email الفعّالة. سواء كنت مطورًا محترفًا أو مبتدئًا، اتبع كل خطوة للتعامل مع ملفات PST بكفاءة.
@@ -118,11 +113,3 @@ MessageInfoCollection messages = contactsFolder.getContents(1, 5);
 - **نسخة تجريبية مجانية**: [ابدأ باستخدام الإصدار المجاني](https://releases.aspose.com/email/java/)
 
 باتباع هذا الدليل، ستكون على الطريق الصحيح لإتقان إدارة البريد الإلكتروني في تطبيقات Java باستخدام Aspose.Email. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

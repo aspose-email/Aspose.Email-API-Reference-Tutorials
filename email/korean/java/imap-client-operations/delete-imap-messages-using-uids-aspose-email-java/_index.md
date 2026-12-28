@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용하여 UID를 사용하여 IMAP 메시지를 효율적으로 삭제
 
 ## 소개
@@ -211,11 +206,3 @@ client.commitDeletes();
 - [무료 체험판 및 임시 라이센스](https://releases.aspose.com/email/java/)
 
 추가 지원이 필요하면 다음을 방문하세요. [Aspose 포럼](https://forum.aspose.com/c/email/10) 다른 사용자 및 전문가와 소통하세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

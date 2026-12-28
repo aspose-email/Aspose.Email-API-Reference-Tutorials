@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية حذف رسائل البريد الإلكتروني POP3 والتراجع عن حذفها باستخدام Aspose.Email لـ .NET
 
 في عصرنا الرقمي، تُعدّ إدارة البريد الإلكتروني بكفاءة أمرًا بالغ الأهمية للحفاظ على الإنتاجية والأمان. قد تكون إدارة رسائل البريد الإلكتروني معقدة، خاصةً عندما يتعلق الأمر بحذف الرسائل المهمة واستعادتها. سيرشدك هذا البرنامج التعليمي خلال عملية الاتصال بخادم POP3 باستخدام Aspose.Email لـ .NET، وحذف رسائل البريد الإلكتروني، ثم إلغاء عمليات الحذف. بنهاية هذه المقالة، ستكون قد تعلمت كيفية تطبيق هذه الوظائف بسلاسة.
@@ -86,11 +81,3 @@ using Aspose.Email.Clients.Pop3;
 
 Pop3Client client = new Pop3Client("mail.aspose.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

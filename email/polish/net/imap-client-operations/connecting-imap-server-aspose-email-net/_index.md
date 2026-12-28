@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak połączyć się z serwerem IMAP za pomocą Aspose.Email dla .NET: Kompletny przewodnik
 ## Wstęp
 Zarządzanie wiadomościami e-mail programowo może być trudnym zadaniem, szczególnie w przypadku połączeń z serwerem. Jednak przy użyciu odpowiednich narzędzi można usprawnić zadania zarządzania wiadomościami e-mail w sposób wydajny i bezpieczny. Ten samouczek przeprowadzi Cię przez proces łączenia się z serwerem IMAP przy użyciu potężnej biblioteki Aspose.Email w .NET.
@@ -120,11 +115,3 @@ Kolejne kroki mogą obejmować bardziej dogłębne zapoznanie się z przetwarzan
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 Dzięki temu kompleksowemu przewodnikowi jesteś teraz wyposażony do implementacji połączeń serwera IMAP w swoich projektach .NET przy użyciu Aspose.Email. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

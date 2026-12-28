@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용하여 이메일을 MHT 파일로 변환: 종합 가이드
 
 튜토리얼 카테고리: 이메일 변환 및 렌더링
@@ -205,11 +200,3 @@ A: 조정하다 `MhtFormatOptions` 필요에 따라 헤더를 제외합니다.
 - **지원하다**: [Aspose 이메일 포럼](https://forum.aspose.com/c/email/10)
 
 이러한 기능들을 실험해 보고 이메일 처리 프로세스를 얼마나 간소화할 수 있는지 확인해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

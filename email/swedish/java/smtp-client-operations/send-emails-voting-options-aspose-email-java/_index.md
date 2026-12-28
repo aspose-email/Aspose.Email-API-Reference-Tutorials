@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man implementerar Aspose.Email för Java: Skicka e-postmeddelanden med röstningsalternativ
 
 I dagens snabba digitala värld är effektiv kommunikation avgörande – särskilt när det involverar flera intressenter i beslutsprocesser. E-poströstning kan effektivisera projektledning genom att snabbt samla in feedback. Den här handledningen guidar dig genom att använda Aspose.Email för Java för att skicka e-postmeddelanden med röstningsalternativ, vilket avsevärt förbättrar din kommunikationsstrategi.
@@ -195,11 +190,3 @@ A5: Ja, den kan integreras med olika Java-ramverk och applikationer för att fö
 - **Gratis provperiod**: [Aspose Gratis Provperiod](https://releases.aspose.com/email/java/)
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Aspose-stöd](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

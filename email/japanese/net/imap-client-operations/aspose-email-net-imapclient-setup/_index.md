@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で ImapClient を構成する方法: ステップバイステップ ガイド
 
 ## 導入
@@ -185,11 +180,3 @@ Aspose.Email for .NET を使用してImapClientをセットアップし、メー
 - **無料トライアル**無料トライアルで旅を始めましょう [Aspose 無料トライアル](https://releases.aspose.com/email/net/)
 
 これらの手順を実装することで、Aspose.Email を使用して .NET アプリケーションでメールを管理するための堅牢な基盤が構築されます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

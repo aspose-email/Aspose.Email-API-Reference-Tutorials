@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 在 MapiMessage 草稿中设置后续标志
 
 ## 介绍
@@ -162,11 +157,3 @@ A5：通常涉及使用 Aspose.Email 的 API 来创建或操作电子邮件，�
 - **购买许可证：** [购买 Aspose.Email](https://purchase.aspose.com/buy)
 - **免费试用：** [免费开始](https://releases.aspose.com/email/net/)
 - **临时执照：** [申请临时访问权限](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

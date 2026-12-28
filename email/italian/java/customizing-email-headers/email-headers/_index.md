@@ -17,12 +17,6 @@ url: /it/java/customizing-email-headers/email-headers/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come leggere l'intestazione e creare intestazioni email personalizzate con Aspose.Email
 
 ## Introduzione alle intestazioni email
@@ -114,11 +108,3 @@ R: Usa `MailMessage.load` di Aspose.Email in un ciclo o sfrutta la sua `MailMess
 **Ultimo aggiornamento:** 2026-04-02  
 **Testato con:** Aspose.Email per Java 24.11 (2024‑2026)  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

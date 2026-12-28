@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Penanganan Email IMAP yang Efisien di Java menggunakan Aspose.Email: Panduan untuk Pengambilan dan Tampilan Halaman
 
 ## Perkenalan
@@ -166,11 +161,3 @@ Siap untuk mencobanya? Terapkan apa yang telah Anda pelajari hari ini dalam proy
 - **Uji Coba Gratis**: [Uji Coba Gratis Aspose](https://releases.aspose.com/email/java/)
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Aspose untuk Dukungan](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

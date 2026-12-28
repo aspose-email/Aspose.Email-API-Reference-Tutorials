@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment se connecter et répertorier les messages d'un serveur Exchange à l'aide d'Aspose.Email pour .NET
 
 ## Introduction
@@ -157,11 +152,3 @@ Essayez de mettre en œuvre ces solutions dans votre prochain projet !
 - **Licence temporaire :** Obtenir un permis temporaire auprès de [Acquisition de licence](https://purchase.aspose.com/temporary-license/)
 
 Ce guide vous aide à intégrer Aspose.Email à vos applications Java, en exploitant ses puissantes fonctionnalités de gestion et de traitement des e-mails sur les serveurs Exchange. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

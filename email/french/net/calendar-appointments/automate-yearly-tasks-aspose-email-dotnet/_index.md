@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisez les tâches récurrentes annuelles avec Aspose.Email pour .NET
 
 L'automatisation des tâches annuelles permet de gagner du temps et d'éviter les délais manqués. Dans ce tutoriel, vous apprendrez à configurer une tâche récurrente annuelle avec Aspose.Email pour .NET.
@@ -169,11 +164,3 @@ Explorez d'autres fonctionnalités d'Aspose.Email ou essayez de l'intégrer à d
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 Ce guide complet devrait vous aider à configurer efficacement une tâche annuelle récurrente avec Aspose.Email pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

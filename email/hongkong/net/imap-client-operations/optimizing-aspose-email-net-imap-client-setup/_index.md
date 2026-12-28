@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET IMAP 用戶端設定與最佳化綜合指南
 
 ## 介紹
@@ -151,11 +146,3 @@ imapClient.Dispose();
    - 請檢查您的網路設定並確保伺服器詳細資訊正確無誤。查看日誌中的具體錯誤訊息。
 ## 資源
 - **文件**： [Aspose.Email .NET文檔](https://reference.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

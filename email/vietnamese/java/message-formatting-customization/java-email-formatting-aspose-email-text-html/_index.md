@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ định dạng email Java với Aspose.Email: Tùy chọn văn bản và HTML tùy chỉnh
 
 ## Giới thiệu
@@ -170,11 +165,3 @@ Sẵn sàng để tiến xa hơn? Hãy tìm hiểu các nguồn tài nguyên bê
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Với hướng dẫn toàn diện này, bạn đã sẵn sàng khai thác sức mạnh của Aspose.Email for Java để định dạng các cuộc hẹn qua email của mình một cách chuyên nghiệp!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak C#'ta E-posta Adresleri Nasıl Değiştirilir
 
 ## giriiş
@@ -166,11 +161,3 @@ Bunu daha da ileri götürmek için, Aspose.Email'in ekleri işleme ve takvim en
 - **Destek**: Sorularınız için şu adresi ziyaret edin: [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Umarız bu eğitim Aspose.Email for .NET'e başlamanıza yardımcı olmuştur. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

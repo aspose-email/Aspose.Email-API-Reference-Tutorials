@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identifiera olika filformat med hjälp av C#-kod
-
 
 Som utvecklare är det avgörande att identifiera filformatet för bearbetning och manipulation. Med Aspose.Email för .NET kan du korrekt identifiera filformat. Den här guiden ger en steg-för-steg-handledning, komplett med källkod, om hur man identifierar olika filformat med hjälp av C# och Aspose.Email för .NET.
 
@@ -127,11 +120,3 @@ Absolut, Aspose.Email kan integreras sömlöst i webbapplikationer för att uppt
 ### Var kan jag hitta detaljerad dokumentation för Aspose.Email för .NET?
 
 För omfattande dokumentation, kodexempel och resurser, besök [Aspose.Email för .NET API-referens](https://reference.aspose.com/email/net) sida.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

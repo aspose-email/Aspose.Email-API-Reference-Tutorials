@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách triển khai POP3 Client trong .NET bằng Aspose.Email
 
 ## Giới thiệu
@@ -178,11 +173,3 @@ Xin chúc mừng! Bạn đã thiết lập thành công kết nối máy khách 
    - Vâng, chỉ cần cập nhật `host` biến để khớp với địa chỉ máy chủ POP3 của nhà cung cấp của bạn.
 4. **Tôi nên cân nhắc những biện pháp bảo mật nào khi sử dụng Aspose.Email để lấy email?**
    - Luôn đảm bảo kết nối an toàn và xử lý dữ liệu nhạy cảm như mật khẩu một cách có trách nhiệm.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

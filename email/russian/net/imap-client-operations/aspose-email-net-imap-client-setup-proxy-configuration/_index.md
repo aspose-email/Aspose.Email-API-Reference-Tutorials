@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как подключить и настроить IMAP-клиент с помощью Aspose.Email для .NET
 
 ## Введение
@@ -178,11 +173,3 @@ catch (Exception ex)
 - Документация: [Документация Aspose Email .NET](https://reference.aspose.com/email/net/)
 - Скачать: [Последние загрузки релиза](https://releases.aspose.com/email/net/)
 - Покупка: [Купить Aspose.Email](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

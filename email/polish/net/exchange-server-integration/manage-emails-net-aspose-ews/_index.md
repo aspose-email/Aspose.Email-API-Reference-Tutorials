@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zarządzanie wiadomościami e-mail w .NET przy użyciu Aspose.Email EWS: kompleksowy przewodnik integracji z serwerem Exchange
 
 ## Wstęp
@@ -187,11 +182,3 @@ Ten samouczek przeprowadził Cię przez łączenie się z serwerem Exchange, two
 - [Bezpłatna wersja próbna](https://releases.aspose.com/email/net/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

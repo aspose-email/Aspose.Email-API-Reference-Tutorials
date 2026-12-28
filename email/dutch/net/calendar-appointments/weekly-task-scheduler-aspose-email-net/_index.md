@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wekelijkse takenplanner met Aspose.Email .NET: agenda en afspraken onder de knie krijgen
 
 ## Invoering
@@ -144,11 +139,3 @@ A: Het verkeerd configureren van tijdzones of het gebruiken van onjuiste RRULE-s
 - **Steun:** Neem deel aan discussies of zoek hulp bij het [Aspose Forum](https://forum.aspose.com/c/email/10).
 
 Met Aspose.Email voor .NET kunt u krachtige planningsapplicaties creëren die de productiviteit verhogen en het taakbeheer stroomlijnen. Veel plezier met programmeren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # POP3 kliens beállítása Java-ban az Aspose.Email könyvtár használatával
 
 ## Bevezetés
@@ -160,11 +155,3 @@ Próbáld ki a megoldás megvalósítását a projektjeidben még ma, és fedezd
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 
 Ezekkel az anyagokkal felkészült leszel arra, hogy elkezdd integrálni és optimalizálni az e-mail-kezelést a Java-alkalmazásaidban az Aspose.Email használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Email .NET pour le transfert SMTP sécurisé et l'automatisation des e-mails
 
 ## Introduction
@@ -170,11 +165,3 @@ Voici quelques questions et réponses courantes liées à l'utilisation d'Aspose
 - **Achat**: [Acheter Aspose.Email](https://purchase.aspose.com/buy)
 - **Essai gratuit**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum communautaire Aspose](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -75,10 +75,6 @@ url: /vi/java/calendar-appointments/
 weight: 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo tệp ics java – email lịch và cuộc hẹn với Aspose.Email
 
 Trong hướng dẫn này, bạn sẽ khám phá cách **generate ics file java** bằng Aspose.Email. Cho dù bạn đang xây dựng một công cụ lên lịch họp, tích hợp với Microsoft Exchange, hoặc chỉ cần xuất dữ liệu lịch, chúng tôi sẽ hướng dẫn bạn qua toàn bộ quy trình — từ việc tạo đối tượng sự kiện đến lưu một tệp .ics tuân thủ tiêu chuẩn. Bạn cũng sẽ thấy cách **create calendar event java** có thể được gửi, lưu trữ hoặc nhập vào bất kỳ client lịch nào.
@@ -183,11 +179,3 @@ A: Yes. Load the Outlook item with `MapiMessage.fromFile("appointment.msg")` and
 - [Phân tích tệp ics java – Đọc Sự Kiện Lịch với Aspose.Email](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [Cách Xuất ICS – Đặt Trạng Thái – Aspose.Email Java](/email/java/calendar-appointments/aspose-email-java-set-participant-status-write-ics/)
 - [Cách Tạo Mục Lịch Java Sử Dụng Aspose.Email](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

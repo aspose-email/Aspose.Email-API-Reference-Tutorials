@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email Java 管理 PST 文件中的 MAPI 分发列表
 对于希望简化沟通流程的企业来说，管理电子邮件分发列表至关重要，尤其是在处理大量联系人或团队动态变化的情况下。本教程将指导您使用 Java 中强大的 Aspose.Email 库创建 MAPI（消息应用程序编程接口）分发列表并将其添加到 PST（个人存储表）文件中。
 
@@ -164,11 +159,3 @@ contactFolder.addMapiMessageItem(oneOffList);
 
 **问：可以将现有联系人导入新的 PST 吗？**
 答：当然可以。您可以从各种来源读取联系人，并通过编程方式添加。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

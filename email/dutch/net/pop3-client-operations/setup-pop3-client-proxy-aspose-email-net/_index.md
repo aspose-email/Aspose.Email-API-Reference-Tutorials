@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een POP3-client met proxy instellen met Aspose.Email voor .NET
 
 ## Invoering
@@ -157,11 +152,3 @@ A5: Gebruik een lokale e-mailserver zoals hMailServer of MailHog om POP3-interac
 - [Gratis proefversie en tijdelijke licentie](https://releases.aspose.com/email/net/)
 
 Begin vandaag nog met Aspose.Email en ontgrendel het volledige potentieel van e-mailcommunicatie binnen .NET-toepassingen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

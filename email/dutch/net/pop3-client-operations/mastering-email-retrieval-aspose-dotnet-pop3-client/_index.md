@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail ophalen met Aspose.Email .NET en POP3: een handleiding voor ontwikkelaars
 
 ## Invoering
@@ -200,11 +195,3 @@ Klaar om deze oplossing te implementeren? Begin vandaag nog met coderen!
 - **Gratis proefperiode:** [Probeer Aspose.Email](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie:** [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum:** [Aspose-ondersteuning](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

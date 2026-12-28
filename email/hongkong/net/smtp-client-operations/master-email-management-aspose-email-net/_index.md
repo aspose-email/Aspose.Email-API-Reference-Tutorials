@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 掌握電子郵件管理：ExchangeClient 使用綜合指南
 
 在當今快節奏的數位世界中，高效的電子郵件管理對於個人生產力和職業成功都至關重要。本指南將向您展示如何使用 Aspose.Email for .NET 強大的 ExchangeClient 功能有效地篩選電子郵件。
@@ -196,11 +191,3 @@ messages = client.ListMessages(client.MailboxInfo.InboxUri, query, false);
    - 是的，使用查詢建構器，例如 `ExchangeQueryBuilder`，您可以指定包括送達通知在內的內容類型。
 5. **如果我的應用程式在存取大型郵箱時崩潰了怎麼辦？**
    - 確保高效的記憶體管理和連接處理，如效能注意事項部分所述。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

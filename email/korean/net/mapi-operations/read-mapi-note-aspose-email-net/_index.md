@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 MAPI 노트를 읽는 방법
 
 ## 소개
@@ -162,11 +157,3 @@ MAPI 노트를 읽는 실제 사용 사례는 다음과 같습니다.
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 이 가이드를 통해 Aspose.Email for .NET을 사용하여 MAPI 노트 읽기 기능을 효과적으로 구현하고 확장할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

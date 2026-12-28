@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como pesquisar com eficiência mensagens de alta importância em arquivos PST usando o Aspose.Email .NET
 
 ## Introdução
@@ -155,11 +150,3 @@ R: Verifique se há exceções não tratadas e certifique-se de que todos os rec
 - **Apoiar**:Para obter ajuda adicional, entre em contato com a comunidade no [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10). 
 
 Ao utilizar o Aspose.Email para .NET, você pode aprimorar significativamente sua capacidade de gerenciar e pesquisar arquivos PST com eficiência. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fügen Sie mit Aspose.Email für .NET Anhänge zu MAPI-Aufgaben hinzu
 
 ## Einführung
@@ -164,11 +159,3 @@ Wir empfehlen Ihnen, diese Lösung in Ihren Projekten zu implementieren. Weitere
 - **Kostenlose Testversion:** [Versuchen Sie Aspose.Email](https://releases.aspose.com/email/net/)
 - **Temporäre Lizenz:** [Beantragung einer temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

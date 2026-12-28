@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bevara TNEF-bilagor vid läsning av meddelanden - C#-metoden
-
 
 ## Introduktion till TNEF-bilagor
 
@@ -140,11 +133,3 @@ Absolut! Aspose.Email är utformat för att tillgodose en mängd olika applikati
 ### Uppdateras Aspose.Email regelbundet?
 
 Ja, Aspose uppdaterar regelbundet för att säkerställa kompatibilitet med den senaste tekniken och plattformarna.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

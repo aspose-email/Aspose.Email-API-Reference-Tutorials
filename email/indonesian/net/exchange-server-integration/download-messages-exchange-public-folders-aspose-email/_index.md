@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengunduh Pesan dari Folder Publik Exchange Menggunakan Aspose.Email untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -173,11 +168,3 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur lain yang dis
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Dukungan Forum Aspose](https://forum.aspose.com/c/email/10)
 Dengan mengikuti panduan lengkap ini, Anda akan siap menerapkan dan memperluas fungsionalitas mengunduh pesan dari Exchange Public Folders menggunakan Aspose.Email for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

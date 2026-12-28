@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guía para dividir archivos PST por fecha con Aspose.Email para .NET
 
 ## Introducción
@@ -192,11 +187,3 @@ Para una mayor exploración, considere experimentar con criterios de consulta ad
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
 
 ¡Embárquese hoy mismo en su viaje hacia una gestión eficiente del correo electrónico con Aspose.Email para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

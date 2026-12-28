@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominio de Aspose.Email .NET para la extracción de mensajes PST: Guía para desarrolladores
 
 ## Introducción
@@ -212,11 +207,3 @@ A5: Sí, Aspose.Email admite la apertura de PST cifrados si tiene las credencial
 - **Apoyo:** Para obtener más ayuda, visite el sitio web [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
 
 ¡Comience a explorar e implementar estas funcionalidades para optimizar sus procesos de gestión de correo electrónico hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

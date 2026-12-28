@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment implémenter SMTP et l'automatisation des rendez-vous en Java avec Aspose.Email
 
 ## Introduction
@@ -234,11 +229,3 @@ Voici quelques cas d’utilisation réels dans lesquels vous pouvez appliquer ce
 3. **Solutions logicielles RH**: Améliorez les outils RH avec la prise de rendez-vous automatisée pour les entretiens ou les évaluations de performance.
 
 En exploitant Aspose.Email pour Java, vous pouvez rationaliser la communication par e-mail et la gestion des rendez-vous dans vos applications, ce qui conduit à des flux de travail plus efficaces et à une productivité accrue.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So implementieren und verwalten Sie wiederkehrende MAPI-Aufgaben in .NET mit Aspose.Email
 
 ## Einführung
@@ -223,11 +218,3 @@ Sie beherrschen nun die Erstellung von MAPI-Aufgaben mit verschiedenen Wiederhol
 ### Nächste Schritte
 - Experimentieren Sie mit verschiedenen Wiederholungskonfigurationen.
 - Entdecken Sie die umfangreiche Dokumentation von Aspose.Email für erweiterte Funktionen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

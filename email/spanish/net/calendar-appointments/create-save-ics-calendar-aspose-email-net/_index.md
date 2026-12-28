@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear y guardar elementos de calendario como archivos ICS usando Aspose.Email para .NET
 
 ## Introducción
@@ -161,11 +156,3 @@ En este tutorial, aprendiste a crear y guardar citas de calendario con Aspose.Em
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
 
 Esperamos que esta guía le ayude a optimizar la gestión de su calendario con Aspose.Email para .NET. ¡Pruebe estos pasos y explore todo el potencial de la biblioteca!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

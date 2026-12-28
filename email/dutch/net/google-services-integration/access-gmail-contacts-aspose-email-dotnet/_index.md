@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Toegang tot Gmail-contacten met Aspose.Email voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -168,11 +163,3 @@ Klaar om je vaardigheden verder te ontwikkelen? Implementeer deze oplossing in j
 - **Ondersteunings- en communityforum:** [Aspose E-mailondersteuning](https://forum.aspose.com/c/email/10)
 
 Deze handleiding is bedoeld als een uitgebreide bron waarmee u Gmail-contacten effectief kunt beheren in uw .NET-applicaties met Aspose.Email. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

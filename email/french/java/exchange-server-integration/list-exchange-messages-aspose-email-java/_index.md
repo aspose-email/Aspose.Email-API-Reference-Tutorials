@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment répertorier les messages Exchange avec Aspose.Email pour Java : guide complet
 
 ## Introduction
@@ -199,11 +194,3 @@ Absolument. Assurez-vous que l'URL de votre serveur est mise à jour pour reflé
 - **Forum d'assistance**: [Assistance par e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Commencez votre voyage avec Aspose.Email pour Java pour rationaliser la gestion des e-mails.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

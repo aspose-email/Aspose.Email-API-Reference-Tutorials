@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý tác vụ chuyên nghiệp với Aspose.Email cho .NET
 ## Giới thiệu
 Quản lý tác vụ hiệu quả là rất quan trọng trong môi trường làm việc nhịp độ nhanh ngày nay, đặc biệt là khi giao tiếp với Microsoft Exchange Server. Hướng dẫn này trình bày cách tự động truy xuất tác vụ bằng Aspose.Email cho .NET bằng cách thiết lập máy khách EWS và truy xuất tác vụ dựa trên các tiêu chí cụ thể.
@@ -195,11 +190,3 @@ Hãy thử triển khai các giải pháp này vào dự án của bạn ngay h�
 - [Tải về](https://releases.aspose.com/email/net/)
 - [Mua](https://purchase.aspose.com/buy)
 - [Dùng thử miễn phí](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

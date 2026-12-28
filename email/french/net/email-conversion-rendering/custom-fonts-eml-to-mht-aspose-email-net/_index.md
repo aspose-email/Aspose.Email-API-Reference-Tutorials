@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Conversion de polices personnalisées EML vers MHT avec Aspose.Email
 
 Lors de la conversion d'e-mails du format EML au format MHT, la personnalisation des polices peut améliorer la présentation et préserver la cohérence de l'image de marque. Ce guide explique comment appliquer des styles de police personnalisés avec Aspose.Email pour .NET.
@@ -131,11 +126,3 @@ Découvrez plus de fonctionnalités d'Aspose.Email en visitant leur [documentati
 - **Achat et licence**: [Page d'achat d'Aspose](https://purchase.aspose.com/buy)
 - **Essai gratuit**: [Essayez Aspose gratuitement](https://releases.aspose.com/email/net/)
 - **Forum d'assistance**: [Assistance par e-mail Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

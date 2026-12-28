@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo và quản lý tệp PST bằng Aspose.Email cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -185,11 +180,3 @@ Sẵn sàng áp dụng kiến thức mới của bạn vào thực tế? Hãy th
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Hướng dẫn này sẽ đóng vai trò là phần giới thiệu toàn diện về cách quản lý tệp PST bằng Aspose.Email cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

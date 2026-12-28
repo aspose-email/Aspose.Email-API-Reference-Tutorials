@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestione delle attività principali in .NET: creazione di MapiTask con ricorrenza mensile tramite Aspose.Email
 
 ## Introduzione
@@ -187,11 +182,3 @@ Seguendo questo tutorial, hai imparato come sfruttare Aspose.Email per .NET per 
 - [Forum di supporto Aspose](https://forum.aspose.com/c/email/10)
 
 Integrando Aspose.Email per .NET nel tuo progetto, puoi semplificare i processi di gestione delle attività in modo efficiente. Prova a implementare queste funzionalità oggi stesso per scoprirne i vantaggi in prima persona!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

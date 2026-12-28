@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανάκτηση email από διακομιστές POP3 με το Aspose.Email
 
 Σε αυτόν τον ολοκληρωμένο οδηγό, θα σας καθοδηγήσουμε στη διαδικασία ανάκτησης email από διακομιστές POP3 χρησιμοποιώντας την ισχυρή βιβλιοθήκη Aspose.Email για Java. Είτε δημιουργείτε ένα πρόγραμμα-πελάτη email, αυτοματοποιείτε την επεξεργασία email ή απλώς χρειάζεται να ανακτήσετε email από έναν διακομιστή POP3, αυτό το βήμα προς βήμα σεμινάριο θα σας παρέχει τις γνώσεις και τον πηγαίο κώδικα που χρειάζεστε.
@@ -167,11 +161,3 @@ public class EmailFetcher {
 
 ### 4. Μπορώ να προγραμματίσω εργασίες ανάκτησης email με το Aspose.Email για Java;
 Ναι, μπορείτε να προγραμματίσετε εργασίες ανάκτησης email χρησιμοποιώντας τις βιβλιοθήκες προγραμματισμού ή τα πλαίσια της Java όπως το Quartz Scheduler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

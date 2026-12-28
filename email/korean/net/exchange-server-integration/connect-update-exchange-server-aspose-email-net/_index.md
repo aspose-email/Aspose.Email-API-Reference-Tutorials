@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Exchange Server 구성을 연결하고 업데이트하는 방법
 
 ## 소개
@@ -73,11 +68,3 @@ using Aspose.Email.Clients.Exchange.WebService;
 
 // 네트워크 자격 증명 초기화\NetworkCredential 자격 증명 = new NetworkCredential("username@domain.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

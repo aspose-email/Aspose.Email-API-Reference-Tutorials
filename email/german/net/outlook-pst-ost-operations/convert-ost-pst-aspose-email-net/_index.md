@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Umfassende Anleitung zum Konvertieren von OST in PST mit Aspose.Email für .NET
 
 ## Einführung
@@ -148,11 +143,3 @@ Zu den häufigsten Problemen zählen Dateipfadfehler und verweigerte Berechtigun
 - **Unterstützung**: [Aspose E-Mail-Forum](https://forum.aspose.com/c/email/10)
 
 Wir hoffen, dieses Tutorial hat Ihnen bei der Konvertierung von OST in PST mit Aspose.Email für .NET geholfen. Bei weiteren Fragen besuchen Sie gerne unsere Support-Foren oder kontaktieren Sie uns direkt. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

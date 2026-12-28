@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidávání e-mailových příloh pomocí C#
-
 
 ## Úvod do e-mailových příloh a Aspose.Email pro .NET
 
@@ -100,11 +93,3 @@ Rozhodně! Můžete nastavit různé vlastnosti třídy MailMessage, jako např�
 ### Je k dispozici bezplatná zkušební verze Aspose.Email pro .NET?
 
 Ano, můžete si stáhnout bezplatnou zkušební verzi Aspose.Email pro .NET a prozkoumat její funkce před provedením nákupu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تقديم ارتباط تشعبي مخصص في C#
-
 
 في عالم اتصالات البريد الإلكتروني، يُعدّ إبراز الروابط التشعبية وجعلها جذابة أمرًا بالغ الأهمية لجذب انتباه القارئ. بصفتي كاتبًا محترفًا في تحسين محركات البحث (SEO)، سأرشدك خلال عملية عرض الروابط التشعبية المخصصة بلغة C# باستخدام Aspose.Email لـ .NET. سنستكشف كيفية تحسين مظهر الروابط التشعبية في رسائل بريدك الإلكتروني، مما يجعلها أكثر جاذبية للمتلقي.
 
@@ -126,11 +119,3 @@ private static string RenderHyperlinkWithoutHref(string source)
 ---
 
 في هذا الدليل الشامل، استكشفنا عرض الروابط التشعبية المخصصة بلغة C# باستخدام Aspose.Email لـ .NET، مما يُمكّنك من إنشاء رسائل بريد إلكتروني جذابة بروابط تشعبية أنيقة. لا تفوّت فرصة تحسين رسائلك الإلكترونية وجعلها مميزة. سجّل دخولك إلى الرابط المُرفق لبدء رحلتك نحو رسائل بريد إلكتروني أكثر جاذبية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

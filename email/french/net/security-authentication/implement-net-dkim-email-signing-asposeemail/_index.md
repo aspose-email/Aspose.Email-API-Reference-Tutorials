@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implémentation de la signature DKIM .NET avec Aspose.Email : guide étape par étape
 
 ## Introduction
@@ -213,11 +208,3 @@ Les essais gratuits offrent généralement des fonctionnalités ou une durée d'
 
 **Q5 : Comment puis-je résoudre les problèmes de signature DKIM dans .NET ?**
 Vérifiez le format de votre clé privée, assurez-vous que les configurations SMTP sont correctes et vérifiez que les en-têtes que vous souhaitez signer sont correctement ajoutés. `DKIMSignatureInfo`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

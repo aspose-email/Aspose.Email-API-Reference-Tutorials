@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn toàn diện: Gửi email theo chương trình trong .NET bằng Aspose.Email
 
 ## Giới thiệu
@@ -163,11 +158,3 @@ A5: Hoàn toàn được! Aspose.Email tương thích với .NET Frameworks đư
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
 
 Với hướng dẫn này, bạn đang trên đường thành thạo các chức năng email trong các ứng dụng .NET bằng Aspose.Email. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

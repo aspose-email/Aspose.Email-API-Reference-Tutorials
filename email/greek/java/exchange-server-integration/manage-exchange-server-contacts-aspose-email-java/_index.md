@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Διαχείριση επαφών του Exchange Server χρησιμοποιώντας το Aspose.Email για Java: Ένας πλήρης οδηγός
 
 Στον σημερινό διασυνδεδεμένο κόσμο, η αποτελεσματική διαχείριση των επαφών είναι απαραίτητη τόσο για τις επιχειρήσεις όσο και για τα άτομα. Η επικοινωνία με επίκεντρο το email απαιτεί απρόσκοπτη διαχείριση επαφών σε έναν Exchange server. Αυτός ο οδηγός θα σας καθοδηγήσει στη χρήση του Aspose.Email για Java για να συνδεθείτε σε έναν Exchange Server, να δημιουργήσετε νέες επαφές και να τις συμπληρώσετε με αναλυτικές λεπτομέρειες, όπως αριθμούς τηλεφώνου, συσχετισμένα άτομα, διευθύνσεις URL και email.
@@ -262,11 +257,3 @@ try {
 - "Διαχείριση επαφών του Exchange Server"
 - "Βιβλιοθήκη Java Aspose.Email"
 - "Ενσωμάτωση με Exchange Server"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Szavazógombok hozzáadása Outlook e-mailekhez az Aspose.Email .NET használatával
 
 ## Bevezetés
@@ -165,11 +160,3 @@ További olvasmányokért és eszközökért látogassa meg a következő webold
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Ezekkel az anyagokkal és az új készségeiddel minden készen állsz arra, hogy az Aspose.Email for .NET segítségével fejlesszd az e-mailes kommunikációdat. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

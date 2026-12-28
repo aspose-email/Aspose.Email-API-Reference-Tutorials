@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ईमेल में HTML बॉडी जोड़ना - C# उदाहरण
-
 
 ईमेल संचार आधुनिक व्यवसाय और व्यक्तिगत बातचीत का एक अभिन्न अंग बन गया है। जबकि सादे पाठ वाले ईमेल अपने उद्देश्य को पूरा करते हैं, ईमेल में HTML सामग्री को शामिल करने से उनकी दृश्य अपील और कार्यक्षमता में काफी वृद्धि हो सकती है। इस लेख में, हम आपको C# में स्रोत कोड उदाहरणों के साथ एक व्यापक चरण-दर-चरण मार्गदर्शिका प्रदान करेंगे, जिसमें .NET के लिए Aspose.Email का उपयोग करके ईमेल में HTML बॉडी जोड़ने का तरीका बताया गया है।
 
@@ -88,11 +81,3 @@ client.Send(message);
 
 ### मैं .NET के लिए Aspose.Email हेतु व्यापक दस्तावेज़ कहां पा सकता हूं?
    आप Aspose दस्तावेज़ यहाँ देख सकते हैं [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

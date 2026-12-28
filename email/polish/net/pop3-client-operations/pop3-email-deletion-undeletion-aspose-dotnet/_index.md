@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak usunąć i cofnąć usunięcie wiadomości e-mail POP3 za pomocą Aspose.Email dla .NET
 
 W dzisiejszej erze cyfrowej efektywne zarządzanie pocztą e-mail jest kluczowe dla utrzymania produktywności i bezpieczeństwa. Zarządzanie wiadomościami e-mail może być skomplikowane, szczególnie gdy obejmuje usuwanie i odzyskiwanie ważnych wiadomości. Ten samouczek przeprowadzi Cię przez łączenie się z serwerem POP3 za pomocą Aspose.Email dla .NET, usuwanie wiadomości e-mail i późniejsze anulowanie tych usunięć. Do końca tego artykułu nauczysz się, jak bezproblemowo wdrażać te funkcjonalności.
@@ -86,11 +81,3 @@ using Aspose.Email.Clients.Pop3;
 
 Pop3Client client = new Pop3Client("mail.aspose.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

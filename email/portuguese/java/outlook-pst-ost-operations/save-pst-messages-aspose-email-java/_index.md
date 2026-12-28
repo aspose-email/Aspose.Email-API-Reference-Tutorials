@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Salvar mensagens PST em fluxos e arquivos usando Aspose.Email para Java
 
 ## Introdução
@@ -209,11 +204,3 @@ Experimente diferentes configurações e explore recursos adicionais do Aspose.E
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Embarque em sua jornada com o Aspose.Email para Java hoje mesmo e simplifique seus processos de gerenciamento de e-mail!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

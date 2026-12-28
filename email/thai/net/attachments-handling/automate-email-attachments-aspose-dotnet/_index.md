@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างไฟล์แนบอีเมลอัตโนมัติด้วย Aspose.Email สำหรับ .NET
 ## วิธีการเพิ่มไฟล์แนบหลายรายการในอีเมลโดยใช้ Aspose.Email สำหรับ .NET
 ### การแนะนำ
@@ -147,11 +142,3 @@ A: ขีดจำกัดในทางปฏิบัติจะขึ้�
 - **ทดลองใช้งานฟรี**- [ดาวน์โหลดเวอร์ชันฟรี](https://releases.aspose.com/email/net/)
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่มอีเมล์ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

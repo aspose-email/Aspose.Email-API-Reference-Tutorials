@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان أتمتة SMTP باستخدام Aspose.Email .NET: دليل شامل
 
 ## مقدمة
@@ -183,11 +178,3 @@ smtpClient.SecurityOptions = SecurityOptions.SSLExplicit;
 - **يدعم**: [منتدى البريد الإلكتروني Aspose](https://forum.aspose.com/c/email/10)
 
 مع هذا الدليل، أنت جاهز تمامًا لتطبيق أتمتة البريد الإلكتروني بكفاءة في تطبيقات .NET باستخدام Aspose.Email. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

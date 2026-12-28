@@ -51,11 +51,6 @@ url: /hi/java/email-message-operations/email-automation-java-aspose-email-replie
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Parse MSG फ़ाइल जावा – Aspose.Email के साथ ईमेल ऑटोमेशन
 
 ## परिचय
@@ -257,12 +252,3 @@ A: `System.nanoTime()` या SLF4J जैसे लॉगिंग फ्रे
 - [Outlook MSG फ़ाइलों को लोड और पार्स करने का व्यापक गाइड Aspose.Email for Java का उपयोग करके](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [इनलाइन अटैचमेंट्स निकालें Java – MSG फ़ाइलों के साथ Aspose.Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Aspose.Email के साथ जावा में Outlook MSG निर्माण को स्वचालित करें: एक पूर्ण गाइड](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

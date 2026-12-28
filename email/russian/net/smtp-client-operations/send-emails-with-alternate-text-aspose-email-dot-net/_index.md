@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Отправка писем с альтернативным текстом с помощью Aspose.Email для .NET: подробное руководство
 
 ## Введение
@@ -201,11 +196,3 @@ class EmailClientConfigurationFeature
 - [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
 
 Теперь, когда вы вооружены знаниями, начните экспериментировать с Aspose.Email для .NET, чтобы улучшить функциональность вашей электронной почты. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

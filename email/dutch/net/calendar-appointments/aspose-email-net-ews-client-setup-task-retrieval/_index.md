@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheer taken met Aspose.Email voor .NET
 ## Invoering
 Efficiënt taakbeheer is cruciaal in de huidige, snelle werkomgevingen, met name bij koppeling met Microsoft Exchange Server. Deze tutorial laat zien hoe u het ophalen van taken kunt automatiseren met Aspose.Email voor .NET door een EWS-client in te stellen en taken op te halen op basis van specifieke criteria.
@@ -195,11 +190,3 @@ Probeer deze oplossingen vandaag nog in uw projecten te implementeren en zie hoe
 - [Download](https://releases.aspose.com/email/net/)
 - [Aankoop](https://purchase.aspose.com/buy)
 - [Gratis proefperiode](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

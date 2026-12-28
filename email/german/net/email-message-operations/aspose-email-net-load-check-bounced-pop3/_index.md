@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-Mail-Management meistern mit Aspose.Email für .NET: Zurückgewiesene E-Mails laden und prüfen & POP3 konfigurieren
 
 ## Einführung
@@ -191,11 +186,3 @@ Aspose.Email unterstützt verschiedene Datenformate und Protokolle und erleichte
 - **Kaufen:** [Aspose.Email kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion:** [Testen Sie Aspose Email kostenlos](https://releases.aspose.com/email/net/)
 - **Temporäre Lizenz:** [Holen Sie sich eine temporäre Lizenz](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

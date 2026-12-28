@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة إدارة البريد الإلكتروني باستخدام Aspose.Email .NET: الاتصال بخوادم IMAP والبحث فيها بكفاءة
 
 ## مقدمة
@@ -154,11 +149,3 @@ Console.WriteLine($"Found {messages.Count} message(s) in Inbox.");
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 ابدأ في أتمتة مهام إدارة البريد الإلكتروني الخاص بك اليوم باستخدام Aspose.Email لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een Outlook MSG-bestand maken en opslaan met Aspose.Email voor .NET
 
 ## Invoering
@@ -158,11 +153,3 @@ A: Zorg ervoor dat uw .NET-omgeving correct is ingesteld. Controleer de versieco
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Experimenteer met de code en ontdek hoe u optimaal gebruik kunt maken van wat Aspose.Email voor .NET te bieden heeft!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

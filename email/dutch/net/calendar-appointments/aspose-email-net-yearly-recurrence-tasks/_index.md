@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET onder de knie krijgen: jaarlijks terugkerende taken maken
 
 Welkom bij de uitgebreide handleiding voor het maken van jaarlijks terugkerende taken met Aspose.Email voor .NET. Deze tutorial is bedoeld voor zowel ervaren ontwikkelaars als beginners en biedt duidelijke instructies en codevoorbeelden om u te helpen bij het implementeren van terugkerende taken in uw applicaties.
@@ -168,11 +163,3 @@ Klaar om deze oplossing te implementeren? Probeer het uit in uw volgende project
 - **Tijdelijke licentie**: Hier aanvragen [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 
 Omarm de kracht van Aspose.Email voor .NET om uw taakbeheerprocessen te stroomlijnen en de productiviteit van uw applicaties te verbeteren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

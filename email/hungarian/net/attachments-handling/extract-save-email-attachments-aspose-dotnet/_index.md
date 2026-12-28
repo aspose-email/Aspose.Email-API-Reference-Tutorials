@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail mellékletek kinyerése és mentése az Aspose.Email for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -200,11 +195,3 @@ A5: Látogatás [Az Aspose licencelési oldala](https://purchase.aspose.com/buy)
 - **Támogatás:** [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
 
 Ezt az útmutatót követve kihasználhatod az Aspose.Email for .NET erejét az e-mail mellékletek hatékony kezeléséhez. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Triển khai .NET IMAP Client với Aspose.Email: Hướng dẫn từng bước dành cho nhà phát triển
 
 Trong bối cảnh kỹ thuật số ngày nay, việc quản lý email theo chương trình là điều cần thiết đối với các doanh nghiệp và nhà phát triển. Cho dù bạn đang xây dựng một ứng dụng email hay tích hợp các chức năng email vào ứng dụng của mình, thư viện Aspose.Email sẽ đơn giản hóa đáng kể quy trình này. Hướng dẫn toàn diện này sẽ hướng dẫn bạn cách khởi tạo và cấu hình ứng dụng .NET IMAP bằng Aspose.Email và liệt kê các tin nhắn theo cách đệ quy từ máy chủ IMAP.
@@ -196,11 +191,3 @@ Khám phá thêm các tính năng của Aspose.Email hoặc tích hợp nó vớ
 - [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/)
 - [Tải xuống Aspose.Email cho .NET](https://releases.aspose.com/email/net/)
 - [Mua giấy phép](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

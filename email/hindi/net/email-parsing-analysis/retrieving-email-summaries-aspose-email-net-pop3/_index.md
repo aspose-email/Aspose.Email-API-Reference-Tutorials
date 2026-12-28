@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET और POP3 के लिए Aspose.Email का उपयोग करके कुशल ईमेल सारांश पुनर्प्राप्ति
 
 ## परिचय
@@ -155,11 +150,3 @@ Aspose.Email का उपयोग करते समय प्रदर्श
 - [निःशुल्क परीक्षण प्राप्त करें](https://releases.aspose.com/email/net/)
 - [अस्थायी लाइसेंस के लिए आवेदन करें](https://purchase.aspose.com/temporary-license/)
 - [Aspose ईमेल सहायता फ़ोरम](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

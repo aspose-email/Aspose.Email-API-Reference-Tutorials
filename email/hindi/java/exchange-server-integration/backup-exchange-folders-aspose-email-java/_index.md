@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Email का उपयोग करके Exchange Server फ़ोल्डरों को कैसे कनेक्ट और बैकअप करें
 
 ## परिचय
@@ -201,11 +196,3 @@ Aspose.Email for Java का उपयोग विभिन्न वास्�
 - **लाइसेंस खरीदें:** [Aspose.Email खरीदें](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण:** [निशुल्क आजमाइश शुरु करें](https://releases.aspose.com/email/java/)
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

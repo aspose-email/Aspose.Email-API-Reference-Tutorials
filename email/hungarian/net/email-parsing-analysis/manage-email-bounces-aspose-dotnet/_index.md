@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail visszapattanások hatékony kezelése az Aspose.Email for .NET segítségével
 
 ## Bevezetés
@@ -172,11 +167,3 @@ V: Igen, automatizálhatja a folyamatot az Aspose.Email integrálásával a rend
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Reméljük, hasznosnak találta ezt az oktatóanyagot. Kezdje el az Aspose.Email for .NET bevezetését még ma, és vegye át az irányítást az e-mail-kezelési folyamata felett!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

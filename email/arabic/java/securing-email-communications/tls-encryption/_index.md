@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تشفير TLS مع Aspose.Email
-
 
 في هذا الدليل الشامل، سنشرح لك عملية تطبيق تشفير TLS (أمان طبقة النقل) باستخدام واجهة برمجة التطبيقات Aspose.Email متعددة الاستخدامات لـ Java. يضمن تشفير TLS اتصالات بريد إلكتروني آمنة وخاصة، مما يحمي معلوماتك الحساسة.
 
@@ -87,11 +80,3 @@ TLS (أمان طبقة النقل) هو بروتوكول تشفير يوفر ا�
 ---
 
 سيساعدك هذا الدليل المفصل، المتضمن مقتطفات من الكود المصدري والأسئلة الشائعة، على تطبيق تشفير TLS بسهولة مع Aspose.Email لـ Java. احمِ اتصالاتك عبر البريد الإلكتروني باستخدام الأمان القوي الذي يوفره تشفير TLS.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

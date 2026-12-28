@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用してインデックスで POP3 メールを削除する方法
 
 ## 導入
@@ -145,11 +140,3 @@ A5: Aspose.Email は効率的ですが、サーバーの制限に留意し、多
 - **サポートフォーラム**： [Aspose メールサポート](https://forum.aspose.com/c/email/10)
 
 このソリューションを .NET プロジェクトに実装して、電子メールの受信トレイを効率的に管理し、Aspose.Email for .NET が提供するさらなる機能を探索しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

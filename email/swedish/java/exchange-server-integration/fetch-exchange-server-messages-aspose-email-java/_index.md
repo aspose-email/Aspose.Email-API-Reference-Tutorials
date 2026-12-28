@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man hämtar och räknar upp meddelanden från en Exchange-server med hjälp av Aspose.Email för Java
 
 ## Introduktion
@@ -183,11 +178,3 @@ Nästa steg inkluderar att utforska andra funktioner inom Aspose.Email eller int
 - **Gratis provperiod:** [Kom igång med en gratis provperiod](https://releases.aspose.com/email/java/)
 - **Tillfällig licens:** [Begär här](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Ställ frågor och dela kunskap](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

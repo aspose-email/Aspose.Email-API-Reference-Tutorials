@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc tạo và chuyển đổi email bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -124,11 +119,3 @@ Bạn đã học thành công cách tạo và chuyển đổi email bằng Aspos
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Chúng tôi hy vọng hướng dẫn này hữu ích và bạn sẽ thấy Aspose.Email for .NET là công cụ không thể thiếu trong bộ công cụ phát triển của mình. Chúc bạn viết code vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

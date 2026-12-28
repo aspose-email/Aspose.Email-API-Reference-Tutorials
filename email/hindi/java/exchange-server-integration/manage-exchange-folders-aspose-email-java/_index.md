@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Email के साथ Exchange फ़ोल्डर्स कैसे बनाएं और प्रबंधित करें
 
 ### परिचय
@@ -171,11 +166,3 @@ Java के लिए Aspose.Email कई व्यावहारिक अन�
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/email/10)
 
 इस व्यापक गाइड का उद्देश्य आपको जावा के लिए Aspose.Email का उपयोग करके एक्सचेंज फ़ोल्डर्स को कुशलतापूर्वक प्रबंधित करने के लिए आवश्यक उपकरणों और ज्ञान से सशक्त बनाना है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách ký email bằng Aspose.Email cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -144,11 +139,3 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến cách tải chứ
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Bạn đã sẵn sàng đưa bảo mật email của mình lên một tầm cao mới chưa? Hãy tham gia Aspose.Email cho .NET và bắt đầu triển khai các giải pháp email an toàn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

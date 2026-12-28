@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládněte operace IMAP v Javě pomocí knihovny Aspose.Email
 
 ## Zavedení
@@ -245,11 +240,3 @@ Pro optimální výkon při používání Aspose.Email:
 - "Operace IMAP v Javě"
 - „Aspose.Email pro Javu“
 - "Správa e-mailů v Javě"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

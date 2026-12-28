@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Email .NET: Membuat Tugas Berulang Tahunan
 
 Selamat datang di panduan lengkap tentang cara membuat tugas berulang tahunan menggunakan Aspose.Email untuk .NET. Tutorial ini dirancang untuk pengembang berpengalaman dan pemula, menyediakan petunjuk yang jelas dan contoh kode untuk membantu Anda menerapkan tugas berulang dalam aplikasi Anda.
@@ -168,11 +163,3 @@ Siap menerapkan solusi ini? Cobalah di proyek Anda berikutnya!
 - **Lisensi Sementara**: Permintaan di sini [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 
 Manfaatkan kekuatan Aspose.Email untuk .NET untuk menyederhanakan proses manajemen tugas dan meningkatkan produktivitas dalam aplikasi Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

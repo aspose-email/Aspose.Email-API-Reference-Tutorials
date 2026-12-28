@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ukládat zprávy Exchange jako EML a MSG pomocí Aspose.Email pro Javu
 
 ## Zavedení
@@ -182,12 +177,3 @@ A: Ověřte, zda existují a jsou správně zadány identifikátory URI zpráv a
 - **Stáhnout**: [Nejnovější vydání](https://releases.aspose.com/email/java/)
 - **Nákup**: [Koupit Aspose.Email](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**: [Získejte bezplatnou zkušební verzi](https://releases.aspose.com/email/java/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

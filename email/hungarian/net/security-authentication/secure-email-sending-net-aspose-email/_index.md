@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Biztonságos e-mailek küldése .NET-ben az Aspose.Email használatával: SSL SMTP kliens útmutató
 
 ## Bevezetés
@@ -188,11 +183,3 @@ Természetesen! Beállíthatja és végigvezetheti a címzettek vagy üzenetek l
 - **Támogatási fórum:** [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
 
 Kezdje biztonságos e-mail útját még ma az Aspose.Email for .NET segítségével, és fokozza alkalmazásai biztonságát!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

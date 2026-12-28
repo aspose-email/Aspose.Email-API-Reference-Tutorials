@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak synchronně odesílat e-maily pomocí Aspose.Email pro .NET: Podrobný návod
 
 ## Zavedení
@@ -178,11 +173,3 @@ Zkuste tyto dovednosti implementovat ve svém dalším projektu a vylepšit tak 
 - [Bezplatná zkušební verze](https://releases.aspose.com/email/net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

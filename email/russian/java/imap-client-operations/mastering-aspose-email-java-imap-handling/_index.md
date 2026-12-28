@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освойте Aspose.Email Java для эффективной обработки сообщений IMAP
 
 ## Введение
@@ -187,11 +182,3 @@ ImapMessageInfoCollection coll = client.listMessages(5);
 
 ## Заключение
 Этот учебник снабдил вас знаниями, чтобы использовать Aspose.Email Java для эффективной обработки операций сообщений IMAP. Освоив эти методы, вы сможете автоматизировать и оптимизировать процессы управления электронной почтой, повышая производительность и возможности интеграции.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

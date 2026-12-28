@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Utwórz szablony programu Outlook za pomocą Aspose.Email dla platformy .NET
 
 Efektywne zarządzanie szablonami wiadomości e-mail może zaoszczędzić czas i utrzymać spójność komunikacji. Zautomatyzuj proces tworzenia i modyfikowania szablonów wiadomości e-mail w programie Outlook za pomocą Aspose.Email dla .NET.
@@ -151,11 +146,3 @@ Eksploruj dalej, integrując te funkcje z większymi aplikacjami lub automatyzuj
 - [Bezpłatna wersja próbna](https://releases.aspose.com/email/net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So lesen Sie OST-Dateien mit Aspose.Email für .NET: Ein umfassendes Entwicklerhandbuch
 
 ## Einführung
@@ -164,11 +159,3 @@ In dieser Anleitung haben wir die Einrichtung und Verwendung von Aspose.Email f�
 - **Unterstützung:** [Aspose E-Mail-Forum](https://forum.aspose.com/c/email/10)
 
 Dieser Leitfaden vermittelt Ihnen das nötige Wissen für die Arbeit mit OST-Dateien mit Aspose.Email für .NET. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

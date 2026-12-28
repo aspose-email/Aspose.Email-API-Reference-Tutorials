@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ Outlook टेम्पलेट बनाएँ
 
 ईमेल टेम्प्लेट को कुशलतापूर्वक प्रबंधित करने से समय की बचत हो सकती है और संचार में निरंतरता बनी रह सकती है। .NET के लिए Aspose.Email का उपयोग करके Outlook में ईमेल टेम्प्लेट बनाने और संशोधित करने की प्रक्रिया को स्वचालित करें।
@@ -151,11 +146,3 @@ using Aspose.Email.Mapi;
 - [मुफ्त परीक्षण](https://releases.aspose.com/email/net/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 終極指南：使用 Aspose.Email for .NET 設定 IMAP 用戶端
 
 ## 介紹
@@ -198,11 +193,3 @@ A5：是的，它支援各種協議，可以與多個電子郵件服務提供者
 - **支援論壇**： [提出問題](https://forum.aspose.com/c/email/10)
 
 希望本指南能幫助您使用 Aspose.Email for .NET 有效率地實作和管理電子郵件。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

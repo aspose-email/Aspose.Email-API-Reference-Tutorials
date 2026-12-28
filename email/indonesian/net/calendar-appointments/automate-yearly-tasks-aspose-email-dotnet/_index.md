@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatiskan Tugas Tahunan yang Berulang Menggunakan Aspose.Email untuk .NET
 
 Mengotomatiskan tugas tahunan dapat menghemat waktu dan mencegah tenggat waktu terlewati. Dalam tutorial ini, Anda akan mempelajari cara menyiapkan tugas berulang tahunan menggunakan Aspose.Email untuk .NET.
@@ -169,11 +164,3 @@ Jelajahi fungsionalitas Aspose.Email lebih lanjut atau coba integrasikan dengan 
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Panduan lengkap ini akan membantu Anda menyiapkan tugas rutin tahunan dengan Aspose.Email untuk .NET secara efisien. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

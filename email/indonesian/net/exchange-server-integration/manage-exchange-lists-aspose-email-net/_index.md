@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengelola Daftar Distribusi Exchange dengan Aspose.Email untuk .NET
 
 Dalam dunia digital yang serba cepat saat ini, mengelola daftar distribusi email secara efektif sangat penting bagi organisasi yang mengandalkan alat komunikasi seperti Microsoft Exchange Server. Baik Anda seorang profesional TI atau pengembang yang ingin menyederhanakan alur kerja, mengintegrasikan Aspose.Email untuk .NET dapat menyederhanakan proses ini secara signifikan. Panduan lengkap ini akan memandu Anda menghubungkan ke server Exchange, membuat dan mengonfigurasi daftar distribusi, dan mengelola anggotanya menggunakan Aspose.Email untuk .NET.
@@ -187,11 +182,3 @@ Siap untuk menyelami lebih dalam? Cobalah menerapkan solusi ini dalam lingkungan
 - **Pembelian**: Pertimbangkan untuk membeli lisensi untuk penggunaan jangka panjang di [Aspose Pembelian](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**:Mulailah dengan uji coba 30 hari dari [Uji Coba Gratis Aspose](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara**: Ajukan permohonan lisensi sementara di [Aspose Lisensi Sementara](https://purchase.aspose.com/temporary-license/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

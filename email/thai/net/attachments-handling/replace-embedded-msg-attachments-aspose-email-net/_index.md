@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแทนที่ไฟล์แนบ MSG ที่ฝังไว้โดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -168,11 +163,3 @@ message.Attachments.Replace(1, "new 1");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 เริ่มต้นการเดินทางของคุณเพื่อเชี่ยวชาญการประมวลผลอีเมลใน .NET ด้วย Aspose.Email และพัฒนาทักษะการพัฒนาแอปพลิเคชันของคุณไปสู่อีกระดับ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

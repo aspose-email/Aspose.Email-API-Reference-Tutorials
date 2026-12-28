@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 IMAP 伺服器操作
 
 ## 介紹
@@ -247,11 +242,3 @@ public class FeatureDeleteSingleMessageFromIMAPIBox
 
 **Q：如果我的 IMAP 伺服器不支援 UIDPLUS，我該怎麼辦？**
 答：請調整您的實現，使其不再依賴 UIDPLUS 功能。請參閱 Aspose 文檔，以了解其他策略。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

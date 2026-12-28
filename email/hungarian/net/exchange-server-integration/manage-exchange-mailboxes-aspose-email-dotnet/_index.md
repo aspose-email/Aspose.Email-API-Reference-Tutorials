@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange postafiókok csatlakoztatása és kezelése az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -195,11 +190,3 @@ A2: Teljesen biztos! Az Aspose.Email nagyméretű e-mail-feldolgozási feladatok
 - **Letöltés**: [Legújabb verzió a GitHubon](https://releases.aspose.com/email/net/)
 - **Vásárlás**: [Licenc vásárlása](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**: [Próbáld ki az Aspose.Email-t](https://downloads.aspose.com/email-net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET: Làm chủ thao tác thuộc tính MAPI để quản lý email nâng cao
 
 Trong thế giới năng động của giao tiếp email, việc quản lý và tùy chỉnh hiệu quả các thuộc tính tin nhắn là rất quan trọng đối với quy trình làm việc hợp lý và khả năng tương tác dữ liệu được cải thiện. Với **Aspose.Email cho .NET**, các nhà phát triển có thể thiết lập nhiều thuộc tính giá trị trên các thông báo MAPI để đáp ứng các nhu cầu kinh doanh đa dạng. Hướng dẫn này đi sâu vào việc triển khai các khả năng này bằng Aspose.Email, đảm bảo bạn khai thác hết tiềm năng của nó.
@@ -231,11 +226,3 @@ Hãy nhớ rằng, chìa khóa để quản lý email hiệu quả là hiểu c�
 - "Aspose.Email .NET"
 - "Điều khiển thuộc tính MAPI"
 - "Tối ưu hóa quản lý email"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

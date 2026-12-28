@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menerapkan Filter Spam Bayesian Menggunakan Aspose.Email .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -221,11 +216,3 @@ Pertimbangkan untuk menambah kumpulan data Anda dengan sampel yang lebih beragam
 
 **Q5: Seberapa sering saya harus memperbarui basis data filter spam saya?**
 Pembaruan rutin memastikan filter beradaptasi dengan jenis spam baru, menjaga efektivitasnya dari waktu ke waktu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET 마스터하기: 사용자 지정 이메일 헤더 및 SMTP 구성에 대한 포괄적인 가이드
 
 ## 소개
@@ -185,11 +180,3 @@ A: 네, 하지만 적절한 면허가 있는지 확인하세요.
 - **무료 체험**: [무료 라이센스로 시작하세요](https://releases.aspose.com/email/net/)
 - **임시 면허**: [임시 접근 신청](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 이메일 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

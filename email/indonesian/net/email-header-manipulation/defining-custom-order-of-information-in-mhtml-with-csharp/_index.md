@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menentukan Urutan Informasi Kustom dalam MHTML dengan C#
-
 
 Dalam bidang manajemen email, kemampuan untuk menyesuaikan urutan informasi dalam email MHTML merupakan fitur yang berharga. Aspose.Email untuk .NET menawarkan solusi yang tangguh untuk mencapai hal ini. Dalam artikel ini, kami akan memandu Anda melalui proses tersebut langkah demi langkah.
 
@@ -88,12 +81,3 @@ Untuk dokumentasi lengkap dan detail lebih lanjut, Anda dapat mengunjungi [Refer
 ### 5. Di mana saya dapat menemukan sumber daya dan dukungan tambahan untuk Aspose.Email for .NET?
 
 - Anda dapat mengakses dokumentasi yang luas, contoh kode, dan dukungan di [Dokumentasi API Aspose.Email untuk .NET](https://reference.aspose.com/email/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

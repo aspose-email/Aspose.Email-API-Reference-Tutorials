@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie świeżego e-maila — implementacja w C#
 
-
 W świecie nowoczesnej komunikacji e-mail pozostaje podstawową metodą korespondencji. Tworzenie i wysyłanie e-maili programowo może znacznie usprawnić różne procesy biznesowe, takie jak wysyłanie powiadomień transakcyjnych, kampanie marketingowe i inne. W tym artykule przyjrzymy się, jak utworzyć nową wiadomość e-mail przy użyciu języka C# z pomocą biblioteki Aspose.Email dla .NET. Omówimy wszystko krok po kroku, od konfiguracji środowiska po wysłanie wiadomości e-mail, wraz z przykładami kodu źródłowego.
-
 
 ## Wymagania wstępne
 
@@ -114,11 +106,3 @@ Oczywiście! Aspose.Email jest wszechstronny i może być używany zarówno do o
 ### Czy mogę wysyłać wiadomości e-mail w formacie HTML za pomocą Aspose.Email?
 
 Oczywiście! Możesz tworzyć i wysyłać wiadomości e-mail w formacie HTML za pomocą `HtmlBody` własność `MailMessage` klasa. Pozwala to na dołączenie bogatej zawartości i stylizacji do wiadomości e-mail.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

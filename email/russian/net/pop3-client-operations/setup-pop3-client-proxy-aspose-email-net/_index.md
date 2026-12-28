@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как настроить POP3-клиент с прокси-сервером с помощью Aspose.Email для .NET
 
 ## Введение
@@ -157,11 +152,3 @@ A5: Используйте настройку локального почтов�
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/email/net/)
 
 Начните свое путешествие с Aspose.Email сегодня и раскройте весь потенциал электронной почты в приложениях .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างระบบอัตโนมัติอีเมล Outlook ด้วย Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -170,11 +165,3 @@ autlookMsg.Save(dataDir + "/YOUR_OUTPUT_DIRECTORY/" + strMsgFile);
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนอีเมล Aspose](https://forum.aspose.com/c/email/10)
 
 สำรวจทรัพยากรเหล่านี้เพื่อทำความเข้าใจให้ลึกซึ้งยิ่งขึ้นและขยายขีดความสามารถของ Aspose.Email ในโปรเจ็กต์ของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

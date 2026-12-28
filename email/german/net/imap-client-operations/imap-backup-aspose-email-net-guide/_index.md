@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So implementieren Sie IMAP-Backup mit Aspose.Email für .NET: Ein Entwicklerhandbuch
 
 ## Einführung
@@ -218,11 +213,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Email für .NET eine V
 - **Support-Forum:** [Aspose E-Mail-Support](https://forum.aspose.com/c/email/10)
 
 Beginnen Sie noch heute mit der Implementierung dieser leistungsstarken E-Mail-Verwaltungsfunktionen in Ihren .NET-Anwendungen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

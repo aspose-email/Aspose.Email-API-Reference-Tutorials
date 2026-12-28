@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET에서 이메일 관리 자동화: Exchange Server 통합을 위한 Aspose.Email 가이드
 
 ## 소개
@@ -167,11 +162,3 @@ A5: 무료 버전에는 사용 제한이 있을 수 있습니다. 자세한 내�
 - **지원 포럼:** [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
 
 이러한 리소스와 새롭게 습득한 기술을 활용하면 Aspose.Email for .NET의 강력한 기능을 활용할 준비가 된 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

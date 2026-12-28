@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här tar du bort uppföljningsflaggan i Outlook-e-postmeddelanden med Aspose.Email för .NET
 
 ## Introduktion
@@ -172,11 +167,3 @@ Som nästa steg, integrera dessa färdigheter i dina projekt eller automatisera 
 - **Gratis provperiod**Börja med en provperiod på [Aspose Gratis Testperioder](https://releases.aspose.com/email/net/).
 - **Tillfällig licens**Begäran här: [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Delta i diskussioner om [Aspose-forumet](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การจัดการอีเมลใน Java: สร้างไฟล์ PST และจัดการรายชื่อการแจกจ่ายด้วย Aspose.Email
 
 การจัดการอีเมลด้วยโปรแกรมสามารถเปลี่ยนแปลงเกมสำหรับธุรกิจและนักพัฒนาได้ โดยเฉพาะเมื่อต้องจัดการข้อมูลปริมาณมากหรือทำงานอัตโนมัติ เช่น การสร้างตารางการจัดเก็บข้อมูลส่วนบุคคล (PST) และรายชื่อการแจกจ่าย ด้วย **Aspose.อีเมลสำหรับ Java**คุณพร้อมที่จะรับมือกับความท้าทายเหล่านี้อย่างมีประสิทธิภาพ บทช่วยสอนที่ครอบคลุมนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Email สำหรับ Java เพื่อสร้างไฟล์ PST และจัดการรายชื่อติดต่อภายในไฟล์เหล่านั้น
@@ -75,11 +70,3 @@
            // สร้างไฟล์ PST ใหม่ในรูปแบบ Unicode
            PersonalStorage personalStorage = PersonalStorage.create("YOUR_OUTPUT_DIRECTORY/testDL.pst\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

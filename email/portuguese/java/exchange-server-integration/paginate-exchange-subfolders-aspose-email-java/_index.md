@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Paginando subpastas do Exchange com Aspose.Email Java
 
 Gerenciar e-mails com eficiência é crucial no ambiente de negócios acelerado de hoje. Se você busca otimizar seus fluxos de trabalho de e-mail e aumentar a produtividade navegando pelas subpastas do Exchange sem problemas, este tutorial sobre **Paginando subpastas no Exchange usando Aspose.Email para Java** será seu guia.
@@ -169,11 +164,3 @@ Próximos passos? Considere integrar esses recursos em aplicativos maiores ou ex
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Embarque hoje mesmo no aprimoramento do seu gerenciamento de e-mail com o Aspose.Email para Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

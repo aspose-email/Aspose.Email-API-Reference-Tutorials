@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membagi File PST Besar dengan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -161,11 +156,3 @@ Kami menganjurkan Anda untuk mencoba menerapkan solusi ini dan melihat bagaimana
 - **Uji Coba Gratis**: [Coba Aspose.Email](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara**: [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

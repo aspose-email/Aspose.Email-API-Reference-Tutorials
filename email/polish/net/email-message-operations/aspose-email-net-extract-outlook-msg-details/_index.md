@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wyodrębnij i przeanalizuj szczegóły pliku MSG programu Outlook za pomocą Aspose.Email dla platformy .NET
 
 ## Wstęp
@@ -164,11 +159,3 @@ A: Sprawdź, czy odbiorcy są poprawnie zdefiniowani w pliku źródłowym MSG. C
 - [Bezpłatna wersja próbna do pobrania](https://releases.aspose.com/email/net/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # استرجاع البريد الإلكتروني من ملفات PST باستخدام Java: تحسين الأداء باستخدام Aspose.Email
 
 ## مقدمة
@@ -179,11 +174,3 @@ FolderInfoCollection foldersWithSubFolders = inboxFolder.getSubFolders(builder.g
 - استخدم المرشحات بحكمة لتقليل عدد رسائل البريد الإلكتروني المعالجة.
 - إدارة الذاكرة عن طريق إغلاق التدفقات والكائنات بعد الاستخدام.
 - قم بتحديث Aspose.Email لـ Java بانتظام للاستفادة من التحسينات وإصلاحات الأخطاء.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Exchange 배포 목록 삭제
 
 ## 소개
@@ -162,11 +157,3 @@ client.Dispose();
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 더 자세한 정보와 사용에 대한 지원을 위해 다음 리소스를 탐색하세요. **Aspose.Email .NET** 효과적으로.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

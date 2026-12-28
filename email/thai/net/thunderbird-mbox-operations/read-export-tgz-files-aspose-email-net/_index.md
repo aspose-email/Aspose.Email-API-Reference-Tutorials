@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการอ่านและส่งออกไฟล์ TGZ โดยใช้ Aspose.Email สำหรับ .NET
 
 ยินดีต้อนรับสู่คู่มือที่ครอบคลุมเกี่ยวกับการแยกและส่งออกไฟล์ TGZ โดยใช้ไลบรารี Aspose.Email ที่ทรงพลังใน .NET ไม่ว่าคุณจะจัดการไฟล์เก็บถาวรอีเมลหรือจัดการรูปแบบไฟล์ที่บีบอัด บทช่วยสอนนี้จะช่วยให้คุณมีทักษะที่จำเป็นในการจัดการไฟล์ TGZ อย่างมีประสิทธิภาพ
@@ -179,11 +174,3 @@ if (!Directory.Exists(outputDirectory))
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/) 
 
 ใช้พลังของ Aspose.Email สำหรับ .NET เพื่อปรับปรุงกระบวนการจัดการและแยกไฟล์ของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان اتصالات خادم IMAP في .NET باستخدام Aspose.Email
 
 ## مقدمة
@@ -132,11 +127,3 @@ client.Connect(true); // استخدم SSL للاتصالات الآمنة.
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/email/net/)
 
 باتباع هذا الدليل، ستكون على الطريق الصحيح لإتقان اتصالات خادم IMAP في .NET باستخدام Aspose.Email. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

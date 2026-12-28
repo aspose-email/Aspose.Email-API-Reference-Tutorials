@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用してカレンダーアイテムを ICS ファイルとして作成および保存する方法
 
 ## 導入
@@ -161,11 +156,3 @@ Aspose.Email を使用してカレンダー項目を管理する実際のアプ�
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 このガイドが、Aspose.Email for .NET を使ったカレンダー管理の強化に役立つことを願っています。これらの手順を実際に実装して、ライブラリの可能性を最大限に引き出してみてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

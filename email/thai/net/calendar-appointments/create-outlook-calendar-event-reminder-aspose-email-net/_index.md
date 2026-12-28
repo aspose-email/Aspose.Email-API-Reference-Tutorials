@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและบันทึกกิจกรรมปฏิทิน Outlook พร้อมตัวเตือนโดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -166,11 +161,3 @@ calendar.Save(savedFile, AppointmentSaveFormat.Ics);
 - [สนับสนุน](https://forum.aspose.com/c/email/10)
 
 เริ่มต้นการเดินทางสู่การจัดการปฏิทินที่มีประสิทธิภาพวันนี้ด้วย Aspose.Email สำหรับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

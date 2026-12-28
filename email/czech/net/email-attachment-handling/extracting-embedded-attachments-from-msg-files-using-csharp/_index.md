@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování vložených příloh ze souborů MSG pomocí C#
-
 
 ## Úvod do vložených příloh
 
@@ -111,11 +104,3 @@ Ano, Aspose.Email je komerční knihovna. Podrobné informace o licencování na
 ### Kde najdu další příklady a dokumentaci?
 
 Podrobné příklady a dokumentaci k používání Aspose.Email pro .NET naleznete v [dokumentace](https://reference.aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

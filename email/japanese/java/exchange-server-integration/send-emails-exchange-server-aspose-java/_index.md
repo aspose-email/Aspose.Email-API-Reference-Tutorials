@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して Exchange Server 経由でメールを送信する方法
 
 ## 導入
@@ -190,11 +185,3 @@ Aspose.Email for Java は多用途で、数多くのアプリケーションを�
 
 ## 結論
 このガイドに従うことで、 `ExchangeClient`、作成する `MailMessage`Aspose.Email for Javaを使用して、Microsoft Exchangeサーバー経由でメールを送信できます。この知識により、Javaアプリケーション内で信頼性の高いメール自動化が可能になり、様々なユースケースにおけるコミュニケーション効率が向上します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

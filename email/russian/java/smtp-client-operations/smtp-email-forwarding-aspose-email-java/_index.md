@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Пересылка электронной почты SMTP с использованием Aspose.Email для Java: подробное руководство
 
 В цифровую эпоху управление электронными письмами программным способом имеет важное значение для разработчиков, работающих над корпоративными или клиентскими системами связи. Это руководство содержит подробное пошаговое руководство по настройке SMTP-клиента с Aspose.Email для Java для эффективной пересылки писем без использования `MailMessage`Давайте рассмотрим, как этот мощный инструмент может удовлетворить ваши потребности в автоматизации электронной почты.
@@ -128,11 +123,3 @@ try {
     // Перешлите электронное письмо, используя экземпляр SmtpClient и коллекцию получателей.
     client.forward("Sender@domain.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

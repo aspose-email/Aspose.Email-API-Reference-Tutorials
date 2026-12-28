@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で読み込み中に埋め込まれた MSG 形式を保持する
-
 
 今日のデジタル世界において、電子メールによるコミュニケーションは、プライベートでも仕事でも極めて重要な役割を果たしています。多くの場合、電子メールファイルをプログラムで操作する必要があり、EML（メール）ファイルの元の境界を維持することが非常に重要になります。このステップバイステップガイドでは、Aspose.Email for .NET と C# コードを使用して、これを実現する方法を説明します。
 
@@ -82,11 +75,3 @@ API Aspose.Email for .NET ドキュメントでは、さまざまなチュート
 Aspose.Email for .NET の最新のアップデートとリリースにアクセスするには、リリース ページにアクセスしてください。 [Aspose.Email for .NET リリース](https://releases。aspose.com/email/net/).
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

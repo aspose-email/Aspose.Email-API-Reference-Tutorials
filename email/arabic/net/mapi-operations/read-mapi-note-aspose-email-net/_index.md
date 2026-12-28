@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية قراءة ملاحظة MAPI باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -162,11 +157,3 @@ MapiNote note2 = (MapiNote)note.ToMapiMessageItem();
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 يُمكّنك هذا الدليل من تنفيذ وتوسيع وظيفة قراءة ملاحظات MAPI بفعالية باستخدام Aspose.Email لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

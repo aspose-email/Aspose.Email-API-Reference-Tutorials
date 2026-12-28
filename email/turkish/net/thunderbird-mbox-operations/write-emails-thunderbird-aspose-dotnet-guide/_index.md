@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Thunderbird'e E-posta Nasıl Yazılır: Adım Adım Kılavuz
 
 ## giriiş
@@ -172,11 +167,3 @@ Daha fazla okuma ve kaynak için:
 - **Destek:** [Aspose E-posta Forumu](https://forum.aspose.com/c/email/10)
 
 Anlayışınızı derinleştirmek ve Aspose.Email for .NET ile projelerinizi geliştirmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

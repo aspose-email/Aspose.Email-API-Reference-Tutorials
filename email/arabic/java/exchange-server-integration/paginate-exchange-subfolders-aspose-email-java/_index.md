@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ترقيم صفحات المجلدات الفرعية لـ Exchange باستخدام Aspose.Email Java
 
 تُعدّ إدارة رسائل البريد الإلكتروني بكفاءة أمرًا بالغ الأهمية في بيئة الأعمال سريعة الوتيرة اليوم. إذا كنت ترغب في تبسيط سير عمل بريدك الإلكتروني وتحسين إنتاجيتك من خلال التنقل بسلاسة بين مجلدات Exchange الفرعية، فهذا البرنامج التعليمي حول **ترقيم المجلدات الفرعية في Exchange باستخدام Aspose.Email لـ Java** سيكون دليلك المفضل.
@@ -169,11 +164,3 @@ public class PaginateSubFolders {
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 ابدأ في تحسين إدارة البريد الإلكتروني الخاص بك باستخدام Aspose.Email لـ Java اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

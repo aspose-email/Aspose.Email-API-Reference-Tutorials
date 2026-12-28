@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้หมวดหมู่อีเมล Outlook อย่างเชี่ยวชาญด้วย Aspose.Email .NET: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -167,11 +162,3 @@ FollowUpManager.ClearCategories(msg);
 - **ซื้อใบอนุญาต:** [ซื้อ Aspose.อีเมล](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี:** [ทดลองใช้ Aspose.Email ฟรี](https://releases.aspose.com/email/net/)
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุนอีเมล Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

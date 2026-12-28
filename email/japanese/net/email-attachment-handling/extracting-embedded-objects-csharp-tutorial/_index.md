@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 埋め込みオブジェクトの抽出 - C# チュートリアル
-
 
 ## 埋め込みオブジェクトの抽出入門 - C# チュートリアル
 
@@ -113,11 +106,3 @@ Aspose.Email for .NETは、Visual StudioのNuGetパッケージマネージャ�
 ### Aspose.Email に関する詳細なドキュメントはどこで入手できますか?
 
 Aspose.Emailの詳細なドキュメントとコード例は以下からご覧いただけます。 [Aspose.Email for .NET API リファレンス](https://reference.aspose.com/email/net/) ページ。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak C#'ta Güvenli POP3 E-posta Alımını Uygulayın
 
 ## giriiş
@@ -169,11 +164,3 @@ Bu eğitimde, güvenli bir POP3 istemci bağlantısı oluşturmak ve e-postalar�
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kapsamlı kılavuzla artık Aspose.Email for .NET kullanarak bir POP3 istemci bağlantısını uygulamaya ve optimize etmeye hazırsınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

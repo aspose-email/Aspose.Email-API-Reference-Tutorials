@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare le connessioni e le query IMAP in .NET con Aspose.Email
 
 ## Introduzione
@@ -185,11 +180,3 @@ A: Controlla tutti i parametri di connessione, inclusi indirizzo host e credenzi
 - **Supporto:** [Supporto del forum Aspose](https://forum.aspose.com/c/email/10)
 
 Esplorando queste risorse, puoi approfondire la tua conoscenza e migliorare le tue applicazioni con Aspose.Email per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

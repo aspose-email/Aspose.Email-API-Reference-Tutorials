@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # मास्टर ईमेल स्वचालन: Aspose.Email Java का उपयोग करके Outlook MAPI गुणों तक पहुँचें और उनका प्रबंधन करें
 
 ## परिचय
@@ -204,11 +199,3 @@ Aspose.Email के साथ काम करते समय, निम्न�
    - Aspose.Email मुख्य रूप से Microsoft Outlook MSG फ़ाइलों पर केंद्रित है।
 5. **मैं इसे मौजूदा प्रणालियों में कैसे एकीकृत कर सकता हूं?**
    - जावा की एकीकरण क्षमताओं का लाभ उठाते हुए, CRM या अन्य प्लेटफार्मों से जुड़ने के लिए API का उपयोग करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

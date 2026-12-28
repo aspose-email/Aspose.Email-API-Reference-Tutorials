@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET में Aspose.Email का उपयोग करके प्रोग्रामेटिक रूप से ईमेल कैसे भेजें: एक संपूर्ण गाइड
 
 ## परिचय
@@ -99,11 +94,3 @@ private static SmtpClient GetSmtpClient()
     // Gmail के SMTP सर्वर विवरण के साथ आरंभ करें
     SmtpClient client = new SmtpClient("smtp.gmail.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a filtragem de compromissos no Exchange Web Service (EWS) usando Aspose.Email para .NET
 
 ## Introdução
@@ -178,11 +173,3 @@ Agora você aprendeu a se conectar ao EWS usando o Aspose.Email para .NET, filtr
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Com esses recursos e conhecimento, você estará bem equipado para implementar soluções eficientes de filtragem de compromissos usando o Aspose.Email para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

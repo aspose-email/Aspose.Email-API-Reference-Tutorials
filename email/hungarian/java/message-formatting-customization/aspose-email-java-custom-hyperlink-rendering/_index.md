@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Egyéni hiperhivatkozás-megjelenítés Java e-mailekben az Aspose.Email használatával
 
 ## Bevezetés
@@ -179,11 +174,3 @@ Készen állsz, hogy továbbfejlesszd a képességeidet? Fedezd fel az Aspose.Em
 - **Ingyenes próbaverzió**: [Aspose e-mail ingyenes próbaverziók](https://releases.aspose.com/email/java/)
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose e-mail közösség](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

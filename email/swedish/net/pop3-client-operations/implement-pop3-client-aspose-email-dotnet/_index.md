@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man implementerar en POP3-klient i .NET med hjälp av Aspose.Email
 
 ## Introduktion
@@ -178,11 +173,3 @@ Grattis! Du har konfigurerat en POP3-klientanslutning och lärt dig hur du hämt
    - Ja, bara uppdatera `host` variabel som matchar din leverantörs POP3-serveradress.
 4. **Vilka säkerhetsåtgärder bör jag tänka på när jag använder Aspose.Email för att hämta e-post?**
    - Säkerställ alltid säkra anslutningar och hantera känsliga uppgifter som lösenord ansvarsfullt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

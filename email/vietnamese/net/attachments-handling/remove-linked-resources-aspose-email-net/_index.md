@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách xóa tài nguyên được liên kết khỏi nội dung tin nhắn email bằng Aspose.Email .NET
 
 ## Giới thiệu
@@ -34,7 +29,6 @@ Trước khi bắt đầu, hãy đảm bảo bạn có:
 ### Thư viện và phiên bản bắt buộc
 - **Aspose.Email cho .NET**: Khuyến nghị sử dụng phiên bản 21.11 trở lên.
   
-
 ### Yêu cầu thiết lập môi trường
 - Môi trường phát triển có cài đặt .NET (ví dụ: Visual Studio).
 - Kiến thức cơ bản về lập trình C#.
@@ -146,11 +140,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã biết cách xóa tài ng
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Chúng tôi hy vọng hướng dẫn này hữu ích. Hãy thoải mái tìm hiểu các tài nguyên và tài liệu để biết hướng dẫn chi tiết hơn về cách sử dụng Aspose.Email với .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Panduan Lengkap Manajemen Pesan Email IMAP di Java dengan Aspose.Email
 
 Dalam lingkungan digital saat ini, mengelola email secara efisien melalui pemrograman sangatlah penting bagi pengembang dan pebisnis. Mengotomatiskan alur kerja email atau mengintegrasikan fungsi email ke dalam aplikasi memerlukan alat yang canggih. Panduan ini menyediakan panduan menyeluruh tentang penggunaan Aspose.Email untuk Java guna membuat, mengelola, dan berinteraksi dengan folder IMAP.
@@ -216,11 +211,3 @@ Panduan ini membahas cara menggunakan Aspose.Email untuk Java guna mengelola pes
    - Terapkan pemrosesan batch dan optimalkan penggunaan kembali koneksi.
 5. **Apakah Aspose.Email cocok untuk aplikasi perusahaan?**
    - Ya, ini dirancang untuk disesuaikan dengan kebutuhan bisnis dan mendukung berbagai fitur canggih.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange üzenetek integrálása és megjelenítése az Aspose.Email for Java használatával
 
 ## Bevezetés
@@ -172,11 +167,3 @@ A5: Optimalizálja a kódját az erőforrások hatékony kezelésével, példáu
 - **Ingyenes próbaverzió:** [Aspose e-mail letöltések](https://releases.aspose.com/email/java/)
 - **Ideiglenes engedély:** [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Fórum](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

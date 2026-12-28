@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como configurar um cliente SMTP com Aspose.Email para Java: guia passo a passo
 
 No cenário digital atual, a capacidade de enviar e-mails programaticamente é essencial para diversas aplicações, como notificações de clientes e sistemas de relatórios automatizados. Este guia simplifica a configuração de um cliente de e-mail confiável e seguro usando o Aspose.Email para Java.
@@ -196,11 +191,3 @@ Visite o [Documentação Aspose](https://reference.aspose.com/email/java/) para 
 - **Teste grátis**: Comece seu teste gratuito aqui: [Teste gratuito do Aspose](https://releases.aspose.com/email/java/)
 - **Licença Temporária**: Solicite uma licença temporária de [Licença Temporária Aspose](https://purchase.aspose.com/temporary-license/)
 - **Fórum de Suporte**: Participe das discussões no [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

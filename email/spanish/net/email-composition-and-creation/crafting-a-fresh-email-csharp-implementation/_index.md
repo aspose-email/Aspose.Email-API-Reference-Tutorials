@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creación de un nuevo correo electrónico: implementación en C#
 
-
 En el mundo de la comunicación moderna, el correo electrónico sigue siendo un método de correspondencia fundamental. Crear y enviar correos electrónicos programáticamente puede agilizar considerablemente diversos procesos empresariales, como el envío de notificaciones transaccionales, campañas de marketing y más. En este artículo, exploraremos cómo crear un correo electrónico nuevo en C# con la ayuda de la biblioteca Aspose.Email para .NET. Lo explicaremos paso a paso, desde la configuración del entorno hasta el envío del correo electrónico, con ejemplos de código fuente.
-
 
 ## Prerrequisitos
 
@@ -114,11 +106,3 @@ Sí, puedes adjuntar archivos fácilmente a tus correos electrónicos usando el 
 ### ¿Puedo enviar correos electrónicos con formato HTML utilizando Aspose.Email?
 
 ¡Por supuesto! Puedes crear y enviar correos electrónicos con formato HTML usando `HtmlBody` propiedad de la `MailMessage` Clase. Esto le permite incluir contenido enriquecido y estilo en sus correos electrónicos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

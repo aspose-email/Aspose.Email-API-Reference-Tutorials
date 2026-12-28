@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET'te E-posta Yönetiminde Ustalaşın: EML Dosyalarını İçe Aktarın ve Aspose.Email ile SMTP'yi Yapılandırın
 
 ## giriiş
@@ -161,11 +156,3 @@ A5: Kesinlikle. `MailMessage` sınıf, konu satırlarını, alıcıları, gövde
 - **Destek**: [Aspose E-posta Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kılavuz, Aspose.Email for .NET kullanarak e-posta dosyalarını yönetmeye ve SMTP istemcilerini yapılandırmaya başlamak için gereken tüm araçları ve bilgileri sağlar. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

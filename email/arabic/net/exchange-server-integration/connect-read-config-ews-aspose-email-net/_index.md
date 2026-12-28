@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية الاتصال وقراءة التكوينات من خدمات Exchange Web Services باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -196,11 +191,3 @@ UserConfigurationName userConfigName = new UserConfigurationName("inbox.config")
 - **شراء**:شراء ترخيص للميزات الكاملة على [صفحة الشراء](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**:ابدأ بالتجربة باستخدام النسخة التجريبية المجانية المتوفرة على [تنزيلات Aspose](https://releases.aspose.com/email/net/)
 - **رخصة مؤقتة**:احصل على واحدة لإجراء اختبارات أكثر شمولاً من موقع Aspose على الويب
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

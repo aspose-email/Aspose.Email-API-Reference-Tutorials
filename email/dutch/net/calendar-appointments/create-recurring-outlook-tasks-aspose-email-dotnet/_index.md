@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een terugkerende taak maken en opslaan met Aspose.Email voor .NET
 
 ## Invoering
@@ -197,11 +192,3 @@ Volgende stappen kunnen bestaan uit het verkennen van geavanceerdere functies, z
 - **Ondersteuningsforum**: [Aspose-gemeenschap](https://forum.aspose.com/c/email/10)
 
 Experimenteer gerust met de code en pas deze aan je specifieke behoeften aan. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

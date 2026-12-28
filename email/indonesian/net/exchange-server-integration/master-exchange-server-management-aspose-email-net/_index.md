@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Koneksi Exchange Server dan Manajemen Folder dengan Aspose.Email .NET
 
 ## Perkenalan
@@ -211,11 +206,3 @@ Siap untuk melangkah ke tahap berikutnya? Coba terapkan solusi ini di lingkungan
 - **Unduh**: [Rilis Aspose.Email](https://releases.aspose.com/email/net/)
 - **Pembelian**: [Beli Aspose.Email](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**: [Uji Coba Gratis Aspose.Email](https://www.aspose.com/purchase/pricing.aspx?id=119)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

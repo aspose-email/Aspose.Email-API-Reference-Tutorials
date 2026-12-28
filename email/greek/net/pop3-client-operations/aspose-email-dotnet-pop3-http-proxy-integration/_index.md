@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πρόσβαση σε γραμματοκιβώτια POP3 μέσω διακομιστή μεσολάβησης HTTP χρησιμοποιώντας το Aspose.Email για .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -164,11 +159,3 @@ fine
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
 
 Ενσωματώνοντας τις πληροφορίες και τα αποσπάσματα κώδικα από αυτόν τον οδηγό, μπορείτε να εφαρμόσετε αποτελεσματικά την πρόσβαση POP3 μέσω HTTP Proxy στις εφαρμογές .NET σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

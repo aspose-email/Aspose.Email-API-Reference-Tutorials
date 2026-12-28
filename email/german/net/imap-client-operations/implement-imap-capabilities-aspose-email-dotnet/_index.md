@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Abrufen von IMAP-Funktionen mit Aspose.Email für .NET: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -139,11 +134,3 @@ Bereit loszulegen? Versuchen Sie, diese Schritte in Ihrem nächsten Projekt umzu
 - [Kostenlose Testversion und temporäre Lizenz](https://releases.aspose.com/email/net/)
 
 Weitere Unterstützung erhalten Sie im Aspose-Supportforum unter [Aspose Forum](https://forum.aspose.com/c/email/10). Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

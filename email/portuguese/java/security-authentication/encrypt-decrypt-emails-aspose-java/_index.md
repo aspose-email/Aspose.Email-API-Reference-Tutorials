@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criptografar e descriptografar e-mails com Aspose.Email para Java
 
 ## Introdução
@@ -228,11 +223,3 @@ Seguir essas práticas recomendadas pode ajudar a manter o desempenho ideal ao u
 Neste tutorial, você aprendeu a criptografar e descriptografar mensagens de e-mail com o Aspose.Email para Java. Você explorou o processo de configuração, etapas detalhadas de implementação, aplicações práticas e considerações de desempenho. 
 
 Para aprimorar ainda mais suas habilidades, tente integrar essas funcionalidades em um aplicativo do mundo real ou explore recursos adicionais fornecidos pelo Aspose.Email para Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Inline-bijlagen uit MSG-bestanden extraheren met Aspose.Email voor .NET
 
 ## Invoering
@@ -179,11 +174,3 @@ A: Overweeg het gebruik van asynchrone methoden en optimaliseer de logica voor u
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Door deze tutorial te volgen, hebt u een krachtige tool ontgrendeld voor het beheren van e-mailgegevens in uw .NET-applicaties. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

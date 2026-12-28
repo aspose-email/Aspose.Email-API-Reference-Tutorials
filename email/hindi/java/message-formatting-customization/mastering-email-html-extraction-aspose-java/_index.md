@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Email का उपयोग करके ईमेल से HTML बॉडी टेक्स्ट निकालना
 
 आज के डिजिटल युग में, ईमेल से जानकारी को कुशलतापूर्वक निकालना उन व्यवसायों के लिए महत्वपूर्ण है जो मूल्यवान डेटा का लाभ उठाना चाहते हैं। यह ट्यूटोरियल आपको जावा के लिए Aspose.Email का उपयोग करने के बारे में मार्गदर्शन करेगा - एक शक्तिशाली लाइब्रेरी - URL के साथ या बिना ईमेल से HTML बॉडी टेक्स्ट निकालने के लिए। चाहे वह विश्लेषण के लिए ईमेल सामग्री को साफ करना हो या अनावश्यक लिंक को फ़िल्टर करना हो, यह कौशल आपके ईमेल प्रोसेसिंग वर्कफ़्लो को महत्वपूर्ण रूप से बढ़ा सकता है।
@@ -163,11 +158,3 @@ Aspose.Email का उपयोग करते समय इष्टतम �
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for Java के साथ अपनी ईमेल प्रसंस्करण यात्रा शुरू करें और डेटा निष्कर्षण और विश्लेषण में नई संभावनाओं को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

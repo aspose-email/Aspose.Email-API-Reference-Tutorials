@@ -69,10 +69,6 @@ url: /vi/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc nhiều sự kiện lịch từ tệp ics với aspose email java ics
 
 ## Giới thiệu
@@ -256,10 +252,3 @@ Bây giờ bạn đã có một phương pháp vững chắc, sẵn sàng cho s�
 - [Tạo tệp .ics Java – Tạo lời mời lịch với Aspose.Email for Java – Hướng dẫn đầy đủ](/email/java/)
 - [Làm chủ các sự kiện lịch Aspose Email Java](/email/java/calendar-appointments/master-aspose-email-java-calendar-events/)
 - [Aspose Email Java Đặt trạng thái người tham gia và ghi Ics](/email/java/calendar-appointments/aspose-email-java-set-participant-status-write-ics/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

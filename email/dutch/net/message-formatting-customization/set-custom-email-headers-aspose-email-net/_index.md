@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aangepaste e-mailheaders instellen met Aspose.Email voor .NET: een complete handleiding
 
 ## Invoering
@@ -172,11 +167,3 @@ A: Absoluut! Je kunt bijlagen toevoegen met behulp van de `Attachments.Add()` me
 - **Steun**: [Aspose E-mail Forum](https://forum.aspose.com/c/email/10)
 
 Met deze handleiding bent u goed toegerust om aangepaste e-mailheaders te gebruiken met Aspose.Email voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

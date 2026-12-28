@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 偵測 TNEF 格式郵件：綜合指南
 
 ## 介紹
@@ -169,11 +164,3 @@ TNEF 是 Microsoft Outlook 用於儲存富文本格式的一種格式。檢測�
 - **購買**： [立即購買](https://purchase.aspose.com/buy)
 - **免費試用**： [免費試用 Aspose.Email](https://releases.aspose.com/email/net/)
 - **臨時執照**： [在此申請](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

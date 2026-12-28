@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtrisez la gestion des e-mails avec Aspose.Email .NET : créez, ajoutez et gérez des indicateurs personnalisés dans les boîtes aux lettres IMAP.
 
 Dans le monde numérique actuel, en constante évolution, gérer efficacement ses e-mails via un serveur IMAP est crucial pour les particuliers comme pour les entreprises. Ce tutoriel vous explique comment exploiter la puissance d'Aspose.Email pour .NET pour créer, ajouter et gérer des indicateurs personnalisés dans les e-mails d'une boîte aux lettres IMAP. Qu'il s'agisse d'automatiser votre flux de travail ou d'assurer une communication fluide, ce guide fournit des étapes complètes et des exemples pratiques.
@@ -206,11 +201,3 @@ A5 : Visitez le [Documentation Aspose.Email .NET](https://reference.aspose.com/e
 - **Forum d'assistance**: [Assistance par e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Lancez-vous dans votre voyage vers la maîtrise de la gestion des e-mails avec Aspose.Email pour .NET et transformez la façon dont vous gérez les e-mails dans votre organisation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

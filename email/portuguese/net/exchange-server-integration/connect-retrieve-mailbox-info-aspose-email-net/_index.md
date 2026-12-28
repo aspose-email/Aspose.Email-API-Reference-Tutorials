@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como conectar e recuperar informações de caixa de correio usando Aspose.Email .NET
 
 ## Introdução
@@ -156,11 +151,3 @@ Para explorar mais, considere explorar recursos adicionais oferecidos pelo Aspos
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
 
 Comece a implementar suas soluções de gerenciamento de e-mail com o Aspose.Email .NET hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

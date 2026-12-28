@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak MAPI Mesajlarını MHTML Olarak Yükleme ve Kaydetme
 
 ## giriiş
@@ -172,11 +167,3 @@ Bu eğitimde, MAPI mesajlarını dosyalardan nasıl yükleyeceğinizi ve bunlar�
    - Büyük dosyaları okurken/yazarken akış gibi hafızayı verimli kullanan teknikleri kullanın.
 4. **Bu özelliği bir web uygulamasına entegre edebilir miyim?**
    - Kesinlikle! Bu işlevsellik, e-posta yönetimi özellikleri gerektiren web uygulamaları için idealdir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

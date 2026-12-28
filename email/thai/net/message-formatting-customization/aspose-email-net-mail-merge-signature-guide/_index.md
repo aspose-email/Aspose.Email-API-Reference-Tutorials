@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการใช้ Aspose.Email .NET Mail Merge พร้อมคำแนะนำลายเซ็น
 
 ในภูมิทัศน์ดิจิทัลที่มีการแข่งขันสูง การส่งอีเมลส่วนบุคคลในระดับขนาดใหญ่ถือเป็นสิ่งสำคัญสำหรับธุรกิจที่ต้องการเพิ่มการมีส่วนร่วมของลูกค้าและปรับปรุงการสื่อสาร ด้วย Aspose.Email สำหรับ .NET คุณสามารถทำให้การดำเนินการผสานจดหมายเป็นแบบอัตโนมัติโดยใช้กลไกเทมเพลตลายเซ็น บทช่วยสอนนี้จะแนะนำคุณตลอดกระบวนการสร้างระบบอัตโนมัติอีเมลที่มีประสิทธิภาพซึ่งปรับแต่งข้อความได้อย่างง่ายดาย
@@ -182,11 +177,3 @@ static object GetSignature(object[] args)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 การนำฟังก์ชันผสานจดหมายกับลายเซ็นของ Aspose.Email มาใช้ไม่เพียงแต่ช่วยประหยัดเวลาเท่านั้น แต่ยังช่วยให้การสื่อสารทางอีเมลของคุณมีความสอดคล้องและเป็นส่วนตัวมากยิ่งขึ้นอีกด้วย ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

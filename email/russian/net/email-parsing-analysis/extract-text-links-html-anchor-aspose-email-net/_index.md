@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как извлечь текст и ссылки из HTML-тегов привязки с помощью Aspose.Email для .NET
 
 ## Введение
@@ -182,11 +177,3 @@ Console.WriteLine(plainText); // Вывод: Пример
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Следуя этому руководству, вы вооружились знаниями для эффективного извлечения и управления данными гиперссылок в приложениях .NET с помощью Aspose.Email для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

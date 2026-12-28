@@ -63,11 +63,6 @@ url: /fr/java/calendar-appointments/create-draft-email-appointment-java-aspose/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Générer un fichier ics Java et des rendez‑vous brouillons avec Aspose
 
 ## Introduction
@@ -255,12 +250,3 @@ R : Consultez la documentation officielle sur la [page de documentation d’As
 - [Comment lire plusieurs événements de calendrier à partir d’un fichier ICS en utilisant Aspose.Email en Java](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [Créer une invitation de partage de calendrier avec Aspose.Email pour Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [Comment extraire les éléments du calendrier Outlook vers un fichier ICS en utilisant Aspose.Email pour Java](/email/java/calendar-appointments/extract-outlook-calendar-to-ics-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

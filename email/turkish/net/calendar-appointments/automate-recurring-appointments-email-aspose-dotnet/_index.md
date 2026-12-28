@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak E-posta ile Tekrarlayan Randevuları Otomatikleştirin ve Gönderin
 
 ## giriiş
@@ -180,11 +175,3 @@ Aspose.Email'in daha fazla özelliğini keşfetmek için şu adımları izleyin:
 - [Ücretsiz Deneme Sürümü](https://releases.aspose.com/email/net/)
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

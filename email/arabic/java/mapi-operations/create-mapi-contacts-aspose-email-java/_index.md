@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء جهات اتصال MAPI في Java باستخدام Aspose.Email: دليل خطوة بخطوة
 
 ## مقدمة
@@ -178,11 +173,3 @@ public static void createPstAndAddContacts(MapiContact[] contacts) {
 1. **أنظمة إدارة علاقات العملاء:** أتمتة إنشاء جهات الاتصال في برنامج إدارة علاقات العملاء.
 2. **عملاء البريد الإلكتروني:** قم بتعزيز عملاء البريد الإلكتروني من خلال دمج ميزات إدارة جهات الاتصال القوية.
 3. **مزامنة دفتر العناوين:** استخدم هذه الوظيفة لمزامنة جهات الاتصال عبر منصات وأجهزة مختلفة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

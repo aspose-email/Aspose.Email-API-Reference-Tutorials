@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # دليل C# - حفظ البريد الإلكتروني كملف MHTML
-
 
 ## مقدمة لحفظ البريد الإلكتروني كملف MHTML
 
@@ -113,11 +106,3 @@ foreach (var attachment in message.Attachments)
 ### هل هناك أي رسوم ترخيص مرتبطة باستخدام Aspose.Email لـ .NET؟
 
 نعم، Aspose.Email مكتبة تجارية. يمكنك العثور على معلومات مفصلة حول الترخيص والأسعار على [موقع Aspose.Email](https://www.aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

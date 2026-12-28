@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man validerar e-postadresser med Aspose.Email för .NET: En omfattande guide
 
 ## Introduktion
@@ -162,11 +157,3 @@ Redo att omsätta detta i praktiken? Börja med att testa en enkel implementerin
 - **Stöd**: [Aspose e-postforum](https://forum.aspose.com/c/email/10)
 
 Den här guiden ger dig verktygen för att effektivt implementera och utnyttja e-postvalidering i dina .NET-applikationer med Aspose.Email. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

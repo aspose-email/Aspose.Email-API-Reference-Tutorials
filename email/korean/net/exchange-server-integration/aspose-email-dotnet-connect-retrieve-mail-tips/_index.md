@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server 통합을 위한 Aspose.Email .NET에서 메일 팁 연결 및 검색 가이드
 
 기업 이메일을 효율적으로 관리하는 것은 기업에 매우 중요합니다. Aspose.Email .NET을 사용하여 Exchange 서버에 연결하고 메일 팁을 가져오면 이메일 시스템의 효율성을 크게 향상시킬 수 있습니다. 이 튜토리얼에서는 이메일 알림 처리 과정을 안내하여 더욱 효율적인 이메일 알림 관리 방법을 제공합니다.
@@ -191,11 +186,3 @@ Aspose.Email .NET을 사용하여 Exchange Server에 연결하고 메일 팁을 
 4. **Aspose.Email for .NET 패키지를 어떻게 업데이트할 수 있나요?**
    - NuGet 패키지 관리자나 CLI 명령을 사용하여 라이브러리의 최신 버전을 가져옵니다.
 5. **n에서 메일 팁을 사용할 수 있는 방법이 있나요?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

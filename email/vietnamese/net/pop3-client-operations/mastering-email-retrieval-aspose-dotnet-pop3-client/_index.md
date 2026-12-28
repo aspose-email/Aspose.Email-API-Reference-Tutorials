@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thu thập Email chính bằng Aspose.Email .NET & POP3: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -200,11 +195,3 @@ Bạn đã sẵn sàng triển khai giải pháp này chưa? Hãy bắt đầu v
 - **Dùng thử miễn phí:** [Hãy thử Aspose.Email](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời:** [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

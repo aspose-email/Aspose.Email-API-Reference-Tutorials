@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So laden und zeigen Sie E-Mail-Anhänge mit Aspose.Email für .NET an
 
 ## Einführung
@@ -136,11 +131,3 @@ Um die Möglichkeiten von Aspose.Email weiter zu erkunden, sollten Sie sich mit 
 - [Support-Forum](https://forum.aspose.com/c/email/10)
 
 Entdecken Sie diese Ressourcen, um Ihr Wissen und Ihre Fähigkeiten mit Aspose.Email für .NET weiter zu erweitern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

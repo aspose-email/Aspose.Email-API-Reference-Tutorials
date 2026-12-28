@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία και ρύθμιση παραμέτρων MapiTasks χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -144,11 +139,3 @@ A5: Χρησιμοποιήστε API ή λειτουργίες εξαγωγής/
 - **Φόρουμ υποστήριξης:** [Γίνετε μέλος της κοινότητας ηλεκτρονικού ταχυδρομείου Aspose](https://forum.aspose.com/c/email/10)
 
 Η υλοποίηση εργασιών με το Aspose.Email για .NET μπορεί να βελτιώσει την παραγωγικότητά σας στις λύσεις. Βυθιστείτε σε αυτό το ισχυρό εργαλείο και εξερευνήστε πλήρως τις δυνατότητές του σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 连接和管理 Exchange Server 上的电子邮件
 
 在当今快节奏的数字世界中，高效地管理电子邮件对企业和个人都至关重要。随着在 Microsoft Exchange 服务器上自动化电子邮件管理任务的需求日益增长，开发人员在以编程方式连接这些服务器时经常面临挑战。本指南将向您展示如何使用 Aspose.Email for .NET（一个旨在简化电子邮件操作的强大库）与 Exchange 服务器无缝集成。
@@ -192,11 +187,3 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
    - 除了 EML，Aspose.Email 还支持 MSG、MHTML 等各种格式。
 4. **是否支持不同版本的 Exchange Server？**
    - 是的，Aspose.Email 与多个版本的 Microsoft Exchange Server 兼容。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

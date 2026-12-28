@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment connecter et gérer des boîtes aux lettres Exchange avec Aspose.Email pour .NET
 
 ## Introduction
@@ -195,11 +190,3 @@ A5 : L'essai gratuit offre des fonctionnalités limitées. Pour accéder à tou
 - **Télécharger**: [Dernière version sur GitHub](https://releases.aspose.com/email/net/)
 - **Achat**: [Acheter une licence](https://purchase.aspose.com/buy)
 - **Essai gratuit**: [Essayez Aspose.Email](https://downloads.aspose.com/email-net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

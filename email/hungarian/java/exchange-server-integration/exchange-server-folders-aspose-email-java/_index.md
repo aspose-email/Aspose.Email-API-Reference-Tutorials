@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server mappák kezelése az Aspose.Email for Java segítségével
 
 ## Bevezetés
@@ -172,11 +167,3 @@ Fedezzen fel további funkciókat a következő helyen: [Aspose e-mail Java doku
 - **Ingyenes próbaverzió**: [Próbálja ki az Aspose Emailt ingyen](https://releases.aspose.com/email/java/)
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum - E-mail szekció](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

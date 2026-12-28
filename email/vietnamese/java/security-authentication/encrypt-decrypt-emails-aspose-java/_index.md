@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách mã hóa và giải mã email bằng Aspose.Email cho Java
 
 ## Giới thiệu
@@ -228,11 +223,3 @@ Việc thực hiện các biện pháp tốt nhất này có thể giúp duy tr�
 Trong hướng dẫn này, bạn đã học cách mã hóa và giải mã email bằng Aspose.Email for Java. Bạn đã khám phá quy trình thiết lập, các bước triển khai chi tiết, ứng dụng thực tế và cân nhắc về hiệu suất. 
 
 Để nâng cao hơn nữa kỹ năng của bạn, hãy thử tích hợp các chức năng này vào ứng dụng thực tế hoặc khám phá các tính năng bổ sung do Aspose.Email for Java cung cấp.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

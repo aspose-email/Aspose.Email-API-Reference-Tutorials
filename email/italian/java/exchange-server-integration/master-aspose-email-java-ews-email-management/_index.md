@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Email Java: gestione efficiente della posta elettronica con EWS
 
 ## Introduzione
@@ -184,11 +179,3 @@ In questo tutorial, hai imparato come connetterti ai servizi Web di Microsoft Ex
 - Prova gratuita: [Licenza temporanea e prove](https://releases.aspose.com/email/java/)
 - Licenza temporanea: [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - Supporto: [Forum Aspose](https://forum.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

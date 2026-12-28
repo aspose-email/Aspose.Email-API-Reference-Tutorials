@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 實現每日重複模式
 
 ## 介紹
@@ -54,11 +49,3 @@ Install-Package Aspose.Email
 
 **NuGet 套件管理器 UI：**
 - 在 Visual Studio 中開啟 NuGet 套件管理器，搜尋「Aspose.Email\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

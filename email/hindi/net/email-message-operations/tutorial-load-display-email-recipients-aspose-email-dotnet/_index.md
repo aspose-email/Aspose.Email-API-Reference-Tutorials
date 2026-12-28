@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके ईमेल प्राप्तकर्ताओं को लोड और प्रदर्शित करें
 ## परिचय
 आज की डिजिटल दुनिया में, ईमेल डेटा को प्रभावी ढंग से प्रबंधित करना व्यवसायों और डेवलपर्स के लिए आवश्यक है। चाहे आप कोई आंतरिक उपकरण विकसित कर रहे हों या ईमेल वर्कफ़्लो को स्वचालित कर रहे हों, ईमेल से प्राप्तकर्ता की जानकारी निकालना और प्रदर्शित करना उत्पादकता को बढ़ा सकता है। यह व्यापक मार्गदर्शिका आपको ईमेल संदेश लोड करने और उसके प्राप्तकर्ताओं का विवरण प्रदर्शित करने के लिए .NET के लिए Aspose.Email का उपयोग करने के बारे में बताएगी।
@@ -131,11 +126,3 @@ foreach (MapiRecipient recip in message.Recipients)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच**: [Aspose ईमेल समर्थन](https://forum.aspose.com/c/email/10)
 हमें उम्मीद है कि यह गाइड ईमेल प्राप्तकर्ता जानकारी को प्रबंधित करने के लिए .NET के लिए Aspose.Email का उपयोग करने के तरीके को प्रदर्शित करने में सहायक रही है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

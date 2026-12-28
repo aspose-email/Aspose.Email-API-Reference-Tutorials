@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебные пособия по почтовому клиенту IMAP для Aspose.Email Java
 
 Наши руководства по клиенту IMAP демонстрируют, как работать с почтовыми серверами с использованием протокола IMAP в Aspose.Email для Java. Эти практические руководства пошагово описывают подключение к серверам IMAP, просмотр папок, получение сообщений, управление элементами почтового ящика и реализацию расширенных операций поиска и фильтрации. Каждое руководство включает подробные примеры кода Java для распространенных сценариев IMAP, помогая вам создавать приложения с мощными возможностями почтового клиента, которые эффективно взаимодействуют с почтовыми серверами IMAP.
@@ -96,11 +91,3 @@
 - [Форум Aspose.Email](https://forum.aspose.com/c/email)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

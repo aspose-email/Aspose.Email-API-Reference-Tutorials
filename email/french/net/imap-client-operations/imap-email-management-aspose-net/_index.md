@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la gestion des e-mails IMAP avec Aspose.Email .NET : connexion et récupération des informations de boîte aux lettres
 
 ## Introduction
@@ -166,11 +161,3 @@ Prêt à aller plus loin ? Essayez d'implémenter ces solutions dans vos projet
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
 
 En explorant ces ressources, vous pouvez approfondir les capacités d’Aspose.Email et exploiter tout son potentiel dans vos solutions de gestion de messagerie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

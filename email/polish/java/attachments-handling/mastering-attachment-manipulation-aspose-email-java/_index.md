@@ -50,10 +50,6 @@ url: /pl/java/attachments-handling/mastering-attachment-manipulation-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wstawianie i zamienianie załączników MSG przy użyciu Aspose.Email Java: kompleksowy przewodnik
 
 Przepływy e‑mailowe oparte na plikach Outlook *.MSG* często wymagają programowego sterowania osadzonymi załącznikami. Niezależnie od tego, czy tworzysz zautomatyzowaną usługę archiwizacji, czy generator wiadomości zgodny z wymogami prawnymi, **jak wstawić załącznik** oraz **jak zamienić załącznik** to niezbędne umiejętności. Ten samouczek pokazuje krok po kroku, jak dodać nowy załącznik i wymienić istniejący przy użyciu Aspose.Email dla Javy, podkreślając scenariusze z życia, wskazówki dotyczące wydajności i typowe pułapki.
@@ -289,11 +285,3 @@ Aby pogłębić wiedzę, spróbuj dołączać różne formaty e‑maili i przejr
 - [How to extract attachments from msg files using Aspose.Email for Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
 - [Automate Outlook MSG Creation in Java with Aspose.Email: A Complete Guide](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
 - [How to Load and Parse Outlook MSG Files Using Aspose.Email for Java: A Comprehensive Guide](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

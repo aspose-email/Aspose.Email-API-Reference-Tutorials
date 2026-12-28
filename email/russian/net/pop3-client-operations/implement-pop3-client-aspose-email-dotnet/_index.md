@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как реализовать POP3-клиент в .NET с помощью Aspose.Email
 
 ## Введение
@@ -178,11 +173,3 @@ finally
    - Да, просто обновите `host` переменная, соответствующая адресу POP3-сервера вашего провайдера.
 4. **Какие меры безопасности следует учитывать при использовании Aspose.Email для загрузки электронных писем?**
    - Всегда обеспечивайте безопасность подключений и ответственно обращайтесь с конфиденциальными данными, такими как пароли.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

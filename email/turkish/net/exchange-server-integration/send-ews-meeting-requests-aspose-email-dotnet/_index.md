@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET Kullanarak EWS Toplantı İstekleri Gönderme: Geliştiricinin Kılavuzu
 
 ## giriiş
@@ -75,11 +70,3 @@ EWS üzerinden toplantı talebi oluşturma ve gönderme, bir randevu oluşturmay
 ```csharp
 // EWS istemcisini başlatın\IEWSClient istemci = EWSClient.GetEWSClient("https://outlook.office365.com/ews/exchange.asmx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

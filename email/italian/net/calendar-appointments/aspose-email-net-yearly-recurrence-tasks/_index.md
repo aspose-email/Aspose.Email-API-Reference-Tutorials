@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Email .NET: creazione di attività ricorrenti annuali
 
 Benvenuti alla guida completa sulla creazione di attività ricorrenti annuali utilizzando Aspose.Email per .NET. Questo tutorial è pensato sia per sviluppatori esperti che per principianti e fornisce istruzioni chiare ed esempi di codice per aiutarvi a implementare attività ricorrenti nelle vostre applicazioni.
@@ -168,11 +163,3 @@ Pronto a implementare questa soluzione? Provala nel tuo prossimo progetto!
 - **Licenza temporanea**: Richiedi qui [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 
 Sfrutta la potenza di Aspose.Email per .NET per semplificare i processi di gestione delle attività e migliorare la produttività delle tue applicazioni. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

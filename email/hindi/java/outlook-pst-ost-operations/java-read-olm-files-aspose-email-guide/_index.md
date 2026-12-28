@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा में महारत हासिल करना: Aspose.Email के साथ OLM फ़ाइलें पढ़ना - एक व्यापक गाइड
 
 ## परिचय
@@ -190,11 +185,3 @@ Aspose.Email लाइब्रेरी की आगे की कार्य
    - उचित अपवाद प्रबंधन और उपयोग सुनिश्चित करें `try-finally` संसाधनों का प्रभावी प्रबंधन करने के लिए ब्लॉकों की आवश्यकता होती है।
 5. **मैं मावेन में लाइब्रेरी संस्करण को कैसे अपडेट करूं?**
    - संशोधित करें `<version>` अपने टैग में `pom.xml` Aspose की नवीनतम उपलब्ध संस्करण संख्या वाली फ़ाइल [मावेन रिपोजिटरी](https://repository.aspose.com/webapp/#/artifacts/browse/tree/General/repo/com/aspose).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

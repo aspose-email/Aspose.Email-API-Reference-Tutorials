@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Δημιουργία email σε μορφή HTML με το Aspose.Email
-
 
 ## Εισαγωγή
 
@@ -128,13 +121,3 @@ public class HTMLFormattedEmail {
 Το Aspose.Email για Java προσφέρει λειτουργίες για τη διαχείριση ειδοποιήσεων κατάστασης παράδοσης email (DSN) και την παρακολούθηση της παράδοσης email. Μπορείτε να εφαρμόσετε λογική για την παρακολούθηση των ανοίγματος email, των εγκαταλείψεων και άλλων συμβάντων που σχετίζονται με την παράδοση.
 ### Πού μπορώ να βρω πρόσθετους πόρους και τεκμηρίωση για το Aspose.Email για Java;
 Μπορείτε να βρείτε ολοκληρωμένη τεκμηρίωση, εκπαιδευτικά βίντεο και παραδείγματα στη σελίδα τεκμηρίωσης του Aspose.Email για το Java API: [Τεκμηρίωση Aspose.Email για Java API](https://reference.aspose.com/email/java/)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

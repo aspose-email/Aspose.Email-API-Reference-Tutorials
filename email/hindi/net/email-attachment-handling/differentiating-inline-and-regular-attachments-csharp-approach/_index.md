@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # इनलाइन और नियमित अनुलग्नकों में अंतर - C# दृष्टिकोण
-
 
 ## इनलाइन और नियमित अनुलग्नकों में अंतर करने का परिचय - C# दृष्टिकोण
 
@@ -115,11 +108,3 @@ foreach (Attachment attachment in attachments)
 ### क्या मैं नियमित अनुलग्नकों को डिस्क पर किसी विशिष्ट स्थान पर सहेज सकता हूँ?
 
 बिल्कुल! आप नियमित अनुलग्नकों को डिस्क पर एक विशिष्ट स्थान पर सहेज सकते हैं `Save` अनुलग्नक ऑब्जेक्ट की विधि और वांछित फ़ाइल पथ प्रदान करना।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

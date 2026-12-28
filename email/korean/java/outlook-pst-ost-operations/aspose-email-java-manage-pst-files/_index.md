@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email을 사용하여 Outlook PST 파일을 만들고 관리하는 방법
 
 ## 소개
@@ -177,11 +172,3 @@ Aspose.Email for Java의 PST 관리 기능은 다양한 실제 시나리오에�
 - **무료 체험**: [Aspose 무료 체험판](https://releases.aspose.com/email/java/)
 - **임시 면허**: [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

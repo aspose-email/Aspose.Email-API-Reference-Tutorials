@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 修改 ICS 文件中的 ProdID
-
 
 如果您在 C# 应用程序中处理日历事件，则可能需要修改 ICS (iCalendar) 文件中的产品标识符 (ProdID)。ProdID 是 ICS 文件的重要组成部分，因为它标识了日历数据的来源。在本文中，我们将指导您使用 C# 并借助 Aspose.Email for .NET 更改 ICS 文件中的 ProdID。
 
@@ -94,11 +87,3 @@ ICS 文件中的 ProdID 是生成日历数据的软件或实体的标识符。�
 ### 4. 在哪里可以找到有关 Aspose.Email for .NET 的更多信息？
 
 有关 Aspose.Email for .NET 的全面文档、资源和详细信息，请访问 Aspose 网站。您还可以访问 API 参考以获取更深入的信息。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

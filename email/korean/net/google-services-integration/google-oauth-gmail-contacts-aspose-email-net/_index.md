@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Google OAuth 및 Gmail 연락처 통합
 
 ## 소개
@@ -177,11 +172,3 @@ A5: 탐색 [Aspose 문서](https://reference.aspose.com/email/net/) 포괄적인
 - **지원 포럼**: [Aspose 지원](https://forum.aspose.com/c/email/10)
 
 이 가이드를 따라 Aspose.Email을 사용하여 OAuth 토큰 검색 및 Gmail 연락처 업데이트를 .NET 애플리케이션에 효과적으로 통합할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách khởi tạo người dùng thử nghiệm Google trong .NET bằng Aspose.Email để tích hợp email liền mạch
 
 ## Giới thiệu
@@ -200,11 +195,3 @@ Bây giờ bạn đã biết cách thiết lập Aspose.Email cho .NET và khở
 - Ủng hộ: [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
 
 Hãy bắt đầu hành trình của bạn với Aspose.Email cho .NET ngay hôm nay và mở ra những khả năng mới trong tích hợp email!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

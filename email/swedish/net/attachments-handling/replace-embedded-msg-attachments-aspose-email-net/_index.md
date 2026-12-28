@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ersätter du inbäddade MSG-bilagor med Aspose.Email för .NET
 
 ## Introduktion
@@ -168,11 +163,3 @@ Redo att implementera den här lösningen? Gå till vår resurssektion och börj
 - [Supportforum](https://forum.aspose.com/c/email/10)
 
 Ge dig ut på din resa för att bemästra e-posthantering i .NET med Aspose.Email och ta dina applikationsutvecklingsfärdigheter till nästa nivå!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Felhasználó által létrehozott mappák lekérdezése és megjelenítése az Outlook PST-ben az Aspose.Email for Java használatával
 
 ## Bevezetés
@@ -179,11 +174,3 @@ Az Aspose.Email képességeinek további felfedezéséhez érdemes áttanulmány
 - Ingyenes próbaverzió: [Próbaverzió letöltése](https://releases.aspose.com/email/java/)
 
 Ezt az útmutatót követve kihasználhatod az Aspose.Email for Java erejét, hogy hatékonyabban kezelhesd az Outlook PST fájljaidat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

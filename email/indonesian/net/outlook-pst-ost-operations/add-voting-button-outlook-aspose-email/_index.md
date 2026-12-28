@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tambahkan Tombol Pemungutan Suara ke Email Outlook Menggunakan Aspose.Email .NET
 
 ## Perkenalan
@@ -165,11 +160,3 @@ Untuk bacaan dan alat lebih lanjut, kunjungi:
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Dengan sumber daya ini dan keterampilan baru Anda, Anda siap untuk meningkatkan komunikasi email Anda menggunakan Aspose.Email for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

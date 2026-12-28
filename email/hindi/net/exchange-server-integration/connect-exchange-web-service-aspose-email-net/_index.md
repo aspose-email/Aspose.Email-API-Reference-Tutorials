@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ Exchange वेब सेवा से कनेक्ट करना: एक व्यापक गाइड
 
 ## परिचय
@@ -194,11 +189,3 @@ client.Dispose();
    - बैच प्रोसेसिंग और अतुल्यकालिक संचालन का उपयोग करें।
 3. **क्या मैं एक्सचेंज सर्वर के विभिन्न संस्करणों से कनेक्ट हो सकता हूं?**
    - हां, Aspose.Email EWS के माध्यम से विभिन्न एक्सचेंज सर्वर संस्करणों का समर्थन करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

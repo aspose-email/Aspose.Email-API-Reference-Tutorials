@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a mala direta em Java: crie e-mails personalizados com Aspose.Email
 
 ## Introdução
@@ -225,11 +220,3 @@ Seguindo este tutorial, você aprendeu a configurar o Aspose.Email para Java e r
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
 
 Dê o próximo passo e comece a implementar soluções de e-mail personalizadas com o Aspose.Email para Java hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

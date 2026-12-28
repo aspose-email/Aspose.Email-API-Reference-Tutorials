@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dołączanie plików do wiadomości e-mail za pomocą Aspose.Email
 
 ## Wstęp
@@ -142,11 +136,3 @@ Jeśli masz więcej pytań lub potrzebujesz pomocy, skontaktuj się z nami.
 
 ### Czy istnieją ograniczenia rozmiaru załączników do wiadomości e-mail?
    Serwery i klienci poczty e-mail mogą mieć ograniczenia rozmiaru załączników. Upewnij się, że załączniki mieszczą się w dopuszczalnych granicach rozmiaru, aby uniknąć problemów z wysyłaniem lub odbieraniem wiadomości e-mail.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان جهات اتصال MAPI باستخدام Aspose.Email لـ Java
 
 ## مقدمة
@@ -223,11 +218,3 @@ MapiContact contactReadFromFile = MapiContact.fromVCard(dataDir + "microsoft.vcf
 
 ## موارد
 - **التوثيق**:استكشف الأدلة الشاملة على موقع الوثائق الرسمي لـ Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

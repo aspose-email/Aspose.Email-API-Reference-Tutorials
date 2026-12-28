@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando el formato de correo electrónico en Java con Aspose.Email: Texto personalizado y opciones HTML
 
 ## Introducción
@@ -170,11 +165,3 @@ Ahora que has aprendido a dar formato a las citas por correo electrónico con As
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
 
 ¡Con esta guía completa, está listo para aprovechar el poder de Aspose.Email para Java para formatear sus citas por correo electrónico como un profesional!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

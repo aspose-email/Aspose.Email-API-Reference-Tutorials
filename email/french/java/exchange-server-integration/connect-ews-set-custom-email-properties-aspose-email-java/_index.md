@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment se connecter à EWS et définir des propriétés de messagerie personnalisées avec Aspose.Email pour Java
 
 ## Introduction
@@ -186,11 +181,3 @@ Vous devriez maintenant maîtriser la connexion à EWS et la gestion des propri�
 ## Ressources
 - [Documentation](https://reference.aspose.com/email/java/)
 - [Télécharger Aspose.Email pour Java](https://releases.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create and Configure Email Messages Using Aspose.Email for Java
 
 ## Introduction
@@ -179,11 +174,3 @@ Explore more with these links:
 - **Support**: [Aspose Email Forum](https://forum.aspose.com/c/email/10)
 
 We hope this tutorial has been helpful. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Daftar Folder Publik di .NET Menggunakan Klien EWS Aspose.Email
 
 ## Perkenalan
@@ -175,11 +170,3 @@ Siap menerapkan solusi ini? Coba kode pada sistem Anda dan jelajahi kemungkinan 
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Mulailah mengelola folder publik Anda dengan mudah menggunakan Aspose.Email untuk .NET dan tingkatkan produktivitas Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

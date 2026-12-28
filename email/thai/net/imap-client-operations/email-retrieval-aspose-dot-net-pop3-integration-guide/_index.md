@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การเรียกค้นอีเมลอย่างเชี่ยวชาญด้วย Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์สำหรับการผสานรวม POP3
 
 ## การแนะนำ
@@ -166,11 +161,3 @@ A5: Aspose.Email ยังรองรับการรวม IMAP อีกด
 - **ดาวน์โหลด**:รับ Aspose.Email เวอร์ชันล่าสุดสำหรับ .NET จาก [หน้าเผยแพร่](https://releases.aspose.com/email/net/)
 - **ซื้อ**: ซื้อใบอนุญาตหรือรับทดลองใช้ฟรีได้ที่ [การซื้อ Aspose](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**ดาวน์โหลดและทดสอบ Aspose.Email สำหรับ .NET ด้วยลิงก์นี้: [ทดลองใช้งานฟรี](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

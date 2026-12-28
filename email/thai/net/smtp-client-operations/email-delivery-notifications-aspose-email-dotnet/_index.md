@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการส่งอีเมลพร้อมการแจ้งเตือนการจัดส่งโดยใช้ Aspose.Email .NET
 
 ## การแนะนำ
@@ -192,11 +187,3 @@ A5: ไม่มีข้อจำกัดโดยธรรมชาติภ�
 - **สนับสนุน**- [ฟอรั่มอีเมล์ Aspose](https://forum.aspose.com/c/email/10)
 
 เราหวังว่าคุณจะพบว่าบทช่วยสอนนี้มีประโยชน์ ขอให้สนุกกับการเขียนโค้ด และอย่าลังเลที่จะสำรวจฟังก์ชันอื่นๆ ที่นำเสนอโดย Aspose.Email .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

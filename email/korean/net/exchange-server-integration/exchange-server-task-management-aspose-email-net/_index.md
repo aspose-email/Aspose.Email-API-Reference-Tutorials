@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Exchange Server에서 마스터 작업 관리
 
 모든 비즈니스 환경에서 효과적인 작업 관리는 필수적이며, 특히 방대한 이메일 커뮤니케이션과 일정 관리를 처리할 때 더욱 그렇습니다. 이 종합 가이드에서는 Aspose.Email for .NET을 사용하여 Exchange 서버에서 작업 관리를 간소화하는 방법을 보여줍니다.
@@ -176,11 +171,3 @@ Exchange 서버에서 작업 목록을 검색하면 효율적으로 보고 관�
 - **무료 체험**무료 체험판을 통해 기능을 평가해보세요. [이 링크](https://releases.aspose.com/email/net/).
 - **임시 면허**: 장기 테스트를 위한 임시 라이센스를 얻으십시오. [여기](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 도움이 필요하신가요? Aspose 커뮤니티 포럼에 가입하시거나 지원팀에 직접 문의하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

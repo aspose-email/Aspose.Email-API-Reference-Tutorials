@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wdrożyć klienta POP3 w .NET przy użyciu Aspose.Email
 
 ## Wstęp
@@ -178,11 +173,3 @@ Gratulacje! Udało Ci się skonfigurować połączenie klienta POP3 i nauczyłe�
    - Tak, wystarczy zaktualizować `host` zmienna odpowiadająca adresowi serwera POP3 Twojego dostawcy.
 4. **Jakie środki bezpieczeństwa powinienem wziąć pod uwagę, korzystając z Aspose.Email do pobierania wiadomości e-mail?**
    - Zawsze upewniaj się, że połączenia są bezpieczne, i odpowiedzialnie obchodź się z poufnymi danymi, takimi jak hasła.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

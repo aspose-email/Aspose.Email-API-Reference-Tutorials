@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получение писем с помощью Aspose.Email для Java
-
 
 ## Получайте электронные письма без усилий
 
@@ -37,11 +30,3 @@ Aspose.Email для Java предлагает расширенные функц�
 Узнайте, как работать с протоколом IMAP в Aspose.Email для Java, чтобы эффективно управлять электронной почтой.
 ### [Обработка вложений электронной почты в Aspose.Email](./handling-email-attachments/)
 Узнайте, как обрабатывать вложения электронной почты в Aspose.Email для Java. Пошаговое руководство с исходным кодом и часто задаваемыми вопросами для эффективного управления вложениями электронной почты.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

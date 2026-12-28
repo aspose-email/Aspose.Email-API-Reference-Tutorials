@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان استرداد البريد الإلكتروني باستخدام Aspose.Email لـ .NET: دليلك الشامل لعميل IMAP والاستعلام
 
 ## مقدمة
@@ -218,11 +213,3 @@ Console.WriteLine($"Number of messages found: {messages.Count}");
    - استخدم معالجة الدفعات وهياكل الاستعلام الفعالة لإدارة الموارد بشكل فعال.
 4. **ما هي البدائل لـ Aspose.Email لاسترجاع البريد الإلكتروني في .NET؟**
    - خذ بعين الاعتبار المكتبات مثل MailKit أو System.Net.Mail، ولكن Aspose.Email يوفر وظائف أوسع.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

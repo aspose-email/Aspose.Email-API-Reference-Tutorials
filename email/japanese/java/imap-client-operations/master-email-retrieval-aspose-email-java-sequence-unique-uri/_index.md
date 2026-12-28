@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java でメール取得をマスターする: シーケンス番号と一意の URI の使用
 
 ## 導入
@@ -172,11 +167,3 @@ Aspose.Email Java を使用して電子メールの取得を実装すると、�
 2. **データ移行**電子メールの構造とメタデータを保持したまま、サーバーまたはプラットフォーム間で電子メールを転送します。
 3. **スパムフィルタリングシステム**電子メールを前処理して、ユーザーに届く前に不要なメッセージを識別し、フィルタリングします。
 4. **顧客サポートの自動化**顧客サポート プロセスを合理化するために、電子メールから必要なデータを抽出します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

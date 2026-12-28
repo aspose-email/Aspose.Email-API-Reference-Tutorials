@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET elsajátítása PST üzenetek kinyeréséhez: fejlesztői útmutató
 
 ## Bevezetés
@@ -212,11 +207,3 @@ V5: Igen, az Aspose.Email támogatja a titkosított PST-k megnyitását, ha rend
 - **Támogatás:** További segítségért látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Kezdje el felfedezni és bevezetni ezeket a funkciókat, hogy még ma korszerűsítse e-mail-kezelési folyamatait!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

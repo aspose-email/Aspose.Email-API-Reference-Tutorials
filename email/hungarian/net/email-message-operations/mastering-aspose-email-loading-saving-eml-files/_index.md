@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # EML fájlok betöltése és mentése az Aspose.Email for .NET segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -189,11 +184,3 @@ További kutatáshoz:
 - **Dokumentáció:** [Aspose Email .NET referencia](https://reference.aspose.com/email/net/)
 - **Letöltés:** [Legújabb kiadások](https://releases.aspose.com/email/net/)
 - **Vásárlás:** [Vásárolja meg az Aspose.Email .NET-hez alkalmazást]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 管理 Exchange Server 上的電子郵件
 
 ## 介紹
@@ -172,11 +167,3 @@ foreach (ExchangeMessagePageInfo pageCol in pages) {
 - **購買許可證：** 透過以下方式獲得永久許可證 [購買頁面](https://purchase。aspose.com/buy).
 - **免費試用：** 開始免費試用，評估功能 [免費試用](https://releases。aspose.com/email/net/).
 - **臨時執照：** 在評估期間申請臨時許可證以獲得完全存取權。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

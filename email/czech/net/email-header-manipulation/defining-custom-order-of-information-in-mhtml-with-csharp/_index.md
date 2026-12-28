@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definování vlastního pořadí informací v MHTML s C#
-
 
 oblasti správy e-mailů je možnost přizpůsobení pořadí informací v e-mailech MHTML cennou funkcí. Aspose.Email pro .NET nabízí robustní řešení, jak toho dosáhnout. V tomto článku vás krok za krokem provedeme celým procesem.
 
@@ -88,12 +81,3 @@ Pro úplnou dokumentaci a další podrobnosti můžete navštívit [Referenční
 ### 5. Kde najdu další zdroje a podporu pro Aspose.Email pro .NET?
 
 - Rozsáhlou dokumentaci, příklady kódu a podporu máte k dispozici na [Dokumentace k Aspose.Email pro .NET API](https://reference.aspose.com/email/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

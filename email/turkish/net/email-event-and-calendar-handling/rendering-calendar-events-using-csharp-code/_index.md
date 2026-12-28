@@ -7,15 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# Kodunu Kullanarak Takvim Etkinliklerini Oluşturma
-
-
 
 Günümüzün dijital çağında, takvim etkinliklerini verimli bir şekilde yönetmek hem işletmeler hem de bireyler için hayati önem taşımaktadır. Aspose.Email for .NET, takvim etkinlikleriyle çalışmak ve planlama ihtiyaçlarınızdan en iyi şekilde yararlanmak için güçlü bir araç seti sunar. Bu adım adım kılavuzda, Aspose.Email for .NET ile C# kodunu kullanarak takvim etkinliklerini işleme sürecinde size yol göstereceğiz.
 
@@ -98,11 +90,3 @@ Artık Aspose.Email for .NET'in gücünden yararlanarak takvim etkinliklerini so
    Evet, Aspose.Email e-posta gönderme, alma ve işleme dahil olmak üzere e-posta yönetimi için geniş bir özellik yelpazesi sunar.
 
 Keşfetmekten çekinmeyin [Aspose.Email API belgeleri](https://reference.aspose.com/email/net/) daha fazla ayrıntı ve gelişmiş kullanım senaryoları için. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

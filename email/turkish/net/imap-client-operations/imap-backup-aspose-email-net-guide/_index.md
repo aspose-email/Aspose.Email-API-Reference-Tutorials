@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile IMAP Yedeklemesi Nasıl Uygulanır: Geliştiricinin Kılavuzu
 
 ## giriiş
@@ -218,11 +213,3 @@ Bu kılavuzu takip ederek, Aspose.Email for .NET kullanarak bir IMAP sunucusuna 
 - **Destek Forumu:** [Aspose E-posta Desteği](https://forum.aspose.com/c/email/10)
 
 Bu güçlü e-posta yönetim yeteneklerini bugün .NET uygulamalarınızda uygulamaya başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

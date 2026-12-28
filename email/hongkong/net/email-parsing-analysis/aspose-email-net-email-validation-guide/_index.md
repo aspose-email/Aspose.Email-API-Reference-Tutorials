@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 驗證電子郵件地址：綜合指南
 
 ## 介紹
@@ -162,11 +157,3 @@ else
 - **支援**： [Aspose 電子郵件論壇](https://forum.aspose.com/c/email/10)
 
 本指南為您提供使用 Aspose.Email 在 .NET 應用程式中有效實現和利用電子郵件驗證的工具。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

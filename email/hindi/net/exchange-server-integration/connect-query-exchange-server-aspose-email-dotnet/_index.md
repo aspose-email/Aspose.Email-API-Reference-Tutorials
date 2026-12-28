@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके Exchange सर्वर से कैसे कनेक्ट और क्वेरी करें
 
 .NET के लिए Aspose.Email का उपयोग करके Exchange Web Service (EWS) से कनेक्ट करने के बारे में हमारी विस्तृत मार्गदर्शिका में आपका स्वागत है। यह ट्यूटोरियल ईमेल कार्यों को स्वचालित करने की चाह रखने वाले डेवलपर्स या सर्वर क्षमताओं को बढ़ाने के उद्देश्य से सिस्टम प्रशासकों के लिए एकदम सही है।
@@ -184,11 +179,3 @@ Aspose.Email के साथ अपनी यात्रा जारी र�
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 
 हमें उम्मीद है कि यह गाइड आपके लिए मददगार साबित होगी। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

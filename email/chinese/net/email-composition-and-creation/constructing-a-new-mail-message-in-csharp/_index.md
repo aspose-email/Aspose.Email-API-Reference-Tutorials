@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中构造新邮件消息
-
 
 您是否希望通过添加以编程方式发送电子邮件的功能来增强您的 C# 应用程序？借助 Aspose.Email for .NET 的强大功能，您可以将电子邮件功能无缝集成到您的应用程序中。在本分步指南中，我们将引导您完成使用 Aspose.Email for .NET 构建新邮件消息的过程，并附带源代码示例。
 
@@ -131,11 +124,3 @@ catch (Exception ex)
    您可以在 [Aspose.Email API 参考](https://reference。aspose.com/email/net/).
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

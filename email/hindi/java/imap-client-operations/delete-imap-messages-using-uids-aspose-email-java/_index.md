@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Email के साथ UID का उपयोग करके IMAP संदेशों का कुशलतापूर्वक विलोपन
 
 ## परिचय
@@ -211,11 +206,3 @@ client.commitDeletes();
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस](https://releases.aspose.com/email/java/)
 
 अधिक सहायता के लिए कृपया यहां जाएं [एस्पोज फोरम](https://forum.aspose.com/c/email/10) अन्य उपयोगकर्ताओं और विशेषज्ञों से जुड़ने के लिए। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 教學：如何使用 Aspose.Email 在 .NET 中載入 Outlook 範本文件
 
 ## 介紹
@@ -148,11 +143,3 @@ MailMessage message = MailMessage.Load(dataDir + "sample.oft");
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/email/10)
 
 掌握這些知識後，現在就可以使用 Aspose.Email 在 .NET 應用程式中有效地載入和管理 Outlook 範本了。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn toàn diện để kiểm tra bảo vệ mật khẩu PST bằng Aspose.Email Java
 
 ## Giới thiệu
@@ -190,11 +185,3 @@ Sẵn sàng triển khai giải pháp này? Hãy dùng thử và xem Aspose.Emai
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí để khám phá các khả năng không có giới hạn [đây](https://releases.aspose.com/email/java/).
 - **Giấy phép tạm thời**: Nộp đơn xin gia hạn thời gian đánh giá thông qua đây [liên kết](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Để được hỗ trợ, hãy tham gia [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

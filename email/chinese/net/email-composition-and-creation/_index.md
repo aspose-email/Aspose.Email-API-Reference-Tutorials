@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Email for .NET 掌握电子邮件撰写和创建
-
 
 Aspose.Email for .NET 教程“电子邮件撰写和创建”为开发人员提供了全面的见解，帮助他们以编程方式编写和生成电子邮件。这些教程是掌握创建包含动态内容的自定义电子邮件的艺术，增强沟通工作流程的宝贵资源。通过利用 Aspose.Email for .NET 的强大功能，开发人员可以将电子邮件撰写和创建功能无缝集成到他们的应用程序中，从而简化生成个性化且引人入胜的电子邮件内容的流程。通过清晰的分步说明和示例代码，这些教程使开发人员能够有效地利用高级电子邮件撰写功能。
 
@@ -47,11 +40,3 @@ Aspose.Email for .NET 教程“电子邮件撰写和创建”为开发人员提�
 学习如何使用 Aspose.Email for .NET 在 C# 中指定收件人地址。高效地创建、配置和发送电子邮件。
 ### [使用 C# 中的加载选项加载电子邮件消息](./loading-email-messages-with-load-options-in-csharp/)
 学习如何使用 C# 中的 Aspose.Email for .NET 加载电子邮件消息。探索分步指南和源代码示例，实现高效的电子邮件处理。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

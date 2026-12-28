@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criptografia TLS com Aspose.Email
-
 
 Neste guia completo, mostraremos o processo de implementação da criptografia TLS (Transport Layer Security) usando a versátil API Aspose.Email para Java. A criptografia TLS garante uma comunicação por e-mail segura e privada, protegendo suas informações confidenciais.
 
@@ -87,11 +80,3 @@ Sim, mantenha sempre suas bibliotecas e servidores de e-mail atualizados para ga
 ---
 
 Este guia passo a passo, completo com trechos de código-fonte e perguntas frequentes, ajudará você a implementar a criptografia TLS com o Aspose.Email para Java sem esforço. Proteja suas comunicações por e-mail com a segurança robusta proporcionada pela criptografia TLS.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

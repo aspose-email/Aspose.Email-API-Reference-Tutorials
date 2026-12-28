@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc nhiều sự kiện từ tệp ICS bằng C#
-
 
 Trong thời đại kỹ thuật số ngày nay, việc quản lý sự kiện và cuộc hẹn hiệu quả là rất quan trọng đối với cả doanh nghiệp và cá nhân. Nếu bạn đang làm việc với dữ liệu lịch trong ứng dụng C# của mình, bạn sẽ thường bắt gặp các tệp ICS (iCalendar). Các tệp này chứa thông tin sự kiện ở định dạng chuẩn, giúp dễ dàng chia sẻ và xử lý. Trong hướng dẫn từng bước này, chúng ta sẽ khám phá cách đọc nhiều sự kiện từ các tệp ICS bằng C# và thư viện Aspose.Email mạnh mẽ cho .NET.
 
@@ -81,11 +74,3 @@ Có, bạn sẽ cần giấy phép hợp lệ để sử dụng Aspose.Email cho
 
 5. ### Tôi có thể tìm thêm ví dụ và tài nguyên về Aspose.Email cho .NET ở đâu?
 Bạn có thể khám phá tài liệu API và các mẫu mã tại [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

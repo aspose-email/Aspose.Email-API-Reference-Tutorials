@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握电子邮件检索：您的终极 IMAP 客户端和查询指南
 
 ## 介绍
@@ -218,11 +213,3 @@ Console.WriteLine($"Number of messages found: {messages.Count}");
    - 使用批处理和高效的查询结构来有效地管理资源。
 4. **在 .NET 中，有哪些可以替代 Aspose.Email 进行电子邮件检索的方案？**
    - 考虑像 MailKit 或 System.Net.Mail 这样的库，但 Aspose.Email 提供了更广泛的功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

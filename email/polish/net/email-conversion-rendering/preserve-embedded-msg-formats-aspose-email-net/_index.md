@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zachować osadzone formaty wiadomości podczas ładowania wiadomości e-mail w środowisku .NET za pomocą Aspose.Email
 
 ## Wstęp
@@ -145,11 +140,3 @@ Gotowy na głębsze zanurzenie? Wdróż to rozwiązanie w swoich projektach i od
 - **Bezpłatna wersja próbna**:Wypróbuj Aspose.Email, pobierając bezpłatną wersję próbną [Tutaj](https://releases.aspose.com/email/net/).
 - **Licencja tymczasowa**:Poproś o tymczasową licencję, aby móc korzystać ze wszystkich funkcji [Tutaj](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:W przypadku pytań lub problemów odwiedź stronę [forum wsparcia](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 .NET 中实现 Google OAuth：使用 Aspose.Email 安全访问 Gmail 设置
 
 ## 介绍
@@ -180,11 +175,3 @@ foreach (KeyValuePair<string, string> pair in settings)
    - 是的，但您需要通过为其他电子邮件提供商适当配置 OAuth 凭据来确保兼容性。
 4. **.NET 中的 Google OAuth 有哪些常见问题？**
    - 常见的挑战包括不正确的客户端配置和令牌过期处理。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan adhatunk hangos emlékeztetőket naptári eseményekhez az Aspose.Email .NET használatával
 
 Fontos megbeszéléseket vagy határidőket mulasztasz el, mert a digitális naptárak nem elég hatékonyak? A távmunka és a digitális ütemezés térnyerésével könnyű elsiklani a fontos események felett megfelelő emlékeztetők nélkül. Ez az oktatóanyag bemutatja, hogyan teheted emlékezetesebbé naptári eseményeidet hangos emlékeztetőkkel az Aspose.Email for .NET használatával.
@@ -166,11 +161,3 @@ V: Kezdje egy ingyenes próbaverzióval. Hosszabb távú használathoz fontolja 
 - **Támogatási fórum**: [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
 
 Az útmutató követésével felvértezve magad azzal a tudással rendelkezel, hogy hangos emlékeztetőket illeszthetsz be a naptári eseményeidbe az Aspose.Email for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

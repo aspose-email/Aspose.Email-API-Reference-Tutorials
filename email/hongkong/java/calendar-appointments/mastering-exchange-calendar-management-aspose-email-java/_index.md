@@ -47,10 +47,6 @@ url: /zh-hant/java/calendar-appointments/mastering-exchange-calendar-management-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Email 建立 Exchange 行事曆 Java 程式
 
 ## 簡介
@@ -291,11 +287,3 @@ public class UpdateAppointment {
 - [使用 Aspose.Email for Java 連接 Exchange 行事曆的指南 | Exchange Server 整合](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Aspose Email Java Exchange 約會管理](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
 - [使用 Aspose.Email for Java 管理 Exchange 資料夾權限：逐步指南](/email/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer et enregistrer des brouillons d'e-mails avec Aspose.Email pour .NET : guide étape par étape
 
 ## Introduction
@@ -152,11 +147,3 @@ R : Oui, vous pouvez manipuler les propriétés des messages avant de les conver
 - **Soutien:** [Forum de messagerie Aspose](https://forum.aspose.com/c/email/10)
 
 Passez à l’étape suivante dès aujourd’hui et commencez à implémenter cette puissante solution de gestion des e-mails dans vos applications .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

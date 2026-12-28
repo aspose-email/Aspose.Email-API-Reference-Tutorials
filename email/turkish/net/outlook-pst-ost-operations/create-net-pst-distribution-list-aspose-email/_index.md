@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Kullanarak .NET PST Dağıtım Listesi Nasıl Oluşturulur: Adım Adım Kılavuz
 
 ## giriiş
@@ -150,11 +145,3 @@ A: Sisteminizin Aspose.Email tarafından belirtilen .NET framework sürüm gerek
 - **Destek**: Ziyaret edin [Aspose Forum](https://forum.aspose.com/c/email/10) Daha fazla yardım için.
 
 Bu kılavuzla, Aspose.Email for .NET kullanarak PST dağıtım listelerini uygulamak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

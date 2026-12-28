@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية توصيل خادم Exchange باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -184,11 +179,3 @@ ExchangeClient client = new ExchangeClient(serverUrl, username, await password);
 - **يدعم:** [منتدى البريد الإلكتروني Aspose](https://forum.aspose.com/c/email/10)
 
 صُمم هذا البرنامج التعليمي لمساعدتك على البدء بفعالية، ولكن ارجع دائمًا إلى الوثائق الرسمية لمزيد من الإرشادات والتحديثات. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

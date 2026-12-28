@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create and Save Outlook Notes Using Aspose.Email for .NET
 
 ## Introduction
@@ -157,11 +152,3 @@ Feel free to explore further features of the Aspose.Email library, such as email
 - [Support Forum](https://forum.aspose.com/c/email/10)
 
 Now, go ahead and implement this solution in your project!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

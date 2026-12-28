@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET के साथ Outlook ईमेल श्रेणियों में महारत हासिल करें: एक व्यापक गाइड
 
 ## परिचय
@@ -167,11 +162,3 @@ FollowUpManager.ClearCategories(msg);
 - **क्रय लाइसेंस:** [Aspose.Email खरीदें](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण:** [Aspose.Email निःशुल्क आज़माएँ](https://releases.aspose.com/email/net/)
 - **सहयता मंच:** [Aspose ईमेल समर्थन](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

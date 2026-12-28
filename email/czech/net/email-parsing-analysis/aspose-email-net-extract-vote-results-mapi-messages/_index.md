@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrahování výsledků hlasování ze zpráv MAPI pomocí Aspose.Email pro .NET
 
 Hledáte způsob, jak zefektivnit proces čtení výsledků hlasování přímo z e-mailových zpráv? V dnešní digitální komunikační krajině může být efektivní správa a analýza odpovědí zásadní. Tato komplexní příručka vás provede používáním Aspose.Email pro .NET k snadnému extrahování informací o hlasování ze zpráv MAPI.
@@ -140,11 +135,3 @@ Jako další krok zvažte prozkoumání dalších funkcí Aspose.Email, jako je 
 - **Bezplatná zkušební verze**: [Bezplatná zkušební verze e-mailu Aspose](https://releases.aspose.com/email/net/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum komunity Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

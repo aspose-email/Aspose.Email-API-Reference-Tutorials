@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ các truy vấn EWS với Logic AND/OR bằng cách sử dụng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -177,11 +172,3 @@ Bây giờ bạn đã thành thạo kết nối với EWS và xây dựng các t
 - **Ủng hộ**: [Diễn đàn Email Aspose](https://forum.aspose.com/c/email/10)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ được trang bị đầy đủ để tận dụng sức mạnh của Aspose.Email cho .NET trong các dự án của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

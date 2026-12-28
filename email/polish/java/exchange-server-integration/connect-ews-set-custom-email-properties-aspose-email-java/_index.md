@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak połączyć się z EWS i ustawić niestandardowe właściwości poczty e-mail za pomocą Aspose.Email dla Java
 
 ## Wstęp
@@ -186,11 +181,3 @@ Teraz powinieneś mieć solidne zrozumienie łączenia się z EWS i zarządzania
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/java/)
 - [Pobierz Aspose.Email dla Java](https://releases.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

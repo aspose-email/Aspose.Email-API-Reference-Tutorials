@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # POP3-verbindingen in Java onder de knie krijgen met Aspose.Email: een uitgebreide handleiding
 
 ## Invoering
@@ -166,11 +161,3 @@ Vond je deze gids nuttig? Deel hem dan gerust met anderen die er ook baat bij ku
 - **Gratis proefversie en tijdelijke licenties:** [Ontvang uw gratis proefperiode](https://releases.aspose.com/email/java/) | [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 
 Deze handleiding biedt een solide basis voor het werken met e-mailservers in Java met Aspose.Email. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

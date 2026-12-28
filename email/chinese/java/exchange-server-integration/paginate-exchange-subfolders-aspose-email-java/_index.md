@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email Java 对 Exchange 子文件夹进行分页
 
 在当今快节奏的商业环境中，高效管理电子邮件至关重要。如果您希望通过无缝浏览 Exchange 子文件夹来简化电子邮件工作流程并提高工作效率，本教程将帮助您 **使用 Aspose.Email for Java 在 Exchange 中对子文件夹进行分页** 将成为您的指南。
@@ -169,11 +164,3 @@ public class PaginateSubFolders {
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 立即开始使用 Aspose.Email for Java 增强您的电子邮件管理！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

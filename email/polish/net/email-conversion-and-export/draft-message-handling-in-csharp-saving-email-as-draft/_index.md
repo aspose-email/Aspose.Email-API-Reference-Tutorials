@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obsługa wersji roboczej wiadomości w C# — zapisywanie wiadomości e-mail jako wersji roboczej
-
 
 ## Wstęp
 
@@ -111,11 +104,3 @@ Oczywiście, postępując zgodnie z instrukcjami zawartymi w tym przewodniku, mo
 ### Czy biblioteka Aspose.Email obsługuje inne funkcje związane z pocztą e-mail?
 
 Tak, biblioteka Aspose.Email oferuje szeroki zakres funkcji do pracy z wiadomościami e-mail, w tym wysyłanie, odbieranie i manipulowanie wiadomościami e-mail i załącznikami. Więcej szczegółów można znaleźć w dokumentacji: [Tutaj](https://reference.aspose.com)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

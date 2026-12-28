@@ -51,10 +51,6 @@ url: /tr/java/advanced-email-attachments/working-with-inline-attachments/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email for Java ile HTML e-postada görüntü nasıl gömülür
 
 Bir e-postanın içine doğrudan bir görüntü yerleştirmek, mesajlarınızın daha profesyonel görünmesini sağlar ve alıcının grafikleri ayrı dosyalar indirmeye gerek kalmadan görmesini garantiler. **HTML e-postada görüntü nasıl gömülür** markalaşma, pazarlama ve işlem iletişimleri için yaygın bir gereksinimdir. Bu öğreticide Aspose.Email for Java kullanarak html e-postada görüntü nasıl gömülür öğrenilecek, kütüphane kurulumundan HTML e-posta oluşturulmasına, satır içi kaynakların eklenmesine ve son olarak mesajın SMTP üzerinden gönderilmesine kadar her şey ele alınacak.
@@ -142,14 +138,6 @@ Artık Aspose.Email for Java ile **HTML e-postada görüntü nasıl gömülür**
 **Test Edilen Versiyon:** Aspose.Email for Java 24.12 (yazım zamanındaki en son sürüm)  
 **Yazar:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 // Import necessary classes
 import com.aspose.email.MailAddress;
@@ -203,11 +191,3 @@ LinkedResourceCollection inlineAttachments = receivedMessage.getLinkedResources(
 - [Java Aspose Email ile Msg Dosyalarından Satır İçi Ekleri Çıkarma](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Aspose.Email kullanarak Java'da E-posta ve Ekler Nasıl Gönderilir](/email/java/advanced-email-attachments/using-aspose-email-for-document-attachments/)
 - [Aspose.Email ile Java'da E-posta Gönderimi: SMTP İstemci İşlemleri İçin Kapsamlı Rehber](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

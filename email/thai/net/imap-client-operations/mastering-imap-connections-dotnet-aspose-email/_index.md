@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การเชื่อมต่อเซิร์ฟเวอร์ IMAP ใน .NET ด้วย Aspose.Email
 
 ## การแนะนำ
@@ -132,11 +127,3 @@ client.Connect(true); // ใช้ SSL เพื่อการเชื่อ�
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/email/net/)
 
 หากทำตามคำแนะนำนี้ คุณก็จะสามารถเรียนรู้การเชื่อมต่อเซิร์ฟเวอร์ IMAP ใน .NET ด้วย Aspose.Email ได้อย่างคล่องแคล่ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

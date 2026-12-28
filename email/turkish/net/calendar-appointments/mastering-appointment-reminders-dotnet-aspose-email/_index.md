@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email ile .NET'te Randevu Hatırlatıcılarının Uygulanması: Eksiksiz Bir Kılavuz
 
 **giriiş**
@@ -217,11 +212,3 @@ target.Save(@"YOUR_OUTPUT_DIRECTORY\savedFile_out.ics");
 ## Çözüm
 
 Aspose.Email for .NET ile uygulamalarınızı dinamik hatırlatma yetenekleriyle geliştirebilirsiniz. İster sesli uyarılar, ister e-posta bildirimleri veya prosedürel tetikleyiciler olsun, bu özellikler hiçbir randevunun kaçırılmamasını sağlar. İş akışı verimliliğini ve güvenilirliğini artırmak için bunları daha geniş sistemlere entegre ederek daha fazlasını keşfedin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

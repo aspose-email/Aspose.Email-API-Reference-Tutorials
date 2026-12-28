@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # จัดการงานอย่างมืออาชีพด้วย Aspose.Email สำหรับ .NET
 ## การแนะนำ
 การจัดการงานอย่างมีประสิทธิภาพเป็นสิ่งสำคัญในสภาพแวดล้อมการทำงานที่รวดเร็วในปัจจุบัน โดยเฉพาะอย่างยิ่งเมื่อเชื่อมต่อกับ Microsoft Exchange Server บทช่วยสอนนี้สาธิตวิธีการเรียกค้นงานโดยอัตโนมัติโดยใช้ Aspose.Email สำหรับ .NET โดยตั้งค่าไคลเอนต์ EWS และเรียกค้นงานตามเกณฑ์เฉพาะ
@@ -195,11 +190,3 @@ messageInfoCol = client.ListMessages(client.MailboxInfo.TasksUri, query);
 - [ดาวน์โหลด](https://releases.aspose.com/email/net/)
 - [ซื้อ](https://purchase.aspose.com/buy)
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

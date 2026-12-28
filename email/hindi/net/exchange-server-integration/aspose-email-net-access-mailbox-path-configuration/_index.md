@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ मेलबॉक्स पथ तक पहुँचना और कॉन्फ़िगर करना
 
 ## परिचय
@@ -164,11 +159,3 @@ Console.WriteLine($"Output Directory: {outputDirectory}");
 - **सहयता मंच:** [एस्पोज समुदाय](https://forum.aspose.com/c/email/10)
 
 .NET के लिए Aspose.Email की अपनी समझ और कार्यान्वयन को गहरा करने के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

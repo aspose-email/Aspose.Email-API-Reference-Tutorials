@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как извлечь сообщения Outlook PST с помощью Aspose.Email для Java: полное руководство
 
 ## Введение
@@ -180,11 +175,3 @@ A: Варианты включают бесплатную пробную лиц�
 - **Документация**: [Справочное руководство](https://reference.aspose.com/email/java/)
 - **Скачать**: [Последние релизы](https://releases.aspose.com/email/java/)
 - **Покупка**: [Купить сейчас](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

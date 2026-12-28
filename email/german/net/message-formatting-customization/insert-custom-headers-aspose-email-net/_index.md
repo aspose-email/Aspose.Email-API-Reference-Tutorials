@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fügen Sie mit Aspose.Email für .NET benutzerdefinierte Header in E-Mails ein: Ein umfassendes Tutorial
 
 ## Einführung
@@ -176,11 +171,3 @@ Bereit für die Implementierung dieser Lösung? Probieren Sie sie noch heute aus
 - [Support-Forum](https://forum.aspose.com/c/email/10)
 
 Dieser Leitfaden vermittelt Ihnen alle Tools und Kenntnisse, die Sie benötigen, um benutzerdefinierte Header in Ihren E-Mails mit Aspose.Email für .NET effektiv zu verwalten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

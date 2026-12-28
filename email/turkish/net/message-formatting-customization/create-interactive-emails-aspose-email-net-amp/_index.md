@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email ile Etkileşimli E-postalar Oluşturun .NET AMP: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -301,11 +296,3 @@ Bu kılavuzu izleyerek, Aspose.Email for .NET kullanarak etkileşimli ve ilgi ç
 - Kampanyalarınız için en uygun olanı bulmak amacıyla farklı AMP bileşenlerini deneyin.
 - Uyumluluğu sağlamak için e-postalarınızı farklı cihazlarda ve e-posta istemcilerinde test edin.
 - Etkileşimli e-postalarınızın etkisini ölçmek için etkileşim ölçümlerini izleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -59,11 +59,6 @@ url: /es/java/attachments-handling/aspose-email-java-load-inspect-attachments/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo leer archivos EML en Java y examinar los adjuntos
 
 ## Introducción
@@ -196,17 +191,8 @@ Para seguir aprendiendo, visite la [Aspose Documentation](https://reference.aspo
 **Probado con:** Aspose.Email 25.4 (JDK 16)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Cómo cargar mensajes de correo con Aspose.Email para Java&#58; Guía paso a paso](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [Cómo preservar mensajes incrustados en archivos EML usando Aspose.Email para Java](/email/java/email-message-operations/aspose-email-java-eml-embedded-messages-preservation/)
 - [Analizar archivo EML Java – Extraer adjuntos con Aspose.Email](/email/java/attachments-handling/manage-eml-attachments-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

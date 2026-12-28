@@ -10,12 +10,6 @@ url: /el/java/customizing-email-headers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Προσθέσετε Κεφαλίδες σε Java Email με το Aspose.Email
 
 Οι κεφαλίδες email είναι η αόρατη στήριξη κάθε μηνύματος, ενημερώνοντας τους διακομιστές αλληλογραφίας και τους πελάτες *ποιος το έστειλε, πώς πρέπει να δρομολογηθεί και πώς πρέπει να αντιμετωπιστεί*. Εάν χρειάζεστε **πώς να προσθέσετε κεφαλίδες** σε ένα Java email—είτε για να βελτιώσετε την παραδοσιμότητα, να εισάγετε δεδομένα παρακολούθησης ή να τηρήσετε εταιρικά πρότυπα—το Aspose.Email for Java σας παρέχει έναν καθαρό, προγραμματιστικό τρόπο για να το κάνετε. Σε αυτό το tutorial θα περάσουμε από τα πιο κοινά σενάρια, από τον ορισμό τυπικών πεδίων όπως `Priority` μέχρι την εισαγωγή προσαρμοσμένων `X‑` κεφαλίδων και ακόμη την εφαρμογή υπογραφών DKIM.
@@ -113,11 +107,3 @@ A: Τεχνικά όχι, αλλά διατηρήστε το συνολικό μ
 **Τελευταία Ενημέρωση:** 2026-03-31  
 **Δοκιμή Με:** Aspose.Email for Java 24.12  
 **Συγγραφέας:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

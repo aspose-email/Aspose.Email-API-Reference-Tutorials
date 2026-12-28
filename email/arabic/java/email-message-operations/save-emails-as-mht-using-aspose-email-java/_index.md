@@ -62,10 +62,6 @@ url: /ar/java/email-message-operations/save-emails-as-mht-using-aspose-email-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية استخدام ترخيص Aspose.Email لحفظ رسائل البريد الإلكتروني كملفات MHT
 
 ## مقدمة
@@ -274,10 +270,3 @@ msg.save("YOUR_OUTPUT_DIRECTORY" + "Meeting with Recurring Occurrences_out.mhtml
 - [إتقان Aspose.Email لـ Java: دليل الترخيص ومعالجة البريد الإلكتروني](/email/java/getting-started/mastering-aspose-email-java-license-email-handling/)
 - [كيفية تحويل MSG إلى MHT باستخدام Aspose.Email لـ Java – دليل خطوة بخطوة](/email/java/email-conversion-rendering/convert-mapi-messages-to-mht-aspose-email-java/)
 - [كيفية حفظ رسائل MSG باستخدام Aspose.Email لـ Java](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

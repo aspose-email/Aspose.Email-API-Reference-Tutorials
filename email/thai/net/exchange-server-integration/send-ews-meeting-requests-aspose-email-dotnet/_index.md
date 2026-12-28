@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ส่งคำขอประชุม EWS โดยใช้ Aspose.Email .NET: คู่มือสำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -75,11 +70,3 @@ license.SetLicense("Aspose.Email.lic");
 ```csharp
 // เริ่มต้นไคลเอนต์ EWS\IEWSClient client = EWSClient.GetEWSClient("https://outlook.office365.com/ews/exchange.asmx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

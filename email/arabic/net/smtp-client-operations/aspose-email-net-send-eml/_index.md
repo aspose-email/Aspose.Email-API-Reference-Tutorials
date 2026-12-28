@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إرسال رسائل البريد الإلكتروني عبر EML باستخدام Aspose.Email لـ .NET: دليل شامل
 
 ## مقدمة
@@ -180,11 +175,3 @@ catch (Exception ex)
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 استكشف هذه الموارد لتحقيق أقصى استفادة من Aspose.Email لـ .NET وتعزيز قدرات البريد الإلكتروني لتطبيقك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

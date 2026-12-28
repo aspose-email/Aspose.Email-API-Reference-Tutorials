@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí monitorování nečinnosti IMAP v Javě s Aspose.Email
 
 ## Zavedení
@@ -186,11 +181,3 @@ Nyní jste zvládli nastavení monitorování nečinnosti IMAP a synchronizace e
 - Prozkoumejte možnosti integrace s jinými systémy nebo službami.
 
 Jste připraveni posunout své Java aplikace na další úroveň? Implementujte tato řešení ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

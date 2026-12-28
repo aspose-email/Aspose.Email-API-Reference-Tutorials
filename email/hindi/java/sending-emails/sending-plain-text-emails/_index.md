@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email के साथ सादा पाठ ईमेल भेजना
-
 
 ## परिचय
 
@@ -117,11 +110,3 @@ public class PlainTextEmail {
 
 ### 6. क्या Aspose.Email for Java के साथ सादा पाठ ईमेल भेजते समय कोई सीमाएँ हैं?
    - सीमाएँ आपके ईमेल सेवा प्रदाता और SMTP सर्वर पर निर्भर हो सकती हैं। सुनिश्चित करें कि आप किसी भी भेजने की सीमा और ईमेल भेजने की नीतियों का अनुपालन करते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

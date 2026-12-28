@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod MSG na TNEF pomocí Aspose.Email pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -151,11 +146,3 @@ Tato příručka se zabývala převodem souborů MSG do formátu TNEF pomocí n�
 - **Dokumentace:** Prozkoumejte podrobné průvodce na [Dokumentace k Aspose.Email](https://reference.aspose.com/email/net/).
 - **Stáhnout:** Získejte nejnovější verzi z [Aspose Releases](https://releases.aspose.com/email/net/).
 - **Nákup a zkušební verze:** Více informací o možnostech licencování naleznete na [Nákup Aspose](https://purchase.aspose.com/buy) a [Bezplatné zkušební verze](https://releases.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

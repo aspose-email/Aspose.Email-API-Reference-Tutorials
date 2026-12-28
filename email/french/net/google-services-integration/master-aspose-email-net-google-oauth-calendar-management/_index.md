@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Email .NET pour Google OAuth et la gestion du calendrier
 
 ## Introduction
@@ -193,11 +188,3 @@ Pour une exploration plus approfondie, envisagez de plonger plus profondément d
 ## Ressources
 - **Documentation:** [Documentation par e-mail Aspose](https://reference.aspose.com/email/net/)
 - **Télécharger:** [Notes de publication d'Aspose Email](https://downloads.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

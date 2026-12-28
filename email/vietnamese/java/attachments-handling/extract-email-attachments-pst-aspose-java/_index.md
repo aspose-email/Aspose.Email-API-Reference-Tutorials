@@ -67,10 +67,6 @@ url: /vi/java/attachments-handling/extract-email-attachments-pst-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách trích xuất tệp đính kèm từ Outlook PST bằng Java
 
 ## Giới thiệu
@@ -255,12 +251,3 @@ Hãy tận dụng sức mạnh của Aspose.Email cho Java và cách mạng hoá
 - [Tải và xử lý hiệu quả các tệp Outlook PST bằng Aspose.Email cho Java](/email/java/outlook-pst-ost-operations/aspose-email-java-outlook-pst-processing/)
 - [Cách trích xuất tin nhắn Outlook PST bằng Aspose.Email cho Java: Hướng dẫn toàn diện](/email/java/outlook-pst-ost-operations/extract-outlook-pst-messages-aspose-email-java/)
 - [Thao tác với tệp PST bằng Aspose.Email cho Java: Hướng dẫn chi tiết](/email/java/outlook-pst-ost-operations/manipulate-pst-files-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

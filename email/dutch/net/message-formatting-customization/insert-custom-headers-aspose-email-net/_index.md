@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aangepaste headers in e-mails invoegen met Aspose.Email voor .NET: een uitgebreide tutorial
 
 ## Invoering
@@ -176,11 +171,3 @@ Klaar om deze oplossing te implementeren? Probeer het vandaag nog!
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Deze handleiding biedt u alle tools en kennis die u nodig hebt om aangepaste headers in uw e-mails effectief te beheren met Aspose.Email voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して Exchange Server の連絡先を管理する: 完全ガイド
 
 今日の相互接続された世界では、企業と個人の両方にとって、連絡先の効率的な管理が不可欠です。メール中心のコミュニケーションには、Exchangeサーバー上でのシームレスな連絡先管理が不可欠です。このガイドでは、Aspose.Email for Javaを使用してExchangeサーバーに接続し、新しい連絡先を作成し、電話番号、関係者、URL、メールアドレスなどの包括的な詳細情報を入力する手順を説明します。
@@ -262,11 +257,3 @@ Aspose.Email for Java を Exchange サーバーで使用すると、さまざま
 - 「Exchange Server の連絡先の管理」
 - 「Aspose.Email Java ライブラリ」
 - 「Exchange Server統合」
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

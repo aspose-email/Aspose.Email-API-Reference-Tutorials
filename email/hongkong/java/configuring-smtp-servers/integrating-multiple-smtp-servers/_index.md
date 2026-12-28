@@ -48,12 +48,6 @@ url: /zh-hant/java/configuring-smtp-servers/integrating-multiple-smtp-servers/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 設定多個 SMTP 伺服器（使用 Aspose.Email for Java）
 
 ## 介紹如何設定多個 SMTP 伺服器（使用 Aspose.Email for Java）
@@ -188,12 +182,3 @@ A：有——啟用 `SmtpClient.setLogEnabled(true)` 即可捕捉 SMTP 對話以
 - [精通 Aspose.Email for Java：電子郵件自動化與 SMTP 客戶端操作完整指南](/email/java/smtp-client-operations/aspose-email-java-automation-guide/)
 - [掌握 Aspose.Email for Java 的電子郵件自動化：SMTP 客戶端操作完整指南](/email/java/smtp-client-operations/aspose-email-java-automation-tutorial/)
 - [如何在 Java 中使用 Aspose.Email 添加電子郵件頁腳與自訂 SMTP 標頭](/email/java/configuring-smtp-servers/customizing-smtp-headers-and-footers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

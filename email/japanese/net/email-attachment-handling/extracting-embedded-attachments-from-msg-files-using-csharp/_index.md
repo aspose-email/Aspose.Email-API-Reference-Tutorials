@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# を使用して MSG ファイルから埋め込み添付ファイルを抽出する
-
 
 ## 埋め込み添付ファイルの概要
 
@@ -111,11 +104,3 @@ Aspose.Email for .NETは以下からダウンロードできます。 [Aspose.Em
 ### さらに詳しい例やドキュメントはどこで見つかりますか?
 
 Aspose.Email for .NET の使用に関する詳細な例とドキュメントは、 [ドキュメント](https://reference。aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

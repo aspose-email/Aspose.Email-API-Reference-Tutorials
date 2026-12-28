@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo mục nhật ký MAPI có tệp đính kèm trong C# bằng Aspose.Email .NET
 
 ## Giới thiệu
@@ -145,11 +140,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tạo Nhật 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Bằng cách thành thạo Aspose.Email .NET, bạn sẽ sắp xếp hợp lý các quy trình làm việc liên quan đến email của mình với khả năng tự động hóa và tổ chức nâng cao. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

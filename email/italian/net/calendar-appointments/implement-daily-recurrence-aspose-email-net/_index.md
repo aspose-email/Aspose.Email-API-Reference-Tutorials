@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come implementare modelli di ricorrenza giornaliera con Aspose.Email per .NET
 
 ## Introduzione
@@ -54,11 +49,3 @@ Install-Package Aspose.Email
 
 **Interfaccia utente del gestore pacchetti NuGet:**
 - Aprire NuGet Package Manager in Visual Studio, cercare "Aspose.Email\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

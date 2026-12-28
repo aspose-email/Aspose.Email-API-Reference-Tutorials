@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Triển khai Refresh Token Access trong .NET với Aspose.Email
 
 ## Giới thiệu
@@ -210,11 +205,3 @@ Sẵn sàng bắt đầu triển khai? Hãy tham gia, thử nghiệm và nâng c
 
 ### Aspose.Email có thể được sử dụng để gửi và nhận email không?
 Có! Nó hỗ trợ nhiều giao thức khác nhau bao gồm SMTP, IMAP và POP3.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # الخطوط المخصصة في تحويل EML إلى MHT مع Aspose.Email
 
 عند تحويل رسائل البريد الإلكتروني من تنسيق EML إلى تنسيق MHT، يُحسّن تخصيص الخطوط العرض ويحافظ على اتساق العلامة التجارية. يوضح هذا الدليل كيفية تطبيق أنماط خطوط مخصصة باستخدام Aspose.Email لـ .NET.
@@ -131,11 +126,3 @@ message.Save(outputFile, mhtSaveOptions);
 - **الشراء والترخيص**: [صفحة شراء Aspose](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**: [جرب Aspose مجانًا](https://releases.aspose.com/email/net/)
 - **منتدى الدعم**: [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

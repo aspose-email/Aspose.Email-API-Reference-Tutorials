@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET ile E-posta Yönetimini Otomatikleştirin: IMAP Sunucularını Verimli Şekilde Bağlayın ve Arayın
 
 ## giriiş
@@ -154,11 +149,3 @@ Toplu işlemeyi kullanın ve e-postaları yönetilebilir parçalar halinde işle
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET ile e-posta yönetimi görevlerinizi bugün otomatikleştirmeye başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके नामित MAPI गुण कैसे पढ़ें
 
 ## परिचय
@@ -158,11 +153,3 @@ emailLicense.SetLicense("Aspose.Total.lic");
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
 
 नामित MAPI गुणों को पढ़ने की तकनीक में महारत हासिल करके, अब आप जटिल ईमेल प्रोसेसिंग कार्यों को कुशलतापूर्वक संभालने के लिए सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

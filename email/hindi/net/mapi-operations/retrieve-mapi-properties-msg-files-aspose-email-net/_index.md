@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके MSG फ़ाइलों से MAPI गुण निकालें: एक संपूर्ण गाइड
 
 ## परिचय
@@ -138,11 +133,3 @@ MSG फ़ाइलों से MAPI गुण प्राप्त करन�
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
 
 क्या आप इस समाधान को अपनी परियोजनाओं में लागू करने के लिए तैयार हैं? दस्तावेज़ों में गोता लगाएँ और आज ही कोडिंग शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

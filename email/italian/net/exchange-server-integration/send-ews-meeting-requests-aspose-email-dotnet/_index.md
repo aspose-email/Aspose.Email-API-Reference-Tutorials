@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Inviare richieste di riunione EWS tramite Aspose.Email .NET: guida per sviluppatori
 
 ## Introduzione
@@ -75,11 +70,3 @@ Inizia fissando il tuo appuntamento:
 ```csharp
 // Inizializza il client EWS\client IEWSClient = EWSClient.GetEWSClient("https://outlook.office365.com/ews/exchange.asmx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

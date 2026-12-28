@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektywne zarządzanie zwrotami wiadomości e-mail za pomocą Aspose.Email dla .NET
 
 ## Wstęp
@@ -172,11 +167,3 @@ O: Tak, możesz zautomatyzować ten proces, integrując Aspose.Email ze swoimi s
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
 
 Mamy nadzieję, że ten samouczek okazał się pomocny. Zacznij implementować Aspose.Email dla .NET już dziś i przejmij kontrolę nad procesem zarządzania pocztą e-mail!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

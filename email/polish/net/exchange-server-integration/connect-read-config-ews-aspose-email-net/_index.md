@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak połączyć się i odczytać konfiguracje z usług sieciowych Exchange przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -196,11 +191,3 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak połączyć się
 - **Zakup**:Kup licencję na wszystkie funkcje na ich stronie [strona zakupu](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**:Zacznij eksperymentować z bezpłatną wersją próbną dostępną pod adresem [Pobieranie Aspose](https://releases.aspose.com/email/net/)
 - **Licencja tymczasowa**:Uzyskaj jeden do bardziej szczegółowych testów ze strony internetowej Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

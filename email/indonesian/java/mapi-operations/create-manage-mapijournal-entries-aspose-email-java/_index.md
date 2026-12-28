@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Mengelola Entri Jurnal MAPI dengan Aspose.Email untuk Java
 
 Mengelola tugas-tugas yang berhubungan dengan email secara terprogram dapat menjadi tantangan, terutama saat menangani fitur-fitur yang rumit seperti membuat dan mengelola entri jurnal dalam file PST. Tutorial ini akan memandu Anda menggunakan pustaka Aspose.Email di Java untuk membuat dan mengelola entri Jurnal MAPI dan lampiran secara efisien. Dengan memanfaatkan Aspose.Email untuk Java, Anda akan menyederhanakan proses pengelolaan email Anda.
@@ -195,11 +190,3 @@ Pertimbangkan untuk menjelajahi fitur Aspose.Email lainnya, seperti memanipulasi
 - **Beli Lisensi**: [Beli Aspose.Email](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**: [Lisensi Sementara untuk Evaluasi](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan**: [Forum Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

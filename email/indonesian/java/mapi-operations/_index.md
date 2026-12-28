@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Pesan dan Properti MAPI untuk Aspose.Email Java
 
 Kuasai manipulasi pesan MAPI dengan tutorial Aspose.Email terperinci kami untuk pengembang Java. Panduan langkah demi langkah ini menunjukkan cara bekerja dengan properti MAPI, membuat dan memodifikasi item yang kompatibel dengan Outlook seperti kontak, tugas, dan catatan, serta menerapkan kustomisasi pesan tingkat lanjut menggunakan atribut MAPI. Setiap tutorial menyediakan contoh kode Java praktis untuk bekerja dengan format pesan dasar item Outlook, membantu Anda membangun aplikasi email khusus yang memerlukan akses langsung ke properti pesan.
@@ -69,11 +64,3 @@ Pelajari cara mengelola beberapa properti secara efisien dalam pesan MAPI menggu
 - [Forum Aspose.Email](https://forum.aspose.com/c/email)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

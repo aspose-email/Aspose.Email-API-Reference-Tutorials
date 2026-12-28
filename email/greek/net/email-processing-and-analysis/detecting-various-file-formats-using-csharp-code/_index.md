@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ανίχνευση διαφόρων μορφών αρχείων χρησιμοποιώντας κώδικα C#
-
 
 Ως προγραμματιστής, ο προσδιορισμός της μορφής ενός αρχείου είναι ζωτικής σημασίας για την επεξεργασία και τον χειρισμό. Με το Aspose.Email για .NET, μπορείτε να εντοπίσετε με ακρίβεια τις μορφές αρχείων. Αυτός ο οδηγός παρέχει ένα βήμα προς βήμα σεμινάριο, μαζί με τον πηγαίο κώδικα, σχετικά με τον τρόπο ανίχνευσης διαφόρων μορφών αρχείων χρησιμοποιώντας C# και Aspose.Email για .NET.
 
@@ -127,11 +120,3 @@ namespace FileFormatDetectionDemo
 ### Πού μπορώ να βρω λεπτομερή τεκμηρίωση για το Aspose.Email για .NET;
 
 Για ολοκληρωμένη τεκμηρίωση, δείγματα κώδικα και πόρους, επισκεφθείτε τη διεύθυνση [Aspose.Email για αναφορά API .NET](https://reference.aspose.com/email/net) σελίδα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เข้าถึงและอ่านไฟล์ OLM โดยใช้ Aspose.Email .NET: คู่มือฉบับสมบูรณ์สำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -161,11 +156,3 @@ A5: ใช้ตัวจัดการแพ็คเกจ NuGet ใน IDE �
 - **ทดลองใช้งานฟรี**- [ทดลองใช้ Aspose Email ฟรี](https://releases.aspose.com/email/net/)
 - **การขอใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนชุมชน Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

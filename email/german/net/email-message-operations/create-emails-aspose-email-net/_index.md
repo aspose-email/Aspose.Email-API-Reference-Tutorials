@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen und konfigurieren Sie E-Mail-Nachrichten mit Aspose.Email für .NET
 
 ## Einführung
@@ -209,11 +204,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie E-Mail-Nachrichten mit Aspose.Emai
 - [Kostenloser Testdownload](https://releases.aspose.com/email/net/)
 - [Temporäre Lizenz anfordern](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة البريد الإلكتروني: ربط رسائل البريد الإلكتروني وتصفيتها باستخدام Aspose.Email لـ .NET
 ## مقدمة
 في عالمنا الرقمي المتسارع، تُعدّ إدارة رسائل البريد الإلكتروني بكفاءة أمرًا بالغ الأهمية للإنتاجية الشخصية وعمليات الأعمال. سواء كنت تتعامل مع تدفق مستمر من النشرات الإخبارية أو تُرتب مراسلات عملائك المهمة، فإن تصفية البريد الوارد يدويًا قد تستغرق وقتًا طويلاً. سيوضح لك هذا الدليل كيفية أتمتة هذه العملية باستخدام Aspose.Email لـ .NET، مما يُتيح اتصالاً سلسًا بخوادم POP3 وتقنيات تصفية بريد إلكتروني متطورة.
@@ -123,11 +118,3 @@ Pop3MessageInfoCollection messages = client.ListMessages(query);
 - [شراء ترخيص](https://purchase.aspose.com/buy)
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/email/net/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

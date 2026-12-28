@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Průvodce připojením a načítáním tipů pro poštu v Aspose.Email .NET pro integraci s Exchange Serverem
 
 Efektivní správa firemních e-mailů je pro firmy klíčová. Použití Aspose.Email .NET pro připojení k serveru Exchange a načítání tipů pro poštu může výrazně zlepšit efektivitu vašeho e-mailového systému. Tento tutoriál vás provede tímto procesem a vylepší způsob, jakým zpracováváte e-mailová oznámení.
@@ -191,11 +186,3 @@ Připojení k serveru Exchange a načítání tipů k e-mailům pomocí Aspose.E
 4. **Jak mohu aktualizovat svůj balíček Aspose.Email pro .NET?**
    - načtení nejnovější verze knihovny použijte Správce balíčků NuGet nebo příkazy CLI.
 5. Existuje způsob, jak používat tipy pro poštu v jazyce n?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して Exchange Server に接続し、クエリを実行する方法
 
 Aspose.Email for .NET を使用して Exchange Web サービス (EWS) に接続する方法を解説した包括的なガイドへようこそ。このチュートリアルは、メールタスクの自動化を目指す開発者や、サーバー機能の強化を目指すシステム管理者に最適です。
@@ -184,11 +179,3 @@ Aspose.Email をさらに活用するには、カレンダー統合や添付フ�
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 
 このガイドがお役に立てば幸いです。楽しいコーディングを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

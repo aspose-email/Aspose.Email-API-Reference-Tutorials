@@ -70,11 +70,6 @@ url: /id/java/calendar-appointments/create-customize-outlook-notes-aspose-email-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Catatan Outlook Java dengan Aspose.Email untuk Java
 
 ## Pendahuluan
@@ -274,12 +269,3 @@ J: Bungkus operasi dalam blok try‑catch dan catat informasi error yang detail 
 - [Otomatisasi Pembuatan Outlook MSG di Java dengan Aspose.Email: Panduan Lengkap](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
 - [Cara Memuat dan Mengurai File Outlook MSG Menggunakan Aspose.Email untuk Java: Panduan Komprehensif](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [Cara Membuat Kontak Outlook Menggunakan Aspose.Email untuk Java: Panduan Langkah‑per‑Langkah](/email/java/mapi-operations/create-outlook-contact-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

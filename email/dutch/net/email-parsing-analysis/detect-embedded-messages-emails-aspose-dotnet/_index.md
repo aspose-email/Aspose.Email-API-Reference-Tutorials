@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ingesloten berichten in e-mails detecteren met Aspose.Email voor .NET
 
 ## Invoering
@@ -166,11 +161,3 @@ Klaar om je vaardigheden verder te ontwikkelen? Probeer deze oplossing vandaag n
 - **Gratis proefperiode**: [Begin met een gratis proefperiode](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie**: [Hier aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Bezoek het forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

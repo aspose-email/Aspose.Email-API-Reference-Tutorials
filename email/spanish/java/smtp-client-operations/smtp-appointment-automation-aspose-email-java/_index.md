@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo implementar SMTP y automatización de citas en Java con Aspose.Email
 
 ## Introducción
@@ -234,11 +229,3 @@ A continuación se muestran algunos casos de uso reales en los que puedes aplica
 3. **Soluciones de software de RR.HH.**:Mejore las herramientas de RR.HH. con la configuración automatizada de citas para entrevistas o evaluaciones de desempeño.
 
 Al aprovechar Aspose.Email para Java, puede optimizar la comunicación por correo electrónico y la gestión de citas en sus aplicaciones, lo que genera flujos de trabajo más eficientes y una mayor productividad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

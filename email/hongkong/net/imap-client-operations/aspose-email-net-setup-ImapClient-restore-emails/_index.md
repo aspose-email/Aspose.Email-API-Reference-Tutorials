@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email .NET：設定 ImapClient 並從 PST 檔案還原電子郵件
 
 ## 介紹
@@ -163,11 +158,3 @@ imapClient.Restore(pst, settings);
 - **免費試用**： [開始免費試用](https://releases.aspose.com/email/net/)
 - **臨時執照**： [立即申請](https://purchase.aspose.com/temporary-license/)
 - **支援論壇**： [Aspose 電子郵件支持](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

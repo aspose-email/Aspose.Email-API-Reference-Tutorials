@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как настроить IMAP-клиент с HTTP-прокси с помощью Aspose.Email для .NET: полное руководство
 
 ## Введение
@@ -153,11 +148,3 @@ using (ImapClient client = new ImapClient("imap.domain.com", "username", "passwo
 - **Форум поддержки**: [Поддержка по электронной почте Aspose](https://forum.aspose.com/c/email/10)
 
 Погрузитесь в свои проекты электронной почты с уверенностью, используя Aspose.Email для .NET для оптимизации рабочих процессов и повышения безопасности. Счастливого кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

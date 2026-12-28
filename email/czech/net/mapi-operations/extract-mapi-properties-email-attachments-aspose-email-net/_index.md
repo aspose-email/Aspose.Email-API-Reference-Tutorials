@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak extrahovat pojmenované vlastnosti MAPI z e-mailových příloh pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -178,11 +173,3 @@ A: Často se používají pro vlastní metadata v přílohách, což pomáhá p�
 - **Fórum podpory**: [Podpora Aspose.Email](https://forum.aspose.com/c/email/10)
 
 Prozkoumejte tyto zdroje, abyste si prohloubili znalosti a co nejlépe využili Aspose.Email pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

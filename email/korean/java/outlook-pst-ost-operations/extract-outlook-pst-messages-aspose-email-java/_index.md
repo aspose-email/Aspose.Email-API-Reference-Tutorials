@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email을 사용하여 Outlook PST 메시지를 추출하는 방법: 완전한 가이드
 
 ## 소개
@@ -180,11 +175,3 @@ A: 네, 그렇습니다. `MapiMessage` 객체에는 메시지 첨부 파일에 �
 - **선적 서류 비치**: [참조 가이드](https://reference.aspose.com/email/java/)
 - **다운로드**: [최신 릴리스](https://releases.aspose.com/email/java/)
 - **구입**: [지금 구매하세요](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

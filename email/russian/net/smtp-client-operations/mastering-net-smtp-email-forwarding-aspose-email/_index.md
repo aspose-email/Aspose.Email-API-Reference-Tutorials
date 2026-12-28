@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как программно пересылать электронные письма в .NET с помощью Aspose.Email SmtpClient
 
 ## Введение
@@ -162,11 +157,3 @@ using (SmtpClient client = new SmtpClient(host, smtpPort, username, password, Se
 - **Бесплатная пробная версия:** [Начать бесплатную пробную версию](https://releases.aspose.com/email/net/)
 - **Временная лицензия:** [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
 - **Поддерживать:** [Форум поддержки электронной почты Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

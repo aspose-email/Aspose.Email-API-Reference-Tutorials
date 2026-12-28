@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thay đổi phông chữ trong quá trình chuyển đổi MHT bằng C#
-
 
 Trong kỷ nguyên số ngày nay, định dạng và trình bày tài liệu đóng vai trò quan trọng trong việc truyền tải thông tin hiệu quả. Khi nói đến giao tiếp qua email, việc đảm bảo email của bạn trông nhất quán và chuyên nghiệp là vô cùng quan trọng. Bài viết này sẽ hướng dẫn bạn quy trình thay đổi phông chữ trong quá trình chuyển đổi MHT (MIME HTML) bằng C# với thư viện Aspose.Email cho .NET.
 
@@ -114,11 +107,3 @@ Bây giờ bạn đã có kiến thức và công cụ để thao tác phông ch
 ### 5. Tôi có thể tự động hóa quá trình thay đổi phông chữ trong ứng dụng của mình không?
 
    Có, bạn có thể tự động thay đổi phông chữ trong ứng dụng của mình bằng cách tích hợp Aspose.Email cho .NET vào mã của bạn. Điều này cho phép tùy chỉnh phông chữ động dựa trên logic của ứng dụng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser le filtrage des e-mails sensible à la casse dans .NET avec Aspose.Email pour les serveurs Exchange
 
 ## Introduction
@@ -173,11 +168,3 @@ Pour améliorer davantage vos compétences, explorez les fonctionnalités suppl�
 - **Essai gratuit**: [Essayez Aspose.Email](https://releases.aspose.com/email/net/)
 - **Licence temporaire**: [Demandez ici](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum communautaire Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

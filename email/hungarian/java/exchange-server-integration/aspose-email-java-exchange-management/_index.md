@@ -60,10 +60,6 @@ url: /hu/java/exchange-server-integration/aspose-email-java-exchange-management/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Csatlakoztassa az Exchange szervert Java-val az Aspose.Email segítségével
 
 ## Bevezetés
@@ -148,14 +144,6 @@ A: A könyvtár képes 10 GB-nál nagyobb postafiókokkal is dolgozni, az üze
 **Tesztelve:** Aspose.Email for Java 25.4 (jdk16 classifier)  
 **Szerző:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 // Import Aspose.Email classes
 import com.aspose.email.*;
@@ -176,11 +164,3 @@ public class ExchangeServerSetup {
 - [Hatékony csatlakozás és Exchange üzenetek listázása az Aspose.Email for Java segítségével: Átfogó útmutató](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Hogyan hozzunk létre egy EWSClient példányt az Aspose.Email for Java segítségével: Exchange Server integrációs útmutató](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Hogyan csatlakozzunk és listázzuk az Exchange Server mappákat az Aspose.Email for Java segítségével](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

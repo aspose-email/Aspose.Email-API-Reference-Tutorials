@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Email .NET: recuperare in modo efficiente le email non lette tramite IMAP
 
 ## Introduzione
@@ -205,11 +200,3 @@ Per migliorare ulteriormente le tue competenze, valuta la possibilità di esplor
 
 4. **È possibile scaricare gli allegati con Aspose.Email .NET?**
    - Assolutamente! Puoi recuperare e salvare gli allegati email utilizzando l'API di Aspose.Email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

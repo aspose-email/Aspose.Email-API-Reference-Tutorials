@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用して .NET で毎週定期的に実行される MapiTasks を作成する方法
 
 ## 導入
@@ -190,11 +185,3 @@ A: MapiTask は、件名、期日、定期的なパターンなどのプロパ�
 
 **Q: 繰り返しパターンをさらにカスタマイズできますか?**
 A: はい、毎日や毎月など、異なる繰り返しタイプを使用できます。 `PatternType` の所有物 `MapiCalendarRecurrencePattern`。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

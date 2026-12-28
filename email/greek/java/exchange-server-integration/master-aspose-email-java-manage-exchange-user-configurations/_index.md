@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το Aspose.Email Java: Διαχείριση ρυθμίσεων χρήστη στο Exchange
 
 Η διαχείριση των ρυθμίσεων παραμέτρων χρηστών στο Microsoft Exchange μπορεί να είναι δύσκολη, αλλά το Aspose.Email για Java απλοποιεί σημαντικά αυτήν τη διαδικασία. Αυτό το σεμινάριο σας καθοδηγεί στη διαχείριση των ρυθμίσεων παραμέτρων χρηστών σε έναν διακομιστή Exchange χρησιμοποιώντας το Aspose.Email για Java, καλύπτοντας την ανάγνωση, τη δημιουργία, την ενημέρωση και τη διαγραφή ρυθμίσεων.
@@ -183,11 +178,3 @@ client.deleteUserConfiguration(userConfigName);
 - **Αγορά**: Επίσκεψη [Σελίδα αγορών της Aspose](https://purchase.aspose.com/buy) για αδειοδότηση.
 - **Δωρεάν δοκιμή**: Δοκιμή λειτουργιών χωρίς δέσμευση σχετικά με το [σελίδα λήψης δοκιμαστικής έκδοσης](https://releases.aspose.com/email/java/).
 - **Προσωρινή Άδεια**Αποκτήστε προσωρινή άδεια μέσω [αυτός ο σύνδεσμος](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

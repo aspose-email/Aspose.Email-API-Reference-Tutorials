@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SMTP-automatisering onder de knie krijgen met Aspose.Email .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -183,11 +178,3 @@ Je beheerst nu het instellen van een SMTP-client met Aspose.Email .NET, het voor
 - **Steun**: [Aspose E-mail Forum](https://forum.aspose.com/c/email/10)
 
 Met deze handleiding bent u goed toegerust om efficiënte e-mailautomatisering te implementeren in uw .NET-applicaties met Aspose.Email. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

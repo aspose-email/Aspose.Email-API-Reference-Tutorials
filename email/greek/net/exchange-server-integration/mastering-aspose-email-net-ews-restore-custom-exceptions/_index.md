@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Email .NET: Υλοποίηση EWS Restore με προσαρμοσμένες εξαιρέσεις
 
 ## Εισαγωγή
@@ -198,11 +193,3 @@ catch (CustomAbortRestoreException)
    - Χρησιμοποιήστε το NuGet Package Manager ή το .NET CLI για να προσθέσετε το πακέτο στο έργο σας.
 3. **Μπορώ να χρησιμοποιήσω το Aspose.Email με παλαιότερες εκδόσεις του .NET Framework;**
    - Ναι, αλλά βεβαιωθείτε για τη συμβατότητα ελέγχοντας την τεκμηρίωση της βιβλιοθήκης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

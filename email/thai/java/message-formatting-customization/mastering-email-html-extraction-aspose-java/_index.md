@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การแยกข้อความเนื้อหา HTML จากอีเมลโดยใช้ Aspose.Email สำหรับ Java
 
 ในยุคดิจิทัลทุกวันนี้ การดึงข้อมูลจากอีเมลอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับธุรกิจที่ต้องการใช้ประโยชน์จากข้อมูลที่มีค่า บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Email สำหรับ Java ซึ่งเป็นไลบรารีที่มีประสิทธิภาพในการดึงข้อความเนื้อหา HTML จากอีเมลที่มีหรือไม่มี URL ไม่ว่าจะเป็นการทำความสะอาดเนื้อหาอีเมลเพื่อวิเคราะห์หรือกรองลิงก์ที่ไม่จำเป็นออกไป ทักษะนี้สามารถปรับปรุงเวิร์กโฟลว์การประมวลผลอีเมลของคุณได้อย่างมาก
@@ -163,11 +158,3 @@ import com.aspose.email.MailMessage;
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/email/10)
 
 เริ่มต้นการเดินทางในการประมวลผลอีเมลของคุณด้วย Aspose.Email สำหรับ Java และปลดล็อคความเป็นไปได้ใหม่ๆ ในการดึงและวิเคราะห์ข้อมูล!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

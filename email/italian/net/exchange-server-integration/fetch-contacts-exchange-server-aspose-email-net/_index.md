@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come recuperare i contatti da Exchange Server utilizzando Aspose.Email per .NET: una guida completa
 
 ## Introduzione
@@ -162,11 +157,3 @@ Pronti a spingervi oltre? Esplorate la documentazione ufficiale per scoprire pi√
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
 
 Fai il passo successivo nel tuo viaggio con Aspose.Email per .NET e scopri subito nuove possibilit√† nella gestione della posta elettronica!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

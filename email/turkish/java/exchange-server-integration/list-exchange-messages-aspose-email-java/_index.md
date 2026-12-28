@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email Kullanarak Exchange Mesajlarını Listeleme: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -199,11 +194,3 @@ Kesinlikle. Sunucu URL'nizin uygun Office 365 uç noktasını yansıtacak şekil
 - **Destek Forumu**: [Aspose E-posta Desteği](https://forum.aspose.com/c/email/10)
 
 E-posta yönetimini kolaylaştırmak için yolculuğunuza Aspose.Email for Java ile başlayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

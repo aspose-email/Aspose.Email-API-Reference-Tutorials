@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 이메일 첨부 파일을 로드하고 표시하는 방법
 
 ## 소개
@@ -136,11 +131,3 @@ Aspose.Email의 기능을 계속 살펴보려면 첨부 파일이 포함된 이�
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET에 대한 지식과 역량을 더욱 향상시켜 줄 다음 리소스를 살펴보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

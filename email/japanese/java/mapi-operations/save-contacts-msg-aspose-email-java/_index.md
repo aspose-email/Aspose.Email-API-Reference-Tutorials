@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して連絡先情報を MSG ファイルとして保存する方法 (MAPI 操作)
 
 ## 導入
@@ -158,11 +153,3 @@ Aspose.Email for Java のその他の機能を調べたり、CRM システムな
 - **無料トライアル**： [無料トライアルを始める](https://releases.aspose.com/email/java/)
 - **一時ライセンス**： [一時アクセスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム**： [Aspose メールサポート](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

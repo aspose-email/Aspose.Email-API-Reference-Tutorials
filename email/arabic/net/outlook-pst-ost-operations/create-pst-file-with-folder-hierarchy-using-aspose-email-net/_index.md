@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء ملف PST مع تسلسل هرمي للمجلدات باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -154,11 +149,3 @@ personalStorage.RootFolder.AddSubFolder("Inbox\\Folder1\\Folder2");
 - [نسخة تجريبية مجانية](https://releases.aspose.com/email/net/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

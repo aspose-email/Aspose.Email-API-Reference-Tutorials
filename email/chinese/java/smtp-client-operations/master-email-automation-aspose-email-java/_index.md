@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握电子邮件自动化：使用 Aspose.Email for Java 创建和管理 Exchange 收件箱规则
 
 在当今快节奏的数字环境中，高效管理电子邮件对于保持生产力至关重要。根据特定标准自动对收到的邮件进行排序可以节省时间并降低错过重要通信的风险。本教程将指导您使用 Aspose.Email for Java 连接到 Exchange 服务器并有效地管理收件箱规则。
@@ -201,12 +196,3 @@ A5：在可能失败的网络调用和操作周围使用 try-catch 块，为故�
 - **购买：** 了解有关获取许可证的更多信息 [购买页面](https://purchase。aspose.com/buy).
 - **免费试用：** 测试功能可免费试用，网址为 [Aspose 的发布页面](https://releases。aspose.com/email/java/).
 - **临时执照：** 获取临时许可证以访问 Aspose 的全部功能。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

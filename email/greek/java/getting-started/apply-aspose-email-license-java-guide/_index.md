@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εφαρμόσετε μια άδεια χρήσης Aspose.Email σε Java
 
 ## Εισαγωγή
@@ -171,11 +166,3 @@ A5: Επισκεφθείτε το [Τεκμηρίωση Aspose](https://referenc
 - **Δωρεάν δοκιμή**Δοκιμάστε λειτουργίες με το [δωρεάν δοκιμαστική έκδοση](https://releases.aspose.com/email/java/).
 - **Προσωρινή Άδεια**: Υποβάλετε αίτηση για προσωρινή άδεια στις [Ιστότοπος του Aspose](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**Λάβετε βοήθεια από τα φόρουμ υποστήριξης ή την τεκμηρίωση του Aspose εάν αντιμετωπίσετε προβλήματα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

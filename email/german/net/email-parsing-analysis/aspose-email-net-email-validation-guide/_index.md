@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So validieren Sie E-Mail-Adressen mit Aspose.Email für .NET: Ein umfassender Leitfaden
 
 ## Einführung
@@ -162,11 +157,3 @@ Bereit, dies in die Praxis umzusetzen? Probieren Sie noch heute eine einfache Im
 - **Unterstützung**: [Aspose E-Mail-Forum](https://forum.aspose.com/c/email/10)
 
 Dieser Leitfaden bietet Ihnen die Tools, um die E-Mail-Validierung in Ihren .NET-Anwendungen mit Aspose.Email effektiv zu implementieren und zu nutzen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

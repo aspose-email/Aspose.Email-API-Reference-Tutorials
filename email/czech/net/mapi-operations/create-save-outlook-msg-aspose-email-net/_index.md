@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvořit a uložit soubor MSG aplikace Outlook pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -158,11 +153,3 @@ A: Ujistěte se, že je vaše prostředí .NET správně nastaveno. Zkontrolujte
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Experimentujte s kódem a prozkoumejte ho dále, abyste mohli využít vše, co Aspose.Email pro .NET nabízí!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

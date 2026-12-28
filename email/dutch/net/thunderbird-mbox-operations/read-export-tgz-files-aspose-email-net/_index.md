@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # TGZ-bestanden lezen en exporteren met Aspose.Email voor .NET
 
 Welkom bij een uitgebreide handleiding voor het extraheren en exporteren van TGZ-bestanden met behulp van de krachtige Aspose.Email-bibliotheek in .NET. Of u nu e-mailarchieven beheert of gecomprimeerde bestandsformaten verwerkt, deze tutorial leert u de vaardigheden die nodig zijn om TGZ-bestanden efficiënt te verwerken.
@@ -179,11 +174,3 @@ Je hebt nu geleerd hoe je TGZ-bestanden kunt lezen en exporteren met Aspose.Emai
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/) 
 
 Omarm vandaag nog de kracht van Aspose.Email voor .NET om uw bestandsverwerkings- en extractieprocessen te stroomlijnen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

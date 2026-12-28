@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie zarządzania kalendarzem Gmaila za pomocą Aspose.Email .NET: Odzyskiwanie tokenów dostępu i automatyczne usuwanie
 
 ## Wstęp
@@ -166,11 +161,3 @@ Poznaj dodatkowe funkcjonalności oferowane przez Aspose.Email dla platformy .NE
 - **Wsparcie:** [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Postępując zgodnie z tym przewodnikiem, będziesz dobrze wyposażony, aby wykorzystać moc Aspose.Email dla .NET w celu optymalizacji zadań zarządzania Gmailem. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ अपॉइंटमेंट प्रतिभागी स्थिति सेट करें
 ## .NET के लिए Aspose.Email का उपयोग करके अपॉइंटमेंट में प्रतिभागी की स्थिति का प्रबंधन कैसे करें
 आज के तेज़-तर्रार कारोबारी माहौल में, बैठकों का कुशलतापूर्वक आयोजन और प्रबंधन करना महत्वपूर्ण है। प्रतिभागियों की स्थिति जैसे "स्वीकृत" या "अस्वीकृत" सेट करने से नियुक्ति शेड्यूलिंग प्रक्रिया को काफी हद तक सुव्यवस्थित किया जा सकता है। यह मार्गदर्शिका आपको .NET के लिए Aspose.Email का उपयोग करके इस सुविधा को लागू करने के बारे में बताएगी।
@@ -160,11 +155,3 @@ Aspose.Email के साथ काम करते समय, इन प्र
 - **सहयता मंच**: [Aspose ईमेल समर्थन](https://forum.aspose.com/c/email/10)
 
 अपनी परियोजनाओं में इन समाधानों को लागू करने का प्रयास करें और .NET के लिए Aspose.Email की सुव्यवस्थित शक्ति का अनुभव करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

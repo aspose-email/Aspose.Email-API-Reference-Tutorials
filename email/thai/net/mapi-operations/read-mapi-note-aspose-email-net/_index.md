@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการอ่านบันทึก MAPI โดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -162,11 +157,3 @@ MapiNote note2 = (MapiNote)note.ToMapiMessageItem();
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 คู่มือนี้ควรช่วยให้คุณใช้งานและขยายฟังก์ชันการอ่านบันทึก MAPI ด้วย Aspose.Email สำหรับ .NET ได้อย่างมีประสิทธิภาพ เขียนโค้ดอย่างมีความสุข!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

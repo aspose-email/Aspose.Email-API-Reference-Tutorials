@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và lưu ghi chú Outlook bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -152,11 +147,3 @@ Hãy thoải mái khám phá thêm các tính năng khác của thư viện Aspo
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Bây giờ, hãy tiến hành và triển khai giải pháp này vào dự án của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

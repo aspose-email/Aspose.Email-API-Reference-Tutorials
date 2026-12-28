@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้ Aspose.Email .NET อย่างเชี่ยวชาญ: ดึงอีเมลที่ยังไม่ได้อ่านผ่าน IMAP อย่างมีประสิทธิภาพ
 
 ## การแนะนำ
@@ -205,11 +200,3 @@ ImapQueryBuilder ใช้เพื่อกรองอีเมลที่ย
 
 4. **สามารถดาวน์โหลดสิ่งที่แนบมาด้วย Aspose.Email .NET ได้หรือไม่?**
    - แน่นอน! คุณสามารถดึงและบันทึกไฟล์แนบในอีเมลได้โดยใช้ API ของ Aspose.Email
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τη συγχώνευση αλληλογραφίας σε Java: Δημιουργήστε εξατομικευμένα email με το Aspose.Email
 
 ## Εισαγωγή
@@ -225,11 +220,3 @@ try {
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/email/10)
 
 Κάντε το επόμενο βήμα και ξεκινήστε να εφαρμόζετε εξατομικευμένες λύσεις email με το Aspose.Email για Java σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

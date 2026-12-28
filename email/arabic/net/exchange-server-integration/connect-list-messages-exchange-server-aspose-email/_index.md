@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية الاتصال وإدراج الرسائل من خادم Exchange باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -157,11 +152,3 @@ ExchangeMessageInfoCollection inboxMessages = client.listMessages(inboxUri);
 - **رخصة مؤقتة:** الحصول على ترخيص مؤقت من [الحصول على الترخيص](https://purchase.aspose.com/temporary-license/)
 
 يساعدك هذا الدليل على دمج Aspose.Email في تطبيقات Java، والاستفادة من ميزاته الفعّالة لإدارة ومعالجة رسائل البريد الإلكتروني على خوادم Exchange. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

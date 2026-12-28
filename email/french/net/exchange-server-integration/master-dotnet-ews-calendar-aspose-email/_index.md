@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la gestion du calendrier .NET EWS avec Aspose.Email pour l'intégration d'Exchange Server
 
 ## Introduction
@@ -215,11 +210,3 @@ Ce code annule le premier rendez-vous répertorié dans un dossier de calendrier
 ## Conclusion
 
 En suivant ce guide, vous disposez désormais des outils et des connaissances nécessaires pour gérer efficacement les calendriers Exchange Web Services avec Aspose.Email pour .NET. Qu'il s'agisse de créer de nouveaux rendez-vous, de mettre à jour des rendez-vous existants ou de gérer des dossiers de calendrier, ces compétences vous aideront à rationaliser votre flux de travail et à améliorer votre productivité en entreprise. Pour approfondir vos connaissances, explorez les fonctionnalités avancées d'Aspose.Email et d'EWS.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

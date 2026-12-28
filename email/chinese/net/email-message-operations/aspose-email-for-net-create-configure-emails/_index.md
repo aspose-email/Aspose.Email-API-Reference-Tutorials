@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 创建和配置电子邮件：开发人员指南
 
 ## 介绍
@@ -165,11 +160,3 @@ A5：通过正确处理对象来优化内存使用情况，考虑对大量电子
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 本综合指南提供了有效利用 Aspose.Email for .NET 所需的所有工具。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

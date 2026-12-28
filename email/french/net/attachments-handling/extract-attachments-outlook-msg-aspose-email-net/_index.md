@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment extraire les pièces jointes des fichiers MSG Outlook avec Aspose.Email pour .NET : guide complet
 
 ## Introduction
@@ -146,11 +141,3 @@ A : Consultez le [Documentation Aspose](https://reference.aspose.com/email/net/)
 - **Forum d'assistance**: [Communauté de messagerie Aspose](https://forum.aspose.com/c/email/10)
 
 Passez à l’étape suivante et mettez en pratique ce que vous avez appris aujourd’hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

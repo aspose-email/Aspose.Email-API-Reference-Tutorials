@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanuj kategorie wiadomości e-mail w programie Outlook za pomocą Aspose.Email .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -167,11 +162,3 @@ Gotowy do wdrożenia? Zacznij eksperymentować z dostarczonymi fragmentami kodu 
 - **Kup licencję:** [Kup Aspose.Email](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna:** [Wypróbuj Aspose.Email za darmo](https://releases.aspose.com/email/net/)
 - **Forum wsparcia:** [Wsparcie e-mailowe Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

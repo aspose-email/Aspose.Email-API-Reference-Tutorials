@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server Randevularını Yönetmek İçin Aspose.Email .NET'te Uzmanlaşma
 
 Exchange sunucusunda randevuları yönetmek, özellikle büyük miktarda veriyle uğraşırken, genellikle zorlayıcı olabilir. Bu kapsamlı kılavuz, randevuları kullanma konusunda size yol gösterecektir. **.NET için Aspose.Email** Exchange Server'a sorunsuz bir şekilde bağlanmak, birden fazla randevu oluşturmak, bunları sayfalama desteğiyle listelemek ve performansı optimize etmek.
@@ -195,11 +190,3 @@ A: Sayfalama öncelikle randevuları listelemek için kullanılır. Diğer işle
 
 **S: Uygulamamı dağıtırken lisansları nasıl yönetebilirim?**
 A: Lisans dosyasını güvenli bir şekilde saklayın ve hassas bilgilerin açığa çıkmasını önlemek için çalışma zamanında yükleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

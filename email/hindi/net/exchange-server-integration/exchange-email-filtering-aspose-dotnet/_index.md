@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # एक्सचेंज सर्वर के लिए Aspose.Email के साथ .NET में केस-सेंसिटिव ईमेल फ़िल्टरिंग में महारत हासिल करना
 
 ## परिचय
@@ -173,11 +168,3 @@ Aspose.Email for .NET विभिन्न परिदृश्यों म�
 - **मुफ्त परीक्षण**: [Aspose.Email आज़माएँ](https://releases.aspose.com/email/net/)
 - **अस्थायी लाइसेंस**: [यहां अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [Aspose सामुदायिक मंच](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

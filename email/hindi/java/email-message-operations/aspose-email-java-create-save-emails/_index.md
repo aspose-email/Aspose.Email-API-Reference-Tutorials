@@ -62,11 +62,6 @@ url: /hi/java/email-message-operations/aspose-email-java-create-save-emails/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा में Aspose.Email के साथ मास्टर ईमेल प्रबंधन: ईमेल को आसानी से बनाएं और सहेजें
 
 ## परिचय
@@ -268,12 +263,3 @@ Aspose.Email for Java वास्तविक‑दुनिया के प�
 - [Aspose.Email for Java के साथ ईमेल संदेश बनाना और कॉन्फ़िगर करना: एक व्यापक गाइड](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)
 - [Aspose.Email के साथ जावा में EML फ़ाइलें लोड और सहेजना: पूर्ण गाइड](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [Aspose.Email for Java का उपयोग करके EML को MSG में बदलना: एक व्यापक गाइड](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

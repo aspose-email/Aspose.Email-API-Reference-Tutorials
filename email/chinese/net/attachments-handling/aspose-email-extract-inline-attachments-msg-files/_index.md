@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 从 MSG 文件中提取内联附件
 
 ## 介绍
@@ -179,11 +174,3 @@ static void SaveAttachment(MapiAttachment attachment, string fileName)
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 通过学习本教程，您将解锁一个强大的工具，用于在 .NET 应用程序中管理电子邮件数据。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

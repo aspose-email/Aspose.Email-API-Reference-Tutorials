@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ quản lý email: Kết nối và lọc email bằng Aspose.Email cho .NET
 ## Giới thiệu
 Trong thế giới kỹ thuật số phát triển nhanh như hiện nay, việc quản lý email hiệu quả là rất quan trọng đối với cả năng suất cá nhân và hoạt động kinh doanh. Cho dù bạn đang xử lý một lượng lớn bản tin liên tục hay sắp xếp thông tin liên lạc quan trọng với khách hàng, việc lọc thủ công hộp thư đến của bạn có thể tốn thời gian. Hướng dẫn này sẽ chỉ cho bạn cách tự động hóa quy trình này bằng Aspose.Email cho .NET, cho phép kết nối liền mạch với máy chủ POP3 và các kỹ thuật lọc email tinh vi.
@@ -123,11 +118,3 @@ Bây giờ bạn đã thành thạo các kỹ năng cần thiết để kết n�
 - [Mua giấy phép](https://purchase.aspose.com/buy)
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/email/net/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

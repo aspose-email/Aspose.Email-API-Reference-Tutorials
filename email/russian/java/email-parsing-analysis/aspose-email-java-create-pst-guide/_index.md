@@ -68,11 +68,6 @@ url: /ru/java/email-parsing-analysis/aspose-email-java-create-pst-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления электронной почтой с Aspose.Email для Java
 
 Если вам нужно **how to create pst** файлы программно, вы попали в нужное место. В этом руководстве мы пройдем каждый шаг, необходимый для создания Unicode PST‑файла, добавления стандартных папок Outlook, импорта сообщений и выполнения регистронезависимых поисков — всё с использованием Aspose.Email для Java. В конце у вас будет переиспользуемый шаблон кода, который масштабируется от нескольких писем до архивов в несколько гигабайт.
@@ -290,12 +285,3 @@ A: Aspose предоставляет специализированный фор
 - [Как создавать и управлять файлами Outlook PST с помощью Aspose.Email для Java](/email/java/outlook-pst-ost-operations/aspose-email-java-manage-pst-files/)
 - [Манипулирование PST‑файлами с помощью Aspose.Email для Java: Полное руководство](/email/java/outlook-pst-ost-operations/manipulate-pst-files-aspose-email-java/)
 - [Извлечение вложений электронной почты Java — используя Aspose.Email для PST‑файлов – Пошаговое руководство](/email/java/attachments-handling/extract-email-attachments-pst-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

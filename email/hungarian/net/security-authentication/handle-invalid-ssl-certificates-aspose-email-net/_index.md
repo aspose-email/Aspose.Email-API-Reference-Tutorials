@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan lehet megkerülni az érvénytelen SSL-tanúsítványokat .NET-ben az Aspose.Email segítségével
 
 ## Bevezetés
@@ -164,11 +159,3 @@ Készen állsz a gyakorlatba ültetni? Látogass el az alábbi források részhe
 - **Támogatás:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Az Aspose.Email for .NET megoldással történő megvalósítása jelentősen felgyorsíthatja a fejlesztési folyamatot, lehetővé téve, hogy az SSL-tanúsítványok megszakítása nélküli robusztus alkalmazások fejlesztésére összpontosítson.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

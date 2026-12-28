@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear entradas de diario MAPI con archivos adjuntos en C# usando Aspose.Email .NET
 
 ## Introducción
@@ -145,11 +140,3 @@ Siguiendo este tutorial, ha aprendido a crear un diario MAPI con Aspose.Email .N
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
 
 Al dominar Aspose.Email .NET, podrá optimizar sus flujos de trabajo de correo electrónico con una automatización y organización mejoradas. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

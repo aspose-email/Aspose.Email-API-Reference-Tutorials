@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizace správy e-mailů: Připojení k Exchange Serveru pomocí Aspose.Email pro .NET
 
 **Automatizujte bezproblémově e-mailové úlohy na svém Exchange serveru pomocí Aspose.Email pro .NET a vytvářejte pravidla pro doručenou poštu pro zvýšení produktivity.**
@@ -171,11 +166,3 @@ Prozkoumejte dále přizpůsobením pravidel na základě složitějších podm�
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
 
 Využití Aspose.Email pro .NET může transformovat způsob, jakým spravujete svůj Exchange server, a stát se tak mocným nástrojem ve vašem vývojářském arzenálu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

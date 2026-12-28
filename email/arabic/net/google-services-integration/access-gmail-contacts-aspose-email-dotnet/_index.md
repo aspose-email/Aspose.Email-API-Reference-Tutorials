@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # الوصول إلى جهات اتصال Gmail باستخدام Aspose.Email لـ .NET: دليل شامل
 
 ## مقدمة
@@ -168,11 +163,3 @@ if (group != null)
 - **منتدى الدعم والمجتمع:** [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
 
 يهدف هذا الدليل إلى أن يكون مرجعًا شاملًا، يُمكّنك من إدارة جهات اتصال Gmail بفعالية ضمن تطبيقات .NET باستخدام Aspose.Email. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

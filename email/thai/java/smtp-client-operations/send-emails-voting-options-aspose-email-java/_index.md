@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการใช้ Aspose.Email สำหรับ Java: การส่งอีเมลพร้อมตัวเลือกการลงคะแนนเสียง
 
 ในโลกดิจิทัลที่เปลี่ยนแปลงอย่างรวดเร็วในปัจจุบัน การสื่อสารที่มีประสิทธิภาพถือเป็นสิ่งสำคัญ โดยเฉพาะอย่างยิ่งเมื่อต้องมีผู้มีส่วนได้ส่วนเสียหลายรายเข้ามาเกี่ยวข้องในกระบวนการตัดสินใจ การลงคะแนนเสียงทางอีเมลสามารถปรับปรุงการจัดการโครงการให้มีประสิทธิภาพยิ่งขึ้นด้วยการรวบรวมคำติชมอย่างรวดเร็ว บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Email สำหรับ Java เพื่อส่งอีเมลพร้อมตัวเลือกการลงคะแนนเสียง ซึ่งจะช่วยปรับปรุงกลยุทธ์การสื่อสารของคุณให้ดีขึ้นอย่างมาก
@@ -195,11 +190,3 @@ A5: ใช่ สามารถบูรณาการกับเฟรมเ
 - **ทดลองใช้งานฟรี**- [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/email/java/)
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

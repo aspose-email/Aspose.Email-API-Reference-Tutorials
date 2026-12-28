@@ -67,10 +67,6 @@ url: /hu/java/attachments-handling/extract-email-attachments-pst-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan lehet csatolmányokat kinyerni az Outlook PST-ből Java-ban
 
 ## Bevezetés
@@ -256,11 +252,3 @@ Használja ki az Aspose.Email for Java erejét, és forradalmasítsa, hogyan kez
 - [Hatékonyan betölteni és feldolgozni az Outlook PST fájlokat Aspose.Email for Java használatával](/email/java/outlook-pst-ost-operations/aspose-email-java-outlook-pst-processing/)
 - [Hogyan nyerjen ki Outlook PST üzeneteket Aspose.Email for Java-val: Teljes útmutató](/email/java/outlook-pst-ost-operations/extract-outlook-pst-messages-aspose-email-java/)
 - [PST fájlok manipulálása Aspose.Email for Java-val: Átfogó útmutató](/email/java/outlook-pst-ost-operations/manipulate-pst-files-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

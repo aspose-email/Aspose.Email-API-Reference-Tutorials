@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa och hantera Outlook-anteckningar med Aspose.Email för Java
 
 ## Introduktion
@@ -193,11 +188,3 @@ Vid det här laget bör du ha en gedigen förståelse för hur man skapar och l�
 - **Gratis provperiod**Ladda ner och testa biblioteket utan begränsningar från [Aspose Gratis Testperioder](https://releases.aspose.com/email/java/)
 - **Tillfällig licens**Ansök om ett tillfälligt körkort den [Asposes licenssida](https://purchase.aspose.com/temporary-license/)
 - **Stöd**Delta i diskussioner eller sök hjälp med [Aspose-forumet](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

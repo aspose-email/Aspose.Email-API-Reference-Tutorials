@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zintegruj Exchange Server z Aspose.Email .NET EWS: Przewodnik krok po kroku
 
 ## Wstęp
@@ -163,11 +158,3 @@ A: Odwiedź [Dokumentacja Aspose](https://reference.aspose.com/email/net/) Aby u
 - **Pobierać:** Pobierz najnowszą wersję Aspose.Email z [ten link](https://releases.aspose.com/email/net/).
 - **Zakup i licencjonowanie:** Zapoznaj się z opcjami zakupu lub uzyskaj tymczasową licencję [Tutaj](https://purchase.aspose.com/buy) I [Tutaj](https://purchase.aspose.com/temporary-license/), odpowiednio.
 - **Wsparcie:** Jeśli napotkasz jakiekolwiek problemy, skontaktuj się z forum pomocy technicznej pod adresem [Wsparcie Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

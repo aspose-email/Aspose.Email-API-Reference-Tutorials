@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Email के साथ ईमेल स्वचालन में महारत हासिल करना: एक व्यापक ईमेल भेजने का ट्यूटोरियल
 
 ## परिचय
@@ -187,11 +182,3 @@ try {
 
 ## निष्कर्ष
 अब आप Java के लिए Aspose.Email का उपयोग करके ईमेल भेजने की मूल बातें सीख चुके हैं। इस ज्ञान के साथ, आप अपने अनुप्रयोगों में ईमेल संचार से जुड़े विभिन्न कार्यों को स्वचालित कर सकते हैं। अनुलग्नकों जैसी उन्नत सुविधाओं की खोज करके या अन्य सेवाओं के साथ एकीकृत करके आगे प्रयोग करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

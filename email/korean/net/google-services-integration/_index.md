@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java를 위한 Google 이메일 서비스 통합 튜토리얼
 
 Aspose.Email Java 튜토리얼을 활용하여 Google 이메일 서비스와 통합하는 방법을 알아보세요. 이 포괄적인 가이드는 Gmail, Google 캘린더, Google 주소록 및 기타 Google 서비스 연결, OAuth 인증 구현, 특수 API 기능 접근, 서비스별 요구사항 프로그래밍 방식 처리 방법을 안내합니다. 각 튜토리얼에는 서비스 통합 시나리오에 대한 Java 코드 예제가 포함되어 있어, 적절한 인증 및 API 규정 준수를 유지하면서 Google 플랫폼과 원활하게 연결되는 애플리케이션을 구축하는 데 도움을 줍니다.
@@ -72,11 +67,3 @@ Aspose.Email for .NET을 사용하여 Gmail 연락처를 효율적으로 관리�
 - [Aspose.Email 포럼](https://forum.aspose.com/c/email)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

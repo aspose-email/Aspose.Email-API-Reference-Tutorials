@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแสดงรายการโฟลเดอร์สาธารณะใน .NET โดยใช้ไคลเอนต์ EWS ของ Aspose.Email
 
 ## การแนะนำ
@@ -175,11 +170,3 @@ client.Dispose();
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/email/10)
 
 เริ่มจัดการโฟลเดอร์สาธารณะของคุณได้อย่างง่ายดายโดยใช้ Aspose.Email สำหรับ .NET และเพิ่มประสิทธิภาพการทำงานของคุณวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

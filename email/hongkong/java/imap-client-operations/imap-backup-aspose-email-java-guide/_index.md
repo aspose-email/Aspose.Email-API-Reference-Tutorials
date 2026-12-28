@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 備份 IMAP 電子郵件：逐步指南
 
 在當今的數位世界中，有效率地管理電子郵件對於個人和專業溝通都至關重要。許多開發人員面臨安全連接電子郵件伺服器和可靠備份重要資料的挑戰。本指南將指導您使用 Java 中的 Aspose.Email 庫建立 IMAP 連線並有效備份資料夾。
@@ -166,11 +161,3 @@ imapClient.backup(foldersToBackup, outputPath, BackupOptions.None);
 
 **問題2：如何有效率地處理大量電子郵件資料？**
 A2：透過分頁電子郵件和批次處理來優化程式碼，以避免記憶體過載。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

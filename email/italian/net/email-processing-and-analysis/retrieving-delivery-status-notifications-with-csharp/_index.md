@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recupero delle notifiche sullo stato di consegna con C#
-
 
 Nel frenetico mondo della comunicazione via email, garantire che le email inviate vengano recapitate correttamente è fondamentale. Un modo per monitorare lo stato di recapito delle email è utilizzare Aspose.Email per C#. In questa guida completa, ti guideremo attraverso il processo di recupero delle notifiche sullo stato di recapito (DSN) in C# utilizzando la potente libreria Aspose.Email.
 
@@ -54,7 +47,6 @@ var message = new MailMessage("sender@example.com", "recipient@example.com", "Su
 message.DeliveryNotificationOptions = DeliveryNotificationOptions.OnSuccess | DeliveryNotificationOptions.OnFailure;
 ```
 
-
 ## 8. Personalizzazione della gestione DSN
 
 Aspose.Email consente di personalizzare la gestione dei DSN in base alle esigenze della propria applicazione. È possibile estrarre informazioni dettagliate dai DSN e intraprendere le azioni appropriate.
@@ -79,11 +71,3 @@ A5: Visita il [Aspose.Email per la documentazione dell'API C#](https://reference
 ### 10. Conclusion
 
 In questa guida, abbiamo spiegato come recuperare le notifiche sullo stato di recapito con C# utilizzando Aspose.Email per C#. Tenere traccia delle consegne delle email è essenziale per una comunicazione efficace e Aspose.Email semplifica questo processo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

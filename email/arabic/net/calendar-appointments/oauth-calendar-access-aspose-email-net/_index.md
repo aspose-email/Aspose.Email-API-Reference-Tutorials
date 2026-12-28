@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان مصادقة OAuth وإدارة الوصول إلى التقويم باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -178,11 +173,3 @@ A3: نعم، عن طريق تهيئة ملف منفصل `IGmailClient` مثيل 
 - **يدعم:** [منتدى البريد الإلكتروني Aspose](https://forum.aspose.com/c/email/10)
 
 باتباع هذا الدليل، ستكون الآن جاهزًا تمامًا لتطبيق مصادقة OAuth وإدارة قواعد الوصول إلى التقويم باستخدام Aspose.Email لـ .NET في مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

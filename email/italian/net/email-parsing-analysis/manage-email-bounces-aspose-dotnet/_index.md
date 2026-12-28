@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestisci in modo efficiente i rimbalzi delle email con Aspose.Email per .NET
 
 ## Introduzione
@@ -172,11 +167,3 @@ R: Sì, puoi automatizzare il processo integrando Aspose.Email nei tuoi sistemi 
 - [Forum di supporto Aspose](https://forum.aspose.com/c/email/10)
 
 Speriamo che questo tutorial ti sia stato utile. Inizia subito a implementare Aspose.Email per .NET e prendi il controllo della tua gestione email!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

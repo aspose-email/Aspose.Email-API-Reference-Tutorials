@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cấu hình IMAP Client với Aspose.Email cho Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -146,11 +141,3 @@ Bây giờ bạn đã thành thạo việc thiết lập máy khách IMAP bằng
 - [Ủng hộ](https://forum.aspose.com/c/email/10)
 
 Hướng dẫn này cung cấp hướng dẫn toàn diện về cách cấu hình máy khách IMAP bằng Aspose.Email trong Java, đảm bảo bạn có đủ khả năng xử lý các tác vụ tích hợp email một cách tự tin và hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efektywne przetwarzanie i analiza wiadomości e-mail z Aspose.Email dla .NET
-
 
 ## Wstęp
 
@@ -51,11 +44,3 @@ Dowiedz się, jak pobierać powiadomienia o stanie dostarczenia wiadomości e-ma
 Naucz się bez wysiłku konwertować zawartość wiadomości e-mail HTML na zwykły tekst za pomocą Aspose.Email dla .NET. Szczegółowy przewodnik i kod. Odkryj teraz!
 ### [Zachowywanie oryginalnych granic za pomocą kodu C#](./preserving-original-boundaries-using-csharp-code/)
 Dowiedz się, jak zachować oryginalne granice załączników e-mail za pomocą języka C# i Aspose.Email dla platformy .NET. Przewodnik krok po kroku z kodem źródłowym.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

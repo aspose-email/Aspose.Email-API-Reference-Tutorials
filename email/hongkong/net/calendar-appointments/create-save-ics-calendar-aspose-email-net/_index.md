@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 建立日曆項目並將其儲存為 ICS 文件
 
 ## 介紹
@@ -161,11 +156,3 @@ calendar.Save(dataDir + "CalendarItem_out.ics", AppointmentSaveFormat.Ics);
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 我們希望本指南能協助您使用 Aspose.Email for .NET 增強您的行事曆管理功能。嘗試執行這些步驟，探索該庫的全部潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

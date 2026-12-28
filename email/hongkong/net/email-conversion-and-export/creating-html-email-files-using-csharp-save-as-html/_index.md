@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 建立 HTML 電子郵件檔案 - 另存為 HTML
-
 
 ## HTML 電子郵件檔案建立簡介
 
@@ -121,11 +114,3 @@ Aspose.Email for .NET 提供豐富的進階功能，例如新增附件、嵌入�
 ### 在哪裡可以找到更多範例和文件？
 
 您可以探索綜合範例和詳細文檔 [Aspose.Email文檔](https://reference.aspose.com/email/net) 頁。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

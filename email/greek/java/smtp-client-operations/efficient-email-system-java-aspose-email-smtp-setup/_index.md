@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αποδοτικό σύστημα email σε Java χρησιμοποιώντας Aspose.Email
 ## Λειτουργίες προγράμματος-πελάτη SMTP
 **Τρέχουσα διεύθυνση URL SEO:** efficient-email-system-java-aspose-email-smtp-setup
@@ -161,11 +156,3 @@ smtpClient.send(messages); // Αποστολή της παρτίδας των em
 - **Υποστήριξη:** [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/email/10)
 
 Τώρα που είστε εξοπλισμένοι με γνώσεις και εργαλεία, ξεκινήστε να βελτιστοποιείτε τις διαδικασίες αποστολής email σε Java σήμερα κιόλας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

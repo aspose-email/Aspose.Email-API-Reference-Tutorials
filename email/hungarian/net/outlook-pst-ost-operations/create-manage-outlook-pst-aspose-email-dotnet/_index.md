@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook PST fájlok létrehozása és kezelése az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -183,11 +178,3 @@ Az útmutató követésével mostantól rendelkezel az eszközökkel PST fájlok
 - **Támogatási fórum**: [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
 
 Ezzel az átfogó útmutatóval felkészülhetsz arra, hogy elkezdj PST fájlokat létrehozni és kezelni az Aspose.Email for .NET segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels sur les opérations de fichiers Thunderbird et MBOX pour Aspose.Email Java
 
 Nos tutoriels Thunderbird et MBOX fournissent des conseils complets pour gérer les formats d'e-mail open source avec Aspose.Email en Java. Ces guides détaillés expliquent comment accéder aux banques de courrier Thunderbird, traiter les fichiers MBOX, extraire les messages des archives et utiliser les formats d'e-mail open source par programmation. Chaque tutoriel inclut des exemples de code Java fonctionnels pour les opérations courantes, vous aidant à créer des applications s'intégrant parfaitement à Thunderbird et traitant les collections de fichiers MBOX standard tout en préservant l'intégrité du contenu des e-mails.
@@ -42,11 +37,3 @@ Apprenez à utiliser Aspose.Email pour .NET pour lire efficacement la taille des
 - [Forum de messagerie Aspose.](https://forum.aspose.com/c/email)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

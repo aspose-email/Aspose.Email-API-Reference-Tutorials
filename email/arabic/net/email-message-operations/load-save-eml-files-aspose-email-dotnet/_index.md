@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تحميل ملفات EML وحفظها باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -32,7 +27,6 @@
 ### المكتبات والإصدارات والتبعيات المطلوبة
 - **Aspose.Email لـ .NET**: ضروري لإدارة عمليات البريد الإلكتروني. تأكد من توافقه مع إعدادات مشروعك.
   
-
 ### متطلبات إعداد البيئة
 - بيئة تطوير تم إعدادها باستخدام .NET (يفضل .NET Core أو .NET Framework).
 - المعرفة الأساسية بلغة C# والتعرف على عمليات إدخال وإخراج الملفات.
@@ -130,11 +124,3 @@ string outputDir = "@YOUR_OUTPUT_DIRECTORY";
 // احفظ رسالة البريد المحملة مرة أخرى في ملف EML بالتنسيق الافتراضي
 mailMessage.Save(outputDir + "/LoadAndSaveFileAsEML_out.eml\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

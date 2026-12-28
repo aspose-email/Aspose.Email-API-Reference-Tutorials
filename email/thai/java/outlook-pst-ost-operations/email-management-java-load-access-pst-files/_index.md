@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # โหลดและเข้าถึงไฟล์ PST ของ Outlook โดยใช้ Java กับ Aspose.Email
 
 ## การแนะนำ
@@ -147,11 +142,3 @@ Aspose.Email สำหรับ Java นำเสนอความเป็น�
    - ใช่ จัดการไฟล์ PST หลายไฟล์โดยสร้างไฟล์แยกกัน `PersonalStorage` อินสแตนซ์สำหรับแต่ละไฟล์และประมวลผลอย่างอิสระ
 3. **ฉันจะจัดการไฟล์ PST ขนาดใหญ่โดยไม่ให้หน่วยความจำหมดได้อย่างไร**
    - นำกลยุทธ์การโหลดแบบขี้เกียจมาใช้และเพิ่มประสิทธิภาพโค้ดของคุณเพื่อประมวลผลข้อมูลในส่วนเล็กๆ แทนที่จะโหลดทุกอย่างลงในหน่วยความจำในครั้งเดียว
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

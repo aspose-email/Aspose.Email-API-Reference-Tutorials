@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Google Email szolgáltatás integrációs oktatóanyagok Aspose.Email Java-hoz
 
 Tanuld meg, hogyan integrálódhatsz a Google e-mail szolgáltatásaival az Aspose.Email Java-hoz készült oktatóanyagaink segítségével. Ezek az átfogó útmutatók végigvezetnek a Gmailhez, a Google Naptárhoz, a Google Névjegyekhez és más Google-szolgáltatásokhoz való csatlakozáson, az OAuth-hitelesítés megvalósításán, a speciális API-funkciók elérésén és a szolgáltatásspecifikus követelmények programozott kezelésén. Minden oktatóanyag működő Java-kódpéldákat tartalmaz a szolgáltatásintegrációs forgatókönyvekhez, segítve olyan alkalmazások létrehozását, amelyek zökkenőmentesen kapcsolódnak a Google platformjaihoz, miközben fenntartják a megfelelő hitelesítést és az API-megfelelőséget.
@@ -72,11 +67,3 @@ Ismerje meg, hogyan kezelheti hatékonyan a Gmail-névjegyeit az Aspose.Email fo
 - [Aspose.Email fórum](https://forum.aspose.com/c/email)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

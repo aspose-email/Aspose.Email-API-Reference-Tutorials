@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zapisywać wiadomości Exchange jako EML i MSG przy użyciu Aspose.Email dla Java
 
 ## Wstęp
@@ -182,12 +177,3 @@ A: Sprawdź, czy identyfikatory URI wiadomości i katalogi istnieją i są popra
 - **Pobierać**: [Najnowsze wydanie](https://releases.aspose.com/email/java/)
 - **Zakup**: [Kup Aspose.Email](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**: [Uzyskaj bezpłatną wersję próbną](https://releases.aspose.com/email/java/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,19 +7,11 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 修改電子郵件地址
-
 
 ## 介紹
 
 在現代軟體開發領域，電子郵件地址在通訊和資料處理中扮演著至關重要的角色。能夠以程式方式操作和修改電子郵件地址可以帶來顯著的優勢。在本指南中，我們將深入探討如何使用 C# 程式語言修改電子郵件地址，並充分利用 Aspose.Email for .NET 的強大功能。無論您是開發電子郵件管理系統還是處理大量電子郵件數據，本指南都能為您提供高效處理電子郵件地址修改所需的知識和原始程式碼。
-
 
 ## 1. 設定開發環境
 
@@ -140,11 +132,3 @@ Aspose.Email for .NET 提供了豐富的類別和方法，方便執行電子郵�
 ## 結論
 
 在本指南中，我們開啟了使用 C# 和 Aspose.Email for .NET 修改電子郵件地址的探索之旅。透過遵循逐步說明並利用提供的原始程式碼，您現在掌握了在應用程式中有效修改電子郵件地址的技能。 Aspose.Email 的功能與您新學到的知識相結合，無疑將簡化您的電子郵件操作工作。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

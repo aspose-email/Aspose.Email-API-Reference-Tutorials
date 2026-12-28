@@ -59,11 +59,6 @@ url: /zh/java/calendar-appointments/create-draft-email-appointment-java-aspose/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose 生成 Java ics 文件并草拟约会
 
 ## 介绍
@@ -255,12 +250,3 @@ CODE_BLOCK_PLACEHOLDER_6_END
 - [使用 Aspose.Email for Java 读取 ICS 文件中的多个日历事件](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [使用 Aspose.Email for Java 创建日历共享邀请](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [使用 Aspose.Email for Java 将 Outlook 日历项导出为 ICS](/email/java/calendar-appointments/extract-outlook-calendar-to-ics-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

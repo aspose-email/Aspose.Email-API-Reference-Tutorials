@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как встроить электронное письмо в качестве вложения с помощью Aspose.Email для .NET
 
 ## Введение
@@ -167,11 +162,3 @@ mainMessage.Attachments.Add(embedMessage);
 Изучите эти ресурсы, чтобы углубить свои знания и извлечь максимальную пользу **Aspose.Email для .NET**. Если у вас есть дополнительные вопросы, посетите [Форум поддержки Aspose](https://forum.aspose.com/c/email/10) за помощь.
 
 Следуя этому всеобъемлющему руководству, вы будете хорошо подготовлены к эффективной реализации функций встраивания электронной почты в ваши приложения. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

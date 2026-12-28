@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية الاتصال بخادم Exchange Server والاستعلام عنه باستخدام Aspose.Email لـ .NET
 
 مرحبًا بكم في دليلنا الشامل للاتصال بخدمة Exchange Web Service (EWS) باستخدام Aspose.Email لـ .NET. هذا البرنامج التعليمي مثالي للمطورين الذين يسعون إلى أتمتة مهام البريد الإلكتروني، أو لمسؤولي النظام الذين يسعون إلى تحسين قدرات الخادم.
@@ -184,11 +179,3 @@ MailQuery query = builder.GetQuery();
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 
 نأمل أن يكون هذا الدليل مفيدًا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

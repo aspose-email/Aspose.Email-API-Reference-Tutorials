@@ -67,16 +67,6 @@ schemas:
       running Java 16+.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
-
-
-
 # How to Check Bounce Status with Aspose.Email for Java
 
 ## Introduction
@@ -293,17 +283,8 @@ Ready to implement? Start with the Maven dependency, load a sample email, and wa
 **Tested With:** Aspose.Email for Java 24.12  
 **Author:** Aspose  
 
-
-
 ## Related Tutorials
 
 - [How to Load Email Messages with Aspose.Email for Java: Step-by-Step Guide](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [Email Parsing and Analysis Tutorials for Aspose.Email Java](/email/java/email-parsing-analysis/)
 - [Aspose.Email Java IMAP Setup: Secure Configuration and Usage Guide for Developers](/email/java/imap-client-operations/aspose-email-java-imap-setup-usage-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

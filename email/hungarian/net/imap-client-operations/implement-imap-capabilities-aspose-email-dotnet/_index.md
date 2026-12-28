@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP-képességek lekérése az Aspose.Email for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -139,11 +134,3 @@ Készen állsz a kezdésre? Próbáld meg megvalósítani ezeket a lépéseket a
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/email/net/)
 
 További segítségért forduljon az Aspose támogatási fórumhoz a következő címen: [Aspose Fórum](https://forum.aspose.com/c/email/10)Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

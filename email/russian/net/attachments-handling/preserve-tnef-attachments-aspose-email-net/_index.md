@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Сохранение вложений TNEF с помощью Aspose.Email для .NET: полное руководство
 
 Вы сталкиваетесь с проблемами сохранения целостности вложений TNEF во время преобразования электронной почты? Многие разработчики борются с поврежденными или неполными файлами из-за утерянных исходных границ. Это руководство покажет вам, как использовать Aspose.Email для .NET, чтобы беспрепятственно сохранять эти важные границы вложений.
@@ -147,11 +142,3 @@ message.Save(emlFilePath, Aspose.Email.SaveOptions.DefaultEml);
 - **Поддерживать**: [Форум электронной почты Aspose](https://forum.aspose.com/c/email/10)
 
 Мы надеемся, что это руководство поможет вам эффективно управлять вложениями TNEF в ваших проектах .NET с помощью Aspose.Email. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

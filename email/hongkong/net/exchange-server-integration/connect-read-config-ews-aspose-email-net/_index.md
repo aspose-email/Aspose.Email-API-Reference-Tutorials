@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 連線 Exchange Web 服務並讀取設定
 
 ## 介紹
@@ -196,11 +191,3 @@ UserConfigurationName userConfigName = new UserConfigurationName("inbox.config")
 - **購買**：購買許可證以獲取其全部功能 [購買頁面](https://purchase.aspose.com/buy)
 - **免費試用**：開始嘗試免費試用，網址為 [Aspose 下載](https://releases.aspose.com/email/net/)
 - **臨時執照**：從 Aspose 網站取得一個進行更廣泛的測試
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

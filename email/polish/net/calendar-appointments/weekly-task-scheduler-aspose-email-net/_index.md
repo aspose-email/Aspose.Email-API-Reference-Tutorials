@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tygodniowy harmonogram zadań z Aspose.Email .NET: opanowanie kalendarza i spotkań
 
 ## Wstęp
@@ -144,11 +139,3 @@ A: Błędna konfiguracja stref czasowych lub użycie nieprawidłowej składni po
 - **Wsparcie:** Dołącz do dyskusji lub poszukaj pomocy w [Forum Aspose](https://forum.aspose.com/c/email/10).
 
 Wykorzystując Aspose.Email dla .NET, możesz tworzyć potężne aplikacje harmonogramowania, które zwiększają produktywność i usprawniają zarządzanie zadaniami. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

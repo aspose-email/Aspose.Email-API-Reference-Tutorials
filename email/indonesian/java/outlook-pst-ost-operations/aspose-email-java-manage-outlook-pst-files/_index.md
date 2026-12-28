@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manajemen File PST Outlook dengan Aspose.Email untuk Java
 
 ## Perkenalan
@@ -195,11 +190,3 @@ public class RetrieveParentFolderInformation {
 ```
 
 **Penjelasan**: Contoh ini mengulangi pesan-pesan dalam folder tertentu, mencetak subjek setiap pesan dan informasi folder induk.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

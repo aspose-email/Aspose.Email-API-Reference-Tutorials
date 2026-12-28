@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengamankan Komunikasi Email dengan Aspose.Email untuk Java
-
 
 Di era di mana komunikasi email memegang peranan penting baik dalam ranah pribadi maupun profesional, memastikan keamanan informasi sensitif yang dibagikan melalui email menjadi sangat penting. Aspose.Email for Java memberdayakan pengembang untuk memperkuat komunikasi email, menyediakan enkripsi yang kuat, tanda tangan digital, dan fitur keamanan lainnya. Dalam tutorial komprehensif ini, kami membahas berbagai aspek pengamanan komunikasi email dengan Aspose.Email for Java.
 
@@ -32,11 +25,3 @@ Sebagai kesimpulan, Aspose.Email untuk Java membekali pengembang dengan berbagai
 ## Mengamankan Komunikasi Email dengan Aspose.Email untuk Tutorial Java
 ### [Enkripsi TLS dengan Aspose.Email](./tls-encryption/)
 Pelajari cara menerapkan enkripsi TLS dengan Aspose.Email untuk Java. Ikuti panduan langkah demi langkah kami dengan kode sumber dan Tanya Jawab Umum untuk komunikasi email yang aman.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

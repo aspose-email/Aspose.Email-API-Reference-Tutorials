@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurera e-postrubriker i C#
-
 
 E-postkommunikation har blivit en integrerad del av moderna affärs- och personliga interaktioner. Medan innehållet i ett e-postmeddelande är avgörande, är rubrikerna som medföljer e-postmeddelandet lika viktiga. E-postrubriker ger värdefull information om meddelandet, avsändaren, mottagaren med mera. Att konfigurera e-postrubriker i C# med Aspose.Email för .NET erbjuder ett kraftfullt sätt att anpassa och kontrollera informationen som är inbäddad i e-postmeddelanden. I den här artikeln utforskar vi hur man konfigurerar e-postrubriker steg för steg med hjälp av Aspose.Email för .NET-biblioteket.
 
@@ -141,11 +134,3 @@ Aspose.Email erbjuder valideringsfunktioner för att säkerställa att e-postrub
 ### Är e-postrubriker skiftlägeskänsliga?
 
 Ja, e-postrubriker är inte skiftlägeskänsliga. Det är dock en bra vana att använda samma versaler för bättre kompatibilitet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java로 메일 병합 마스터하기: Aspose.Email로 개인화된 이메일 만들기
 
 ## 소개
@@ -225,11 +220,3 @@ CRM 시스템과 통합하면 데이터베이스에서 수신자 데이터를 �
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
 
 다음 단계로 나아가 오늘 Aspose.Email for Java를 사용하여 개인화된 이메일 솔루션 구현을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

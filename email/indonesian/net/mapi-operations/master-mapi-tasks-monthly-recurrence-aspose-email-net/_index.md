@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tugas Master MAPI dengan Pengulangan Bulanan Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -162,11 +157,3 @@ A5: Anda dapat mengakses forum komunitas dan dukungan profesional melalui [Halam
 - **Pembelian:** [Beli Aspose.Email](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis:** [Coba Aspose.Email](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara:** [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

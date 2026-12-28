@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la connectivité Exchange Server avec Aspose.Email pour .NET : un guide complet
 
 ## Introduction
@@ -78,11 +73,3 @@ public static void ConnectToExchangeServer()
     // Créer une instance d'ExchangeClient avec les informations d'identification et l'URI
     ExchangeClient client = new ExchangeClient("http://ex07sp1/exchange/Administrateur\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

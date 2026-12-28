@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Email Management in .NET: Import EML Files and Configure SMTP with Aspose.Email
 
 ## Introduction
@@ -166,11 +161,3 @@ A5: Absolutely. The `MailMessage` class provides methods for editing subject lin
 - **Support**: [Aspose Email Forum](https://forum.aspose.com/c/email/10)
 
 This guide provides all the tools and information needed to start managing email files and configuring SMTP clients using Aspose.Email for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

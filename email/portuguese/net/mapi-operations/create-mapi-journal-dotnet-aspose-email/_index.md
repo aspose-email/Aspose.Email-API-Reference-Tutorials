@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar um diário MAPI no .NET usando Aspose.Email: um guia passo a passo
 
 ## Introdução
@@ -170,11 +165,3 @@ Neste tutorial, você aprendeu a criar e adicionar diários MAPI a um arquivo PS
 - **Fórum de suporte:** [Fazer perguntas](https://forum.aspose.com/c/email/10)
 
 Seguindo este guia, você estará preparado para gerenciar diários MAPI em aplicativos .NET com eficiência. Explore os recursos fornecidos para mais aprendizado e exploração!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

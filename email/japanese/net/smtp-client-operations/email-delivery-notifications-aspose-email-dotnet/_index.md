@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET を使用して配信通知付きのメールを送信する方法
 
 ## 導入
@@ -192,11 +187,3 @@ A5: ライブラリ内に固有の制限はありませんが、SMTP サーバ�
 - **サポート**： [Aspose メールフォーラム](https://forum.aspose.com/c/email/10)
 
 このチュートリアルがお役に立てば幸いです。コーディングを楽しんで、Aspose.Email .NET が提供するその他の機能もぜひお試しください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -71,11 +71,6 @@ url: /ja/java/exchange-server-integration/aspose-email-java-access-shared-mailbo
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用した Java での共有メールボックスへのアクセス – ガイド
 
 ## はじめに
@@ -247,14 +242,6 @@ A: 公式の [Aspose フォーラム](https://forum.aspose.com/c/email/10) で�
 - [Aspose.Email を使用した Java での Exchange Server への接続方法：ステップバイステップガイド](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Aspose.Email for Java を使用した EWSClient インスタンスの作成方法：Exchange Server 統合ガイド](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Aspose.Email for Java を使用した Exchange メッセージの効率的な接続と一覧取得：包括的ガイド](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```xml
 <dependency>

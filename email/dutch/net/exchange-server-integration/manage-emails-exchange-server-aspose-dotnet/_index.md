@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mails verbinden en beheren op Exchange Server met Aspose.Email voor .NET
 
 In de snelle digitale wereld van vandaag is efficiënt e-mailbeheer cruciaal voor zowel bedrijven als particulieren. Met de groeiende behoefte aan automatisering van e-mailbeheertaken op Microsoft Exchange Servers, ondervinden ontwikkelaars vaak uitdagingen bij het programmatisch verbinden met deze servers. Deze uitgebreide handleiding laat zien hoe u naadloos kunt integreren met een Exchange Server met behulp van Aspose.Email voor .NET – een krachtige bibliotheek die is ontworpen om e-mailbewerkingen te vereenvoudigen.
@@ -192,11 +187,3 @@ Overweeg als volgende stap om aanvullende functies te verkennen, zoals het filte
    - Naast EML ondersteunt Aspose.Email verschillende formaten zoals MSG, MHTML, etc.
 4. **Wordt er ondersteuning geboden voor verschillende versies van Exchange Server?**
    - Ja, Aspose.Email is compatibel met meerdere versies van Microsoft Exchange Server.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

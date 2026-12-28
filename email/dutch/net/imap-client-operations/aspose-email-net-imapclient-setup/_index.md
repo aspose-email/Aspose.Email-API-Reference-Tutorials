@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ImapClient configureren met Aspose.Email voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -185,11 +180,3 @@ Ontdek meer met [Gratis proefperiode van Aspose](https://releases.aspose.com/ema
 - **Gratis proefperiode**: Begin uw reis met een gratis proefperiode bij [Aspose gratis proefversies](https://releases.aspose.com/email/net/)
 
 Door deze stappen te implementeren, krijgt u een robuuste basis voor het beheren van e-mails in .NET-applicaties met Aspose.Email. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Подключение к серверу IMAP с помощью Aspose.Email для .NET: руководство разработчика
 
 ## Введение
@@ -163,11 +158,3 @@ client.Password = "password"; // Ваш пароль электронной по
 - **Форум поддержки:** [Задавайте вопросы на форуме Aspose](https://forum.aspose.com/c/email/10)
 
 С этим всеобъемлющим руководством вы готовы использовать мощь Aspose.Email для .NET в своих приложениях. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

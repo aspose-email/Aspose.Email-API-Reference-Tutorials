@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ładowanie wiadomości e-mail za pomocą opcji ładowania w języku C#
-
 
 ## Wprowadzenie do Aspose.Email dla .NET
 
@@ -165,11 +158,3 @@ Oczywiście! Aspose.Email dla .NET obsługuje ładowanie i obsługę wiadomości
 ### Co powinienem zrobić, jeśli podczas ładowania wiadomości e-mail wystąpią błędy?
 
 Jeśli napotkasz błędy podczas ładowania wiadomości e-mail, upewnij się, że kod ładowania jest umieszczony w bloku try-catch, aby obsłużyć wyjątki. Pomoże Ci to zidentyfikować i rozwiązać wszelkie problemy, które się pojawią.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

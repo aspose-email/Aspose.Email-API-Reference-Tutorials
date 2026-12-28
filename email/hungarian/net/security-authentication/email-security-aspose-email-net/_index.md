@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail biztonság: E-mailek titkosítása és visszafejtése az Aspose.Email .NET segítségével
 
 ## Az e-mail biztonság elsajátítása: Átfogó útmutató az e-mailek titkosításához és visszafejtéséhez az Aspose.Email for .NET használatával
@@ -177,11 +172,3 @@ Mostanra már alaposan ismernie kell az e-mailek betöltését, titkosítását 
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Az útmutató követésével biztosíthatja, hogy e-mailes kommunikációja biztonságos és megfeleljen a legmagasabb adatvédelmi szabványoknak. Kezdje el a titkosítást és a visszafejtést most, hogy megvédje digitális levelezését!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

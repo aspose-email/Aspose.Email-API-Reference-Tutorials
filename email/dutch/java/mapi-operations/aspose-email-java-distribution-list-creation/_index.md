@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een distributielijst maken met Aspose.Email voor Java
 
 ## Invoering
@@ -156,11 +151,3 @@ begrijpt nu hoe u een distributielijst kunt maken en opslaan met Aspose.Email vo
 - **Aankoop**: Overweeg de aanschaf van een volledige licentie voor commercieel gebruik op [Aspose Aankooppagina](https://purchase.aspose.com/buy).
 - **Gratis proefversie en tijdelijke licentie**: Probeer het uit met een gratis of tijdelijke licentie die beschikbaar is via de betreffende links.
 - **Steun**: Word lid van de community en ontvang ondersteuning op de [Aspose Forum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

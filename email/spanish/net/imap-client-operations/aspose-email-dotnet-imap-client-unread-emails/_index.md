@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Email .NET: Recuperación eficiente de correos electrónicos no leídos a través de IMAP
 
 ## Introducción
@@ -205,11 +200,3 @@ Para mejorar aún más sus habilidades, considere explorar las funciones adicion
 
 4. **¿Es posible descargar archivos adjuntos con Aspose.Email .NET?**
    - ¡Por supuesto! Puedes obtener y guardar archivos adjuntos de correo electrónico usando la API de Aspose.Email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

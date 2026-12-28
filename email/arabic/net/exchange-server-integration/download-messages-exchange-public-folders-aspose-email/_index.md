@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تنزيل الرسائل من مجلدات Exchange العامة باستخدام Aspose.Email لـ .NET: دليل شامل
 
 ## مقدمة
@@ -173,11 +168,3 @@ if (publicFolder.ChildFolderCount > 0)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [دعم منتدى Aspose](https://forum.aspose.com/c/email/10)
 باتباع هذا الدليل الشامل، ستكون جاهزًا تمامًا لتطبيق وتوسيع وظيفة تنزيل الرسائل من مجلدات Exchange العامة باستخدام Aspose.Email لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

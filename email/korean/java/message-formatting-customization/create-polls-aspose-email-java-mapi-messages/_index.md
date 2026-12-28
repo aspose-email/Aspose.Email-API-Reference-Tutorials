@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java 및 MAPI 메시지를 사용하여 이메일에서 대화형 투표를 만드는 방법
 
 ## 소개
@@ -184,11 +179,3 @@ Aspose.Email을 사용할 때 최적의 성능을 위해 다음 팁을 고려하
 - **지원 및 커뮤니티 포럼**: [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for Java를 활용하면 효과적인 인터랙티브 이메일 커뮤니케이션을 제작하고 참여도를 높일 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

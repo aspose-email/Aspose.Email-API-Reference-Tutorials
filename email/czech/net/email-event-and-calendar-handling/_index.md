@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efektivní zpracování e-mailových událostí a kalendáře
-
 
 ## Zavedení
 
@@ -40,11 +33,3 @@ Naučte se, jak spravovat stav účastníků schůzky pomocí C# a Aspose.Email 
 Naučte se, jak používat Aspose.Email pro .NET k vytváření návrhů e-mailů s žádostmi o schůzku v jazyce C#. Zlepšete obchodní komunikaci a efektivitu.
 ### [Změna ProdID v souborech ICS pomocí C#](./altering-prodid-in-ics-files-with-csharp/)
 Naučte se měnit ProdID v souborech ICS pomocí C# a Aspose.Email pro .NET. Podrobný návod a kód. Zajistěte integritu a kompatibilitu dat. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

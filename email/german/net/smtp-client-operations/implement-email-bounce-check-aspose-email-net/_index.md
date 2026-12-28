@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementieren Sie die E-Mail-Bounce-Pr체fung mit Aspose.Email f체r .NET
 
 ## Einf체hrung
@@ -159,11 +154,3 @@ Sie haben nun gelernt, wie Sie mit Aspose.Email f체r .NET eine E-Mail-Bounce-Pr�
 - [Informationen zur kostenlosen Testversion](https://releases.aspose.com/email/net/)
 - [Antrag auf eine tempor채re Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Support-Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

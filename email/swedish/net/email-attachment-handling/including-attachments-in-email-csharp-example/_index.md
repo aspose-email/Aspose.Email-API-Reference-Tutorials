@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Inkludera bilagor i e-post - C# exempel
-
 
 ## Introduktion till att inkludera bilagor i e-post
 
@@ -119,11 +112,3 @@ Ja, du kan konfigurera Aspose.Email för att skicka e-postmeddelanden över säk
 ### Var kan jag hitta mer information om Aspose.Emails funktioner?
 
 För mer detaljerad information om Aspose.Emails funktioner, klasser och metoder, se [Aspose.Email API-referens](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

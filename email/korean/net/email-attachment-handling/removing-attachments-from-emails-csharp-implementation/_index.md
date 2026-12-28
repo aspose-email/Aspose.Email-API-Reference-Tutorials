@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이메일에서 첨부 파일 제거 - C# 구현
-
 
 ## 이메일에서 첨부 파일 제거 소개
 
@@ -105,11 +98,3 @@ Aspose.Email for .NET에 대한 자세한 정보와 설명서는 다음을 방�
 ### Aspose.Email 라이브러리를 내 프로젝트에 통합하기 전에 테스트할 수 있나요?
 
 네, Aspose는 구매 전에 다운로드하여 테스트해 볼 수 있는 라이브러리 체험판을 제공합니다. 자세한 내용은 웹사이트를 방문하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

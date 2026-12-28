@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Čtení velikostí zpráv MBOX pomocí Aspose.Email pro .NET: Kompletní průvodce
 
 ## Zavedení
@@ -163,11 +158,3 @@ A5: Prostřednictvím rozsáhlého API umožňuje bezproblémovou výměnu dat a
 - **Fórum podpory:** [Podpora Aspose](https://forum.aspose.com/c/email/10)
 
 Posuňte své .NET aplikace na další úroveň s Aspose.Email pro .NET a začněte efektivně zpracovávat e-maily ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

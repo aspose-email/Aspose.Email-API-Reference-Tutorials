@@ -77,10 +77,6 @@ url: /zh-hant/java/attachments-handling/aspose-email-java-tnef-attachments-guide
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 精通在 Aspose.Email Java 中將附件加入 eml 以及將 msg 轉換為 eml：處理 TNEF 與電子郵件附件  
 
 在現代以電子郵件為中心的應用程式中，您常常需要 **add attachment to eml**、**convert msg to eml java**，以及保留像 TNEF 這類特殊格式。無論您是構建歸檔服務、遷移工具，或是客戶端郵件檢視器，Aspose.Email for Java 都提供乾淨、程式化的解決方案。本教學將會完整示範如何 **add attachment to eml**、**convert msg to eml java**、批次處理 msg 轉 eml 的情境，並使用 Aspose.Email Java 函式庫處理 TNEF 資料。
@@ -278,10 +274,3 @@ A: 當然可以。迴圈處理檔案，套用上述轉換步驟，並儲存每�
     <classifier>jdk16</classifier>
 </dependency>
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

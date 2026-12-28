@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen und speichern Sie eine E-Mail-Verteilerliste mit Aspose.Email für .NET
 
 ## Einführung
@@ -156,11 +151,3 @@ Um Ihre Fähigkeiten weiter zu verbessern, erkunden Sie zusätzliche Funktionen 
 - **Kostenlose Testversion**: [Beginnen Sie mit einer kostenlosen Testversion](https://releases.aspose.com/email/net/)
 - **Temporäre Lizenz**: [Beantragen Sie eine vorläufige Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Diskutieren Sie hier Probleme und Lösungen](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,10 +70,6 @@ url: /pt/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ler múltiplos eventos de calendário de um arquivo ics com aspose email java ics
 
 ## Introdução
@@ -259,10 +255,3 @@ Agora você tem um método sólido e pronto para produção para **parse ics fil
 - [Gerar arquivo .ics Java – Criar convite de calendário com Aspose.Email for Java – Tutorial completo](/email/java/)
 - [Domine eventos de calendário Aspose Email Java](/email/java/calendar-appointments/master-aspose-email-java-calendar-events/)
 - [Aspose Email Java Definir status do participante e gravar Ics](/email/java/calendar-appointments/aspose-email-java-set-participant-status-write-ics/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

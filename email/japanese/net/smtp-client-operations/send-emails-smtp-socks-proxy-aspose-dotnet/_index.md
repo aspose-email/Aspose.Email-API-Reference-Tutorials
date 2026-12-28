@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で SMTP クライアントと SOCKS プロキシを使用してメールを送信する方法
 
 ## 導入
@@ -197,11 +192,3 @@ A5: いいえ、Aspose.Email は SSL/TLS などの他のセキュリティオプ
 - [Aspose.Emailの無料トライアル](https://releases.aspose.com/email/net/)
 - [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - [Aspose Email サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

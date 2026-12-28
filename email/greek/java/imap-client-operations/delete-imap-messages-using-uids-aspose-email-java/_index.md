@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αποτελεσματική διαγραφή μηνυμάτων IMAP χρησιμοποιώντας UID με το Aspose.Email για Java
 
 ## Εισαγωγή
@@ -211,11 +206,3 @@ client.commitDeletes();
 - [Δωρεάν δοκιμή και προσωρινή άδεια χρήσης](https://releases.aspose.com/email/java/)
 
 Για περαιτέρω βοήθεια, επισκεφθείτε την [Φόρουμ Aspose](https://forum.aspose.com/c/email/10) για να συνδεθείτε με άλλους χρήστες και ειδικούς. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

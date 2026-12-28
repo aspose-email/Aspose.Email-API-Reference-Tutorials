@@ -7,15 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rendern von Kalenderereignissen mit C#-Code
-
-
 
 Im digitalen Zeitalter ist die effiziente Verwaltung von Kalenderereignissen für Unternehmen und Privatpersonen gleichermaßen entscheidend. Aspose.Email für .NET bietet leistungsstarke Tools für die Arbeit mit Kalenderereignissen und optimiert Ihre Planungsanforderungen. In dieser Schritt-für-Schritt-Anleitung führen wir Sie durch die Darstellung von Kalenderereignissen mit C#-Code und Aspose.Email für .NET.
 
@@ -98,11 +90,3 @@ Jetzt können Sie die Leistungsfähigkeit von Aspose.Email für .NET nutzen, um 
    Ja, Aspose.Email bietet eine breite Palette an Funktionen für die E-Mail-Verwaltung, einschließlich Senden, Empfangen und Verarbeiten von E-Mails.
 
 Erkunden Sie die [Aspose.Email API-Dokumentation](https://reference.aspose.com/email/net/) für weitere Details und erweiterte Anwendungsszenarien. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

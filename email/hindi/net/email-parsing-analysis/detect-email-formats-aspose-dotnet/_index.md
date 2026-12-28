@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ ईमेल फ़ाइल स्वरूपों का पता लगाना
 
 ## परिचय
@@ -178,11 +173,3 @@ A5: हां, यह .NET कोर और अन्य संगत वात�
 - **मुफ्त परीक्षण**: [Aspose.Email को निःशुल्क आज़माएँ](https://releases.aspose.com/email/net/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [Aspose फोरम पर जाएँ](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

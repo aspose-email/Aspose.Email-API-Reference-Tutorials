@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να διατηρήσετε τις ενσωματωμένες μορφές μηνυμάτων κατά τη φόρτωση μηνυμάτων ηλεκτρονικού ταχυδρομείου σε .NET με το Aspose.Email
 
 ## Εισαγωγή
@@ -145,11 +140,3 @@ MailMessage mail = MailMessage.Load(dataDir + "/tnefWithMsgInside.eml");
 - **Δωρεάν δοκιμή**Δοκιμάστε το Aspose.Email με μια δωρεάν δοκιμαστική έκδοση κατεβάζοντάς το [εδώ](https://releases.aspose.com/email/net/).
 - **Προσωρινή Άδεια**: Αίτημα προσωρινής άδειας χρήσης για να εξερευνήσετε όλες τις λειτουργίες [εδώ](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**Για οποιεσδήποτε ερωτήσεις ή προβλήματα, επισκεφθείτε την [φόρουμ υποστήριξης](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

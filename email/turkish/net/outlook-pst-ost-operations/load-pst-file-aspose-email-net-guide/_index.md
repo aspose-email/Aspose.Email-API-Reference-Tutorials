@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Kullanarak .NET'te PST Dosyası Nasıl Yüklenir: Kapsamlı Bir Geliştirici Kılavuzu
 
 ## giriiş
@@ -145,11 +140,3 @@ Denemeye hazır mısınız? Bu çözümleri bugün projelerinizde uygulamaya ba�
 - **İndirmek**: Aspose.Email'in en son sürümünü edinin [Aspose Sürümleri](https://releases.aspose.com/email/net/).
 - **Satın Alma ve Lisanslama**: Lisans veya deneme satın alın [Aspose Satın Alma](https://purchase.aspose.com/buy) Ve [Geçici Lisans](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Sorularınız için şu adresi ziyaret edin: [Aspose Destek Forumu](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

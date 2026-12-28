@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hubungkan ke Server IMAP menggunakan Aspose.Email untuk .NET: Panduan Pengembang
 
 ## Perkenalan
@@ -163,11 +158,3 @@ Langkah selanjutnya termasuk menjelajahi fitur lain yang ditawarkan oleh Aspose.
 - **Forum Dukungan:** [Ajukan Pertanyaan di Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan panduan lengkap ini, Anda siap memanfaatkan kekuatan Aspose.Email untuk .NET dalam aplikasi Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

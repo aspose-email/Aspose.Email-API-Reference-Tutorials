@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email का उपयोग करके .NET में सुरक्षित ईमेल कैसे भेजें: एक SSL SMTP क्लाइंट गाइड
 
 ## परिचय
@@ -188,11 +183,3 @@ catch (Exception ex)
 - **सहयता मंच:** [Aspose ईमेल समर्थन](https://forum.aspose.com/c/email/10)
 
 आज ही .NET के लिए Aspose.Email के साथ अपनी सुरक्षित ईमेल यात्रा शुरू करें और अपने अनुप्रयोगों की सुरक्षा बढ़ाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

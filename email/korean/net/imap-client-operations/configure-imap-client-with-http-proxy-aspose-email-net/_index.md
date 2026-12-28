@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 HTTP 프록시를 통해 IMAP 클라이언트를 구성하는 방법: 완전한 가이드
 
 ## 소개
@@ -153,11 +148,3 @@ using (ImapClient client = new ImapClient("imap.domain.com", "username", "passwo
 - **지원 포럼**: [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET을 활용하여 워크플로를 간소화하고 보안을 강화하고, 자신감 있게 이메일 프로젝트에 착수하세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Email Automation: dostęp i manipulowanie właściwościami MAPI programu Outlook za pomocą Aspose.Email Java
 
 ## Wstęp
@@ -204,11 +199,3 @@ Dzięki temu samouczkowi nauczyłeś się, jak skutecznie uzyskiwać dostęp i m
    - Aspose.Email obsługuje głównie pliki MSG programu Microsoft Outlook.
 5. **Jak mogę to zintegrować z istniejącymi systemami?**
    - Użyj interfejsów API, aby połączyć się z systemem CRM lub innymi platformami, wykorzystując możliwości integracji języka Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

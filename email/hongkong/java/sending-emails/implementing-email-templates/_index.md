@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Email 實作電子郵件模板
-
 
 ## 介紹
 
@@ -130,12 +123,3 @@ public class EmailTemplate {
 
 ### 6. 設計有效的電子郵件範本有沒有什麼最佳實務？
    - 是的，電子郵件範本設計有一些最佳實踐，包括響應式設計、避免過多圖片以及針對各種電子郵件用戶端進行最佳化。建立範本時請考慮這些原則。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

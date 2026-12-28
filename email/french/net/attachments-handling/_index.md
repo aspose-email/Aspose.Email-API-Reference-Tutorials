@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels de gestion des pièces jointes pour Aspose.Email Java
 
 Nos tutoriels sur la gestion des pièces jointes fournissent des instructions détaillées pour travailler avec les pièces jointes des e-mails en Java. Suivez ces guides pratiques pour apprendre à ajouter, extraire, supprimer et enregistrer des pièces jointes de différents formats de messages, à utiliser des pièces jointes intégrées et standard, à gérer les objets incorporés et à implémenter des opérations avancées sur les pièces jointes. Ces tutoriels incluent des exemples de code Java complets pour des scénarios courants de pièces jointes, vous aidant à créer des applications capables de gérer efficacement les pièces jointes des e-mails.
@@ -93,11 +88,3 @@ Découvrez comment conserver les pièces jointes TNEF lors de l'enregistrement d
 - [Forum de messagerie Aspose.](https://forum.aspose.com/c/email)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

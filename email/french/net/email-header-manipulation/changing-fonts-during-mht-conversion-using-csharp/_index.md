@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Modification des polices lors de la conversion MHT à l'aide de C#
-
 
 À l'ère du numérique, la mise en forme et la présentation des documents jouent un rôle crucial pour transmettre efficacement l'information. Pour les communications par e-mail, il est primordial de garantir la cohérence et le professionnalisme de vos messages. Cet article vous guidera dans la modification des polices lors de la conversion MHT (MIME HTML) en C# avec la bibliothèque Aspose.Email pour .NET.
 
@@ -114,11 +107,3 @@ Maintenant que vous disposez des connaissances et des outils nécessaires pour m
 ### 5. Puis-je automatiser le processus de changement de police dans mes applications ?
 
    Oui, vous pouvez automatiser les changements de police dans vos applications en intégrant Aspose.Email pour .NET à votre code. Cela permet une personnalisation dynamique des polices en fonction de la logique de votre application.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

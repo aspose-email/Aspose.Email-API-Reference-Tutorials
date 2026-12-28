@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة ملفات EML - عمليات التحميل والحفظ في C#
-
 
 ## مقدمة إلى ملفات EML
 
@@ -158,11 +151,3 @@ foreach (MailMessage modifiedMessage in modifiedMessages)
 ### هل Aspose.Email مناسب للمشاريع التجارية؟
 
 نعم، Aspose.Email هي مكتبة متعددة الاستخدامات مناسبة للمشاريع الشخصية والتجارية على حد سواء، وتوفر ميزات قوية للتعامل مع البريد الإلكتروني.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

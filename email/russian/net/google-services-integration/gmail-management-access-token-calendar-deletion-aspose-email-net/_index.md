@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления календарем Gmail с помощью Aspose.Email .NET: извлечение токена доступа и автоматическое удаление
 
 ## Введение
@@ -166,11 +161,3 @@ foreach (ExtendedCalendar calendar in calendars)
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/email/10)
 
 Следуя этому руководству, вы будете хорошо подготовлены к использованию возможностей Aspose.Email для .NET для оптимизации задач управления Gmail. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

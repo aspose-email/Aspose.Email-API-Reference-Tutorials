@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-posta Başlığı Manipülasyonu
-
 
 ## giriiş
 
@@ -41,11 +34,3 @@ C# ve Aspose.Email for .NET kullanarak MHTML sırasını nasıl özelleştirece�
 Aspose.Email for .NET kullanarak C# dilinde e-posta başlıklarının nasıl çıkarılacağını öğrenin. Verimli e-posta analizi için kaynak kodlu adım adım kılavuz. 
 ### [C#'ta Özel Başlıkları Belirleme](./specifying-custom-headers-in-csharp/)
 E-posta iletişimini geliştirmek için Aspose.Email for .NET kullanarak C# dilinde özel başlıkların nasıl belirleneceğini öğrenin. Bu adım adım kılavuz, etkileşimi iyileştirmek için kişiselleştirilmiş e-posta başlıkları oluşturma konusunda içgörüler sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

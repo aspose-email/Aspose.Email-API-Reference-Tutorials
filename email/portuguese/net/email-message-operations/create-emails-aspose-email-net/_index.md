@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar e configurar mensagens de e-mail usando Aspose.Email para .NET
 
 ## Introdução
@@ -209,11 +204,3 @@ Neste tutorial, você aprendeu a criar e configurar mensagens de e-mail usando o
 - [Download de teste gratuito](https://releases.aspose.com/email/net/)
 - [Solicitar Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

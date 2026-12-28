@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Melampirkan File ke Email Menggunakan Aspose.Email
 
 ## Perkenalan
@@ -142,11 +136,3 @@ Jika Anda memiliki pertanyaan lebih lanjut atau memerlukan bantuan, jangan ragu 
 
 ### Apakah ada batasan ukuran untuk lampiran email?
    Server dan klien email mungkin memiliki batasan ukuran lampiran. Pastikan lampiran Anda berada dalam batasan ukuran yang dapat diterima untuk menghindari masalah saat mengirim atau menerima email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

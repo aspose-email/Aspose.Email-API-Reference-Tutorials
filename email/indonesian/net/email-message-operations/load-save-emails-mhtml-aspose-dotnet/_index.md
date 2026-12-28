@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat dan Menyimpan Pesan Email sebagai MHTML dengan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -181,11 +176,3 @@ Untuk lebih memperluas pengetahuan Anda, jelajahi fitur-fitur tambahan yang dise
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman Anda dan meningkatkan penerapan Aspose.Email untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

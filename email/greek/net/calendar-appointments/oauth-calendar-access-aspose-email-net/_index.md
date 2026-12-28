@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τον έλεγχο ταυτότητας OAuth και τη διαχείριση πρόσβασης ημερολογίου με το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -178,11 +173,3 @@ A5: Ορίστε κανόνες χρησιμοποιώντας `AccessControlRul
 - **Υποστήριξη:** [Φόρουμ ηλεκτρονικού ταχυδρομείου Aspose](https://forum.aspose.com/c/email/10)
 
 Ακολουθώντας αυτόν τον οδηγό, θα πρέπει πλέον να είστε πλήρως εξοπλισμένοι για να εφαρμόσετε έλεγχο ταυτότητας OAuth και να διαχειριστείτε τους κανόνες πρόσβασης στο ημερολόγιο χρησιμοποιώντας το Aspose.Email για .NET στα έργα σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

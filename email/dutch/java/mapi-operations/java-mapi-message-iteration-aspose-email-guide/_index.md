@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java MAPI-berichtiteratie met Aspose.Email: een uitgebreide handleiding
 
 ## Invoering
@@ -226,11 +221,3 @@ class PatternFileFilter implements FilenameFilter {
 ### Conclusie
 
 Deze handleiding biedt een uitgebreide handleiding voor het instellen van Aspose.Email voor Java en het implementeren van een itereerbare verzameling MAPI-berichten. Door deze stappen te volgen, kunt u uw e-mailautomatiseringsprocessen effectief verbeteren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

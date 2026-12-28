@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การสร้างคลาส TestUser แบบกำหนดเองใน .NET โดยใช้ Aspose.Email สำหรับการดำเนินการ MAPI
 
 ## การแนะนำ
@@ -211,11 +206,3 @@ public override string ToString()
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/email/10)
 
 ด้วยการดำเนินการตามขั้นตอนเหล่านี้ คุณจะสามารถสร้างและจัดการคลาสผู้ใช้แบบกำหนดเองใน .NET ได้อย่างมีประสิทธิภาพ พร้อมทั้งใช้ประโยชน์จากฟีเจอร์อันทรงพลังของ Aspose.Email เพื่อการดำเนินการอีเมลที่ได้รับการปรับปรุง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

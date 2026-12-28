@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان أتمتة البريد الإلكتروني باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -188,11 +183,3 @@ Console.WriteLine(result.ChangedItems.Count);
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
 
 مع هذا الدليل، أنت جاهز تمامًا لتحسين عمليات أتمتة البريد الإلكتروني لديك باستخدام Aspose.Email لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

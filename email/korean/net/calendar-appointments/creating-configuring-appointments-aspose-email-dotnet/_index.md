@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용한 약속 생성 및 구성: 단계별 가이드
 
 ## 소개
@@ -154,11 +149,3 @@ app.Save(directory + "Appointment.ics", AppointmentSaveFormat.Ics);
 - **지원 포럼:** [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
 
 이 포괄적인 가이드를 통해 이제 애플리케이션에서 Aspose.Email for .NET의 강력한 기능을 활용할 준비가 되었습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

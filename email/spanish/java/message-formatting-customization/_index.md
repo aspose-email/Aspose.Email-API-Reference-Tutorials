@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriales de formato y personalización de correo electrónico para Aspose.Email Java
 
 Domine el formato de contenido de correo electrónico con nuestros detallados tutoriales de Java para Aspose.Email. Estas guías paso a paso le muestran cómo crear correos electrónicos HTML con formato enriquecido, configurar texto alternativo, manipular encabezados y personalizar la apariencia de los mensajes. Cada tutorial incluye ejemplos de código Java, notas de implementación y buenas prácticas para ayudarle a crear aplicaciones que generen mensajes de correo electrónico de aspecto profesional con el formato y la personalización adecuados.
@@ -54,11 +49,3 @@ Aprenda a guardar plantillas de correo electrónico de forma eficiente con Aspos
 - [Foro de Aspose.Email](https://forum.aspose.com/c/email)
 - [Soporte gratuito](https://forum.aspose.com/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

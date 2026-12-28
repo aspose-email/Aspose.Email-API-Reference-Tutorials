@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guía completa para implementar Aspose.Email para .NET: Administración de calendarios de Google con OAuth
 
 ## Introducción
@@ -185,11 +180,3 @@ A continuación, considere explorar características adicionales de Aspose.Email
 - **Prueba gratuita**:Empieza con una prueba gratuita [aquí](https://releases.aspose.com/email/net/).
 - **Licencia temporal**:Obtener una licencia temporal [aquí](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**:Visite el foro de Aspose para obtener ayuda en [este enlace](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

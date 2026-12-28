@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で Exchange 配布リストを管理する方法
 
 今日の急速に変化するデジタル世界において、Microsoft Exchange Serverなどのコミュニケーションツールを利用する組織にとって、メール配布リストの効率的な管理は不可欠です。ITプロフェッショナルの方でも、ワークフローの効率化を目指す開発者の方でも、Aspose.Email for .NETを統合することで、このプロセスを大幅に簡素化できます。この包括的なガイドでは、Aspose.Email for .NETを使用してExchangeサーバーに接続し、配布リストを作成・設定し、メンバーを管理する方法について詳しく説明します。
@@ -187,11 +182,3 @@ Aspose.Email を使用して Exchange サーバーに接続し、配布リスト
 - **購入**長期使用ライセンスの購入を検討してください [Aspose 購入](https://purchase.aspose.com/buy)
 - **無料トライアル**30日間のトライアルから始めましょう [Aspose 無料トライアル](https://releases.aspose.com/email/net/)
 - **一時ライセンス**一時ライセンスを申請する [Aspose 一時ライセンス](https://purchase.aspose.com/temporary-license/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

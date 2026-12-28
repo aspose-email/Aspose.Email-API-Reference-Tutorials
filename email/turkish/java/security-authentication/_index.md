@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java için E-posta Güvenliği ve Kimlik Doğrulama Eğitimleri
 
 Güvenlik ve kimlik doğrulama eğitimlerimiz, Aspose.Email for Java kullanarak e-posta iletişimlerini nasıl koruyacağınızı gösterir. Bu pratik kılavuzlar, e-posta şifrelemesini uygulama, dijital imzalar ekleme, DKIM imzalamayı yapılandırma, güvenli kimlik doğrulamayı ayarlama ve SSL/TLS bağlantılarını programatik olarak yönetme konularını kapsar. Her eğitim, e-posta gizliliğini ve bütünlüğünü korurken uygun gönderici kimlik doğrulamasını sağlayan uygulamalar oluşturmanıza yardımcı olan yaygın güvenlik senaryoları için ayrıntılı Java kod örnekleri içerir.
@@ -33,11 +28,3 @@ Aspose.Email for Java ile PST dosyalarının güvenliğini nasıl sağlayacağı
 - [Aspose.E-posta Forumu](https://forum.aspose.com/c/email)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

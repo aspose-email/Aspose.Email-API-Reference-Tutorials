@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So verschlüsseln und entschlüsseln Sie E-Mails mit Aspose.Email für Java
 
 ## Einführung
@@ -228,11 +223,3 @@ Das Befolgen dieser Best Practices kann dazu beitragen, bei der Verwendung von A
 In diesem Tutorial haben Sie gelernt, wie Sie E-Mail-Nachrichten mit Aspose.Email für Java verschlüsseln und entschlüsseln. Sie haben den Einrichtungsprozess, detaillierte Implementierungsschritte, praktische Anwendungen und Leistungsaspekte kennengelernt. 
 
 Um Ihre Fähigkeiten weiter zu verbessern, versuchen Sie, diese Funktionen in eine reale Anwendung zu integrieren oder erkunden Sie zusätzliche Funktionen von Aspose.Email für Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

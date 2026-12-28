@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando as operações do cliente IMAP no .NET com Aspose.Email
 
 ## Introdução
@@ -207,11 +202,3 @@ Agora você aprendeu a conectar, excluir e renomear pastas usando a biblioteca A
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Seguindo este guia, você estará preparado para lidar com operações de clientes IMAP com confiança usando o Aspose.Email para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

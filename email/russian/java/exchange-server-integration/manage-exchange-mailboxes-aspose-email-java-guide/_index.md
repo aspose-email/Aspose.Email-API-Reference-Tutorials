@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Эффективное управление почтовыми ящиками Exchange с помощью Aspose.Email для Java: подробное руководство
 
 ## Введение
@@ -201,11 +196,3 @@ A5: Импортируйте Aspose.Email как зависимость, нас�
 - **Покупка:** [Купить Aspose.Email](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия:** [Бесплатные пробные версии Aspose Email](https://releases.aspose.com/email/java/)
 - **Временная лицензия:** [Запросить временную лицензию](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

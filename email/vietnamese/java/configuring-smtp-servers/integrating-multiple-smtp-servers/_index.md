@@ -52,12 +52,6 @@ url: /vi/java/configuring-smtp-servers/integrating-multiple-smtp-servers/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cấu hình nhiều máy chủ SMTP với Aspose.Email cho Java
 
 ## Giới thiệu về Cấu hình Nhiều Máy chủ SMTP với Aspose.Email cho Java
@@ -191,11 +185,3 @@ A: Có—bật `SmtpClient.setLogEnabled(true)` để ghi lại cuộc đối th
 - [Làm chủ Aspose.Email cho Java: Hướng dẫn toàn diện về Tự động hoá Email và Các hoạt động Client SMTP](/email/java/smtp-client-operations/aspose-email-java-automation-guide/)
 - [Tự động hoá Email chuyên nghiệp với Aspose.Email cho Java: Hướng dẫn toàn diện về Các hoạt động Client SMTP](/email/java/smtp-client-operations/aspose-email-java-automation-tutorial/)
 - [Cách Thêm Chân Email & Tùy chỉnh Header SMTP trong Java với Aspose.Email](/email/java/configuring-smtp-servers/customizing-smtp-headers-and-footers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

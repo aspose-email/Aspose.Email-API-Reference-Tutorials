@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí automatizace Exchange Serveru s Aspose.Email pro Javu: Efektivní propojení a archivace e-mailů
 
 ## Zavedení
@@ -206,11 +201,3 @@ A5: Navštivte [Fórum Aspose](https://forum.aspose.com/c/email/10) spojit se s 
 
 - **Dokumentace**Prozkoumejte podrobné průvodce a reference API na adrese [Dokumentace e-mailu Aspose](https://reference.aspose.com/email/java/).
 - **Stáhnout**Stáhněte si nejnovější verzi Aspose.Email z [Releases](https://releases.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

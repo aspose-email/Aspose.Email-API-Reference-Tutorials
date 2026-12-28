@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email Kullanarak E-postalardan HTML Gövde Metnini Çıkarma
 
 Günümüzün dijital çağında, e-postalardan bilgileri etkin bir şekilde çıkarmak, değerli verilerden yararlanmak isteyen işletmeler için hayati önem taşır. Bu eğitim, URL'li veya URL'siz e-postalardan HTML gövde metni çıkarmak için güçlü bir kütüphane olan Aspose.Email for Java'yı kullanmanıza rehberlik edecektir. İster analiz için e-posta içeriğini temizlemek ister gereksiz bağlantıları filtrelemek olsun, bu beceri e-posta işleme iş akışlarınızı önemli ölçüde iyileştirebilir.
@@ -163,11 +158,3 @@ Bu çözümü projelerinize uygulamaya hazır mısınız? Daha fazla bilgi ve de
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for Java ile e-posta işleme yolculuğunuza başlayın ve veri çıkarma ve analizinde yeni olasılıkların kilidini açın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 連線到 IMAP 伺服器：完整指南
 ## 介紹
 以程式方式管理電子郵件可能是一項艱鉅的任務，尤其是在處理伺服器連線時。然而，使用合適的工具，您可以有效率且安全地簡化電子郵件管理任務。本教學將指導您使用 .NET 中強大的 Aspose.Email 庫連接到 IMAP 伺服器。
@@ -120,11 +115,3 @@ Aspose.Email 的 IMAP 功能可以在各種場景中使用：
 - **臨時執照**： [取得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/email/10)
 有了這份全面的指南，您現在就可以使用 Aspose.Email 在 .NET 專案中實作 IMAP 伺服器連線了。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

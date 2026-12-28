@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So stellen Sie eine Verbindung zu Exchange-Webdiensten her und lesen Konfigurationen von diesen mit Aspose.Email für .NET
 
 ## Einführung
@@ -196,11 +191,3 @@ In dieser Anleitung erfahren Sie, wie Sie mit Aspose.Email für .NET eine Verbin
 - **Kaufen**: Kaufen Sie eine Lizenz für alle Funktionen auf ihrer [Kaufseite](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion**: Beginnen Sie mit dem Experimentieren mit einer kostenlosen Testversion unter [Aspose Downloads](https://releases.aspose.com/email/net/)
 - **Temporäre Lizenz**Besorgen Sie sich eines für ausführlichere Tests von der Aspose-Website
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghubungkan dan Mengirim Email melalui Exchange Server menggunakan Java dengan Aspose.Email
 
 Dalam dunia yang saling terhubung saat ini, mengelola alur kerja email secara efisien sangat penting bagi bisnis dari semua ukuran. Baik itu mengirimkan buletin, memproses pertanyaan pelanggan, atau berkomunikasi secara internal, email memainkan peran penting dalam komunikasi organisasi. Namun, menyiapkan sistem email otomatis yang terintegrasi dengan infrastruktur yang ada dapat menjadi tantangan. Tutorial ini akan memandu Anda melalui proses menghubungkan dan mengirim email melalui Exchange Server menggunakan Aspose.Email untuk Java.
@@ -184,11 +179,3 @@ Jelajahi lebih jauh fungsi yang ditawarkan oleh Aspose.Email, seperti menerima e
 - [Dokumentasi](https://reference.aspose.com/email/java/)
 - [Unduh Aspose.Email](https://releases.aspose.com/email/java/)
 - [Beli Lisensi](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

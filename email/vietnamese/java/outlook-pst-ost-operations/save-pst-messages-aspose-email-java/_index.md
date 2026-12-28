@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lưu tin nhắn PST vào luồng và tệp bằng Aspose.Email cho Java
 
 ## Giới thiệu
@@ -209,11 +204,3 @@ Thử nghiệm với các cấu hình khác nhau và khám phá các tính năng
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Hãy bắt đầu hành trình với Aspose.Email for Java ngay hôm nay và hợp lý hóa quy trình quản lý email của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

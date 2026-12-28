@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maandelijkse terugkeerpatronen instellen in Outlook-taken met Aspose.Email .NET
 
 ## Invoering
@@ -193,11 +188,3 @@ Ontdek de extra functies van Aspose.Email of experimenteer met verschillende her
 - **Ondersteuningsforum:** [Sluit je aan bij de community voor hulp en tips](https://forum.aspose.com/c/email/10)
 
 Deze tutorial biedt een solide basis voor het implementeren van maandelijkse terugkeerpatronen in Outlook-taken met Aspose.Email .NET. Duik dieper in de documentatie om meer functies te ontdekken en de planningsmogelijkheden van uw applicatie te verbeteren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java で MAPI ジャーナル エントリを作成および管理する方法
 
 メール関連のタスクをプログラムで管理するのは、特にPSTファイル内のジャーナルエントリの作成と管理といった複雑な機能を扱う場合は、困難な場合があります。このチュートリアルでは、JavaでAspose.Emailライブラリを使用して、MAPIジャーナルエントリと添付ファイルを効率的に作成・管理する方法を説明します。Aspose.Email for Javaを活用することで、メール管理プロセスを効率化できます。
@@ -195,11 +190,3 @@ Aspose.Email for Java を使用して MAPI ジャーナルエントリを作成�
 - **ライセンスを購入**： [Aspose.Email を購入](https://purchase.aspose.com/buy)
 - **無料トライアル**： [評価用一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム**： [Aspose メールフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

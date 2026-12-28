@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Φόρτωση μηνυμάτων ηλεκτρονικού ταχυδρομείου με επιλογές φόρτωσης σε C#
-
 
 ## Εισαγωγή στο Aspose.Email για .NET
 
@@ -165,11 +158,3 @@ var email = MailMessage.Load(filePath, loadOptions);
 ### Τι πρέπει να κάνω εάν αντιμετωπίσω σφάλματα κατά τη φόρτωση των email;
 
 Εάν αντιμετωπίσετε σφάλματα κατά τη φόρτωση του email, φροντίστε να τυλίξετε τον κώδικα φόρτωσης σε ένα μπλοκ try-catch για να χειριστείτε τις εξαιρέσεις. Αυτό θα σας βοηθήσει να εντοπίσετε και να αντιμετωπίσετε τυχόν προβλήματα που προκύπτουν.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Excluir listas de distribuição do Exchange com Aspose.Email para .NET
 
 ## Introdução
@@ -162,11 +157,3 @@ Pronto para implementar esta solução? Experimente hoje mesmo e simplifique sua
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Explore esses recursos para obter informações mais detalhadas e suporte sobre o uso **Aspose.Email .NET** efetivamente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

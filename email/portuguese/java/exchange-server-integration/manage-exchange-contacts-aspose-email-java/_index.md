@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como conectar e gerenciar contatos do Exchange usando Aspose.Email para Java
 
 ## Introdução
@@ -163,11 +158,3 @@ Parabéns! Você aprendeu a se conectar a um Exchange Server, criar subpastas no
 - **Apoiar:** [Fóruns Aspose](https://forum.aspose.com/c/email/10)
 
 Explore estes recursos para expandir seu conhecimento e suas capacidades com o Aspose.Email para Java. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

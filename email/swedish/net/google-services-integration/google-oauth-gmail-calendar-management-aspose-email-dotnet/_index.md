@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra Google OAuth-autentisering och hantera Gmail-kalendrar med Aspose.Email för .NET
 
 ## Introduktion
@@ -176,11 +171,3 @@ Vad händer nu? Utforska fler funktioner i [Aspose-dokumentation](https://refere
 - **Stöd**: [Aspose e-postforum](https://forum.aspose.com/c/email/10)
 
 Med denna kunskap är du nu rustad att utnyttja Aspose.Email för .NET till dess fulla potential i dina projekt. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

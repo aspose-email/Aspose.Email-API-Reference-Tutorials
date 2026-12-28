@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Łączenie i wyświetlanie wiadomości e-mail za pomocą Aspose.Email dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -153,11 +148,3 @@ W tym przewodniku omówiono łączenie się z serwerem Microsoft Exchange Server
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
 
 Rozpocznij już dziś automatyzację zarządzania pocztą e-mail w aplikacjach .NET, wykorzystując zaawansowaną bibliotekę Aspose.Email!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

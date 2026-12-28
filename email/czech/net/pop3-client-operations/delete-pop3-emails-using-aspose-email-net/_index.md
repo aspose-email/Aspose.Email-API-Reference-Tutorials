@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odstranit POP3 e-maily pomocí indexu pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -145,11 +140,3 @@ A5: I když je Aspose.Email efektivní, mějte na paměti omezení serveru a př
 - **Fórum podpory**: [Podpora e-mailem od Aspose](https://forum.aspose.com/c/email/10)
 
 Implementujte toto řešení ve svých .NET projektech pro efektivní správu e-mailové schránky a prozkoumejte další možnosti, které nabízí Aspose.Email pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

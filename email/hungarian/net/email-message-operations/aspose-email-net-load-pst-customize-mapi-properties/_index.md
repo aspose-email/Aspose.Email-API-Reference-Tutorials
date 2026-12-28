@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mesterszintű e-mail-kezelés: PST-fájlok betöltése és MAPI-tulajdonságok testreszabása az Aspose.Email .NET segítségével
 
 ## Bevezetés
@@ -133,11 +128,3 @@ class Program
         // Egyéni elnevezett tulajdonságok létrehozása és hozzáadása
         MapiProperty namedProperty1 = new MapiNamedProperty(GenerateNamedPropertyTag(0, MapiPropertyType.PT_LONG), "ITEM_ID\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

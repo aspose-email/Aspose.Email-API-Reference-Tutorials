@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Toegang tot Gmail-agendakleuren met Aspose.Email voor .NET: een uitgebreide handleiding
 
 Integreer en beheer naadloos agendakleurgegevens uit het Gmail-account van een gebruiker met Aspose.Email voor .NET.
@@ -175,11 +170,3 @@ Voor verdere verkenning en ondersteuning:
 - **Ondersteuningsforum:** [Aspose Community Support](https://forum.aspose.com/c/email/10)
 
 Begin vandaag nog met het integreren van de agendakleuren van Gmail in uw toepassingen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

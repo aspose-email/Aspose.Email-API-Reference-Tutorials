@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تقديم ارتباط تشعبي مخصص في رسائل البريد الإلكتروني Java باستخدام Aspose.Email
 
 ## مقدمة
@@ -179,11 +174,3 @@ private static String renderHyperlinkWithoutHref(String source) {
 - **نسخة تجريبية مجانية**: [تجارب مجانية لبريد Aspose الإلكتروني](https://releases.aspose.com/email/java/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [مجتمع البريد الإلكتروني Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

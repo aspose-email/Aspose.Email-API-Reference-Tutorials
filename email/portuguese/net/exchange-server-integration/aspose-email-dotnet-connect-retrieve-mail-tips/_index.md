@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guia para conectar e recuperar dicas de e-mail no Aspose.Email .NET para integração com o Exchange Server
 
 Gerenciar e-mails corporativos com eficiência é crucial para as empresas. Usar o Aspose.Email .NET para se conectar a um servidor Exchange e recuperar dicas de e-mail pode melhorar significativamente a eficiência do seu sistema de e-mail. Este tutorial guiará você pelo processo, aprimorando a forma como você lida com notificações por e-mail.
@@ -191,11 +186,3 @@ Conectar-se a um servidor Exchange e recuperar dicas de e-mail usando o Aspose.E
 4. **Como posso atualizar meu pacote Aspose.Email para .NET?**
    - Use o Gerenciador de Pacotes NuGet ou os comandos CLI para obter a versão mais recente da biblioteca.
 5. **Existe uma maneira de usar dicas de e-mail em n
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

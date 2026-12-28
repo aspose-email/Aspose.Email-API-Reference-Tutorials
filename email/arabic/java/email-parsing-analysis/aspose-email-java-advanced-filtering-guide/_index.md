@@ -12,11 +12,6 @@ url: /ar/java/email-parsing-analysis/aspose-email-java-advanced-filtering-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تصفية رسائل البريد الإلكتروني حسب الموضوع باستخدام Aspose.Email for Java
 
 ## مقدمة
@@ -243,11 +238,3 @@ ExchangeClient client = new ExchangeClient("YOUR_DOCUMENT_DIRECTORY", "username"
 **آخر تحديث:** 2026-04-11  
 **تم الاختبار مع:** Aspose.Email for Java 25.4 (JDK 16)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

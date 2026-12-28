@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Lampiran ke Acara Kalender Outlook Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -168,11 +163,3 @@ Aspose.Email mendukung berbagai klien email, tetapi fungsi spesifiknya mungkin b
 - **Mendukung**: [Forum Email Aspose](https://forum.aspose.com/c/email/10)
 
 Jelajahi sumber daya ini untuk dukungan dan informasi tambahan saat Anda menerapkan solusi ini dalam aplikasi Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

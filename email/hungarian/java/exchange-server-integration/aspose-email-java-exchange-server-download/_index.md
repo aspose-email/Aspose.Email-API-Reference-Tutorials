@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailek letöltése az Exchange Serverről az Aspose.Email Java használatával
 
 ## Bevezetés
@@ -177,11 +172,3 @@ Részletesebb információkért és támogatásért tekintse meg az alábbi forr
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Vezesse be ezt a megoldást még ma, és egyszerűsítse e-mail-kezelési munkafolyamatát!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

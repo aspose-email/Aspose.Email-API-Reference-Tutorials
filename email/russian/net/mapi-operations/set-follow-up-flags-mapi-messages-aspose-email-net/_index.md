@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как установить флаги последующих действий в сообщениях MAPI с помощью Aspose.Email для .NET
 
 ## Введение
@@ -172,11 +167,3 @@ A5: Изучите дополнительные функции, такие ка�
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Следуя этому руководству, вы сможете улучшить свои приложения электронной почты мощными возможностями последующей обработки с помощью Aspose.Email для .NET. Попробуйте реализовать эти шаги в своем следующем проекте, чтобы увидеть преимущества из первых рук!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

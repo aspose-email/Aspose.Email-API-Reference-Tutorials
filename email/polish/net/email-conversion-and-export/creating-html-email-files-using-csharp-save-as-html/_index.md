@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tworzenie plików wiadomości e-mail HTML przy użyciu języka C# — zapisywanie jako HTML
-
 
 ## Wprowadzenie do tworzenia plików wiadomości e-mail w formacie HTML
 
@@ -121,11 +114,3 @@ Tak, Aspose.Email obsługuje platformę .NET Core, co umożliwia tworzenie aplik
 ### Gdzie mogę znaleźć więcej przykładów i dokumentacji?
 
 Możesz zapoznać się z kompleksowymi przykładami i szczegółową dokumentacją na stronie [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net) strona.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

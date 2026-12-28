@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer et enregistrer un événement de calendrier Outlook avec rappel à l'aide d'Aspose.Email pour .NET
 
 ## Introduction
@@ -166,11 +161,3 @@ Prêt à améliorer vos compétences en gestion de calendrier ? Essayez d'inté
 - [Soutien](https://forum.aspose.com/c/email/10)
 
 Lancez-vous dès aujourd'hui dans votre voyage vers une gestion efficace du calendrier avec Aspose.Email pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

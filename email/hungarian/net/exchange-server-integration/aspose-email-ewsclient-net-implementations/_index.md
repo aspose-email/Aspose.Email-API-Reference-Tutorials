@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az Aspose.Email implementálása EWSClient és Impersonation segítségével .NET-ben Exchange Server integrációhoz
 
 ## Bevezetés
@@ -197,11 +192,3 @@ A következő lépések közé tartozik az Aspose.Email könyvtár speciális fu
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Ezzel az útmutatóval felkészülhetsz arra, hogy elkezdhesd használni az Aspose.Email for .NET-et a projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

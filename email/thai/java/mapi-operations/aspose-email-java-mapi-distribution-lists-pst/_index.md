@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # จัดการรายการแจกจ่าย MAPI ในไฟล์ PST ด้วย Aspose.Email Java
 การจัดการรายชื่อการแจกจ่ายอีเมลถือเป็นสิ่งสำคัญสำหรับธุรกิจที่ต้องการปรับปรุงกระบวนการสื่อสาร โดยเฉพาะอย่างยิ่งเมื่อต้องจัดการกับปริมาณการติดต่อที่มากหรือทีมงานที่มีพลวัตสูง บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการสร้างและเพิ่มรายชื่อการแจกจ่าย MAPI (Messaging Application Programming Interface) ลงในไฟล์ PST (Personal Storage Table) โดยใช้ไลบรารี Aspose.Email อันทรงพลังใน Java
 
@@ -164,11 +159,3 @@ A: ใช่ คุณสามารถสร้างและจัดกา�
 
 **ถาม: สามารถนำเข้ารายชื่อติดต่อที่มีอยู่ลงใน PST ใหม่ได้หรือไม่**
 A: แน่นอน คุณสามารถอ่านรายชื่อติดต่อจากแหล่งต่างๆ และเพิ่มข้อมูลเหล่านั้นได้ด้วยโปรแกรม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

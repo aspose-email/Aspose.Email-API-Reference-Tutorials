@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementeer een Bayesiaans spamfilter met Aspose.Email .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -221,11 +216,3 @@ Overweeg om uw dataset uit te breiden met meer diverse monsters om de nauwkeurig
 
 **V5: Hoe vaak moet ik de database van mijn spamfilter bijwerken?**
 Regelmatige updates zorgen ervoor dat het filter zich aanpast aan nieuwe soorten spam, waardoor de effectiviteit behouden blijft.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

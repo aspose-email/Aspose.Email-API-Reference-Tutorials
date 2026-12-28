@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Utwórz cotygodniowe powtarzające się zadania za pomocą Aspose.Email .NET do kalendarza i spotkań
 
 ## Wstęp
@@ -196,11 +191,3 @@ Dzięki temu przewodnikowi nauczyłeś się, jak skutecznie automatyzować cotyg
 - Eksperymentuj z różnymi wzorcami powtarzania.
 - Odkryj inne funkcje Aspose.Email, aby poznać dodatkowe funkcjonalności.
 - Udostępnij to rozwiązanie w swoim zespole lub organizacji, aby zwiększyć jego wpływ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

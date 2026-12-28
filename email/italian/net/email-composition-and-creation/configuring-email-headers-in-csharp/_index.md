@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurazione delle intestazioni email in C#
-
 
 La comunicazione via email è diventata parte integrante delle moderne interazioni aziendali e personali. Sebbene il contenuto di un'email sia fondamentale, le intestazioni che la accompagnano sono altrettanto significative. Le intestazioni delle email forniscono informazioni preziose sul messaggio, il mittente, il destinatario e altro ancora. La configurazione delle intestazioni delle email in C# utilizzando Aspose.Email per .NET offre un modo efficace per personalizzare e controllare le informazioni incorporate nei messaggi email. In questo articolo, esploreremo come configurare le intestazioni delle email passo dopo passo utilizzando la libreria Aspose.Email per .NET.
 
@@ -141,11 +134,3 @@ Aspose.Email offre funzionalità di convalida per garantire che le intestazioni 
 ### Le intestazioni delle email fanno distinzione tra maiuscole e minuscole?
 
 Sì, le intestazioni delle email non fanno distinzione tra maiuscole e minuscole. Tuttavia, è buona norma mantenere l'uso coerente delle maiuscole per una migliore compatibilità.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

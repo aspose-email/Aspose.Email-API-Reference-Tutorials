@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implement Secure POP3 Email Retrieval in C# Using Aspose.Email for .NET
 
 ## Introduction
@@ -174,11 +169,3 @@ In this tutorial, we explored how to use Aspose.Email for .NET to create a secur
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
 
 With this comprehensive guide, you're now ready to implement and optimize a POP3 client connection using Aspose.Email for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

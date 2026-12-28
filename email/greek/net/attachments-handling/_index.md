@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Οδηγοί χειρισμού συνημμένων email για το Aspose.Email Java
 
 Τα εκπαιδευτικά μας σεμινάρια για τον χειρισμό συνημμένων παρέχουν λεπτομερείς οδηγίες για την εργασία με συνημμένα email σε Java. Ακολουθήστε αυτούς τους πρακτικούς οδηγούς για να μάθετε πώς να προσθέτετε, να εξάγετε, να αφαιρείτε και να αποθηκεύετε συνημμένα από διάφορες μορφές μηνυμάτων, να εργάζεστε με ενσωματωμένα και κανονικά συνημμένα, να χειρίζεστε ενσωματωμένα αντικείμενα και να εφαρμόζετε προηγμένες λειτουργίες συνημμένων. Αυτά τα εκπαιδευτικά σεμινάρια περιλαμβάνουν πλήρη παραδείγματα κώδικα Java για συνηθισμένα σενάρια συνημμένων, βοηθώντας σας να δημιουργήσετε εφαρμογές που μπορούν να διαχειρίζονται αποτελεσματικά τα συνημμένα email.
@@ -93,11 +88,3 @@
 - [Φόρουμ Aspose.Email](https://forum.aspose.com/c/email)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

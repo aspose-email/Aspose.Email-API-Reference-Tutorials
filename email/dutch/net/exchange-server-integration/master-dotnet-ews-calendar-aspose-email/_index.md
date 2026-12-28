@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheersing van .NET EWS-agendabeheer met Aspose.Email voor Exchange Server-integratie
 
 ## Invoering
@@ -215,11 +210,3 @@ Met deze code annuleert u de eerste afspraak in een agendamap. Het is belangrijk
 ## Conclusie
 
 Door deze handleiding te volgen, beschikt u nu over de tools en kennis om Exchange Web Services-agenda's efficiënt te beheren met Aspose.Email voor .NET. Of het nu gaat om het maken van nieuwe afspraken, het bijwerken van bestaande afspraken of het beheren van agendamappen, deze vaardigheden helpen u uw workflow te stroomlijnen en de productiviteit in zakelijke omgevingen te verbeteren. Voor meer informatie kunt u zich verdiepen in de geavanceerdere functies van Aspose.Email en EWS.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

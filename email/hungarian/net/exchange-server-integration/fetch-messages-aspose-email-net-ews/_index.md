@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Üzenetek lekérése az Exchange webszolgáltatásból az Aspose.Email .NET használatával
 
 ## Bevezetés
@@ -201,11 +196,3 @@ Ezzel az oktatóanyaggal megtanultad, hogyan csatlakozhatsz hatékonyan egy Exch
 - **Támogatási fórum:** [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
 
 Az útmutató követésével most már fel leszel készülve arra, hogy egy robusztus megoldást valósíts meg üzenetek Exchange szerverről történő lekérésére az Aspose.Email használatával .NET-ben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

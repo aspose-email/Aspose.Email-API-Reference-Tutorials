@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Google OAuth 인증 및 Gmail 캘린더 관리 마스터하기
 
 ## 소개
@@ -176,11 +171,3 @@ Appointment app4 = client.UpdateAppointment(calendarId, app3);
 - **지원하다**: [Aspose 이메일 포럼](https://forum.aspose.com/c/email/10)
 
 이러한 지식을 바탕으로 이제 프로젝트에서 Aspose.Email for .NET의 잠재력을 최대한 활용할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

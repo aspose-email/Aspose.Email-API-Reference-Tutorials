@@ -51,10 +51,6 @@ url: /hu/java/advanced-email-attachments/working-with-inline-attachments/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan ágyazzunk be képet HTML e‑mailbe az Aspose.Email for Java segítségével
 
 A kép közvetlen beágyazása egy e‑mailbe professzionális megjelenést kölcsönöz az üzeneteknek, és garantálja, hogy a címzett megtekintse a grafikákat anélkül, hogy külön fájlokat kellene letöltenie. **Kép beágyazása** egy HTML e‑mailben gyakori igény a márkaépítés, marketing és tranzakciós kommunikáció során. Ebben az oktatóanyagban megtanulod, hogyan ágyazz be képet HTML e‑mailbe az Aspose.Email for Java használatával, a könyvtár beállításától az HTML e‑mail létrehozásáig, az inline erőforrások hozzáadásáig, és végül az üzenet SMTP‑n keresztüli elküldéséig.
@@ -135,14 +131,6 @@ Most már egy teljes, termelés‑kész recepted van a **képek beágyazása** H
 **Tesztelve ezzel:** Aspose.Email for Java 24.12 (legújabb a megírás időpontjában)  
 **Szerző:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 // Import necessary classes
 import com.aspose.email.MailAddress;
@@ -196,11 +184,3 @@ LinkedResourceCollection inlineAttachments = receivedMessage.getLinkedResources(
 - [Beágyazott mellékletek kinyerése Msg fájlokból Java Aspose Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Hogyan küldjünk e‑mailt Java‑ban mellékletekkel az Aspose.Email használatával](/email/java/advanced-email-attachments/using-aspose-email-for-document-attachments/)
 - [Hogyan küldjünk e‑mailt Aspose.Email‑lel Java‑ban: Átfogó útmutató az SMTP kliens műveletekhez](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

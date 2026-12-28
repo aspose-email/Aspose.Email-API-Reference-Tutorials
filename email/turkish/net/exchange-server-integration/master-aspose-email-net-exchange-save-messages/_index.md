@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET Kullanarak Exchange E-postalarını MSG Olarak Nasıl Kaydedebilirsiniz: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -167,11 +162,3 @@ E-posta otomasyon becerilerinizi bir üst seviyeye taşımaya hazır mısınız?
 - **Satın almak**: Lisansları doğrudan şu şekilde satın alın: [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: Ücretsiz denemeyle başlayın [Aspose Ücretsiz Deneme](https://releases.aspose.com/email/net/)
 - **Destek**: Yardım isteyin ve fikirlerinizi paylaşın [Aspose Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

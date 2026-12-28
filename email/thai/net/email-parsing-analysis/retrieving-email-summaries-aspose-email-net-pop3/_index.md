@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การดึงข้อมูลสรุปอีเมลอย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ .NET และ POP3
 
 ## การแนะนำ
@@ -155,11 +150,3 @@ if (messageInfo != null)
 - [รับทดลองใช้งานฟรี](https://releases.aspose.com/email/net/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุนอีเมล Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

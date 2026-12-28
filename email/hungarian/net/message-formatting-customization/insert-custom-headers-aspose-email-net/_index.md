@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan szúrhatunk be egyéni fejléceket e-mailekbe az Aspose.Email for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -176,11 +171,3 @@ Készen áll a megoldás bevezetésére? Próbálja ki még ma!
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Ez az útmutató minden olyan eszközt és tudást biztosít, amelyre szükséged van ahhoz, hogy hatékonyan kezelhesd az e-mailekben található egyéni fejléceket az Aspose.Email for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

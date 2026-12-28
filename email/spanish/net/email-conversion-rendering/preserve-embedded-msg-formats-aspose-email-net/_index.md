@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo conservar formatos de mensajes incrustados al cargar correos electrónicos en .NET con Aspose.Email
 
 ## Introducción
@@ -145,11 +140,3 @@ Aprendió a conservar los formatos de mensajes incrustados al cargar correos ele
 - **Prueba gratuita**Pruebe Aspose.Email con una versión de prueba gratuita descargándolo [aquí](https://releases.aspose.com/email/net/).
 - **Licencia temporal**:Solicita una licencia temporal para explorar todas las funciones [aquí](https://purchase.aspose.com/temporary-license/).
 - **Apoyo**:Para cualquier duda o problema, visite el [foro de soporte](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

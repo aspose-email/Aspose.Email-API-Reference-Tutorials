@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestion du calendrier Exchange avec Aspose.Email .NET : guide complet
 
 Gérer efficacement votre calendrier en entreprise est crucial, surtout avec des outils comme Microsoft Exchange Server. Ce guide vous explique comment utiliser la bibliothèque Aspose.Email .NET pour gérer efficacement vos rendez-vous sur un serveur Exchange.
@@ -157,11 +152,3 @@ R : Oui, Aspose.Email prend en charge la création et la gestion de rendez-vous
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
 
 Plongez dans le monde de la gestion de calendrier avec Aspose.Email pour .NET et rationalisez vos processus métier dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

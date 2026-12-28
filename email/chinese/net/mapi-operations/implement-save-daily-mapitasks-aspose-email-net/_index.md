@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 .NET 中的 Aspose.Email 实现并保存每日重复的 MapiTasks
 
 ## 介绍
@@ -213,11 +208,3 @@ A4：当然。您可以更新 `Recurrence` 现有 MapiTask 的属性。
 
 **Q5：如何确保跨不同 .NET 环境的兼容性？**
 A5：在每个目标环境中测试您的实现，并在必要时使用条件编译。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

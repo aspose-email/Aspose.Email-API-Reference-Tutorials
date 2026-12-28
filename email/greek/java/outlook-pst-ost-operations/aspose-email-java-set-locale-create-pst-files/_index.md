@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ορίσετε τοπικές ρυθμίσεις και να δημιουργήσετε ένα αρχείο PST χρησιμοποιώντας το Aspose.Email για Java
 
 ## Εισαγωγή
@@ -153,11 +148,3 @@ Locale.setDefault(defaultLocale);
 - **Δωρεάν δοκιμή**: Ξεκινήστε με μια δωρεάν δοκιμή από [Σελίδα Δωρεάν Δοκιμής του Aspose](https://releases.aspose.com/email/java/).
 - **Προσωρινή Άδεια**: Αποκτήστε προσωρινή άδεια [εδώ](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**: Γίνετε μέλος της κοινότητας ή κάντε ερωτήσεις σχετικά με το [Φόρουμ Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

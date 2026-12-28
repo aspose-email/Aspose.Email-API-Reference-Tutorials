@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan kell elnevezett MAPI tulajdonságokat olvasni az Aspose.Email használatával Java-ban?
 
 ## Bevezetés
@@ -201,11 +196,3 @@ Miért ne próbálná ki? Ennek a megoldásnak a megvalósítása jelentősen ja
    - Igen, menj végig a mellékletgyűjteményen, és alkalmazz hasonló tulajdonságkinyerési logikát minden elemre.
 3. **Mi van akkor, ha az alkalmazásomnak nem MSG vagy EML formátumú e-maileket kell kezelnie?**
    - Az Aspose.Email különféle e-mail formátumokat támogat; lásd: [Az Aspose dokumentációja](https://docs.aspose.com/email/java/) a részletekért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

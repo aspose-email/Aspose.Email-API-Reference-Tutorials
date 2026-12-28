@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Email .NET: Implementacja przywracania EWS z niestandardowymi wyjątkami
 
 ## Wstęp
@@ -198,11 +193,3 @@ Gotowy na kolejny krok? Wdróż te strategie w swoich projektach i doświadcz us
    - Dodaj pakiet do projektu, korzystając z Menedżera pakietów NuGet lub interfejsu wiersza poleceń .NET.
 3. **Czy mogę używać Aspose.Email ze starszymi wersjami .NET Framework?**
    - Tak, ale sprawdź dokumentację biblioteki, aby zapewnić zgodność.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

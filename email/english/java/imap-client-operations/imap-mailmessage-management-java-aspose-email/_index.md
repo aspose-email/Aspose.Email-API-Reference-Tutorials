@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comprehensive Guide to IMAP MailMessage Management in Java with Aspose.Email
 
 In today's digital environment, efficiently managing emails through programming is essential for developers and businesses alike. Automating email workflows or integrating email functionalities into applications requires powerful tools. This guide provides a thorough walkthrough on using Aspose.Email for Java to create, manage, and interact with IMAP folders.
@@ -221,11 +216,3 @@ This guide explored how to use Aspose.Email for Java to effectively manage IMAP 
    - Implement batch processing and optimize connection reuse.
 5. **Is Aspose.Email suitable for enterprise applications?**
    - Yes, it's designed to scale with business needs and supports various advanced features.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

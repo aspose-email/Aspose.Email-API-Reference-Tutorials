@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email के साथ .NET में अमान्य SSL प्रमाणपत्रों को कैसे बायपास करें
 
 ## परिचय
@@ -164,11 +159,3 @@ private static bool RemoteCertificateValidationHandler(object sender, X509Certif
 - **सहायता:** [Aspose समर्थन मंच](https://forum.aspose.com/c/email/10)
 
 .NET के लिए Aspose.Email के साथ इस समाधान को लागू करने से आपकी विकास प्रक्रिया में काफी वृद्धि हो सकती है, जिससे आप SSL प्रमाणपत्र रुकावटों के बिना मजबूत अनुप्रयोगों के निर्माण पर ध्यान केंद्रित कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

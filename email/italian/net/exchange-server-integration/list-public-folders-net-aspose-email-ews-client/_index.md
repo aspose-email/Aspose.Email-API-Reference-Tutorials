@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come elencare le cartelle pubbliche in .NET utilizzando il client EWS di Aspose.Email
 
 ## Introduzione
@@ -175,11 +170,3 @@ Pronti a implementare queste soluzioni? Provate il codice sul vostro sistema ed 
 - [Forum di supporto Aspose](https://forum.aspose.com/c/email/10)
 
 Inizia a gestire con facilità le tue cartelle pubbliche utilizzando Aspose.Email per .NET e aumenta subito la tua produttività!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

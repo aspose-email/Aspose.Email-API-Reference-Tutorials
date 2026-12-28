@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo tác vụ mới trong Microsoft Exchange bằng Aspose.Email cho Java
 
 ## Giới thiệu
@@ -162,11 +157,3 @@ Sẵn sàng đưa dự án của bạn tiến xa hơn? Hãy triển khai các kh
 - [Phiên bản dùng thử miễn phí](https://releases.aspose.com/email/java/)
 - [Thông tin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

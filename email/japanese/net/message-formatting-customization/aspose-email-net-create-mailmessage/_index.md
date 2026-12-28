@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用したメールメッセージの作成と構成
 
 作成と設定に関する包括的なガイドへようこそ `MailMessage` 強力なAspose.Email for .NETライブラリを使用します。メール通信をプログラムで管理する場合でも、アプリケーションにメール機能を統合する場合でも、メールを効率的に設定する方法を習得することは非常に重要です。このチュートリアルでは、受信者、CC、BCCを含むメールメッセージの設定方法を詳しく説明し、スムーズで整理されたコミュニケーションフローを実現します。
@@ -182,11 +177,3 @@ Aspose.Email を使用する際に最適なパフォーマンスを確保する�
 - **サポートフォーラム**： [Aspose.Email サポート](https://forum.aspose.com/c/email/10)
 
 ご不明な点がございましたら、お気軽にサポートまでお問い合わせいただくか、Aspose コミュニティのディスカッションにご参加ください。楽しいコーディングを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

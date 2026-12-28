@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen jährlich wiederkehrender MAPI-Aufgaben mit Aspose.Email für .NET
 
 ## Einführung
@@ -137,11 +132,3 @@ Sie haben nun gelernt, wie Sie mit Aspose.Email für .NET jährlich wiederkehren
    - Überprüfen Sie Ihre `DayOfMonth` Und `MonthOfYear` Einstellungen, um sicherzustellen, dass sie Ihrem geplanten Zeitplan entsprechen.
 5. **Wo finde ich weitere Ressourcen zu MapiTasks?**
    - Besuchen Sie die [Aspose.Email Dokumentation](https://reference.aspose.com/email/net/) für umfassende Anleitungen und API-Referenzen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

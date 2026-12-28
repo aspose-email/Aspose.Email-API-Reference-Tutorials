@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiza tareas diarias recurrentes con Aspose.Email para .NET
 
 ## Introducción
@@ -205,11 +200,3 @@ Ya aprendió a configurar tareas recurrentes diarias con Aspose.Email para .NET,
 
 4. **¿Qué debo hacer si mis tareas no se guardan correctamente en Outlook?**
    Asegúrese de que su cliente Outlook admita tareas MAPI y verifique que la ruta del archivo sea correcta al guardar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

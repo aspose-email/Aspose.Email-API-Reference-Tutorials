@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Taakbeheer op Exchange Server met Aspose.Email voor .NET
 
 Effectief takenbeheer is essentieel in elke zakelijke omgeving, vooral bij uitgebreide e-mailcommunicatie en -planning. Deze uitgebreide handleiding laat zien hoe u Aspose.Email voor .NET kunt gebruiken om taakbeheer op een Exchange-server te stroomlijnen.
@@ -176,11 +171,3 @@ Klaar om deze oplossingen te implementeren? Ga naar [Aspose's documentatie](http
 - **Gratis proefperiode**Begin met een gratis proefperiode om de functies te evalueren [deze link](https://releases.aspose.com/email/net/).
 - **Tijdelijke licentie**: Verkrijg een tijdelijke licentie voor uitgebreide tests van [hier](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Hulp nodig? Word lid van de Aspose-communityforums of neem direct contact op met de ondersteuning.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

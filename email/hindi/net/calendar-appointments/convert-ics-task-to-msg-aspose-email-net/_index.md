@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके ICS कार्यों को MSG प्रारूप में परिवर्तित करें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -153,11 +148,3 @@ A5: त्रुटियों को सुचारू रूप से प�
 - **सहयता मंच**: [Aspose समुदाय समर्थन](https://forum.aspose.com/c/email/10)
 
 .NET के लिए Aspose.Email में महारत हासिल करने के लिए अपनी यात्रा शुरू करें, और आज अपने कार्य प्रबंधन प्रक्रियाओं को सुव्यवस्थित करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

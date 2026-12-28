@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Trích xuất văn bản HTML thành văn bản thuần túy bằng cách sử dụng Aspose.Email .NET để xử lý dữ liệu email
 
 ## Giới thiệu
@@ -149,11 +144,3 @@ Sẵn sàng đưa dự án của bạn tiến xa hơn? Khám phá thêm nhiều 
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
 
 Hãy bắt đầu hành trình với Aspose.Email .NET ngay hôm nay và đơn giản hóa các tác vụ xử lý email của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

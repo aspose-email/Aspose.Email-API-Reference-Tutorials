@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie automatyzacji poczty e-mail: łączenie i zarządzanie wiadomościami za pomocą Aspose.Email .NET
 
 ## Wstęp
@@ -163,11 +158,3 @@ Kolejne kroki mogą obejmować eksplorację dodatkowych funkcji oferowanych prze
 - **Forum wsparcia**: [Forum e-mailowe Aspose](https://forum.aspose.com/c/email/10)
 
 Skorzystaj z tych zasobów, aby pogłębić swoją wiedzę i umiejętności dotyczące Aspose.Email dla platformy .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

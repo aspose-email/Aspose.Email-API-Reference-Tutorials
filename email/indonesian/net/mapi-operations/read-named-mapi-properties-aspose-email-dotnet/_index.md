@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membaca Properti MAPI Bernama Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -158,11 +153,3 @@ Siap untuk mempraktikkan keterampilan ini? Cobalah menerapkan solusi ini dalam p
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Dengan menguasai teknik membaca properti MAPI yang diberi nama, Anda kini siap menangani tugas pemrosesan email yang rumit secara efisien. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Egyéni e-mail fejlécek beállítása az Aspose.Email for .NET használatával: Teljes körű útmutató
 
 ## Bevezetés
@@ -172,11 +167,3 @@ V: Természetesen! Mellékleteket a következővel adhatsz hozzá: `Attachments.
 - **Támogatás**: [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
 
 Ezzel az útmutatóval felkészülhetsz az egyéni e-mail fejlécek kezelésére az Aspose.Email for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

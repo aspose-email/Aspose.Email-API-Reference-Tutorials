@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# Kullanarak HTML E-posta Dosyaları Oluşturma - HTML Olarak Kaydetme
-
 
 ## HTML E-posta Dosyaları Oluşturmaya Giriş
 
@@ -121,11 +114,3 @@ Evet, Aspose.Email .NET Core'u destekler ve böylece platformlar arası uygulama
 ### Daha fazla örnek ve dokümanı nerede bulabilirim?
 
 Kapsamlı örnekleri ve ayrıntılı belgeleri inceleyebilirsiniz. [Aspose.E-posta belgeleri](https://reference.aspose.com/email/net) sayfa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

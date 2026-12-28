@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εξαγάγετε ενσωματωμένα συνημμένα από αρχεία MSG χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -179,11 +174,3 @@ static void SaveAttachment(MapiAttachment attachment, string fileName)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
 
 Ακολουθώντας αυτό το σεμινάριο, έχετε ξεκλειδώσει ένα ισχυρό εργαλείο για τη διαχείριση δεδομένων email στις εφαρμογές .NET σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

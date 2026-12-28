@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Átfogó útmutató: E-mailek programozott küldése .NET-ben az Aspose.Email használatával
 
 ## Bevezetés
@@ -163,11 +158,3 @@ V5: Teljesen biztos! Az Aspose.Email kompatibilis a különféle alkalmazástíp
 - **Támogatási fórum**: [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
 
 Ezzel az útmutatóval jó úton haladsz afelé, hogy elsajátítsd az Aspose.Email .NET alkalmazások e-mail funkcióit. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # โหลดและบันทึกรายชื่อติดต่ออย่างมีประสิทธิภาพด้วย Aspose.Email .NET
 
 ## การแนะนำ
@@ -159,11 +154,3 @@ Aspose.Email นำเสนอโซลูชันที่หลากหล�
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 เริ่มต้นสำรวจฟีเจอร์อันแข็งแกร่งของ Aspose.Email สำหรับ .NET และดูว่ามันสามารถเปลี่ยนแปลงกระบวนการจัดการข้อมูลติดต่อของคุณได้อย่างไร!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

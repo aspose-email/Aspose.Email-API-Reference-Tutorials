@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email के साथ जावा में POP3 कनेक्शन में महारत हासिल करना: एक व्यापक गाइड
 
 ## परिचय
@@ -166,11 +161,3 @@ long nOccupiedSize = mailBoxInfo.getOccupiedSize();
 - **निःशुल्क परीक्षण एवं अस्थायी लाइसेंस:** [अपना निःशुल्क परीक्षण प्राप्त करें](https://releases.aspose.com/email/java/) | [अस्थायी लाइसेंस आवेदन](https://purchase.aspose.com/temporary-license/)
 
 इस गाइड का उद्देश्य Aspose.Email का उपयोग करके जावा में ईमेल सर्वर के साथ काम करने के लिए एक ठोस आधार प्रदान करना है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

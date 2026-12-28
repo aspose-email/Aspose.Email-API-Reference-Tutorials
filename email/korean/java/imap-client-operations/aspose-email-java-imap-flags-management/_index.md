@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java를 활용한 IMAP 플래그 마스터하기: 효율적인 이메일 플래그 관리
 오늘날의 디지털 시대에 효율적인 이메일 받은편지함 관리는 매우 중요합니다. 이메일에 읽음 또는 읽지 않음 표시를 하여 주의가 필요한 사항을 파악하는 등, 이러한 작업을 수동으로 처리하는 것은, 특히 대량의 이메일을 처리하는 것은 매우 어려울 수 있습니다. **Java용 Aspose.Email** 애플리케이션에서 IMAP 메시지 플래그 관리를 간소화합니다. 이 튜토리얼에서는 Aspose.Email을 사용하여 이러한 플래그를 원활하게 설정하고 제거하는 방법을 알아봅니다.
 
@@ -137,11 +132,3 @@ Aspose.Email for Java를 프로젝트에 통합하면 IMAP 메일함의 이메�
 - **지원 포럼**: [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
 
 지금 당장 Aspose.Email for Java의 기능을 탐색하고 이메일 관리 프로세스를 간소화하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

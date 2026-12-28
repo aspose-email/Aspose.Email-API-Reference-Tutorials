@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách khởi tạo ExchangeClient với Aspose.Email cho .NET: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -178,11 +173,3 @@ Bạn đã sẵn sàng đưa khả năng email của ứng dụng lên tầm cao
 - **Mua**: Hãy cân nhắc mua giấy phép để truy cập đầy đủ tính năng thông qua [Mua](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí & Giấy phép tạm thời**: Kiểm tra các tính năng với [Dùng thử miễn phí](https://releases.aspose.com/email/net/) hoặc xin giấy phép tạm thời.
 - **Ủng hộ**: Cần giúp đỡ? Truy cập [Diễn đàn Aspose](https://forum)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

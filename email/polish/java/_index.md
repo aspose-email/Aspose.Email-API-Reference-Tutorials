@@ -93,10 +93,6 @@ url: /pl/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak wygenerować plik .ics w Javie przy użyciu Aspose.Email dla Javy
 
 W tym samouczku odkryjesz **jak wygenerować plik .ics w Javie** przy użyciu Aspose.Email, dołączysz zaproszenie do wiadomości e‑mail oraz opcjonalnie podpiszesz lub zaszyfrujesz wiadomość. Niezależnie od tego, czy tworzysz wewnętrzne narzędzie do planowania, czy rozbudowaną usługę powiadomień, poniższe kroki zapewniają gotowe rozwiązanie produkcyjne działające w środowiskach Java na Windows, Linux i macOS.
@@ -273,11 +269,3 @@ A: Uzyskaj publiczny certyfikat odbiorcy i wywołaj `mailMessage.encrypt(publicC
 - [Utwórz i wyślij zaproszenia kalendarzowe Aspose Email Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [Odczytaj wiele zdarzeń Ics Aspose Email Java](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [Jak utworzyć element kalendarza w Javie przy użyciu Aspose.Email](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

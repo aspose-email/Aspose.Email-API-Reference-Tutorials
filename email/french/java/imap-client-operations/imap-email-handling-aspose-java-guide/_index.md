@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestion efficace des e-mails IMAP en Java avec Aspose.Email : Guide de récupération et d'affichage paginés
 
 ## Introduction
@@ -166,11 +161,3 @@ Prêt à essayer ? Mettez en pratique ce que vous avez appris aujourd'hui dans 
 - **Essai gratuit**: [Essais gratuits d'Aspose](https://releases.aspose.com/email/java/)
 - **Licence temporaire**: [Obtenir une licence temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

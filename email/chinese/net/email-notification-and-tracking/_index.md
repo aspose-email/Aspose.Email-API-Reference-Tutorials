@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 通过电子邮件通知和跟踪增强沟通
-
 
 ## 介绍
 
@@ -35,11 +28,3 @@ Aspose.Email for .NET 教程“电子邮件通知和跟踪”为开发人员提�
 了解如何使用 C# 代码通过 Aspose.Email for .NET 请求电子邮件阅读回执，从而增强通信跟踪。
 ### [使用 C# 代码跟踪电子邮件文档转换进度](./tracking-email-document-conversion-progress-with-csharp-code/)
 学习如何使用 Aspose.Email for .NET 实现电子邮件通知和跟踪。循序渐进的指南和代码示例。立即提升您的电子邮件沟通体验！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

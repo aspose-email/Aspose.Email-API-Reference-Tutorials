@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie automatyzacji poczty e-mail za pomocą Aspose.Email dla .NET: kompleksowy przewodnik po operacjach klienta SMTP
 
 ## Wstęp
@@ -161,11 +156,3 @@ W tym samouczku omówiono podstawy korzystania z Aspose.Email dla .NET do zarzą
 - **Forum wsparcia**: [Wsparcie e-mailowe Aspose](https://forum.aspose.com/c/email/10)
 
 Postępując zgodnie z tym przewodnikiem, jesteś na dobrej drodze do opanowania automatyzacji poczty e-mail z Aspose.Email dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

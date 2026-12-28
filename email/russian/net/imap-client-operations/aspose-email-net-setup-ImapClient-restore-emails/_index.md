@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Email .NET: настройка ImapClient и восстановление писем из файлов PST
 
 ## Введение
@@ -163,11 +158,3 @@ imapClient.Restore(pst, settings);
 - **Бесплатная пробная версия**: [Начать бесплатную пробную версию](https://releases.aspose.com/email/net/)
 - **Временная лицензия**: [Запросить сейчас](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Поддержка по электронной почте Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod zpráv MAPI na události kalendáře pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -165,11 +160,3 @@ A: Ten [Fóra Aspose](https://forum.aspose.com/c/email/10) jsou skvělým míste
 - **Bezplatná zkušební verze**Stáhněte si zkušební verzi z [Bezplatné zkušební verze Aspose](https://releases.aspose.com/email/net/).
 - **Dočasná licence**Požádejte o jeden prostřednictvím [Stránka s dočasnou licencí](https://purchase.aspose.com/temporary-license/).
 - **Fórum podpory**Zapojte se do komunity na [Fóra Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

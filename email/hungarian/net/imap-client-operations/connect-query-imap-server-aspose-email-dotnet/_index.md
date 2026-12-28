@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP-kiszolgáló csatlakoztatása és lekérdezése az Aspose.Email for .NET segítségével
 
 ## Bevezetés
@@ -238,11 +233,3 @@ Arra biztatunk mindenkit, hogy próbálja meg megvalósítani ezeket a megoldás
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Az oktatóanyag követésével felkészült leszel arra, hogy az Aspose.Email segítségével integráld az IMAP funkciókat .NET alkalmazásaidba. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

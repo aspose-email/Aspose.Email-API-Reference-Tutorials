@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การจัดการข้อความร่างใน C# - การบันทึกอีเมลเป็นร่าง
-
 
 ## การแนะนำ
 
@@ -111,11 +104,3 @@ loadedDraft.Save("updated_draft.eml", SaveOptions.DefaultEml);
 ### ไลบรารี Aspose.Email รองรับฟังก์ชันอื่นๆ ที่เกี่ยวข้องกับอีเมลหรือไม่
 
 ใช่ ไลบรารี Aspose.Email นำเสนอฟีเจอร์ต่างๆ มากมายสำหรับการทำงานกับข้อความอีเมล รวมถึงการส่ง การรับ และการจัดการอีเมลและไฟล์แนบ คุณสามารถดูรายละเอียดเพิ่มเติมได้ในเอกสารประกอบ: [ที่นี่](https://reference.aspose.com)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

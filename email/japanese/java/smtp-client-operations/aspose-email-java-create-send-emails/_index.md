@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用したメールの作成と送信に関する包括的なガイド
 ## 導入
 Javaアプリケーションからプログラム的にメールを送信することは、マーケティングキャンペーンの管理や顧客とのコミュニケーションの自動化など、様々なタスクにとって不可欠です。このチュートリアルでは、 **Aspose.Email for Java** SMTP 経由で電子メール メッセージを作成して送信し、環境の設定、メッセージのプロパティの構成、送信操作の効率的な処理を行うことができます。
@@ -170,11 +165,3 @@ Aspose.Email を使用する場合:
 - **無料トライアル:** [無料トライアル](https://releases.aspose.com/email/java/)
 - **一時ライセンス:** [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート：** [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

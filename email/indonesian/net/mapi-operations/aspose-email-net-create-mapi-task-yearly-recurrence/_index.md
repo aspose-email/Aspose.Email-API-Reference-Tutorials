@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat Tugas MAPI Berulang Tahunan Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -137,11 +132,3 @@ Anda kini telah mempelajari cara membuat dan menyimpan tugas MAPI dengan pengula
    - Periksa kembali `DayOfMonth` Dan `MonthOfYear` pengaturan untuk memastikannya sesuai dengan jadwal yang Anda inginkan.
 5. **Di mana saya dapat menemukan lebih banyak sumber daya tentang MapiTasks?**
    - Kunjungi [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/) untuk panduan lengkap dan referensi API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

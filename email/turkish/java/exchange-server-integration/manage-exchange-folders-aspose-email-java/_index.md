@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email ile Exchange Klasörleri Nasıl Oluşturulur ve Yönetilir
 
 ### giriiş
@@ -171,11 +166,3 @@ Bu eğitim boyunca, Exchange sunucusu klasörlerini etkili bir şekilde oluştur
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Bu kapsamlı rehber, Aspose.Email for Java kullanarak Exchange klasörlerini verimli bir şekilde yönetmek için gereken araçlar ve bilgilerle sizi güçlendirmeyi amaçlamaktadır. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

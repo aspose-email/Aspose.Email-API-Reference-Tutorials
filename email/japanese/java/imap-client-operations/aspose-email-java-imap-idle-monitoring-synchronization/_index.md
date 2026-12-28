@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用した Java での IMAP アイドル監視の習得
 
 ## 導入
@@ -186,11 +181,3 @@ Aspose.Email for Java を使用した IMAP アイドル監視とメール同期�
 - 他のシステムやサービスとの統合の可能性を検討します。
 
 Java アプリケーションを次のレベルに引き上げる準備はできていますか? これらのソリューションを今すぐ実装しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

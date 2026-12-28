@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email ile .NET'te IMAP Sunucu Bağlantılarını Ustalaştırma
 
 ## giriiş
@@ -132,11 +127,3 @@ Bu çözümü bir sonraki projenizde uygulamayı deneyin ve e-postaları program
 - [Ücretsiz Deneme ve Geçici Lisans](https://releases.aspose.com/email/net/)
 
 Bu kılavuzu takip ederek, Aspose.Email ile .NET'te IMAP sunucu bağlantılarını ustalıkla kullanma yolunda iyi bir mesafe kat etmiş olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して MSG ファイルから MAPI プロパティを抽出する: 完全ガイド
 
 ## 導入
@@ -138,11 +133,3 @@ Aspose.Email for .NET を使用する場合は、次のパフォーマンス最�
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 このソリューションをプロジェクトに実装する準備はできましたか? ドキュメントを読んで、今すぐコーディングを始めましょう!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

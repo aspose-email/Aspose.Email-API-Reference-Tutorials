@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementar um filtro de spam bayesiano usando Aspose.Email .NET: um guia passo a passo
 
 ## Introdução
@@ -221,11 +216,3 @@ Considere aumentar seu conjunto de dados com amostras mais diversas para melhora
 
 **P5: Com que frequência devo atualizar meu banco de dados de filtro de spam?**
 Atualizações regulares garantem que o filtro se adapte a novos tipos de spam, mantendo sua eficácia ao longo do tempo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

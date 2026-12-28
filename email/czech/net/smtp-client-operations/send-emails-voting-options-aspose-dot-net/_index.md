@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet a odesílat zprávy s možnostmi hlasování pomocí Aspose.Email pro .NET
 
 Vítejte v tomto komplexním průvodci o využití knihovny Aspose.Email pro .NET k vytváření a odesílání e-mailů s možnostmi hlasování. V dnešním dynamickém obchodním prostředí je efektivní shromažďování zpětné vazby klíčové. Ať už provádíte průzkum nebo získáváte souhlas týmu, integrace hlasovacích tlačítek do vašich e-mailů může zefektivnit rozhodovací procesy.
@@ -149,11 +144,3 @@ Nyní jste se naučili, jak vytvářet a odesílat e-maily s možnostmi hlasová
 - [Bezplatná zkušební verze](https://releases.aspose.com/email/net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So lesen Sie mehrere Ereignisse aus einer ICS-Datei mit Aspose.Email für .NET: Ein umfassender Leitfaden
 
 ## Einführung
@@ -146,11 +141,3 @@ In diesem Handbuch wurde beschrieben, wie Sie mehrere Ereignisse aus einem `.ics
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
 
 Beginnen Sie noch heute mit der Implementierung dieser Lösungen und optimieren Sie Ihren Event-Management-Prozess mit Aspose.Email für .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

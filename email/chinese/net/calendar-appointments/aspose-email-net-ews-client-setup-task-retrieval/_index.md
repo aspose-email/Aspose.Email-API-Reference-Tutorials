@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握任务管理
 ## 介绍
 在当今快节奏的工作环境中，高效的任务管理至关重要，尤其是在与 Microsoft Exchange Server 交互时。本教程演示如何使用 Aspose.Email for .NET 自动检索任务，具体方法是设置 EWS 客户端并根据特定条件获取任务。
@@ -195,11 +190,3 @@ Aspose.Email 的 EWS 客户端可用于各种场景：
 - [下载](https://releases.aspose.com/email/net/)
 - [购买](https://purchase.aspose.com/buy)
 - [免费试用](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

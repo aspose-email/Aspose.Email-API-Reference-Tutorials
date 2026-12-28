@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email kullanarak Java E-postalarında Özel Köprü Bağlantısı Oluşturma
 
 ## giriiş
@@ -179,11 +174,3 @@ Becerilerinizi daha da ileri götürmeye hazır mısınız? Aspose.Email tarafı
 - **Ücretsiz Deneme**: [Aspose E-posta Ücretsiz Denemeleri](https://releases.aspose.com/email/java/)
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose E-posta Topluluğu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

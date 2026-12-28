@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Sistema de correo electrónico eficiente en Java con Aspose.Email
 ## Operaciones del cliente SMTP
 **URL SEO actual:** Sistema de correo electrónico eficiente: configuración SMTP de Aspose en Java
@@ -161,11 +156,3 @@ R: Además de TLS, puede configurar el cliente para SSL o configuraciones de cif
 - **Apoyo:** [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
 
 Ahora que está equipado con conocimientos y herramientas, ¡comience a optimizar sus procesos de envío de correo electrónico Java hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

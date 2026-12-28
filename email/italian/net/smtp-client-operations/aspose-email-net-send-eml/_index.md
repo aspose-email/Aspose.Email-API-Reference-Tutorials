@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come inviare email tramite EML utilizzando Aspose.Email per .NET: una guida completa
 
 ## Introduzione
@@ -180,11 +175,3 @@ Pronto a implementare questa soluzione nel tuo progetto? Inizia a sperimentare A
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
 
 Esplora queste risorse per sfruttare al meglio Aspose.Email per .NET e potenziare le funzionalità di posta elettronica della tua applicazione.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

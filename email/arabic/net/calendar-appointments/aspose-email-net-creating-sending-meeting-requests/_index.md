@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء طلبات الاجتماعات وإرسالها باستخدام Aspose.Email لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -206,11 +201,3 @@ catch (Exception ex)
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/email/10) 
 
 ابدأ باستكشاف Aspose.Email اليوم لتغيير طريقة إدارة الاجتماعات والاتصالات في تطبيقاتك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

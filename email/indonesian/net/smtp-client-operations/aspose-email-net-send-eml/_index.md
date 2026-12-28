@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengirim Email melalui EML Menggunakan Aspose.Email untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -180,11 +175,3 @@ Siap menerapkan solusi ini dalam proyek Anda? Mulailah bereksperimen dengan Aspo
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Jelajahi sumber daya ini untuk mendapatkan manfaat maksimal dari Aspose.Email for .NET dan tingkatkan kemampuan email aplikasi Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thêm lời nhắc âm thanh vào sự kiện lịch bằng Aspose.Email .NET
 
 Bạn có bỏ lỡ các cuộc họp hoặc thời hạn quan trọng vì lịch kỹ thuật số không đủ hiệu quả không? Với sự gia tăng của công việc từ xa và lịch trình kỹ thuật số, thật dễ dàng để bỏ qua các sự kiện quan trọng mà không có lời nhắc phù hợp. Hướng dẫn này sẽ chỉ cho bạn cách cải thiện các sự kiện lịch của mình bằng lời nhắc âm thanh bằng Aspose.Email cho .NET.
@@ -166,11 +161,3 @@ A: Bắt đầu bằng bản dùng thử miễn phí. Để sử dụng lâu dà
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
 
 Bằng cách làm theo hướng dẫn này, bạn đã trang bị cho mình kiến thức để triển khai lời nhắc bằng âm thanh trong các sự kiện lịch của mình bằng Aspose.Email cho .NET. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

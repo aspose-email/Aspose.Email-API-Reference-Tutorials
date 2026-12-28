@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 POP3 電子郵件處理：綜合指南
 
 ## 介紹
@@ -192,11 +187,3 @@ IList<MailMessage> fetchedMessagesByUidMC = pop3Client.FetchMessages(uniqueIdAr)
 - [下載 Aspose.Email for .NET](https://releases.aspose.com/email/net/)
 - [購買許可證](https://purchase.aspose.com/buy)
 - [免費試用和臨時許可證選項](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

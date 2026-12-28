@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إعداد Aspose.Email Java IMAP: دليل التكوين والاستخدام الآمن للمطورين
 
 **مقدمة**
@@ -203,11 +198,3 @@ if (messageInfoCol.size() > 0) {
 **موارد**
 - التوثيق: [مرجع جافا لـ Aspose.Email](https://reference.aspose.com/email/java/)
 - تحميل:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

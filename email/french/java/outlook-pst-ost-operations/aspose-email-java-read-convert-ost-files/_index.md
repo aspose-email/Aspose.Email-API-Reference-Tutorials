@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Email Java : lire et convertir des fichiers OST
 
 ## Introduction
@@ -210,11 +205,3 @@ A2 : Assurez-vous que JDK 16 ou supérieur est installé avec un IDE compatible
 
 **Q3 : Comment gérer efficacement les fichiers OST volumineux ?**
 A3 : Traitez par lots, gérez soigneusement l’utilisation de la mémoire et envisagez des opérations asynchrones lorsque cela est possible.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

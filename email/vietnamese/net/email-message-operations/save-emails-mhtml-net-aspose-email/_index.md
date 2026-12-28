@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lưu email dưới dạng MHTML với các tùy chọn kết xuất nâng cao bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -167,11 +162,3 @@ Bạn đã học cách tải và lưu email dưới dạng tệp MHT bằng Aspo
 - [Dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

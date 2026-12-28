@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail beágyazása mellékletként az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -167,11 +162,3 @@ Inspirációt érzel? Próbáld ki ezeket a megoldásokat a projektjeidben még 
 Fedezd fel ezeket az erőforrásokat, hogy elmélyítsd a megértésedet és a legtöbbet hozd ki belőlük **Aspose.Email .NET-hez**Ha további kérdései vannak, látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10) segítségért.
 
 Ezt az átfogó útmutatót követve felkészülhetsz arra, hogy hatékonyan megvalósítsd az e-mail beágyazási funkciókat az alkalmazásaidban. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

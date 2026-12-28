@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nastavení stavu účastníka pro účastníky schůzky pomocí C#
-
 
 ## Úvod do Aspose.Email pro .NET
 
@@ -117,11 +110,3 @@ Ano, funkce popsané v této příručce můžete snadno integrovat do svých st
 ### Kde najdu další dokumentaci a zdroje?
 
 Podrobnější dokumentaci a zdroje naleznete v dokumentaci k Aspose.Email pro .NET: [Dokumentace k Aspose.Email pro .NET](https://reference.aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 创建和保存 VCard 联系人
 
 ## 介绍
@@ -208,11 +203,3 @@ contact.Save(YOUR_OUTPUT_DIRECTORY + "/V30.vcf", opt);
 
 5. **如果我在设置过程中遇到错误该怎么办？**
    - 确保您安装了正确版本的.NET，并且Aspose.Email已正确添加到您的项目依赖项中。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

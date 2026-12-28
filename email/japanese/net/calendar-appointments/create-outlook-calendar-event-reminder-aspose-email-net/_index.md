@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して Outlook カレンダー イベントをリマインダー付きで作成および保存する方法
 
 ## 導入
@@ -166,11 +161,3 @@ Aspose.Email for .NET を使用する場合は、次の点に注意してくだ�
 - [サポート](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET を使用して、今すぐ効率的なカレンダー管理を始めましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # الوصول إلى مسارات صندوق البريد وتكوينها باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -164,11 +159,3 @@ Console.WriteLine($"Output Directory: {outputDirectory}");
 - **منتدى الدعم:** [مجتمع Aspose](https://forum.aspose.com/c/email/10)
 
 استكشف هذه الموارد لتعميق فهمك وتطبيقك لـ Aspose.Email لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

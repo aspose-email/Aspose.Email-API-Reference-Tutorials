@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server との統合のために .NET で EWSClient と偽装を使用して Aspose.Email を実装する
 
 ## 導入
@@ -197,11 +192,3 @@ catch (Exception ex)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 このガイドを読めば、Aspose.Email for .NET をプロジェクトで活用するための準備が整います。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

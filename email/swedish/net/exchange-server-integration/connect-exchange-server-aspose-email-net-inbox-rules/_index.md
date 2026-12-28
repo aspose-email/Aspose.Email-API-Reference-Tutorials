@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisera e-posthantering: Anslut till Exchange Server med Aspose.Email för .NET
 
 **Automatisera e-postuppgifter sömlöst på din Exchange-server med Aspose.Email för .NET och skapa inkorgsregler för att förbättra produktiviteten.**
@@ -171,11 +166,3 @@ Utforska vidare genom att anpassa regler baserat på mer komplexa villkor eller 
 - [Supportforum](https://forum.aspose.com/c/email/10)
 
 Att utnyttja Aspose.Email för .NET kan förändra hur du hanterar din Exchange-server och göra den till ett kraftfullt verktyg i din utvecklingsarsenal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment se connecter à Microsoft Exchange Server avec Aspose.Email pour Java et EWS
 
 L'intégration des services de messagerie aux applications est essentielle pour une communication et une gestion des données efficaces. Connecter une application Java à Microsoft Exchange Server via Exchange Web Service (EWS) simplifie l'accès aux fonctionnalités de messagerie. Ce tutoriel vous guide dans la connexion à un serveur Exchange avec Aspose.Email pour Java, permettant ainsi des interactions robustes via EWS.
@@ -157,11 +152,3 @@ Obtenir un fichier de licence auprès de [Page d'achat d'Aspose](https://purchas
 - **Documentation**: Explorez des guides détaillés sur [Documentation par e-mail Aspose](https://reference.aspose.com/email/java/).
 - **Télécharger**: Obtenez la dernière bibliothèque Aspose.Email à partir de [ici](https://releases.aspose.com/email/java/).
 - **Achat et essai**: Envisagez un essai gratuit ou achetez des licences via [Site Web d'Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

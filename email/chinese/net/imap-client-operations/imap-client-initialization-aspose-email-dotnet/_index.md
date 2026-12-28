@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 掌握 IMAP 客户端初始化和配置
 
 ## 介绍
@@ -35,7 +30,6 @@
 - IMAP 服务器的正在运行实例（例如，Gmail、Outlook）。
 - 您将与 Aspose.Email 一起使用的电子邮件帐户的正确访问凭据。
   
-
 ### 知识前提
 - 对 C# 和 .NET 编程有基本的了解。
 - 熟悉电子邮件协议，尤其是 IMAP。
@@ -158,11 +152,3 @@ A5：常见用途包括电子邮件过滤、自动回复以及与其他商业软
 - **免费试用**： [开始免费试用](https://releases.aspose.com/email/net/)
 - **临时执照**： [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

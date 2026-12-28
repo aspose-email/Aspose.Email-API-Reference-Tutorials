@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إرسال إشعارات البريد الإلكتروني باستخدام Aspose.Email
-
 
 ## مقدمة
 
@@ -117,11 +110,3 @@ public class EmailNotification {
 
 ### كيف يمكنني التعامل مع حالة تسليم إشعارات البريد الإلكتروني وتتبعها؟
    - يمكنك تنفيذ منطق للتعامل مع إشعارات حالة تسليم البريد الإلكتروني (DSNs) وتتبع عمليات فتح البريد الإلكتروني والنقر فوقه باستخدام أدوات أو خدمات إضافية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

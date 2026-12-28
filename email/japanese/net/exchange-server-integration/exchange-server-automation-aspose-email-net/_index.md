@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET による Exchange Server の自動化: 接続とルールの取得
 
 ## 導入
@@ -174,11 +169,3 @@ foreach (InboxRule inboxRule in inboxRules)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 今すぐ Aspose.Email for .NET を使用して、電子メールの自動化と管理を効率化するための旅に出ましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

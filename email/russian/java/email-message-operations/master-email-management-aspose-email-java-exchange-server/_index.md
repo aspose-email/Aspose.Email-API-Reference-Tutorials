@@ -80,10 +80,6 @@ url: /ru/java/email-message-operations/master-email-management-aspose-email-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Управление электронной почтой с помощью Aspose.Email для Java на сервере Exchange
 
 В современных корпоративных средах **exchange web services java** является основой программного доступа к Microsoft Exchange. Использование Aspose.Email для Java позволяет обойти прямые SOAP‑вызовы, предоставляя чистый, типобезопасный API для автоматизации операций с почтовыми ящиками, таких как создание, добавление и получение сообщений.
@@ -271,11 +267,3 @@ if (client != null) {
 - [Как подключиться к серверу Exchange с помощью Aspose.Email в Java: пошаговое руководство](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Эффективное подключение и список сообщений Exchange с помощью Aspose.Email для Java: полное руководство](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Как скачать письма с сервера Exchange с помощью Aspose.Email Java](/email/java/exchange-server-integration/aspose-email-java-exchange-server-download/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

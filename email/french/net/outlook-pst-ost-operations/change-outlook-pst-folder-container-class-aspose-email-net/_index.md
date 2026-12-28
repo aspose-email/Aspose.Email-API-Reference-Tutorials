@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment modifier la classe de conteneur d'un dossier Outlook PST à l'aide d'Aspose.Email pour .NET
 
 ## Introduction
@@ -156,11 +151,3 @@ A : Traitez les données en blocs gérables, utilisez des pratiques de gestion 
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Commencez votre voyage avec Aspose.Email pour .NET dès aujourd'hui et transformez la façon dont vous gérez les fichiers Outlook PST !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

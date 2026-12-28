@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Интеграция .NET Exchange Client с Aspose.Email: подробное руководство для разработчиков
 
 ## Введение
@@ -197,11 +192,3 @@ A5: Проверьте права доступа к папке и убедите
 - **Форум поддержки**: [Поддержка Aspose](https://forum.aspose.com/c/email/10)
 
 Это всеобъемлющее руководство должно снабдить вас знаниями для эффективной интеграции и управления электронной почтой с помощью Aspose.Email for .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ulepsz komunikację dzięki powiadomieniom e-mail i śledzeniu
-
 
 ## Wstęp
 
@@ -35,11 +28,3 @@ Dowiedz się, jak otrzymywać powiadomienia e-mail w języku C#, używając Aspo
 Dowiedz się, jak używać kodu C# do żądania potwierdzeń odczytu wiadomości e-mail przy użyciu Aspose.Email dla platformy .NET, co usprawnia śledzenie komunikacji.
 ### [Śledzenie postępu konwersji dokumentów e-mail za pomocą kodu C#](./tracking-email-document-conversion-progress-with-csharp-code/)
 Dowiedz się, jak wdrożyć powiadomienia e-mail i śledzenie za pomocą Aspose.Email dla .NET. Przewodnik krok po kroku z przykładami kodu. Ulepsz swoją komunikację e-mailową już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

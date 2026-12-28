@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email ile .NET SMTP İstemcisi Nasıl Kurulur: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -167,11 +162,3 @@ A: Şunu kullanın: `MailMessage.Attachments` Göndermeden önce dosyaları ekle
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Artık bilgi ve araçlarla donatıldığınıza göre, sorunsuz e-posta entegrasyonu için Aspose.Email'i .NET projelerinize uygulamaya başlayın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

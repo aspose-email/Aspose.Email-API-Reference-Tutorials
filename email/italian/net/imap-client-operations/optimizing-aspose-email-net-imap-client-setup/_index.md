@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guida completa alla configurazione e all'ottimizzazione del client IMAP Aspose.Email .NET
 
 ## Introduzione
@@ -151,11 +146,3 @@ Continua a esplorare le funzionalità aggiuntive di Aspose.Email per .NET consul
    - Controlla le impostazioni di rete e assicurati che i dettagli del server siano corretti. Esamina i log per individuare messaggi di errore specifici.
 ## Risorse
 - **Documentazione**: [Documentazione di Aspose.Email .NET](https://reference.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

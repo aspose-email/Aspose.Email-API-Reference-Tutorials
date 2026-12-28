@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Panduan Lengkap untuk Mengirim Email dengan Aspose.Email Java
 
 Di dunia digital saat ini, mengotomatiskan komunikasi email sangat penting bagi bisnis yang ingin menyederhanakan proses seperti pemberitahuan pengguna atau buletin. Pustaka Aspose.Email di Java menyederhanakan pengintegrasian fungsi ini ke dalam aplikasi Anda. Panduan lengkap ini akan memandu Anda dalam menyiapkan dan mengonfigurasi Aspose.Email untuk Java guna mengirim email menggunakan SMTP.
@@ -159,11 +154,3 @@ Langkah selanjutnya dapat mencakup penjelajahan fitur tambahan pada pustaka Aspo
 - [Versi Uji Coba Gratis](https://releases.aspose.com/email/java/)
 - [Akuisisi Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

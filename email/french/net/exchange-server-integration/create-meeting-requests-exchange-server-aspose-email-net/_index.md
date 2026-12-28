@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer et envoyer des demandes de réunion via Exchange Server à l'aide d'Aspose.Email pour .NET
 
 Dans le monde des affaires actuel, où tout évolue rapidement, une communication efficace est essentielle. Gérer des réunions via un serveur Exchange peut considérablement optimiser votre flux de travail. Ce tutoriel vous explique comment vous connecter à un serveur Exchange via le protocole WebDAV et créer/envoyer des demandes de réunion avec Aspose.Email pour .NET.
@@ -208,11 +203,3 @@ Nous vous encourageons à essayer d’implémenter cette solution dans vos proje
 - [Soutien](https://forum.aspose.com/c/email/10)
 
 Grâce à ces ressources, vous pourrez explorer davantage et implémenter les fonctionnalités d'Aspose.Email dans vos projets. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

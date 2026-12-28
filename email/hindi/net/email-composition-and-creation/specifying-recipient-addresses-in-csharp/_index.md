@@ -7,15 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# में प्राप्तकर्ता पते निर्दिष्ट करना
-
-
 
 यह मार्गदर्शिका आपको .NET लाइब्रेरी के लिए Aspose.Email का उपयोग करके C# में प्राप्तकर्ता पते निर्दिष्ट करने की प्रक्रिया से परिचित कराएगी। Aspose.Email एक शक्तिशाली .NET API है जो आपको ईमेल संदेशों और विभिन्न ईमेल-संबंधित कार्यों के साथ काम करने की अनुमति देता है। इस ट्यूटोरियल में, हम लाइब्रेरी का उपयोग करके ईमेल संदेश में प्राप्तकर्ता पते जोड़ने का तरीका बताएंगे।
 
@@ -127,11 +119,3 @@ catch (Exception ex)
 .NET के लिए Aspose.Email की अधिक जानकारी और उन्नत सुविधाओं के लिए, देखें [Aspose API संदर्भ](https://reference.aspose.com/email/net/).
 
 यह .NET के लिए Aspose.Email का उपयोग करके C# में प्राप्तकर्ता पते निर्दिष्ट करने पर गाइड का समापन करता है। आपने सीखा है कि ईमेल संदेश कैसे बनाएं, प्राप्तकर्ता पते कैसे जोड़ें, और लाइब्रेरी की सुविधाओं का उपयोग करके ईमेल कैसे भेजें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

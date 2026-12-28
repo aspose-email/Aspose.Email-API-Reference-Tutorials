@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET による Exchange Server 接続とフォルダー管理の習得
 
 ## 導入
@@ -211,11 +206,3 @@ EWS を使用した Exchange サーバーへの接続と、Aspose.Email for .NET
 - **ダウンロード**： [Aspose.Email リリース](https://releases.aspose.com/email/net/)
 - **購入**： [Aspose.Email を購入](https://purchase.aspose.com/buy)
 - **無料トライアル**： [Aspose.Email 無料トライアル](https://www.aspose.com/purchase/pricing.aspx?id=119)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

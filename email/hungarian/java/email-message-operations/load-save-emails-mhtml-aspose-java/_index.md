@@ -70,10 +70,6 @@ url: /hu/java/email-message-operations/load-save-emails-mhtml-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan töltsünk be msg fájlt és mentsük MHTML formátumban az Aspose.Email for Java segítségével
 
 ## Bevezetés
@@ -311,11 +307,3 @@ A: Dolgozd fel a fájlokat kötegekben, minden `MailMessage`‑t a mentés után
 - [How to Load and Parse Outlook MSG Files Using Aspose.Email for Java: A Comprehensive Guide](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [Maven Aspose.Email for Java: Save Emails as MHT Files](/email/java/email-message-operations/save-emails-as-mht-using-aspose-email-java/)
 - [How to extract attachments from msg files using Aspose.Email for Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

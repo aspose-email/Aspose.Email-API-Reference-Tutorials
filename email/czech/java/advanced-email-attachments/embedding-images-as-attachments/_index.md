@@ -55,10 +55,6 @@ url: /cs/java/advanced-email-attachments/embedding-images-as-attachments/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vložit obrázky do e‑mailu pomocí Aspose.Email pro Java
 
 Vkládání obrázků přímo do HTML e‑mailu nejenže zprávu činí profesionálnější, ale také **snižuje velikost přílohy e‑mailu**, protože obrázek se stane součástí těla MIME místo samostatného souboru. V tomto tutoriálu se naučíte, jak **vytvořit e‑mail s obrázkem**, vložit obrázek pomocí reference CID a použít osvědčené tipy k **optimalizaci obrázku pro e‑mail**, aby konečná velikost zůstala výrazně pod běžnými limity schránek.
@@ -188,10 +184,3 @@ A: Přestože neexistuje přísný limit SMTP, většina poskytovatelů doporuč
 - [Správa limitu velikosti e‑mailových příloh s Aspose.Email](/email/java/advanced-email-attachments/managing-large-attachments/)
 - [Vytvoření a odeslání e‑mailových příloh Aspose Email Java](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
 - [Jak extrahovat přílohy ze souborů msg pomocí Aspose.Email pro Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

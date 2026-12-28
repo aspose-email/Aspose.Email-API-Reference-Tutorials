@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email ile Java'da POP3 Performansını Optimize Edin: Çoklu Bağlantı ve Tek Bağlantı Kılavuzu
 
 ## giriiş
@@ -164,11 +159,3 @@ Sonraki adımlar arasında bu optimizasyonların daha büyük sistemlere entegre
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 E-posta alma süreçlerinizi optimize etmek ve performansı artırmak için bugün bu stratejileri uygulamaya çalışın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

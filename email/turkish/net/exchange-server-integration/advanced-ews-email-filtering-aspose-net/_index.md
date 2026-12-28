@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET ile Gelişmiş EWS E-posta Filtrelemede Ustalaşma
 
 ## giriiş
@@ -249,11 +244,3 @@ catch (Exception ex)
 
 ## Çözüm
 Bu eğitim, Aspose.Email for .NET with EWS kullanarak gelişmiş e-posta filtreleme tekniklerini ele aldı. Bu becerilerde ustalaşarak gelen kutunuzu verimli bir şekilde yönetebilir, büyük hacimli e-postaları yönetmede üretkenliğinizi artırabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

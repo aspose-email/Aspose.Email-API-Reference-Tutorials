@@ -7,14 +7,7 @@ weight: 16
 url: /net/email-conversion-and-export/csharp-guide-saving-email-as-mhtml-file/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# Guide - Saving Email as MHTML File
-
 
 ## Introduction to Saving Email as MHTML File
 
@@ -113,11 +106,3 @@ Absolutely! Aspose.Email is designed to cater to the needs of individuals and bu
 ### Are there any licensing fees associated with using Aspose.Email for .NET?
 
 Yes, Aspose.Email is a commercial library. You can find detailed information about licensing and pricing on the [Aspose.Email website](https://www.aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

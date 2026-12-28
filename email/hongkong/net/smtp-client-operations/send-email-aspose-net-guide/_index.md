@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在.NET中使用Aspose.Email以程式設計方式傳送電子郵件：完整指南
 
 ## 介紹
@@ -99,11 +94,3 @@ private static SmtpClient GetSmtpClient()
     // 使用 Gmail 的 SMTP 伺服器詳細資訊進行初始化
     SmtpClient client = new SmtpClient("smtp.gmail.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

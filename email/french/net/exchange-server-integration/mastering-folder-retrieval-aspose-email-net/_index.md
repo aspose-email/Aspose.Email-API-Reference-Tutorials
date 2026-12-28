@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Récupération efficace de dossiers depuis Exchange Server à l'aide d'Aspose.Email pour .NET
 ## Introduction
 Vous souhaitez gérer et récupérer efficacement les informations des dossiers d'un serveur Exchange avec .NET ? Que vous soyez développeur et que vous mainteniez des solutions de messagerie d'entreprise ou que vous cherchiez simplement à optimiser les performances de votre système, la récupération de dossiers avec prise en charge de la pagination peut simplifier votre flux de travail. Dans ce guide, nous allons découvrir comment Aspose.Email pour .NET facilite l'interaction avec les serveurs Microsoft Exchange, en mettant l'accent sur la récupération efficace des informations des dossiers.
@@ -126,11 +121,3 @@ Dans ce tutoriel, vous avez appris à récupérer efficacement les informations 
 - [Essai gratuit](https://releases.aspose.com/email/net/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

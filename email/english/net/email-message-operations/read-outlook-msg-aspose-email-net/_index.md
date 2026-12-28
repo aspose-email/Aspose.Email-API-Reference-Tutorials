@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Read Outlook .msg Files Using Aspose.Email for .NET: A Complete Guide
 
 ## Introduction
@@ -156,11 +151,3 @@ Ready to start? Try out the steps in this guide and see how Aspose.Email transfo
 - **Temporary License**: Request it [here](https://purchase.aspose.com/temporary-license/)
 
 Feel free to reach out on the support forum if you encounter any issues. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

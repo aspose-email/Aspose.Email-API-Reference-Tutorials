@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 建立和管理 Outlook PST 文件
 
 ## 介紹
@@ -177,11 +172,3 @@ Aspose.Email for Java 的 PST 管理功能可以在各種實際場景中利用�
 - **免費試用**： [Aspose 免費試用](https://releases.aspose.com/email/java/)
 - **臨時執照**： [Aspose臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援論壇**： [Aspose 電子郵件支持](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

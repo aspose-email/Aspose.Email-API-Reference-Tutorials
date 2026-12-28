@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn đầy đủ về cách quản lý máy chủ IMAP với Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -71,11 +66,3 @@ using Aspose.Email.Clients.Imap;
 // Tạo ImapClient với thông tin chi tiết về máy chủ của bạn.
 ImapClient client = new ImapClient("your.imapserver.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook .msg fájlok olvasása az Aspose.Email for .NET használatával: Teljes körű útmutató
 
 ## Bevezetés
@@ -151,11 +146,3 @@ Készen állsz a kezdésre? Próbáld ki az útmutató lépéseit, és nézd meg
 - **Ideiglenes engedély**Kérd meg [itt](https://purchase.aspose.com/temporary-license/)
 
 Ha bármilyen problémába ütközöl, nyugodtan keress minket a támogató fórumon. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

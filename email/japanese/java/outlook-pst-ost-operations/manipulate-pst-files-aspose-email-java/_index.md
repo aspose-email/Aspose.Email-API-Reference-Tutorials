@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して PST ファイルを操作する
 
 ## 導入
@@ -177,11 +172,3 @@ A: 小さなバッチで処理し、適切なリソース管理を行ってパ�
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/email/10)
 
 Aspose.Email ライブラリを活用することで、Java で PST ファイルを効率的に管理できます。これらの強力な機能を今すぐ試して、アプリケーションに統合しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

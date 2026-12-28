@@ -85,11 +85,6 @@ url: /zh-hant/java/calendar-appointments/java-aspose-email-paginated-appointment
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Java 中使用 Aspose.Email 分頁約會
 
 ## 簡介
@@ -350,11 +345,3 @@ while (!pagedAppointmentCol.getLastPage()) {
 - [使用 Aspose.Email Java 分頁 Exchange 子資料夾：高效指南](/email/java/exchange-server-integration/paginate-exchange-subfolders-aspose-email-java/)
 - [使用 Aspose.Email for Java 管理 Exchange 約會：完整指南](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
 - [使用 Aspose.Email 建立 Exchange 行事曆 Java：完整指南](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

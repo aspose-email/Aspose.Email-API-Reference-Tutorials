@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập cờ theo dõi trên tin nhắn MAPI bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -172,11 +167,3 @@ A5: Khám phá các tính năng bổ sung như tệp đính kèm email, hỗ tr�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Bằng cách làm theo hướng dẫn này, bạn có thể nâng cao các ứng dụng email của mình với khả năng theo dõi mạnh mẽ bằng cách sử dụng Aspose.Email cho .NET. Hãy thử triển khai các bước này trong dự án tiếp theo của bạn để tận mắt chứng kiến những lợi ích!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

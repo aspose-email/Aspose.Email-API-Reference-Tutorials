@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML-geformatteerde e-mails maken met Aspose.Email
-
 
 ## Invoering
 
@@ -128,13 +121,3 @@ Ja, Aspose.Email voor Java is geschikt voor het maken van zowel eenvoudige als c
 Aspose.Email voor Java biedt functies voor het verwerken van meldingen over de bezorgstatus van e-mails (DSN's) en het volgen van e-mailbezorging. U kunt logica implementeren om geopende e-mails, bounces en andere bezorgingsgerelateerde gebeurtenissen bij te houden.
 ### Waar kan ik aanvullende bronnen en documentatie vinden voor Aspose.Email voor Java?
 Uitgebreide documentatie, tutorials en voorbeelden vindt u op de documentatiepagina van Aspose.Email voor Java API: [Aspose.Email voor Java API-documentatie](https://reference.aspose.com/email/java/)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

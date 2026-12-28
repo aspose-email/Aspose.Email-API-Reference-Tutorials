@@ -65,10 +65,6 @@ url: /zh-hant/java/attachments-handling/extract-email-attachments-pst-aspose-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中從 Outlook PST 提取附件
 
 ## 簡介
@@ -253,11 +249,3 @@ A: 當然可以。將程式碼打包成 JAR，設定 cron 工作，並確保伺�
 - [有效載入與處理 Outlook PST 檔案的 Aspose.Email for Java 教學](/email/java/outlook-pst-ost-operations/aspose-email-java-outlook-pst-processing/)
 - [如何使用 Aspose.Email for Java 提取 Outlook PST 訊息：完整指南](/email/java/outlook-pst-ost-operations/extract-outlook-pst-messages-aspose-email-java/)
 - [使用 Aspose.Email for Java 操作 PST 檔案：全面指南](/email/java/outlook-pst-ost-operations/manipulate-pst-files-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

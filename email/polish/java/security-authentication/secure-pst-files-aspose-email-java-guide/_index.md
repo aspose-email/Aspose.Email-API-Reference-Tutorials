@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bezpieczne pliki PST przy użyciu Aspose.Email dla Java: Podręcznik programisty
 
 ## Wstęp
@@ -214,11 +209,3 @@ Oto kilka scenariuszy z życia wziętych, w których te funkcje mogą zostać za
 3. **Prywatność użytkownika**:Umożliwienie użytkownikom ustawiania haseł w ich osobistych plikach PST zwiększa prywatność i bezpieczeństwo przed nieautoryzowanym dostępem.
 
 W tym przewodniku znajdziesz niezbędne narzędzia, które pomogą Ci skutecznie zarządzać bezpieczeństwem plików PST przy użyciu Aspose.Email for Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

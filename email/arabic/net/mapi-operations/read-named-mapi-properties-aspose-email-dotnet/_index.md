@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية قراءة خصائص MAPI المسماة باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -158,11 +153,3 @@ emailLicense.SetLicense("Aspose.Total.lic");
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 بإتقان تقنية قراءة خصائص MAPI المُسمّاة، أصبحتَ الآن مُجهّزًا للتعامل مع مهام معالجة البريد الإلكتروني المُعقّدة بكفاءة. برمجة مُمتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

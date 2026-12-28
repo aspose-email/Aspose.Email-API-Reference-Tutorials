@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mã hóa Email trong .NET với Aspose.Email: Hướng dẫn toàn diện dành cho nhà phát triển
 
 ## Giới thiệu
@@ -171,11 +166,3 @@ Bạn đã sẵn sàng bảo mật email của mình chưa? Hãy thử triển k
 - **Dùng thử miễn phí:** [Dùng thử miễn phí Aspose](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời:** [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

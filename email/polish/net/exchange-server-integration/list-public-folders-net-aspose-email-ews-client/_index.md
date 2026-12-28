@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wyświetlić listę folderów publicznych w .NET przy użyciu klienta EWS Aspose.Email
 
 ## Wstęp
@@ -175,11 +170,3 @@ Gotowy do wdrożenia tych rozwiązań? Wypróbuj kod w swoim systemie i odkryj d
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
 
 Zacznij z łatwością zarządzać swoimi folderami publicznymi za pomocą Aspose.Email dla .NET i zwiększ swoją produktywność już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

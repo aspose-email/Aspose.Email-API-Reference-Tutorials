@@ -74,11 +74,6 @@ url: /ru/java/attachments-handling/build-send-emails-attachments-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Отправка HTML‑письма Java с вложениями с помощью Aspose.Email
 
 ## Введение
@@ -283,11 +278,3 @@ Aspose.Email for Java проявляет себя во многих реальн
 - [Как отправлять письма с помощью Aspose.Email в Java: Полное руководство по операциям SMTP‑клиента](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [Мастерство Aspose.Email Java: Установка пользовательских заголовков письма и отправка писем через SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [Как извлекать вложения из сообщений электронной почты с помощью Aspose.Email for Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

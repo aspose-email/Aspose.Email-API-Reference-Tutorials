@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 建立和管理 Outlook 便箋
 
 ## 介紹
@@ -193,11 +188,3 @@ MapiNote note2 = (MapiNote) note.toMapiMessageItem();
 - **免費試用**：從以下位置無限制下載並測試該庫 [Aspose 免費試用](https://releases.aspose.com/email/java/)
 - **臨時執照**申請臨時駕照 [Aspose 的許可頁面](https://purchase.aspose.com/temporary-license/)
 - **支援**：加入討論或尋求協助 [Aspose 論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

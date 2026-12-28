@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ดึงอีเมลอย่างปลอดภัยด้วยไคลเอนต์ .NET IMAP โดยใช้ Aspose.Email
 
 ## การแนะนำ
@@ -170,11 +165,3 @@ catch (Exception ex)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 ใช้พลังของ Aspose.Email สำหรับ .NET และปฏิวัติวิธีการจัดการการสื่อสารผ่านอีเมลในแอปพลิเคชันของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

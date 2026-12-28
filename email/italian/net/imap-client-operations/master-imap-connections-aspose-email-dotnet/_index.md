@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestisci connessioni e query IMAP con Aspose.Email per .NET
 
 ## Introduzione
@@ -233,11 +228,3 @@ A: Sì, dopo aver recuperato i messaggi, utilizzare il `DownloadAttachment()` me
 - **Scarica la libreria**: [Comunicati stampa di Aspose](https://releases.aspose.com/email/net/)
 - **Acquista licenza**: [Acquista Aspose.Email](https://purchase.aspose.com/buy)
 - **Prova gratuita e licenza temporanea**: [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

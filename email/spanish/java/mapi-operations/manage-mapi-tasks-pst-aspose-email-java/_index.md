@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Administrar tareas MAPI en PST con Aspose.Email para Java
 
 Gestionar eficientemente las tareas MAPI de Microsoft Outlook es crucial tanto para la productividad personal como para el éxito de los proyectos corporativos. Esta guía completa le guiará en la creación y gestión de tareas MAPI con la potente biblioteca Aspose.Email para Java.
@@ -178,11 +173,3 @@ Siguiendo esta guía, ha aprendido a crear y administrar tareas MAPI en un archi
 - [Prueba gratuita](https://releases.aspose.com/email/java/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

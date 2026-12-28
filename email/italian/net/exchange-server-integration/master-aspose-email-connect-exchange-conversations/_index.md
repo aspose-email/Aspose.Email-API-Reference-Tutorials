@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Email .NET: Connessione e gestione delle conversazioni di Exchange Server
 
 ## Introduzione
@@ -160,11 +155,3 @@ In questo tutorial, hai imparato come utilizzare Aspose.Email per .NET per conne
 - [Forum di supporto Aspose](https://forum.aspose.com/c/email/10)
 
 Con questo tutorial, sarai pronto a migliorare il tuo processo di gestione delle email utilizzando Aspose.Email per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

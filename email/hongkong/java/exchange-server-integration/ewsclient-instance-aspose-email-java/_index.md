@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 建立 EWSClient 實例
 ## 介紹
 駕馭電子郵件自動化領域可能充滿挑戰，尤其是在處理 Exchange Web 服務 (EWS) 時。無論您是管理大型企業的電子郵件還是整合第三方服務，建立穩固的連線都至關重要。本教學將指導您使用 Aspose.Email for Java 設定 EWSClient 實例，從而實現無縫整合和增強功能。
@@ -105,11 +100,3 @@ IEWSClient client = EWSClient.getEWSClient(
 - [免費試用優惠](https://releases.aspose.com/email/java/)
 - [臨時許可證申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose 社區支持](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

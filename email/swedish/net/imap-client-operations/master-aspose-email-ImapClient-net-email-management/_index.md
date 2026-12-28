@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra e-posthantering i .NET med Aspose.Email: En omfattande ImapClient-guide
 
 ## Introduktion
@@ -163,11 +158,3 @@ Aspose erbjuder omfattande dokumentation och ett communityforum för felsökning
 ## Resurser
 - **Dokumentation**: [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/)
 - **Ladda ner**: [Aspose.Email-utgåvor](https://releases.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

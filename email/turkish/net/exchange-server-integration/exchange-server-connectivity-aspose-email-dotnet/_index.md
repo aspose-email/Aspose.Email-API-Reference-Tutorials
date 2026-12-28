@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile Exchange Server Bağlantısında Ustalaşma: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -78,11 +73,3 @@ public static void ConnectToExchangeServer()
     // Kimlik bilgileri ve URI ile bir ExchangeClient örneği oluşturun
     ExchangeClient client = new ExchangeClient("http://ex07sp1/exchange/Yönetici\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

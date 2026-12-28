@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแยกไฟล์แนบจากอีเมล - คำแนะนำ C#
-
 
 ## บทนำสู่การแยกไฟล์แนบจากอีเมล - คำแนะนำการใช้ Aspose.Email สำหรับ .NET ด้วย C#
 
@@ -122,11 +115,3 @@ Aspose.Email รองรับ .NET Framework และ .NET Core
 ### ฉันสามารถหาข้อมูลเพิ่มเติมเกี่ยวกับ Aspose.Email ได้จากที่ใด
 
 สำหรับเอกสารรายละเอียดและตัวอย่าง โปรดดูที่ [เอกสารประกอบ Aspose.Email](https://reference-aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

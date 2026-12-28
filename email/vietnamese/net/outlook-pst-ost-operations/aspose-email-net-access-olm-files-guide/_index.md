@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Truy cập và đọc các tệp OLM bằng Aspose.Email .NET: Hướng dẫn đầy đủ cho các nhà phát triển
 
 ## Giới thiệu
@@ -161,11 +156,3 @@ A5: Sử dụng NuGet Package Manager trong IDE của bạn hoặc chạy `dotne
 - **Dùng thử miễn phí**: [Dùng thử Aspose Email miễn phí](https://releases.aspose.com/email/net/)
 - **Yêu cầu cấp giấy phép tạm thời**: [Nhận giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ**: [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

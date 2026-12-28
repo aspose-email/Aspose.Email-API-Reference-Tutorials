@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skickar massutskickade e-postmeddelanden med Aspose.Email och SMTP i C#
 
 Att skicka massutskick av e-post effektivt kan vara revolutionerande för både företag, marknadsförare och utvecklare. Oavsett om du kontaktar kunder, skickar nyhetsbrev eller hanterar kommunikation i stor skala kan rätt verktyg göra hela skillnaden. Den här handledningen guidar dig genom att använda Aspose.Email för .NET för att skicka flera e-postmeddelanden samtidigt med en SMTP-klient.
@@ -199,11 +194,3 @@ Absolut. Aspose.Email är kompatibel med olika .NET-miljöer, inklusive Azure.
 - **Supportforum**: [Aspose e-postsupport](https://forum.aspose.com/c/email/10)
 
 Genom att följa den här handledningen är du nu rustad att implementera robusta massutskickslösningar med Aspose.Email för .NET. Lycka till med e-posten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

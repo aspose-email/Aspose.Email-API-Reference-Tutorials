@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Truy xuất tóm tắt email hiệu quả bằng Aspose.Email cho .NET và POP3
 
 ## Giới thiệu
@@ -155,11 +150,3 @@ Bạn đã học cách lấy tóm tắt email bằng cách sử dụng máy khá
 - [Nhận bản dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Nộp đơn xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

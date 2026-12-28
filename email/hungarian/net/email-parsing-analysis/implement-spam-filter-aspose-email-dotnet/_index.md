@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bayes-féle spamszűrő megvalósítása Aspose.Email .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -221,11 +216,3 @@ Fontolja meg az adathalmaz bővítését változatosabb mintákkal a modell pont
 
 **5. kérdés: Milyen gyakran kell frissítenem a spamszűrő adatbázisomat?**
 A rendszeres frissítések biztosítják, hogy a szűrő alkalmazkodjon az új típusú spamekhez, és idővel megőrizze hatékonyságát.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

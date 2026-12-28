@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP kliens inicializálásának és konfigurálásának elsajátítása Aspose.Email .NET segítségével
 
 ## Bevezetés
@@ -35,7 +30,6 @@ Ahhoz, hogy hatékonyan tudd követni ezt az oktatóanyagot, győződj meg néh�
 - Egy IMAP-kiszolgáló futó példánya (pl. Gmail, Outlook).
 - Megfelelő hozzáférési adatok az Aspose.Email-lel használni kívánt e-mail fiókhoz.
   
-
 ### Ismereti előfeltételek
 - C# és .NET programozási alapismeretek.
 - Ismeri az e-mail protokollokat, különösen az IMAP-ot.
@@ -158,11 +152,3 @@ A5: Gyakori felhasználási módok közé tartozik az e-mail-szűrés, az automa
 - **Ingyenes próbaverzió**: [Ingyenes próbaverzió indítása](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

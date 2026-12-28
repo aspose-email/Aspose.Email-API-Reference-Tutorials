@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer et gérer des entrées de journal MAPI avec Aspose.Email pour Java
 
 La gestion programmatique des tâches liées aux e-mails peut s'avérer complexe, notamment lorsqu'il s'agit de fonctionnalités complexes comme la création et la gestion d'entrées de journal dans un fichier PST. Ce tutoriel vous guidera dans l'utilisation de la bibliothèque Aspose.Email en Java pour créer et gérer efficacement des entrées de journal MAPI et des pièces jointes. En exploitant Aspose.Email pour Java, vous rationaliserez vos processus de gestion des e-mails.
@@ -195,11 +190,3 @@ Envisagez d’explorer d’autres fonctionnalités d’Aspose.Email, telles que 
 - **Licence d'achat**: [Acheter Aspose.Email](https://purchase.aspose.com/buy)
 - **Essai gratuit**: [Licence temporaire d'évaluation](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Forum de messagerie Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

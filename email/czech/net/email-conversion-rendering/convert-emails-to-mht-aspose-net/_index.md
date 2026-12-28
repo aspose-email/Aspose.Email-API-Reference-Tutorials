@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod e-mailů do souborů MHT pomocí Aspose.Email .NET: Komplexní průvodce
 
 KATEGORIE NÁVODŮ: Konverze a vykreslování e-mailů
@@ -205,11 +200,3 @@ A: Upravit `MhtFormatOptions` vyloučit záhlaví podle potřeby.
 - **Podpora**: [E-mailové fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Experimentujte s těmito funkcemi a zjistěte, jak vám mohou zefektivnit procesy zpracování e-mailů. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí správy Exchange Serveru s Aspose.Email pro Javu
 ## Zavedení
 V dnešním rychle se měnícím obchodním prostředí je efektivní správa e-mailů klíčová. Ať už jste IT profesionál v podniku nebo vývojář, který chce automatizovat pracovní postupy, připojení k serveru Exchange může výrazně zefektivnit vaše operace. Tato komplexní příručka vás provede používáním Aspose.Email pro Javu k připojení a správě vašeho serveru Microsoft Exchange.
@@ -180,11 +175,3 @@ Další kroky zahrnují prozkoumání pokročilejších funkcí knihovny Aspose.
    - Pro plnou funkčnost bez omezení je nutný platný nákup nebo dočasná licence.
 4. **Je Java 16 striktním požadavkem?**
    - I když se to doporučuje, ověřte si kompatibilitu s vaší verzí JDK.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

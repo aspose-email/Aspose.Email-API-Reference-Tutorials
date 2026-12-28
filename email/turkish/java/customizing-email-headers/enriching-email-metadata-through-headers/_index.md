@@ -15,12 +15,6 @@ url: /tr/java/customizing-email-headers/enriching-email-metadata-through-headers
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email ile Başlıklar Kullanarak E-posta Metaverisini Zenginleştirme
 
 ## Aspose.Email ile Başlıklar Kullanarak E-posta Metaverisini Zenginleştirmeye Giriş
@@ -124,11 +118,3 @@ Aspose.Email for Java ile **başlık eklemeyi** öğrenerek, e-posta metaverisin
 **Son Güncelleme:** 2026-04-02  
 **Test Edilen:** Aspose.Email for Java 24.12  
 **Yazar:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके MAPI संदेशों में वोटिंग विकल्प कैसे सेट करें
 
 ## परिचय
@@ -169,11 +164,3 @@ CRM प्लेटफॉर्म जैसे अन्य प्रणाल�
 - **मुफ्त परीक्षण**: [शुरू हो जाओ](https://releases.aspose.com/email/net/)
 - **अस्थायी लाइसेंस**: [यहां आवेदन करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [सामुदायिक मंच](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

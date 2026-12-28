@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер создания и управления контактами Outlook с помощью Aspose.Email для Java: подробное руководство
 
 ## Введение
@@ -165,11 +160,3 @@ contact.save(dataDir + "V30.vcf", opt);
    - Перед созданием каких-либо объектов убедитесь, что путь к файлу лицензии указан правильно и что он был применен.
 4. **Как обрабатывать исключения при сохранении контактов?**
    - Оберните операцию сохранения в блок try-catch для управления `IOException` или другие связанные исключения.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

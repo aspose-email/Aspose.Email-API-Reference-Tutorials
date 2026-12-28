@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # सुरक्षित SMTP अग्रेषण और ईमेल स्वचालन के लिए Aspose.Email .NET में महारत हासिल करना
 
 ## परिचय
@@ -170,11 +165,3 @@ private static void SetupSecurityOptions(SmtpClient client)
 - **खरीदना**: [Aspose.Email खरीदें](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: [Aspose सामुदायिक मंच](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

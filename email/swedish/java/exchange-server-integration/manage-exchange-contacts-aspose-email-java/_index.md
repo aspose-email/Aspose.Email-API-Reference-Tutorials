@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man ansluter och hanterar Exchange-kontakter med Aspose.Email för Java
 
 ## Introduktion
@@ -163,11 +158,3 @@ Grattis! Du har lärt dig hur du ansluter till en Exchange Server, skapar underm
 - **Stöd:** [Aspose-forum](https://forum.aspose.com/c/email/10)
 
 Utforska dessa resurser för att utöka din förståelse och dina förmågor med Aspose.Email för Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

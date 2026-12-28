@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # TNEF mellékletek kezelése .NET-ben: Átfogó útmutató az Aspose.Email használatához
 
 ## Bevezetés
@@ -188,11 +183,3 @@ V5: A jelenlegi implementáció a képfájlok frissítésére összpontosít. Ki
 - **Dokumentáció**: [Aspose Email .NET-hez](https://reference.aspose.com/email/net/)
 - **Letöltési könyvtár**: [Aspose kiadások](https://releases.aspose.com/email/net/)
 - **Licenc vásárlása**: [Aspose vásárlás](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

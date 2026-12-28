@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghubungkan dan Mencantumkan Pesan dari Exchange Server Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -157,11 +152,3 @@ Cobalah menerapkan solusi ini pada proyek Anda berikutnya!
 - **Lisensi Sementara:** Dapatkan lisensi sementara dari [Akuisisi Lisensi](https://purchase.aspose.com/temporary-license/)
 
 Panduan ini membantu mengintegrasikan Aspose.Email ke dalam aplikasi Java Anda, memanfaatkan fitur-fiturnya yang canggih untuk mengelola dan memproses email di server Exchange. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

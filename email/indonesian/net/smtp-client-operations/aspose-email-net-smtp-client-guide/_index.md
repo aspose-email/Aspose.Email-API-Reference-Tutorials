@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Mengirim Email Menggunakan Aspose.Email .NET: Panduan Klien SMTP yang Komprehensif
 
 Di dunia digital saat ini, mengotomatiskan komunikasi email sangat penting bagi bisnis dan pengembang. Penanganan email yang efisien dapat menghemat waktu dan meningkatkan produktivitas. Tutorial ini memandu Anda dalam membuat dan mengirim email menggunakan kemampuan Aspose.Email .NET yang canggih dengan pengaturan klien SMTP.
@@ -165,11 +160,3 @@ Tentu saja. Gunakan `message.To.Add()` untuk setiap alamat penerima.
 - **Forum Dukungan**: [Dukungan Aspose.Email](https://forum.aspose.com/c/email/10)
 
 Pelajari Aspose.Email untuk .NET hari ini dan sederhanakan proses komunikasi email Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

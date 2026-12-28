@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용하여 사서함 정보를 연결하고 검색하는 방법
 
 ## 소개
@@ -156,11 +151,3 @@ Aspose.Email for .NET을 사용하여 Exchange 웹 서비스에 연결하고 중
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
 
 지금 당장 Aspose.Email .NET으로 이메일 관리 솔루션 구현을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

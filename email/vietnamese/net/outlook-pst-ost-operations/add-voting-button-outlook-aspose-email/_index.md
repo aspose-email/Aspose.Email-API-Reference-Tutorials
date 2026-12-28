@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thêm nút bỏ phiếu vào email Outlook bằng Aspose.Email .NET
 
 ## Giới thiệu
@@ -165,11 +160,3 @@ Bạn đã sẵn sàng áp dụng điều này vào dự án của mình chưa? 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Với những tài nguyên này và các kỹ năng mới, bạn đã được trang bị đầy đủ để nâng cao khả năng giao tiếp qua email bằng Aspose.Email cho .NET. Chúc bạn lập trình vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

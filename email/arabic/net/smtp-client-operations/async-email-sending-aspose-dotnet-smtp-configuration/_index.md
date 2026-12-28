@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تنفيذ إرسال البريد الإلكتروني غير المتزامن باستخدام Aspose.Email .NET وتكوين SMTP
 
 ## مقدمة
@@ -202,11 +197,3 @@ static AsyncCallback Callback = delegate(IAsyncResult ar)
 - **منتدى الدعم**: [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
 
 باتباع هذا الدليل الشامل، يمكنك تنفيذ إرسال البريد الإلكتروني غير المتزامن بفعالية في تطبيقات .NET باستخدام Aspose.Email. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

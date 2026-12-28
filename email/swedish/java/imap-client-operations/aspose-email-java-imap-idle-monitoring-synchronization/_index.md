@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra IMAP-inaktivövervakning i Java med Aspose.Email
 
 ## Introduktion
@@ -186,11 +181,3 @@ Du har nu bemästrat konfigurationen av IMAP-övervakning vid inaktivitet och e-
 - Utforska integrationsmöjligheter med andra system eller tjänster.
 
 Redo att ta dina Java-applikationer till nästa nivå? Implementera dessa lösningar idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,11 +66,6 @@ url: /vi/java/calendar-appointments/create-save-calendar-items-aspose-email-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Tạo Mục Lịch Java Sử Dụng Aspose.Email
 
 Trong các ứng dụng doanh nghiệp hiện đại, tự động hóa lời mời họp và các mục lịch giúp tiết kiệm vô số giờ. Hướng dẫn này cho thấy **cách tạo calendar item java** với Aspose.Email, bao gồm mọi thứ từ khởi tạo đối tượng đến lưu một cuộc hẹn dưới dạng tệp *.ics*, thêm nhắc nhở trực quan và âm thanh, và trích xuất trạng thái người nhận từ các tin nhắn MAPI. Khi hoàn thành, bạn sẽ có thể nhúng chức năng lịch đầy đủ tính năng trực tiếp vào các dịch vụ Java của mình.
@@ -211,12 +206,3 @@ A: Lên tới **2 GB** mỗi tệp mà không giảm hiệu năng, nhờ các 
 - [Quản lý chia sẻ lịch - Hướng dẫn Aspose.Email cho Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [Cách trích xuất mục lịch Outlook sang ICS bằng Aspose.Email cho Java](/email/java/calendar-appointments/extract-outlook-calendar-to-ics-aspose-email-java/)
 - [Cách đọc nhiều sự kiện lịch từ tệp ICS bằng Aspose.Email trong Java](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

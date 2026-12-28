@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheer Google Agenda-afspraken met Aspose.Email voor .NET
 
 ## Invoering
@@ -173,11 +168,3 @@ Voor verdere informatie kunt u de volgende bronnen raadplegen:
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Na het volgen van deze tutorial bent u nu in staat om effectief afspraken in Google Agenda te beheren met Aspose.Email voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

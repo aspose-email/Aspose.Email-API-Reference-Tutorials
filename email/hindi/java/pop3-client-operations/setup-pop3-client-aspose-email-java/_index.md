@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email लाइब्रेरी का उपयोग करके Java में POP3 क्लाइंट कैसे सेट करें
 
 ## परिचय
@@ -160,11 +155,3 @@ Aspose.Email का उपयोग करते समय प्रदर्श
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 
 इन संसाधनों के साथ, आप Aspose.Email का उपयोग करके अपने जावा अनुप्रयोगों में ईमेल हैंडलिंग को एकीकृत और अनुकूलित करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

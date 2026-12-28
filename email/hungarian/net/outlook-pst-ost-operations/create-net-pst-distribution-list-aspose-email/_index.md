@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET PST terjesztési lista létrehozása az Aspose.Email használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -150,11 +145,3 @@ A: Győződjön meg arról, hogy a rendszere megfelel az Aspose.Email által meg
 - **Támogatás**Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/email/10) további segítségért.
 
 Ezzel az útmutatóval felkészült leszel arra, hogy PST terjesztési listákat valósíts meg az Aspose.Email for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

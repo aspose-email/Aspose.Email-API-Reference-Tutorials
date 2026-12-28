@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Email का उपयोग करके Outlook नोट्स बनाएं और प्रबंधित करें
 
 ## परिचय
@@ -193,11 +188,3 @@ Aspose.Email के साथ काम करते समय, प्रदर�
 - **मुफ्त परीक्षण**बिना किसी सीमा के लाइब्रेरी को डाउनलोड करें और उसका परीक्षण करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/email/java/)
 - **अस्थायी लाइसेंस**: अस्थायी लाइसेंस के लिए आवेदन करें [Aspose का लाइसेंसिंग पृष्ठ](https://purchase.aspose.com/temporary-license/)
 - **सहायता**: चर्चा में शामिल हों या मदद लें [एस्पोज फोरम](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

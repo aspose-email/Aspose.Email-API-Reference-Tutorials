@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ईमेल डेटा प्रोसेसिंग के लिए Aspose.Email .NET का उपयोग करके HTML बॉडी टेक्स्ट को सादे टेक्स्ट के रूप में निकालें
 
 ## परिचय
@@ -149,11 +144,3 @@ Aspose.Email का उपयोग करते समय प्रदर्श
 - **सहायता:** [एस्पोज फोरम](https://forum.aspose.com/c/email/10)
 
 आज ही Aspose.Email .NET के साथ अपनी यात्रा शुरू करें और अपने ईमेल प्रसंस्करण कार्यों को सुव्यवस्थित करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

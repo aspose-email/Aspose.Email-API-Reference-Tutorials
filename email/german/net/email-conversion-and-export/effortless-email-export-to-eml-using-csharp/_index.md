@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Müheloser E-Mail-Export nach EML mit C#
-
 
 In diesem Tutorial erfahren Sie, wie Sie E-Mail-Nachrichten mit C# und Aspose.Email für .NET in das EML-Format exportieren. EML-Dateien werden häufig zum Speichern und Archivieren von E-Mail-Nachrichten verwendet, was diesen Prozess für verschiedene Anwendungen unverzichtbar macht.
 
@@ -99,11 +92,3 @@ Der Export von E-Mail-Nachrichten ins EML-Format mit C# und Aspose.Email für .N
 
 ### 5. Wo erhalte ich Support für Aspose.Email?
    Für Support und Community-Hilfe besuchen Sie die [Aspose.Email-Forum](https://forum.aspose.com/c/email/12).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

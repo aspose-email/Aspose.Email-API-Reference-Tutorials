@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ตั้งค่าคุณสมบัติ MAPI หลายรายการใน Java ด้วย Aspose อีเมล: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -294,11 +289,3 @@
 ## บทสรุป
 
 คู่มือนี้ให้แนวทางที่ครอบคลุมในการจัดการคุณสมบัติต่างๆ ในข้อความ MAPI โดยใช้ Aspose.Email สำหรับ Java เมื่อทำตามขั้นตอนเหล่านี้ คุณจะสามารถจัดเก็บและจัดการประเภทข้อมูลต่างๆ ภายในแอปพลิเคชันของคุณได้อย่างมีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

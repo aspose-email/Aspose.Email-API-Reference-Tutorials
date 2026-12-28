@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 連線和附加電子郵件
 
 ## 介紹
@@ -189,11 +184,3 @@ finally
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 探索這些資源以加深您的理解並最大限度地發揮 Aspose.Email 在您的 .NET 應用程式中的潛力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

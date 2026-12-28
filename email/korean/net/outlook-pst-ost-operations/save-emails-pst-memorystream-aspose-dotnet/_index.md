@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 .NET에서 PST 파일의 이메일을 MemoryStream에 저장하는 방법
 ## 소개
 PST 파일에서 이메일을 디스크에 저장하지 않고 추출하면 데이터 보관 및 처리가 크게 간소화됩니다. 이 튜토리얼에서는 Aspose.Email for .NET을 사용하여 메시지를 디스크에 직접 저장하는 방법을 보여줍니다. `MemoryStream`효율성과 유연성이 모두 향상됩니다.
@@ -135,11 +130,3 @@ PST 파일에서 이메일을 저장하는 방법을 알아보았습니다. `Mem
 - [무료 체험](https://releases.aspose.com/email/net/)
 - [임시 면허 요청](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

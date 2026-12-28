@@ -50,12 +50,6 @@ url: /el/java/advanced-email-attachments/using-aspose-email-for-document-attachm
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να Στείλετε Email Java με Συνημμένα χρησιμοποιώντας το Aspose.Email
 
 Σε αυτό το μάθημα θα μάθετε **πώς να στείλετε email java** με ένα ή περισσότερα συνημμένα έγγραφα χρησιμοποιώντας τη δυνατότητα της βιβλιοθήκης Aspose.Email for Java. Είτε δημιουργείτε ένα αυτοματοποιημένο σύστημα ειδοποιήσεων, ένα εργαλείο μαζικής αποστολής, είτε μια υπηρεσία αναφορών, η διαχείριση συνημμένων είναι συχνή απαίτηση, και το Aspose.Email το κάνει απλό και αξιόπιστο.
@@ -189,11 +183,3 @@ public class ExtractAttachments {
 - [Πώς να Στείλετε Email με Συνημμένα Χρησιμοποιώντας το Aspose.Email για Java](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
 - [Εξαγωγή συνημμένων από email χρησιμοποιώντας το Aspose.Email για Java](/email/java/advanced-email-attachments/)
 - [Κατακτήστε τη Διαχείριση Email σε Java με το Aspose.Email: Δημιουργία και Αποθήκευση Emails Εύκολα](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

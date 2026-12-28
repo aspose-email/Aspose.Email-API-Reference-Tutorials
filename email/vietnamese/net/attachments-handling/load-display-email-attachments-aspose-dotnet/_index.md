@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải và hiển thị tệp đính kèm email bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -136,11 +131,3 @@ Trong hướng dẫn này, bạn đã học cách tải tin nhắn email và hi�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Khám phá các tài nguyên này để nâng cao hơn nữa kiến thức và khả năng của bạn với Aspose.Email cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

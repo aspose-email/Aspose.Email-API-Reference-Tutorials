@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 實作 IMAP 備份：開發人員指南
 
 ## 介紹
@@ -218,11 +213,3 @@ imapClient.Backup(folderInfos, dataDir + "/YOUR_OUTPUT_DIRECTORY/ImapBackup.pst"
 - **支援論壇：** [Aspose 電子郵件支持](https://forum.aspose.com/c/email/10)
 
 立即開始在您的 .NET 應用程式中實現這些強大的電子郵件管理功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

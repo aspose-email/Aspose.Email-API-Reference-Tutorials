@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 連線到 Microsoft Exchange Server
 
 ## 介紹
@@ -178,11 +173,3 @@ A5：是的，Aspose.Email 支援多種協議，如 IMAP、POP3 和 SMTP，以�
 - **免費試用**： [Aspose Email 免費試用](https://releases.aspose.com/email/net/)
 - **臨時執照**： [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 論壇 - 電子郵件部分](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

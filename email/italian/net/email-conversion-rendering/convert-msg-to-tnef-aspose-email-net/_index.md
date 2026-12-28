@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come convertire un messaggio di posta elettronica multiparte MSG in TNEF utilizzando Aspose.Email .NET
 
 ## Introduzione
@@ -163,11 +158,3 @@ Pronti per iniziare l'implementazione? Approfondite l'argomento [Documentazione 
 - **Licenza temporanea**: [Richiedi la licenza temporanea](https://purchase.aspose.com/temporary-license/)
 
 Intraprendi oggi stesso il tuo percorso per padroneggiare le conversioni e-mail e migliorare l'interoperabilità del tuo sistema!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

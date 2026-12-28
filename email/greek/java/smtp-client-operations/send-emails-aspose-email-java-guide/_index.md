@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πλήρης οδηγός για την αποστολή email με το Aspose.Email Java
 
 Στον σημερινό ψηφιακό κόσμο, η αυτοματοποίηση της επικοινωνίας μέσω email είναι απαραίτητη για τις επιχειρήσεις που στοχεύουν στη βελτιστοποίηση διαδικασιών όπως οι ειδοποιήσεις χρηστών ή τα ενημερωτικά δελτία. Η βιβλιοθήκη Aspose.Email σε Java απλοποιεί την ενσωμάτωση αυτής της λειτουργικότητας στις εφαρμογές σας. Αυτός ο ολοκληρωμένος οδηγός θα σας καθοδηγήσει στη ρύθμιση και τη διαμόρφωση του Aspose.Email για Java για την αποστολή email μέσω SMTP.
@@ -159,11 +154,3 @@ try {
 - [Δωρεάν δοκιμαστική έκδοση](https://releases.aspose.com/email/java/)
 - [Απόκτηση Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

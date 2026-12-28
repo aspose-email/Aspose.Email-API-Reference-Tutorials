@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Email Java cho các tệp MBOX: Đọc và ghi hiệu quả trong các ứng dụng của bạn
 
 ## Giới thiệu
@@ -201,11 +196,3 @@ Bạn đã sẵn sàng đưa việc xử lý email Java của mình lên một t
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Khám phá các tài nguyên này để hiểu sâu hơn và nâng cao khả năng xử lý email Java của bạn với Aspose.Email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

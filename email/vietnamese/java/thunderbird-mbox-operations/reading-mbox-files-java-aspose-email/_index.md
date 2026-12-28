@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách đọc tệp MBOX trong Java bằng Aspose.Email
 
 Trong thế giới kỹ thuật số ngày nay, việc quản lý dữ liệu email là rất quan trọng đối với các doanh nghiệp và nhà phát triển. Một thách thức phổ biến là truy cập email được lưu trữ trong các tệp MBOX—một định dạng phổ biến để lưu trữ tin nhắn. Hướng dẫn toàn diện này sẽ chỉ cho bạn cách đọc các tệp MBOX bằng cách sử dụng **Aspose.Email cho Java** thư viện.
@@ -137,11 +132,3 @@ Hãy cân nhắc khám phá thêm các tính năng nâng cao hơn của Aspose.E
 - [Dùng thử miễn phí](https://releases.aspose.com/email/java/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

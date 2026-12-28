@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Truy cập & Cấu hình Đường dẫn Hộp thư với Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -164,11 +159,3 @@ Bây giờ bạn đã biết cách truy cập hộp thư khác bằng EWS và c�
 - **Diễn đàn hỗ trợ:** [Cộng đồng Aspose](https://forum.aspose.com/c/email/10)
 
 Khám phá các tài nguyên này để hiểu sâu hơn và triển khai Aspose.Email cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

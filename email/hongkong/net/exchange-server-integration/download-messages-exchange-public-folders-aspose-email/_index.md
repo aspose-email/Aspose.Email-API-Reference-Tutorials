@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 從 Exchange 公用資料夾下載郵件：綜合指南
 
 ## 介紹
@@ -173,11 +168,3 @@ if (publicFolder.ChildFolderCount > 0)
 - **臨時執照**： [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 論壇支持](https://forum.aspose.com/c/email/10)
 透過遵循這份全面的指南，您將能夠使用 Aspose.Email for .NET 實作並擴充從 Exchange 公用資料夾下載郵件的功能。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

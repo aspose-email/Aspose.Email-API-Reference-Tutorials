@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して電子メールに TNEF 添付ファイルを追加する方法
 
 ## 導入
@@ -144,11 +139,3 @@ Aspose.Emailについてさらに詳しく知るには、 [包括的なドキュ
 - [無料トライアルと一時ライセンス](https://releases.aspose.com/email/net/)
 
 コミュニティに参加したり、サポートを求めたりしましょう [Asposeフォーラム](https://forum.aspose.com/c/email/10) ご質問がありましたら、お気軽にお問い合わせください。コーディングを楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

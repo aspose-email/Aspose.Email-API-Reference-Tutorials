@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ ईमेल पुनर्प्राप्ति में महारत हासिल करें: आपका अंतिम IMAP क्लाइंट और क्वेरी गाइड
 
 ## परिचय
@@ -218,11 +213,3 @@ Aspose.Email का उपयोग करते समय अपने एप�
    - संसाधनों को प्रभावी ढंग से प्रबंधित करने के लिए बैच प्रोसेसिंग और कुशल क्वेरी संरचनाओं का उपयोग करें।
 4. **.NET में ईमेल पुनर्प्राप्ति के लिए Aspose.Email के विकल्प क्या हैं?**
    - MailKit या System.Net.Mail जैसी लाइब्रेरीज़ पर विचार करें, लेकिन Aspose.Email व्यापक कार्यक्षमता प्रदान करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

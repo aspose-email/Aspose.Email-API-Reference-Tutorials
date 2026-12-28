@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java에서 Aspose.Email을 사용하여 명명된 MAPI 속성을 읽는 방법
 
 ## 소개
@@ -201,11 +196,3 @@ Java에서 Aspose.Email을 사용할 때 다음 사항을 고려하세요.
    - 네, 첨부 파일 컬렉션을 반복하고 각 항목에 대해 비슷한 속성 추출 논리를 적용합니다.
 3. **내 애플리케이션에서 MSG나 EML이 아닌 다른 형식의 이메일을 처리해야 하는 경우는 어떻게 되나요?**
    - Aspose.Email은 다양한 이메일 형식을 지원합니다. [Aspose의 문서](https://docs.aspose.com/email/java/) 자세한 내용은.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

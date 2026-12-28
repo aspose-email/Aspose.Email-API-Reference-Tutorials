@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 連線和搜尋 POP3 電子郵件
 
 **使用 Aspose.Email for .NET 掌握電子郵件管理：POP3 連線與搜尋綜合指南**
@@ -210,11 +205,3 @@ namespace EmailSearchExample
    - 它支援安全連接（POP3S）並遵守安全和資料保護的最佳實踐。
 5. **我可以在哪裡找到更多資源或支援？**
    - 訪問 [Aspose 文檔](https://docs.aspose.com/email/net/) 以及社區論壇以獲得進一步的幫助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

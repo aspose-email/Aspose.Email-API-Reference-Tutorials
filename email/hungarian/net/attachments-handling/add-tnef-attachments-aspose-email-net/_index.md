@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # TNEF mellékletek hozzáadása e-mailekhez az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -144,11 +139,3 @@ További kutatáshoz érdemes lehet ezeket a forrásokat is figyelembe venni:
 - [Ingyenes próbaverzió és ideiglenes licencek](https://releases.aspose.com/email/net/)
 
 Lépj kapcsolatba a közösséggel, vagy kérj támogatást a következő oldalon: [Aspose Fórum](https://forum.aspose.com/c/email/10) Bármilyen kérdés esetén. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET 中的主任務管理：使用 Aspose.Email 建立每月重複的 MapiTask
 
 ## 介紹
@@ -187,11 +182,3 @@ public class Feature2
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
 
 透過將 Aspose.Email for .NET 整合到您的專案中，您可以有效率地簡化任務管理流程。立即嘗試實現這些功能，親身體驗其優勢！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

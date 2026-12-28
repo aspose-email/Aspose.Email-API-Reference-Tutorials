@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java के साथ ईमेल पुनर्प्राप्ति में महारत हासिल करें: अनुक्रम संख्या और अद्वितीय URI का उपयोग करना
 
 ## परिचय
@@ -172,11 +167,3 @@ Aspose.Email Java का उपयोग करके ईमेल पुनर�
 2. **डेटा माइग्रेशन**सर्वरों या प्लेटफार्मों के बीच ईमेल स्थानांतरित करना, उनकी संरचना और मेटाडेटा को संरक्षित करना।
 3. **स्पैम फ़िल्टरिंग सिस्टम**: उपयोगकर्ताओं तक पहुंचने से पहले अवांछित संदेशों की पहचान करने और उन्हें फ़िल्टर करने के लिए ईमेल की पूर्व-प्रक्रिया करें।
 4. **ग्राहक सहायता स्वचालन**: सुव्यवस्थित ग्राहक सहायता प्रक्रियाओं के लिए ईमेल से आवश्यक डेटा निकालें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

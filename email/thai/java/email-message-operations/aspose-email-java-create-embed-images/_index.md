@@ -77,11 +77,6 @@ url: /th/java/email-message-operations/aspose-email-java-create-embed-images/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ฝังรูปภาพในอีเมลด้วย Aspose.Email for Java – คู่มือฉบับสมบูรณ์
 
 ## บทนำ
@@ -257,12 +252,3 @@ A: Ensure image paths are correct and resources are linked using a Content‑ID 
 - [วิธีโหลดและบันทึกไฟล์ EML ใน Java ด้วย Aspose.Email: คู่มือฉบับสมบูรณ์](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [แปลง EML เป็น MSG ด้วย Aspose.Email for Java: คู่มือฉบับครอบคลุม](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
 - [ดึงไฟล์แนบแบบอินไลน์ใน Java – ไฟล์ MSG ด้วย Aspose.Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

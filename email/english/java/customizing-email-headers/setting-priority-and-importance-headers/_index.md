@@ -36,12 +36,6 @@ schemas:
       library supports all common MIME types and can attach files up to 2 GB.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Set Priority and Importance Headers with Aspose.Email
 
 In this comprehensive tutorial, **you’ll learn how to set priority** and importance headers in your Java email messages using Aspose.Email. Whether you need to **send high priority email** for time‑critical business proposals or simply want to flag a message as important, the steps below walk you through the entire process—from project setup to sending the final message.
@@ -157,12 +151,3 @@ A: Use `mailMessage.getAttachments().add(new Attachment("filePath"))`. The libra
 - [Master Customizing Email Headers in Java with Aspose.Email: A Complete Guide](/email/java/message-formatting-customization/customize-email-headers-java-aspose-email/)
 - [Mastering Aspose.Email Java: Set Custom Email Headers and Send Emails Using SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [Aspose.Email for Java: Comprehensive Guide to Creating and Sending Emails via SMTP](/email/java/smtp-client-operations/aspose-email-java-create-send-emails/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

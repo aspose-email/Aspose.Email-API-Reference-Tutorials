@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تعليمية حول عميل البريد الإلكتروني POP3 لبرنامج Aspose.Email Java
 
 أتقن تطبيق عميل بريد POP3 مع دروسنا التعليمية المفصلة Aspose.Email لمطوري جافا. توضح هذه الأدلة خطوة بخطوة كيفية الاتصال بخوادم POP3، وتنزيل الرسائل، واسترجاع معلومات البريد، ومعالجة رسائل البريد الإلكتروني برمجيًا. يوفر كل درس أمثلة عملية على أكواد جافا لحالات عميل POP3 الشائعة، مما يساعدك على بناء تطبيقات قادرة على تنزيل رسائل البريد الإلكتروني وإدارتها بكفاءة من خوادم بريد POP3 بأداء موثوق ومصادقة آمنة.
@@ -42,11 +37,3 @@
 - [منتدى Aspose.Email](https://forum.aspose.com/c/email)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

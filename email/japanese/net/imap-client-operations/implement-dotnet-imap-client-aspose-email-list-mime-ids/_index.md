@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email で MIME メッセージ ID を一覧表示する .NET IMAP クライアントを実装する方法
 
 ## 導入
@@ -184,11 +179,3 @@ Aspose.Email を使用する際のパフォーマンスを最適化します。
 - [無料トライアルアクセス](https://releases.aspose.com/email/net/)
 - [一時ライセンス情報](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

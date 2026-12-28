@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tải và lưu danh bạ hiệu quả với Aspose.Email .NET
 
 ## Giới thiệu
@@ -159,11 +154,3 @@ Bước tiếp theo, hãy cân nhắc khám phá thêm nhiều tính năng khác
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Hãy bắt đầu khám phá các tính năng mạnh mẽ của Aspose.Email cho .NET và xem cách nó có thể biến đổi quy trình quản lý danh bạ của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

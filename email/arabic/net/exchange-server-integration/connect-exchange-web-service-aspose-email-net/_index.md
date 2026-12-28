@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # الاتصال بخدمة Exchange Web Service باستخدام Aspose.Email لـ .NET: دليل شامل
 
 ## مقدمة
@@ -194,11 +189,3 @@ Aspose.Email لـ .NET متعدد الاستخدامات. إليك بعض حال
    - استخدام معالجة الدفعات والعمليات غير المتزامنة.
 3. **هل يمكنني الاتصال بإصدارات مختلفة من Exchange Server؟**
    - نعم، يدعم Aspose.Email إصدارات مختلفة من خادم Exchange من خلال EWS.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

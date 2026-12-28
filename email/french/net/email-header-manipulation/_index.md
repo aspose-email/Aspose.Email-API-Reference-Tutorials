@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulation de l'en-tête des e-mails
-
 
 ## Introduction
 
@@ -41,11 +34,3 @@ Apprenez à personnaliser l'ordre MHTML avec C# et Aspose.Email pour .NET. Guide
 Apprenez à extraire les en-têtes d'e-mails en C# avec Aspose.Email pour .NET. Guide étape par étape avec code source pour une analyse efficace des e-mails. 
 ### [Spécification des en-têtes personnalisés en C#](./specifying-custom-headers-in-csharp/)
 Apprenez à spécifier des en-têtes personnalisés en C# avec Aspose.Email pour .NET afin d'améliorer la communication par e-mail. Ce guide étape par étape vous explique comment créer des en-têtes d'e-mail personnalisés pour un engagement accru.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

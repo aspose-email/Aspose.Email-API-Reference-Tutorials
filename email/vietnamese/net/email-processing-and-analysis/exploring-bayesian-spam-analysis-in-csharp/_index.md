@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Khám phá Phân tích thư rác Bayesian trong C#
-
 
 Chống thư rác là điều cần thiết cho giao tiếp qua email. Phân tích thư rác Bayesian là một kỹ thuật mạnh mẽ để lọc các email không mong muốn. Hướng dẫn này trình bày hướng dẫn toàn diện với mã nguồn về việc triển khai phân tích thư rác Bayesian trong C# bằng Aspose.Email cho .NET.
 
@@ -160,11 +153,3 @@ Phân tích thư rác Bayesian của Aspose.Email xem xét cả nội dung email
 ### Tôi có thể tìm tài liệu đầy đủ về Aspose.Email cho .NET ở đâu?
 
 Để có tài liệu, ví dụ và tài nguyên toàn diện, hãy truy cập [Tài liệu tham khảo API Aspose.Email cho .NET](https://reference.aspose.com/email/net) trang.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

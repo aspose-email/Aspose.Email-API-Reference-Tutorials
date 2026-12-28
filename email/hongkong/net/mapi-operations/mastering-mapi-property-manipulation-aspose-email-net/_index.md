@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET：掌握 MAPI 屬性操作以增強電子郵件管理
 
 在動態的電子郵件通訊世界中，有效地管理和自訂訊息屬性對於簡化工作流程和增強資料互通性至關重要。 **Aspose.Email for .NET**開發人員可以在 MAPI 訊息上設定多個值屬性，以滿足不同的業務需求。本教學將深入探討如何使用 Aspose.Email 實現這些功能，確保您充分發揮其潛力。
@@ -231,11 +226,3 @@ Aspose.Email的屬性操作功能有多種應用：
 - “Aspose.Email .NET”
 - “MAPI 屬性操作”
 - “郵件管理優化”
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

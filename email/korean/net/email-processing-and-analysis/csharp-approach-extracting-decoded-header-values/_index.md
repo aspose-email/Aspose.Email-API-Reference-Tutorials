@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 접근 방식 - 디코딩된 헤더 값 추출
-
 
 이 튜토리얼에서는 Aspose.Email for .NET을 사용하여 이메일 메시지에서 디코딩된 헤더 값을 추출하는 과정을 안내합니다. Aspose.Email for .NET은 개발자가 이메일 헤더를 읽고 조작하는 등 이메일 메시지의 다양한 기능을 활용할 수 있도록 지원하는 강력한 라이브러리입니다.
 
@@ -85,11 +78,3 @@ Aspose.Email for .NET은 상용 라이브러리입니다. 다음에서 기능을
 ## 결론
 
 이 튜토리얼에서는 Aspose.Email for .NET을 활용하여 이메일 메시지에서 디코딩된 헤더 값을 추출하는 방법을 알아보았습니다. Aspose.Email for .NET은 개발자가 헤더 처리를 포함하여 이메일 메시지를 효율적으로 작업할 수 있도록 지원하는 포괄적인 도구 세트를 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo conectar y administrar correos electrónicos en un servidor Exchange usando Aspose.Email .NET
 
 En el dinámico entorno empresarial actual, gestionar eficazmente el correo electrónico a través de un servidor Exchange es crucial para optimizar la comunicación y la productividad. Este tutorial le guiará paso a paso para conectarse a un servidor Exchange mediante la biblioteca Aspose.Email .NET. Nos centraremos específicamente en la transferencia de correos electrónicos en su bandeja de entrada según criterios específicos.
@@ -194,11 +189,3 @@ Ha aprendido a conectar, listar y mover correos electrónicos en un servidor Exc
 - **Foro de soporte**: [Comunidad de soporte de Aspose](https://forum.aspose.com/c/email/10)
 
 Toma estos conceptos y adáptalos a tu entorno. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

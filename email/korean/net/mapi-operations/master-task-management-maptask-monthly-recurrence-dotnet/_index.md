@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET에서의 마스터 작업 관리: Aspose.Email을 사용하여 월별 반복 기능을 갖춘 MapiTask 만들기
 
 ## 소개
@@ -187,11 +182,3 @@ public class Feature2
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET을 프로젝트에 통합하면 작업 관리 프로세스를 효율적으로 간소화할 수 있습니다. 지금 바로 이 기능들을 구현하여 그 효과를 직접 확인해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

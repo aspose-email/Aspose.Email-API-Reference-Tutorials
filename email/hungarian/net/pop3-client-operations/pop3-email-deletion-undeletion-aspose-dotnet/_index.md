@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # POP3 e-mailek törlése és visszavonása az Aspose.Email for .NET használatával
 
 A mai digitális korban a hatékony e-mail-kezelés elengedhetetlen a termelékenység és a biztonság fenntartásához. Az e-mailek kezelése összetett lehet, különösen, ha fontos üzenetek törlését és helyreállítását foglalja magában. Ez az oktatóanyag végigvezeti Önt azon, hogyan csatlakozhat egy POP3-kiszolgálóhoz az Aspose.Email for .NET használatával, hogyan törölheti az e-maileket, majd hogyan vonhatja vissza a törléseket. A cikk végére megtanulja, hogyan valósíthatja meg ezeket a funkciókat zökkenőmentesen.
@@ -86,11 +81,3 @@ using Aspose.Email.Clients.Pop3;
 
 Pop3Client client = new Pop3Client("mail.aspose.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ url: /el/java/email-message-operations/create-configure-mail-message-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να στείλετε email χρησιμοποιώντας Java με τη βιβλιοθήκη Aspose.Email
 
 ## Εισαγωγή
@@ -238,11 +234,3 @@ try {
 - [Διαμόρφωση διακομιστή SMTP Java με Aspose.Email για Java](/email/java/configuring-smtp-servers/)
 - [Πώς να διαμορφώσετε πολλαπλούς διακομιστές SMTP με Aspose.Email για Java](/email/java/configuring-smtp-servers/integrating-multiple-smtp-servers/)
 - [Κατακτώντας το Aspose.Email Java: Ορισμός προσαρμοσμένων κεφαλίδων email και αποστολή email μέσω SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

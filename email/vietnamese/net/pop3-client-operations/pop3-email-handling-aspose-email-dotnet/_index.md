@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc xử lý email POP3 với Aspose.Email cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -192,11 +187,3 @@ Hãy thoải mái liên hệ với [Diễn đàn hỗ trợ Aspose](https://foru
 - [Tải xuống Aspose.Email cho .NET](https://releases.aspose.com/email/net/)
 - [Mua giấy phép](https://purchase.aspose.com/buy)
 - [Tùy chọn dùng thử miễn phí và giấy phép tạm thời](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

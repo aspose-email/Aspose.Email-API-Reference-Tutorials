@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Email menggunakan Aspose.Email untuk .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -174,11 +169,3 @@ Untuk bantuan lebih lanjut dan informasi lebih mendalam, kunjungi sumber daya be
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Mulailah membangun solusi manajemen email Anda hari ini dengan Aspose.Email untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

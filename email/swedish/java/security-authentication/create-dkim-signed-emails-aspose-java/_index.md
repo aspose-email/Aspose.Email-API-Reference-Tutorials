@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar DKIM-signerade e-postmeddelanden med Aspose.Email för Java: En omfattande guide
 
 I dagens digitala tidsålder är det avgörande för både personlig och professionell kommunikation att säkerställa e-postmeddelandens äkthet. En effektiv metod för att verifiera ett e-postmeddelandes legitimitet är att implementera DomainKeys Identified Mail (DKIM). Den här omfattande guiden visar dig hur du skapar och skickar DKIM-signerade e-postmeddelanden med Aspose.Email för Java.
@@ -85,11 +80,3 @@ Att skapa en DKIM-signatur innebär att man anger domänen och väljaren, tillsa
 ```java
 DKIMSignatureInfo signInfo = new DKIMSignatureInfo("test\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

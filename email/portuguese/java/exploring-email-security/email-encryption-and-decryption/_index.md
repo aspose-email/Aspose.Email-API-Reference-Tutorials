@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Criptografia e descriptografia de e-mail com Aspose.Email
-
 
 ## Introdução
 
@@ -103,11 +96,3 @@ Sim, ele foi projetado para escalabilidade, tornando-o adequado para processamen
 Visite a documentação da API [aqui](https://reference.aspose.com/email/java/) para obter informações detalhadas e exemplos.
 
 Agora você tem um conhecimento abrangente sobre criptografia e descriptografia de e-mails usando o Aspose.Email para Java. Comece a proteger seus e-mails hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

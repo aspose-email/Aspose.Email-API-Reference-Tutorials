@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak upravit e-mailové adresy v C# pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -166,11 +161,3 @@ Chcete-li to posunout ještě dále, prozkoumejte další funkce Aspose.Email, j
 - **Podpora**V případě dotazů navštivte [Fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Doufáme, že vám tento tutoriál pomohl začít s Aspose.Email pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

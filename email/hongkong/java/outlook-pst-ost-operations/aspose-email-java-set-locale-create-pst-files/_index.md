@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 設定語言環境並建立 PST 文件
 
 ## 介紹
@@ -153,11 +148,3 @@ Aspose.Email Java 功能多元。以下是一些實際場景：
 - **免費試用**：從免費試用開始 [Aspose 的免費試用頁面](https://releases。aspose.com/email/java/).
 - **臨時執照**：取得臨時執照 [這裡](https://purchase。aspose.com/temporary-license/).
 - **支援**：加入社群或提問 [Aspose 論壇](https://forum。aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

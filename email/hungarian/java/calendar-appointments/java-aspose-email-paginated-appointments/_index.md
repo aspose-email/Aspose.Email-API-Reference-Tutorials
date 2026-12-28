@@ -89,11 +89,6 @@ url: /hu/java/calendar-appointments/java-aspose-email-paginated-appointments/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan lapozzuk az időpontokat Java-ban az Aspose.Email segítségével
 
 ## Bevezetés
@@ -357,11 +352,3 @@ while (!pagedAppointmentCol.getLastPage()) {
 - [Az Exchange almappák lapozása Aspose.Email Java-val: Hatékony útmutató](/email/java/exchange-server-integration/paginate-exchange-subfolders-aspose-email-java/)
 - [Exchange időpontok kezelése Aspose.Email for Java-val: Átfogó útmutató](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
 - [Exchange naptár létrehozása Java-val az Aspose.Email segítségével – Teljes útmutató](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

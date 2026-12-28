@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So speichern Sie Kontaktinformationen als MSG-Dateien mit Aspose.Email für Java (MAPI-Operationen)
 
 ## Einführung
@@ -158,11 +153,3 @@ Bereit, Ihr Projekt auf die nächste Stufe zu heben? Versuchen Sie noch heute, d
 - **Kostenlose Testversion**: [Starten Sie Ihre kostenlose Testversion](https://releases.aspose.com/email/java/)
 - **Temporäre Lizenz**: [Erhalten Sie vorübergehenden Zugriff](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose E-Mail-Support](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

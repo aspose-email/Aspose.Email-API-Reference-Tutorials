@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da MAPI Görev Yönetimini Aspose ile Ustalaştırma.E-posta
 
 Verimli görev yönetimi, üretkenlik ve organizasyon için olmazsa olmazdır. Doğru araçlarla bu süreci sorunsuz bir şekilde kolaylaştırabilirsiniz. Bu kapsamlı kılavuzda, Aspose.Email for Java kullanarak Microsoft Outlook tarzı MAPI görevlerini nasıl oluşturacağınızı, kaydedeceğinizi, okuyacağınızı ve değiştireceğinizi inceleyeceğiz. Aspose.Email'i kullanarak, uygulamalarınızdaki görev yönetimini kolaylıkla otomatikleştirebilirsiniz. İster deneyimli bir geliştirici olun, ister yeni başlıyor olun, bu kılavuz size MAPI görev yönetiminde ustalaşmak için gereken becerileri kazandıracaktır.
@@ -232,11 +227,3 @@ In this guide, you've learned how to set up Aspose.Email for Java, create and sa
 - Explore more features of Aspose.Email for Java.
 - Experiment with different task configurations to suit your needs.
 - Share your knowledge by writing about your experiences or creating tutorials.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

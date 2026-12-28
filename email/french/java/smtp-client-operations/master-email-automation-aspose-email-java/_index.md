@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser l'automatisation des e-mails : création et gestion des règles de boîte de réception Exchange avec Aspose.Email pour Java
 
 Dans l'environnement numérique actuel en constante évolution, une gestion efficace des e-mails est essentielle pour maintenir la productivité. Automatiser le tri des messages entrants selon des critères spécifiques permet de gagner du temps et de réduire le risque de manquer des communications importantes. Ce tutoriel vous guidera dans l'utilisation d'Aspose.Email pour Java pour vous connecter à un serveur Exchange et gérer efficacement les règles de boîte de réception.
@@ -201,12 +196,3 @@ A5 : Utilisez des blocs try-catch autour des appels réseau et des opérations 
 - **Achat:** Apprenez-en davantage sur l'obtention d'une licence sur le [page d'achat](https://purchase.aspose.com/buy).
 - **Essai gratuit :** Testez les fonctionnalités avec un essai gratuit disponible sur [Page des sorties d'Aspose](https://releases.aspose.com/email/java/).
 - **Licence temporaire :** Obtenez une licence temporaire pour accéder à toutes les fonctionnalités d'Aspose.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

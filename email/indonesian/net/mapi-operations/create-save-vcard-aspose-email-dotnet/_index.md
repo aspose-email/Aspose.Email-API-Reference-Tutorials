@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Menyimpan Kontak VCard Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -208,11 +203,3 @@ Sepanjang tutorial ini, kami telah mempelajari cara membuat dan menyimpan kontak
 
 5. **Apa yang harus saya lakukan jika saya menemukan kesalahan selama pengaturan?**
    - Pastikan Anda telah menginstal versi .NET yang benar dan Aspose.Email telah ditambahkan dengan benar ke dependensi proyek Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

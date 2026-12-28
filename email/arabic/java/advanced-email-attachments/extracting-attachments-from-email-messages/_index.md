@@ -72,10 +72,6 @@ url: /ar/java/advanced-email-attachments/extracting-attachments-from-email-messa
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية حفظ مرفقات البريد الإلكتروني باستخدام Aspose Email for Java
 
 عندما تحتاج إلى **حفظ مرفقات البريد الإلكتروني** من ملفات MSG أو EML، يجعل Aspose Email for Java المهمة سهلة. في هذا **دروس Aspose للبريد الإلكتروني** سنرشدك إلى كل ما تحتاج معرفته لـ **استخراج وحفظ مرفقات البريد الإلكتروني** من ملف MSG أو EML، خطوة بخطوة. في نهاية الدليل ستحصل على برنامج Java جاهز للتشغيل يقتطف كل مرفق من الرسالة ويحفظه على القرص.
@@ -178,10 +174,3 @@ public class ExtractAttachments {
 - [استخراج مرفقات البريد الإلكتروني Java باستخدام Aspose.Email – دليل كامل](/email/java/attachments-handling/)
 - [استخراج المرفقات المضمنة من ملفات Msg Java Aspose Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [تحليل مرفقات Msg المتقدم في Aspose Email Java](/email/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

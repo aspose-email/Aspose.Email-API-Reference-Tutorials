@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyiapkan dan Mengambil Informasi Kotak Surat Menggunakan Aspose.Email .NET untuk Klien IMAP
 
 ## Perkenalan
@@ -174,11 +169,3 @@ A5: Gunakan perintah .NET CLI atau Package Manager Console yang ditunjukkan sebe
 - **Uji Coba Gratis:** [Coba Aspose.Email](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara:** [Minta di sini](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan:** [Dukungan Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

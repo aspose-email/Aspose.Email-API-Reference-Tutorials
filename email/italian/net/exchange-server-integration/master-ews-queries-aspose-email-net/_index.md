@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare le query EWS con logica AND/OR utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -177,11 +172,3 @@ Ora hai acquisito dimestichezza con la connessione a EWS e con la creazione di q
 - **Supporto**: [Forum di posta elettronica Aspose](https://forum.aspose.com/c/email/10)
 
 Seguendo questa guida, sarai pronto a sfruttare al meglio la potenza di Aspose.Email per .NET nei tuoi progetti. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

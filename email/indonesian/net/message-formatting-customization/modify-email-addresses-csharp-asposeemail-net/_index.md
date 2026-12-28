@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memodifikasi Alamat Email di C# Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -166,11 +161,3 @@ Untuk mengembangkannya lebih jauh, jelajahi fitur-fitur tambahan Aspose.Email se
 - **Mendukung**:Untuk pertanyaan, kunjungi [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Kami harap tutorial ini membantu Anda memulai Aspose.Email untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

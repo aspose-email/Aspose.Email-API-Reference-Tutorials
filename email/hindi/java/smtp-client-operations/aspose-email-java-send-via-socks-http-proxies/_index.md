@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SOCKS और HTTP प्रॉक्सी के माध्यम से Aspose.Email Java का उपयोग करके ईमेल कैसे भेजें
 
 ## परिचय
@@ -183,11 +178,3 @@ Aspose.Email के साथ प्रॉक्सी का उपयोग �
 - [निःशुल्क परीक्षण संस्करण](https://releases.aspose.com/email/java/)
 - [अस्थायी लाइसेंस आवेदन](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

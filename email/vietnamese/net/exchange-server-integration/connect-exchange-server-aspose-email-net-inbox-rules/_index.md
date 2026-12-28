@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hóa quản lý email: Kết nối với Exchange Server bằng Aspose.Email cho .NET
 
 **Tự động hóa các tác vụ email một cách liền mạch trên máy chủ Exchange của bạn bằng Aspose.Email cho .NET và tạo các quy tắc hộp thư đến để nâng cao năng suất.**
@@ -171,11 +166,3 @@ Khám phá thêm bằng cách tùy chỉnh các quy tắc dựa trên các đi�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Tận dụng Aspose.Email cho .NET có thể thay đổi cách bạn quản lý máy chủ Exchange, biến nó thành một công cụ mạnh mẽ trong kho vũ khí phát triển của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

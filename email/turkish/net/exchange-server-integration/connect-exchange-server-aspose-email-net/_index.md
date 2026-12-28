@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server'a Bağlanma ve Aspose.Email .NET ile Konuşmaları Bulma: Adım Adım Kılavuz
 
 ## giriiş
@@ -173,11 +168,3 @@ Bu çözümü projelerinizde uygulamaya çalışmanızı öneririz. Herhangi bir
 - [Ücretsiz Deneme İndir](https://releases.aspose.com/email/net/)
 - [Geçici Lisans Edinimi](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

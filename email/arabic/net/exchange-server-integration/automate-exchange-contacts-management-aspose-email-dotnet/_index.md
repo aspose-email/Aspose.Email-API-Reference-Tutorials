@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة إدارة جهات اتصال Exchange باستخدام Aspose.Email لـ .NET
 
 ## كيفية حذف جهات اتصال Exchange وإدارتها باستخدام Aspose.Email لـ .NET
@@ -190,11 +185,3 @@ A5: استخدم واجهات برمجة التطبيقات الخاصة بـ As
 - **شراء**: [شراء البريد الإلكتروني Aspose](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**: [تجارب مجانية لبريد Aspose الإلكتروني](https://releases.aspose.com/email/net/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

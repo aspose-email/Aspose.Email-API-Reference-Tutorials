@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wyodrębnić załączniki z plików MSG programu Outlook za pomocą Aspose.Email dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -146,11 +141,3 @@ A: Sprawdź [Dokumentacja Aspose](https://reference.aspose.com/email/net/) oraz 
 - **Forum wsparcia**: [Społeczność e-mailowa Aspose](https://forum.aspose.com/c/email/10)
 
 Zrób następny krok i wdróż w życie to, czego się dziś nauczyłeś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

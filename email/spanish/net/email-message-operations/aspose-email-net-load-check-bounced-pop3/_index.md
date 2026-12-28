@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine la gestión del correo electrónico con Aspose.Email para .NET: cargue y compruebe correos electrónicos rebotados y configure POP3
 
 ## Introducción
@@ -191,11 +186,3 @@ Aspose.Email admite varios formatos de datos y protocolos, lo que facilita la in
 - **Compra:** [Comprar Aspose.Email](https://purchase.aspose.com/buy)
 - **Prueba gratuita:** [Pruebe Aspose Email gratis](https://releases.aspose.com/email/net/)
 - **Licencia temporal:** [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

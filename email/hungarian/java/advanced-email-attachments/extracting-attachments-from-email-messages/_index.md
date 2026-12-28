@@ -74,10 +74,6 @@ url: /hu/java/advanced-email-attachments/extracting-attachments-from-email-messa
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan mentse el az e‑mail mellékleteket az Aspose Email for Java segítségével
 
 Amikor **e‑mail mellékleteket** kell **menteni** MSG vagy EML fájlokból, az Aspose Email for Java könnyedén megoldja a feladatot. Ebben a **Aspose e‑mail oktatóanyagról** lépésről lépésre végigvezetjük, hogyan **nyerje ki és mentse el az e‑mail mellékleteket** egy MSG vagy EML fájlból. A útmutató végére egy kész, futtatható Java programmal fog rendelkezni, amely minden mellékletet kinyer a üzenetből és lemezre ment.
@@ -180,11 +176,3 @@ Az e‑mail mellékletek mentése gyakori feladat az e‑mail feldolgozó alkalm
 - [E‑mail mellékletek kinyerése Java-val az Aspose.Email – Teljes útmutató](/email/java/attachments-handling/)
 - [Beágyazott mellékletek kinyerése Msg fájlokból Java Aspose Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Aspose Email Java Master Msg mellékletek elemzése](/email/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

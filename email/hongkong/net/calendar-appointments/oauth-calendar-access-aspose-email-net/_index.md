@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 OAuth 驗證和行事曆存取管理
 
 ## 介紹
@@ -178,11 +173,3 @@ A5：使用定義規則 `AccessControlRule` 為您想要限制的事件設定特
 - **支持：** [Aspose 電子郵件論壇](https://forum.aspose.com/c/email/10)
 
 請依照本指南操作，您現在應該能夠使用 Aspose.Email for .NET 在專案中實作 OAuth 驗證並管理行事曆存取規則。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

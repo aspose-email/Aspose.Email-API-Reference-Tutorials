@@ -87,10 +87,6 @@ url: /cs/java/calendar-appointments/aspose-email-java-task-management/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak vypsat úkoly pomocí Aspose.Email pro Java
 
 ## Úvod
@@ -293,11 +289,3 @@ Využijte sílu Aspose.Email pro Java a zjednodušte dnes správu úkolů v Exch
 - [Vytvořit úkoly v Microsoft Exchange pomocí Aspose.Email pro Java: Kompletní průvodce](/email/java/exchange-server-integration/create-tasks-exchange-aspose-email-java/)
 - [Jak se připojit k Exchange Serveru pomocí Aspose.Email v Javě: Krok za krokem](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Správa schůzek Exchange pomocí Aspose.Email pro Java: Komplexní průvodce](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta TNEF Mesaj Algılama - Açıklama
-
 
 Bu kılavuz, Aspose.Email for .NET kitaplığını kullanarak TNEF (Transport Neutral Encapsulation Format) mesajlarının nasıl algılanacağına dair ayrıntılı adım adım bir açıklama sağlayacaktır. TNEF, Microsoft Outlook tarafından e-posta mesajlarındaki zengin metinleri ve ekleri kapsüllemek için kullanılan bir biçimdir. Aspose.Email for .NET, TNEF mesajları da dahil olmak üzere e-postalar ve eklerle çalışmak için güçlü bir API seti sunar.
 
@@ -123,14 +116,3 @@ Daha ayrıntılı bilgi ve API referansları için şuraya bakın: [Aspose.Email
 ## Çözüm
 
 Bu kılavuzda, Aspose.Email for .NET kitaplığını kullanarak TNEF (Transport Neutral Encapsulation Format) iletilerini nasıl algılayacağınızı öğrendiniz. Genellikle Microsoft Outlook tarafından kullanılan TNEF iletileri, e-postalardaki zengin metinleri ve ekleri kapsüller. Bu kılavuzda özetlenen adımları izleyerek, TNEF iletilerini etkili bir şekilde tanımlayabilir ve eklerini daha fazla işleme için çıkarabilirsiniz.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

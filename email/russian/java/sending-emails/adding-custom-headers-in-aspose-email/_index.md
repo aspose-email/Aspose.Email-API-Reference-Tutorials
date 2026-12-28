@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление пользовательских заголовков в Aspose.Email
-
 
 ## Введение
 
@@ -123,7 +116,6 @@ public class AddCustomHeadersExample {
 
 В этом руководстве вы узнали, как добавлять пользовательские заголовки в электронное письмо с помощью Aspose.Email для Java. Вы можете настраивать свои сообщения электронной почты с помощью различных заголовков, чтобы соответствовать вашим конкретным требованиям.
 
-
 ## FAQ (часто задаваемые вопросы)
 
 ### Что такое пользовательские заголовки в сообщениях электронной почты?
@@ -140,11 +132,3 @@ public class AddCustomHeadersExample {
 
 ### Как извлечь пользовательские заголовки из полученных писем?
    Вы можете использовать `getHeaders` метод на полученных электронных письмах `MailMessage` объект для извлечения и обработки пользовательских заголовков.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

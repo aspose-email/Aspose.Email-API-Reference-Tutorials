@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用して .NET で PST ファイルを読み込む方法: 包括的な開発者ガイド
 
 ## 導入
@@ -145,11 +140,3 @@ PST ファイルを読み込むことが有益なシナリオをいくつか示�
 - **ダウンロード**Aspose.Emailの最新バージョンを入手するには [Aspose リリース](https://releases。aspose.com/email/net/).
 - **購入とライセンス**ライセンスまたはトライアルを取得するには [Aspose 購入](https://purchase.aspose.com/buy) そして [一時ライセンス](https://purchase。aspose.com/temporary-license/).
 - **サポート**ご質問は、 [Aspose サポートフォーラム](https://forum。aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

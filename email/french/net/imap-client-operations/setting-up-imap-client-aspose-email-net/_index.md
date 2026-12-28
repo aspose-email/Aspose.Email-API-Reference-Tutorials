@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment configurer un client IMAP avec Aspose.Email pour .NET : guide étape par étape
 
 ## Introduction
@@ -170,11 +165,3 @@ Dans ce guide, nous avons expliqué comment configurer un client IMAP et récup�
 - **Soutien:** [Forum de messagerie Aspose](https://forum.aspose.com/c/email/10)
 
 Mettez en œuvre ces stratégies pour exploiter pleinement les fonctionnalités de messagerie de vos applications .NET avec Aspose.Email. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 实现 Exchange Server 自动化：连接和检索规则
 
 ## 介绍
@@ -174,11 +169,3 @@ foreach (InboxRule inboxRule in inboxRules)
 - [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
 
 立即开始使用 Aspose.Email for .NET 简化电子邮件自动化和管理的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

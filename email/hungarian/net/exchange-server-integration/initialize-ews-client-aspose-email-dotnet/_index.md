@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az egységes üzenetküldési konfiguráció inicializálása és lekérése az Aspose.Email .NET használatával
 
 ## Bevezetés
@@ -169,11 +164,3 @@ További információkért és forrásokért:
 - **Támogatás**: [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
 
 Kezdje el bevezetni ezeket a funkciókat még ma, és aknázza ki az e-mail integrációban rejlő teljes potenciált alkalmazásaiban!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

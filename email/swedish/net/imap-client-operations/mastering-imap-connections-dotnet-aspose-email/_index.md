@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra IMAP-serveranslutningar i .NET med Aspose.Email
 
 ## Introduktion
@@ -132,11 +127,3 @@ Försök att implementera den här lösningen i ditt nästa projekt och upplev h
 - [Gratis provperiod och tillfällig licens](https://releases.aspose.com/email/net/)
 
 Genom att följa den här guiden är du på god väg att bemästra IMAP-serveranslutningar i .NET med Aspose.Email. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

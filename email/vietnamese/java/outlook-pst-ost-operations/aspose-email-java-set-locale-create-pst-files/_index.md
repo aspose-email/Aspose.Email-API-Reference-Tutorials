@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập ngôn ngữ và tạo tệp PST bằng Aspose.Email cho Java
 
 ## Giới thiệu
@@ -153,11 +148,3 @@ Sẵn sàng triển khai các giải pháp này? Hãy thử các bước nêu tr
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí từ [Trang dùng thử miễn phí của Aspose](https://releases.aspose.com/email/java/).
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời [đây](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**:Tham gia cộng đồng hoặc đặt câu hỏi trên [Diễn đàn Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

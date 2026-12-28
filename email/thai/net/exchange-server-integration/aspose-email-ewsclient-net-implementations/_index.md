@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การนำ Aspose.Email ไปใช้กับ EWSClient และการเลียนแบบใน .NET สำหรับการบูรณาการ Exchange Server
 
 ## การแนะนำ
@@ -197,11 +192,3 @@ catch (Exception ex)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 ด้วยคู่มือนี้ คุณจะพร้อมแล้วในการเริ่มใช้ Aspose.Email สำหรับ .NET ในโปรเจ็กต์ของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

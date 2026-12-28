@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية ربط مجلدات Exchange Server وإدراجها باستخدام Aspose.Email لـ Java
 
 في بيئة العمل الرقمية الحالية، تُعدّ إدارة رسائل البريد الإلكتروني بكفاءة أمرًا بالغ الأهمية لزيادة الإنتاجية. سواء كنت مطورًا تُؤتمت مهام البريد الإلكتروني أو متخصصًا في تكنولوجيا المعلومات يسعى لتحسين تحكمه في إدارة البريد الإلكتروني، يُمكن أن يُحدث الاتصال بخادم Exchange نقلة نوعية. يُرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Email لـ Java للاتصال بالمجلدات وسردها داخل خادم Exchange، مما يُبسّط سير عمل إدارة البريد الإلكتروني لديك.
@@ -196,11 +191,3 @@ public class ListSubFoldersRecursively {
 
 ## خاتمة
 الآن، يجب أن يكون لديك فهمٌ متينٌ لكيفية الاتصال بالمجلدات وعرضها داخل خادم Exchange باستخدام Aspose.Email لـ Java. تُحسّن هذه المهارة قدرتك على إدارة بيانات البريد الإلكتروني برمجيًا بشكل كبير، مما يُوفر فوائد عديدة في سياقي التطوير وعمليات تكنولوجيا المعلومات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

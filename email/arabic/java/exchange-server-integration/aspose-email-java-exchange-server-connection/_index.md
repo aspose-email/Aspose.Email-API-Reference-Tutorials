@@ -65,10 +65,6 @@ url: /ar/java/exchange-server-integration/aspose-email-java-exchange-server-conn
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية الاتصال بخادم Exchange باستخدام aspose email java
 
 ## مقدمة
@@ -215,11 +211,3 @@ IEWSClient client = EWSClient.getEWSClient(
 - [كيفية إنشاء مثال EWSClient باستخدام Aspose.Email for Java: دليل تكامل خادم Exchange](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [الاتصال بكفاءة وقائمة رسائل Exchange باستخدام Aspose.Email for Java: دليل شامل](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [كيفية الاتصال وإرسال رسائل البريد عبر خادم Exchange باستخدام Java و Aspose.Email](/email/java/exchange-server-integration/connecting-sending-emails-exchange-server-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

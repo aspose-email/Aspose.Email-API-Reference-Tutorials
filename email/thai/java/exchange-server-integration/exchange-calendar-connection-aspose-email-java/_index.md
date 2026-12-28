@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีเชื่อมต่อปฏิทิน Exchange โดยใช้ Aspose.Email สำหรับ Java
 
 ## การแนะนำ
@@ -213,11 +208,3 @@ for (MapiCalendar cal : mapiCalendarList) {
 
 ## บทสรุป
 ตลอดบทช่วยสอนนี้ เราได้ศึกษาเกี่ยวกับวิธีการเชื่อมต่อกับเซิร์ฟเวอร์ Exchange และจัดการรายการปฏิทินโดยใช้ Aspose.Email สำหรับ Java เมื่อทำตามขั้นตอนเหล่านี้แล้ว คุณจะสามารถผสานฟังก์ชันปฏิทิน Exchange เข้ากับแอปพลิเคชัน Java ของคุณได้อย่างมีประสิทธิภาพ ซึ่งจะช่วยเพิ่มประสิทธิภาพการทำงานและความสามารถในการทำงานอัตโนมัติ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

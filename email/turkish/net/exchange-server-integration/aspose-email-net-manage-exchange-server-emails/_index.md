@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET ile Exchange Server'da E-postaları Yönetme
 
 ## giriiş
@@ -172,11 +167,3 @@ Uygulamalarınızda Aspose.Email'in takvim entegrasyonu veya kişi yönetimi gib
 - **Lisans Satın Alın:** Kalıcı bir lisans elde edin [Satın Alma Sayfası](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme:** Özellikleri değerlendirmek için ücretsiz denemeyle başlayın [Ücretsiz Denemeler](https://releases.aspose.com/email/net/).
 - **Geçici Lisans:** Değerlendirme süresince tam erişim için geçici lisans talebinde bulunun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

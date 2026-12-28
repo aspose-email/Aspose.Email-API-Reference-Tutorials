@@ -50,11 +50,6 @@ url: /ja/java/calendar-appointments/master-outlook-template-management-aspose-em
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # OFT を MSG に変換 – Aspose.Email for Java を使用した Outlook テンプレート管理のマスター
 
 この包括的なガイドでは、**OFT を MSG に変換する方法**、Outlook テンプレートのプロパティの更新、そして Outlook テンプレート MSG ファイルの保存方法を、強力な Aspose.Email ライブラリ for Java を使用して学びます。自動メールキャンペーンの構築や会議招待の生成など、**convert oft to msg** ワークフローをマスターすれば、時間を節約し手動エラーを減らすことができます。
@@ -238,17 +233,8 @@ A5: はい、バッチ処理とリソースの即時解放を行えば、ライ�
 **Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Email を使用した Java での Outlook MSG 作成自動化：完全ガイド](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
 - [Aspose.Email for Java を使用した Outlook MSG ファイルのロードと解析方法：包括的ガイド](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [Java におけるメール管理のマスター：Aspose.Email ライブラリで EML を MSG に変換](/email/java/exchange-server-integration/master-email-management-java-aspose-email/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

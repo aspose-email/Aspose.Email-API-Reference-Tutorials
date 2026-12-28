@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET を使用して PST ファイルから重要度の高いメッセージを効率的に検索する方法
 
 ## 導入
@@ -155,11 +150,3 @@ A: 未処理の例外がないか確認し、すべてのリソースが適切�
 - **サポート**さらに詳しいヘルプが必要な場合は、コミュニティに参加してください。 [Aspose サポートフォーラム](https://forum。aspose.com/c/email/10). 
 
 Aspose.Email for .NET を活用することで、PST ファイルの効率的な管理と検索能力が大幅に向上します。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

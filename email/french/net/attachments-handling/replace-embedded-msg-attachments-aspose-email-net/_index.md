@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment remplacer les pièces jointes MSG intégrées avec Aspose.Email pour .NET
 
 ## Introduction
@@ -168,11 +163,3 @@ Prêt à mettre en œuvre cette solution ? Consultez notre section Ressources e
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 Lancez-vous dans votre voyage pour maîtriser le traitement des e-mails dans .NET avec Aspose.Email et faites passer vos compétences en développement d'applications au niveau supérieur !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identifiera TNEF-meddelanden med C#-kod
-
 
 Aspose.Email för .NET är ett kraftfullt bibliotek som ger omfattande stöd för att arbeta med olika e-postformat och protokoll i C#. I den här steg-för-steg-guiden kommer vi att utforska hur man identifierar TNEF-meddelanden (Transport Neutral Encapsulation Format) med hjälp av C#-kod och Aspose.Email-biblioteket. TNEF är ett proprietärt e-postformat som används av Microsoft Outlook för att inkapsla RTF och bilagor i e-postmeddelanden.
 
@@ -56,7 +49,6 @@ else
 }
 ```
 
-
 ## Hantera bilagor i TNEF-meddelanden
 
 TNEF-meddelanden innehåller ofta bilagor. För att extrahera och spara dessa bilagor kan du använda följande kod:
@@ -94,7 +86,6 @@ if (message.IsTnef)
 
 den här guiden har vi utforskat hur man identifierar TNEF-meddelanden med hjälp av C#-kod och Aspose.Email för .NET-biblioteket. Vi har lärt oss hur man laddar e-postmeddelanden, avgör om de är TNEF-meddelanden, extraherar text och bilagor och till och med konverterar TNEF till standardformat. Genom att följa dessa steg kan du effektivt arbeta med TNEF-meddelanden och säkerställa kompatibilitet mellan olika e-postklienter.
 
-
 ## Vanliga frågor
 
 ### Hur kan jag installera Aspose.Email för .NET-biblioteket?
@@ -112,11 +103,3 @@ Ja, du kan hitta detaljerad dokumentation och kodexempel om hur man använder As
 ### Kan Aspose.Email hantera e-posthantering på olika plattformar?
 
 Absolut, Aspose.Email är ett plattformsoberoende bibliotek som kan användas för att utveckla applikationer på olika plattformar, inklusive Windows, macOS och Linux.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

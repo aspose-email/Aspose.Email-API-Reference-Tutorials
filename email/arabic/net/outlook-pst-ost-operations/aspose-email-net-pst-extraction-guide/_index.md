@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان استخدام Aspose.Email .NET لاستخراج رسائل PST: دليل للمطورين
 
 ## مقدمة
@@ -212,11 +207,3 @@ A3: يتطلب بيئة .NET Framework أو .NET Core/5+.
 - **يدعم:** لمزيد من المساعدة، قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
 
 ابدأ باستكشاف هذه الوظائف وتنفيذها لتبسيط عمليات إدارة البريد الإلكتروني لديك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

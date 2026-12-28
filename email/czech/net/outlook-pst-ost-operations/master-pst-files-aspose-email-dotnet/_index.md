@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládněte správu PST souborů s Aspose.Email pro .NET
 ## Jak načíst a zpracovat soubory PST pomocí Aspose.Email pro .NET
 ### Zavedení
@@ -164,11 +159,3 @@ Chcete-li si prohloubit své odborné znalosti, zvažte prozkoumání pokročile
    - Použití ošetření výjimek k zachycení `FolderNotFoundException` a spravujte to elegantně ve vaší aplikaci.
 4. **Je Aspose.Email zdarma k použití?**
    - Nabízí bezplatnou zkušební verzi, ale pro dlouhodobé nebo komerční použití je nutné zakoupit licenci.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

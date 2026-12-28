@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải danh bạ từ tệp MSG bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -141,11 +136,3 @@ Sẵn sàng nâng cao khả năng của ứng dụng của bạn? Hãy thử tri
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Bằng cách làm theo hướng dẫn toàn diện này, bạn sẽ được trang bị đầy đủ để tích hợp Aspose.Email cho .NET vào các ứng dụng của mình và tận dụng các tính năng mạnh mẽ của nó. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

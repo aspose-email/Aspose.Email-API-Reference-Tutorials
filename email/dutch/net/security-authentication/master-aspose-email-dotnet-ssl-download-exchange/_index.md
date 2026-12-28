@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET onder de knie krijgen: SSL-certificaatvalidatie implementeren en berichten recursief downloaden van Exchange Server
 
 ## Invoering
@@ -209,11 +204,3 @@ Om de prestaties bij het gebruik van Aspose.Email te optimaliseren, kunt u het v
 
 ## Conclusie
 Door SSL-certificaatvalidatie te implementeren en berichten recursief te downloaden van Exchange Server, kunt u veilige verbindingen en efficiënt e-mailbeheer in uw .NET-applicaties garanderen. Deze technieken stroomlijnen de bedrijfsvoering en verbeteren de gegevensbeveiliging voor organisaties die gebruikmaken van Microsoft Exchange-servers.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

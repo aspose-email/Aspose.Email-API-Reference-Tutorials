@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kết nối và truy vấn Exchange Server bằng Aspose.Email cho .NET
 
 Chào mừng bạn đến với hướng dẫn toàn diện của chúng tôi về cách kết nối với Exchange Web Service (EWS) bằng Aspose.Email cho .NET. Hướng dẫn này hoàn hảo cho các nhà phát triển muốn tự động hóa các tác vụ email hoặc quản trị viên hệ thống muốn nâng cao khả năng của máy chủ.
@@ -184,11 +179,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách kết nối với E
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Chúng tôi hy vọng hướng dẫn này hữu ích. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java를 위한 이메일 서식 및 사용자 지정 튜토리얼
 
 Aspose.Email Java 튜토리얼을 통해 이메일 콘텐츠 서식을 완벽하게 익혀 보세요. 이 단계별 가이드는 서식이 풍부한 HTML 이메일 작성, 대체 텍스트 콘텐츠 설정, 이메일 헤더 조작, 메시지 모양 사용자 지정 방법을 보여줍니다. 각 튜토리얼에는 Java 코드 예제, 구현 참고 사항, 그리고 적절한 서식과 사용자 지정을 통해 전문적인 이메일 메시지를 생성하는 애플리케이션을 구축하는 데 도움이 되는 모범 사례가 포함되어 있습니다.
@@ -69,11 +64,3 @@ Aspose.Email을 사용하여 .NET에서 이메일의 일관된 텍스트 인코�
 - [Aspose.Email 포럼](https://forum.aspose.com/c/email)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีตั้งค่าไคลเอนต์ POP3 ใน Java โดยใช้ไลบรารี Aspose.Email
 
 ## การแนะนำ
@@ -160,11 +155,3 @@ for (String str : caps) {
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 
 ด้วยทรัพยากรเหล่านี้ คุณจะพร้อมแล้วที่จะเริ่มต้นบูรณาการและเพิ่มประสิทธิภาพการจัดการอีเมลในแอปพลิเคชัน Java ของคุณโดยใช้ Aspose.Email ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

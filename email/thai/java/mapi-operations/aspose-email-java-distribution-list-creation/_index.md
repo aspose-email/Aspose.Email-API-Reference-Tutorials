@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างรายชื่อการแจกจ่ายด้วย Aspose.Email สำหรับ Java
 
 ## การแนะนำ
@@ -156,11 +151,3 @@ dlist.save(outputDir + "/distlist_out.msg");
 - **ซื้อ**:ควรพิจารณาซื้อใบอนุญาตเต็มรูปแบบสำหรับการใช้งานเชิงพาณิชย์ที่ [หน้าสั่งซื้อ Aspose](https://purchase-aspose.com/buy).
 - **ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว**:ลองใช้ด้วยใบอนุญาตฟรีหรือชั่วคราวจากลิงก์ที่เกี่ยวข้อง
 - **สนับสนุน**: เข้าร่วมชุมชนและรับการสนับสนุนบน [ฟอรั่ม Aspose](https://forum-aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

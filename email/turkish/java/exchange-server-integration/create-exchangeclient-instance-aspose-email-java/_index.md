@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email Kullanarak ExchangeClient Örneği Nasıl Oluşturulur: Adım Adım Kılavuz
 
 ## giriiş
@@ -165,11 +160,3 @@ Bu çözümü uygulamaya hazır mısınız? Deneyin ve e-posta yönetimi görevl
 - **Ücretsiz Deneme:** [Java için Aspose.Email'i deneyin](https://releases.aspose.com/email/java/)
 - **Geçici Lisans:** [Geçici Lisans Başvurusunda Bulunun](https://purchase.aspose.com/temporary-license/)
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

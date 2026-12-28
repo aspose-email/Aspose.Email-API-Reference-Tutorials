@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 讀取命名 MAPI 屬性
 
 ## 介紹
@@ -158,11 +153,3 @@ emailLicense.SetLicense("Aspose.Total.lic");
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 透過掌握讀取命名 MAPI 屬性的技術，您現在能夠有效率地處理複雜的電子郵件處理任務了。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

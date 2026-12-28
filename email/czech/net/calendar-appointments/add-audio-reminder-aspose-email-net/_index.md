@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak přidat zvukové připomenutí k událostem kalendáře pomocí Aspose.Email .NET
 
 Zmeškáte důležité schůzky nebo termíny, protože digitální kalendáře nejsou dostatečně efektivní? S nástupem práce na dálku a digitálního plánování je snadné přehlédnout důležité události bez řádných připomenutí. Tento tutoriál vám ukáže, jak vylepšit události v kalendáři pomocí zvukových připomenutí pomocí Aspose.Email pro .NET.
@@ -166,11 +161,3 @@ A: Začněte s bezplatnou zkušební verzí. Pro delší používání zvažte z
 - **Fórum podpory**: [Podpora e-mailem od Aspose](https://forum.aspose.com/c/email/10)
 
 Dodržováním tohoto návodu jste se vybavili znalostmi pro implementaci zvukových připomenutí do událostí kalendáře pomocí Aspose.Email pro .NET. Přejeme vám šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

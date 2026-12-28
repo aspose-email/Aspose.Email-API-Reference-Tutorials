@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ดึงข้อมูลความสามารถ IMAP โดยใช้ Aspose.Email สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -139,11 +134,3 @@ foreach (string getCap in getCapabilities)
 - [ทดลองใช้งานฟรีและใบอนุญาตชั่วคราว](https://releases.aspose.com/email/net/)
 
 หากต้องการความช่วยเหลือเพิ่มเติม โปรดติดต่อฟอรัมสนับสนุน Aspose ได้ที่ [ฟอรั่ม Aspose](https://forum.aspose.com/c/email/10). สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

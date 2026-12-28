@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ quản lý tệp PST của Outlook với Aspose.Email cho Java
 
 ## Giới thiệu
@@ -195,11 +190,3 @@ public class RetrieveParentFolderInformation {
 ```
 
 **Giải thích**:Ví dụ này lặp lại các tin nhắn trong một thư mục cụ thể, in ra thông tin chủ đề và thư mục gốc của từng tin nhắn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

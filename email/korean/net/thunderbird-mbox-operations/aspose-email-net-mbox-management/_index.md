@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 활용한 MBOX 파일 관리 마스터하기
 
 ## 소개
@@ -192,11 +187,3 @@ A5: 확인하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/email/10) 
 - **무료 체험**: 무료 체험판으로 기능 테스트 [여기](https://releases.aspose.com/email/net/).
 - **임시 면허**: 종합시험을 위한 임시면허 취득 [여기](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 방문하세요 [Aspose 지원 포럼](https://forum.aspose.com/c/email/10) 도움을 요청하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

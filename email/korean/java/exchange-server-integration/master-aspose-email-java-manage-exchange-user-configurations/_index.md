@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java 마스터링: Exchange에서 사용자 구성 관리
 
 Microsoft Exchange에서 사용자 구성을 관리하는 것은 어려울 수 있지만, Aspose.Email for Java는 이 과정을 크게 간소화합니다. 이 튜토리얼에서는 Aspose.Email for Java를 사용하여 Exchange 서버에서 사용자 구성을 관리하는 방법을 안내하며, 구성 읽기, 생성, 업데이트 및 삭제 방법을 다룹니다.
@@ -183,11 +178,3 @@ A: 네, 그렇습니다. [Aspose 문서](https://reference.aspose.com/email/java
 - **구입**: 방문하다 [Aspose 구매 페이지](https://purchase.aspose.com/buy) 라이센스를 위해서.
 - **무료 체험**: 약속 없이 기능을 테스트합니다. [평가판 다운로드 페이지](https://releases.aspose.com/email/java/).
 - **임시 면허**: 임시 면허를 취득하세요 [이 링크](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

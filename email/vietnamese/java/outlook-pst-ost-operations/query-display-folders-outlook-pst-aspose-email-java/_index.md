@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách truy vấn và hiển thị các thư mục do người dùng tạo trong Outlook PST bằng Aspose.Email cho Java
 
 ## Giới thiệu
@@ -179,11 +174,3 @@ Bây giờ, bạn đã hiểu rõ cách truy vấn và hiển thị các thư m�
 - Dùng thử miễn phí: [Tải xuống bản dùng thử](https://releases.aspose.com/email/java/)
 
 Bằng cách làm theo hướng dẫn này, bạn có thể tận dụng sức mạnh của Aspose.Email for Java để quản lý các tệp Outlook PST hiệu quả hơn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

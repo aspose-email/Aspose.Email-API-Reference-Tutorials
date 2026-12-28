@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して MSG ファイルからインライン添付ファイルを抽出する方法
 
 ## 導入
@@ -179,11 +174,3 @@ A: 非同期メソッドを使用して、ファイル処理ロジックを最�
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 このチュートリアルに従うことで、.NETアプリケーション内でメールデータを管理するための強力なツールを利用できるようになります。コーディングを楽しんでください！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

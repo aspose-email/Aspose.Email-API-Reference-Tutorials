@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man krypterar och dekrypterar e-postmeddelanden med Aspose.Email för Java
 
 ## Introduktion
@@ -228,11 +223,3 @@ Genom att följa dessa bästa metoder kan du bibehålla optimal prestanda när d
 den här handledningen lärde du dig hur du krypterar och dekrypterar e-postmeddelanden med Aspose.Email för Java. Du utforskade installationsprocessen, detaljerade implementeringssteg, praktiska tillämpningar och prestandaöverväganden. 
 
 För att ytterligare förbättra dina färdigheter kan du prova att integrera dessa funktioner i en verklig applikation eller utforska ytterligare funktioner som tillhandahålls av Aspose.Email för Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 서명을 사용한 Aspose.Email .NET 메일 병합 구현 방법 가이드
 
 경쟁이 치열한 디지털 환경에서 고객 참여를 높이고 소통을 간소화하려는 기업에게는 개인화된 이메일을 대규모로 전송하는 것이 매우 중요합니다. Aspose.Email for .NET을 사용하면 서명 템플릿 엔진을 사용하여 메일 병합 작업을 자동화할 수 있습니다. 이 튜토리얼에서는 메시지를 손쉽게 개인화하는 효율적인 이메일 자동화 시스템을 만드는 방법을 안내합니다.
@@ -182,11 +177,3 @@ static object GetSignature(object[] args)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 Aspose.Email의 서명 기능을 활용한 메일 병합 기능을 구현하면 시간을 절약할 수 있을 뿐만 아니라 이메일 커뮤니케이션의 일관성과 개인화를 보장할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

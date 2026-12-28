@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用したメールカレンダーと予定のチュートリアル
 
 Aspose.Email Javaチュートリアルで、アプリケーションでカレンダー機能を管理する方法を学びましょう。これらのステップバイステップガイドでは、カレンダーアイテムの作成と操作、会議出席依頼の生成、予定への返信の処理、ICSカレンダーファイルの操作方法を学習します。各チュートリアルでは、一般的なカレンダー操作の実用的なJavaコード例が提供されており、プロフェッショナルな結果でスケジュール管理と予定管理を行うことができる、より効率的なアプリケーションの構築に役立ちます。
@@ -144,11 +139,3 @@ Aspose.Email for .NET を使用して、堅牢な週次タスクスケジュー�
 - [Aspose.Email フォーラム](https://forum.aspose.com/c/email)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

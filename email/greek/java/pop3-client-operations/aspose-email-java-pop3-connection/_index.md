@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να συνδεθείτε με ασφάλεια σε έναν διακομιστή POP3 σε Java χρησιμοποιώντας το Aspose.Email
 ## Εισαγωγή
 Δυσκολεύεστε να συνδεθείτε σε έναν διακομιστή POP3 χρησιμοποιώντας Java; Αυτός ο οδηγός θα σας βοηθήσει να συνδεθείτε με ασφάλεια σε διακομιστές POP3 χρησιμοποιώντας το Aspose.Email για Java, είτε απαιτούν SSL είτε χρειάζονται πρόσβαση μέσω ενός διακομιστή μεσολάβησης HTTP. Μέχρι το τέλος αυτού του σεμιναρίου, θα είστε σε θέση να ρυθμίσετε ασφαλείς συνδέσεις email με ευκολία.
@@ -120,11 +115,3 @@ client.setProxy(proxy);
 - **Προσωρινή Άδεια:** [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ υποστήριξης:** [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/email/10)
 Αυτός ο οδηγός σας εξοπλίζει με τις γνώσεις για να υλοποιήσετε και να διαχειριστείτε με σιγουριά συνδέσεις διακομιστή POP3 χρησιμοποιώντας το Aspose.Email για Java, βελτιώνοντας τις δυνατότητες διαχείρισης email σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

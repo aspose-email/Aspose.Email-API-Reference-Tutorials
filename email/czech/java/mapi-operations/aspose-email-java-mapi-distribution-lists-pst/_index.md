@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Správa distribučních seznamů MAPI v souborech PST pomocí Aspose.Email v Javě
 Správa distribučních seznamů e-mailů je zásadní pro firmy, které chtějí zefektivnit komunikační procesy, zejména při práci s rozsáhlým objemem kontaktů nebo dynamickými týmy. Tento tutoriál vás provede vytvářením a přidáváním distribučních seznamů MAPI (Messaging Application Programming Interface) do souboru PST (Personal Storage Table) pomocí výkonné knihovny Aspose.Email v Javě.
 
@@ -164,11 +159,3 @@ A: Pro bezproblémovou správu velkých datových sad využívejte efektivní te
 
 **Otázka: Je možné importovat existující kontakty do nového PST souboru?**
 A: Rozhodně. Kontakty můžete číst z různých zdrojů a programově je přidávat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

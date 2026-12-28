@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan csatlakozhatunk az Exchange Serverhez EWS és Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -179,11 +174,3 @@ Ez az oktatóanyag végigvezetett az Exchange szerverhez való csatlakozáson az
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Ezzel az átfogó útmutatóval most már felkészült arra, hogy kihasználja az Aspose.Email for .NET erejét az Exchange szerver kommunikációjának kezelésében. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

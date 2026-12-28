@@ -75,11 +75,6 @@ url: /hi/java/exchange-server-integration/aspose-email-java-access-shared-mailbo
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # साझा मेलबॉक्स जावा को Aspose.Email का उपयोग करके एक्सेस करना – गाइड
 
 ## परिचय
@@ -245,15 +240,6 @@ for (String item : items) {
 - [Aspose.Email का उपयोग करके जावा में Exchange सर्वर से कनेक्ट कैसे करें: चरण-दर-चरण गाइड](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Aspose.Email for Java का उपयोग करके EWSClient इंस्टेंस कैसे बनाएं: Exchange सर्वर इंटीग्रेशन गाइड](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Aspose.Email for Java का उपयोग करके Exchange संदेशों को कुशलतापूर्वक कनेक्ट और सूचीबद्ध करें: एक व्यापक गाइड](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```xml
 <dependency>

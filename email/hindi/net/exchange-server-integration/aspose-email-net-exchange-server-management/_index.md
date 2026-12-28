@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET के साथ Exchange सर्वर प्रबंधन में महारत हासिल करें
 
 ## परिचय
@@ -151,11 +146,3 @@ EWS क्लाइंट के साथ Aspose.Email .NET का लाभ �
 - **सहयता मंच**: [Aspose ईमेल फोरम](https://forum.aspose.com/c/email/10)
 
 Exchange Server वितरण सूचियों के प्रबंधन में Aspose.Email .NET की अपनी समझ और अनुप्रयोग को बढ़ाने के लिए इन संसाधनों का अन्वेषण करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

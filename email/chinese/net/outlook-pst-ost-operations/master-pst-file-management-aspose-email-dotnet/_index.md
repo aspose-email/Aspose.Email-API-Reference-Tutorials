@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 PST 文件管理：保护您的 Outlook 数据
 
 在当今的数字时代，安全地管理电子邮件数据对于个人和专业用途都至关重要。处理 Outlook PST 文件（无论是创建、设置安全密码还是删除密码）都可能充满挑战。本教程将指导您使用 Aspose.Email for .NET 轻松高效地管理 PST 文件。
@@ -167,11 +162,3 @@ if (File.Exists(pstFilePath))
 - [获取支持](https://forum.aspose.com/c/email/10)
 
 立即开始尝试使用 Aspose.Email for .NET 来增强您的电子邮件数据管理能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

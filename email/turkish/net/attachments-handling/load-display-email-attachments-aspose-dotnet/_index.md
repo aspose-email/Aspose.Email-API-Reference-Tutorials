@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak E-posta Eklerini Yükleme ve Görüntüleme
 
 ## giriiş
@@ -136,11 +131,3 @@ Aspose.Email'in yeteneklerini keşfetmeye devam etmek için, ekleri olan e-posta
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET ile bilginizi ve yeteneklerinizi daha da geliştirmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

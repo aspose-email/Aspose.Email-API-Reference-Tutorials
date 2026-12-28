@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การส่งอีเมลแบบข้อความธรรมดาด้วย Aspose.Email
-
 
 ## การแนะนำ
 
@@ -117,11 +110,3 @@ public class PlainTextEmail {
 
 ### 6. มีข้อจำกัดใด ๆ เมื่อส่งอีเมลข้อความธรรมดาด้วย Aspose.Email สำหรับ Java หรือไม่
    - ข้อจำกัดอาจขึ้นอยู่กับผู้ให้บริการอีเมลและเซิร์ฟเวอร์ SMTP ของคุณ ตรวจสอบให้แน่ใจว่าคุณปฏิบัติตามข้อจำกัดในการส่งและนโยบายการส่งอีเมล
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

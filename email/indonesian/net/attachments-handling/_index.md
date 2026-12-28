@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Penanganan Lampiran Email untuk Aspose.Email Java
 
 Tutorial penanganan lampiran kami menyediakan panduan terperinci untuk bekerja dengan lampiran email di Java. Ikuti panduan praktis ini untuk mempelajari cara menambahkan, mengekstrak, menghapus, dan menyimpan lampiran dari berbagai format pesan, bekerja dengan lampiran sebaris dan biasa, menangani objek yang disematkan, dan menerapkan operasi lampiran tingkat lanjut. Tutorial ini mencakup contoh kode Java lengkap untuk skenario lampiran umum, yang membantu Anda membangun aplikasi yang dapat mengelola lampiran email secara efektif.
@@ -93,11 +88,3 @@ Pelajari cara menyimpan lampiran TNEF saat menyimpan email sebagai EML dengan As
 - [Forum Aspose.Email](https://forum.aspose.com/c/email)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

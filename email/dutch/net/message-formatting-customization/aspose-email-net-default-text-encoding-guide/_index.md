@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Standaardtekstcodering instellen met Aspose.Email in .NET: uw complete gids
 
 ## Invoering
@@ -180,11 +175,3 @@ Zorg ervoor dat de geselecteerde codering alle tekens in je content ondersteunt.
 - **Tijdelijke licentie:** [Een tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 
 Door deze handleiding te volgen, bent u nu goed toegerust om tekstcodering in uw e-mailtoepassingen te implementeren en optimaliseren met Aspose.Email voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

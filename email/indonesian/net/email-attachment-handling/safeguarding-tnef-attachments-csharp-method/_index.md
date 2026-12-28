@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Melindungi Lampiran TNEF - Metode C#
-
 
 ## Pengantar tentang Pengamanan Lampiran TNEF
 
@@ -103,11 +96,3 @@ Aspose sering merilis pembaruan dan penyempurnaan pada pustakanya. Sebaiknya per
 ### Dapatkah saya menggunakan Aspose.Email dalam proyek komersial?
 
 Ya, Anda dapat menggunakan Aspose.Email dalam proyek komersial. Namun, pastikan untuk meninjau ketentuan lisensi Aspose untuk memastikan kepatuhan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

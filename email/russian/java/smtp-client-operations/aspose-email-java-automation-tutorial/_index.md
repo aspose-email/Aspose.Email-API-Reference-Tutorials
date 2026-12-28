@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение автоматизации электронной почты с помощью Aspose.Email для Java: отправка и синхронизация сообщений
 
 ## Введение
@@ -163,11 +158,3 @@ Aspose.Email Java предлагает универсальные приложе
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/email/java/)
 
 Следуя этому руководству, вы сможете использовать весь потенциал Aspose.Email Java для эффективной автоматизации процессов электронной почты. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como enviar e-mails em massa usando Aspose.Email e SMTP em C#
 
 Enviar e-mails em massa com eficiência pode mudar o jogo para empresas, profissionais de marketing e desenvolvedores. Seja para alcançar clientes, enviar newsletters ou gerenciar comunicações em larga escala, a ferramenta certa pode fazer toda a diferença. Este tutorial guiará você pelo uso do Aspose.Email para .NET para enviar vários e-mails em massa com um cliente SMTP.
@@ -199,11 +194,3 @@ Com certeza. O Aspose.Email é compatível com vários ambientes .NET, incluindo
 - **Fórum de Suporte**: [Suporte por e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Seguindo este tutorial, você estará preparado para implementar soluções robustas de e-mail em massa usando o Aspose.Email para .NET. Boas mensagens!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

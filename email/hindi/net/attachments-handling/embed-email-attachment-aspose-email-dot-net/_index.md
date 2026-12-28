@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके ईमेल को अनुलग्नक के रूप में कैसे एम्बेड करें
 
 ## परिचय
@@ -167,11 +162,3 @@ mainMessage.Attachments.Add(embedMessage);
 अपनी समझ को गहरा करने और अधिकतम लाभ उठाने के लिए इन संसाधनों का अन्वेषण करें **.NET के लिए Aspose.Email**यदि आपके पास और प्रश्न हों, तो कृपया यहां जाएं [Aspose समर्थन मंच](https://forum.aspose.com/c/email/10) सहायता के लिए.
 
 इस व्यापक गाइड का पालन करके, आप अपने अनुप्रयोगों में ईमेल एम्बेडिंग सुविधाओं को प्रभावी ढंग से लागू करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

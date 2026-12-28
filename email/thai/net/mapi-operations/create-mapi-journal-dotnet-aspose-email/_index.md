@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้าง MAPI Journal ใน .NET โดยใช้ Aspose.Email: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -170,11 +165,3 @@ using (PersonalStorage personalStorage = PersonalStorage.Create(
 - **ฟอรั่มการสนับสนุน:** [ถามคำถาม](https://forum.aspose.com/c/email/10)
 
 เมื่อทำตามคำแนะนำนี้แล้ว คุณจะพร้อมสำหรับการจัดการวารสาร MAPI ภายในแอปพลิเคชัน .NET ได้อย่างมีประสิทธิภาพ เจาะลึกทรัพยากรที่จัดเตรียมไว้เพื่อการเรียนรู้และการสำรวจเพิ่มเติม!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

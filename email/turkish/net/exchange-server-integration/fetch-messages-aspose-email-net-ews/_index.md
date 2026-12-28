@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET Kullanarak Exchange Web Hizmetinden Mesajlar Nasıl Alınır
 
 ## giriiş
@@ -201,11 +196,3 @@ Bu öğreticiyi takip ederek, Aspose.Email for .NET kullanarak bir Exchange sunu
 - **Destek Forumu:** [Aspose E-posta Desteği](https://forum.aspose.com/c/email/10)
 
 Bu kılavuzu takip ederek, artık .NET'te Aspose.Email kullanarak bir Exchange sunucusundan iletileri almak için sağlam bir çözüm uygulamak üzere donanımlı olmalısınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

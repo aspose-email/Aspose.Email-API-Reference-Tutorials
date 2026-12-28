@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용하여 Exchange Server에서 이메일을 연결하고 관리하는 방법
 
 오늘날처럼 빠르게 변화하는 비즈니스 환경에서 Exchange 서버를 통해 이메일을 효과적으로 관리하는 것은 효율적인 커뮤니케이션과 생산성 향상에 필수적입니다. 이 튜토리얼에서는 Aspose.Email .NET 라이브러리를 사용하여 Exchange 서버에 연결하는 방법을 단계별로 안내합니다. 특히 특정 기준에 따라 받은 편지함의 이메일을 이동하는 방법에 중점을 둘 것입니다.
@@ -194,11 +189,3 @@ Aspose.Email for .NET을 사용하여 Exchange 서버에서 이메일을 연결,
 - **지원 포럼**: [Aspose 지원 커뮤니티](https://forum.aspose.com/c/email/10)
 
 이러한 개념을 여러분의 고유한 환경에 맞게 적용해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

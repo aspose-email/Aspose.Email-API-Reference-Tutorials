@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java ile Outlook Kişilerini Oluşturma ve Yönetme Uzmanı: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -165,11 +160,3 @@ Başlamaya hazır mısınız? Bu çözümleri projelerinize uygulamaya çalış�
    - Herhangi bir nesne oluşturmadan önce lisans dosya yolunuzun doğru olduğundan ve uygulandığından emin olun.
 4. **Kişileri kaydederken istisnaları nasıl ele alabilirim?**
    - Kaydetme işleminizi yönetmek için bir try-catch bloğuna sarın `IOException` veya diğer ilgili istisnalar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

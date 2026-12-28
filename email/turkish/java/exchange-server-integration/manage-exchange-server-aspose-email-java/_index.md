@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email ile Exchange Server Yönetiminde Uzmanlaşma
 ## giriiş
 Günümüzün hızlı tempolu iş ortamında, etkili e-posta yönetimi hayati önem taşır. İster bir kurumsal BT uzmanı olun, ister iş akışlarını otomatikleştirmek isteyen bir geliştirici olun, bir Exchange sunucusuna bağlanmak işlemlerinizi önemli ölçüde kolaylaştırabilir. Bu kapsamlı kılavuz, Microsoft Exchange Server'ınıza bağlanmak ve onu yönetmek için Aspose.Email for Java'yı kullanma konusunda size yol gösterecektir.
@@ -180,11 +175,3 @@ Sonraki adımlar arasında Aspose.Email kütüphanesinin daha gelişmiş özelli
    - Sınırlama olmaksızın tam işlevsellik için geçerli bir satın alma veya geçici lisans gereklidir.
 4. **Java 16 kesin bir gereklilik mi?**
    - Önerilirken, JDK sürümünüzle uyumluluğunu kontrol edin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

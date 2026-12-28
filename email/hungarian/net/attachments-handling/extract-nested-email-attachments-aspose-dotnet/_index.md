@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan lehet kinyerni beágyazott e-mail mellékleteket az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -188,11 +183,3 @@ Cselekedjen még ma, és kezdje el bevezetni ezeket a megoldásokat az alkalmaz�
 
 5. **Van-e korlátozás az ezzel a módszerrel feldolgozható e-mailek méretére vonatkozóan?**
    - Bár az Aspose.Email robusztus, a nagyon nagy e-mailek további memóriakezelési stratégiákat igényelhetnek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

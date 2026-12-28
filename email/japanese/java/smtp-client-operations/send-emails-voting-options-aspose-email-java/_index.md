@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java の実装方法: 投票オプション付きのメール送信
 
 今日の急速に変化するデジタル世界では、効率的なコミュニケーションが不可欠です。特に、意思決定プロセスに複数のステークホルダーが関与する場合はなおさらです。メール投票機能は、フィードバックを迅速に収集することで、プロジェクト管理を効率化します。このチュートリアルでは、Aspose.Email for Java を使用して投票オプション付きのメールを送信し、コミュニケーション戦略を大幅に強化する方法を説明します。
@@ -195,11 +190,3 @@ A5: はい、さまざまな Java フレームワークやアプリケーショ�
 - **無料トライアル**： [Aspose 無料トライアル](https://releases.aspose.com/email/java/)
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム**： [Aspose サポート](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

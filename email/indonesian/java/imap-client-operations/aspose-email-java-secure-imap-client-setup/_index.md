@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyiapkan Klien IMAP Aman dengan Aspose.Email untuk Java
 
 ## Perkenalan
@@ -185,11 +180,3 @@ Sebagai langkah selanjutnya, pertimbangkan untuk mengeksplorasi lebih jauh fitur
 ## Sumber daya
 Untuk bantuan lebih lanjut dan informasi lebih rinci:
 - **Dokumentasi**: [Dokumentasi Java Aspose.Email](https://reference.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

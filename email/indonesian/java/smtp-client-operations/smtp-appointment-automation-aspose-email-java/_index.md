@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan SMTP & Appointment Automation di Java Menggunakan Aspose.Email
 
 ## Perkenalan
@@ -234,11 +229,3 @@ Berikut adalah beberapa kasus penggunaan dunia nyata di mana Anda dapat menerapk
 3. **Solusi Perangkat Lunak SDM**: Tingkatkan peralatan SDM dengan pengaturan janji temu otomatis untuk wawancara atau tinjauan kinerja.
 
 Dengan memanfaatkan Aspose.Email untuk Java, Anda dapat menyederhanakan komunikasi email dan manajemen janji temu di aplikasi Anda, yang mengarah ke alur kerja yang lebih efisien dan peningkatan produktivitas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

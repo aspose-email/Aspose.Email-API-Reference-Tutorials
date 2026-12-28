@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Koneksi Email POP3 di .NET Menggunakan Aspose.Email
 
 ## Perkenalan
@@ -156,11 +151,3 @@ Anda kini telah mempelajari cara terhubung ke server POP3 menggunakan Aspose.Ema
 - [Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile PST Dosya Yönetiminde Ustalaşma
 
 ## giriiş
@@ -148,11 +143,3 @@ C5: Başka kütüphaneler de mevcut olsa da Aspose.Email, kurumsal kullanım sen
 - **Destek**: [Aspose Topluluk Forumu](https://forum.aspose.com/c/email/10)
 
 Bu eğitim, Aspose.Email for .NET kullanarak OST/PST dosyalarını etkili bir şekilde yönetmek için gereken bilgi ve araçlarla sizi güçlendirmeyi amaçlamaktadır. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

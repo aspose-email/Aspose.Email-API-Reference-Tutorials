@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan állítsunk be követő jelzőket a MapiMessage vázlatokban az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -162,11 +157,3 @@ V5: Általában az Aspose.Email API-jának használatával hozza létre vagy man
 - **Licenc vásárlása:** [Vásárolja meg az Aspose.Email-t](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió:** [Ingyenes kezdés](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély:** [Ideiglenes hozzáférés kérése](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

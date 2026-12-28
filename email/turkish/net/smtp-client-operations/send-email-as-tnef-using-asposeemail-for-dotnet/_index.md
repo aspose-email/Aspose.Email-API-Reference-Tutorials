@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak E-postaları TNEF Olarak Nasıl Gönderebilirsiniz: Geliştiricinin Kılavuzu
 
 ## giriiş
@@ -184,11 +179,3 @@ Artık Aspose.Email for .NET ile e-postaları TNEF olarak gönderme konusunda us
 - **Geçici Lisans**: Geçici bir lisans almak için: [Aspose'un Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/)
 
 Denemeye hazır mısınız? Bu çözümü projelerinize uygulamak, e-posta iletişimlerinizi yönetme şeklinizi geliştirecek ve zengin içeriğin doğru ve etkili bir şekilde iletilmesini sağlayacaktır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

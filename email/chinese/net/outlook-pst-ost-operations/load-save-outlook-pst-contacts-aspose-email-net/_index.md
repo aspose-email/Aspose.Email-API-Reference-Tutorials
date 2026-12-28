@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 加载和保存 Outlook PST 联系人
 
 ## 介绍
@@ -193,11 +188,3 @@ foreach (MessageInfo messageInfo in messageInfoCollection)
 - [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
 
 本教程将帮助您使用 Aspose.Email for .NET 高效管理电子邮件联系人。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการกำหนดค่า ImapClient ด้วย Aspose.Email สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -185,11 +180,3 @@ imapClient.AppendMessages(messages);
 - **ทดลองใช้งานฟรี**:เริ่มต้นการเดินทางของคุณด้วยการทดลองใช้ฟรีได้ที่ [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/email/net/)
 
 การนำขั้นตอนเหล่านี้ไปใช้จะช่วยให้คุณมีพื้นฐานที่มั่นคงในการจัดการอีเมลในแอปพลิเคชัน .NET โดยใช้ Aspose.Email ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

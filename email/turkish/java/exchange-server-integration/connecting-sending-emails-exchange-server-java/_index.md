@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java ile Aspose.Email kullanarak Exchange Server üzerinden E-postaları Nasıl Bağlayabilir ve Gönderebilirsiniz
 
 Günümüzün birbirine bağlı dünyasında, e-posta iş akışlarını verimli bir şekilde yönetmek her ölçekteki işletme için hayati önem taşır. İster bülten göndermek, ister müşteri sorgularını işlemek veya dahili iletişim kurmak olsun, e-postalar kurumsal iletişimde önemli bir rol oynar. Ancak, mevcut altyapınızla sorunsuz bir şekilde entegre olan otomatik bir e-posta sistemi kurmak zor olabilir. Bu eğitim, Aspose.Email for Java kullanarak Exchange Server'a bağlanma ve e-posta gönderme sürecinde size rehberlik edecektir.
@@ -184,11 +179,3 @@ Aspose.Email tarafından sunulan e-posta alma, takvim yönetimi ve kişi senkron
 - [Belgeleme](https://reference.aspose.com/email/java/)
 - [Aspose.Email'i indirin](https://releases.aspose.com/email/java/)
 - [Lisans Satın Alın](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

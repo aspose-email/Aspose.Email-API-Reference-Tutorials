@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägga till nya TNEF-bilagor i C#
-
 
 ## Introduktion till TNEF-bilagor och Aspose.Email för .NET
 
@@ -96,11 +89,3 @@ Ja, du kan använda Aspose.Email för .NET i både personliga och kommersiella p
 ### Var kan jag hitta mer dokumentation och exempel?
 
 För mer detaljerad dokumentation och kodexempel kan du besöka [Aspose.Email för .NET-dokumentation](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

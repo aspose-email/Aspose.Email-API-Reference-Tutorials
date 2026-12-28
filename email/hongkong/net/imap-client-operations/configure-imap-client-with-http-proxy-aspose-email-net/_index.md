@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 設定帶有 HTTP 代理的 IMAP 用戶端：完整指南
 
 ## 介紹
@@ -153,11 +148,3 @@ using (ImapClient client = new ImapClient("imap.domain.com", "username", "passwo
 - **支援論壇**： [Aspose 電子郵件支持](https://forum.aspose.com/c/email/10)
 
 利用 Aspose.Email for .NET 簡化工作流程並增強安全性，自信地投入您的電子郵件專案。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

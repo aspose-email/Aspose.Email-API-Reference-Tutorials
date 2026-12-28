@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email का उपयोग करके .NET में PST फ़ाइलों से मेमोरीस्ट्रीम में ईमेल कैसे सेव करें?
 ## परिचय
 PST फ़ाइलों से ईमेल को डिस्क पर सहेजे बिना निकालने से डेटा संग्रह और प्रसंस्करण में काफ़ी आसानी हो सकती है। यह ट्यूटोरियल दर्शाता है कि संदेशों को सीधे .NET में सहेजने के लिए Aspose.Email for .NET का उपयोग कैसे करें `MemoryStream`इससे कार्यकुशलता और लचीलापन दोनों बढ़ेगा।
@@ -135,11 +130,3 @@ foreach (MessageInfo messageInfo in inbox.EnumerateMessages())
 - [मुफ्त परीक्षण](https://releases.aspose.com/email/net/)
 - [अस्थायी लाइसेंस अनुरोध](https://purchase.aspose.com/temporary-license/)
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

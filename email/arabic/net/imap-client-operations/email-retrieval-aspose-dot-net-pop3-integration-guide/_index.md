@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان استرداد البريد الإلكتروني باستخدام Aspose.Email لـ .NET: دليل شامل لتكامل POP3
 
 ## مقدمة
@@ -166,11 +161,3 @@ A5: يدعم Aspose.Email أيضًا تكامل IMAP؛ راجع وثائقهم �
 - **تحميل**:احصل على أحدث إصدار من Aspose.Email لـ .NET من [صفحة الإصدارات](https://releases.aspose.com/email/net/)
 - **شراء**:اشترِ ترخيصًا أو احصل على نسخة تجريبية مجانية من [شراء Aspose](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**:قم بتنزيل Aspose.Email لـ .NET واختباره باستخدام هذا الرابط: [نسخة تجريبية مجانية](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

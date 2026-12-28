@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Настройка клиента IMAP с помощью Aspose.Email для Java: подробное руководство
 
 ## Введение
@@ -146,11 +141,3 @@ imapClient.setSecurityOptions(SecurityOptions.SSLImplicit); // Неявный SS
 - [Поддерживать](https://forum.aspose.com/c/email/10)
 
 В этом руководстве представлено подробное пошаговое руководство по настройке клиента IMAP с использованием Aspose.Email на Java, что гарантирует вам уверенность и эффективность при выполнении задач интеграции электронной почты.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

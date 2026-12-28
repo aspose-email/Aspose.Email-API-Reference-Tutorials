@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI-Nachrichteneigenschaften in .NET mit Aspose.Email beherrschen: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -191,11 +186,3 @@ Sie beherrschen nun das Erstellen und Festlegen von Eigenschaften für MapiMessa
 - **Kostenlose Testversion:** [Starten Sie mit einer kostenlosen Testversion](https://releases.aspose.com/email/net/)
 - **Temporäre Lizenz:** [Erwerben Sie eine temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung:** [Aspose Support Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で読み込みオプションを使用して電子メール メッセージを読み込む
-
 
 ## Aspose.Email for .NET の紹介
 
@@ -165,11 +158,3 @@ Aspose.Email for .NETライブラリは、ウェブサイトからダウンロ�
 ### メールの読み込み中にエラーが発生した場合はどうすればよいですか?
 
 メールの読み込み中にエラーが発生した場合は、読み込みコードをtry-catchブロックで囲み、例外処理を実行してください。これにより、発生した問題を特定し、対処しやすくなります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

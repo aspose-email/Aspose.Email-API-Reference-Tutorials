@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Caricamento di messaggi di posta elettronica con opzioni di caricamento in C#
-
 
 ## Introduzione ad Aspose.Email per .NET
 
@@ -165,11 +158,3 @@ Assolutamente! Aspose.Email per .NET supporta il caricamento e la gestione di em
 ### Cosa devo fare se riscontro degli errori durante il caricamento delle email?
 
 Se riscontri errori durante il caricamento dell'email, assicurati di racchiudere il codice di caricamento in un blocco try-catch per gestire le eccezioni. Questo ti aiuterà a identificare e risolvere eventuali problemi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

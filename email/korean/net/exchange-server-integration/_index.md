@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java를 위한 Exchange Server 통합 튜토리얼
 
 Aspose.Email Java 튜토리얼을 사용하여 Exchange Server와 통합하는 방법을 알아보세요. 이 상세한 가이드는 Exchange 서버 연결, 사서함 및 폴더 액세스, 메시지 및 약속 관리, 그리고 Exchange 관련 기능 구현 방법을 보여줍니다. 각 튜토리얼에는 Exchange 웹 서비스(EWS) 및 기타 Exchange 프로토콜을 활용하여 Microsoft Exchange와 원활하게 연동되는 강력한 이메일 관리 솔루션을 구축하는 방법을 보여주는 Java 코드 예제가 포함되어 있습니다.
@@ -285,11 +280,3 @@ Aspose.Email for .NET을 사용하여 Exchange Server 받은 편지함 규칙을
 - [Aspose.Email 포럼](https://forum.aspose.com/c/email)
 - [무료 지원](https://forum.aspose.com/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

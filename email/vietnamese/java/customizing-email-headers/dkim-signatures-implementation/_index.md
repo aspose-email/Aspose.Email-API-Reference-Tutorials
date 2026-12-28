@@ -13,12 +13,6 @@ url: /vi/java/customizing-email-headers/dkim-signatures-implementation/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác thực Email DKIM: Triển khai Chữ ký với Aspose.Email
 
 ## Cách ký Email bằng DKIM sử dụng Aspose.Email
@@ -139,11 +133,3 @@ Bạn hiện đã biết **cách ký email** bằng DKIM sử dụng Aspose.Emai
 **Cập nhật lần cuối:** 2026-04-05  
 **Kiểm tra với:** Aspose.Email for Java 24.12 (latest)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

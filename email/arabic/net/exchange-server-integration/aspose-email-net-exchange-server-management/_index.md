@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة خادم Exchange باستخدام Aspose.Email .NET
 
 ## مقدمة
@@ -151,11 +146,3 @@ client.DeleteFromDistributionList(distributionLists[0], membersToDelete);
 - **منتدى الدعم**: [منتدى البريد الإلكتروني Aspose](https://forum.aspose.com/c/email/10)
 
 استكشف هذه الموارد لتعزيز فهمك وتطبيقك لـ Aspose.Email .NET في إدارة قوائم توزيع Exchange Server.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

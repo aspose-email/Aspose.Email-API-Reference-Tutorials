@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления задачами на серверах Exchange с помощью Aspose.Email для Java
 
 В современной быстро меняющейся бизнес-среде эффективное управление задачами имеет решающее значение для поддержания производительности и достижения целей. Использование возможности программного взаимодействия с серверами электронной почты, такими как Microsoft Exchange, может значительно расширить ваши возможности управления задачами. Это руководство проведет вас через использование мощной библиотеки Java Aspose.Email для создания экземпляра клиента Exchange, установки часовых поясов для задач, извлечения задач на основе определенных статусов и многого другого. Используя эти функции, вы сможете легко автоматизировать свой рабочий процесс.
@@ -199,11 +194,3 @@ ExchangeMessageInfoCollection messageInfoCol = client.listMessages(client.getMai
 
 2. **Как настроить Aspose.Email в моем проекте?**  
    Добавьте зависимость Maven в ваш `pom.xml` и настройте свою среду, как описано выше.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

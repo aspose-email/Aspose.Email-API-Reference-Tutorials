@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET mestere: EWS visszaállítás implementálása egyéni kivételekkel
 
 ## Bevezetés
@@ -198,11 +193,3 @@ Készen áll a következő lépésre? Alkalmazza ezeket a stratégiákat projekt
    - A csomag projekthez való hozzáadásához használd a NuGet csomagkezelőt vagy a .NET parancssori felületet.
 3. **Használhatom az Aspose.Emailt a .NET Framework régebbi verzióival?**
    - Igen, de a kompatibilitást a könyvtár dokumentációjának ellenőrzésével kell biztosítani.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bevara TNEF-bilagor med Aspose.Email för .NET: En komplett guide
 
 Har du problem med att upprätthålla integriteten hos TNEF-bilagor under e-postkonvertering? Många utvecklare kämpar med skadade eller ofullständiga filer på grund av förlorade ursprungliga gränser. Den här guiden visar dig hur du använder Aspose.Email för .NET för att smidigt bevara dessa viktiga bilagegränser.
@@ -147,11 +142,3 @@ Redo att omsätta detta i praktiken? Testa att implementera dessa lösningar och
 - **Stöd**: [Aspose e-postforum](https://forum.aspose.com/c/email/10)
 
 Vi hoppas att den här guiden ger dig möjlighet att effektivt hantera TNEF-bilagor i dina .NET-projekt med hjälp av Aspose.Email. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

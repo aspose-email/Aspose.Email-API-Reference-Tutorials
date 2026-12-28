@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Klien SMTP Bind dengan IP Tertentu menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -160,11 +155,3 @@ Dalam tutorial ini, Anda mempelajari cara menyiapkan klien SMTP dengan alamat IP
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan mengikuti panduan ini, Anda dapat dengan yakin mengimplementasikan klien SMTP bind dengan IP tertentu menggunakan Aspose.Email untuk .NET di aplikasi Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

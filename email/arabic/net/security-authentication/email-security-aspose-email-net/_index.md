@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أمان البريد الإلكتروني: تشفير وفك تشفير رسائل البريد الإلكتروني باستخدام Aspose.Email .NET
 
 ## إتقان أمان البريد الإلكتروني: دليل شامل لتشفير وفك تشفير رسائل البريد الإلكتروني باستخدام Aspose.Email لـ .NET
@@ -177,11 +172,3 @@ bool isEncryptedAfterDecryption = decryptedMailMessage.IsEncrypted;
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 باتباع هذا الدليل، يمكنك ضمان أمان مراسلاتك الإلكترونية وتوافقها مع أعلى معايير حماية البيانات. ابدأ الآن بتشفير وفك تشفير مراسلاتك الرقمية!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

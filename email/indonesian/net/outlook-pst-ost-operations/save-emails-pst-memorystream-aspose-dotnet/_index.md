@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyimpan Email dari File PST ke MemoryStream di .NET Menggunakan Aspose.Email
 ## Perkenalan
 Mengekstrak email dari file PST tanpa menyimpannya ke disk dapat secara signifikan memperlancar pengarsipan dan pemrosesan data. Tutorial ini menunjukkan cara menggunakan Aspose.Email untuk .NET untuk menyimpan pesan langsung ke dalam `MemoryStream`, meningkatkan efisiensi dan fleksibilitas.
@@ -135,11 +130,3 @@ Anda telah mempelajari cara menyimpan email dari file PST ke `MemoryStream` meng
 - [Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Permintaan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

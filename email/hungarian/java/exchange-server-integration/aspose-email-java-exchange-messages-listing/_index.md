@@ -68,10 +68,6 @@ url: /hu/java/exchange-server-integration/aspose-email-java-exchange-messages-li
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan csatlakoztassuk az Exchange-t és listázzuk a nyilvános mappákat Java-ban
 
 ## Bevezetés
@@ -273,11 +269,3 @@ Most már rendelkezik egy teljes, termelés‑kész recepttel a **how to connect
 - [Hogyan csatlakozzunk az Exchange Serverhez az Aspose.Email for Java használatával: Lépésről‑lépésre útmutató](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Hogyan csatlakozzunk és listázzuk az Exchange Server mappákat az Aspose.Email for Java használatával](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
 - [Exchange Server mappák kezelése az Aspose.Email for Java használatával: Átfogó útmutató](/email/java/exchange-server-integration/exchange-server-folders-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

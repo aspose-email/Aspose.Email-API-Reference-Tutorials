@@ -67,11 +67,6 @@ url: /tr/java/email-message-operations/aspose-email-java-save-load-amp-emails/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # İnteraktif AMP e-posta oluşturma: ana e-posta yönetimi – AMP kullanarak e-postaları kaydet ve yükle (Aspose.Email for Java)
 
 ## Giriş
@@ -215,12 +210,3 @@ C: Maven `<dependency>` girişinizdeki sürüm numarasını en son sürüme değ
 - [Java'da Aspose.Email ile Ana E-posta Yönetimi: E-postaları Kolayca Oluştur ve Kaydet](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
 - [Aspose.Email for Java ile E-posta Mesajlarını Nasıl Yüklenir: Adım Adım Kılavuz](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [Aspose.Email Java ve MAPI Mesajları Kullanarak E-postalarda İnteraktif Anketler Nasıl Oluşturulur](/email/java/message-formatting-customization/create-polls-aspose-email-java-mapi-messages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

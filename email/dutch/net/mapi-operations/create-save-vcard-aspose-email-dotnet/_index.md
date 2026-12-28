@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een VCard-contactpersoon maken en opslaan met Aspose.Email voor .NET
 
 ## Invoering
@@ -208,11 +203,3 @@ In deze tutorial hebben we besproken hoe je een vCard-contactpersoon kunt aanmak
 
 5. **Wat moet ik doen als er fouten optreden tijdens de installatie?**
    - Zorg ervoor dat u de juiste versie van .NET hebt geïnstalleerd en dat Aspose.Email correct is toegevoegd aan uw projectafhankelijkheden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

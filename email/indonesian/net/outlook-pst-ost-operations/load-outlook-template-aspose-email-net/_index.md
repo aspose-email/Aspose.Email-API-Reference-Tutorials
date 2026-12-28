@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial: Cara Memuat File Template Outlook dalam .NET Menggunakan Aspose.Email
 
 ## Perkenalan
@@ -148,11 +143,3 @@ Jelajahi fitur-fitur Aspose.Email for .NET lebih lanjut untuk memperluas kemampu
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan pengetahuan ini, Anda kini siap memuat dan mengelola templat Outlook secara efisien di aplikasi .NET Anda menggunakan Aspose.Email. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

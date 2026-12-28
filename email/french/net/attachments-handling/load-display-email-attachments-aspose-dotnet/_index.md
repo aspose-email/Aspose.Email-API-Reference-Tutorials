@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment charger et afficher les pièces jointes d'un e-mail avec Aspose.Email pour .NET
 
 ## Introduction
@@ -136,11 +131,3 @@ Pour explorer davantage les fonctionnalités d'Aspose.Email, envisagez des fonct
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 Explorez ces ressources pour approfondir vos connaissances et vos compétences avec Aspose.Email pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

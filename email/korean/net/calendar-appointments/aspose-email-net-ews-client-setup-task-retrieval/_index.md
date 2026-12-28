@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 활용한 마스터 작업 관리
 ## 소개
 오늘날 빠르게 변화하는 업무 환경에서 효율적인 작업 관리는 매우 중요하며, 특히 Microsoft Exchange Server와 연동할 때 더욱 그렇습니다. 이 튜토리얼에서는 Aspose.Email for .NET을 사용하여 EWS 클라이언트를 설정하고 특정 기준에 따라 작업을 가져오는 방식으로 작업 검색을 자동화하는 방법을 보여줍니다.
@@ -195,11 +190,3 @@ Aspose.Email의 EWS 클라이언트는 다양한 시나리오에서 사용될 �
 - [다운로드](https://releases.aspose.com/email/net/)
 - [구입](https://purchase.aspose.com/buy)
 - [무료 체험](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

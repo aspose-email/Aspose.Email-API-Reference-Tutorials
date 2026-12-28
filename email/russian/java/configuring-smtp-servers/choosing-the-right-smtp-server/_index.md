@@ -10,12 +10,6 @@ url: /ru/java/configuring-smtp-servers/choosing-the-right-smtp-server/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отправка Email на Java: Выберите правильный SMTP‑сервер с Aspose.Email
 
 ## Введение
@@ -160,11 +154,3 @@ public class EmailSender {
 **Последнее обновление:** 2026-03-31  
 **Тестировано с:** Aspose.Email for Java 24.11 (latest)  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

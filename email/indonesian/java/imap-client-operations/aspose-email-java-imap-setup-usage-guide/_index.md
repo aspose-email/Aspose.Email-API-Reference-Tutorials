@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Pengaturan Java IMAP Aspose.Email: Panduan Konfigurasi dan Penggunaan Aman untuk Pengembang
 
 **Perkenalan**
@@ -203,11 +198,3 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk bereksperimen dengan fitur ta
 **Sumber daya**
 - Dokumentasi: [Referensi Java Aspose.Email](https://reference.aspose.com/email/java/)
 - Unduh:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

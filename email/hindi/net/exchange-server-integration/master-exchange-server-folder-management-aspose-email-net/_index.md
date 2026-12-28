@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ Exchange Server फ़ोल्डर प्रबंधन में महारत हासिल करना
 
 Exchange Server मेलबॉक्स में फ़ोल्डरों को प्रभावी ढंग से प्रबंधित करना संगठित ईमेल संचार और बढ़ी हुई उत्पादकता के लिए आवश्यक है। यह व्यापक मार्गदर्शिका आपको दिखाएगी कि अपने Exchange सर्वर पर फ़ोल्डर बनाने, प्रबंधित करने और हटाने के लिए Aspose.Email for .NET लाइब्रेरी का उपयोग कैसे करें, इसकी शक्तिशाली सुविधाओं का लाभ उठाएं।
@@ -246,11 +241,3 @@ public class CheckAndDeleteFolders
 - **प्रचय संसाधन:** सर्वर लोड को कम करने के लिए फ़ोल्डर संचालन को बैचों में संभालें।
 - **त्रुटि प्रबंधन:** नेटवर्क समस्याओं और अनधिकृत पहुंच के लिए मजबूत त्रुटि प्रबंधन लागू करें।
 - **स्मृति प्रबंधन:** संसाधनों को मुक्त करने के लिए अप्रयुक्त वस्तुओं का तुरंत निपटान करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

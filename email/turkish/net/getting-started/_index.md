@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java Geliştiricileri için Aspose.Email Başlangıç Eğitimleri
 
 Yolculuğunuza, kurulum, lisans yapılandırması ve Java'da ilk e-posta uygulamalarınızı oluşturma konusunda size yol gösterecek bu temel Aspose.Email eğitimleriyle başlayın. Başlangıç seviyesindekilere uygun kılavuzlarımız, geliştirme ortamınızı nasıl kuracağınızı, Aspose.Email kitaplığını nasıl başlatacağınızı ve temel e-posta işlemlerini nasıl gerçekleştireceğinizi gösterir. Temel konularda hızla ustalaşmak ve Java uygulamalarınızda daha gelişmiş e-posta işleme görevlerine hazırlanmak için bu eğitimleri izleyin.
@@ -27,11 +22,3 @@ Yolculuğunuza, kurulum, lisans yapılandırması ve Java'da ilk e-posta uygulam
 - [Aspose.E-posta Forumu](https://forum.aspose.com/c/email)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

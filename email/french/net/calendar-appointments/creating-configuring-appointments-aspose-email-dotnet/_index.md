@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer et configurer des rendez-vous avec Aspose.Email .NET : guide étape par étape
 
 ## Introduction
@@ -154,11 +149,3 @@ Ce guide vous a permis d'acquérir les connaissances nécessaires pour créer et
 - **Forum d'assistance :** [Assistance par e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Grâce à ce guide complet, vous êtes désormais prêt à exploiter la puissance d'Aspose.Email pour .NET dans vos applications. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

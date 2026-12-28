@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 读取 Outlook .msg 文件：完整指南
 
 ## 介绍
@@ -151,11 +146,3 @@ string votingButtons = options.VotingButtons; // 投票选项以分号分隔的�
 - **临时执照**请求它 [这里](https://purchase.aspose.com/temporary-license/)
 
 如果您遇到任何问题，请随时通过支持论坛联系我们。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

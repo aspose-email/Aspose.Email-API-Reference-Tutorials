@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تجاوز شهادات SSL غير الصالحة في .NET باستخدام Aspose.Email
 
 ## مقدمة
@@ -164,11 +159,3 @@ private static bool RemoteCertificateValidationHandler(object sender, X509Certif
 - **يدعم:** [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
 
 إن تنفيذ هذا الحل مع Aspose.Email لـ .NET قد يعمل على تحسين عملية التطوير لديك بشكل كبير، مما يسمح لك بالتركيز على بناء تطبيقات قوية دون انقطاعات شهادة SSL.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestione dei file EML: operazioni di caricamento e salvataggio in C#
-
 
 ## Introduzione ai file EML
 
@@ -158,11 +151,3 @@ Sì, Aspose.Email consente di caricare più file EML in batch, rendendo più com
 ### Aspose.Email è adatto ai progetti commerciali?
 
 Sì, Aspose.Email è una libreria versatile adatta sia a progetti personali che commerciali, che offre potenti funzionalità per la manipolazione delle e-mail.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

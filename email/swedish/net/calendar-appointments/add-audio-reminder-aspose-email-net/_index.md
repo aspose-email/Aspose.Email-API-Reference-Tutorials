@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man lägger till ljudpåminnelser till kalenderhändelser med hjälp av Aspose.Email .NET
 
 Missar du viktiga möten eller deadlines eftersom digitala kalendrar inte är tillräckligt effektiva? Med den ökande användningen av distansarbete och digital schemaläggning är det lätt att missa viktiga händelser utan ordentliga påminnelser. Den här handledningen visar dig hur du kan förbättra dina kalenderhändelser med ljudpåminnelser med hjälp av Aspose.Email för .NET.
@@ -166,11 +161,3 @@ A: Börja med en gratis provperiod. För längre tids användning kan du överv�
 - **Supportforum**: [Aspose e-postsupport](https://forum.aspose.com/c/email/10)
 
 Genom att följa den här guiden har du utrustat dig med kunskapen för att implementera ljudpåminnelser i dina kalenderhändelser med hjälp av Aspose.Email för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

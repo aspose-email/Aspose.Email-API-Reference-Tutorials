@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 通过索引删除 POP3 电子邮件
 
 ## 介绍
@@ -145,11 +140,3 @@ A5：虽然 Aspose.Email 效率很高，但请注意服务器限制，如果要�
 - **支持论坛**： [Aspose 电子邮件支持](https://forum.aspose.com/c/email/10)
 
 在您的 .NET 项目中实施此解决方案，以有效地管理您的电子邮件收件箱并探索 Aspose.Email for .NET 提供的更多功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

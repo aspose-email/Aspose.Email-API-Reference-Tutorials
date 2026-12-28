@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Integrace klienta .NET Exchange s Aspose.Email: Komplexní průvodce pro vývojáře
 
 ## Zavedení
@@ -197,11 +192,3 @@ A5: Zkontrolujte oprávnění složky a ujistěte se, že zadaný identifikátor
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/email/10)
 
 Tato komplexní příručka by vám měla poskytnout znalosti pro efektivní integraci a správu e-mailů pomocí Aspose.Email pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

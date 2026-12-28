@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تهيئة مستخدم اختبار Google في .NET باستخدام Aspose.Email للتكامل السلس للبريد الإلكتروني
 
 ## مقدمة
@@ -200,11 +195,3 @@ class GoogleTestUserV1(string name, string eMail, string password, string client
 - يدعم: [منتدى أسبوزي](https://forum.aspose.com/c/email/10)
 
 ابدأ رحلتك مع Aspose.Email لـ .NET اليوم واكتشف إمكانيات جديدة في تكامل البريد الإلكتروني!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

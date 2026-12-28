@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Contacten efficiënt laden en opslaan met Aspose.Email .NET
 
 ## Invoering
@@ -159,11 +154,3 @@ Als volgende stap kunt u overwegen om meer functies van Aspose.Email te verkenne
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Ontdek de robuuste functies van Aspose.Email voor .NET en zie hoe het uw contactbeheerprocessen kan transformeren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

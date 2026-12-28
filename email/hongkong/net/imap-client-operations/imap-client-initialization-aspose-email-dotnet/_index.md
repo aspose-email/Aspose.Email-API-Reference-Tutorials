@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 掌握 IMAP 用戶端初始化與設定
 
 ## 介紹
@@ -35,7 +30,6 @@
 - IMAP 伺服器的正在執行實例（例如，Gmail、Outlook）。
 - 您將與 Aspose.Email 一起使用的電子郵件帳戶的正確存取憑證。
   
-
 ### 知識前提
 - 對 C# 和 .NET 程式設計有基本的了解。
 - 熟悉電子郵件協議，尤其是 IMAP。
@@ -158,11 +152,3 @@ A5：常見用途包括電子郵件過濾、自動回覆以及與其他商業軟
 - **免費試用**： [開始免費試用](https://releases.aspose.com/email/net/)
 - **臨時執照**： [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

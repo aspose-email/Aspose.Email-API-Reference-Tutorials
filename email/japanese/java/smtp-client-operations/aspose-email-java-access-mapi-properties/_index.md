@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # メール自動化をマスターする: Aspose.Email Java を使用して Outlook MAPI プロパティにアクセスし、操作する
 
 ## 導入
@@ -204,11 +199,3 @@ Aspose.Email を使用する場合は、次のヒントを考慮してくださ�
    - Aspose.Email は主に Microsoft Outlook MSG ファイルに焦点を当てています。
 5. **これを既存のシステムにどのように統合できますか?**
    - Java の統合機能を活用して、API を使用して CRM またはその他のプラットフォームに接続します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

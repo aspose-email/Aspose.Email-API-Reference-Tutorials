@@ -79,10 +79,6 @@ url: /id/java/attachments-handling/aspose-email-java-tnef-attachments-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai penambahan lampiran ke eml dan mengonversi msg ke eml java dengan Aspose.Email Java: menangani TNEF & lampiran email  
 
 Dalam aplikasi modern yang berfokus pada email, Anda sering perlu **menambahkan lampiran ke eml**, **mengonversi msg ke eml java**, dan mempertahankan format khusus seperti TNEF. Baik Anda membangun layanan arsip, alat migrasi, atau penampil email sisi klien, Aspose.Email untuk Java memberi Anda cara yang bersih dan programatik untuk melakukannya. Pada tutorial ini Anda akan melihat secara tepat cara **menambahkan lampiran ke eml**, **mengonversi msg ke eml java**, bekerja dengan skenario batch msg ke eml, dan menangani data TNEF menggunakan pustaka Aspose.Email Java.
@@ -272,13 +268,6 @@ A: Tentu saja. Loop melalui file, terapkan langkah konversi seperti di atas, dan
 - [How to Add Aspose.Email Maven Dependency and Retrieve Email Attachment Content Descriptions (Java)](/email/java/attachments-handling/retrieve-email-attachment-content-descriptions-aspose-email-java/)
 - [Extract Email Attachments Java with Aspose.Email – Complete Guide](/email/java/attachments-handling/extract-email-attachments-java-aspose-email/)
 
-
-
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -287,10 +276,3 @@ A: Tentu saja. Loop melalui file, terapkan langkah konversi seperti di atas, dan
     <classifier>jdk16</classifier>
 </dependency>
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

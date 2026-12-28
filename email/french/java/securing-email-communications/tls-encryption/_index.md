@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Chiffrement TLS avec Aspose.Email
-
 
 Dans ce guide complet, nous vous expliquerons comment implémenter le chiffrement TLS (Transport Layer Security) à l'aide de l'API polyvalente Aspose.Email pour Java. Le chiffrement TLS garantit des communications par e-mail sécurisées et privées, protégeant ainsi vos informations sensibles.
 
@@ -87,11 +80,3 @@ Oui, maintenez toujours vos bibliothèques de messagerie et vos serveurs à jour
 ---
 
 Ce guide étape par étape, accompagné d'extraits de code source et d'une FAQ, devrait vous aider à implémenter facilement le chiffrement TLS avec Aspose.Email pour Java. Protégez vos communications par e-mail grâce à la sécurité robuste offerte par le chiffrement TLS.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

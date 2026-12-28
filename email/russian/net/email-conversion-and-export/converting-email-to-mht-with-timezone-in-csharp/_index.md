@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Преобразование электронной почты в MHT с часовым поясом в C#
-
 
 ## Введение в преобразование электронной почты в формат MHT с часовым поясом
 
@@ -113,11 +106,3 @@ Aspose.Email для .NET упрощает сложные задачи, связ�
 ### Как загрузить последнюю версию Aspose.Email для .NET?
 
 Последнюю версию можно загрузить со страницы релизов: [Загрузить Aspose.Email для .NET](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

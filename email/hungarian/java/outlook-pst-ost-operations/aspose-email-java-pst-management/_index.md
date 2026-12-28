@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az Aspose.Email Java implementálása: PST fájlok létrehozása és kezelése
 
 ## Bevezetés
@@ -208,11 +203,3 @@ V: Gyakori problémák lehetnek a helytelen fájlelérési utak, a nem megfelel�
 - **Dokumentáció**: [Aspose.Email Java referencia](https://reference.aspose.com/email/java/)
 - **Aspose.Email letöltése Java-hoz**: [Kiadások oldala](https://releases.aspose.com/email/java/)
 - **Vásárlási vagy próbalicenc**: [Aspose vásárlás](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

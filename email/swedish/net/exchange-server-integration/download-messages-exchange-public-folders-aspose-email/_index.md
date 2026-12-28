@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man laddar ner meddelanden från Exchange-mappar med hjälp av Aspose.Email för .NET: En omfattande guide
 
 ## Introduktion
@@ -173,11 +168,3 @@ Som nästa steg, överväg att utforska andra funktioner som tillhandahålls av 
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose Forum Support](https://forum.aspose.com/c/email/10)
 Genom att följa den här omfattande guiden är du väl rustad för att implementera och utöka funktionaliteten för att ladda ner meddelanden från Exchange Public Folders med hjälp av Aspose.Email för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

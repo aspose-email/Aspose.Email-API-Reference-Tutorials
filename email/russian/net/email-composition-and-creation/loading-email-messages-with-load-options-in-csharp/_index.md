@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Загрузка сообщений электронной почты с параметрами загрузки в C#
-
 
 ## Введение в Aspose.Email для .NET
 
@@ -165,11 +158,3 @@ var email = MailMessage.Load(filePath, loadOptions);
 ### Что делать, если при загрузке писем возникают ошибки?
 
 Если вы сталкиваетесь с ошибками во время загрузки электронной почты, обязательно оберните код загрузки в блок try-catch для обработки исключений. Это поможет вам выявить и устранить любые возникающие проблемы.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

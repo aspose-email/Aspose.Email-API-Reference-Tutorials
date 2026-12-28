@@ -66,11 +66,6 @@ url: /ar/java/email-message-operations/aspose-email-java-save-load-amp-emails/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء بريد إلكتروني تفاعلي amp: إدارة البريد الإلكتروني المتقنة – حفظ وتحميل رسائل البريد باستخدام amp باستخدام Aspose.Email للـ Java
 
 ## مقدمة
@@ -214,12 +209,3 @@ if (savedMsg instanceof AmpMessage) {
 - [إدارة البريد الإلكتروني المتقنة في Java باستخدام Aspose.Email: إنشاء وحفظ رسائل البريد بسهولة](/email/java/email-message-operations/aspose-email-java-create-save-emails/)  
 - [كيفية تحميل رسائل البريد الإلكتروني باستخدام Aspose.Email للـ Java: دليل خطوة بخطوة](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)  
 - [كيفية إنشاء استطلاعات تفاعلية في رسائل البريد باستخدام Aspose.Email Java ورسائل MAPI](/email/java/message-formatting-customization/create-polls-aspose-email-java-mapi-messages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

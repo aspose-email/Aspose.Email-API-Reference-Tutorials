@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# Kodunu Kullanarak Orijinal Sınırları Koruma
-
 
 ## Orijinal Sınırları Korumaya Giriş
 
@@ -115,11 +108,3 @@ Orijinal sınırların korunmasını sağlayarak resim eklerini yüklemek ve dü
 ### Aspose.Email for .NET hakkında daha fazla bilgiyi nerede bulabilirim?
 
 Kapsamlı dokümanları ve örnekleri şu adreste bulabilirsiniz: [Aspose.E-posta belgeleri](https://reference.aspose.com/email/net/) sayfa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

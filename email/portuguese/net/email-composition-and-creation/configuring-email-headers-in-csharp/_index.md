@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Configurando cabeçalhos de e-mail em C#
-
 
 comunicação por e-mail tornou-se parte integrante das interações empresariais e pessoais modernas. Embora o conteúdo de um e-mail seja crucial, os cabeçalhos que o acompanham são igualmente importantes. Os cabeçalhos de e-mail fornecem informações valiosas sobre a mensagem, o remetente, o destinatário e muito mais. Configurar cabeçalhos de e-mail em C# usando o Aspose.Email para .NET oferece uma maneira poderosa de personalizar e controlar as informações incorporadas às mensagens de e-mail. Neste artigo, exploraremos como configurar cabeçalhos de e-mail passo a passo usando a biblioteca Aspose.Email para .NET.
 
@@ -141,11 +134,3 @@ O Aspose.Email oferece recursos de validação para garantir que os cabeçalhos 
 ### Os cabeçalhos de e-mail diferenciam maiúsculas de minúsculas?
 
 Sim, os cabeçalhos de e-mail não diferenciam maiúsculas de minúsculas. No entanto, é uma boa prática manter o uso de maiúsculas consistente para melhor compatibilidade.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

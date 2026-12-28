@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email 和 POP3 协议实现 .NET 电子邮件检索
 
 ## 介绍
@@ -152,11 +147,3 @@ A5：使用安全密码、SSL 连接，并保持库更新以防止漏洞。
 - **支持论坛**： [Aspose 支持](https://forum.aspose.com/c/email/10)
 
 立即开始实施您的电子邮件检索解决方案并在您的 .NET 项目中充分利用 Aspose.Email 的全部功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

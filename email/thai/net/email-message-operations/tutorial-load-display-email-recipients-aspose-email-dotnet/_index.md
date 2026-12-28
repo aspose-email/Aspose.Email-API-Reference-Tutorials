@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # โหลดและแสดงผู้รับอีเมลโดยใช้ Aspose.Email สำหรับ .NET
 ## การแนะนำ
 ในโลกดิจิทัลทุกวันนี้ การจัดการข้อมูลอีเมลอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับธุรกิจและนักพัฒนา ไม่ว่าคุณจะกำลังพัฒนาเครื่องมือภายในหรือกำลังทำให้เวิร์กโฟลว์อีเมลเป็นอัตโนมัติ การดึงและแสดงข้อมูลผู้รับจากอีเมลสามารถเพิ่มประสิทธิภาพการทำงานได้ คู่มือฉบับสมบูรณ์นี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Email สำหรับ .NET เพื่อโหลดข้อความอีเมลและแสดงรายละเอียดของผู้รับ
@@ -131,11 +126,3 @@ foreach (MapiRecipient recip in message.Recipients)
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนอีเมล Aspose](https://forum.aspose.com/c/email/10)
 เราหวังว่าคู่มือนี้จะเป็นประโยชน์ในการสาธิตวิธีใช้ Aspose.Email สำหรับ .NET เพื่อจัดการข้อมูลผู้รับอีเมล ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

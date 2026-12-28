@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisieren Sie täglich wiederkehrende Aufgaben mit Aspose.Email für .NET
 
 ## Einführung
@@ -205,11 +200,3 @@ Bereit, dies in die Praxis umzusetzen? Versuchen Sie, in Ihrem nächsten Projekt
 
 4. **Was soll ich tun, wenn meine Aufgaben in Outlook nicht richtig gespeichert werden?**
    Stellen Sie sicher, dass Ihr Outlook-Client MAPI-Aufgaben unterstützt, und überprüfen Sie beim Speichern, ob der Dateipfad korrekt ist.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

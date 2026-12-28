@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar e gerenciar entradas de diário MAPI com Aspose.Email para Java
 
 Gerenciar tarefas relacionadas a e-mails programaticamente pode ser desafiador, especialmente ao lidar com recursos complexos, como criar e gerenciar entradas de diário em um arquivo PST. Este tutorial guiará você pelo uso da biblioteca Aspose.Email em Java para criar e gerenciar entradas e anexos de diário MAPI com eficiência. Ao utilizar o Aspose.Email para Java, você otimizará seus processos de gerenciamento de e-mails.
@@ -195,11 +190,3 @@ Considere explorar outros recursos do Aspose.Email, como manipulação de evento
 - **Licença de compra**: [Compre Aspose.Email](https://purchase.aspose.com/buy)
 - **Teste grátis**: [Licença Temporária para Avaliação](https://purchase.aspose.com/temporary-license/)
 - **Fórum de Suporte**: [Fórum de e-mail Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

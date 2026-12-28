@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके Exchange सर्वर के माध्यम से मीटिंग अनुरोध कैसे बनाएं और भेजें
 
 आज के तेज़-तर्रार कारोबारी माहौल में, कुशल संचार बहुत ज़रूरी है। Exchange सर्वर के ज़रिए मीटिंग मैनेज करने से आपका वर्कफ़्लो काफ़ी हद तक सरल हो सकता है। यह ट्यूटोरियल आपको WebDAV प्रोटोकॉल का इस्तेमाल करके Exchange सर्वर से कनेक्ट करने और .NET के लिए Aspose.Email का इस्तेमाल करके मीटिंग अनुरोध बनाने/भेजने के तरीके के बारे में बताएगा।
@@ -208,11 +203,3 @@ Aspose.Email का उपयोग करते समय इष्टतम �
 - [सहायता](https://forum.aspose.com/c/email/10)
 
 इन संसाधनों के साथ, आप अधिक जानकारी प्राप्त कर सकते हैं और अपनी परियोजनाओं में Aspose.Email की क्षमताओं को लागू कर सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

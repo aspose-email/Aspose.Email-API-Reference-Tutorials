@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP kapcsolatok és lekérdezések elsajátítása .NET-ben az Aspose.Email segítségével
 
 ## Bevezetés
@@ -185,11 +180,3 @@ A: Ellenőrizze az összes csatlakozási paramétert, beleértve a gazdagép cí
 - **Támogatás:** [Aspose Fórum Támogatás](https://forum.aspose.com/c/email/10)
 
 Ezen források felfedezésével elmélyítheted a tudásodat és fejlesztheted az Aspose.Email for .NET alkalmazásaidat. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

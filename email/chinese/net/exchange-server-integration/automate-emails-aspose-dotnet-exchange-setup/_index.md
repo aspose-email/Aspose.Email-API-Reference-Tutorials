@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在.NET中实现电子邮件管理自动化：Aspose.Email for Exchange Server集成指南
 
 ## 介绍
@@ -167,11 +162,3 @@ A5：免费版本可能有使用限制；有关详细信息，请参阅文档。
 - **支持论坛：** [Aspose 电子邮件支持](https://forum.aspose.com/c/email/10)
 
 有了这些资源和新学到的技能，您就能充分发挥 Aspose.Email for .NET 的强大功能了。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

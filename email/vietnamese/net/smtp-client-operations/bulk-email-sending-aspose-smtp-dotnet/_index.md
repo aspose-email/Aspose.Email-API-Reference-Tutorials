@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách gửi email hàng loạt bằng Aspose.Email và SMTP trong C#
 
 Gửi email hàng loạt hiệu quả có thể là một bước ngoặt đối với các doanh nghiệp, nhà tiếp thị và nhà phát triển. Cho dù bạn đang tiếp cận khách hàng, gửi bản tin hay quản lý truyền thông ở quy mô lớn, công cụ phù hợp có thể tạo nên sự khác biệt. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng Aspose.Email cho .NET để gửi nhiều email hàng loạt bằng máy khách SMTP.
@@ -199,11 +194,3 @@ Hoàn toàn đúng. Aspose.Email tương thích với nhiều môi trường .NE
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã có thể triển khai các giải pháp gửi email hàng loạt mạnh mẽ bằng Aspose.Email cho .NET. Chúc bạn gửi email vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

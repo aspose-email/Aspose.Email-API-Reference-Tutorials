@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanuj operacje IMAP w języku C# przy użyciu Aspose.Email dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -163,11 +158,3 @@ A5: Częste problemy obejmują nieprawidłowe ustawienia serwera i niewłaściw�
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Teraz, gdy dysponujesz wiedzą pozwalającą Ci opanować operacje IMAP przy użyciu Aspose.Email dla .NET, możesz zautomatyzować zadania związane z zarządzaniem pocztą e-mail jak profesjonalista!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

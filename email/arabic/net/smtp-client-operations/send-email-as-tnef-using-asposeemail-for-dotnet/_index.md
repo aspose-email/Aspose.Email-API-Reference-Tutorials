@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إرسال رسائل البريد الإلكتروني بتنسيق TNEF باستخدام Aspose.Email لـ .NET: دليل المطور
 
 ## مقدمة
@@ -184,11 +179,3 @@ catch (Exception ex)
 - **رخصة مؤقتة**:الحصول على ترخيص مؤقت عن طريق [صفحة الترخيص المؤقت لـ Aspose](https://purchase.aspose.com/temporary-license/)
 
 هل أنت مستعد لتجربته؟ تطبيق هذا الحل في مشاريعك سيُحسّن من إدارة مراسلاتك عبر البريد الإلكتروني، ويضمن تقديم محتوى غني بدقة وفعالية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

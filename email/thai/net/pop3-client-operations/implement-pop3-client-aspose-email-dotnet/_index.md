@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการใช้งานไคลเอนต์ POP3 ใน .NET โดยใช้ Aspose.Email
 
 ## การแนะนำ
@@ -178,11 +173,3 @@ finally
    - ใช่ครับ เพียงแค่ทำการอัพเดต `host` ตัวแปรเพื่อให้ตรงกับที่อยู่เซิร์ฟเวอร์ POP3 ของผู้ให้บริการของคุณ
 4. **ฉันควรพิจารณามาตรการรักษาความปลอดภัยใดบ้างเมื่อใช้ Aspose.Email ในการดึงอีเมล?**
    - ให้แน่ใจว่ามีการเชื่อมต่อที่ปลอดภัยอยู่เสมอและจัดการข้อมูลที่ละเอียดอ่อนเช่นรหัสผ่านอย่างมีความรับผิดชอบ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

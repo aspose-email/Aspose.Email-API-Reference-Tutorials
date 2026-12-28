@@ -74,11 +74,6 @@ url: /el/java/attachments-handling/build-send-emails-attachments-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αποστολή HTML Email Java με Συνημμένα Χρησιμοποιώντας το Aspose.Email
 
 ## Εισαγωγή
@@ -289,11 +284,3 @@ A: Πρακτικά, το όριο καθορίζεται από τη μνήμη
 - [Πώς να Στέλνετε Emails Χρησιμοποιώντας το Aspose.Email σε Java: Ολοκληρωμένος Οδηγός για Λειτουργίες Πελάτη SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [Κατακτώντας το Aspose.Email Java: Ορισμός Προσαρμοσμένων Κεφαλίδων Email και Αποστολή Emails Χρησιμοποιώντας SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [Πώς να Εξάγετε Συνημμένα Email από Μηνύματα Email Χρησιμοποιώντας το Aspose.Email for Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

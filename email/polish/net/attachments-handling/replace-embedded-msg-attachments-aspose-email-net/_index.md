@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zastąpić osadzone załączniki MSG przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -168,11 +163,3 @@ Gotowy do wdrożenia tego rozwiązania? Przejdź do naszej sekcji zasobów i zac
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Rozpocznij przygodę z przetwarzaniem wiadomości e-mail w środowisku .NET dzięki Aspose.Email i przenieś swoje umiejętności w zakresie tworzenia aplikacji na wyższy poziom!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

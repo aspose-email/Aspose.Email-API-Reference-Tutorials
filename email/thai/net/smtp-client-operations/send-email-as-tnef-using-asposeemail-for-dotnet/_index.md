@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการส่งอีเมลในรูปแบบ TNEF โดยใช้ Aspose.Email สำหรับ .NET: คู่มือสำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -184,11 +179,3 @@ catch (Exception ex)
 - **ใบอนุญาตชั่วคราว**: การขอใบอนุญาตชั่วคราวผ่านทาง [หน้าใบอนุญาตชั่วคราวของ Aspose](https://purchase.aspose.com/temporary-license/)
 
 พร้อมที่จะลองใช้งานหรือยัง การนำโซลูชันนี้ไปใช้ในโครงการของคุณจะช่วยยกระดับการจัดการการสื่อสารทางอีเมลของคุณ ทำให้มั่นใจได้ว่าเนื้อหาที่มีคุณค่าจะถูกส่งถึงคุณอย่างถูกต้องและมีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

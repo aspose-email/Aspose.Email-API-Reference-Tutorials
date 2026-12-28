@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการหลีกเลี่ยงใบรับรอง SSL ที่ไม่ถูกต้องใน .NET ด้วย Aspose.Email
 
 ## การแนะนำ
@@ -164,11 +159,3 @@ private static bool RemoteCertificateValidationHandler(object sender, X509Certif
 - **สนับสนุน:** [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/email/10)
 
 การนำโซลูชันนี้ไปใช้กับ Aspose.Email สำหรับ .NET จะช่วยปรับปรุงกระบวนการพัฒนาของคุณได้อย่างมาก ช่วยให้คุณสามารถเน้นที่การสร้างแอปพลิเคชันที่แข็งแกร่งได้โดยไม่ต้องประสบปัญหาใบรับรอง SSL
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

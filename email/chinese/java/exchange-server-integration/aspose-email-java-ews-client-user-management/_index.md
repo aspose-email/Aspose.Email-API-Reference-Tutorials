@@ -67,11 +67,6 @@ url: /zh/java/exchange-server-integration/aspose-email-java-ews-client-user-mana
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握电子邮件管理：Aspose.Email Java 用于 EWS 客户端用户和模拟
 
 ## 介绍
@@ -252,11 +247,3 @@ A: 将凭据存放在加密配置文件中，或使用 Azure Key Vault / AWS Sec
 - [如何使用 Aspose.Email for Java 创建 EWSClient 实例：Exchange Server 集成指南](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [如何使用 Aspose.Email for Java 和 EWS 连接到 Microsoft Exchange Server](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-ews-java/)
 - [使用 Aspose.Email 和 Java EWS 客户端自动化邮件管理：完整指南](/email/java/exchange-server-integration/aspose-email-java-ews-client-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

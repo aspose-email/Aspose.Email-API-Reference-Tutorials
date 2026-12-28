@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Преобразование писем в файлы MHT с помощью Aspose.Email .NET: подробное руководство
 
 КАТЕГОРИЯ УЧЕБНОГО ПОСОБИЯ: Преобразование и обработка электронной почты
@@ -205,11 +200,3 @@ A: Подтвердите совместимость, проверив [Доку
 - **Поддерживать**: [Форум электронной почты Aspose](https://forum.aspose.com/c/email/10)
 
 Поэкспериментируйте с этими функциями и посмотрите, как они могут оптимизировать ваши процессы обработки электронной почты. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,11 +58,6 @@ url: /ja/java/attachments-handling/aspose-email-java-load-inspect-attachments/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JavaでEMLファイルを読み取り、添付ファイルを検査する方法
 
 ## はじめに
@@ -193,17 +188,8 @@ EML ファイルから **添付ファイルを抽出** する必要がある場�
 **テスト環境:** Aspose.Email 25.4 (JDK 16)  
 **作者:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Aspose.Email for Java を使用したメールメッセージのロード方法：ステップバイステップガイド](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [Aspose.Email for Java を使用して EML ファイル内の埋め込みメッセージを保持する方法](/email/java/email-message-operations/aspose-email-java-eml-embedded-messages-preservation/)
 - [Java で EML ファイルを解析 – Aspose.Email で添付ファイルを抽出する](/email/java/attachments-handling/manage-eml-attachments-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

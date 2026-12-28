@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การดึงอีเมล Java จากไฟล์ PST: เพิ่มประสิทธิภาพโดยใช้ Aspose.Email
 
 ## การแนะนำ
@@ -179,11 +174,3 @@ FolderInfoCollection foldersWithSubFolders = inboxFolder.getSubFolders(builder.g
 - ใช้ตัวกรองอย่างชาญฉลาดเพื่อลดจำนวนอีเมลที่ได้รับการประมวลผล
 - จัดการหน่วยความจำโดยการปิดสตรีมและอ็อบเจ็กต์หลังการใช้งาน
 - อัปเดต Aspose.Email สำหรับ Java เป็นประจำเพื่อรับประโยชน์จากการปรับปรุงและการแก้ไขจุดบกพร่อง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

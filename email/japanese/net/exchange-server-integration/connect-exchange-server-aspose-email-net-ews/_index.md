@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server と Aspose.Email .NET EWS の統合: ステップバイステップガイド
 
 ## 導入
@@ -163,11 +158,3 @@ A: をご覧ください [Aspose ドキュメント](https://reference.aspose.co
 - **ダウンロード：** Aspose.Emailの最新バージョンを入手するには、 [このリンク](https://releases。aspose.com/email/net/).
 - **購入とライセンス:** 購入オプションを検討するか、一時ライセンスを取得する [ここ](https://purchase.aspose.com/buy) そして [ここ](https://purchase.aspose.com/temporary-license/)、 それぞれ。
 - **サポート：** 何か問題が発生した場合は、サポートフォーラムにお問い合わせください。 [Aspose サポート](https://forum。aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

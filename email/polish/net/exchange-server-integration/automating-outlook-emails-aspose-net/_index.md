@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zautomatyzuj wiadomości e-mail programu Outlook za pomocą Aspose.Email dla platformy .NET
 
 ## Wstęp
@@ -170,11 +165,3 @@ Aby uzyskać dalsze informacje, rozważ zanurzenie się w dodatkowych funkcjach 
 - **Forum wsparcia**: [Wsparcie e-mailowe Aspose](https://forum.aspose.com/c/email/10)
 
 Przeglądaj te zasoby, aby pogłębić swoje zrozumienie i rozszerzyć możliwości Aspose.Email w swoich projektach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

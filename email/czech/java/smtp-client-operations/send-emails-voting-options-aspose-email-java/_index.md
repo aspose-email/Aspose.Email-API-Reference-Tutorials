@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak implementovat Aspose.Email pro Javu: Odesílání e-mailů s možnostmi hlasování
 
 V dnešním rychle se měnícím digitálním světě je efektivní komunikace klíčová – zejména pokud se do rozhodovacích procesů zapojuje více zúčastněných stran. Hlasování e-mailem může zefektivnit řízení projektů rychlým shromažďováním zpětné vazby. Tento tutoriál vás provede používáním Aspose.Email pro Javu k odesílání e-mailů s možnostmi hlasování, což výrazně vylepší vaši komunikační strategii.
@@ -195,11 +190,3 @@ A5: Ano, lze jej integrovat s různými Java frameworky a aplikacemi pro rozší
 - **Bezplatná zkušební verze**: [Bezplatná zkušební verze Aspose](https://releases.aspose.com/email/java/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Podpora Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

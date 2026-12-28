@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menerapkan Pengambilan Email POP3 yang Aman di C# Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -169,11 +164,3 @@ Dalam tutorial ini, kami membahas cara menggunakan Aspose.Email untuk .NET guna 
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan panduan lengkap ini, Anda kini siap menerapkan dan mengoptimalkan koneksi klien POP3 menggunakan Aspose.Email untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

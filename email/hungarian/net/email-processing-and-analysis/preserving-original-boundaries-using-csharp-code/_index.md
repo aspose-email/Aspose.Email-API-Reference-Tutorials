@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eredeti határok megőrzése C# kóddal
-
 
 ## Bevezetés az eredeti határok megőrzésébe
 
@@ -115,11 +108,3 @@ Az Aspose.Email könyvtár segítségével betöltheted és módosíthatod a ké
 ### Hol találok további információt az Aspose.Email for .NET-ről?
 
 Átfogó dokumentációt és példákat talál a következő címen: [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/) oldal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

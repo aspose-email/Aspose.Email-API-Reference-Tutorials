@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och skickar e-postmeddelanden med Aspose.Email för .NET: En omfattande handledning
 
 ## Introduktion
@@ -186,11 +181,3 @@ A5: Besök [Aspose-forumet](https://forum.aspose.com/c/email/10) för stöd frå
 - **Köplicens**För alla funktioner, köp en licens på [Aspose-köp](https://purchase.aspose.com/buy)
 - **Gratis provperiod och tillfällig licens**Testa Aspose.Email med en gratis provperiod eller tillfällig licens tillgänglig på [Aspose-nedladdningar](https://releases.aspose.com/email/net/) och [Tillfällig licens](https://purchase.aspose.com/temporary-license/)respektive.
 - **Stöd**För ytterligare hjälp, besök [Aspose-stöd](https://support.aspose.com) sida.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

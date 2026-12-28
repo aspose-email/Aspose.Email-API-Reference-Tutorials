@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีตั้งค่าไคลเอนต์ IMAP โดยใช้ Aspose.Email สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -170,11 +165,3 @@ foreach (ImapMessageInfo imapMessageInfo in messageInfoCol)
 - **สนับสนุน:** [ฟอรั่มอีเมล์ Aspose](https://forum.aspose.com/c/email/10)
 
 ใช้กลยุทธ์เหล่านี้เพื่อปลดล็อกความสามารถอีเมลอันทรงพลังในแอปพลิเคชัน .NET ของคุณด้วย Aspose.Email ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server csatlakoztatása az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -184,11 +179,3 @@ Próbáld ki ezt a kapcsolatot a projektedben még ma, és nézd meg, hogyan ala
 - **Támogatás:** [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
 
 Ez az oktatóanyag a hatékony kezdéshez készült, de részletesebb útmutatásért és frissítésekért mindig tekintse meg a hivatalos dokumentációt. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

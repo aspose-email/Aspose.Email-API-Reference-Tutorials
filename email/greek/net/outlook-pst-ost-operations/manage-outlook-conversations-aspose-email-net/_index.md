@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να συνδέσετε και να διαχειριστείτε τις συνομιλίες του Outlook με το Aspose.Email .NET
 
 ## Εισαγωγή
@@ -178,11 +173,3 @@ foreach (var messageInfo in messages)
 - **Δωρεάν δοκιμή:** [Δωρεάν δοκιμή Aspose](https://releases.aspose.com/email/net/)
 - **Προσωρινή Άδεια:** [Προσωρινή Άδεια Aspose](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη:** [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

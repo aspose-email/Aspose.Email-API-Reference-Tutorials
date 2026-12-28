@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET elsajátítása: Olvasatlan e-mailek hatékony lekérése IMAP-on keresztül
 
 ## Bevezetés
@@ -205,11 +200,3 @@ Készségeid további fejlesztéséhez érdemes lehet felfedezni az Aspose.Email
 
 4. **Lehetséges mellékleteket letölteni az Aspose.Email .NET segítségével?**
    - Természetesen! Az Aspose.Email API-jával letöltheted és mentheted az e-mail mellékleteket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

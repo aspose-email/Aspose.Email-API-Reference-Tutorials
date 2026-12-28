@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 掌握 OLM 檔案管理：綜合指南
 
 探索使用 Aspose.Email for Java（Java 應用程式中用於電子郵件管理的強大工具）管理 Outlook 離線儲存檔案 (OLM) 的無縫流程。
@@ -193,11 +188,3 @@ for (OlmFolder folder : folders) {
 - [免費試用版](https://releases.aspose.com/email/java/)
 - [臨時許可證申請](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

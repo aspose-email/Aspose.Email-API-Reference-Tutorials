@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí zpráv MAPI pomocí Aspose.Email pro .NET: Podrobný návod
 
 ## Zavedení
@@ -208,11 +203,3 @@ Dalšími kroky bude experimentování s různými funkcemi Aspose.Email a jejic
 
 - **Dokumentace:** [Dokumentace k Aspose.Email pro .NET](https://reference.aspose.com/email/net/)
 - **Stáhnout:** [Aspose.Emailové zprávy](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

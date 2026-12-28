@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizza le attività ricorrenti quotidiane con Aspose.Email per .NET
 
 ## Introduzione
@@ -205,11 +200,3 @@ Pronti a metterlo in pratica? Provate a implementare un'attività ricorrente gio
 
 4. **Cosa devo fare se le mie attività non vengono salvate correttamente in Outlook?**
    Assicurati che il tuo client Outlook supporti le attività MAPI e verifica che il percorso del file sia corretto al momento del salvataggio.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

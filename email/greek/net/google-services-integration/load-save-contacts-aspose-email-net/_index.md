@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αποτελεσματική φόρτωση και αποθήκευση επαφών με το Aspose.Email .NET
 
 ## Εισαγωγή
@@ -159,11 +154,3 @@ contact.Save(outputDir + "/SavedContact.msg", ContactSaveFormat.Msg);
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
 
 Ξεκινήστε να εξερευνάτε τις ισχυρές δυνατότητες του Aspose.Email για .NET και δείτε πώς μπορεί να μεταμορφώσει τις διαδικασίες διαχείρισης επαφών σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

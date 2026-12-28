@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสร้างข้อความอีเมลใหม่ใน C#
-
 
 คุณกำลังมองหาวิธีปรับปรุงแอปพลิเคชัน C# ของคุณโดยเพิ่มความสามารถในการส่งอีเมลด้วยโปรแกรมหรือไม่ ด้วยพลังของ Aspose.Email สำหรับ .NET คุณสามารถผสานรวมฟังก์ชันอีเมลเข้ากับแอปพลิเคชันของคุณได้อย่างราบรื่น ในคู่มือทีละขั้นตอนนี้ เราจะแนะนำคุณตลอดกระบวนการสร้างข้อความอีเมลใหม่โดยใช้ Aspose.Email สำหรับ .NET พร้อมด้วยตัวอย่างโค้ดต้นฉบับ
 
@@ -131,11 +124,3 @@ catch (Exception ex)
    คุณสามารถค้นหาเอกสารประกอบและตัวอย่างโค้ดที่ครอบคลุมได้ที่ [เอกสารอ้างอิง API Aspose.Email](https://reference-aspose.com/email/net/).
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

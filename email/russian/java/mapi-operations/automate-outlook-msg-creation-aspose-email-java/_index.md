@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизируйте создание сообщений MSG Outlook с помощью Aspose.Email для Java
 ## Полное руководство по созданию и управлению файлами сообщений Outlook с помощью Aspose.Email для Java
 ### Введение
@@ -157,11 +152,3 @@ MapiMessage msg = new MapiMessage("sender@test.com", "recipient@test.com",
 - **Загрузить Aspose.Email:** [Релизы Aspose](https://releases.aspose.com/email/java/)
 - **Лицензия на покупку:** [Купить сейчас](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия:** [Начните бесплатную пробную версию](https://startaspose.com/free-email-trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

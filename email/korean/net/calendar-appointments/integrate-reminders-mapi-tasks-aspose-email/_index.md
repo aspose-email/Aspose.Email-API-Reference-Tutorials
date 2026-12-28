@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용한 MAPI 작업 알림 마스터하기: 종합 가이드
 
 ## 소개
@@ -139,11 +134,3 @@ Aspose.Email for .NET의 추가 기능을 살펴보고 포괄적인 이메일 �
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/email/10)
 
 지금 당장 Aspose.Email for .NET으로 작업 관리를 개선하는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wdrożyć i zarządzać powtarzającymi się zadaniami MAPI w .NET za pomocą Aspose.Email
 
 ## Wstęp
@@ -223,11 +218,3 @@ Opanowałeś już tworzenie zadań MAPI z różnymi wzorcami rekurencji przy uż
 ### Następne kroki
 - Eksperymentuj z różnymi konfiguracjami powtarzalności.
 - Zapoznaj się z obszerną dokumentacją Aspose.Email, aby poznać bardziej zaawansowane funkcje.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

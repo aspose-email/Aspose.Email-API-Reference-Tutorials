@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine la gestión de conexiones y conversaciones de Exchange Server con Aspose.Email para .NET
 
 ## Introducción
@@ -173,11 +168,3 @@ Ya cuenta con los conocimientos necesarios para conectarse a un servidor Exchang
 - **Apoyo**: https://forum.aspose.com/c/email/10
 
 ¡Implemente estas técnicas y mejore su gestión de correo electrónico con Aspose.Email para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

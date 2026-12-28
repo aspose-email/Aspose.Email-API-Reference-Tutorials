@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إرسال رسائل البريد الإلكتروني بكميات كبيرة باستخدام Aspose.Email
-
 
 ## مقدمة
 
@@ -123,7 +116,6 @@ public class BulkEmailSender {
 
 في هذا الدليل، تعلمت كيفية إرسال رسائل بريد إلكتروني جماعية باستخدام Aspose.Email لجافا. يمكنك تخصيص رسائلك وإضافة مستلمين وإرسالها بكفاءة إلى عدة مستلمين، مما يجعلها أداة قيّمة للتسويق والتواصل عبر البريد الإلكتروني.
 
-
 ## الأسئلة الشائعة
 
 ### هل يمكنني إرسال رسائل البريد الإلكتروني إلى عدد كبير من المستلمين باستخدام Aspose.Email لـ Java؟
@@ -140,11 +132,3 @@ public class BulkEmailSender {
 
 ### كيف يمكنني التعامل مع رسائل البريد الإلكتروني المرتجعة أو الفاشلة أثناء الإرسال الجماعي؟
    يوفر Aspose.Email ميزاتٍ لمعالجة إشعارات حالة التسليم (DSNs) وتتبع حالة تسليم البريد الإلكتروني. يمكنك تطبيق منطقٍ لمعالجة رسائل البريد الإلكتروني المرتجعة أو الفاشلة حسب الحاجة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

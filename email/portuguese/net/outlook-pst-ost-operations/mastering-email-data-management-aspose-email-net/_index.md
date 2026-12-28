@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gerenciamento eficiente de dados de e-mail: carregando e extraindo arquivos OLM com Aspose.Email .NET
 
 ## Introdução
@@ -177,11 +172,3 @@ Neste guia, você aprendeu a carregar e extrair mensagens de arquivos OLM usando
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Ao utilizar o Aspose.Email para .NET, você pode aprimorar seus fluxos de trabalho de gerenciamento de dados de e-mail com facilidade. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

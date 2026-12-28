@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้ Aspose.Email Java สำหรับไฟล์ MBOX อย่างเชี่ยวชาญ: อ่านและเขียนอย่างมีประสิทธิภาพในแอปพลิเคชันของคุณ
 
 ## การแนะนำ
@@ -201,11 +196,3 @@ Aspose.Email สำหรับ Java มีประโยชน์ในสถ�
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจของคุณให้ลึกซึ้งยิ่งขึ้นและปรับปรุงความสามารถในการจัดการอีเมล Java ของคุณด้วย Aspose.Email
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание еженедельно повторяющихся задач с помощью Aspose.Email .NET для календаря и встреч
 
 ## Введение
@@ -196,11 +191,3 @@ The `CalendarRecurrence` Объект инициализируется с нач
 - Поэкспериментируйте с различными схемами повторения.
 - Изучите другие возможности Aspose.Email для получения дополнительных функций.
 - Поделитесь этим решением в своей команде или организации, чтобы масштабировать его влияние.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

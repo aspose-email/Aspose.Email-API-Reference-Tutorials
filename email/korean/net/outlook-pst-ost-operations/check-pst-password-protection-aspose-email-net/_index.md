@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용하여 PST 암호 보호를 확인하는 방법
 
 ## 소개
@@ -144,11 +139,3 @@ PST 파일에 대한 암호 보호를 확인하는 기능을 구현하는 방법
 - **지원하다:** [Aspose 포럼 - 이메일 지원](https://forum.aspose.com/c/email/10)
 
 이 포괄적인 가이드를 통해 Aspose.Email for .NET을 사용하여 PST 파일을 효율적으로 관리하고 보호하는 방법을 익힐 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

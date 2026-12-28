@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να κρυπτογραφήσετε και να αποκρυπτογραφήσετε μηνύματα ηλεκτρονικού ταχυδρομείου με το Aspose.Email για Java
 
 ## Εισαγωγή
@@ -228,11 +223,3 @@ if (dMsg != null && !dMsg.isEncrypted()) {
 Σε αυτό το σεμινάριο, μάθατε πώς να κρυπτογραφείτε και να αποκρυπτογραφείτε μηνύματα email με το Aspose.Email για Java. Εξερευνήσατε τη διαδικασία εγκατάστασης, τα λεπτομερή βήματα υλοποίησης, τις πρακτικές εφαρμογές και τις παραμέτρους απόδοσης. 
 
 Για να βελτιώσετε περαιτέρω τις δεξιότητές σας, δοκιμάστε να ενσωματώσετε αυτές τις λειτουργίες σε μια πραγματική εφαρμογή ή εξερευνήστε πρόσθετες δυνατότητες που παρέχονται από το Aspose.Email για Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

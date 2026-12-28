@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Memuat dan Menampilkan Penerima Email Menggunakan Aspose.Email untuk .NET
 ## Perkenalan
 Di dunia digital saat ini, mengelola data email secara efektif sangat penting bagi bisnis dan pengembang. Baik Anda mengembangkan alat internal atau mengotomatiskan alur kerja email, mengekstrak dan menampilkan informasi penerima dari email dapat meningkatkan produktivitas. Panduan lengkap ini akan memandu Anda menggunakan Aspose.Email for .NET untuk memuat pesan email dan menampilkan detail penerimanya.
@@ -131,11 +126,3 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi fitur tambahan Aspo
 - **Lisensi Sementara**: [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Forum Dukungan**: [Dukungan Email Aspose](https://forum.aspose.com/c/email/10)
 Kami harap panduan ini bermanfaat dalam menunjukkan cara menggunakan Aspose.Email for .NET untuk mengelola informasi penerima email. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

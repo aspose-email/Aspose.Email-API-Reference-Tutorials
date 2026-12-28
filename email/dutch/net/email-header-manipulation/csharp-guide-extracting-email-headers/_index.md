@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#-handleiding - E-mailheaders extraheren
-
 
 Heb je je ooit afgevraagd hoe je e-mailheaders kunt extraheren met C#? E-mailheaders bevatten waardevolle informatie over de afzender, ontvanger, het onderwerp en diverse andere details. In deze handleiding leiden we je stapsgewijs door het extraheren van e-mailheaders met behulp van de krachtige Aspose.Email voor .NET-bibliotheek. Deze bibliotheek biedt een uitgebreide set functies voor het werken met e-mails in je .NET-applicaties.
 
@@ -171,11 +164,3 @@ if (subject.Contains("urgent"))
 ### Waar kan ik de Aspose.Email-documentatie raadplegen en de bibliotheek downloaden?
 
 De documentatie vindt u op [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/)Om de bibliotheek te downloaden, ga naar [https://releases.aspose.com/email/net/](https://releases.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

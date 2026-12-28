@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektywne zarządzanie danymi e-mail: ładowanie i wyodrębnianie plików OLM za pomocą Aspose.Email .NET
 
 ## Wstęp
@@ -177,11 +172,3 @@ W tym przewodniku dowiedziałeś się, jak ładować i wyodrębniać wiadomości
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Wykorzystując Aspose.Email dla .NET, możesz z łatwością udoskonalić swoje przepływy pracy zarządzania danymi e-mail. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

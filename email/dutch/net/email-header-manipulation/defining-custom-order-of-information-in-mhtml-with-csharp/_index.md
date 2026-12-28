@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aangepaste volgorde van informatie in MHTML definiëren met C#
-
 
 Op het gebied van e-mailbeheer is de mogelijkheid om de volgorde van informatie in MHTML-e-mails aan te passen een waardevolle functie. Aspose.Email voor .NET biedt hiervoor een robuuste oplossing. In dit artikel leiden we u stap voor stap door het proces.
 
@@ -88,12 +81,3 @@ Voor uitgebreide documentatie en meer details kunt u terecht op de [Aspose.Email
 ### 5. Waar kan ik aanvullende bronnen en ondersteuning vinden voor Aspose.Email voor .NET?
 
 - U kunt toegang krijgen tot uitgebreide documentatie, codevoorbeelden en ondersteuning op de [Aspose.Email voor .NET API-documentatie](https://reference.aspose.com/email/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

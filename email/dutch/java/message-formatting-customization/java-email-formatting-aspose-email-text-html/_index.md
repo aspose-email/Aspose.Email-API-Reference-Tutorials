@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java-e-mailopmaak onder de knie krijgen met Aspose.Email: aangepaste tekst- en HTML-opties
 
 ## Invoering
@@ -170,11 +165,3 @@ Klaar om verder te gaan? Duik in de onderstaande bronnen voor meer informatie en
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Met deze uitgebreide handleiding bent u klaar om de kracht van Aspose.Email voor Java te benutten en uw e-mailafspraken als een pro op te maken!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak EML Dosyaları Nasıl Yüklenir ve Gönderilir
 
 ## giriiş
@@ -191,11 +186,3 @@ Daha fazla öğrenme ve destek için şu kaynakları inceleyin:
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kapsamlı rehberle, projelerinizde Aspose.Email for .NET'i kullanmaya başlamak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

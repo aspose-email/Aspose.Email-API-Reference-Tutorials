@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a recuperação de e-mail com Aspose.Email para .NET: seu cliente IMAP definitivo e guia de consulta
 
 ## Introdução
@@ -218,11 +213,3 @@ Explore mais integrando outros recursos do Aspose.Email ou aprofundando-se em t�
    - Use processamento em lote e estruturas de consulta eficientes para gerenciar recursos de forma eficaz.
 4. **Quais são as alternativas ao Aspose.Email para recuperação de e-mail no .NET?**
    - Considere bibliotecas como MailKit ou System.Net.Mail, mas Aspose.Email oferece funcionalidades mais amplas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

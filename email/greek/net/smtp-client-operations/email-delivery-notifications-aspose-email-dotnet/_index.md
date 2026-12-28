@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να στείλετε email με ειδοποιήσεις παράδοσης χρησιμοποιώντας το Aspose.Email .NET
 
 ## Εισαγωγή
@@ -192,11 +187,3 @@ A5: Δεν υπάρχει εγγενές όριο στη βιβλιοθήκη, �
 - **Υποστήριξη**: [Φόρουμ ηλεκτρονικού ταχυδρομείου Aspose](https://forum.aspose.com/c/email/10)
 
 Ελπίζουμε να βρήκατε αυτό το σεμινάριο χρήσιμο. Καλή κωδικοποίηση και μη διστάσετε να εξερευνήσετε περαιτέρω λειτουργίες που προσφέρει το Aspose.Email .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

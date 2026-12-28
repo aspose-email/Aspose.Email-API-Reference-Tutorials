@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come connettersi e recuperare le informazioni della casella di posta utilizzando Aspose.Email .NET
 
 ## Introduzione
@@ -156,11 +151,3 @@ Per approfondire ulteriormente, prendi in considerazione l'idea di approfondire 
 - [Forum di supporto Aspose](https://forum.aspose.com/c/email/10)
 
 Inizia subito a implementare le tue soluzioni di gestione della posta elettronica con Aspose.Email .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

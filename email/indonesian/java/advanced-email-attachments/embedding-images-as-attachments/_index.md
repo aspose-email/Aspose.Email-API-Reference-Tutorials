@@ -56,10 +56,6 @@ url: /id/java/advanced-email-attachments/embedding-images-as-attachments/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara menyisipkan gambar dalam email dengan Aspose.Email untuk Java
 
 Menyisipkan gambar secara langsung ke dalam email HTML tidak hanya membuat pesan terlihat rapi, tetapi juga **mengurangi ukuran lampiran email** karena gambar menjadi bagian dari tubuh MIME bukan file terpisah. Dalam tutorial ini Anda akan belajar cara **membuat email dengan gambar**, menyisipkan gambar menggunakan referensi CID, dan menerapkan tips praktik terbaik untuk **mengoptimalkan gambar untuk email** sehingga payload akhir tetap jauh di bawah batas kotak surat tipikal.
@@ -190,10 +186,3 @@ A: Meskipun tidak ada batas SMTP yang ketat, sebagian besar penyedia email menya
 - [Manajemen Batas Ukuran Lampiran Email dengan Aspose.Email](/email/java/advanced-email-attachments/managing-large-attachments/)
 - [Membangun Pengiriman Email dengan Lampiran Aspose Email Java](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
 - [Cara mengekstrak lampiran dari file msg menggunakan Aspose.Email untuk Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

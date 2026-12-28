@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet a mazat soubory PST pomocí Aspose.Email pro .NET: Kompletní průvodce
 
 ## Zavedení
@@ -193,11 +188,3 @@ A: Ano, Aspose.Email podporuje různé formáty a může fungovat společně s o
 - **Bezplatná zkušební verze**Vyzkoušejte si Aspose.Email zdarma se zkušební verzí od [zde](https://releases.aspose.com/email/net/).
 - **Dočasná licence**Požádejte o dočasnou licenci na adrese [tento odkaz](https://purchase.aspose.com/temporary-license/).
 - **Fórum podpory**V případě dotazů nebo problémů navštivte [Fórum podpory e-mailů Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

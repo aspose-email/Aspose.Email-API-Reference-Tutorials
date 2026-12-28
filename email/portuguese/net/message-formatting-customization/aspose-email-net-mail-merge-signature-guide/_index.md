@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como implementar o Aspose.Email .NET Mail Merge com guia de assinatura
 
 No competitivo cenário digital, o envio de e-mails personalizados em larga escala é crucial para empresas que buscam aumentar o engajamento do cliente e otimizar a comunicação. Com o Aspose.Email para .NET, você pode automatizar operações de mala direta usando um mecanismo de modelo de assinatura. Este tutorial guiará você na criação de um sistema de automação de e-mail eficiente que personaliza mensagens sem esforço.
@@ -182,11 +177,3 @@ Pronto para levar sua automação de e-mail para o próximo nível? Explore o [D
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Implementar a funcionalidade de mala direta com assinatura do Aspose.Email não só economiza tempo, como também garante consistência e personalização nas suas comunicações por e-mail. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

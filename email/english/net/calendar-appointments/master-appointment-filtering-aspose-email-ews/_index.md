@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Appointment Filtering in Exchange Web Service (EWS) Using Aspose.Email for .NET
 
 ## Introduction
@@ -183,11 +178,3 @@ You've now learned how to connect to EWS using Aspose.Email for .NET, filter app
 - [Support Forum](https://forum.aspose.com/c/email/10)
 
 With these resources and knowledge, you're well-equipped to implement efficient appointment filtering solutions using Aspose.Email for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

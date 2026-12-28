@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Otomatisasi Email dengan Aspose.Email untuk Java: Mengirim dan Menyinkronkan Pesan
 
 ## Perkenalan
@@ -163,11 +158,3 @@ Siap untuk membawa keterampilan otomatisasi email Java Anda ke tingkat berikutny
 - [Uji Coba Gratis dan Lisensi Sementara](https://releases.aspose.com/email/java/)
 
 Dengan mengikuti panduan ini, Anda dapat memanfaatkan potensi penuh Aspose.Email Java untuk mengotomatiskan proses email Anda secara efisien. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

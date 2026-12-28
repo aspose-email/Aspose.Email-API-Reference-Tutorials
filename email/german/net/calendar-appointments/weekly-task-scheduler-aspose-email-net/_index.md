@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wöchentlicher Aufgabenplaner mit Aspose.Email .NET: Kalender und Termine meistern
 
 ## Einführung
@@ -144,11 +139,3 @@ A: Eine falsche Konfiguration von Zeitzonen oder die Verwendung einer falschen R
 - **Unterstützung:** Nehmen Sie an Diskussionen teil oder suchen Sie Hilfe in der [Aspose Forum](https://forum.aspose.com/c/email/10).
 
 Mit Aspose.Email für .NET können Sie leistungsstarke Planungsanwendungen erstellen, die die Produktivität steigern und das Aufgabenmanagement optimieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

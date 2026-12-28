@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tömeges e-mailek küldése Aspose.Email és SMTP használatával C#-ban
 
 tömeges e-mailek hatékony küldése gyökeresen megváltoztathatja a vállalkozások, a marketingesek és a fejlesztők dolgát egyaránt. Akár ügyfelekkel tart kapcsolatot, akár hírleveleket küld, akár nagy mennyiségű kommunikációt kezel, a megfelelő eszköz mindent megváltoztathat. Ez az oktatóanyag végigvezeti Önt az Aspose.Email for .NET használatán, amellyel tömegesen küldhet több e-mailt egy SMTP klienssel.
@@ -199,11 +194,3 @@ Abszolút. Az Aspose.Email kompatibilis számos .NET környezettel, beleértve a
 - **Támogatási fórum**: [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
 
 Az oktatóanyag követésével most már felkészült arra, hogy robusztus tömeges e-mail megoldásokat valósítson meg az Aspose.Email for .NET használatával. Kellemes e-mailezést!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

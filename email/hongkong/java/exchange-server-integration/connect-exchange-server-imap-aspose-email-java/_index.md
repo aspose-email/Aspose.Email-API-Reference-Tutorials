@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 連線 Exchange Server 和 IMAP
 
 ## 介紹
@@ -203,11 +198,3 @@ try {
 - [免費試用](https://releases.aspose.com/email/java/)
 - [臨時執照申請](https://purchase.aspose.com/temporary-license/)
 - [社群支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

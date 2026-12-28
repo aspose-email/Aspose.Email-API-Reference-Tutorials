@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ładować i zapisywać wiadomości MAPI jako MHTML przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -172,11 +167,3 @@ W tym samouczku nauczyłeś się, jak ładować wiadomości MAPI z plików i zap
    - Do odczytu i zapisu dużych plików należy stosować techniki oszczędzające pamięć, takie jak przesyłanie strumieniowe.
 4. **Czy mogę zintegrować tę funkcję z aplikacją internetową?**
    - Oczywiście! Ta funkcjonalność jest idealna dla aplikacji internetowych wymagających funkcji zarządzania pocztą e-mail.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

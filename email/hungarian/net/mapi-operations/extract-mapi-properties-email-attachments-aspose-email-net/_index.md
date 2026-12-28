@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan lehet kinyerni a nevesített MAPI tulajdonságokat e-mail mellékletekből az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -178,11 +173,3 @@ V: Gyakran használják őket a mellékletekben található egyéni metaadatokho
 - **Támogatási fórum**: [Aspose.Email támogatás](https://forum.aspose.com/c/email/10)
 
 Fedezze fel ezeket az erőforrásokat, hogy elmélyítse ismereteit és a legtöbbet hozza ki az Aspose.Email for .NET-ből!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

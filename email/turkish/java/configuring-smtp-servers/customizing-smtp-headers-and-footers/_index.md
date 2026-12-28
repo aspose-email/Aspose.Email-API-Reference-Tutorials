@@ -76,10 +76,6 @@ url: /tr/java/configuring-smtp-servers/customizing-smtp-headers-and-footers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da altbilgi ekleme ve SMTP başlıklarını özelleştirme
 
 ## Giriş
@@ -217,10 +213,3 @@ A: E-posta hizmet sağlayıcınızın veya kuruluşunuzun BT departmanının sa�
 - [Java E-postasında Aspose.Email ile Başlık Ekleme](/email/java/customizing-email-headers/)
 - [Aspose.Email ile Java'da E-posta Gönderme: SMTP İstemci İşlemleri için Kapsamlı Rehber](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [Aspose Email Java ile Mail Mesajı Oluşturma ve Yapılandırma](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

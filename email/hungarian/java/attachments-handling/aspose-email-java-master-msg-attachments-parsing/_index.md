@@ -86,10 +86,6 @@ url: /hu/java/attachments-handling/aspose-email-java-master-msg-attachments-pars
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E‑mail beágyazása e‑mailbe – MSG konvertálása EML‑re az Aspose.Email for Java segítségével
 
 ## Bevezetés
@@ -304,20 +300,11 @@ A: Győződjön meg arról, hogy a megfelelő melléklet indexet használja, és
 **Tesztelve:** Aspose.Email 25.4 for Java (JDK 16)  
 **Szerző:** Aspose
 
-
-
 ## Kapcsolódó oktatóanyagok
 
 - [How to Load and Parse Outlook MSG Files Using Aspose.Email for Java: A Comprehensive Guide](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [How to Extract Email Attachments from Email Messages Using Aspose.Email for Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
 - [How to Insert Attachment in MSG Files Using Aspose.Email for Java](/email/java/attachments-handling/mastering-attachment-manipulation-aspose-email-java/)
-
-
-
-
-
-
-
 
 ```java
 // Direct answer: Convert MSG to EML in two lines
@@ -329,10 +316,3 @@ msg.save("output.eml", SaveOptions.getDefaultEml());
 License license = new License();
 license.setLicense("path/to/your/license/file");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

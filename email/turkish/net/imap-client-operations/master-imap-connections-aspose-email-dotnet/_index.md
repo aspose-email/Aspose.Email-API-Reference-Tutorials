@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile IMAP Bağlantılarını ve Sorgularını Yönetin
 
 ## giriiş
@@ -233,11 +228,3 @@ A: Evet, mesajları aldıktan sonra şunu kullanın: `DownloadAttachment()` Küt
 - **Kütüphaneyi İndir**: [Aspose E-posta Bültenleri](https://releases.aspose.com/email/net/)
 - **Lisans Satın Al**: [Aspose.E-posta satın al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme ve Geçici Lisanslama**: [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

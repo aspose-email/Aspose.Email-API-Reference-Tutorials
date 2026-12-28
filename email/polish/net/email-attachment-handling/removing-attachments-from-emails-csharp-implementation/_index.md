@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Usuwanie załączników z wiadomości e-mail — implementacja w języku C#
-
 
 ## Wprowadzenie do usuwania załączników z wiadomości e-mail
 
@@ -105,11 +98,3 @@ Aby uzyskać bardziej szczegółowe informacje i dokumentację na temat Aspose.E
 ### Czy mogę przetestować bibliotekę Aspose.Email przed zintegrowaniem jej z moim projektem?
 
 Tak, Aspose udostępnia wersje próbne swoich bibliotek, które możesz pobrać i przetestować przed podjęciem decyzji o zakupie. Odwiedź ich stronę internetową, aby uzyskać więcej informacji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

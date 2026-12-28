@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 在電子郵件中嵌入圖像：全面的逐步指南
 
 電子郵件行銷是現代商業溝通的重要組成部分，讓您的電子郵件具有視覺吸引力可以顯著提高參與率。實現這一點的方法之一是將圖像直接嵌入到您的電子郵件內容中。本教學將指導您使用 Aspose.Email for .NET 在電子郵件中嵌入圖像。
@@ -193,11 +188,3 @@ Aspose.Email 支援 JPEG、PNG 和 GIF 等常見圖片格式。始終確保與�
 - **免費試用：** [取得免費試用](https://releases.aspose.com/email/net/)
 - **臨時執照：** [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

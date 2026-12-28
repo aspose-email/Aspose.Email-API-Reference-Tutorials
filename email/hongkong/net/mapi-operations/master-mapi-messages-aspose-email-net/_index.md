@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 MAPI 訊息
 
 在當今的數位時代，有效的電子郵件管理對於企業和個人事務中的無縫溝通至關重要。您是否曾經需要以程式設計方式建立包含特定後續選項或投票按鈕的電子郵件？本教程將指導您使用強大的 **Aspose.Email** .NET 中的函式庫就可以實現這一點。
@@ -192,11 +187,3 @@ msgWithPoll.Save(dataDir + "/MapiMsgUpdated.msg");
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
 
 立即使用 Aspose.Email for .NET 增強您的電子郵件處理能力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

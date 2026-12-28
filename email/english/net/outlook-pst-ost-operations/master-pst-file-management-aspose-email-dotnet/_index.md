@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering PST File Management with Aspose.Email for .NET: Secure Your Outlook Data
 
 In today's digital age, securely managing email data is crucial for both personal and professional use. Handling Outlook PST files—whether it’s creating them, setting passwords for security, or removing those passwords—can be challenging. This tutorial will guide you through using Aspose.Email for .NET to efficiently manage PST files with ease.
@@ -172,11 +167,3 @@ For further reading and resources, explore:
 - [Get Support](https://forum.aspose.com/c/email/10)
 
 Start experimenting with Aspose.Email for .NET today to enhance your email data management capabilities!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

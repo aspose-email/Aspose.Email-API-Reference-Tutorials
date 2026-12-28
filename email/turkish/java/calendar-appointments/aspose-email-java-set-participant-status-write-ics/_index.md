@@ -74,10 +74,6 @@ url: /tr/java/calendar-appointments/aspose-email-java-set-participant-status-wri
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java ile iCalendar dosyası oluşturma – Aspose.Email ile ICS dışa aktarma
 
 Zaman dilimleri arasında toplantı programlarını yönetmek baş ağrısı olabilir, özellikle davetiyeleri onlarca katılımcıyla paylaşmanız gerektiğinde. Bu öğreticide Aspose.Email for Java kullanarak **Java ile iCalendar dosyası nasıl oluşturulur** öğrenecek, katılımcı durumunu ayarlayacak ve birden fazla takvim etkinliğini tek bir `.ics` dosyasına yazacaksınız. Adım adım kod parçacıkları projenize kopyalamaya hazırdır ve açıklamalar her bir parçanın neden önemli olduğunu gösterir.
@@ -299,11 +295,3 @@ Artık **Java ile iCalendar dosyası nasıl oluşturulur**, katılımcı durumun
 - [Java için .ics Dosyası Oluştur – Aspose.Email for Java ile Takvim Daveti Oluştur – Tam Öğretici](/email/java/)
 - [Java .ics dosyasını ayrıştır – Aspose.Email ile Takvim Etkinliklerini Oku](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [Aspose.Email for Java ile Takvim Paylaşım Daveti Oluştur](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

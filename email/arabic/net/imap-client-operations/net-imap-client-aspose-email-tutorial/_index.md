@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # استرداد رسائل البريد الإلكتروني بشكل آمن باستخدام عميل .NET IMAP باستخدام Aspose.Email
 
 ## مقدمة
@@ -170,11 +165,3 @@ catch (Exception ex)
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 استمتع بقوة Aspose.Email لـ .NET وأحدث ثورة في كيفية تعاملك مع اتصالات البريد الإلكتروني في تطبيقاتك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

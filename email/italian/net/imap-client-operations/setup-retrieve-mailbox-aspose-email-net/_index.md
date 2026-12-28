@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come configurare e recuperare le informazioni della casella di posta utilizzando Aspose.Email .NET per i client IMAP
 
 ## Introduzione
@@ -174,11 +169,3 @@ A5: Utilizzare i comandi .NET CLI o Package Manager Console mostrati in preceden
 - **Prova gratuita:** [Prova Aspose.Email](https://releases.aspose.com/email/net/)
 - **Licenza temporanea:** [Richiedi qui](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto:** [Supporto Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

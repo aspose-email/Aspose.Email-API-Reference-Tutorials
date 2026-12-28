@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare un'istanza EWSClient utilizzando Aspose.Email per Java
 ## Introduzione
 Orientarsi nel mondo dell'automazione delle email può essere impegnativo, soprattutto quando si ha a che fare con Exchange Web Services (EWS). Che si gestiscano le email di una grande azienda o si integrino servizi di terze parti, creare una connessione affidabile è fondamentale. Questo tutorial vi guiderà nella configurazione di un'istanza di EWSClient utilizzando Aspose.Email per Java, consentendo un'integrazione perfetta e funzionalità avanzate.
@@ -105,11 +100,3 @@ Esplora funzionalità aggiuntive nella libreria Aspose.Email, come la gestione d
 - [Offerta di prova gratuita](https://releases.aspose.com/email/java/)
 - [Richiesta di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Supporto alla comunità Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

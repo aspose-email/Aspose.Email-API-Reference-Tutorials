@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přesměrování e-mailů SMTP pomocí Aspose.Email pro Javu: Komplexní průvodce
 
 digitální éře je programová správa e-mailů nezbytná pro vývojáře pracující na podnikových nebo zákaznických komunikačních systémech. Tato příručka poskytuje podrobný návod k nastavení SMTP klienta s Aspose.Email pro Javu pro efektivní přeposílání e-mailů bez použití... `MailMessage`Pojďme se podívat, jak tento výkonný nástroj může splnit vaše potřeby automatizace e-mailů.
@@ -128,11 +123,3 @@ try {
     // Přepošlete e-mail pomocí instance SmtpClient a kolekce příjemců.
     client.forward("Sender@domain.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

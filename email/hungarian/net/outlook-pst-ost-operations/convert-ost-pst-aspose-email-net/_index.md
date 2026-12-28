@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Átfogó útmutató az OST fájlok PST fájlokká konvertálásához az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -148,11 +143,3 @@ Gyakori problémák lehetnek a fájlútvonal-hibák és az engedélyek megtagad�
 - **Támogatás**: [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
 
 Reméljük, hogy ez az oktatóanyag segített végigvezetni az OST fájlok PST fájlokká konvertálásának folyamatán az Aspose.Email for .NET segítségével. Ha további kérdései vannak, böngéssze támogatási fórumainkat, vagy vegye fel velünk közvetlenül a kapcsolatot. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

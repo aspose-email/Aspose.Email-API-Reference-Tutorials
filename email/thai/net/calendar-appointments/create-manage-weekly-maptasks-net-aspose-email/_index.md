@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้าง MapiTasks ประจำสัปดาห์ใน .NET โดยใช้ Aspose.Email
 
 ## การแนะนำ
@@ -190,11 +185,3 @@ A: MapiTask แสดงงาน Outlook ที่มีคุณสมบั�
 
 **ถาม: ฉันสามารถปรับแต่งรูปแบบการเกิดซ้ำเพิ่มเติมได้หรือไม่**
 A: ใช่ คุณสามารถใช้ประเภทการเกิดซ้ำที่แตกต่างกันได้ เช่น รายวันหรือรายเดือน โดยการปรับ `PatternType` ทรัพย์สินของ `MapiCalendarRecurrencePattern`-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

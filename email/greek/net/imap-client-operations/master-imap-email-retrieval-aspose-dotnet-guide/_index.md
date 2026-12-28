@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με την ανάκτηση email IMAP με το Aspose.Email .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -171,11 +166,3 @@ A5: Ανακτήστε μόνο τα απαραίτητα δεδομένα, χρ
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη μέσω email από την Aspose](https://forum.aspose.com/c/email/10) 
 
 Με αυτούς τους πόρους, είστε πλήρως εξοπλισμένοι για να ξεκινήσετε να χρησιμοποιείτε το Aspose.Email για τα έργα .NET σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

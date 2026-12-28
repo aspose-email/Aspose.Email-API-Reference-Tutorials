@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar interaktiva omröstningar i e-postmeddelanden med Aspose.Email Java och MAPI-meddelanden
 
 ## Introduktion
@@ -184,11 +179,3 @@ Redo att förbättra dina e-postmeddelanden? Börja implementera dessa kraftfull
 - **Support- och communityforum**: [Aspose e-postsupport](https://forum.aspose.com/c/email/10)
 
 Genom att använda Aspose.Email för Java kan du skapa interaktiva och engagerande e-postmeddelanden som ger resultat. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

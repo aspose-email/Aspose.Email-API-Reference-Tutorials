@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके C# में सुरक्षित POP3 ईमेल पुनर्प्राप्ति लागू करें
 
 ## परिचय
@@ -169,11 +164,3 @@ for (int i = 0; i < messageList.Count; i++)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/email/10)
 
 इस व्यापक गाइड के साथ, अब आप .NET के लिए Aspose.Email का उपयोग करके POP3 क्लाइंट कनेक्शन को लागू करने और अनुकूलित करने के लिए तैयार हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

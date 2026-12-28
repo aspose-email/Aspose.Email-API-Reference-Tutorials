@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hóa các tác vụ định kỳ hàng năm bằng Aspose.Email cho .NET
 
 Tự động hóa các tác vụ hàng năm có thể tiết kiệm thời gian và tránh bỏ lỡ thời hạn. Trong hướng dẫn này, bạn sẽ học cách thiết lập tác vụ định kỳ hàng năm bằng Aspose.Email cho .NET.
@@ -169,11 +164,3 @@ Khám phá thêm các chức năng của Aspose.Email hoặc thử tích hợp v
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Hướng dẫn toàn diện này sẽ giúp bạn thiết lập tác vụ định kỳ hàng năm với Aspose.Email cho .NET một cách hiệu quả. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

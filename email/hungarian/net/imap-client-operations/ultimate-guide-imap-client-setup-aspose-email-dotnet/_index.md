@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Végső útmutató: IMAP kliens beállítása az Aspose.Email for .NET segítségével
 
 ## Bevezetés
@@ -198,11 +193,3 @@ A5: Igen, támogatja a különféle protokolokat, amelyek több e-mail szolgált
 - **Támogatási fórum**: [Kérdések feltevése](https://forum.aspose.com/c/email/10)
 
 Reméljük, hogy ez az útmutató segít az Aspose.Email for .NET használatával hatékonyan megvalósítani és kezelni az e-maileket. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

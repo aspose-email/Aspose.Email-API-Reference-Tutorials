@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как реализовать SMTP и автоматизацию встреч в Java с помощью Aspose.Email
 
 ## Введение
@@ -234,11 +229,3 @@ public class SendMeetingRequest {
 3. **Решения HR-программного обеспечения**: Улучшите инструменты управления персоналом с помощью автоматизированной настройки встреч для собеседований или аттестаций.
 
 Используя Aspose.Email для Java, вы можете оптимизировать общение по электронной почте и управление встречами в своих приложениях, что приведет к более эффективным рабочим процессам и повышению производительности.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

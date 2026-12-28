@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengatur Pola Pengulangan Bulanan dalam Tugas Outlook Menggunakan Aspose.Email .NET
 
 ## Perkenalan
@@ -193,11 +188,3 @@ Jelajahi fitur tambahan Aspose.Email atau bereksperimen dengan aturan pengulanga
 - **Forum Dukungan:** [Bergabunglah dengan komunitas untuk mendapatkan bantuan dan tips](https://forum.aspose.com/c/email/10)
 
 Tutorial ini menyediakan landasan yang kuat untuk menerapkan pola pengulangan bulanan dalam tugas Outlook menggunakan Aspose.Email .NET. Pelajari lebih dalam dokumentasinya untuk menjelajahi lebih banyak fitur dan meningkatkan kemampuan penjadwalan aplikasi Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

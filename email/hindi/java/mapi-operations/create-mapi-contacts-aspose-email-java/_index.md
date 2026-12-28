@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email का उपयोग करके जावा में MAPI संपर्क कैसे बनाएं: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -178,11 +173,3 @@ public static void createPstAndAddContacts(MapiContact[] contacts) {
 1. **सीआरएम सिस्टम:** ग्राहक संबंध प्रबंधन सॉफ्टवेयर में संपर्क निर्माण को स्वचालित करें।
 2. **ईमेल क्लाइंट:** मजबूत संपर्क प्रबंधन सुविधाओं को एकीकृत करके ईमेल क्लाइंट को बेहतर बनाएं।
 3. **पता पुस्तिका सिंक्रनाइज़ेशन:** विभिन्न प्लेटफार्मों और डिवाइसों पर संपर्कों को सिंक्रनाइज़ करने के लिए इस कार्यक्षमता का उपयोग करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

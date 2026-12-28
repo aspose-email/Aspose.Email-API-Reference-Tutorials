@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java でメール自動化をマスター: メール送信の包括的なチュートリアル
 
 ## 導入
@@ -187,11 +182,3 @@ try {
 
 ## 結論
 Aspose.Email for Javaを使ったメール送信の基本を習得しました。この知識があれば、アプリケーション内でメール通信に関わる様々なタスクを自動化できます。添付ファイルの追加や他のサービスとの連携といった高度な機能を試しながら、さらに実践してみましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

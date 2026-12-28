@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementando Lembretes de Compromissos em .NET com Aspose.Email: Um Guia Completo
 
 **Introdução**
@@ -217,11 +212,3 @@ Otimizar o desempenho é crucial ao trabalhar com lembretes no .NET:
 ## Conclusão
 
 Com o Aspose.Email para .NET, você pode aprimorar seus aplicativos com recursos de lembretes dinâmicos. Sejam alertas de áudio, notificações por e-mail ou gatilhos de procedimento, esses recursos ajudam a garantir que nenhum compromisso seja perdido. Explore mais integrando-os a sistemas mais amplos para melhorar a eficiência e a confiabilidade do fluxo de trabalho.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

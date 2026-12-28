@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء رسائل بريد إلكتروني تفاعلية باستخدام Aspose.Email .NET AMP: دليل شامل
 
 ## مقدمة
@@ -301,11 +296,3 @@ msgWithTimer.Save(dataDir + "AmpEmailWithTimer.eml");
 - جرّب مكونات AMP المختلفة للعثور على المكون الأنسب لحملاتك.
 - اختبر رسائل البريد الإلكتروني الخاصة بك عبر الأجهزة المختلفة وعملاء البريد الإلكتروني لضمان التوافق.
 - قم بمراقبة مقاييس المشاركة لقياس تأثير رسائل البريد الإلكتروني التفاعلية الخاصة بك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

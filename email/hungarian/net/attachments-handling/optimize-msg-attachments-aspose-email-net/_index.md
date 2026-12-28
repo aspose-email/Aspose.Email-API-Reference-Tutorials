@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimalizálja az MSG-mellékleteket tulajdonságok eltávolításával az Aspose.Email for .NET segítségével
 
 ## Bevezetés
@@ -176,11 +171,3 @@ A5: Az előnyök közé tartozik az e-mail-feldolgozási funkciók robusztus tá
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/email/10)
 
 Tegye meg a következő lépést az e-mail-feldolgozás elsajátításában az Aspose.Email for .NET segítségével, és egyszerűsítse mellékleteit még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

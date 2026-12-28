@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कुशल ईमेल ईवेंट और कैलेंडर प्रबंधन
-
 
 ## परिचय
 
@@ -40,11 +33,3 @@
 C# में ड्राफ्ट अपॉइंटमेंट अनुरोध ईमेल बनाने के लिए .NET के लिए Aspose.Email का उपयोग करना सीखें। व्यावसायिक संचार और दक्षता बढ़ाएँ।
 ### [C# के साथ ICS फ़ाइलों में ProdID बदलना](./altering-prodid-in-ics-files-with-csharp/)
 .NET के लिए C# और Aspose.Email का उपयोग करके ICS फ़ाइलों में ProdID को बदलना सीखें। चरण-दर-चरण मार्गदर्शिका और कोड। डेटा अखंडता और संगतता सुनिश्चित करें। 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

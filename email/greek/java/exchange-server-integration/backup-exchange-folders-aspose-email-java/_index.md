@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να συνδέσετε και να δημιουργήσετε αντίγραφα ασφαλείας φακέλων του Exchange Server χρησιμοποιώντας το Aspose.Email για Java
 
 ## Εισαγωγή
@@ -201,11 +196,3 @@ client.backup(fc, "YOUR_OUTPUT_DIRECTORY/Backup.pst", 0); // 0 για Κανέν
 - **Αγοράστε μια άδεια χρήσης:** [Αγοράστε το Aspose.Email](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή:** [Έναρξη δωρεάν δοκιμής](https://releases.aspose.com/email/java/)
 - **Προσωρινή Άδεια:** [Λήψη προσωρινής άδειας](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

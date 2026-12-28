@@ -11,11 +11,6 @@ url: /ko/java/calendar-appointments/manage-outlook-categories-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용한 Outlook 카테고리 관리
 
 ## 소개
@@ -213,11 +208,3 @@ A: 최신 버전에서 사용할 수 있는 `FollowUpManager.getAllCategories()`
 **마지막 업데이트:** 2026-03-28  
 **테스트 환경:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
 **작성자:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

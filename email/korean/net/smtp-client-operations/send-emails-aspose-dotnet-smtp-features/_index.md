@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SMTP를 사용하여 Aspose.Email for .NET으로 이메일을 보내는 방법
 
 ## 소개
@@ -186,11 +181,3 @@ A: 네, 사용하세요 `Attachments.Add()` 방법에 대한 `MailMessage` 객�
 - **무료 체험**: [Aspose 이메일을 사용해 보세요](https://releases.aspose.com/email/net/)
 - **임시 면허**: [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

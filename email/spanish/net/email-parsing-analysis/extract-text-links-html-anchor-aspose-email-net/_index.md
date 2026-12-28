@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo extraer texto y enlaces de etiquetas de anclaje HTML con Aspose.Email para .NET
 
 ## Introducción
@@ -182,11 +177,3 @@ Experimente con diferentes estructuras HTML o amplíe la funcionalidad integrand
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
 
 Siguiendo esta guía, adquirirá los conocimientos necesarios para extraer y gestionar eficientemente datos de hipervínculos en aplicaciones .NET con Aspose.Email para .NET. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

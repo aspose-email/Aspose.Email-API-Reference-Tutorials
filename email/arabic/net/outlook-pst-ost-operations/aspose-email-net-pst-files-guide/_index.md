@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان ملفات PST باستخدام Aspose.Email لـ .NET: دليل شامل لتحميل بيانات Outlook والوصول إليها
 
 ## مقدمة
@@ -134,11 +129,3 @@ license.SetLicense("Aspose.Total.lic");
 - **شراء**: [شراء Aspose.Email](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**: [تجربة مجانية لبريد Aspose الإلكتروني](https://releases.aspose.com/email/net/)
 - **رخصة مؤقتة**: [التقدم بطلب للحصول على ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

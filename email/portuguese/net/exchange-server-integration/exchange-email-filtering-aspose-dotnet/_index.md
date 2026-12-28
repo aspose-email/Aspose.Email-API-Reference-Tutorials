@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a filtragem de e-mail com diferenciação entre maiúsculas e minúsculas no .NET com Aspose.Email para servidores Exchange
 
 ## Introdução
@@ -173,11 +168,3 @@ Para aprimorar ainda mais suas habilidades, explore recursos adicionais oferecid
 - **Teste grátis**: [Experimente o Aspose.Email](https://releases.aspose.com/email/net/)
 - **Licença Temporária**: [Solicite aqui](https://purchase.aspose.com/temporary-license/)
 - **Apoiar**: [Fórum da Comunidade Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

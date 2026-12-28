@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment définir les options de vote dans les messages MAPI avec Aspose.Email pour .NET
 
 ## Introduction
@@ -169,11 +164,3 @@ En suivant ce guide, vous avez appris à définir des options de vote dans les m
 - **Essai gratuit**: [Commencer](https://releases.aspose.com/email/net/)
 - **Licence temporaire**: [Postulez ici](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Forum communautaire](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

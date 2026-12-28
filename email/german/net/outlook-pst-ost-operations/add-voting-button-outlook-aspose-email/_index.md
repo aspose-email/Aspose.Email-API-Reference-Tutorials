@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Fügen Sie mit Aspose.Email .NET Abstimmungsschaltflächen zu Outlook-E-Mails hinzu
 
 ## Einführung
@@ -165,11 +160,3 @@ Weitere Informationen und Tools finden Sie unter:
 - [Support-Forum](https://forum.aspose.com/c/email/10)
 
 Mit diesen Ressourcen und Ihren neuen Fähigkeiten sind Sie bestens gerüstet, um Ihre E-Mail-Kommunikation mit Aspose.Email für .NET zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

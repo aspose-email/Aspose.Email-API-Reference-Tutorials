@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Установка кодировки текста по умолчанию с помощью Aspose.Email в .NET: ваше полное руководство
 
 ## Введение
@@ -180,11 +175,3 @@ Aspose.Email предоставляет инструменты для устан
 - **Временная лицензия:** [Получить временную лицензию](https://purchase.aspose.com/temporary-license/)
 
 Следуя этому руководству, вы теперь хорошо подготовлены к внедрению и оптимизации кодирования текста в ваших почтовых приложениях с помощью Aspose.Email для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

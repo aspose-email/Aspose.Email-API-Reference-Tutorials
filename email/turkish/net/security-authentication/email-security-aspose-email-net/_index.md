@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-posta Güvenliği: Aspose.Email .NET ile E-postaları Şifreleyin ve Şifresini Çözün
 
 ## E-posta Güvenliğinde Ustalaşma: Aspose.Email for .NET Kullanarak E-postaları Şifreleme ve Şifresini Çözme Konusunda Kapsamlı Bir Kılavuz
@@ -177,11 +172,3 @@ Artık, Aspose.Email for .NET kullanarak e-postaları nasıl yükleyeceğinizi, 
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kılavuzu izleyerek, e-posta iletişimlerinizin güvenli kalmasını ve en yüksek veri koruma standartlarına uygun olmasını sağlayabilirsiniz. Dijital yazışmalarınızı korumak için hemen şifrelemeye ve şifresini çözmeye başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

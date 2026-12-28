@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Anleitung zum Aufteilen von PST-Dateien nach Datum mit Aspose.Email für .NET
 
 ## Einführung
@@ -192,11 +187,3 @@ Zur weiteren Erkundung können Sie mit zusätzlichen Abfragekriterien experiment
 - [Support-Forum](https://forum.aspose.com/c/email/10)
 
 Begeben Sie sich noch heute mit Aspose.Email für .NET auf die Reise zu effizientem E-Mail-Management!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 효율적인 이메일 데이터 관리: Aspose.Email .NET을 사용한 OLM 파일 로드 및 추출
 
 ## 소개
@@ -177,11 +172,3 @@ OLM 파일을 처리할 때 최적의 성능을 보장하려면:
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET을 활용하면 이메일 데이터 관리 워크플로를 손쉽게 개선할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

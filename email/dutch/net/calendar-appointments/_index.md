@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailagenda en afspraken tutorials met Aspose.Email voor Java
 
 Ontdek hoe u de agendafunctionaliteit in uw applicaties kunt beheren met onze uitgebreide Aspose.Email Java-tutorials. Deze stapsgewijze handleidingen leren u hoe u agenda-items kunt aanmaken en bewerken, vergaderverzoeken kunt genereren, reacties op afspraken kunt verwerken en kunt werken met ICS-agendabestanden. Elke tutorial biedt praktische Java-codevoorbeelden voor veelvoorkomende agendabewerkingen, zodat u efficiëntere applicaties kunt bouwen die planning en afspraakbeheer met professionele resultaten kunnen verwerken.
@@ -144,11 +139,3 @@ Leer hoe u een robuuste wekelijkse taakplanner maakt met Aspose.Email voor .NET.
 - [Aspose.Email Forum](https://forum.aspose.com/c/email)
 - [Gratis ondersteuning](https://forum.aspose.com/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

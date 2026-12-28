@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efektywne przechowywanie i pobieranie plików e-mail
-
 
 ## Wstęp
 
@@ -35,11 +28,3 @@ Dowiedz się, jak czytać wiadomości magazynu Zimbra TGZ przy użyciu języka C
 Dowiedz się, jak odczytywać wiadomości magazynu NSF za pomocą języka C# i Aspose.Email dla platformy .NET. Przewodnik krok po kroku z przykładami kodu.
 ### [Zapisywanie wiadomości z magazynu Zimbra TGZ za pomocą C#](./saving-messages-from-zimbra-tgz-storage-with-csharp/)
 Dowiedz się, jak wyodrębnić wiadomości e-mail Zimbra TGZ przy użyciu Aspose.Email dla .NET. Przewodnik krok po kroku z kodem źródłowym do wydajnego zarządzania wiadomościami e-mail.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -70,12 +70,6 @@ url: /fr/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment utiliser Aspose.Email pour Java pour convertir EML en MSG
 
 Convertir des fichiers d'e‑mail de **EML** (la norme RFC 822) en **MSG** (format propriétaire de Microsoft Outlook) est une tâche courante lors de l'intégration de back‑ends Java avec des flux de travail basés sur Outlook. Dans ce guide, vous apprendrez **comment utiliser Aspose** pour effectuer cette conversion rapidement, de manière fiable et à grande échelle. Nous parcourrons la configuration de l'environnement, la configuration des dépendances Maven, la licence, le chargement d'un fichier EML, l'application d'options de conversion personnalisées, et enfin l'enregistrement d'un fichier MSG propre. À la fin, vous pourrez gérer des messages uniques ou convertir en lot des milliers de fichiers EML avec seulement quelques lignes de code Java.
@@ -261,8 +255,6 @@ R : Absolument. Aspose.Email copie automatiquement toutes les pièces jointes 
 **Testé avec :** Aspose.Email for Java 25.4 (classificateur JDK 16)  
 **Auteur :** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -331,10 +323,3 @@ try {
 - [How to Preserve Embedded Messages in EML Files Using Aspose.Email for Java](/email/java/email-message-operations/aspose-email-java-eml-embedded-messages-preservation/)
 - [How to Convert MSG to MHT Using Aspose.Email for Java - A Comprehensive Guide](/email/java/email-conversion-rendering/convert-mapi-messages-to-mht-aspose-email-java/)
 - [How to Extract Email Attachments from EML Files Using Aspose.Email for Java - A Complete Guide](/email/java/attachments-handling/manage-eml-attachments-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

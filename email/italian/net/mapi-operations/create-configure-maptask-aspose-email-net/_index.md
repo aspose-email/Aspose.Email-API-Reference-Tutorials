@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creazione e configurazione di un MapiTask utilizzando Aspose.Email .NET
 
 ## Introduzione
@@ -159,11 +154,3 @@ Creare e configurare MapiTask con Aspose.Email per .NET è semplice una volta co
 - **Supporto:** Cerca aiuto su [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Speriamo che questo tutorial ti aiuti a padroneggiare Aspose.Email per .NET nei tuoi progetti. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

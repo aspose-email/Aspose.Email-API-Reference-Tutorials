@@ -56,11 +56,6 @@ url: /zh/java/attachments-handling/aspose-email-java-load-inspect-attachments/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Java 中读取 EML 文件并检查附件
 
 ## 介绍
@@ -193,17 +188,8 @@ boolean isEmbedded = eml.getAttachments().get_Item(0).isEmbeddedMessage();
 **测试环境：** Aspose.Email 25.4 (JDK 16)  
 **作者：** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 相关教程
 
 - [如何使用 Aspose.Email for Java 加载电子邮件消息：分步指南](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [如何使用 Aspose.Email for Java 在 EML 文件中保留嵌入式消息](/email/java/email-message-operations/aspose-email-java-eml-embedded-messages-preservation/)
 - [解析 Java EML 文件 – 使用 Aspose.Email 提取附件](/email/java/attachments-handling/manage-eml-attachments-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

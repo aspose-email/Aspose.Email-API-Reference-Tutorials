@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak połączyć się z serwerem IMAP za pomocą Aspose.Email dla Java: kompleksowy przewodnik
 
 ## Wstęp
@@ -163,11 +158,3 @@ Zrób kolejny krok i zastosuj to rozwiązanie w rzeczywistym scenariuszu lub poz
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
 
 Przenieś swoje umiejętności automatyzacji poczty e-mail na wyższy poziom, wykorzystując Aspose.Email dla Java, i nie wahaj się skontaktować z nami, jeśli masz pytania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

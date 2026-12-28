@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come inizializzare e recuperare la configurazione della messaggistica unificata utilizzando Aspose.Email .NET
 
 ## Introduzione
@@ -169,11 +164,3 @@ Per ulteriori informazioni e risorse:
 - **Supporto**: [Forum di posta elettronica Aspose](https://forum.aspose.com/c/email/10)
 
 Inizia a implementare queste funzionalità oggi stesso e sfrutta appieno il potenziale dell'integrazione della posta elettronica nelle tue applicazioni!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ cờ IMAP với Aspose.Email Java: Quản lý cờ email hiệu quả
 Trong thời đại kỹ thuật số ngày nay, việc quản lý hộp thư đến email hiệu quả là rất quan trọng. Cho dù đánh dấu email là đã đọc hay chưa đọc để theo dõi nhu cầu chú ý, việc xử lý các tác vụ này theo cách thủ công—đặc biệt là đối với khối lượng lớn—có thể rất khó khăn. **Aspose.Email cho Java** đơn giản hóa việc quản lý cờ tin nhắn IMAP trong ứng dụng của bạn. Trong hướng dẫn này, bạn sẽ học cách thiết lập và xóa các cờ này một cách liền mạch bằng Aspose.Email.
 
@@ -137,11 +132,3 @@ Bằng cách tích hợp Aspose.Email for Java vào các dự án của bạn, b
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
 
 Hãy bắt đầu khám phá các khả năng của Aspose.Email for Java ngay hôm nay và hợp lý hóa quy trình quản lý email của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

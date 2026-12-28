@@ -5,11 +5,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels de démarrage Aspose.Email pour les développeurs Java
 
 Commencez votre aventure avec ces tutoriels essentiels sur Aspose.Email qui vous guident à travers l'installation, la configuration des licences et la création de vos premières applications de messagerie en Java. Nos guides, adaptés aux débutants, expliquent comment configurer votre environnement de développement, initialiser la bibliothèque Aspose.Email et effectuer les opérations de messagerie fondamentales. Suivez ces tutoriels pour maîtriser rapidement les bases et vous préparer à des tâches plus avancées de gestion des e-mails dans vos applications Java.
@@ -30,11 +25,3 @@ Apprenez à appliquer une licence mesurée et à gérer vos opérations de messa
 - [Forum de messagerie Aspose.](https://forum.aspose.com/c/email)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

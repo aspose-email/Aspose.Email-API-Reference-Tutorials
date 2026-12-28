@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando Aspose.Email .NET: Configuración de ImapClient y restauración de correos electrónicos desde archivos PST
 
 ## Introducción
@@ -163,11 +158,3 @@ A estas alturas, ya deberías estar bien equipado para configurar una `ImapClien
 - **Prueba gratuita**: [Comience una prueba gratuita](https://releases.aspose.com/email/net/)
 - **Licencia temporal**: [Solicitar ahora](https://purchase.aspose.com/temporary-license/)
 - **Foro de soporte**: [Soporte por correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

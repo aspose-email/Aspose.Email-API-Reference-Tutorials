@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ मास्टर टास्क प्रबंधन
 ## परिचय
 आज के तेज़-तर्रार कार्य वातावरण में कुशल कार्य प्रबंधन महत्वपूर्ण है, खासकर जब Microsoft Exchange Server के साथ इंटरफेसिंग की जाती है। यह ट्यूटोरियल दर्शाता है कि EWS क्लाइंट सेट करके और विशिष्ट मानदंडों के आधार पर कार्यों को प्राप्त करके .NET के लिए Aspose.Email का उपयोग करके कार्य पुनर्प्राप्ति को स्वचालित कैसे करें।
@@ -195,11 +190,3 @@ Aspose.Email के EWS क्लाइंट का उपयोग विभ�
 - [डाउनलोड करना](https://releases.aspose.com/email/net/)
 - [खरीदना](https://purchase.aspose.com/buy)
 - [मुफ्त परीक्षण](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

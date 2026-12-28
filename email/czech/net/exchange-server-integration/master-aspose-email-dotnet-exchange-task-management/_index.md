@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Email .NET: Snadné připojení a správa úloh Exchange
 
 ## Zavedení
@@ -227,11 +222,3 @@ Optimalizace výkonu je klíčová při práci s velkými objemy e-mailových da
 - Sledujte latenci sítě a zatížení serveru pro optimalizaci doby odezvy.
 
 Implementujte tyto postupy pro zvýšení škálovatelnosti a spolehlivosti vašich řešení pro správu úkolů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

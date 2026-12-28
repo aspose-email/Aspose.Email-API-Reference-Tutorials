@@ -61,11 +61,6 @@ url: /ko/java/calendar-appointments/create-draft-email-appointment-java-aspose/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ics 파일을 Java로 생성하고 Aspose로 약속 초안 만들기
 
 ## 소개
@@ -257,12 +252,3 @@ A: 공식 문서는 [Aspose 문서 페이지](https://reference.aspose.com/email
 - [Aspose.Email을 사용하여 Java에서 ICS 파일의 여러 캘린더 이벤트 읽는 방법](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [Aspose.Email for Java로 캘린더 공유 초대 만들기](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [Aspose.Email for Java를 사용하여 Outlook 캘린더 항목을 ICS로 추출하는 방법](/email/java/calendar-appointments/extract-outlook-calendar-to-ics-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

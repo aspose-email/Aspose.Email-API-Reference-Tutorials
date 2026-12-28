@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用して .NET で安全なメールを送信する方法: SSL SMTP クライアント ガイド
 
 ## 導入
@@ -188,11 +183,3 @@ Aspose.Email を使って .NET アプリケーションで安全にメールを�
 - **サポートフォーラム:** [Aspose メールサポート](https://forum.aspose.com/c/email/10)
 
 今すぐ Aspose.Email for .NET を使用して安全な電子メールの旅に乗り出し、アプリケーションのセキュリティを強化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

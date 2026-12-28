@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra avancerad EWS e-postfiltrering med Aspose.Email .NET
 
 ## Introduktion
@@ -249,11 +244,3 @@ catch (Exception ex)
 
 ## Slutsats
 Den här handledningen behandlade avancerade e-postfiltreringstekniker med Aspose.Email för .NET med EWS. Genom att behärska dessa färdigheter kan du effektivt hantera din inkorg och förbättra produktiviteten vid hantering av stora volymer e-postmeddelanden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

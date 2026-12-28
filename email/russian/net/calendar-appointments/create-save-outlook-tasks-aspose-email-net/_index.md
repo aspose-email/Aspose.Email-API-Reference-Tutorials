@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создавать и сохранять задачи Outlook с помощью Aspose.Email для .NET
 
 ## Введение
@@ -172,11 +167,3 @@ task.Save(outputPath, TaskSaveFormat.Msg);
 - **Поддерживать:** [Форум Aspose](https://forum.aspose.com/c/email/10)
 
 Благодаря этим ресурсам вы полностью готовы использовать возможности Aspose.Email для .NET в своих рабочих процессах управления задачами!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

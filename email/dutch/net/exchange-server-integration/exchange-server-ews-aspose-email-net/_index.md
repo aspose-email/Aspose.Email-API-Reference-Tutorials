@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verbinding maken met Exchange Server met behulp van EWS en Aspose.Email voor .NET
 
 ## Invoering
@@ -179,11 +174,3 @@ Deze tutorial leidde je door het proces van het verbinden met een Exchange-serve
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Door deze uitgebreide handleiding te volgen, bent u nu in staat om de kracht van Aspose.Email voor .NET te benutten bij het beheren van Exchange Server-communicatie. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

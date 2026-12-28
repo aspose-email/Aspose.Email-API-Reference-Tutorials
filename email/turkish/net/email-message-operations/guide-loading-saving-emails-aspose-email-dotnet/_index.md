@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ana E-posta İşleme: Aspose.Email .NET ile E-postaları Yükleyin ve Kaydedin
 
 ## giriiş
@@ -180,11 +175,3 @@ C5: Paket sürümlerini doğrulayın, doğru proje referanslarını sağlayın v
 - **Destek:** [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kılavuzun Aspose.Email for .NET ile e-posta işleme konusunda ustalaşmanıza yardımcı olmasını umuyoruz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

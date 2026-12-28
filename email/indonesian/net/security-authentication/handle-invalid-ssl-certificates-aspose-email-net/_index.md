@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Melewati Sertifikat SSL yang Tidak Valid di .NET dengan Aspose.Email
 
 ## Perkenalan
@@ -164,11 +159,3 @@ Siap untuk mempraktikkannya? Kunjungi bagian sumber daya di bawah ini dan mulail
 - **Mendukung:** [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Menerapkan solusi ini dengan Aspose.Email untuk .NET dapat meningkatkan proses pengembangan Anda secara signifikan, memungkinkan Anda untuk fokus membangun aplikasi yang tangguh tanpa gangguan sertifikat SSL.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

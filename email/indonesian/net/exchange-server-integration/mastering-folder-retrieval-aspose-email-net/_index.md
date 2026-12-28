@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Pengambilan Folder yang Efisien dari Exchange Server Menggunakan Aspose.Email untuk .NET
 ## Perkenalan
 Apakah Anda ingin mengelola dan mengambil informasi folder secara efisien dari Exchange Server menggunakan .NET? Baik Anda seorang pengembang yang mengelola solusi email tingkat perusahaan atau hanya ingin mengoptimalkan kinerja sistem Anda, mengambil folder dengan dukungan paging dapat memperlancar alur kerja Anda. Dalam panduan ini, kita akan membahas cara Aspose.Email untuk .NET memfasilitasi interaksi yang lancar dengan Microsoft Exchange Server, dengan fokus pada pengambilan informasi folder secara efisien.
@@ -126,11 +121,3 @@ Dalam tutorial ini, Anda telah mempelajari cara mengambil informasi folder secar
 - [Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

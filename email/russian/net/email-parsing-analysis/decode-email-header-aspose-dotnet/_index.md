@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как декодировать значения заголовков электронной почты с помощью Aspose.Email для .NET
 
 ## Введение
@@ -190,11 +185,3 @@ Aspose.Email масштабируется. Убедитесь, что ваши �
 - **Форум поддержки**: [Поддержка по электронной почте Aspose](https://forum.aspose.com/c/email/10)
 
 С этим руководством вы теперь готовы решать проблемы декодирования заголовков электронной почты в ваших .NET-приложениях с использованием Aspose.Email. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

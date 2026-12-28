@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # मास्टर ईमेल स्वचालन: .NET के लिए Aspose.Email का उपयोग करके एक्सचेंज सूचियों को कनेक्ट और प्रबंधित करें
 
 ## परिचय
@@ -148,11 +143,3 @@ Aspose.Email का उपयोग करने के लिए:
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
 
 .NET के लिए Aspose.Email के साथ ईमेल स्वचालन की दुनिया में गोता लगाएँ और आज ही अपने एप्लिकेशन की क्षमताओं को बढ़ाएँ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

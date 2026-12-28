@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة ملفات PST باستخدام Aspose.Email لـ .NET: تأمين بيانات Outlook
 
 في عصرنا الرقمي، تُعدّ إدارة بيانات البريد الإلكتروني بأمان أمرًا بالغ الأهمية للاستخدام الشخصي والمهني على حد سواء. قد يكون التعامل مع ملفات Outlook PST - سواءً بإنشائها أو تعيين كلمات مرور أمنية أو إزالتها - أمرًا صعبًا. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Email لـ .NET لإدارة ملفات PST بكفاءة وسهولة.
@@ -167,11 +162,3 @@ if (File.Exists(pstFilePath))
 - [احصل على الدعم](https://forum.aspose.com/c/email/10)
 
 ابدأ بتجربة Aspose.Email لـ .NET اليوم لتحسين قدرات إدارة بيانات البريد الإلكتروني لديك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý danh sách phân phối MAPI trong tệp PST bằng Aspose.Email Java
 Quản lý danh sách phân phối email là điều quan trọng đối với các doanh nghiệp muốn hợp lý hóa quy trình giao tiếp, đặc biệt là khi xử lý khối lượng liên lạc lớn hoặc nhóm năng động. Hướng dẫn này sẽ hướng dẫn bạn cách tạo và thêm danh sách phân phối MAPI (Giao diện lập trình ứng dụng nhắn tin) vào tệp PST (Bảng lưu trữ cá nhân) bằng thư viện Aspose.Email mạnh mẽ trong Java.
 
@@ -164,11 +159,3 @@ A: Sử dụng các kỹ thuật xử lý dữ liệu hiệu quả như xử lý
 
 **H: Có thể nhập danh bạ hiện có vào PST mới không?**
 A: Hoàn toàn có thể. Bạn có thể đọc danh bạ từ nhiều nguồn khác nhau và thêm chúng theo chương trình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

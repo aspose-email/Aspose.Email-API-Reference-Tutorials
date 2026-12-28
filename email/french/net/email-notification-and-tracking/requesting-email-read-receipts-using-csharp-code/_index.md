@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Demande d'accusés de réception de courrier électronique à l'aide du code C#
-
 
 À l'ère du numérique, la communication par e-mail fait partie intégrante de nos vies personnelles et professionnelles. Souvent, lors de l'envoi d'e-mails importants, nous souhaitons nous assurer que le destinataire a lu et accusé réception de notre message. C'est là que les accusés de lecture entrent en jeu. Dans ce tutoriel étape par étape, nous vous guiderons dans la demande d'accusés de lecture d'e-mails en C# avec Aspose.Email pour .NET.
 
@@ -141,11 +134,3 @@ Dans ce tutoriel, nous avons découvert comment demander des accusés de récept
 
 5. ### Existe-t-il des considérations de confidentialité lors de l’utilisation des accusés de lecture par courrier électronique ?
    Oui, le suivi des e-mails pose des problèmes de confidentialité. Certains destinataires peuvent le considérer comme intrusif ; il est donc essentiel d'utiliser cette fonctionnalité de manière responsable et de respecter vos préférences en matière de confidentialité.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

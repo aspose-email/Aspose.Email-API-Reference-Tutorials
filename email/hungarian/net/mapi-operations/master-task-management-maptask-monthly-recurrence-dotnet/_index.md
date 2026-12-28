@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Task Management .NET-ben: MapiTask létrehozása havi ismétlődéssel az Aspose.Email használatával
 
 ## Bevezetés
@@ -187,11 +182,3 @@ Ezzel az oktatóanyaggal megtanultad, hogyan használhatod az Aspose.Email for .
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Az Aspose.Email for .NET integrálásával hatékonyan korszerűsítheti a feladatkezelési folyamatokat. Próbálja ki még ma a funkciók bevezetését, és tapasztalja meg az előnyöket!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

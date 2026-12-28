@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phân biệt các tệp đính kèm nội tuyến và thông thường - Phương pháp tiếp cận C#
-
 
 ## Giới thiệu về Phân biệt Đính kèm Nội tuyến và Đính kèm Thường xuyên - Phương pháp C#
 
@@ -115,11 +108,3 @@ Bạn có thể truy cập nội dung của tệp đính kèm nội tuyến bằ
 ### Tôi có thể lưu các tệp đính kèm thông thường vào một vị trí cụ thể trên đĩa không?
 
 Chắc chắn rồi! Bạn có thể lưu các tệp đính kèm thường xuyên vào một vị trí cụ thể trên đĩa bằng cách sử dụng `Save` phương pháp của đối tượng đính kèm và cung cấp đường dẫn tệp mong muốn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

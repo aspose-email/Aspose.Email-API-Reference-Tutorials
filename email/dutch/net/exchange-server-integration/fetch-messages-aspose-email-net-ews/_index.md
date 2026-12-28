@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Berichten ophalen van Exchange-webservice met Aspose.Email .NET
 
 ## Invoering
@@ -201,11 +196,3 @@ Door deze tutorial te volgen, hebt u geleerd hoe u effectief verbinding kunt mak
 - **Ondersteuningsforum:** [Aspose E-mailondersteuning](https://forum.aspose.com/c/email/10)
 
 Door deze handleiding te volgen, bent u nu in staat een robuuste oplossing te implementeren voor het ophalen van berichten van een Exchange-server met behulp van Aspose.Email in .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

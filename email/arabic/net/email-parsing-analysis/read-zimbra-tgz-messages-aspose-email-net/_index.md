@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # قراءة رسائل البريد الإلكتروني Zimbra TGZ بكفاءة باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -169,11 +164,3 @@ using (var archive = new ZimbraArchive(Path.Combine(RunExamples.GetDataDir_Email
 - **نسخة تجريبية مجانية وترخيص مؤقت**:يمكنك الوصول إلى الإصدارات التجريبية على [إصدارات Aspose](https://releases.aspose.com/email/net/)
 
 انغمس في عالم إدارة البريد الإلكتروني باستخدام Aspose.Email لـ .NET، وقم بتحويل قدرات التعامل مع البيانات لديك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

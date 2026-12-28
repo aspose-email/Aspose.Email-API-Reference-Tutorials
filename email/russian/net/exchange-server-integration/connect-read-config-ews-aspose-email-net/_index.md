@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как подключиться и прочитать конфигурации из веб-служб Exchange с помощью Aspose.Email для .NET
 
 ## Введение
@@ -196,11 +191,3 @@ UserConfigurationName userConfigName = new UserConfigurationName("inbox.config")
 - **Покупка**: Купите лицензию на полные функции на их [страница покупки](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**: Начните экспериментировать с бесплатной пробной версией, доступной по адресу [Загрузки Aspose](https://releases.aspose.com/email/net/)
 - **Временная лицензия**Получите его для более обширного тестирования на веб-сайте Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

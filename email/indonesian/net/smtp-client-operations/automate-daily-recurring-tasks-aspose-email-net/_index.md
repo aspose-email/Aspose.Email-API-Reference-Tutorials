@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatiskan Tugas Harian Berulang dengan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -205,11 +200,3 @@ Siap untuk mempraktikkannya? Cobalah menerapkan tugas rutin harian di proyek And
 
 4. **Apa yang harus saya lakukan jika tugas saya tidak tersimpan dengan benar di Outlook?**
    Pastikan klien Outlook Anda mendukung tugas MAPI dan verifikasi bahwa jalur file sudah benar saat menyimpan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 掌握 .NET 電子郵件過濾：開發人員的綜合 IMAP 指南
 
 ## 介紹
@@ -176,12 +171,3 @@ client.Dispose();
    - 檢查網路連接，驗證伺服器詳細資訊和憑證，並確保沒有防火牆限制阻止連接埠（IMAP 通常為 143）。
 4. **Aspose.Email 能有效處理大量電子郵件嗎？**
    - 是的，透過使用高效的查詢來建立和資源管理技術。
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके POP3 ईमेल को कैसे हटाएँ और पूर्ववत करें
 
 आज के डिजिटल युग में, उत्पादकता और सुरक्षा बनाए रखने के लिए कुशल ईमेल प्रबंधन महत्वपूर्ण है। ईमेल प्रबंधित करना जटिल हो सकता है, खासकर जब इसमें महत्वपूर्ण संदेशों को हटाना और पुनर्प्राप्त करना शामिल हो। यह ट्यूटोरियल आपको .NET के लिए Aspose.Email का उपयोग करके POP3 सर्वर से कनेक्ट करने, ईमेल हटाने और बाद में उन हटाए गए संदेशों को रद्द करने के बारे में मार्गदर्शन करेगा। इस लेख के अंत तक, आप सीख चुके होंगे कि इन कार्यक्षमताओं को सहजता से कैसे लागू किया जाए।
@@ -86,11 +81,3 @@ using Aspose.Email.Clients.Pop3;
 
 Pop3Client client = new Pop3Client("mail.aspose.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment implémenter le publipostage Aspose.Email .NET avec signature
 
 Dans un paysage numérique concurrentiel, l'envoi d'e-mails personnalisés à grande échelle est crucial pour les entreprises qui souhaitent optimiser l'engagement client et fluidifier la communication. Avec Aspose.Email pour .NET, vous pouvez automatiser les opérations de publipostage grâce à un moteur de modèles de signature. Ce tutoriel vous guidera dans la création d'un système d'automatisation des e-mails efficace et personnalisable.
@@ -182,11 +177,3 @@ Prêt à faire passer l'automatisation de vos e-mails au niveau supérieur ? Ex
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 L'implémentation de la fonctionnalité de publipostage avec signature d'Aspose.Email vous fait gagner du temps et garantit la cohérence et la personnalisation de vos communications par e-mail. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gửi Email Văn bản thuần túy với Aspose.Email
-
 
 ## Giới thiệu
 
@@ -117,11 +110,3 @@ public class PlainTextEmail {
 
 ### 6. Có bất kỳ hạn chế nào khi gửi email văn bản thuần túy bằng Aspose.Email for Java không?
    - Các giới hạn có thể phụ thuộc vào nhà cung cấp dịch vụ email và máy chủ SMTP của bạn. Đảm bảo bạn tuân thủ mọi giới hạn gửi và chính sách gửi email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

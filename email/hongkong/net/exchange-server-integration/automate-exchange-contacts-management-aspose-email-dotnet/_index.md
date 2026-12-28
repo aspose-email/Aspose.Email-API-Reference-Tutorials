@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 實現 Exchange 聯絡人管理自動化
 
 ## 如何使用 Aspose.Email for .NET 刪除和管理 Exchange 聯絡人
@@ -190,11 +185,3 @@ A5：使用 Aspose.Email 的 API 以與其他應用程式相容的格式匯出�
 - **購買**： [購買 Aspose Email](https://purchase.aspose.com/buy)
 - **免費試用**： [Aspose Email 免費試用](https://releases.aspose.com/email/net/)
 - **臨時執照**： [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

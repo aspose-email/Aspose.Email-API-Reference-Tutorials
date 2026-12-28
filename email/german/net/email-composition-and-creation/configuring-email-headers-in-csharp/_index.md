@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Konfigurieren von E-Mail-Headern in C#
-
 
 E-Mail-Kommunikation ist aus modernen geschäftlichen und persönlichen Interaktionen nicht mehr wegzudenken. Der Inhalt einer E-Mail ist entscheidend, aber auch die dazugehörigen Header sind von Bedeutung. Sie liefern wertvolle Informationen über Nachricht, Absender, Empfänger und mehr. Die Konfiguration von E-Mail-Headern in C# mit Aspose.Email für .NET bietet eine leistungsstarke Möglichkeit, die in E-Mail-Nachrichten eingebetteten Informationen anzupassen und zu steuern. In diesem Artikel erfahren Sie Schritt für Schritt, wie Sie E-Mail-Header mit der Bibliothek Aspose.Email für .NET konfigurieren.
 
@@ -141,11 +134,3 @@ Aspose.Email bietet Validierungsfunktionen, um sicherzustellen, dass E-Mail-Head
 ### Unterscheiden E-Mail-Header zwischen Groß- und Kleinschreibung?
 
 Ja, E-Mail-Header berücksichtigen die Groß- und Kleinschreibung nicht. Es empfiehlt sich jedoch, die Groß- und Kleinschreibung konsistent zu halten, um die Kompatibilität zu verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

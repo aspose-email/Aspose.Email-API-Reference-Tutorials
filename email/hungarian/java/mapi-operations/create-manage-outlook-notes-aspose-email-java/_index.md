@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook-jegyzetek létrehozása és kezelése az Aspose.Email for Java használatával
 
 ## Bevezetés
@@ -193,11 +188,3 @@ Mostanra már alaposan ismernie kell az Outlook-jegyzetek létrehozásának és 
 - **Ingyenes próbaverzió**Töltse le és tesztelje a könyvtárat korlátozások nélkül innen: [Aspose ingyenes próbaverziók](https://releases.aspose.com/email/java/)
 - **Ideiglenes engedély**: Ideiglenes engedély igénylése [Aspose licencelési oldala](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: Csatlakozz a beszélgetésekhez, vagy kérj segítséget a következő oldalon: [Aspose Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

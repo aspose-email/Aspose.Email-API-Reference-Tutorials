@@ -13,11 +13,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET: Mastering MAPI Property Manipulation for Enhanced Email Management
 
 In the dynamic world of email communication, effectively managing and customizing message properties is crucial for streamlined workflows and enhanced data interoperability. With **Aspose.Email for .NET**, developers can set multiple value properties on MAPI messages to meet diverse business needs. This tutorial delves into implementing these capabilities using Aspose.Email, ensuring you harness its full potential.
@@ -238,11 +233,3 @@ Remember, the key to effective email management is understanding the tools at yo
 - "Aspose.Email .NET"
 - "MAPI property manipulation"
 - "Email management optimization"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

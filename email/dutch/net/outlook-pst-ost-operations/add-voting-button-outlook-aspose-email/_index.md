@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Stemknoppen toevoegen aan Outlook-e-mails met Aspose.Email .NET
 
 ## Invoering
@@ -165,11 +160,3 @@ Voor meer informatie en hulpmiddelen, bezoek:
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Met deze hulpmiddelen en uw nieuwe vaardigheden bent u goed toegerust om uw e-mailcommunicatie te verbeteren met Aspose.Email voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

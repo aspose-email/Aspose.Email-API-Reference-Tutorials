@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 Exchange 電子郵件管理：EWS 整合指南
 
 在 Exchange 環境中管理電子郵件可能頗具挑戰性，尤其是在需要無縫整合和自動化的情況下。無論您是致力於簡化電子郵件處理的開發人員，還是管理企業解決方案的 IT 專業人員，高效地連接到 Exchange 伺服器都至關重要。本指南將指導您使用 Aspose.Email for .NET 透過 Exchange Web 服務 (EWS) 協定管理電子郵件。
@@ -171,11 +166,3 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 有了這份全面的指南，您就可以開始使用 Aspose.Email for .NET 在 Exchange 環境中連線和管理電子郵件了。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

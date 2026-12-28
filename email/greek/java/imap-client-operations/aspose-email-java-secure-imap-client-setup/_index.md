@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ρυθμίσετε ένα ασφαλές πρόγραμμα-πελάτη IMAP με το Aspose.Email για Java
 
 ## Εισαγωγή
@@ -185,11 +180,3 @@ for (int i = 0; i < 20; i++) {
 ## Πόροι
 Για περαιτέρω βοήθεια και πιο λεπτομερείς πληροφορίες:
 - **Απόδειξη με έγγραφα**: [Τεκμηρίωση Java για το Aspose.Email](https://reference.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

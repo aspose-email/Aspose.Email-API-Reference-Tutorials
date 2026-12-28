@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Connect and Manage Emails on an Exchange Server Using Aspose.Email .NET
 
 In today's fast-paced business environment, effectively managing emails through an Exchange server is crucial for streamlined communication and productivity. This tutorial will guide you step-by-step on how to connect to an Exchange server using the Aspose.Email .NET library. We'll focus specifically on moving emails in your inbox based on specific criteria.
@@ -199,11 +194,3 @@ You’ve learned how to connect, list, and move emails on an Exchange server usi
 - **Support Forum**: [Aspose Support Community](https://forum.aspose.com/c/email/10)
 
 Take these concepts and adapt them to your unique environment. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

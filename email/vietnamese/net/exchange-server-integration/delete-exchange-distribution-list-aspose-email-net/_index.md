@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xóa danh sách phân phối Exchange bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -162,11 +157,3 @@ Sẵn sàng triển khai giải pháp này? Hãy dùng thử ngay hôm nay và �
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Khám phá các nguồn tài nguyên này để biết thêm thông tin chi tiết và hỗ trợ về việc sử dụng **Aspose.Email .NET** có hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

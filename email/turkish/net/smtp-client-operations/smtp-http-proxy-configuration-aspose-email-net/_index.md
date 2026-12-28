@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email kullanarak .NET'te SMTP için HTTP Proxy Nasıl Kurulur
 ## giriiş
 E-postaları programatik olarak göndermek, özellikle ağ kısıtlamaları proxy kullanımını gerektirdiğinde, işletmeler ve geliştiriciler için önemlidir. Bu kılavuz, .NET uygulamalarınızda Aspose.Email kitaplığıyla bir HTTP proxy'si kurma konusunda size yol gösterecek ve kısıtlayıcı ağların arkasında bile sorunsuz e-posta iletişimi sağlayacaktır.
@@ -148,11 +143,3 @@ Becerilerinizi daha da geliştirmek için Aspose.Email kütüphanesinin ek özel
 - [Ücretsiz Deneme](https://releases.aspose.com/email/net/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Topluluk Desteği](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

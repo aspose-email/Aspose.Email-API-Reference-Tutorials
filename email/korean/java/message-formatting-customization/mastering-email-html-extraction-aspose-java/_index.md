@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용하여 이메일에서 HTML 본문 텍스트 추출
 
 오늘날의 디지털 시대에 이메일에서 정보를 효율적으로 추출하는 것은 귀중한 데이터를 활용하려는 기업에게 매우 중요합니다. 이 튜토리얼에서는 강력한 라이브러리인 Aspose.Email for Java를 사용하여 URL 유무와 관계없이 이메일에서 HTML 본문 텍스트를 추출하는 방법을 안내합니다. 분석을 위해 이메일 내용을 정리하거나 불필요한 링크를 필터링하는 등, 이 기술은 이메일 처리 워크플로를 크게 향상시킬 수 있습니다.
@@ -163,11 +158,3 @@ Aspose.Email을 사용할 때 최적의 성능을 얻으려면:
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for Java로 이메일 처리 여정을 시작하고 데이터 추출 및 분석에서 새로운 가능성을 열어보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

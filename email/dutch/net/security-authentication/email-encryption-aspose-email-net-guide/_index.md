@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailversleuteling in .NET met Aspose.Email: een uitgebreide handleiding voor ontwikkelaars
 
 ## Invoering
@@ -171,11 +166,3 @@ Klaar om uw e-mails te beveiligen? Probeer de oplossing vandaag nog en zorg ervo
 - **Gratis proefperiode:** [Aspose gratis proefperiode](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie:** [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum:** [Aspose E-mailondersteuning](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

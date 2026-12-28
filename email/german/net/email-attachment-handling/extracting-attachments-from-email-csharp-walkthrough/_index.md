@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahieren von Anhängen aus E-Mails – C#-exemplarische Vorgehensweise
-
 
 ## Einführung in das Extrahieren von Anhängen aus E-Mails – C#-Anleitung mit Aspose.Email für .NET
 
@@ -122,11 +115,3 @@ Aspose.Email unterstützt .NET Framework und .NET Core.
 ### Wo finde ich weitere Informationen zu Aspose.Email?
 
 Ausführliche Dokumentation und Beispiele finden Sie im [Aspose.Email-Dokumentation](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

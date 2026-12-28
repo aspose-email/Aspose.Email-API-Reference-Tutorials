@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # メッセージから OFT ファイルを生成する - C# チュートリアル
-
 
 ## OFT ファイル生成の概要
 
@@ -122,11 +115,3 @@ OFTファイルは主にMicrosoft Outlookで使用するために設計されて
 ### 生成された電子メールが受信者のスパム フォルダーに送信されないようにするにはどうすればよいですか?
 
 メールがスパムとして分類されるのを避けるには、メールの配信に関するベストプラクティスに従うことが重要です。正当な送信方法を使用し、過剰なリンクを避け、適切な送信者情報を記載しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

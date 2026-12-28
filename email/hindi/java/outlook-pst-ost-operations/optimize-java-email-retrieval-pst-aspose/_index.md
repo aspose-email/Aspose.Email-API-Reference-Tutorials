@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PST फ़ाइलों से जावा ईमेल पुनर्प्राप्ति: Aspose.Email का उपयोग करके अनुकूलन करें
 
 ## परिचय
@@ -179,11 +174,3 @@ PST फ़ाइलों के साथ काम करते समय प�
 - संसाधित ईमेल की संख्या कम करने के लिए फ़िल्टर का बुद्धिमानी से उपयोग करें।
 - उपयोग के बाद स्ट्रीम और ऑब्जेक्ट को बंद करके मेमोरी का प्रबंधन करें।
 - सुधारों और बग फिक्स से लाभ उठाने के लिए नियमित रूप से Aspose.Email for Java को अपडेट करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

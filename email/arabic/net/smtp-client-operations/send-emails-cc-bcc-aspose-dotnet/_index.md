@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إرسال رسائل البريد الإلكتروني مع CC/BCC باستخدام Aspose.Email لـ .NET
 
 في عالمنا المترابط اليوم، تُعدّ إدارة اتصالات البريد الإلكتروني بكفاءة أمرًا بالغ الأهمية. سواءً كان الأمر يتعلق بتنسيق مشروع أو توزيع رسائل إخبارية، يجب أن تصل رسائل البريد الإلكتروني إلى عدة مستلمين بسلاسة. بفضل قوة Aspose.Email لـ .NET، يمكنك تبسيط هذه العملية بإرسال رسائل مخصصة مع خياري "نسخة كربونية" و"نسخة مخفية"، مما يضمن إرسال رسائلك بأمان وموثوقية. سيرشدك هذا الدليل إلى كيفية إعداد رسالة بريد إلكتروني وتكوين عميل SMTP باستخدام Aspose.Email لـ .NET.
@@ -179,11 +174,3 @@ catch (Exception ex)
 - **منتدى الدعم**: [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
 
 الآن، حان دورك لتطبيق هذا الحل واستكشاف الإمكانيات الهائلة لـ Aspose.Email لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

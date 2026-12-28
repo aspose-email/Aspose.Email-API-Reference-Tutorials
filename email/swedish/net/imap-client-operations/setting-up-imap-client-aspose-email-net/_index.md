@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här konfigurerar du en IMAP-klient med Aspose.Email för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -170,11 +165,3 @@ den här guiden utforskade vi hur man konfigurerar en IMAP-klient och hämtar Li
 - **Stöd:** [Aspose e-postforum](https://forum.aspose.com/c/email/10)
 
 Implementera dessa strategier för att låsa upp kraftfulla e-postfunktioner i dina .NET-applikationer med Aspose.Email. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

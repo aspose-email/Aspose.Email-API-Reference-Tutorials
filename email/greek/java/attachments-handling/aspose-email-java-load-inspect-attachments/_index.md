@@ -60,11 +60,6 @@ url: /el/java/attachments-handling/aspose-email-java-load-inspect-attachments/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να διαβάσετε αρχεία EML σε Java και να ελέγξετε τα συνημμένα
 
 ## Εισαγωγή
@@ -197,17 +192,8 @@ boolean isEmbedded = eml.getAttachments().get_Item(0).isEmbeddedMessage();
 **Δοκιμάστηκε Με:** Aspose.Email 25.4 (JDK 16)  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να φορτώσετε μηνύματα email με Aspose.Email για Java&#58; Οδηγός βήμα-βήμα](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [Πώς να διατηρήσετε ενσωματωμένα μηνύματα σε αρχεία EML χρησιμοποιώντας το Aspose.Email για Java](/email/java/email-message-operations/aspose-email-java-eml-embedded-messages-preservation/)
 - [Ανάλυση αρχείου EML Java – Εξαγωγή συνημμένων με Aspose.Email](/email/java/attachments-handling/manage-eml-attachments-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

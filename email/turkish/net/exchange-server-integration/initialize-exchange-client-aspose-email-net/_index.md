@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET için Aspose.Email ile ExchangeClient Nasıl Başlatılır: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -178,11 +173,3 @@ Uygulamanızın e-posta yeteneklerini bir üst seviyeye taşımaya hazır mısı
 - **Satın almak**: Tam özellik erişimi için bir lisans satın almayı düşünün [Satın almak](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme ve Geçici Lisans**: Özellikleri test edin [Ücretsiz Deneme](https://releases.aspose.com/email/net/) veya geçici bir lisans alın.
 - **Destek**: Yardıma mı ihtiyacınız var? Ziyaret edin [Aspose Forum](https://forum)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

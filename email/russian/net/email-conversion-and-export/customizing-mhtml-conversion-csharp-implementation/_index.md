@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Настройка преобразования MHTML — реализация на C#
-
 
 ## Введение в настройку преобразования MHTML
 
@@ -75,11 +68,3 @@ Aspose.Email для .NET предоставляет полный набор кл
 ### Подходит ли Aspose.Email for .NET как для небольших, так и для крупных проектов?
 
 Да, Aspose.Email для .NET разработан с расчетом на масштабируемость, что делает его пригодным для проектов разных размеров. Он широко используется как в небольших приложениях, так и в крупных корпоративных решениях.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

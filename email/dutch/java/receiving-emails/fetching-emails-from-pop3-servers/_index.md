@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-mails ophalen van POP3-servers met Aspose.Email
 
 In deze uitgebreide handleiding leiden we je door het proces van het ophalen van e-mails van POP3-servers met behulp van de krachtige Aspose.Email voor Java-bibliotheek. Of je nu een e-mailclient bouwt, e-mailverwerking automatiseert of gewoon e-mails van een POP3-server wilt ophalen, deze stapsgewijze tutorial biedt je de kennis en broncode die je nodig hebt.
@@ -167,11 +161,3 @@ Ja, Aspose.Email voor Java is compatibel met een breed scala aan Java-versies, w
 
 ### 4. Kan ik taken voor het ophalen van e-mails plannen met Aspose.Email voor Java?
 Ja, u kunt taken voor het ophalen van e-mailberichten plannen met behulp van Java-planningsbibliotheken of -frameworks zoals Quartz Scheduler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

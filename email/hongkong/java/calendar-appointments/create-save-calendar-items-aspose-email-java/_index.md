@@ -66,11 +66,6 @@ url: /zh-hant/java/calendar-appointments/create-save-calendar-items-aspose-email
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email 在 Java 中建立行事曆項目
 
 在現代企業應用程式中，自動化會議邀請和行事曆條目可節省大量時間。本教學說明如何使用 Aspose.Email **how to create calendar item java**，涵蓋從物件初始化到將約會儲存為 *.ics* 檔案、加入視覺與音訊提醒，以及從 MAPI 訊息中提取收件人狀態的全部步驟。完成後，您將能直接在 Java 服務中嵌入完整的行事曆功能。
@@ -218,12 +213,3 @@ A: 每個檔案最高可達 **2 GB**，且不會降低效能，這得益於串
 - [管理行事曆共享 - Aspose.Email for Java 指南](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [如何使用 Aspose.Email for Java 將 Outlook 行事曆項目匯出為 ICS](/email/java/calendar-appointments/extract-outlook-calendar-to-ics-aspose-email-java/)
 - [如何在 Java 中使用 Aspose.Email 讀取多個 ICS 檔案的行事曆事件](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

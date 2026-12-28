@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET beherrschen: E-Mails aus PST-Dateien laden und extrahieren
 
 ## Einführung
@@ -152,11 +147,3 @@ A: Aspose.Email unterstützt eine Vielzahl von Formaten, darunter MSG, EML und m
 - **Unterstützung:** [Aspose Forum-Support](https://forum.aspose.com/c/email/10)
 
 Begeben Sie sich noch heute auf Ihre Reise zur Meisterung des E-Mail-Managements mit Aspose.Email für .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

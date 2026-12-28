@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة جهات اتصال Exchange Server بكفاءة باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -187,11 +182,3 @@ catch (Exception ex)
 
 ### دعوة إلى العمل
 هل أنت مستعد لتحسين عمليات إدارة جهات الاتصال لديك؟ جرّب تطبيق هذه الحلول اليوم وشاهد كيف يُحسّن Aspose.Email لـ .NET سير عملك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

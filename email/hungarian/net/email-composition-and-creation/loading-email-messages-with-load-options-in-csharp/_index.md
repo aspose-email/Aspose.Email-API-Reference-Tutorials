@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-mail üzenetek betöltése a C#-ban található Load Options (Betöltési beállítások) segítségével
-
 
 ## Bevezetés az Aspose.Email .NET-hez használatába
 
@@ -165,11 +158,3 @@ Természetesen! Az Aspose.Email for .NET támogatja a jelszóval védett e-maile
 ### Mit tegyek, ha hibákat tapasztalok az e-mailek betöltése közben?
 
 Ha hibákba ütközik az e-mailek betöltése során, ügyeljen arra, hogy a betöltési kódot egy try-catch blokkba csomagolja a kivételek kezelése érdekében. Ez segít a felmerülő problémák azonosításában és kezelésében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

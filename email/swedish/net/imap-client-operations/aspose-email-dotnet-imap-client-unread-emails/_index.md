@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra Aspose.Email .NET: Hämta olästa e-postmeddelanden effektivt via IMAP
 
 ## Introduktion
@@ -205,11 +200,3 @@ För att ytterligare förbättra dina färdigheter, överväg att utforska ytter
 
 4. **Är det möjligt att ladda ner bilagor med Aspose.Email .NET?**
    - Absolut! Du kan hämta och spara e-postbilagor med hjälp av Aspose.Emails API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

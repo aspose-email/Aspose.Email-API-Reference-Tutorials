@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ IMAP बैकअप कैसे लागू करें: एक डेवलपर गाइड
 
 ## परिचय
@@ -218,11 +213,3 @@ Aspose.Email का उपयोग करते समय प्रदर्श
 - **सहयता मंच:** [Aspose ईमेल समर्थन](https://forum.aspose.com/c/email/10)
 
 आज ही अपने .NET अनुप्रयोगों में इन शक्तिशाली ईमेल प्रबंधन क्षमताओं को लागू करना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

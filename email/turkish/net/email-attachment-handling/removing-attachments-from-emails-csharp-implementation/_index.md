@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-postalardan Ekleri Kaldırma - C# Uygulaması
-
 
 ## E-postalardan Ekleri Kaldırmaya Giriş
 
@@ -105,11 +98,3 @@ Aspose.Email for .NET hakkında daha ayrıntılı bilgi ve belgeler için şu ad
 ### Aspose.Email kütüphanesini projeme entegre etmeden önce test edebilir miyim?
 
 Evet, Aspose satın alma kararı vermeden önce indirip test edebileceğiniz kütüphanelerinin deneme sürümlerini sağlar. Daha fazla bilgi için web sitelerini ziyaret edin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn tích hợp dịch vụ email của Google cho Aspose.Email Java
 
 Học cách tích hợp với các dịch vụ email của Google bằng hướng dẫn Aspose.Email dành cho Java của chúng tôi. Các hướng dẫn toàn diện này hướng dẫn bạn cách kết nối với Gmail, Google Calendar, Google Contacts và các dịch vụ khác của Google, triển khai xác thực OAuth, truy cập các tính năng API chuyên biệt và xử lý các yêu cầu cụ thể của dịch vụ theo chương trình. Mỗi hướng dẫn bao gồm các ví dụ mã Java đang hoạt động cho các tình huống tích hợp dịch vụ, giúp bạn xây dựng các ứng dụng kết nối liền mạch với các nền tảng của Google trong khi vẫn duy trì xác thực và tuân thủ API phù hợp.
@@ -72,11 +67,3 @@ Tìm hiểu cách quản lý danh bạ Gmail hiệu quả bằng Aspose.Email ch
 - [Diễn đàn Aspose.Email](https://forum.aspose.com/c/email)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

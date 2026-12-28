@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ustawić alternatywny tekst w wiadomościach e-mail za pomocą Aspose.Email dla .NET
 
 ## Wstęp
@@ -143,11 +138,3 @@ Możesz dodać do swojego widoku więcej niż jeden widok alternatywny. `MailMes
 - **Bezpłatna wersja próbna**: [Wypróbuj Aspose.Email za darmo](https://releases.aspose.com/email/net/)
 - **Licencja tymczasowa**: [Złóż wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

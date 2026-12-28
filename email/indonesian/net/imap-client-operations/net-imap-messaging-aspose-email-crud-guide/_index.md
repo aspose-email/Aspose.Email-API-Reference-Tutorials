@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Perpesanan .NET IMAP dengan Aspose.Email: Panduan Operasi CRUD yang Komprehensif
 
 ## Perkenalan
@@ -217,11 +212,3 @@ try {
 ## Kesimpulan
 
 Dengan mengikuti panduan ini, Anda dapat menerapkan operasi CRUD secara efektif menggunakan Aspose.Email untuk .NET dalam aplikasi berbasis IMAP Anda. Hal ini tidak hanya meningkatkan fungsionalitas tetapi juga memastikan manajemen email yang efisien.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

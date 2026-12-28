@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java 电子邮件安全和身份验证教程
 
 我们的安全和身份验证教程演示了如何使用 Aspose.Email for Java 保护电子邮件通信。这些实用指南涵盖了实施电子邮件加密、添加数字签名、配置 DKIM 签名、设置安全身份验证以及以编程方式管理 SSL/TLS 连接。每个教程都包含针对常见安全场景的详细 Java 代码示例，帮助您构建既能维护电子邮件机密性和完整性，又能确保正确验证发件人身份的应用程序。
@@ -51,11 +46,3 @@
 - [Aspose.Email论坛](https://forum.aspose.com/c/email)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

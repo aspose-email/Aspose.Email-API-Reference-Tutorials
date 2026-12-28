@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro formátování a přizpůsobení e-mailů pro Aspose.Email v Javě
 
 Zvládněte formátování obsahu e-mailů s našimi podrobnými tutoriály Aspose.Email v Javě. Tyto podrobné návody ukazují, jak vytvářet e-maily s bohatým formátováním HTML, nastavovat alternativní textový obsah, manipulovat se záhlavími e-mailů a přizpůsobovat vzhled zpráv. Každý tutoriál obsahuje funkční příklady kódu Java, poznámky k implementaci a osvědčené postupy, které vám pomohou vytvářet aplikace generující profesionálně vypadající e-mailové zprávy se správným formátováním a přizpůsobením.
@@ -69,11 +64,3 @@ Naučte se, jak zajistit konzistentní kódování textu pro e-maily v .NET pomo
 - [Fórum Aspose.Email](https://forum.aspose.com/c/email)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

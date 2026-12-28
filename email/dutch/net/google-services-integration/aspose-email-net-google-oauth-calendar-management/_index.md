@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Uitgebreide handleiding voor de implementatie van Aspose.Email voor .NET: Google Agenda's beheren met OAuth
 
 ## Invoering
@@ -185,11 +180,3 @@ Overweeg vervolgens om de aanvullende functies van Aspose.Email te verkennen of 
 - **Gratis proefperiode**: Begin met een gratis proefperiode [hier](https://releases.aspose.com/email/net/).
 - **Tijdelijke licentie**: Een tijdelijke licentie verkrijgen [hier](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Bezoek het Aspose-forum voor ondersteuning op [deze link](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

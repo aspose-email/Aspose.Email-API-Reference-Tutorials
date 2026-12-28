@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java 마스터하기: OST 파일 읽고 변환하는 방법
 
 ## 소개
@@ -210,11 +205,3 @@ A2: IntelliJ IDEA나 Eclipse와 같은 호환 IDE와 함께 JDK 16 이상이 설
 
 **질문 3: 대용량 OST 파일을 효율적으로 처리하려면 어떻게 해야 하나요?**
 A3: 일괄 처리로 처리하고, 메모리 사용량을 신중하게 관리하고, 가능한 경우 비동기 작업을 고려하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียกค้นอีเมลอย่างเชี่ยวชาญโดยใช้ Aspose.Email .NET และ POP3: คู่มือสำหรับนักพัฒนา
 
 ## การแนะนำ
@@ -200,11 +195,3 @@ long nOccupiedSize = info.OccupiedSize;
 - **ทดลองใช้งานฟรี:** [ลองใช้ Aspose.Email](https://releases.aspose.com/email/net/)
 - **ใบอนุญาตชั่วคราว:** [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุน Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

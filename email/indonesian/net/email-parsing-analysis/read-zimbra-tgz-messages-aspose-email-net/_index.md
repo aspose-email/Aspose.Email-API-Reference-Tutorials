@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membaca Email Zimbra TGZ Secara Efisien dengan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -169,11 +164,3 @@ Siap untuk menerapkannya? Mulailah meningkatkan solusi pengelolaan email Anda ha
 - **Uji Coba Gratis & Lisensi Sementara**:Akses versi uji coba di [Rilis Aspose](https://releases.aspose.com/email/net/)
 
 Terjunlah ke dunia manajemen email dengan Aspose.Email untuk .NET, dan ubah kemampuan penanganan data Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Email di Java: Panduan Lengkap tentang Lisensi Terukur dan Penanganan Email
 
 Selamat datang di panduan definitif tentang memanfaatkan Aspose.Email untuk Java. Dalam lanskap digital saat ini, manajemen email yang efisien adalah kunci bagi bisnis yang ingin meningkatkan proses komunikasi mereka. Tutorial ini akan menunjukkan cara menerapkan lisensi terukur dan menangani berbagai operasi email menggunakan Aspose.Email untuk Java.
@@ -158,11 +153,3 @@ Siap untuk mengembangkan keterampilan Anda lebih jauh? Terapkan apa yang telah A
 - **Mendukung**: [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Terjunlah ke dunia manajemen email dengan Aspose.Email untuk Java dan buka kemungkinan baru dalam aplikasi Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare il filtraggio degli appuntamenti in Exchange Web Service (EWS) utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -178,11 +173,3 @@ Ora hai imparato come connetterti a EWS utilizzando Aspose.Email per .NET, filtr
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
 
 Con queste risorse e conoscenze, sarai pronto a implementare soluzioni efficienti per il filtraggio degli appuntamenti utilizzando Aspose.Email per .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

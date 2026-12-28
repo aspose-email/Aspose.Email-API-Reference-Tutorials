@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrahera HTML-brödtext som vanlig text med Aspose.Email .NET för e-postdatabehandling
 
 ## Introduktion
@@ -149,11 +144,3 @@ Redo att ta ditt projekt vidare? Utforska fler funktioner i [Aspose.Email-dokume
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/email/10)
 
 Ge dig ut på din resa med Aspose.Email .NET idag och effektivisera dina e-posthanteringsuppgifter!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

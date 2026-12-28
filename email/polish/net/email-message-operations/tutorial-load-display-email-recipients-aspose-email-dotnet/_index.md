@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ładowanie i wyświetlanie odbiorców wiadomości e-mail przy użyciu Aspose.Email dla .NET
 ## Wstęp
 dzisiejszym cyfrowym świecie skuteczne zarządzanie danymi e-mail jest niezbędne dla firm i deweloperów. Niezależnie od tego, czy rozwijasz wewnętrzne narzędzie, czy automatyzujesz przepływy pracy e-mail, wyodrębnianie i wyświetlanie informacji o odbiorcach z wiadomości e-mail może zwiększyć produktywność. Ten kompleksowy przewodnik przeprowadzi Cię przez korzystanie z Aspose.Email dla .NET w celu załadowania wiadomości e-mail i wyświetlenia szczegółów jej odbiorców.
@@ -131,11 +126,3 @@ W kolejnych krokach rozważ zbadanie dodatkowych funkcji Aspose.Email dla .NET, 
 - **Licencja tymczasowa**: [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Wsparcie e-mailowe Aspose](https://forum.aspose.com/c/email/10)
 Mamy nadzieję, że ten przewodnik był pomocny w pokazaniu, jak używać Aspose.Email dla .NET do zarządzania informacjami o odbiorcach wiadomości e-mail. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ta bort Exchange-distributionslistor med Aspose.Email för .NET
 
 ## Introduktion
@@ -162,11 +157,3 @@ Redo att implementera den här lösningen? Testa den idag och effektivisera dina
 - [Supportforum](https://forum.aspose.com/c/email/10)
 
 Utforska dessa resurser för mer detaljerad information och support om hur du använder **Aspose.Email .NET** effektivt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

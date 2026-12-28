@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan konvertálhat MSG-t TNEF többrészes e-maillé az Aspose.Email .NET használatával
 
 ## Bevezetés
@@ -163,11 +158,3 @@ Készen állsz a megvalósításra? Merülj el mélyebben a témában [Aspose.Em
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 
 Kezdje el az e-mail konverziók elsajátításának útját, és fejlessze rendszere interoperabilitását még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

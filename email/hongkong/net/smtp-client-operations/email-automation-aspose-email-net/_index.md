@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握電子郵件自動化：使用 Aspose.Email .NET 連線和管理訊息
 
 ## 介紹
@@ -163,11 +158,3 @@ Aspose.Email for .NET 的電子郵件管理功能可應用於各種實際場景�
 - **支援論壇**： [Aspose 電子郵件論壇](https://forum.aspose.com/c/email/10)
 
 利用這些資源來加深您對 Aspose.Email for .NET 的理解和技能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

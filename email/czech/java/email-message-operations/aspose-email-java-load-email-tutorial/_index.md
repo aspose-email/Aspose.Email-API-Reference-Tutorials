@@ -68,11 +68,6 @@ url: /cs/java/email-message-operations/aspose-email-java-load-email-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst e‑mailové zprávy pomocí Aspose.Email pro Java – jak načíst e‑mail
 
 ## Úvod
@@ -237,12 +232,3 @@ Nyní víte, **jak načíst e‑mail** zprávy pomocí Aspose.Email pro Java, od
 - [Jak načíst a uložit soubory EML v Javě s Aspose.Email: Kompletní průvodce](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [Číst soubor eml v Javě a kontrolovat přílohy pomocí Aspose.Email](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
 - [Převést EML na MSG pomocí Aspose.Email pro Java: Komplexní průvodce](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

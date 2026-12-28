@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用してロケールを設定し、PST ファイルを作成する方法
 
 ## 導入
@@ -153,11 +148,3 @@ Aspose.Email Javaは汎用性に富んでいます。以下に実際のシナリ
 - **無料トライアル**無料トライアルから始めましょう [Asposeの無料トライアルページ](https://releases。aspose.com/email/java/).
 - **一時ライセンス**一時ライセンスを取得する [ここ](https://purchase。aspose.com/temporary-license/).
 - **サポート**コミュニティに参加したり、 [Asposeフォーラム](https://forum。aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

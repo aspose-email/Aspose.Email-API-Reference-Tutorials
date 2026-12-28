@@ -38,12 +38,6 @@ url: /id/java/customizing-email-headers/setting-priority-and-importance-headers/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Mengatur Header Prioritas dan Pentingnya dengan Aspose.Email
 
 Dalam tutorial komprehensif ini, **Anda akan belajar cara mengatur prioritas** dan header penting dalam pesan email Java Anda menggunakan Aspose.Email. Apakah Anda perlu **mengirim email dengan prioritas tinggi** untuk proposal bisnis yang kritis waktu atau sekadar ingin menandai pesan sebagai penting, langkah-langkah di bawah ini akan memandu Anda melalui seluruh proses—dari penyiapan proyek hingga mengirim pesan akhir.
@@ -154,11 +148,3 @@ A: Gunakan `mailMessage.getAttachments().add(new Attachment("filePath"))`. Perpu
 - [Panduan Lengkap Menyesuaikan Header Email di Java dengan Aspose.Email](/email/java/message-formatting-customization/customize-email-headers-java-aspose-email/)
 - [Menguasai Aspose.Email Java: Mengatur Header Email Kustom dan Mengirim Email Menggunakan SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [Aspose.Email untuk Java: Panduan Komprehensif Membuat dan Mengirim Email via SMTP](/email/java/smtp-client-operations/aspose-email-java-create-send-emails/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanuj zarządzanie zadaniami dzięki Aspose.Email dla .NET
 ## Wstęp
 Efektywne zarządzanie zadaniami jest kluczowe w dzisiejszych szybkich środowiskach pracy, szczególnie podczas łączenia się z Microsoft Exchange Server. Ten samouczek pokazuje, jak zautomatyzować pobieranie zadań za pomocą Aspose.Email dla .NET, konfigurując klienta EWS i pobierając zadania na podstawie określonych kryteriów.
@@ -195,11 +190,3 @@ Wypróbuj te rozwiązania już dziś w swoich projektach i zobacz, jak usprawni�
 - [Pobierać](https://releases.aspose.com/email/net/)
 - [Zakup](https://purchase.aspose.com/buy)
 - [Bezpłatna wersja próbna](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

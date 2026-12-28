@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET için Aspose.Email'i Uygulamaya Yönelik Kapsamlı Kılavuz: Google Takvimlerini OAuth ile Yönetme
 
 ## giriiş
@@ -185,11 +180,3 @@ Daha sonra, Aspose.Email'in ek özelliklerini keşfetmeyi veya uygulamanızın y
 - **Ücretsiz Deneme**: Ücretsiz denemeyle başlayın [Burada](https://releases.aspose.com/email/net/).
 - **Geçici Lisans**: Geçici bir lisans alın [Burada](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Destek için Aspose forumunu ziyaret edin [bu bağlantı](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

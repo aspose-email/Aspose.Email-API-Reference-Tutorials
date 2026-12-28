@@ -58,11 +58,6 @@ url: /tr/java/exchange-server-integration/aspose-email-exchange-mailbox-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Kullanarak Java'da Exchange Posta Kutularına Erişim
 
 ## Giriş
@@ -279,12 +274,3 @@ Bu kılavuzu izleyerek artık **asp email exchange integration** için Aspose.Em
 - [Java için Aspose.Email kullanarak EWSClient Örneği Oluşturma: Exchange Server Entegrasyon Kılavuzu](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Java'da Aspose.Email ile Exchange Server'a Bağlanma: Adım Adım Kılavuz](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Java için Aspose.Email kullanarak Paylaşılan Posta Kutularına Erişim: Tam Kılavuz](/email/java/exchange-server-integration/aspose-email-java-access-shared-mailbox/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # मास्टर Aspose.Email .NET: कस्टम अपवादों के साथ EWS पुनर्स्थापना लागू करें
 
 ## परिचय
@@ -198,11 +193,3 @@ catch (CustomAbortRestoreException)
    - अपने प्रोजेक्ट में पैकेज जोड़ने के लिए NuGet पैकेज मैनेजर या .NET CLI का उपयोग करें।
 3. **क्या मैं .NET Framework के पुराने संस्करणों के साथ Aspose.Email का उपयोग कर सकता हूँ?**
    - हां, लेकिन लाइब्रेरी के दस्तावेज़ों की जांच करके संगतता सुनिश्चित करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

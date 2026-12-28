@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Menyimpan Acara Kalender Outlook dengan Pengingat Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -166,11 +161,3 @@ Siap untuk meningkatkan keterampilan manajemen kalender Anda ke tingkat berikutn
 - [Mendukung](https://forum.aspose.com/c/email/10)
 
 Mulailah perjalanan Anda menuju manajemen kalender yang efisien hari ini dengan Aspose.Email untuk .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

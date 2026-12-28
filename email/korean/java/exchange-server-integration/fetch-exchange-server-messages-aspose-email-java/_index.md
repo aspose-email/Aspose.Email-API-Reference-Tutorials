@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email을 사용하여 Exchange 서버에서 메시지를 가져오고 열거하는 방법
 
 ## 소개
@@ -183,11 +178,3 @@ Java에서 Aspose.Email을 사용할 때 성능을 최적화하세요.
 - **무료 체험:** [무료 체험판으로 시작하세요](https://releases.aspose.com/email/java/)
 - **임시 면허:** [여기에서 요청하세요](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼:** [질문하고 지식을 공유하세요](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

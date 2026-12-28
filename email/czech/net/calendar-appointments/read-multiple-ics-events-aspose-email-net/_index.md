@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak číst více událostí ze souboru ICS pomocí Aspose.Email pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -146,11 +141,3 @@ Tato příručka se zabývá tím, jak číst více událostí z `.ics` soubor p
 - [Fórum podpory Aspose](https://forum.aspose.com/c/email/10)
 
 Začněte implementovat tato řešení ještě dnes a zefektivnite proces správy akcí pomocí Aspose.Email pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

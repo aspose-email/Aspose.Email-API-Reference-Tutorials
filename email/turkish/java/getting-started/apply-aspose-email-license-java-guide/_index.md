@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da Aspose.Email Lisansı Nasıl Uygulanır
 
 ## giriiş
@@ -171,11 +166,3 @@ A5: Ziyaret edin [Aspose belgeleri](https://reference.aspose.com/email/java/) Ka
 - **Ücretsiz Deneme**: Özellikleri deneyin [ücretsiz deneme sürümü](https://releases.aspose.com/email/java/).
 - **Geçici Lisans**: Geçici lisans için başvuruda bulunun [Aspose'un web sitesi](https://purchase.aspose.com/temporary-license/).
 - **Destek**:Sorunlarla karşılaşırsanız Aspose destek forumlarından veya dokümanlarından yardım alın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

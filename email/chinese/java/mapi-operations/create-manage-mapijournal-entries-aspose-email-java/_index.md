@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 创建和管理 MAPI 日志条目
 
 以编程方式管理电子邮件相关任务可能颇具挑战性，尤其是在处理诸如在 PST 文件中创建和管理日记条目等复杂功能时。本教程将指导您使用 Java 中的 Aspose.Email 库高效地创建和管理 MAPI 日记条目和附件。通过利用 Aspose.Email for Java，您将简化电子邮件管理流程。
@@ -195,11 +190,3 @@ journal.save("YOUR_OUTPUT_DIRECTORY/JournalWithAttachments_out.msg");
 - **购买许可证**： [购买 Aspose.Email](https://purchase.aspose.com/buy)
 - **免费试用**： [临时评估许可证](https://purchase.aspose.com/temporary-license/)
 - **支持论坛**： [Aspose 电子邮件论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

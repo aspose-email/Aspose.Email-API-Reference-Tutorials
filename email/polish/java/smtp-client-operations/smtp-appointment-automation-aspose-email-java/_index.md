@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wdrożyć SMTP i automatyzację spotkań w Javie przy użyciu Aspose.Email
 
 ## Wstęp
@@ -234,11 +229,3 @@ Oto kilka rzeczywistych przypadków użycia, w których można zastosować te fu
 3. **Rozwiązania oprogramowania HR**:Ulepsz narzędzia HR dzięki automatycznemu umawianiu spotkań na rozmowy kwalifikacyjne lub oceny wyników pracy.
 
 Wykorzystując Aspose.Email for Java, możesz usprawnić komunikację e-mailową i zarządzanie spotkaniami w swoich aplikacjach, co przełoży się na bardziej efektywny przepływ pracy i zwiększoną produktywność.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

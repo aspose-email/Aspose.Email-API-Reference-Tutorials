@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestisci le attività MAPI con ricorrenza mensile utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -162,11 +157,3 @@ A5: Puoi accedere ai forum della comunità e al supporto professionale tramite [
 - **Acquistare:** [Acquista Aspose.Email](https://purchase.aspose.com/buy)
 - **Prova gratuita:** [Prova Aspose.Email](https://releases.aspose.com/email/net/)
 - **Licenza temporanea:** [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

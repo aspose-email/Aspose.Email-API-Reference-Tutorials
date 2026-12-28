@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email .NET 在 C# 中建立帶有附件的 MAPI 日記條目
 
 ## 介紹
@@ -145,11 +140,3 @@ journal.Save(outputDirectory + "\\AddAttachmentsToMapiJournal_out.msg");
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 透過掌握 Aspose.Email .NET，您將能夠透過增強的自動化和組織功能來簡化電子郵件相關的工作流程。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

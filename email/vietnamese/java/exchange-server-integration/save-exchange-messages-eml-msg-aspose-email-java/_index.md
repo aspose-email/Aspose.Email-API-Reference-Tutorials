@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lưu tin nhắn trao đổi dưới dạng EML/MSG với Aspose.Email cho Java
 
 ## Giới thiệu
@@ -234,11 +229,3 @@ A2: Sử dụng `saveMessage` phương pháp từ `IEWSClient` lớp để lưu 
 
 **Câu hỏi 3: Tôi có thể sử dụng Aspose.Email cho các máy chủ email không phải của Microsoft không?**
 A3: Có, Aspose.Email hỗ trợ nhiều giao thức bao gồm IMAP, POP3, SMTP, v.v., khiến nó trở nên linh hoạt cho nhiều hệ thống email khác nhau.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

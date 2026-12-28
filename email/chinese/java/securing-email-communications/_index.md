@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Email for Java 保护电子邮件通信安全
-
 
 在电子邮件通信在个人和专业领域都扮演着关键角色的时代，确保通过电子邮件共享的敏感信息的安全已变得至关重要。Aspose.Email for Java 帮助开发人员增强电子邮件通信，提供强大的加密、数字签名和其他安全功能。在本教程中，我们将深入探讨使用 Aspose.Email for Java 保护电子邮件通信安全的各个方面。
 
@@ -32,11 +25,3 @@
 ## 使用 Aspose.Email for Java 教程保护电子邮件通信
 ### [使用 Aspose.Email 进行 TLS 加密](./tls-encryption/)
 了解如何使用 Aspose.Email for Java 实现 TLS 加密。请遵循我们提供的分步指南（包含源代码和常见问题解答），实现安全的电子邮件通信。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

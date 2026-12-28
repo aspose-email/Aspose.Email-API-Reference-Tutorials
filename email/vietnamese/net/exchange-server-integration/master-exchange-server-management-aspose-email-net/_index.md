@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ kết nối Exchange Server và quản lý thư mục với Aspose.Email .NET
 
 ## Giới thiệu
@@ -211,11 +206,3 @@ Sẵn sàng thực hiện bước tiếp theo? Hãy thử triển khai giải ph
 - **Tải về**: [Bản phát hành Aspose.Email](https://releases.aspose.com/email/net/)
 - **Mua**: [Mua Aspose.Email](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: [Dùng thử miễn phí Aspose.Email](https://www.aspose.com/purchase/pricing.aspx?id=119)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

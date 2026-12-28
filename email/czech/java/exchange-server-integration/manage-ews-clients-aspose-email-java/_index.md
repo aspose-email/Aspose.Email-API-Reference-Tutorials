@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak spravovat klienty EWS pomocí Aspose.Email pro Javu
 
 ## Zavedení
@@ -164,11 +159,3 @@ Optimalizujte svůj kód efektivní správou životních cyklů objektů a použ
 ## Zdroje
 - **Dokumentace**: [Dokumentace k Aspose.Email v Javě](https://reference.aspose.com/email/java/)
 - **Stáhnout**: [Nejnovější verze Aspose.Email pro Javu](https://releases.aspose.com/email/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -16,12 +16,6 @@ url: /fr/java/customizing-email-headers/email-headers/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment lire les en‑têtes et créer des en‑têtes personnalisés d’e‑mail avec Aspose.Email
 
 ## Introduction aux en‑têtes d’e‑mail
@@ -113,11 +107,3 @@ R : Utilisez `MailMessage.load` d’Aspose.Email dans une boucle ou exploitez 
 **Dernière mise à jour :** 2026-04-02  
 **Testé avec :** Aspose.Email for Java 24.11 (2024‑2026)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

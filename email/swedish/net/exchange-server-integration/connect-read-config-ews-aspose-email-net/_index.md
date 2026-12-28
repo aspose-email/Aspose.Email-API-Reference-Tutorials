@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ansluter du och läser konfigurationer från Exchange Web Services med hjälp av Aspose.Email för .NET
 
 ## Introduktion
@@ -196,11 +191,3 @@ Genom att följa den här guiden har du lärt dig hur du ansluter till Microsoft
 - **Köpa**Köp en licens för alla funktioner på deras [köpsida](https://purchase.aspose.com/buy)
 - **Gratis provperiod**Börja experimentera med en gratis provperiod tillgänglig på [Aspose-nedladdningar](https://releases.aspose.com/email/net/)
 - **Tillfällig licens**Skaffa en för mer omfattande tester från Asposes webbplats
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

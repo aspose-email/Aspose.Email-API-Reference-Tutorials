@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Save Emails as MHTML with Advanced Rendering Options Using Aspose.Email for .NET
 
 ## Introduction
@@ -172,11 +167,3 @@ You've learned how to load and save email messages as MHT files using Aspose.Ema
 - [Free Trial](https://releases.aspose.com/email/net/)
 - [Request Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

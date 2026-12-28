@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So implementieren Sie einen POP3-Client in .NET mit Aspose.Email
 
 ## Einführung
@@ -178,11 +173,3 @@ Herzlichen Glückwunsch! Sie haben erfolgreich eine POP3-Clientverbindung einger
    - Ja, aktualisieren Sie einfach die `host` Variable, damit sie mit der POP3-Serveradresse Ihres Anbieters übereinstimmt.
 4. **Welche Sicherheitsmaßnahmen sollte ich beim Abrufen von E-Mails mit Aspose.Email beachten?**
    - Sorgen Sie stets für sichere Verbindungen und gehen Sie verantwortungsvoll mit sensiblen Daten wie Passwörtern um.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # قراءة أحداث متعددة من ملفات ICS باستخدام C#
-
 
 في عصرنا الرقمي، تُعدّ إدارة الأحداث والمواعيد بكفاءة أمرًا بالغ الأهمية للشركات والأفراد على حد سواء. إذا كنت تعمل على بيانات التقويم في تطبيق C#، فستجد غالبًا ملفات ICS (iCalendar). تحتوي هذه الملفات على معلومات الأحداث بتنسيق موحد، مما يُسهّل مشاركتها ومعالجتها. في هذا الدليل المُفصّل، سنستكشف كيفية قراءة أحداث متعددة من ملفات ICS باستخدام C# ومكتبة Aspose.Email القوية لـ .NET.
 
@@ -81,11 +74,3 @@ iCalendar (يُشار إليه غالبًا باسم ICS) هو تنسيق ملف
 
 5. ### أين يمكنني العثور على المزيد من الأمثلة والموارد لـ Aspose.Email لـ .NET؟
 يمكنك استكشاف وثائق واجهة برمجة التطبيقات وعينات التعليمات البرمجية على [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -57,11 +57,6 @@ url: /zh/java/email-parsing-analysis/master-email-filtering-java-aspose-email-gu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Java 中使用 Aspere.Email 过滤电子邮件 – 开发者指南
 
 ## 介绍
@@ -357,12 +352,3 @@ queryBuilder.hasNoFlags(ImapMessageFlags.keyword("custom2"));
 - [使用 Aspose.Email for Java 从 IMAP 服务器获取电子邮件：分步指南](/email/java/imap-client-operations/fetch-emails-imap-aspose-java/)
 - [掌握 Java 中使用 Aspose.Email 的 IMAP 客户端初始化：全面指南](/email/java/imap-client-operations/imap-client-initialization-java-aspose-email/)
 - [如何使用 Aspose.Email for Java 备份 IMAP 邮件：分步指南](/email/java/imap-client-operations/imap-backup-aspose-email-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

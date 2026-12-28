@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook-beszélgetések összekapcsolása és kezelése az Aspose.Email .NET segítségével
 
 ## Bevezetés
@@ -178,11 +173,3 @@ Következő lépésként érdemes lehet az Aspose.Email for .NET további funkci
 - **Ingyenes próbaverzió:** [Aspose ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély:** [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - **Támogatás:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

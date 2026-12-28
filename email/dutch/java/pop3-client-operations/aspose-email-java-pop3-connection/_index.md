@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Veilig verbinding maken met een POP3-server in Java met Aspose.Email
 ## Invoering
 Heb je moeite met het verbinden met een POP3-server via Java? Deze handleiding helpt je veilig verbinding te maken met POP3-servers via Aspose.Email voor Java, ongeacht of ze SSL of toegang via een HTTP-proxy vereisen. Aan het einde van deze tutorial ben je in staat om eenvoudig veilige e-mailverbindingen in te stellen.
@@ -120,11 +115,3 @@ U weet nu hoe u verbinding kunt maken met POP3-servers met behulp van verschille
 - **Tijdelijke licentie:** [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum:** [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 Met deze handleiding krijgt u de kennis om met vertrouwen POP3-serververbindingen te implementeren en beheren met Aspose.Email voor Java, waarmee u uw mogelijkheden voor e-mailbeheer uitbreidt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ambil Email dengan Aman dengan Klien IMAP .NET Menggunakan Aspose.Email
 
 ## Perkenalan
@@ -170,11 +165,3 @@ Langkah selanjutnya: Bereksperimenlah dengan mengintegrasikan pengaturan klien I
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Manfaatkan kekuatan Aspose.Email untuk .NET dan revolusikan cara Anda menangani komunikasi email di aplikasi Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

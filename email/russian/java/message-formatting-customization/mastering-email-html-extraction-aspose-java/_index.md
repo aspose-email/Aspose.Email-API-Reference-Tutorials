@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Извлечение текста HTML из электронных писем с помощью Aspose.Email для Java
 
 В сегодняшнюю цифровую эпоху эффективное извлечение информации из писем имеет решающее значение для компаний, стремящихся использовать ценные данные. Это руководство проведет вас через использование Aspose.Email for Java — мощной библиотеки — для извлечения текста HTML из писем с URL-адресами или без них. Будь то очистка содержимого писем для анализа или фильтрация ненужных ссылок, этот навык может значительно улучшить ваши рабочие процессы обработки писем.
@@ -163,11 +158,3 @@ import com.aspose.email.MailMessage;
 - [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
 
 Начните свой путь в обработке электронной почты с Aspose.Email для Java и откройте новые возможности в извлечении и анализе данных!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

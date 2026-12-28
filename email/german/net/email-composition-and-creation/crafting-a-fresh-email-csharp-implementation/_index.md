@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen einer neuen E-Mail – C#-Implementierung
 
-
 In der modernen Kommunikationswelt ist E-Mail nach wie vor ein fester Bestandteil der Korrespondenz. Das programmgesteuerte Erstellen und Versenden von E-Mails kann verschiedene Geschäftsprozesse, wie z. B. den Versand von Transaktionsbenachrichtigungen, Marketingkampagnen und mehr, erheblich optimieren. In diesem Artikel erfahren Sie, wie Sie mithilfe der Aspose.Email für .NET-Bibliothek eine neue E-Mail mit C# erstellen. Wir erklären alles Schritt für Schritt, von der Einrichtung der Umgebung bis zum E-Mail-Versand, inklusive Quellcodebeispielen.
-
 
 ## Voraussetzungen
 
@@ -114,11 +106,3 @@ Absolut! Aspose.Email ist vielseitig und kann sowohl für private als auch für 
 ### Kann ich mit Aspose.Email E-Mails im HTML-Format senden?
 
 Sicher! Sie können HTML-formatierte E-Mails erstellen und versenden mit dem `HtmlBody` Eigentum der `MailMessage` Klasse. Dadurch können Sie Ihren E-Mails umfangreiche Inhalte und Stile hinzufügen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

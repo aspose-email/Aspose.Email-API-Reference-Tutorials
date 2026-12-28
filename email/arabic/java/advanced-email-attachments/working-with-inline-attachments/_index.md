@@ -50,10 +50,6 @@ url: /ar/java/advanced-email-attachments/working-with-inline-attachments/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تضمين صورة في بريد إلكتروني HTML باستخدام Aspose.Email للـ Java
 
 تضمين صورة مباشرة داخل البريد الإلكتروني يجعل رسائلك تبدو مصقولة ويضمن أن المستلم يرى الرسومات دون الحاجة إلى تنزيل ملفات منفصلة. **How to embed image** في بريد HTML هو مطلب شائع للعلامة التجارية والتسويق والاتصالات المعاملاتية. في هذا الدرس ستتعلم كيفية تضمين صورة في بريد HTML باستخدام Aspose.Email للـ Java، مع تغطية كل شيء من إعداد المكتبة إلى إنشاء بريد HTML، وإضافة الموارد المضمنة، وأخيرًا إرسال الرسالة عبر SMTP.
@@ -182,11 +178,3 @@ LinkedResourceCollection inlineAttachments = receivedMessage.getLinkedResources(
 - [استخراج المرفقات المضمنة ملفات Msg Java Aspose Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [كيفية إرسال بريد إلكتروني Java مع مرفقات باستخدام Aspose.Email](/email/java/advanced-email-attachments/using-aspose-email-for-document-attachments/)
 - [كيفية إرسال رسائل البريد باستخدام Aspose.Email في Java: دليل شامل لعمليات عميل SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

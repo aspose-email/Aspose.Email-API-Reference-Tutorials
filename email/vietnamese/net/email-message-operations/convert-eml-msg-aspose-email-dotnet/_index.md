@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi EML sang MSG dễ dàng với Aspose.Email cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -171,11 +166,3 @@ Bạn đã sẵn sàng triển khai giải pháp này chưa? Hãy bắt đầu c
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Với hướng dẫn này, bạn sẽ được trang bị đầy đủ để quản lý và chuyển đổi các tệp email hiệu quả bằng Aspose.Email cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

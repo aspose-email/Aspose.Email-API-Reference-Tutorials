@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man ansluter och hanterar e-postmeddelanden på en Exchange-server med hjälp av Aspose.Email .NET
 
 I dagens snabba affärsmiljö är det avgörande att effektivt hantera e-postmeddelanden via en Exchange-server för effektiv kommunikation och produktivitet. Den här handledningen guidar dig steg för steg i hur du ansluter till en Exchange-server med hjälp av Aspose.Email .NET-biblioteket. Vi kommer att fokusera specifikt på att flytta e-postmeddelanden i din inkorg baserat på specifika kriterier.
@@ -194,11 +189,3 @@ Du har lärt dig hur du ansluter, listar och flyttar e-postmeddelanden på en Ex
 - **Supportforum**: [Aspose Support Community](https://forum.aspose.com/c/email/10)
 
 Ta dessa koncept och anpassa dem till din unika miljö. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

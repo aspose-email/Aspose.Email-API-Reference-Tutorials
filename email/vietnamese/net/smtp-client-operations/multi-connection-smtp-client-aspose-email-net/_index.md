@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách cấu hình máy khách SMTP để gửi email đa kết nối với Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -189,11 +184,3 @@ Sẵn sàng áp dụng kiến thức mới vào thực tế? Hãy khám phá nh�
    - Nhiều kết nối có thể giảm thời gian cần thiết để gửi số lượng lớn email bằng cách cho phép gửi đồng thời.
 2. **Tôi có thể sử dụng Aspose.Email cho các ứng dụng ngoài .NET không?**
    - Có, Aspose cung cấp các thư viện cho Java, C++ và các nền tảng khác, mỗi thư viện đều có các tính năng tương tự nhau.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

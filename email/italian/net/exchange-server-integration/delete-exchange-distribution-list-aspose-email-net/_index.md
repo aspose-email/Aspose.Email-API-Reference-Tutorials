@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Eliminare gli elenchi di distribuzione di Exchange con Aspose.Email per .NET
 
 ## Introduzione
@@ -162,11 +157,3 @@ Pronti a implementare questa soluzione? Provatela oggi stesso e semplificate le 
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
 
 Esplora queste risorse per informazioni più dettagliate e supporto sull'utilizzo **Aspose.Email .NET** efficacemente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

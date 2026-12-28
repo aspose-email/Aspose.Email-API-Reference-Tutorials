@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jaarlijks terugkerende MAPI-taken maken met Aspose.Email voor .NET
 
 ## Invoering
@@ -137,11 +132,3 @@ hebt nu geleerd hoe u MAPI-taken met jaarlijkse herhaling kunt maken en opslaan 
    - Controleer uw `DayOfMonth` En `MonthOfYear` instellingen aanpassen om ervoor te zorgen dat ze overeenkomen met uw beoogde schema.
 5. **Waar kan ik meer informatie over MapiTasks vinden?**
    - Bezoek de [Aspose.Email Documentatie](https://reference.aspose.com/email/net/) voor uitgebreide handleidingen en API-referenties.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

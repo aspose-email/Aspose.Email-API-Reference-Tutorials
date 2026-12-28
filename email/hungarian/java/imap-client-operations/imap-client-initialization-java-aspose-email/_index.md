@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP kliens inicializálásának és konfigurálásának elsajátítása Java nyelven az Aspose.Email segítségével
 
 ## Bevezetés
@@ -64,11 +59,3 @@ Hozz létre egy `ImapClient` objektum, megadva az e-mail szerver adatait és hit
 // Kapcsolat létrehozása az IMAP-kiszolgálóval
 ImapClient client = new ImapClient("server.domain.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

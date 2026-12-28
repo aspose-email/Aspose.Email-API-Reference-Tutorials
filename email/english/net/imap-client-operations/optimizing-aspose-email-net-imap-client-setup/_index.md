@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comprehensive Guide to Setting Up and Optimizing Aspose.Email .NET IMAP Client
 
 ## Introduction
@@ -156,11 +151,3 @@ Continue exploring additional functionalities within Aspose.Email for .NET by re
    - Check your network settings and ensure that the server details are correct. Review logs for specific error messages.
 ## Resources
 - **Documentation**: [Aspose.Email .NET Documentation](https://reference.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

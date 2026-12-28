@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Aylık Tekrarlama ile MAPI Görevlerinde Ustalaşın
 
 ## giriiş
@@ -162,11 +157,3 @@ A5: Topluluk forumlarına ve profesyonel desteğe şu şekilde erişebilirsiniz:
 - **Satın almak:** [Aspose.E-posta satın al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme:** [Aspose.Email'i deneyin](https://releases.aspose.com/email/net/)
 - **Geçici Lisans:** [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

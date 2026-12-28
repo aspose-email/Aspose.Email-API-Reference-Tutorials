@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء طلبات الاجتماعات وإرسالها عبر Exchange Server باستخدام Aspose.Email لـ .NET
 
 في بيئة الأعمال المتسارعة اليوم، يُعدّ التواصل الفعال أمرًا بالغ الأهمية. تُسهّل إدارة الاجتماعات عبر خادم Exchange سير عملك بشكل كبير. سيرشدك هذا البرنامج التعليمي إلى كيفية الاتصال بخادم Exchange باستخدام بروتوكول WebDAV وإنشاء/إرسال طلبات الاجتماعات باستخدام Aspose.Email لـ .NET.
@@ -208,11 +203,3 @@ client.Send(msg);
 - [يدعم](https://forum.aspose.com/c/email/10)
 
 باستخدام هذه الموارد، يمكنك استكشاف المزيد وتطبيق إمكانيات Aspose.Email في مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل ملفات MSG في Outlook وتحليلها باستخدام Aspose.Email لـ Java
 
 ## مقدمة
@@ -179,11 +174,3 @@ system.out.println("Recipient Type : " + recipientType);
 - **نسخة تجريبية مجانية**: [جرب Aspose.Email](https://releases.aspose.com/email/java/)
 - **رخصة مؤقتة**: [اطلب هنا](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [انضم إلى المناقشة](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

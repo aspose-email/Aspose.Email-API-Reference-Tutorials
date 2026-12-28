@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az Exchange Server automatizálásának elsajátítása az Aspose.Email for Java segítségével: E-mailek hatékony összekapcsolása és archiválása
 
 ## Bevezetés
@@ -206,11 +201,3 @@ A5: Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/email/10) hogy k
 
 - **Dokumentáció**Részletes útmutatókat és API-referenciákat itt talál: [Aspose e-mail dokumentáció](https://reference.aspose.com/email/java/).
 - **Letöltés**Szerezd meg az Aspose.Email legújabb verzióját a [Releases] oldalról (https://releases.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

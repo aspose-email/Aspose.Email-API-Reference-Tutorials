@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine a criação e o gerenciamento de contatos do Outlook com o Aspose.Email para Java: um guia completo
 
 ## Introdução
@@ -165,11 +160,3 @@ Pronto para começar? Experimente implementar essas soluções em seus projetos 
    - Certifique-se de que o caminho do arquivo de licença esteja correto e que ele tenha sido aplicado antes de criar qualquer objeto.
 4. **Como lidar com exceções ao salvar contatos?**
    - Envolva sua operação de salvamento em um bloco try-catch para gerenciar `IOException` ou outras exceções relacionadas.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

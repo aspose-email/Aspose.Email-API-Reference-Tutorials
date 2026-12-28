@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email ile Java'da POP3 Bağlantılarını Ustalaştırma: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -166,11 +161,3 @@ Eğer bu rehberi beğendiyseniz, bundan faydalanabilecek arkadaşlarınızla pay
 - **Ücretsiz Deneme ve Geçici Lisanslar:** [Ücretsiz Deneme Sürümünüzü Alın](https://releases.aspose.com/email/java/) | [Geçici Lisans Başvurusu](https://purchase.aspose.com/temporary-license/)
 
 Bu kılavuz, Aspose.Email kullanarak Java'da e-posta sunucularıyla çalışmak için sağlam bir temel sağlamayı amaçlamaktadır. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

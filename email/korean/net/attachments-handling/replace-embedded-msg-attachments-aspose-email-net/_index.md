@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 내장된 MSG 첨부 파일을 교체하는 방법
 
 ## 소개
@@ -168,11 +163,3 @@ Aspose.Email 라이브러리의 추가 기능을 살펴보거나 C# 프로그래
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 Aspose.Email을 사용하여 .NET에서 이메일 처리를 마스터하는 여정을 시작하고 애플리케이션 개발 기술을 한 단계 업그레이드하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

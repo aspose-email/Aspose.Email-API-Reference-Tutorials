@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 从 MSG 生成 TNEF 格式
-
 
 ##  TNEF 格式和 MSG 文件简介
 
@@ -110,11 +103,3 @@ TNEF 格式允许在电子邮件中封装富文本和多媒体元素，增强电
 ### 在哪里可以了解有关 Aspose.Email for .NET 的更多信息？
 
 您可以在以下位置找到有关 Aspose.Email for .NET 的详细文档和资源 [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/)。本文档将帮助您探索该库的特性和功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

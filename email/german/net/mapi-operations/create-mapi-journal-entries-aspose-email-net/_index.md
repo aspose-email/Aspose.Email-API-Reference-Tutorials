@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen Sie MAPI-Journaleinträge mit Anhängen in C# mit Aspose.Email .NET
 
 ## Einführung
@@ -145,11 +140,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie mit Aspose.Email .NET ein MAPI-Jou
 - [Support-Forum](https://forum.aspose.com/c/email/10)
 
 Mit Aspose.Email .NET können Sie Ihre E-Mail-Workflows durch verbesserte Automatisierung und Organisation optimieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

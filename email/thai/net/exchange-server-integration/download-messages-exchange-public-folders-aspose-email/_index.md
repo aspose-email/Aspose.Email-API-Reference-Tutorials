@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีดาวน์โหลดข้อความจากโฟลเดอร์สาธารณะของ Exchange โดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -173,11 +168,3 @@ if (publicFolder.ChildFolderCount > 0)
 - **ใบอนุญาตชั่วคราว**- [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [การสนับสนุนฟอรั่ม Aspose](https://forum.aspose.com/c/email/10)
 หากปฏิบัติตามคู่มือที่ครอบคลุมนี้ คุณก็พร้อมที่จะใช้งานและขยายฟังก์ชันการทำงานของการดาวน์โหลดข้อความจากโฟลเดอร์สาธารณะของ Exchange โดยใช้ Aspose.Email สำหรับ .NET ได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

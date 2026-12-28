@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak CC/BCC ile E-postalar Nasıl Gönderilir
 
 Günümüzün birbirine bağlı dünyasında, e-posta iletişimini etkin bir şekilde yönetmek hayati önem taşır. İster bir projeyi koordine etmek ister bültenleri dağıtmak olsun, e-postaların birden fazla alıcıya sorunsuz bir şekilde ulaşması gerekir. Aspose.Email for .NET'in gücüyle, CC ve BCC seçenekleriyle kişiselleştirilmiş mesajlar göndererek bu süreci kolaylaştırabilir, e-postalarınızın güvenli ve güvenilir bir şekilde gönderilmesini sağlayabilirsiniz. Bu eğitim, Aspose.Email for .NET kullanarak bir e-posta mesajı ayarlama ve bir SMTP istemcisi yapılandırma konusunda size rehberlik edecektir.
@@ -179,11 +174,3 @@ A: Sunucu yüklerini yönetmek için e-postaları toplu olarak göndermeyi ve uy
 - **Destek Forumu**: [Aspose E-posta Desteği](https://forum.aspose.com/c/email/10)
 
 Şimdi bu çözümü uygulama ve Aspose.Email for .NET'in geniş yeteneklerini keşfetme sırası sizde. Keyifli kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

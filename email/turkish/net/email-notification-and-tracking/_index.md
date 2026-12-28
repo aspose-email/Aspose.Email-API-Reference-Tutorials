@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-posta Bildirimi ve İzleme ile İletişimi Geliştirin
-
 
 ## giriiş
 
@@ -35,11 +28,3 @@ Aspose.Email for .NET kullanarak C# dilinde e-posta bildirimleri almayı öğren
 Aspose.Email for .NET kullanarak e-posta okundu bilgisi istemek için C# kodunun nasıl kullanılacağını öğrenin ve iletişim takibini geliştirin.
 ### [C# Koduyla E-posta Belgesi Dönüştürme İlerlemesini İzleme](./tracking-email-document-conversion-progress-with-csharp-code/)
 Aspose.Email for .NET kullanarak e-posta bildirimi ve izlemeyi nasıl uygulayacağınızı öğrenin. Kod örnekleriyle adım adım kılavuz. E-posta iletişiminizi bugün geliştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

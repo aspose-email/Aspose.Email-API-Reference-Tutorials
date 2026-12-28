@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 讀取和匯出 TGZ 文件
 
 歡迎閱讀本教學課程，了解如何使用 .NET 中強大的 Aspose.Email 程式庫提取和匯出 TGZ 檔案。無論您是管理電子郵件存檔還是處理壓縮檔案格式，本教學都能幫助您掌握高效處理 TGZ 檔案所需的技能。
@@ -179,11 +174,3 @@ if (!Directory.Exists(outputDirectory))
 - [臨時執照](https://purchase.aspose.com/temporary-license/) 
 
 立即利用 Aspose.Email for .NET 的強大功能來簡化您的文件處理和提取流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

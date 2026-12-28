@@ -88,11 +88,6 @@ url: /tr/java/calendar-appointments/aspose-email-java-outlook-follow-up-flags/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook Bayrağını Java ile Ayarlama (Aspose.Email for Java kullanarak)
 
 ## Giriş
@@ -316,17 +311,8 @@ C: Mesaj koleksiyonunuzu döngüye alıp her `MapiMessage` üzerinde `FollowUpMa
 **Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Related Tutorials
 
 - [Manage Outlook Categories with Aspose.Email for Java - A Comprehensive Guide](/email/java/calendar-appointments/manage-outlook-categories-aspose-email-java/)
 - [Create outlook notes java with Aspose.Email – Full Guide](/email/java/calendar-appointments/create-customize-outlook-notes-aspose-email-java/)
 - [Create Tasks in Microsoft Exchange Using Aspose.Email for Java: A Complete Guide](/email/java/exchange-server-integration/create-tasks-exchange-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

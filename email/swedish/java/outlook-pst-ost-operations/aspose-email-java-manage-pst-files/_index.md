@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och hanterar Outlook PST-filer med Aspose.Email för Java
 
 ## Introduktion
@@ -177,11 +172,3 @@ Genom att bemästra dessa tekniker kan du förbättra dina Java-applikationers e
 - **Gratis provperiod**: [Aspose Gratis Testperioder](https://releases.aspose.com/email/java/)
 - **Tillfällig licens**: [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Aspose e-postsupport](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

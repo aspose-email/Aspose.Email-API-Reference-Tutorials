@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ustawić opcje głosowania w wiadomościach MAPI przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -169,11 +164,3 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak ustawiać opcje 
 - **Bezpłatna wersja próbna**: [Rozpocznij](https://releases.aspose.com/email/net/)
 - **Licencja tymczasowa**: [Złóż wniosek tutaj](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**: [Forum społeczności](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

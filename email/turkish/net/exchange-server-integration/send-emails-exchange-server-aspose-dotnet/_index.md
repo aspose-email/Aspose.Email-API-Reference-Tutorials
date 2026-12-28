@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server Üzerinden Aspose.Email for .NET Kullanarak E-postalar Nasıl Gönderilir
 
 ## giriiş
@@ -155,11 +150,3 @@ Bu eğitimde, .NET için Aspose.Email kullanarak bir Exchange sunucusu üzerinde
    - Ağ ayarlarınızın sunucu URL'sine bağlantılara izin verdiğinden emin olun. Kimlik doğrulama bilgilerinin doğru olduğunu doğrulayın.
 3. **Aspose.Email for .NET'i ticari bir uygulamada kullanabilir miyim?**
    - Evet, ancak Aspose'dan uygun bir lisansa sahip olduğunuzdan emin olun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

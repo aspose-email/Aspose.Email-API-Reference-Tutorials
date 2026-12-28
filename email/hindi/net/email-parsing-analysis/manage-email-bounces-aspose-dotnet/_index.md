@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ ईमेल बाउंस को कुशलतापूर्वक प्रबंधित करें
 
 ## परिचय
@@ -172,11 +167,3 @@ Aspose.Email का उपयोग करते समय इष्टतम �
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/email/10)
 
 हमें उम्मीद है कि आपको यह ट्यूटोरियल मददगार लगा होगा। आज ही .NET के लिए Aspose.Email लागू करना शुरू करें और अपनी ईमेल प्रबंधन प्रक्रिया पर नियंत्रण रखें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء المواعيد وتكوينها باستخدام Aspose.Email .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -154,11 +149,3 @@ app.Save(directory + "Appointment.ics", AppointmentSaveFormat.Ics);
 - **منتدى الدعم:** [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
 
 مع هذا الدليل الشامل، أنت الآن جاهز للاستفادة من إمكانيات Aspose.Email لـ .NET في تطبيقاتك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

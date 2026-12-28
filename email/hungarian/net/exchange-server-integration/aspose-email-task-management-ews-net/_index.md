@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hatékony feladatkezelés .NET-ben Aspose.Email és EWS integrációval
 
 A mai gyors tempójú üzleti környezetben a hatékony feladatkezelés elengedhetetlen több projekt kezeléséhez vagy egy csapat koordinálásához. Ez az oktatóanyag végigvezeti Önt az Exchange Web Services (EWS) integrálásán a zökkenőmentes feladatkezelés érdekében az Aspose.Email .NET használatával.
@@ -168,11 +163,3 @@ A5: Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/email/10) közö
 - **Vásárlás**: Szükség esetén vásároljon licencet a következő címen: [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**Próbálja ki az Aspose.Emailt ingyenes próbaverzióval a következő címen: [Aspose ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély**Ideiglenes jogosítvány igénylése a következő címen: [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

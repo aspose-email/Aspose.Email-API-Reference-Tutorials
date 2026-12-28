@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Thêm tệp đính kèm TNEF mới trong C#
-
 
 ## Giới thiệu về TNEF Attachments và Aspose.Email cho .NET
 
@@ -96,11 +89,3 @@ Có, bạn có thể sử dụng Aspose.Email cho .NET cho cả dự án cá nh�
 ### Tôi có thể tìm thêm tài liệu và ví dụ ở đâu?
 
 Để biết thêm tài liệu chi tiết và ví dụ mã, bạn có thể truy cập [Aspose.Email cho tài liệu .NET](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

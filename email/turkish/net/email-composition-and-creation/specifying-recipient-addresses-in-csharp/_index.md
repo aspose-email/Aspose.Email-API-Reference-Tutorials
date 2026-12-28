@@ -7,15 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Alıcı Adreslerini Belirleme
-
-
 
 Bu kılavuz, Aspose.Email for .NET kütüphanesini kullanarak C# dilinde alıcı adreslerini belirtme sürecinde size yol gösterecektir. Aspose.Email, e-posta iletileriyle ve çeşitli e-postayla ilgili görevlerle çalışmanıza olanak tanıyan güçlü bir .NET API'sidir. Bu eğitimde, kütüphaneyi kullanarak bir e-posta iletisine alıcı adreslerinin nasıl ekleneceğini ele alacağız.
 
@@ -127,11 +119,3 @@ catch (Exception ex)
 Aspose.Email for .NET hakkında daha fazla bilgi ve gelişmiş özellikler için şuraya bakın: [Aspose API Referansları](https://reference.aspose.com/email/net/).
 
 Bu, Aspose.Email for .NET kullanarak C#'ta alıcı adreslerini belirtme kılavuzunu sonlandırıyor. Kütüphanenin özelliklerini kullanarak bir e-posta mesajı oluşturmayı, alıcı adresleri eklemeyi ve e-postayı göndermeyi öğrendiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

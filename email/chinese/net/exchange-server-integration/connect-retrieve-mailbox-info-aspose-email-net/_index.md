@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email .NET 连接和检索邮箱信息
 
 ## 介绍
@@ -156,11 +151,3 @@ string draftsUri = mailboxInfo.DraftsUri;
 - [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
 
 立即开始使用 Aspose.Email .NET 实施您的电子邮件管理解决方案！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

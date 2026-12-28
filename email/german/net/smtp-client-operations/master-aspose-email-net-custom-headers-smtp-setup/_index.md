@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET meistern: Ein umfassender Leitfaden zu benutzerdefinierten E-Mail-Headern und SMTP-Konfiguration
 
 ## Einführung
@@ -185,11 +180,3 @@ A: Verwenden Sie Try-Catch-Blöcke um die Sendemethode Ihres SMTP-Clients, um Fe
 - **Kostenlose Testversion**: [Beginnen Sie mit einer kostenlosen Lizenz](https://releases.aspose.com/email/net/)
 - **Temporäre Lizenz**: [Beantragen Sie vorübergehenden Zugriff](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose E-Mail-Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

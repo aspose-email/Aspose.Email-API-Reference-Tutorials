@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 将电子邮件保存为 Java 模板
 
 ## 介绍
@@ -154,11 +149,3 @@ Aspose.Email 提供广泛的功能，包括阅读、编写和转换电子邮件�
 - **免费试用：** [Aspose.Email免费下载](https://releases.aspose.com/email/java/)
 - **临时执照：** [申请临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持论坛：** [Aspose 电子邮件支持](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

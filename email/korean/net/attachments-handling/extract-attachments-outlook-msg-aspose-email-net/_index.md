@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Outlook MSG 파일에서 첨부 파일을 추출하는 방법: 포괄적인 가이드
 
 ## 소개
@@ -146,11 +141,3 @@ A: 확인해 보세요 [Aspose 문서](https://reference.aspose.com/email/net/) 
 - **지원 포럼**: [Aspose 이메일 커뮤니티](https://forum.aspose.com/c/email/10)
 
 다음 단계로 나아가 오늘 배운 내용을 구현해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การวนซ้ำข้อความ Java MAPI ด้วย Aspose.Email: คำแนะนำที่ครอบคลุม
 
 ## การแนะนำ
@@ -226,11 +221,3 @@ class PatternFileFilter implements FilenameFilter {
 ### บทสรุป
 
 คู่มือนี้ให้คำแนะนำโดยละเอียดเกี่ยวกับการตั้งค่า Aspose.Email สำหรับ Java และการใช้งานคอลเล็กชันข้อความ MAPI แบบวนซ้ำได้ หากปฏิบัติตามขั้นตอนเหล่านี้ คุณสามารถปรับปรุงกระบวนการอัตโนมัติอีเมลของคุณได้อย่างมีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

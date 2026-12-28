@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#'ta Yükleme Seçenekleriyle E-posta Mesajlarını Yükleme
-
 
 ## .NET için Aspose.Email'e Giriş
 
@@ -165,11 +158,3 @@ Kesinlikle! Aspose.Email for .NET, parola korumalı e-postaları yüklemeyi ve i
 ### E-postaları yüklerken hatalarla karşılaşırsam ne yapmalıyım?
 
 E-posta yükleme sırasında hatalarla karşılaşırsanız, istisnaları işlemek için yükleme kodunuzu bir try-catch bloğuna sardığınızdan emin olun. Bu, ortaya çıkan sorunları belirlemenize ve çözmenize yardımcı olacaktır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

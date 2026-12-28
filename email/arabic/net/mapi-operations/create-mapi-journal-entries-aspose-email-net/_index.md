@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء إدخالات دفتر اليومية MAPI مع المرفقات في C# باستخدام Aspose.Email .NET
 
 ## مقدمة
@@ -145,11 +140,3 @@ journal.Save(outputDirectory + "\\AddAttachmentsToMapiJournal_out.msg");
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 بإتقان Aspose.Email .NET، ستتمكن من تبسيط سير عملك المتعلق بالبريد الإلكتروني من خلال تحسين الأتمتة والتنظيم. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

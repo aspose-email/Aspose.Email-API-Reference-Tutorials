@@ -67,10 +67,6 @@ url: /pl/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zachowaj załączniki TNEF w plikach EML przy użyciu Maven Aspose Email
 
 ## Wprowadzenie
@@ -244,11 +240,3 @@ A: Oczywiście. Po uzyskaniu obiektu `MailMessage` możesz korzystać z dowolneg
 - [Przewodnik po załącznikach Tnef w Aspose Email Java](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
 - [Zapisz EML z TNEF przy użyciu Aspose.Email dla Java – Pełny samouczek](/email/java/attachments-handling/aspose-email-java-eml-tnef-handling/)
 - [Wyodrębnianie załączników e‑mail w Javie z Aspose.Email – Kompletny przewodnik](/email/java/attachments-handling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

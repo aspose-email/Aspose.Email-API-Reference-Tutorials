@@ -49,10 +49,6 @@ url: /zh-hant/java/advanced-email-attachments/working-with-inline-attachments/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 html 電子郵件中嵌入圖片（使用 Aspose.Email for Java）
 
 將圖片直接嵌入電子郵件可讓訊息看起來更精緻，並確保收件人能看到圖形而無需下載額外檔案。**如何在 html 電子郵件中嵌入圖片** 是品牌、行銷與交易訊息的常見需求。在本教學中，您將學習如何使用 Aspose.Email for Java 在 html 電子郵件中嵌入圖片，涵蓋從函式庫設定、建立 HTML 電子郵件、加入內嵌資源，到最終透過 SMTP 發送訊息的全部步驟。
@@ -138,14 +134,6 @@ A: 是的，它可與任何 SMTP、IMAP 或 POP3 伺服器配合使用。只需�
 **測試環境：** Aspose.Email for Java 24.12（撰寫時的最新版本）  
 **作者：** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 // Import necessary classes
 import com.aspose.email.MailAddress;
@@ -199,11 +187,3 @@ LinkedResourceCollection inlineAttachments = receivedMessage.getLinkedResources(
 - [提取內嵌附件（Msg 檔案）Java Aspose Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [如何使用 Aspose.Email 在 Java 中傳送帶附件的電子郵件](/email/java/advanced-email-attachments/using-aspose-email-for-document-attachments/)
 - [在 Java 中使用 Aspose.Email 發送電子郵件：SMTP 客戶端操作完整指南](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

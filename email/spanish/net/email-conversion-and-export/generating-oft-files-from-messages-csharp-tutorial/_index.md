@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generación de archivos OFT a partir de mensajes - Tutorial de C#
-
 
 ## Introducción a la generación de archivos OFT
 
@@ -122,11 +115,3 @@ Sí, Aspose.Email para .NET es una biblioteca multiplataforma que se puede utili
 ### ¿Cómo puedo asegurarme de que mis correos electrónicos generados no terminen en la carpeta de correo no deseado del destinatario?
 
 Para evitar que sus correos electrónicos se marquen como spam, asegúrese de seguir las mejores prácticas de entrega. Utilice métodos de envío legítimos, evite el exceso de enlaces e incluya la información correcta del remitente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

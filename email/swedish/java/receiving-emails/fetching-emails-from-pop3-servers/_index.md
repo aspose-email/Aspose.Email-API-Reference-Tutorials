@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta e-postmeddelanden från POP3-servrar med Aspose.Email
 
 den här omfattande guiden guidar vi dig genom processen att hämta e-postmeddelanden från POP3-servrar med hjälp av det kraftfulla Aspose.Email för Java-biblioteket. Oavsett om du bygger en e-postklient, automatiserar e-posthantering eller helt enkelt behöver hämta e-postmeddelanden från en POP3-server, kommer den här steg-för-steg-handledningen att ge dig den kunskap och källkod du behöver.
@@ -167,11 +161,3 @@ Ja, Aspose.Email för Java är kompatibelt med en mängd olika Java-versioner, v
 
 ### 4. Kan jag schemalägga e-posthämtning med Aspose.Email för Java?
 Ja, du kan schemalägga e-posthämtning med hjälp av Javas schemaläggningsbibliotek eller ramverk som Quartz Scheduler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

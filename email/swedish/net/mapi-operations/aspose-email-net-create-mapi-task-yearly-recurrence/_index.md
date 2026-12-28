@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa årliga återkommande MAPI-uppgifter med Aspose.Email för .NET
 
 ## Introduktion
@@ -137,11 +132,3 @@ Du har nu lärt dig hur du skapar och sparar MAPI-uppgifter med årlig återkomm
    - Dubbelkolla din `DayOfMonth` och `MonthOfYear` inställningar för att säkerställa att de matchar ditt planerade schema.
 5. **Var kan jag hitta fler resurser om MapiTasks?**
    - Besök [Aspose.Email-dokumentation](https://reference.aspose.com/email/net/) för omfattande guider och API-referenser.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

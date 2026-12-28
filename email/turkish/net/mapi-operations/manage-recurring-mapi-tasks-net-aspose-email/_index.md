@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET'te Aspose.Email ile Tekrarlayan MAPI Görevleri Nasıl Uygulanır ve Yönetilir
 
 ## giriiş
@@ -223,11 +218,3 @@ Artık Aspose.Email for .NET kullanarak çeşitli yineleme desenleriyle MAPI gö
 ### Sonraki Adımlar
 - Farklı tekrarlama yapılandırmalarını deneyin.
 - Daha gelişmiş özellikler için Aspose.Email'in kapsamlı belgelerini inceleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

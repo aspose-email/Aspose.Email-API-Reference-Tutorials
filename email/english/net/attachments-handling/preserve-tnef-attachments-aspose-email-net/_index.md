@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Preserve TNEF Attachments Using Aspose.Email for .NET: A Complete Guide
 
 Are you facing challenges in maintaining the integrity of TNEF attachments during email conversion? Many developers struggle with corrupted or incomplete files due to lost original boundaries. This guide will show you how to use Aspose.Email for .NET to seamlessly preserve these crucial attachment boundaries.
@@ -152,11 +147,3 @@ Ready to put this into practice? Try implementing these solutions and see how th
 - **Support**: [Aspose Email Forum](https://forum.aspose.com/c/email/10)
 
 We hope this guide empowers you to effectively manage TNEF attachments in your .NET projects using Aspose.Email. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

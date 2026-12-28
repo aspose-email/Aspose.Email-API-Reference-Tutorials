@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vázlatkezelés C#-ban - E-mail mentése vázlatként
-
 
 ## Bevezetés
 
@@ -111,11 +104,3 @@ Természetesen, az útmutatóban leírt lépéseket követve zökkenőmentesen i
 ### Az Aspose.Email könyvtár támogat más, e-mailhez kapcsolódó funkciókat is?
 
 Igen, az Aspose.Email könyvtár számos funkciót kínál az e-mail üzenetekkel való munkához, beleértve az e-mailek és mellékletek küldését, fogadását és kezelését. További részletekért tekintse meg a dokumentációt: [itt](https://reference.aspose.com)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

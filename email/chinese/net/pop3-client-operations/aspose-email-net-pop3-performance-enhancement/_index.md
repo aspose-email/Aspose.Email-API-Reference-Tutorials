@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 提升电子邮件检索速度：Aspose.Email .NET 的 POP3 多连接模式
 
 ## 介绍
@@ -154,11 +149,3 @@ double performanceRelation = singleConnectionModeTimeSpan.TotalMilliseconds / mu
    
 2. **如何安装 Aspose.Email for .NET？**
    - 通过 .NET CLI 或包管理器使用提供的安装命令将 Aspose.Email 添加到您的项目中。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear y administrar carpetas de Exchange con Aspose.Email para Java
 
 ### Introducción
@@ -171,11 +166,3 @@ En este tutorial, aprendió a usar Aspose.Email para Java para crear y administr
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/email/10)
 
 Esta guía completa te proporciona las herramientas y los conocimientos necesarios para administrar carpetas de Exchange eficientemente con Aspose.Email para Java. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

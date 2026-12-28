@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET: 強化された電子メール管理のための MAPI プロパティ操作の習得
 
 電子メールコミュニケーションのダイナミックな世界において、メッセージのプロパティを効果的に管理およびカスタマイズすることは、ワークフローの合理化とデータの相互運用性の向上に不可欠です。 **Aspose.Email for .NET**開発者は、MAPIメッセージに複数の値プロパティを設定し、多様なビジネスニーズに対応できます。このチュートリアルでは、Aspose.Emailを使用してこれらの機能を実装する方法を詳しく説明し、その可能性を最大限に引き出します。
@@ -231,11 +226,3 @@ Aspose.Email .NET で MAPI プロパティの操作を習得すれば、メー�
 - 「Aspose.Email .NET」
 - 「MAPIプロパティ操作」
 - 「メール管理の最適化」
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

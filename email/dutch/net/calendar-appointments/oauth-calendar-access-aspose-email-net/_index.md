@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # OAuth-authenticatie en agendatoegangsbeheer onder de knie krijgen met Aspose.Email voor .NET
 
 ## Invoering
@@ -178,11 +173,3 @@ A5: Definieer regels met behulp van `AccessControlRule` met specifieke scopes di
 - **Steun:** [Aspose E-mail Forum](https://forum.aspose.com/c/email/10)
 
 Door deze handleiding te volgen, bent u nu goed toegerust om OAuth-authenticatie te implementeren en agendatoegangsregels te beheren met Aspose.Email voor .NET in uw projecten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

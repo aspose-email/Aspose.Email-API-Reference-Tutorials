@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Komplexní průvodce implementací Aspose.Email .NET: Nastavení klienta IMAP a správa e-mailových složek
 
 ## Zavedení
@@ -168,11 +163,3 @@ A: Mezi běžné problémy patří nesprávná konfigurace serveru, problémy s 
 - **Bezplatná zkušební verze**: [Vyzkoušejte Aspose.Email zdarma](https://releases.aspose.com/email/net/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory**: [Podpora e-mailem od Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

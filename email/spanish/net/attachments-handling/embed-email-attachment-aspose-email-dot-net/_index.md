@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo insertar un correo electrónico como archivo adjunto con Aspose.Email para .NET
 
 ## Introducción
@@ -167,11 +162,3 @@ Ahora tienes el conocimiento para incrustar correos electrónicos como archivos 
 Explora estos recursos para profundizar tu comprensión y aprovecharlos al máximo. **Aspose.Email para .NET**Si tiene más preguntas, visite el [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10) para obtener ayuda.
 
 Siguiendo esta guía completa, estará bien preparado para implementar eficazmente las funciones de incrustación de correo electrónico en sus aplicaciones. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

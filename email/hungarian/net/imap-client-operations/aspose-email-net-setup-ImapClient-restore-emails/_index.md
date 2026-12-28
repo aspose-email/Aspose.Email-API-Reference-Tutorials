@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az Aspose.Email .NET elsajátítása: Az ImapClient beállítása és e-mailek visszaállítása PST fájlokból
 
 ## Bevezetés
@@ -163,11 +158,3 @@ Készen állsz arra, hogy e-mail automatizálási készségeidet a következő s
 - **Ingyenes próbaverzió**: [Ingyenes próbaverzió indítása](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély**: [Kérjen most](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

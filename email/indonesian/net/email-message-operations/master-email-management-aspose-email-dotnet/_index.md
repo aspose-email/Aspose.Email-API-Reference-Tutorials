@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kuasai Manajemen Email di .NET: Impor File EML dan Konfigurasikan SMTP dengan Aspose.Email
 
 ## Perkenalan
@@ -161,11 +156,3 @@ A5: Tentu saja. `MailMessage` kelas menyediakan metode untuk mengedit baris subj
 - **Mendukung**: [Forum Email Aspose](https://forum.aspose.com/c/email/10)
 
 Panduan ini menyediakan semua alat dan informasi yang dibutuhkan untuk mulai mengelola berkas email dan mengonfigurasi klien SMTP menggunakan Aspose.Email untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

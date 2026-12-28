@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile EML Dosyalarını Yükleme ve Kaydetmede Ustalaşın
 
 ## giriiş
@@ -32,7 +27,6 @@ Başlamadan önce aşağıdakilere sahip olduğunuzdan emin olun:
 ### Gerekli Kitaplıklar, Sürümler ve Bağımlılıklar
 - **.NET için Aspose.Email**: E-posta işlemlerini yönetmek için gereklidir. Proje kurulumunuzla uyumluluğu sağlayın.
   
-
 ### Çevre Kurulum Gereksinimleri
 - .NET (tercihen .NET Core veya .NET Framework) ile kurulmuş bir geliştirme ortamı.
 - Temel C# bilgisi ve dosya G/Ç işlemlerine aşinalık.
@@ -130,11 +124,3 @@ Kullanmak `MailMessage.Save` ile `SaveOptions.DefaultEml` EML formatına geri ya
 // Yüklenen MailMessage'ı varsayılan biçimde bir EML dosyasına geri kaydedin
 mailMessage.Save(outputDir + "/LoadAndSaveFileAsEML_out.eml\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

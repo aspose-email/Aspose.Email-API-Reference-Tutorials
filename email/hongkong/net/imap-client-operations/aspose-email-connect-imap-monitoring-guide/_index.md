@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET：連線與監控IMAP伺服器 - 綜合指南
 
 ## 介紹
@@ -213,11 +208,3 @@ manualResetEvent.WaitOne(5000); // 確保所有事件都得到處理
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 採取下一步行動，立即開始使用 Aspose.Email for .NET 建立強大的電子郵件解決方案！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Email Java: Dzielenie i scalanie plików PST w celu efektywnego zarządzania pocztą e-mail
 
 ## Wstęp
@@ -225,11 +220,3 @@ Poznaj bardziej zaawansowane funkcje Aspose.Email i rozważ integrację z innymi
 ## Sekcja FAQ
 **P1: Jak mogę mieć pewność, że połączony plik PST nie będzie uszkodzony?**
 A1: Zawsze sprawdzaj pliki źródłowe PST przed scaleniem. Użyj narzędzi walidacyjnych Aspose.Email, aby sprawdzić, czy nie ma błędów lub uszkodzeń.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

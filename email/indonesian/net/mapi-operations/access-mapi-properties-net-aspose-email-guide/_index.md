@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengakses Properti MAPI di .NET dengan Aspose.Email: Panduan Lengkap
 
 ## Perkenalan
@@ -195,11 +190,3 @@ Ya, kelola operasi file secara efisien dan gunakan teknik manajemen memori yang 
 ## Sumber daya
 - **Dokumentasi**: [Dokumentasi Aspose.Email untuk .NET](https://reference.aspose.com/email/net/)
 - **Unduh**: [Rilis Aspose.Email](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

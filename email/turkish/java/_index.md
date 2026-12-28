@@ -94,10 +94,6 @@ url: /tr/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java kullanarak .ics dosyası oluşturma Aspose.Email for Java ile
 
 Bu öğreticide Aspose.Email ile **java için .ics dosyası nasıl oluşturulur** öğrenecek, daveti bir e-postaya ekleyecek ve isteğe bağlı olarak mesajı imzalayacak veya şifreleyeceksiniz. İster dahili bir planlama aracı ister büyük ölçekli bir bildirim hizmeti oluşturuyor olun, aşağıdaki adımlar Windows, Linux ve macOS Java çalışma zamanlarında çalışan üretim‑hazır bir çözüm sunar.
@@ -276,11 +272,3 @@ Alıcının genel sertifikasını (genellikle bir `.cer` dosyası) edinin ve `ma
 - [Takvim Davetleri Oluşturma ve Gönderme Aspose Email Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [Birden Çok Ics Etkinliğini Okuma Aspose Email Java](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [Java ile Takvim Öğesi Oluşturma Aspose.Email Kullanarak](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

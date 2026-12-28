@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wstawiać niestandardowe nagłówki do wiadomości e-mail za pomocą Aspose.Email dla .NET: kompleksowy samouczek
 
 ## Wstęp
@@ -176,11 +171,3 @@ Gotowy do wdrożenia tego rozwiązania? Wypróbuj je już dziś!
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Ten przewodnik powinien zapewnić Ci wszystkie narzędzia i wiedzę potrzebną do efektywnego zarządzania niestandardowymi nagłówkami w Twoich wiadomościach e-mail przy użyciu Aspose.Email dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

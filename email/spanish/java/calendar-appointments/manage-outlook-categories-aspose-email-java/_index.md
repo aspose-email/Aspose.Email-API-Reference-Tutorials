@@ -12,11 +12,6 @@ url: /es/java/calendar-appointments/manage-outlook-categories-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestión de categorías de Outlook con Aspose.Email para Java
 
 ## Introducción
@@ -214,11 +209,3 @@ R: Puedes obtener la lista de categorías predeterminadas mediante el método `F
 **Última actualización:** 2026-03-28  
 **Probado con:** Aspose.Email para Java 25.4 (clasificador JDK 16)  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

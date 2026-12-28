@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kapcsolódás a Microsoft Exchange Serverhez az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -178,11 +173,3 @@ V5: Igen, az Aspose.Email több protokollt is támogat, mint például az IMAP, 
 - **Ingyenes próbaverzió**: [Aspose e-mail ingyenes próbaverziók](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum - E-mail szekció](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

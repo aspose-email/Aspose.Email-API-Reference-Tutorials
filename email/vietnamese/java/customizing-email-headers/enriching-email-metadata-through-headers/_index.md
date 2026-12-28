@@ -15,12 +15,6 @@ url: /vi/java/customizing-email-headers/enriching-email-metadata-through-headers
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Làm giàu siêu dữ liệu email thông qua tiêu đề với Aspose.Email
 
 ## Giới thiệu về làm giàu siêu dữ liệu email thông qua tiêu đề với Aspose.Email
@@ -124,11 +118,3 @@ Bằng cách học **cách thêm tiêu đề** với Aspose.Email cho Java, bạ
 **Cập nhật lần cuối:** 2026-04-02  
 **Kiểm tra với:** Aspose.Email cho Java 24.12  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

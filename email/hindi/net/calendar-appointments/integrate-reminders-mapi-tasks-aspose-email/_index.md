@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ MAPI कार्य अनुस्मारक में महारत हासिल करना: एक व्यापक गाइड
 
 ## परिचय
@@ -139,11 +134,3 @@ MAPI कार्यों में अनुस्मारकों को �
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/email/10)
 
 आज ही .NET के लिए Aspose.Email के साथ कार्य प्रबंधन को बढ़ाने के लिए अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

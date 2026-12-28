@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีตั้งค่าตำแหน่งและสร้างไฟล์ PST โดยใช้ Aspose.Email สำหรับ Java
 
 ## การแนะนำ
@@ -153,11 +148,3 @@ Aspose.Email Java มีความหลากหลาย ต่อไปน�
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีจาก [หน้าทดลองใช้งานฟรีของ Aspose](https://releases-aspose.com/email/java/).
 - **ใบอนุญาตชั่วคราว**: การขอใบอนุญาตชั่วคราว [ที่นี่](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**: เข้าร่วมชุมชนหรือถามคำถามบน [ฟอรั่ม Aspose](https://forum-aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

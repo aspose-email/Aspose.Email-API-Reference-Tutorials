@@ -47,11 +47,6 @@ url: /ja/java/email-message-operations/master-email-processing-java-aspose-email
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # EML ファイル（Java）を読む – Aspose.Email でメール処理をマスターする
 
 ## はじめに
@@ -223,12 +218,3 @@ Unlock the potential of email processing in your Java applications with Aspose.E
 - [Aspose.Email を使用して Java で eml ファイルを読み取り、添付ファイルを検査する](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
 - [Aspose.Email for Java で EML メールを効率的にロードおよび表示する](/email/java/email-message-operations/load-display-eml-emails-aspose-java/)
 - [Java でメールファイル処理をマスターする: Aspose.Email で EML を MapiMessage に変換](/email/java/email-message-operations/master-email-file-handling-java-aspose-email/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

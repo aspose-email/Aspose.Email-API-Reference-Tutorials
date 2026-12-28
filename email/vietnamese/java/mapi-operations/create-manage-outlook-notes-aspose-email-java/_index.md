@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo và quản lý ghi chú Outlook bằng Aspose.Email cho Java
 
 ## Giới thiệu
@@ -193,11 +188,3 @@ Bây giờ, bạn đã hiểu rõ cách tạo và đọc Outlook Notes bằng As
 - **Dùng thử miễn phí**Tải xuống và thử nghiệm thư viện không giới hạn từ [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/email/java/)
 - **Giấy phép tạm thời**: Nộp đơn xin cấp giấy phép tạm thời vào [Trang cấp phép của Aspose](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: Tham gia thảo luận hoặc tìm kiếm sự trợ giúp trên [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

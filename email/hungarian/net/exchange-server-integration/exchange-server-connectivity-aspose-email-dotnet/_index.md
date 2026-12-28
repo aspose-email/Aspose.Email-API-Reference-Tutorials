@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server-kapcsolat elsajátítása az Aspose.Email for .NET segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -78,11 +73,3 @@ public static void ConnectToExchangeServer()
     // ExchangeClient példány létrehozása hitelesítő adatokkal és URI-val
     ExchangeClient client = new ExchangeClient("http://ex07sp1/exchange/Adminisztrátor\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

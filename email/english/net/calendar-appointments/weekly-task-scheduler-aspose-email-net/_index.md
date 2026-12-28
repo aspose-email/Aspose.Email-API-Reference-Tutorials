@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Weekly Task Scheduler with Aspose.Email .NET: Mastering Calendar & Appointments
 
 ## Introduction
@@ -149,11 +144,3 @@ A: Misconfiguring time zones or using incorrect RRULE syntax can lead to unexpec
 - **Support:** Join discussions or seek assistance in the [Aspose Forum](https://forum.aspose.com/c/email/10).
 
 By leveraging Aspose.Email for .NET, you can create powerful scheduling applications that enhance productivity and streamline task management. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

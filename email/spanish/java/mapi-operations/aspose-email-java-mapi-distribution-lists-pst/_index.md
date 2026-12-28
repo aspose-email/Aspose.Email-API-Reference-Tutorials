@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Administrar listas de distribución MAPI en archivos PST con Aspose.Email Java
 Gestionar listas de distribución de correo electrónico es fundamental para las empresas que buscan optimizar sus procesos de comunicación, especialmente al gestionar un gran volumen de contactos o equipos dinámicos. Este tutorial le guiará en la creación y adición de listas de distribución MAPI (Interfaz de Programación de Aplicaciones de Mensajería) a un archivo PST (Tabla de Almacenamiento Personal) utilizando la potente biblioteca Aspose.Email en Java.
 
@@ -164,11 +159,3 @@ A: Utilice técnicas de manejo de datos eficientes, como el procesamiento por lo
 
 **P: ¿Es posible importar contactos existentes a un nuevo PST?**
 R: Por supuesto. Puedes leer contactos de diversas fuentes y agregarlos mediante programación.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

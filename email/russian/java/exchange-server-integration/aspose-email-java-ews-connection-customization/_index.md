@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Email для Java: подключение и настройка запросов EWS
 
 В современном быстро меняющемся цифровом мире эффективное управление коммуникацией по электронной почте имеет решающее значение как для бизнеса, так и для разработчиков. Aspose.Email для Java предлагает надежное решение для оптимизации взаимодействия с веб-службами Microsoft Exchange (EWS). Это руководство поможет вам подключиться к EWS с помощью Aspose.Email для Java, добавить пользовательские заголовки к вашим запросам и составить список входящих сообщений — необходимые навыки для тех, кто хочет улучшить свои возможности управления электронной почтой.
@@ -151,11 +146,3 @@ Aspose.Email для Java можно интегрировать в различн
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Начните свое путешествие с Aspose.Email для Java сегодня и измените подход к работе с электронной почтой!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

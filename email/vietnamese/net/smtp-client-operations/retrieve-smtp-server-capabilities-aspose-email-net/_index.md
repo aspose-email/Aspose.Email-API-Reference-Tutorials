@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lấy lại khả năng của máy chủ SMTP bằng Aspose.Email cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -187,11 +182,3 @@ Sẵn sàng nâng cao ứng dụng của bạn? Hãy thử triển khai giải p
 - **Tài liệu**: Khám phá các hướng dẫn toàn diện và tài liệu tham khảo API tại [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/).
 - **Tải xuống Aspose.Email cho .NET**: Truy cập phiên bản mới nhất từ [Trang phát hành](https://releases.aspose.com/email/net/).
 - **Mua giấy phép**: Xin giấy phép của bạn thông qua [Cổng thông tin mua hàng Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

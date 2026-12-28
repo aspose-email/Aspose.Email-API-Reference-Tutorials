@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用して .NET で定期的な MAPI タスクを実装および管理する方法
 
 ## 導入
@@ -223,11 +218,3 @@ Aspose.Email for .NET を使用して、様々な繰り返しパターンを持�
 ### 次のステップ
 - さまざまな繰り返し構成を試してください。
 - より高度な機能については、Aspose.Email の広範なドキュメントを参照してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

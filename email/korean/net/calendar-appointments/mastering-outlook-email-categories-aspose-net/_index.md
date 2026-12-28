@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 활용한 Outlook 이메일 범주 마스터하기: 종합 가이드
 
 ## 소개
@@ -167,11 +162,3 @@ FollowUpManager.ClearCategories(msg);
 - **라이센스 구매:** [Aspose.Email 구매](https://purchase.aspose.com/buy)
 - **무료 체험:** [Aspose.Email을 무료로 사용해 보세요](https://releases.aspose.com/email/net/)
 - **지원 포럼:** [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

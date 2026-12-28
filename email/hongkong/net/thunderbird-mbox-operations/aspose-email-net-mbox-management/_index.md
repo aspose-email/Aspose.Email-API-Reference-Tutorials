@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 MBOX 檔案管理
 
 ## 介紹
@@ -192,11 +187,3 @@ A5：檢查 [Aspose 支援論壇](https://forum.aspose.com/c/email/10) 以獲得
 - **免費試用**：免費試用測試功能 [這裡](https://releases。aspose.com/email/net/).
 - **臨時執照**：取得綜合測試臨時許可證 [這裡](https://purchase。aspose.com/temporary-license/).
 - **支援**：訪問 [Aspose 支援論壇](https://forum.aspose.com/c/email/10) 尋求幫助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างข้อความ Outlook อัตโนมัติด้วย Aspose.Email สำหรับ Java
 ## คู่มือครอบคลุมในการสร้างและจัดการไฟล์ข้อความ Outlook ด้วย Aspose.Email สำหรับ Java
 ### การแนะนำ
@@ -157,11 +152,3 @@ MapiMessage msg = new MapiMessage("sender@test.com", "recipient@test.com",
 - **ดาวน์โหลด Aspose.อีเมล:** [การเปิดตัว Aspose](https://releases.aspose.com/email/java/)
 - **ซื้อใบอนุญาต:** [ซื้อเลย](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี:** [เริ่มทดลองใช้งานฟรี](https://startaspose.com/free-email-trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

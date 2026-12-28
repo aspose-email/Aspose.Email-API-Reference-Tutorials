@@ -68,10 +68,6 @@ url: /tr/java/exchange-server-integration/aspose-email-java-exchange-messages-li
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java'da Exchange'e bağlanma ve ortak klasörleri listeleme
 
 ## Giriş
@@ -273,10 +269,3 @@ Artık Aspose.Email for Java kullanarak **how to connect exchange** ve ortak kla
 - [Java'da Aspose.Email ile Exchange Sunucusuna Bağlanma: Adım Adım Kılavuz](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Aspose.Email for Java Kullanarak Exchange Sunucu Klasörlerine Bağlanma ve Listeleme](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
 - [Aspose.Email for Java ile Exchange Sunucu Klasörlerini Yönetme: Kapsamlı Bir Rehber](/email/java/exchange-server-integration/exchange-server-folders-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

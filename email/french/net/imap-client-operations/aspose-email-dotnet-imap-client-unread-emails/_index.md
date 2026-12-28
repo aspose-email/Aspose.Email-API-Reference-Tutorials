@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Email .NET : Récupérer efficacement les e-mails non lus via IMAP
 
 ## Introduction
@@ -205,11 +200,3 @@ Pour améliorer vos compétences, explorez les fonctionnalités supplémentaires
 
 4. **Est-il possible de télécharger des pièces jointes avec Aspose.Email .NET ?**
    - Absolument ! Vous pouvez récupérer et enregistrer des pièces jointes à vos e-mails grâce à l'API d'Aspose.Email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan lehet biztonságosan csatlakozni egy POP3-kiszolgálóhoz Java-ban az Aspose.Email használatával
 ## Bevezetés
 Nehezen tudsz csatlakozni egy POP3-kiszolgálóhoz Java használatával? Ez az útmutató segít biztonságosan csatlakozni a POP3-kiszolgálókhoz az Aspose.Email for Java használatával, függetlenül attól, hogy SSL-t igényelnek-e, vagy HTTP proxyn keresztüli hozzáférést. A bemutató végére könnyedén beállíthatod a biztonságos e-mail kapcsolatokat.
@@ -120,11 +115,3 @@ Most már tudja, hogyan csatlakozhat POP3-kiszolgálókhoz különféle konfigur
 - **Ideiglenes engedély:** [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 Ez az útmutató felvértezi Önt azzal a tudással, amellyel magabiztosan megvalósíthatja és kezelheti a POP3-kiszolgálókapcsolatokat az Aspose.Email for Java használatával, ezáltal javítva e-mail-kezelési képességeit.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

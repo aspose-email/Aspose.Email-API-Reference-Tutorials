@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI-contacten maken en beheren met Aspose.Email voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -167,11 +162,3 @@ Ontdek het gerust verder en implementeer deze oplossingen in uw projecten!
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Gebruik deze bronnen om uw begrip te verdiepen en uw implementatie van Aspose.Email voor .NET bij het beheren van MAPI-contacten te verbeteren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

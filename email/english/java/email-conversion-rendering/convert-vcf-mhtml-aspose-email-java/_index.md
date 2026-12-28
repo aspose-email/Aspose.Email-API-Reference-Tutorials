@@ -60,11 +60,6 @@ schemas:
       object to minimise overhead.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Convert VCF Contacts to MHTML Using Aspose.Email for Java
 
 ## Introduction
@@ -219,18 +214,9 @@ A: Process contacts in batches, use asynchronous I/O, and reuse the `License` ob
 
 ## Related Tutorials
 
-- [Converting EML to MHT/MHTML Using Aspose.Email for Java]({{< relref "/java/email-conversion-rendering/email-conversion-eml-to-mht-aspose-email-java/" >}})
-- [How to Load and Save Emails as MHTML Using Aspose.Email for Java]({{< relref "/java/email-message-operations/load-save-emails-mhtml-aspose-java/" >}})
-- [Manage Exchange Server Contacts with Aspose.Email for Java]({{< relref "/java/exchange-server-integration/exchange-server-contact-management-aspose-email-java/" >}})
-
-
-
-
-
-
-
-
-
+- [Converting EML to MHT/MHTML Using Aspose.Email for Java](../email-conversion-eml-to-mht-aspose-email-java/)
+- [How to Load and Save Emails as MHTML Using Aspose.Email for Java](../../email-message-operations/load-save-emails-mhtml-aspose-java/)
+- [Manage Exchange Server Contacts with Aspose.Email for Java](../../exchange-server-integration/exchange-server-contact-management-aspose-email-java/)
 
 ```java
 MhtSaveOptions mhtSaveOptions = new MhtSaveOptions();
@@ -248,10 +234,3 @@ mhtSaveOptions.setRenderedContactFields(ContactFieldsSet.NameInfo | ContactField
 ```java
 eml.save("YOUR_OUTPUT_DIRECTORY" + "ContactsSaqib Razzaq_out.mhtml", mhtSaveOptions);
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

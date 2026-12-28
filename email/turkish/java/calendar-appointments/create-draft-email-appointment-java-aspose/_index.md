@@ -63,11 +63,6 @@ url: /tr/java/calendar-appointments/create-draft-email-appointment-java-aspose/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose ile Java’da ics dosyası oluşturma ve taslak randevular
 
 ## Giriş
@@ -261,12 +256,3 @@ A: Resmi dokümantasyona [Aspose Dokümantasyon Sayfası](https://reference.aspo
 - [Aspose.Email ile Java’da bir ICS Dosyasından Birden Çok Takvim Etkinliği Okuma](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [Aspose.Email for Java ile Takvim Paylaşım Davetiyesi Oluşturma](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [Aspose.Email for Java ile Outlook Takvim Öğelerini ICS’ye Çıkarma](/email/java/calendar-appointments/extract-outlook-calendar-to-ics-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

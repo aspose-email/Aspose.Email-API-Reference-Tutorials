@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET を使用して Outlook タスクに月単位の定期的なパターンを設定する方法
 
 ## 導入
@@ -193,11 +188,3 @@ Aspose.Email の追加機能を調べたり、さまざまな繰り返しルー�
 - **サポートフォーラム:** [コミュニティに参加してヘルプやヒントを入手しましょう](https://forum.aspose.com/c/email/10)
 
 このチュートリアルでは、Aspose.Email .NET を使用して Outlook タスクに月単位の定期的なパターンを実装するための基礎知識を習得できます。ドキュメントを詳しく読んで、さらに多くの機能を確認し、アプリケーションのスケジュール機能を強化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

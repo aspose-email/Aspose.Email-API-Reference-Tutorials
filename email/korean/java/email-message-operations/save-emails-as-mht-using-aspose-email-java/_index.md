@@ -62,10 +62,6 @@ url: /ko/java/email-message-operations/save-emails-as-mht-using-aspose-email-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email 라이선스를 사용하여 이메일을 MHT로 저장하는 방법
 
 ## 소개
@@ -278,11 +274,3 @@ A: 물론입니다. `MailMessage.load`는 EML, MSG 및 기타 지원 형식을 �
 - [Aspose.Email for Java 마스터하기: 라이선스 및 이메일 처리 가이드](/email/java/getting-started/mastering-aspose-email-java-license-email-handling/)
 - [Aspose.Email for Java를 사용하여 MSG를 MHT로 변환하는 방법 – 단계별 가이드](/email/java/email-conversion-rendering/convert-mapi-messages-to-mht-aspose-email-java/)
 - [Aspose.Email for Java로 MSG 이메일 저장하기](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

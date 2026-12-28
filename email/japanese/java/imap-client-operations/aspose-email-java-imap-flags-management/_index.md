@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email JavaでIMAPフラグをマスター：効率的なメールフラグ管理
 今日のデジタル時代において、メール受信トレイの効率的な管理は不可欠です。メールを既読または未読としてマークして対応状況を把握するなど、これらの作業を手動で行うのは、特に大量のメールの場合は非常に困難です。 **Aspose.Email for Java** アプリケーションにおけるIMAPメッセージフラグの管理を簡素化します。このチュートリアルでは、Aspose.Emailを使用してこれらのフラグをシームレスに設定および削除する方法を学びます。
 
@@ -137,11 +132,3 @@ Aspose.Email for Java をプロジェクトに統合することで、IMAP メ�
 - **サポートフォーラム**： [Aspose メールサポート](https://forum.aspose.com/c/email/10)
 
 今すぐ Aspose.Email for Java の機能を試して、電子メール管理プロセスを効率化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

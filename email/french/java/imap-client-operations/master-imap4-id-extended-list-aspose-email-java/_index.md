@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les fonctionnalités d'identification IMAP4 et de liste étendue dans Aspose.Email pour Java
 
 ## Introduction
@@ -168,11 +163,3 @@ Prêt à approfondir ? Essayez d'appliquer ces concepts dans un projet ou explo
 - [Essai gratuit](https://releases.aspose.com/email/java/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

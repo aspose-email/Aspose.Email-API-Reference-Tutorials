@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีดึงข้อมูลติดต่อจาก Exchange Server โดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -162,11 +157,3 @@ Contact fetchedContact = client.GetContact(id);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 ก้าวต่อไปในการเดินทางของคุณด้วย Aspose.Email สำหรับ .NET และปลดล็อกความเป็นไปได้ใหม่ๆ ในการจัดการอีเมลวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

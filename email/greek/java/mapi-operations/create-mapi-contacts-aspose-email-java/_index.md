@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε επαφές MAPI σε Java χρησιμοποιώντας το Aspose.Email: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -178,11 +173,3 @@ public static void createPstAndAddContacts(MapiContact[] contacts) {
 1. **Συστήματα CRM:** Αυτοματοποιήστε τη δημιουργία επαφών σε λογισμικό διαχείρισης πελατειακών σχέσεων.
 2. **Πελάτες ηλεκτρονικού ταχυδρομείου:** Βελτιώστε τα προγράμματα-πελάτες email ενσωματώνοντας ισχυρές λειτουργίες διαχείρισης επαφών.
 3. **Συγχρονισμός Βιβλίου Διευθύνσεων:** Χρησιμοποιήστε αυτήν τη λειτουργικότητα για να συγχρονίσετε επαφές σε διαφορετικές πλατφόρμες και συσκευές.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

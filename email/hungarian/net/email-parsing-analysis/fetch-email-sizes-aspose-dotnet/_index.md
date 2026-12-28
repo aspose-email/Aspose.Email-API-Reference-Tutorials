@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan valósítsuk meg az üzenetméretek .NET-es előzetes lekérését az Aspose.Email használatával?
 
 ## Bevezetés
@@ -148,11 +143,3 @@ V5: Igen, úgy tervezték, hogy hatékonyan kezeljen nagy mennyiségű e-mail ad
 - **Ingyenes próbaverzió**: [Próbálja ki ingyen](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

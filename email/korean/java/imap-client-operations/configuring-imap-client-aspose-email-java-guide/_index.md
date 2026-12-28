@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email을 사용한 IMAP 클라이언트 구성: 종합 가이드
 
 ## 소개
@@ -146,11 +141,3 @@ Aspose.Email을 사용할 때 최적의 성능을 보장하려면:
 - [지원하다](https://forum.aspose.com/c/email/10)
 
 이 가이드는 Java에서 Aspose.Email을 사용하여 IMAP 클라이언트를 구성하는 방법에 대한 포괄적인 안내를 제공하며, 이를 통해 자신감과 효율성을 가지고 이메일 통합 작업을 처리할 수 있는 역량을 갖추게 됩니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

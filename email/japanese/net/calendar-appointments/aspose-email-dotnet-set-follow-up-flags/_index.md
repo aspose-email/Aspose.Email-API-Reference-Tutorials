@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して MapiMessage の下書きにフォローアップ フラグを設定する方法
 
 ## 導入
@@ -162,11 +157,3 @@ A5: 通常は、Aspose.Email の API を使用して電子メールを作成ま�
 - **ライセンスを購入:** [Aspose.Email を購入](https://purchase.aspose.com/buy)
 - **無料トライアル:** [無料で始める](https://releases.aspose.com/email/net/)
 - **一時ライセンス:** [一時アクセスをリクエストする](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

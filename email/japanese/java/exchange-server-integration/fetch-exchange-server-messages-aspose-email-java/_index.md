@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して Exchange Server からメッセージを取得および列挙する方法
 
 ## 導入
@@ -183,11 +178,3 @@ Aspose.Email for Java を使用する際のパフォーマンスを最適化し�
 - **無料トライアル:** [無料トライアルを始める](https://releases.aspose.com/email/java/)
 - **一時ライセンス:** [リクエストはこちら](https://purchase.aspose.com/temporary-license/)
 - **サポートフォーラム:** [質問をして知識を共有する](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como extrair propriedades MAPI nomeadas de anexos de e-mail usando Aspose.Email para .NET
 
 ## Introdução
@@ -178,11 +173,3 @@ R: Eles são frequentemente utilizados para metadados personalizados em anexos, 
 - **Fórum de Suporte**: [Suporte Aspose.Email](https://forum.aspose.com/c/email/10)
 
 Explore estes recursos para aprofundar seu conhecimento e aproveitar ao máximo o Aspose.Email para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

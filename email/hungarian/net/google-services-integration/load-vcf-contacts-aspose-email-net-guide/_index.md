@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # VCF-kapcsolatok betöltése az Aspose.Email for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -152,11 +147,3 @@ Győződjön meg arról, hogy a fájl elérési útja és a kódolás helyes. A 
 - **Ingyenes próbaverzió**Próbálja ki a funkciókat ingyenes próbaverzióval [itt](https://releases.aspose.com/email/net/).
 - **Ideiglenes engedély**: Ideiglenes licenc igénylése meghosszabbított hozzáféréshez [itt](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Csatlakozz a közösséghez és kérj segítséget a következő címen: [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

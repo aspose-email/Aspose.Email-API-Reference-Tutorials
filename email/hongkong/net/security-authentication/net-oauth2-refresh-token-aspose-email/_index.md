@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 在 .NET 中實現刷新令牌訪問
 
 ## 介紹
@@ -210,11 +205,3 @@ public static string GetAccessToken(string clientId, string clientSecret, string
 
 ### Aspose.Email 可以用來傳送和接收電子郵件嗎？
 是的！它支援多種協議，包括 SMTP、IMAP 和 POP3。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

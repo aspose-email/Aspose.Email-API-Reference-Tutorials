@@ -69,15 +69,6 @@ url: /el/java/email-parsing-analysis/check-email-bounce-status-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
-
-
 # Πώς να Ελέγξετε την Κατάσταση Bounce με το Aspose.Email για Java
 
 ## Εισαγωγή
@@ -293,17 +284,8 @@ BounceResult result = mail.checkBounced();
 **Δοκιμάστηκε Με:** Aspose.Email for Java 24.12  
 **Συγγραφέας:** Aspose  
 
-
-
 ## Σχετικά Μαθήματα
 
 - [Πώς να Φορτώσετε Μηνύματα Email με το Aspose.Email για Java: Οδηγός Βήμα‑Βήμα](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [Μαθήματα Ανάλυσης και Επεξεργασίας Email για το Aspose.Email Java](/email/java/email-parsing-analysis/)
 - [Ρύθμιση Aspose.Email Java IMAP: Οδηγός Ασφαλούς Διαμόρφωσης και Χρήσης για Προγραμματιστές](/email/java/imap-client-operations/aspose-email-java-imap-setup-usage-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come configurare ImapClient e rimuovere i flag di posta elettronica utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -143,11 +138,3 @@ I passaggi successivi potrebbero includere l'esplorazione di funzionalità aggiu
 - [Versione di prova gratuita](https://releases.aspose.com/email/net/)
 - [Domanda di licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

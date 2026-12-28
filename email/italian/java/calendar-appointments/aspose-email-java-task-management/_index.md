@@ -88,10 +88,6 @@ url: /it/java/calendar-appointments/aspose-email-java-task-management/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come elencare le attività con Aspose.Email per Java
 
 ## Introduzione
@@ -296,11 +292,3 @@ Sfrutta la potenza di Aspose.Email per Java e semplifica oggi la gestione delle 
 - [Crea attività in Microsoft Exchange usando Aspose.Email per Java: Guida completa](/email/java/exchange-server-integration/create-tasks-exchange-aspose-email-java/)
 - [Come connettersi al server Exchange usando Aspose.Email in Java: Guida passo‑passo](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Gestisci appuntamenti Exchange con Aspose.Email per Java: Guida completa](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

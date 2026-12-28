@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Onderscheid maken tussen inline- en reguliere bijlagen - C#-benadering
-
 
 ## Inleiding tot het onderscheiden van inline- en reguliere bijlagen - C#-aanpak
 
@@ -115,11 +108,3 @@ U kunt toegang krijgen tot de inhoud van een inline bijlage met behulp van de ju
 ### Kan ik gewone bijlagen op een specifieke locatie op de schijf opslaan?
 
 Absoluut! U kunt regelmatig bijlagen op een specifieke locatie op de schijf opslaan met behulp van de `Save` methode van het bijlageobject en het opgeven van het gewenste bestandspad.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

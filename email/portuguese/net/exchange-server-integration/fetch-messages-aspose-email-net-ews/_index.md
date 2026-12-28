@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como obter mensagens do serviço Web do Exchange usando Aspose.Email .NET
 
 ## Introdução
@@ -201,11 +196,3 @@ Seguindo este tutorial, você aprendeu como se conectar efetivamente a um servid
 - **Fórum de suporte:** [Suporte por e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Seguindo este guia, você estará preparado para implementar uma solução robusta para buscar mensagens de um servidor Exchange usando Aspose.Email em .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

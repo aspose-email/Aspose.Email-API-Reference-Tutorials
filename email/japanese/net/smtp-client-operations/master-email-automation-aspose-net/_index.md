@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET でメール自動化をマスターする
 
 ## 導入
@@ -188,11 +183,3 @@ CRM システムやプロジェクト管理ツールとのさらなる統合の�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 このガイドを読めば、Aspose.Email for .NET を使ったメール自動化プロセスを強化するための準備が整います。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

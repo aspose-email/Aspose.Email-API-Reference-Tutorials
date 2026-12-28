@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan távolítsunk el csatolt erőforrásokat az e-mail üzenet törzséből az Aspose.Email .NET használatával
 
 ## Bevezetés
@@ -34,7 +29,6 @@ Mielőtt elkezdenénk, győződjünk meg róla, hogy rendelkezünk a következő
 ### Szükséges könyvtárak és verziók
 - **Aspose.Email .NET-hez**: A 21.11-es vagy újabb verzió ajánlott.
   
-
 ### Környezeti beállítási követelmények
 - Telepített .NET fejlesztői környezet (pl. Visual Studio).
 - C# programozási alapismeretek.
@@ -146,11 +140,3 @@ További kutatás céljából érdemes lehet ezeket a gyakorlatokat nagyobb alka
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Reméljük, hogy ez az oktatóanyag hasznos volt. Bátran böngészd át a forrásokat és a dokumentációt, ahol részletesebb útmutatást találsz az Aspose.Email .NET-tel való használatáról!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

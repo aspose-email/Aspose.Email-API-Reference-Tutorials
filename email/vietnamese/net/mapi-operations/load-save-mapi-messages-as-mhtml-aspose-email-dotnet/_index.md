@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải và lưu tin nhắn MAPI dưới dạng MHTML bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -172,11 +167,3 @@ Trong hướng dẫn này, bạn đã học cách tải tin nhắn MAPI từ cá
    - Sử dụng các kỹ thuật tiết kiệm bộ nhớ như phát trực tuyến để đọc/ghi các tệp lớn.
 4. **Tôi có thể tích hợp tính năng này vào ứng dụng web không?**
    - Hoàn toàn có thể! Chức năng này lý tưởng cho các ứng dụng web yêu cầu tính năng quản lý email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

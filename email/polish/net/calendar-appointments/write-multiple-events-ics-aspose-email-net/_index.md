@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zapisać wiele zdarzeń do pliku ICS przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -151,11 +146,3 @@ Rozważ zapoznanie się z bardziej zaawansowanymi funkcjami Aspose.Email lub zin
 - **Forum wsparcia:** [Społeczność wsparcia Aspose](https://forum.aspose.com/c/email/10)
 
 Dzięki temu kompleksowemu przewodnikowi jesteś dobrze wyposażony, aby zacząć korzystać z Aspose.Email dla .NET w swoich projektach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

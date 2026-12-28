@@ -13,12 +13,6 @@ url: /ar/java/customizing-email-headers/dkim-signatures-implementation/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # المصادقة على البريد الإلكتروني باستخدام DKIM: تنفيذ التوقيعات مع Aspose.Email
 
 ## كيفية توقيع البريد الإلكتروني باستخدام DKIM مع Aspose.Email
@@ -142,11 +136,3 @@ A: لا يوجد حد مدمج؛ تُفرض الحدود فقط من قبل مز
 **آخر تحديث:** 2026-04-05  
 **تم الاختبار مع:** Aspose.Email for Java 24.12 (latest)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

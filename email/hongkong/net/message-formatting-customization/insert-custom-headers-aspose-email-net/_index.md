@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 在電子郵件中插入自訂標題：綜合教學課程
 
 ## 介紹
@@ -176,11 +171,3 @@ eml.Save(outputDir + "/Updated-MessageHeaders_out.eml");
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 本指南將為您提供使用 Aspose.Email for .NET 有效管理電子郵件自訂標頭所需的所有工具和知識。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

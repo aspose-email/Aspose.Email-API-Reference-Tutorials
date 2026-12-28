@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Effizientes Abrufen von E-Mail-Zusammenfassungen mit Aspose.Email für .NET und POP3
 
 ## Einführung
@@ -155,11 +150,3 @@ Sie haben gelernt, wie Sie E-Mail-Zusammenfassungen mit dem POP3-Client von Aspo
 - [Kostenlose Testversion](https://releases.aspose.com/email/net/)
 - [Beantragen Sie eine vorübergehende Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose E-Mail-Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

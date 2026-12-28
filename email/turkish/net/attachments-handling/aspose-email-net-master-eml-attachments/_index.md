@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET ile Verimli E-posta Yönetimi: EML Eklerini Yükleyin ve Görüntüleyin
 
 ## giriiş
@@ -158,11 +153,3 @@ Bu eğitimde, Aspose.Email for .NET kullanarak EML eklerini nasıl verimli bir �
 - **Ücretsiz Deneme**: Ücretsiz denemeyle başlayın [Aspose'un Ücretsiz Deneme Sayfası](https://releases.aspose.com/email/net/).
 - **Geçici Lisans**: Tam özelliklere geçici erişim elde edin [Aspose Geçici Lisans Sayfası](https://purchase.aspose.com/temporary-license/).
 - **Destek Forumu**: Topluluğa katılın [Aspose E-posta Destek Forumu](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

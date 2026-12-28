@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man listar offentliga mappar i .NET med hjälp av Aspose.Emails EWS-klient
 
 ## Introduktion
@@ -175,11 +170,3 @@ Redo att implementera dessa lösningar? Testa koden på ditt system och utforska
 - [Aspose Supportforum](https://forum.aspose.com/c/email/10)
 
 Börja enkelt hantera dina offentliga mappar med Aspose.Email för .NET och öka din produktivitet idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

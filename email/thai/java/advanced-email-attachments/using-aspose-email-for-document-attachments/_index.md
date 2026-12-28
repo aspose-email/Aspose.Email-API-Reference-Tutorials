@@ -50,12 +50,6 @@ url: /th/java/advanced-email-attachments/using-aspose-email-for-document-attachm
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีส่งอีเมล Java พร้อมไฟล์แนบโดยใช้ Aspose.Email
 
 ในบทเรียนนี้คุณจะได้เรียนรู้ **วิธีส่งอีเมล java** พร้อมไฟล์แนบเอกสารหนึ่งหรือหลายไฟล์โดยใช้ไลบรารี Aspose.Email for Java ที่มีประสิทธิภาพ ไม่ว่าคุณจะสร้างระบบแจ้งเตือนอัตโนมัติ, เครื่องมือส่งเมลจำนวนมาก, หรือบริการรายงาน, การจัดการไฟล์แนบเป็นความต้องการที่พบบ่อย, และ Aspose.Email ทำให้กระบวนการนี้ง่ายและเชื่อถือได้.
@@ -188,11 +182,3 @@ public class ExtractAttachments {
 - [วิธีส่งอีเมลพร้อมไฟล์แนบโดยใช้ Aspose.Email for Java](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
 - [ดึงไฟล์แนบจากอีเมลโดยใช้ Aspose.Email for Java](/email/java/advanced-email-attachments/)
 - [เชี่ยวชาญการจัดการอีเมลใน Java ด้วย Aspose.Email: สร้างและบันทึกอีเมลอย่างง่ายดาย](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

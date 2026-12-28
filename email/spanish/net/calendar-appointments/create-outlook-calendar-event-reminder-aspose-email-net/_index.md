@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear y guardar un evento del calendario de Outlook con recordatorio usando Aspose.Email para .NET
 
 ## Introducción
@@ -166,11 +161,3 @@ A estas alturas, ya deberías tener un conocimiento sólido de cómo crear event
 - [Apoyo](https://forum.aspose.com/c/email/10)
 
 ¡Embárquese hoy mismo en su viaje hacia una gestión eficiente del calendario con Aspose.Email para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

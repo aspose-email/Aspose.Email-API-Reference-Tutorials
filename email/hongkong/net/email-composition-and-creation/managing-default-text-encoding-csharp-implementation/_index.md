@@ -7,17 +7,9 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 管理預設文字編碼 - C# 實現
 
-
 在軟體開發領域，管理文字編碼是確保資料完整性和不同系統之間正常通訊的關鍵環節。在使用 C# 和 Aspose.Email for .NET 時，處理預設文字編碼是一項基本任務。本文將引導您逐步了解如何使用 Aspose.Email 函式庫在 C# 實作中管理預設文字編碼。
-
 
 ## 軟體開發中的文字編碼簡介
 
@@ -144,11 +136,3 @@ UTF-8 是一種多功能編碼，支援各種字元。但是，對於具有特�
 ### 接收電子郵件時如何處理文字編碼？
 
 接收郵件時，您應該檢查郵件頭中使用的編碼。然後，使用相應的編碼解碼郵件正文，以確保正確顯示。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

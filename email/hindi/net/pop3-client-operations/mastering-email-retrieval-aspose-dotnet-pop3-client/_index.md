@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET और POP3 का उपयोग करके ईमेल पुनर्प्राप्ति में महारत हासिल करें: एक डेवलपर गाइड
 
 ## परिचय
@@ -200,11 +195,3 @@ long nOccupiedSize = info.OccupiedSize;
 - **मुफ्त परीक्षण:** [Aspose.Email आज़माएँ](https://releases.aspose.com/email/net/)
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच:** [Aspose समर्थन](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

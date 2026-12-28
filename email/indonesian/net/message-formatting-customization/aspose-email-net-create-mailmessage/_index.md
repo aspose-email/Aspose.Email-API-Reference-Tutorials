@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat dan Mengonfigurasi MailMessage dengan Aspose.Email untuk .NET
 
 Selamat datang di panduan lengkap ini tentang membuat dan mengonfigurasi `MailMessage` menggunakan pustaka Aspose.Email for .NET yang canggih. Baik Anda mengelola komunikasi email secara terprogram atau mengintegrasikan fungsi email ke dalam aplikasi Anda, menguasai cara mengonfigurasi email secara efisien sangatlah penting. Tutorial ini akan memandu Anda menyiapkan pesan email lengkap dengan penerima, CC, dan BCC, memastikan bahwa alur komunikasi Anda lancar dan teratur.
@@ -182,11 +177,3 @@ Untuk eksplorasi lebih lanjut:
 - **Forum Dukungan**: [Dukungan Aspose.Email](https://forum.aspose.com/c/email/10)
 
 Jangan ragu untuk menghubungi dukungan atau bergabung dalam diskusi komunitas Aspose jika Anda memiliki pertanyaan lebih lanjut. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

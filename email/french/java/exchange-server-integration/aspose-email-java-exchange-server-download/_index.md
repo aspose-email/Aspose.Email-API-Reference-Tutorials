@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment télécharger des e-mails depuis Exchange Server avec Aspose.Email Java
 
 ## Introduction
@@ -177,11 +172,3 @@ Pour des informations plus détaillées et une assistance, reportez-vous aux res
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 Implémentez cette solution dès aujourd’hui et rationalisez votre flux de travail de gestion des e-mails en toute simplicité !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

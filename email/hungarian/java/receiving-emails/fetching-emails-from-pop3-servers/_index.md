@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-mailek lekérése POP3 szerverekről az Aspose.Email segítségével
 
 Ebben az átfogó útmutatóban végigvezetünk az e-mailek POP3-kiszolgálókról történő lekérésének folyamatán a hatékony Aspose.Email for Java könyvtár használatával. Akár e-mail klienst épít, akár automatizálja az e-mailek feldolgozását, vagy egyszerűen csak POP3-kiszolgálóról kell lekérnie e-maileket, ez a lépésről lépésre szóló útmutató biztosítja a szükséges tudást és forráskódot.
@@ -167,11 +161,3 @@ Igen, az Aspose.Email for Java kompatibilis a Java verziók széles skálájáva
 
 ### 4. Ütemezhetek e-mail lekérési feladatokat az Aspose.Email for Java segítségével?
 Igen, az e-mail-lekérési feladatokat ütemezheti a Java ütemezési könyvtárainak vagy keretrendszereinek, például a Quartz Schedulernek a használatával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

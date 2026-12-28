@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Effizientes Aufgabenmanagement in .NET mit Aspose.Email und EWS-Integration
 
 Im heutigen schnelllebigen Geschäftsumfeld ist effizientes Aufgabenmanagement für die Bearbeitung mehrerer Projekte oder die Koordination eines Teams unerlässlich. Dieses Tutorial führt Sie durch die Integration von Exchange Web Services (EWS) für nahtloses Aufgabenmanagement mit Aspose.Email .NET.
@@ -168,11 +163,3 @@ A5: Besuchen Sie die [Aspose Forum](https://forum.aspose.com/c/email/10) für Co
 - **Kaufen**: Kaufen Sie bei Bedarf eine Lizenz über [Aspose-Kaufseite](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion**: Testen Sie Aspose.Email mit einer kostenlosen Testversion unter [Kostenlose Aspose-Testversion](https://releases.aspose.com/email/net/)
 - **Temporäre Lizenz**: Beantragen Sie eine vorläufige Lizenz bei [Aspose Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

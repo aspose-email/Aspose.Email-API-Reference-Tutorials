@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تنفيذ استرداد البريد الإلكتروني POP3 الآمن في C# باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -169,11 +164,3 @@ for (int i = 0; i < messageList.Count; i++)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
 
 مع هذا الدليل الشامل، أنت الآن جاهز لتنفيذ وتحسين اتصال عميل POP3 باستخدام Aspose.Email لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

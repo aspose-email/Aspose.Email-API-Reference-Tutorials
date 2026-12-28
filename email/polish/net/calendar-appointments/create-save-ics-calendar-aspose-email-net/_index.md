@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć i zapisywać elementy kalendarza jako pliki ICS przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -161,11 +156,3 @@ W tym samouczku dowiedziałeś się, jak tworzyć i zapisywać spotkania w kalen
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Mamy nadzieję, że ten przewodnik pomoże Ci udoskonalić zarządzanie kalendarzem za pomocą Aspose.Email dla .NET. Spróbuj wdrożyć te kroki i odkryj pełny potencjał biblioteki!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

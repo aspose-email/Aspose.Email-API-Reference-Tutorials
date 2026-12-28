@@ -5,11 +5,6 @@ weight: 3
 url: "/java/message-formatting-customization/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Email Formatting and Customization Tutorials for Aspose.Email Java
 
 Master email content formatting with our detailed Aspose.Email Java tutorials. These step-by-step guides demonstrate how to create richly formatted HTML emails, set alternative text content, manipulate email headers, and customize message appearance. Each tutorial includes working Java code examples, implementation notes, and best practices to help you build applications that generate professional-looking email messages with proper formatting and customization.
@@ -54,11 +49,3 @@ Learn how to efficiently save email templates using Aspose.Email for Java. This 
 - [Aspose.Email Forum](https://forum.aspose.com/c/email)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

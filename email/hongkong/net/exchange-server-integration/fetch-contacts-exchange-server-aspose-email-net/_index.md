@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 從 Exchange Server 取得聯絡人：綜合指南
 
 ## 介紹
@@ -162,11 +157,3 @@ Contact fetchedContact = client.GetContact(id);
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 使用 Aspose.Email for .NET 邁出下一步，開啟電子郵件管理的新可能性！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

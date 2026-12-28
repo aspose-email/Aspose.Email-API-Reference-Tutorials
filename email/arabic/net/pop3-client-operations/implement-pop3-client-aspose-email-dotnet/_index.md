@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تنفيذ عميل POP3 في .NET باستخدام Aspose.Email
 
 ## مقدمة
@@ -178,11 +173,3 @@ finally
    - نعم، فقط قم بتحديث `host` متغير ليتوافق مع عنوان خادم POP3 الخاص بمزود الخدمة الخاص بك.
 4. **ما هي التدابير الأمنية التي يجب أن آخذها في الاعتبار عند استخدام Aspose.Email لجلب رسائل البريد الإلكتروني؟**
    - تأكد دائمًا من وجود اتصالات آمنة والتعامل مع البيانات الحساسة مثل كلمات المرور بشكل مسؤول.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Průvodce rozdělením souborů PST podle data pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -192,11 +187,3 @@ Pro další zkoumání zvažte experimentování s dalšími kritérii dotazů n
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
 
 Vydejte se na cestu k efektivní správě e-mailů s Aspose.Email pro .NET ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

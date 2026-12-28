@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email을 사용하여 로캘을 설정하고 PST 파일을 만드는 방법
 
 ## 소개
@@ -153,11 +148,3 @@ Aspose.Email Java는 다재다능합니다. 실제 사용 사례는 다음과 �
 - **무료 체험**: 무료 체험판으로 시작하세요 [Aspose 무료 체험 페이지](https://releases.aspose.com/email/java/).
 - **임시 면허**: 임시면허 취득 [여기](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 커뮤니티에 가입하거나 질문을 하세요. [Aspose 포럼](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

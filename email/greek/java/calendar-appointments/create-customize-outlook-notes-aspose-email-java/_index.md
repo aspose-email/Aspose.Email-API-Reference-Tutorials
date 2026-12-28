@@ -70,11 +70,6 @@ url: /el/java/calendar-appointments/create-customize-outlook-notes-aspose-email-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε σημειώσεις Outlook Java με Aspose.Email για Java
 
 ## Εισαγωγή
@@ -274,11 +269,3 @@ A: Τυλίξτε τις λειτουργίες σε μπλοκ try‑catch κα
 - [Αυτοματοποίηση Δημιουργίας Outlook MSG σε Java με Aspose.Email: Πλήρης Οδηγός](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
 - [Πώς να Φορτώσετε και να Αναλύσετε Αρχεία Outlook MSG Χρησιμοποιώντας Aspose.Email για Java: Πλήρης Οδηγός](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [Πώς να Δημιουργήσετε Επαφή Outlook Χρησιμοποιώντας Aspose.Email για Java: Οδηγός βήμα‑βήμα](/email/java/mapi-operations/create-outlook-contact-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

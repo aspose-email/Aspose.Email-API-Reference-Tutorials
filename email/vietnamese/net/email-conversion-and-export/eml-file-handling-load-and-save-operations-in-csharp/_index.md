@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý tệp EML - Tải và lưu các hoạt động trong C#
-
 
 ## Giới thiệu về tệp EML
 
@@ -158,11 +151,3 @@ Có, Aspose.Email cho phép bạn tải nhiều tệp EML cùng lúc, giúp bạ
 ### Aspose.Email có phù hợp cho các dự án thương mại không?
 
 Có, Aspose.Email là một thư viện đa năng phù hợp cho cả dự án cá nhân và thương mại, cung cấp các tính năng mạnh mẽ để xử lý email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

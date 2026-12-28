@@ -51,11 +51,6 @@ url: /tr/java/email-message-operations/email-automation-java-aspose-email-replie
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MSG Dosyasını Java’da Ayrıştırma – Aspose.Email ile E-posta Otomasyonu
 
 ## Giriş
@@ -280,12 +275,3 @@ C: `load‑process‑save` sırasını `System.nanoTime()` veya SLF4J gibi bir k
 - [Outlook MSG Dosyalarını Yükleme ve Ayrıştırma: Aspose.Email for Java ile Kapsamlı Rehber](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [Java’da Satır İçi Ekleri Çıkarma – MSG Dosyaları](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Java’da Outlook MSG Oluşturmayı Otomatikleştirme: Aspose.Email ile Tam Rehber](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # A POP3 teljesítményének optimalizálása Java-ban az Aspose.Email segítségével: Többkapcsolatos vs. egyetlen kapcsolat útmutatója
 
 ## Bevezetés
@@ -164,11 +159,3 @@ A következő lépések magukban foglalhatják ezen optimalizálások integrál�
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Próbálja ki ezeket a stratégiákat még ma, hogy optimalizálja e-mail-visszakeresési folyamatait és növelje a teljesítményét!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

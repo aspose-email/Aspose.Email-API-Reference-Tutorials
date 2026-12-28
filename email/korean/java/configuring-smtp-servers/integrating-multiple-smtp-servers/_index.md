@@ -50,12 +50,6 @@ url: /ko/java/configuring-smtp-servers/integrating-multiple-smtp-servers/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email for Java를 사용하여 다중 SMTP 서버 구성
 
 ## Aspose.Email for Java를 사용한 다중 SMTP 서버 구성 소개
@@ -193,11 +187,3 @@ A: 예—`SmtpClient.setLogEnabled(true)`를 활성화하면 문제 해결을 �
 - [Aspose.Email for Java 마스터하기: 이메일 자동화 및 SMTP 클라이언트 작업에 대한 포괄적 가이드](/email/java/smtp-client-operations/aspose-email-java-automation-guide/)
 - [Aspose.Email for Java를 활용한 이메일 자동화 마스터: SMTP 클라이언트 작업에 대한 포괄적 가이드](/email/java/smtp-client-operations/aspose-email-java-automation-tutorial/)
 - [Aspose.Email와 함께 Java에서 이메일 바닥글 추가 및 SMTP 헤더 사용자 정의 방법](/email/java/configuring-smtp-servers/customizing-smtp-headers-and-footers/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

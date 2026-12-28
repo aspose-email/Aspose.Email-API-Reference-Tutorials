@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailontvangers laden en weergeven met Aspose.Email voor .NET
 ## Invoering
 In de digitale wereld van vandaag is het effectief beheren van e-mailgegevens essentieel voor bedrijven en ontwikkelaars. Of u nu een interne tool ontwikkelt of e-mailworkflows automatiseert, het extraheren en weergeven van ontvangersgegevens uit e-mails kan de productiviteit verhogen. Deze uitgebreide handleiding begeleidt u bij het gebruik van Aspose.Email voor .NET om een e-mailbericht te laden en de gegevens van de ontvanger weer te geven.
@@ -131,11 +126,3 @@ Overweeg als volgende stap de aanvullende functies van Aspose.Email voor .NET te
 - **Tijdelijke licentie**: [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: [Aspose E-mailondersteuning](https://forum.aspose.com/c/email/10)
 We hopen dat deze handleiding nuttig is geweest bij het demonstreren van hoe je Aspose.Email voor .NET kunt gebruiken om de gegevens van e-mailontvangers te beheren. Veel plezier met programmeren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

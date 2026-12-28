@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان تهيئة عميل IMAP وتكوينه باستخدام Aspose.Email .NET
 
 ## مقدمة
@@ -35,7 +30,6 @@
 - مثيل قيد التشغيل لخادم IMAP (على سبيل المثال، Gmail، Outlook).
 - بيانات اعتماد الوصول الصحيحة لحساب البريد الإلكتروني الذي ستستخدمه مع Aspose.Email.
   
-
 ### متطلبات المعرفة
 - فهم أساسي لبرمجة C# و.NET.
 - - المعرفة ببروتوكولات البريد الإلكتروني، وخاصة IMAP.
@@ -158,11 +152,3 @@ int totalMessages = msgsColl.Count;
 - **نسخة تجريبية مجانية**: [ابدأ تجربة مجانية](https://releases.aspose.com/email/net/)
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

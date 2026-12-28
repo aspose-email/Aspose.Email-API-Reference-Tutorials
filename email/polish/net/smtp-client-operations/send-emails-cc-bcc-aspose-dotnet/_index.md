@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wysyłać wiadomości e-mail z DW/UDW przy użyciu Aspose.Email dla .NET
 
 dzisiejszym połączonym świecie efektywne zarządzanie komunikacją e-mailową ma kluczowe znaczenie. Niezależnie od tego, czy koordynujesz projekt, czy dystrybuujesz newslettery, wiadomości e-mail muszą bezproblemowo docierać do wielu odbiorców. Dzięki mocy Aspose.Email dla .NET możesz usprawnić ten proces, wysyłając spersonalizowane wiadomości z opcjami DW i UDW, zapewniając bezpieczne i niezawodne wysyłanie wiadomości e-mail. Ten samouczek przeprowadzi Cię przez proces konfigurowania wiadomości e-mail i klienta SMTP przy użyciu Aspose.Email dla .NET.
@@ -179,11 +174,3 @@ A: Należy rozważyć grupowe wysyłanie wiadomości e-mail i zapewnienie odpowi
 - **Forum wsparcia**: [Wsparcie e-mailowe Aspose](https://forum.aspose.com/c/email/10)
 
 Teraz Twoja kolej na wdrożenie tego rozwiązania i eksplorację ogromnych możliwości Aspose.Email dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

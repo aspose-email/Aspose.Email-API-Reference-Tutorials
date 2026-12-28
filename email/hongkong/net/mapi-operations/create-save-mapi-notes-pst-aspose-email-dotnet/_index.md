@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 建立並儲存 MAPI 註解到 PST 檔案：綜合指南
 
 ## 介紹
@@ -172,11 +167,3 @@ notesFolder.AddMapiMessageItem(note3);
 - **支援論壇**： [參與討論](https://forum.aspose.com/c/email/10)
 
 現在，您已經掌握了利用 Aspose.Email for .NET 管理 PST 檔案中的 MAPI 註解的知識。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

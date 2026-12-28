@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment supprimer les ressources liées du corps d'un e-mail avec Aspose.Email .NET
 
 ## Introduction
@@ -34,7 +29,6 @@ Avant de commencer, assurez-vous d’avoir :
 ### Bibliothèques et versions requises
 - **Aspose.Email pour .NET**:La version 21.11 ou ultérieure est recommandée.
   
-
 ### Configuration requise pour l'environnement
 - Un environnement de développement avec .NET installé (par exemple, Visual Studio).
 - Connaissances de base de la programmation C#.
@@ -146,11 +140,3 @@ Pour une exploration plus approfondie, envisagez d’intégrer ces pratiques dan
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 Nous espérons que ce tutoriel vous a été utile. N'hésitez pas à consulter les ressources et la documentation pour obtenir des conseils plus détaillés sur l'utilisation d'Aspose.Email avec .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

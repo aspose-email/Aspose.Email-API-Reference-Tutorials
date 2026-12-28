@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как загружать и сохранять файлы EML с помощью Aspose.Email для .NET: подробное руководство
 
 ## Введение
@@ -189,11 +184,3 @@ Console.WriteLine($"Email saved as MSG at: {outputFilePath}");
 - **Документация:** [Справочник Aspose Email .NET](https://reference.aspose.com/email/net/)
 - **Скачать:** [Последние релизы](https://releases.aspose.com/email/net/)
 - **Покупка:** [Купить Aspose.Email для .NET]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mails ophalen van de IMAP-server met Aspose.Email voor Java: een stapsgewijze handleiding
 
 ## Invoering
@@ -168,11 +163,3 @@ Overweeg de meer geavanceerde functies van Aspose.Email te verkennen, zoals het 
 - [Gratis proefperiode](https://releases.aspose.com/email/java/)
 - [Aanvraag tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

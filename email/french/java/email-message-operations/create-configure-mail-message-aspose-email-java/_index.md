@@ -48,10 +48,6 @@ url: /fr/java/email-message-operations/create-configure-mail-message-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment envoyer un e‑mail avec Java en utilisant la bibliothèque Aspose.Email
 
 ## Introduction
@@ -238,12 +234,3 @@ R : Consultez le [forum Aspose](https://forum.aspose.com/c/email/10) pour obte
 - [Configurer le serveur SMTP Java avec Aspose.Email pour Java](/email/java/configuring-smtp-servers/)
 - [Comment configurer plusieurs serveurs SMTP avec Aspose.Email pour Java](/email/java/configuring-smtp-servers/integrating-multiple-smtp-servers/)
 - [Maîtriser Aspose.Email Java : définir des en‑têtes d’e‑mail personnalisés et envoyer des e‑mails via SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

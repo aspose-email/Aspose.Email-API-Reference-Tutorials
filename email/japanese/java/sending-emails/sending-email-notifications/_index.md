@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email でメール通知を送信する
-
 
 ## 導入
 
@@ -117,11 +110,3 @@ public class EmailNotification {
 
 ### 電子メール通知の配信ステータスと追跡をどのように処理できますか?
    - 追加のツールやサービスを使用して、電子メールの配信状態通知 (DSN) を処理し、電子メールの開封とクリックを追跡するロジックを実装できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

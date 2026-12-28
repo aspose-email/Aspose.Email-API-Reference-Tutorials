@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Senden von E-Mails mit Alternativtext mit Aspose.Email für .NET: Ein umfassender Leitfaden
 
 ## Einführung
@@ -201,11 +196,3 @@ Sind Sie bereit, diese Lösung in Ihren Projekten zu implementieren? Weitere Inf
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
 
 Nachdem Sie nun über das nötige Wissen verfügen, können Sie mit Aspose.Email für .NET experimentieren, um Ihre E-Mail-Funktionen zu verbessern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

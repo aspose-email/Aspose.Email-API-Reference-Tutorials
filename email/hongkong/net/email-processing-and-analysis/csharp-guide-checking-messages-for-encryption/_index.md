@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 指南 - 檢查訊息是否加密
-
 
 在當今的數位時代，確保敏感資訊的安全至關重要。加密在保護資料免遭窺探方面發揮關鍵作用。如果您是從事電子郵件通訊的 .NET 開發人員，您會很高興知道 Aspose.Email 提供了強大的工具來促進郵件加密。在本指南中，我們將逐步指導您使用 Aspose.Email for .NET 檢查郵件加密。那麼，就讓我們開始吧！
 
@@ -164,11 +157,3 @@ Aspose.Email 支援多種加密演算法，包括 AES、RSA 和 TripleDES，以�
 ### 在哪裡可以找到有關 Aspose.Email for .NET 的更多資訊？
 
 有關更多詳細資訊、範例和文檔，請訪問 [Aspose.Email for .NET 文檔](https://reference.aspose.com/email/net) 頁。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

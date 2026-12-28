@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion des brouillons de messages en C# : enregistrement d'un e-mail comme brouillon
-
 
 ## Introduction
 
@@ -111,11 +104,3 @@ Absolument, en suivant les étapes fournies dans ce guide, vous pouvez intégrer
 ### La bibliothèque Aspose.Email prend-elle en charge d’autres fonctionnalités liées à la messagerie électronique ?
 
 Oui, la bibliothèque Aspose.Email offre un large éventail de fonctionnalités pour gérer les e-mails, notamment l'envoi, la réception et la manipulation d'e-mails et de pièces jointes. Consultez la documentation pour plus de détails : [ici](https://reference.aspose.com)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

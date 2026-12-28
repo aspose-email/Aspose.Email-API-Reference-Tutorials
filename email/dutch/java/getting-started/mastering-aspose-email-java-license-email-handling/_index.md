@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email in Java onder de knie krijgen: een uitgebreide handleiding voor gelicentieerde licenties en e-mailverwerking
 
 Welkom bij de ultieme gids over het gebruik van Aspose.Email voor Java. In het huidige digitale landschap is efficiënt e-mailbeheer essentieel voor bedrijven die hun communicatieprocessen willen verbeteren. Deze tutorial laat zien hoe u een gedoseerde licentie toepast en diverse e-mailbewerkingen uitvoert met Aspose.Email voor Java.
@@ -158,11 +153,3 @@ Klaar om je vaardigheden verder te ontwikkelen? Pas toe wat je vandaag hebt gele
 - **Steun**: [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Duik in de wereld van e-mailbeheer met Aspose.Email voor Java en ontgrendel vandaag nog nieuwe mogelijkheden in uw applicaties!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

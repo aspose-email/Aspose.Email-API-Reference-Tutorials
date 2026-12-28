@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập máy khách SMTP .NET với Aspose.Email: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -167,11 +162,3 @@ A: Sử dụng `MailMessage.Attachments` bộ sưu tập để thêm tệp trư�
 - **Ủng hộ**: [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Bây giờ bạn đã được trang bị kiến thức và công cụ, hãy bắt đầu triển khai Aspose.Email vào các dự án .NET của bạn để tích hợp email liền mạch.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

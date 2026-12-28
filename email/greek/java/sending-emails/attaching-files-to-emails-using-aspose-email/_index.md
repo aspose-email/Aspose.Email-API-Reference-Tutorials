@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επισύναψη αρχείων σε email χρησιμοποιώντας το Aspose.Email
 
 ## Εισαγωγή
@@ -142,11 +136,3 @@ public class EmailWithAttachments {
 
 ### Υπάρχουν περιορισμοί μεγέθους για τα συνημμένα ηλεκτρονικού ταχυδρομείου;
    Οι διακομιστές και οι υπολογιστές-πελάτες ηλεκτρονικού ταχυδρομείου ενδέχεται να έχουν περιορισμούς στο μέγεθος των συνημμένων. Βεβαιωθείτε ότι τα συνημμένα σας βρίσκονται εντός αποδεκτών ορίων μεγέθους για να αποφύγετε προβλήματα με την αποστολή ή τη λήψη μηνυμάτων ηλεκτρονικού ταχυδρομείου.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

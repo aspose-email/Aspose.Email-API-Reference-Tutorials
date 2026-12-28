@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Email 将文件附加到电子邮件
 
 ## 介绍
@@ -142,11 +136,3 @@ public class EmailWithAttachments {
 
 ### 电子邮件附件有大小限制吗？
    电子邮件服务器和客户端可能存在附件大小限制。请确保您的附件大小在可接受的范围内，以避免在发送或接收电子邮件时出现问题。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

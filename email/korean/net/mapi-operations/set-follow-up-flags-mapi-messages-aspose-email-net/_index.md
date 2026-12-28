@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 MAPI 메시지에 후속 플래그를 설정하는 방법
 
 ## 소개
@@ -172,11 +167,3 @@ A5: 이메일 첨부 파일, HTML 콘텐츠 지원, 다른 API와의 통합과 �
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 이 가이드를 따르면 Aspose.Email for .NET을 사용하여 강력한 후속 조치 기능으로 이메일 애플리케이션을 강화할 수 있습니다. 다음 프로젝트에서 이 단계들을 구현하여 그 효과를 직접 확인해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

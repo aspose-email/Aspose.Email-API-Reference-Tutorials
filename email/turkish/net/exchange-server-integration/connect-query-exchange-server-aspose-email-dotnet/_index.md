@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Exchange Server'a Nasıl Bağlanılır ve Sorgulanır
 
 .NET için Aspose.Email kullanarak Exchange Web Service'e (EWS) bağlanmaya ilişkin kapsamlı rehberimize hoş geldiniz. Bu eğitim, e-posta görevlerini otomatikleştirmeyi amaçlayan geliştiriciler veya sunucu yeteneklerini geliştirmeyi amaçlayan sistem yöneticileri için mükemmeldir.
@@ -184,11 +179,3 @@ Aspose.Email ile yolculuğunuza devam etmek için takvim entegrasyonu veya ek i�
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 
 Umarız bu rehber faydalı olmuştur. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

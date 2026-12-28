@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создавать и настраивать сообщения электронной почты с помощью Aspose.Email для .NET: руководство разработчика
 
 ## Введение
@@ -165,11 +160,3 @@ A5: Оптимизируйте использование памяти, прав
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Это подробное руководство содержит все инструменты, необходимые для эффективного использования Aspose.Email для .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

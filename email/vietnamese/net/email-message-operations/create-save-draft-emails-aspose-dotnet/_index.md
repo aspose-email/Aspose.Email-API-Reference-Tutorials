@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo & Lưu Email Nháp Sử Dụng Aspose.Email cho .NET: Hướng Dẫn Từng Bước
 
 ## Giới thiệu
@@ -152,11 +147,3 @@ A: Có, bạn có thể chỉnh sửa thuộc tính của tin nhắn trước kh
 - **Ủng hộ:** [Diễn đàn Email Aspose](https://forum.aspose.com/c/email/10)
 
 Hãy thực hiện bước tiếp theo ngay hôm nay và bắt đầu triển khai giải pháp quản lý email mạnh mẽ này trong các ứng dụng .NET của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

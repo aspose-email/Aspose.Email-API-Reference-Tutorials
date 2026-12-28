@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser le chargement et l'impression de la hiérarchie OLM à l'aide d'Aspose.Email pour Java
 
 ## Introduction
@@ -158,11 +153,3 @@ Explorez davantage en expérimentant d'autres fonctionnalités d'Aspose.Email, t
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
 
 Nous espérons que ce tutoriel vous aidera à implémenter la hiérarchie OLM de chargement et d'impression avec Aspose.Email pour Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

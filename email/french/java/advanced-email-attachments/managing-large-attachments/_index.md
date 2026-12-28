@@ -50,10 +50,6 @@ url: /fr/java/advanced-email-attachments/managing-large-attachments/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion de la limite de taille des pièces jointes d'email avec Aspose.Email
 
 Gérer la **limite de taille des pièces jointes d'email** peut être délicat, surtout lorsque vous devez envoyer ou recevoir de gros fichiers dans des applications Java. Dans ce tutoriel, nous parcourrons la création, l'envoi et le téléchargement de grosses pièces jointes d'email avec Aspose.Email pour Java, tout en maintenant la taille des pièces jointes sous contrôle. À la fin, vous saurez comment créer des objets **create email attachment java**, diffuser efficacement de gros fichiers, et **download email attachment java** sans épuiser la mémoire.
@@ -240,10 +236,3 @@ public class DownloadAttachmentFromEmail {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

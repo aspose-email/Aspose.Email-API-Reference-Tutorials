@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Pencadangan IMAP dengan Aspose.Email untuk .NET: Panduan Pengembang
 
 ## Perkenalan
@@ -218,11 +213,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara terhubung ke server IM
 - **Forum Dukungan:** [Dukungan Email Aspose](https://forum.aspose.com/c/email/10)
 
 Mulailah menerapkan kemampuan manajemen email yang hebat ini dalam aplikasi .NET Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

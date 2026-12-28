@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange-Kalenderverwaltung mit Aspose.Email .NET: Ein umfassender Leitfaden
 
 Die effiziente Verwaltung Ihres Kalenders im Geschäftsumfeld ist entscheidend, insbesondere bei der Nutzung von Tools wie Microsoft Exchange Server. Diese Anleitung führt Sie durch die Verwendung der Aspose.Email .NET-Bibliothek zur nahtlosen Verwaltung von Kalenderterminen auf einem Exchange-Server.
@@ -157,11 +152,3 @@ A: Ja, Aspose.Email unterstützt das Erstellen und Verwalten wiederkehrender Ter
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
 
 Tauchen Sie mit Aspose.Email für .NET in die Welt der Kalenderverwaltung ein und optimieren Sie noch heute Ihre Geschäftsprozesse!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

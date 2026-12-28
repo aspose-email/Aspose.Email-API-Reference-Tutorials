@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Anpassad hyperlänksrendering i Java-e-postmeddelanden med Aspose.Email
 
 ## Introduktion
@@ -179,11 +174,3 @@ Redo att ta dina kunskaper vidare? Utforska ytterligare funktioner som erbjuds a
 - **Gratis provperiod**: [Aspose Email Gratis Testperioder](https://releases.aspose.com/email/java/)
 - **Tillfällig licens**: [Skaffa en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Aspose e-postgemenskap](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

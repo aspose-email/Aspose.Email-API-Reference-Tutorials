@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và lưu sự kiện lịch Outlook có lời nhắc bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -166,11 +161,3 @@ Sẵn sàng nâng cao kỹ năng quản lý lịch của bạn lên một tầm 
 - [Ủng hộ](https://forum.aspose.com/c/email/10)
 
 Hãy bắt đầu hành trình quản lý lịch hiệu quả ngay hôm nay với Aspose.Email dành cho .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET：连接和监控IMAP服务器 - 综合指南
 
 ## 介绍
@@ -213,11 +208,3 @@ manualResetEvent.WaitOne(5000); // 确保所有事件都得到处理
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 采取下一步行动，立即开始使用 Aspose.Email for .NET 构建强大的电子邮件解决方案！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

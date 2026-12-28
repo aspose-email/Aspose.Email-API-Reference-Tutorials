@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Email Java: Tách và hợp nhất các tệp PST để quản lý email hiệu quả
 
 ## Giới thiệu
@@ -225,11 +220,3 @@ Khám phá thêm các tính năng nâng cao của Aspose.Email và cân nhắc t
 ## Phần Câu hỏi thường gặp
 **Câu hỏi 1: Làm sao để đảm bảo PST đã hợp nhất không bị hỏng?**
 A1: Luôn xác thực các tệp PST nguồn trước khi hợp nhất. Sử dụng các công cụ xác thực của Aspose.Email để kiểm tra lỗi hoặc hỏng hóc.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

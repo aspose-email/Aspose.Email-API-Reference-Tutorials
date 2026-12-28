@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie zarządzania plikami PST za pomocą Aspose.Email dla .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -171,11 +166,3 @@ Teraz powinieneś mieć solidne zrozumienie, jak zarządzać plikami PST za pomo
 - **Forum wsparcia**: [Wsparcie Aspose](https://forum.aspose.com/c/email/10)
 
 Dzięki temu przewodnikowi jesteś na dobrej drodze do opanowania zarządzania plikami PST za pomocą Aspose.Email dla .NET. Udanego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

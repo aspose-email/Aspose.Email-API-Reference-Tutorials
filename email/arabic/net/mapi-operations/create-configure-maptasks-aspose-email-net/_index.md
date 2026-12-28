@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء وتكوين MapiTasks باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -144,11 +139,3 @@ A2: استخدم كتل try-catch لالتقاط الأخطاء والاستجا
 - **منتدى الدعم:** [انضم إلى مجتمع البريد الإلكتروني Aspose](https://forum.aspose.com/c/email/10)
 
 يُمكنك تحسين إنتاجيتك من خلال تنفيذ المهام باستخدام Aspose.Email لـ .NET. انغمس في هذه الأداة الفعّالة واكتشف إمكانياتها الكاملة اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

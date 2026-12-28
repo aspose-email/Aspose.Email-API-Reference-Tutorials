@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 활용한 Exchange 이메일 관리 마스터하기
 
 ## 소개
@@ -151,11 +146,3 @@ Aspose.Email은 다양한 실제 시나리오에 통합될 수 있습니다.
 - [무료 체험판 및 임시 라이센스](https://releases.aspose.com/email/net/)
 
 이러한 리소스를 활용하면 Exchange 서버에서 이메일을 관리하는 데 Aspose.Email for .NET의 모든 잠재력을 활용할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

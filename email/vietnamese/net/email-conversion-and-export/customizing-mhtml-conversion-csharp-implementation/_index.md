@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tùy chỉnh chuyển đổi MHTML - Triển khai C#
-
 
 ## Giới thiệu về Tùy chỉnh Chuyển đổi MHTML
 
@@ -75,11 +68,3 @@ Chắc chắn rồi! Aspose.Email for .NET hỗ trợ nhiều định dạng đ�
 ### Aspose.Email for .NET có phù hợp cho cả dự án nhỏ và lớn không?
 
 Có, Aspose.Email for .NET được thiết kế để có khả năng mở rộng, phù hợp với các dự án có quy mô khác nhau. Nó được sử dụng rộng rãi trong cả các ứng dụng nhỏ và các giải pháp cấp doanh nghiệp lớn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

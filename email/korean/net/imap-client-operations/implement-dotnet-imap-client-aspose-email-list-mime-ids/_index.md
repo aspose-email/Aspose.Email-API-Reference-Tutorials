@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 MIME 메시지 ID를 나열하는 .NET IMAP 클라이언트를 구현하는 방법
 
 ## 소개
@@ -184,11 +179,3 @@ Aspose.Email을 사용할 때 성능을 최적화하세요.
 - [무료 체험판 액세스](https://releases.aspose.com/email/net/)
 - [임시 면허 정보](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

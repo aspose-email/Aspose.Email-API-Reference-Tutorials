@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET: Εξοικείωση με τον χειρισμό ιδιοτήτων MAPI για βελτιωμένη διαχείριση email
 
 Στον δυναμικό κόσμο της επικοινωνίας μέσω email, η αποτελεσματική διαχείριση και προσαρμογή των ιδιοτήτων των μηνυμάτων είναι ζωτικής σημασίας για την απλοποίηση των ροών εργασίας και την ενίσχυση της διαλειτουργικότητας των δεδομένων. **Aspose.Email για .NET**, οι προγραμματιστές μπορούν να ορίσουν πολλαπλές ιδιότητες τιμών σε μηνύματα MAPI για να καλύψουν ποικίλες επιχειρηματικές ανάγκες. Αυτό το σεμινάριο εμβαθύνει στην εφαρμογή αυτών των δυνατοτήτων χρησιμοποιώντας το Aspose.Email, διασφαλίζοντας ότι θα αξιοποιήσετε πλήρως τις δυνατότητές του.
@@ -231,11 +226,3 @@ newMsg.SetProperty(newMapiProperty);
 - "Aspose.Email .NET"
 - "Χειρισμός ιδιοτήτων MAPI"
 - "Βελτιστοποίηση διαχείρισης email"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة المهام الرئيسية على Exchange Server باستخدام Aspose.Email لـ .NET
 
 إدارة المهام بفعالية أمرٌ أساسي في أي بيئة عمل، خاصةً عند التعامل مع مراسلات البريد الإلكتروني المكثفة والجدولة. يوضح هذا الدليل الشامل كيفية استخدام Aspose.Email لـ .NET لتبسيط إدارة المهام على خادم Exchange.
@@ -176,11 +171,3 @@ Install-Package Aspose.Email
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية لتقييم الميزات في [هذا الرابط](https://releases.aspose.com/email/net/).
 - **رخصة مؤقتة**:الحصول على ترخيص مؤقت للاختبار الموسع من [هنا](https://purchase.aspose.com/temporary-license/).
 - **يدعم**هل تحتاج مساعدة؟ انضم إلى منتديات مجتمع Aspose أو تواصل مع فريق الدعم مباشرةً.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

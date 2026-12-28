@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية اكتشاف الرسائل المضمنة في رسائل البريد الإلكتروني باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -166,11 +161,3 @@ foreach (var attachment in mailMsg.Attachments)
 - **نسخة تجريبية مجانية**: [ابدأ بفترة تجريبية مجانية](https://releases.aspose.com/email/net/)
 - **رخصة مؤقتة**: [اطلب هنا](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [قم بزيارة المنتدى](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

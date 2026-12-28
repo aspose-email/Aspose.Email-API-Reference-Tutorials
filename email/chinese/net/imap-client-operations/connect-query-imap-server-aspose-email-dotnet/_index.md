@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 连接和查询 IMAP 服务器
 
 ## 介绍
@@ -238,11 +233,3 @@ Aspose.Email for .NET 提供了许多实际用例，例如：
 - [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
 
 通过学习本教程，您将能够使用 Aspose.Email 将 IMAP 功能集成到您的 .NET 应用程序中。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

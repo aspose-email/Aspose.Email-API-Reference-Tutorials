@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eingebettete Objekte extrahieren – C#-Tutorial
-
 
 ## Einführung in das Extrahieren eingebetteter Objekte – C#-Tutorial
 
@@ -113,11 +106,3 @@ Absolut! Aspose.Email für .NET ist mit ASP.NET-Webanwendungen, Desktopanwendung
 ### Wo finde ich weitere Dokumentation zu Aspose.Email?
 
 Eine ausführliche Dokumentation und Codebeispiele zu Aspose.Email finden Sie auf [Aspose.Email für .NET API-Referenz](https://reference.aspose.com/email/net/) Seite.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

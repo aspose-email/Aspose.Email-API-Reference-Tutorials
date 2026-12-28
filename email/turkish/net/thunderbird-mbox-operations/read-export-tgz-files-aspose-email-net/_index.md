@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak TGZ Dosyaları Nasıl Okunur ve Dışa Aktarılır
 
 .NET'te güçlü Aspose.Email kütüphanesini kullanarak TGZ dosyalarını çıkarma ve dışa aktarma konusunda kapsamlı bir kılavuza hoş geldiniz. İster e-posta arşivlerini yönetiyor olun, ister sıkıştırılmış dosya formatlarını işliyor olun, bu eğitim size TGZ dosyalarını verimli bir şekilde işlemek için gereken becerileri kazandıracaktır.
@@ -179,11 +174,3 @@ Artık Aspose.Email for .NET kullanarak TGZ dosyalarını nasıl okuyup dışa a
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/) 
 
 Dosya işleme ve çıkarma süreçlerinizi kolaylaştırmak için Aspose.Email for .NET'in gücünü bugünden kucaklayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

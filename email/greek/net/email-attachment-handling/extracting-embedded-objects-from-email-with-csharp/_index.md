@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Εξαγωγή ενσωματωμένων αντικειμένων από email με C#
-
 
 ## Εισαγωγή στα ενσωματωμένα αντικείμενα σε ηλεκτρονικά μηνύματα
 
@@ -121,11 +114,3 @@ namespace EmbeddedObjectExtractor
 ### Πού μπορώ να βρω περισσότερα παραδείγματα χρήσης του Aspose.Email για .NET;
 
 Μπορείτε να βρείτε περισσότερα παραδείγματα κώδικα και εκπαιδευτικά βοηθήματα στο [Αναφορά API](https://reference.aspose.com/email/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

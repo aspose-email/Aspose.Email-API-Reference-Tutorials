@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment implémenter la sauvegarde IMAP avec Aspose.Email pour .NET : Guide du développeur
 
 ## Introduction
@@ -218,11 +213,3 @@ En suivant ce guide, vous avez appris à vous connecter à un serveur IMAP et à
 - **Forum d'assistance :** [Assistance par e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Commencez dès aujourd’hui à implémenter ces puissantes fonctionnalités de gestion des e-mails dans vos applications .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

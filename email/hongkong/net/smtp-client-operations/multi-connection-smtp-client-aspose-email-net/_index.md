@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 設定 SMTP 用戶端進行多連線電子郵件傳送
 
 ## 介紹
@@ -189,11 +184,3 @@ smtpClient.Send(messages); // 發送所有準備好的電子郵件。
    - 多個連線可以允許並發發送，從而減少發送大量電子郵件所需的時間。
 2. **我可以將 Aspose.Email 用於 .NET 以外的應用程式嗎？**
    - 是的，Aspose 為 Java、C++ 和其他平台提供函式庫，每個函式庫都有類似的功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

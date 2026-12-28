@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 .NET에서 주간 반복 MapiTask를 만드는 방법
 
 ## 소개
@@ -190,11 +185,3 @@ A: NuGet 패키지 관리자를 통해 다음 명령을 사용하여 설치할 �
 
 **질문: 반복 패턴을 더욱 세부적으로 사용자 지정할 수 있나요?**
 A: 예, 일일 또는 월간과 같이 다양한 반복 유형을 조정하여 사용할 수 있습니다. `PatternType` 의 속성 `MapiCalendarRecurrencePattern`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

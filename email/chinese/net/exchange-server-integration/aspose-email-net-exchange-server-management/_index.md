@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 掌握 Exchange 服务器管理
 
 ## 介绍
@@ -151,11 +146,3 @@ client.DeleteFromDistributionList(distributionLists[0], membersToDelete);
 - **支持论坛**： [Aspose 电子邮件论坛](https://forum.aspose.com/c/email/10)
 
 探索这些资源以增强您对 Aspose.Email .NET 在管理 Exchange Server 分发列表中的理解和应用。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

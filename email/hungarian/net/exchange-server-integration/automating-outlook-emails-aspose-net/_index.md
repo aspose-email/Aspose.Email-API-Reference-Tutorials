@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook e-mailek automatizálása az Aspose.Email for .NET segítségével
 
 ## Bevezetés
@@ -170,11 +165,3 @@ További felfedezéshez érdemes lehet belemerülni az Aspose.Email által kín�
 - **Támogatási fórum**: [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
 
 Böngészd át ezeket az anyagokat, hogy elmélyítsd az Aspose.Email megértését és bővítsd a képességeit a projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

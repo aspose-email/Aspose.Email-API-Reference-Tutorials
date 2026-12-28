@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggia la gestione della posta elettronica con Aspose.Email .NET: crea, aggiungi e gestisci flag personalizzati nelle caselle di posta IMAP
 
 Nel frenetico mondo digitale di oggi, gestire in modo efficiente le email tramite un server IMAP è fondamentale sia per i privati che per le aziende. Questo tutorial vi guiderà a sfruttare la potenza di Aspose.Email per .NET per creare, aggiungere e gestire flag personalizzati nei messaggi email all'interno di una casella di posta IMAP. Che si tratti di automatizzare il flusso di lavoro email o di garantire una comunicazione fluida, questa guida fornisce passaggi completi con esempi pratici.
@@ -206,11 +201,3 @@ A5: Visita il [Documentazione di Aspose.Email .NET](https://reference.aspose.com
 - **Forum di supporto**: [Supporto e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Intraprendi il tuo percorso per padroneggiare la gestione della posta elettronica con Aspose.Email per .NET e trasforma il modo in cui gestisci le email nella tua organizzazione.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

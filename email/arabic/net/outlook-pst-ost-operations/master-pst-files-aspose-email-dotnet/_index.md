@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة ملفات PST باستخدام Aspose.Email لـ .NET
 ## كيفية تحميل ملفات PST ومعالجتها باستخدام Aspose.Email لـ .NET
 ### مقدمة
@@ -164,11 +159,3 @@ string dataDir = "YOUR_DOCUMENT_DIRECTORY\PersonalStorage.pst";
    - استخدم معالجة الاستثناءات للقبض على `FolderNotFoundException` وإدارتها بسلاسة داخل تطبيقك.
 4. **هل استخدام Aspose.Email مجاني؟**
    - إنه يقدم نسخة تجريبية مجانية، ولكن شراء ترخيص مطلوب للاستخدام الطويل الأمد أو التجاري.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

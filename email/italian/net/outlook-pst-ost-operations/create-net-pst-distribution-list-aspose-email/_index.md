@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare un elenco di distribuzione .NET PST utilizzando Aspose.Email: una guida passo passo
 
 ## Introduzione
@@ -150,11 +145,3 @@ A: Assicurati che il tuo sistema soddisfi i requisiti di versione del framework 
 - **Supporto**: Visita il [Forum Aspose](https://forum.aspose.com/c/email/10) per ulteriore aiuto.
 
 Con questa guida, sarai pronto a implementare liste di distribuzione PST utilizzando Aspose.Email per .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

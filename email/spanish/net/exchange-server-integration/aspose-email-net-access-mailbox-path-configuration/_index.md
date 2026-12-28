@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Acceso y configuración de rutas de buzones de correo con Aspose.Email para .NET
 
 ## Introducción
@@ -164,11 +159,3 @@ Ya ha aprendido a acceder a otro buzón mediante EWS y a configurar marcadores d
 - **Foro de soporte:** [Comunidad Aspose](https://forum.aspose.com/c/email/10)
 
 Explora estos recursos para profundizar tu comprensión e implementación de Aspose.Email para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

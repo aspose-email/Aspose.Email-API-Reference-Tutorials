@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان استخدام Aspose.Email بلغة Java: تقسيم ملفات PST ودمجها لإدارة البريد الإلكتروني بكفاءة
 
 ## مقدمة
@@ -225,11 +220,3 @@ destFolder.mergeWith(sourceFolder);
 ## قسم الأسئلة الشائعة
 **س1: كيف يمكنني التأكد من عدم تلف ملف PST المدمج؟**
 ج١: تأكد دائمًا من صحة ملفات PST المصدرية قبل الدمج. استخدم أدوات التحقق من Aspose.Email للتحقق من وجود أخطاء أو تلف.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como buscar e enumerar mensagens de um servidor Exchange usando Aspose.Email para Java
 
 ## Introdução
@@ -183,11 +178,3 @@ Os próximos passos incluem explorar outras funcionalidades do Aspose.Email ou i
 - **Teste gratuito:** [Comece com um teste gratuito](https://releases.aspose.com/email/java/)
 - **Licença temporária:** [Solicite aqui](https://purchase.aspose.com/temporary-license/)
 - **Fórum de suporte:** [Faça perguntas e compartilhe conhecimento](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

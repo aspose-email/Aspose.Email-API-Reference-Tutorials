@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como incorporar um e-mail como anexo usando Aspose.Email para .NET
 
 ## Introdução
@@ -167,11 +162,3 @@ Inspirado? Experimente implementar essas soluções em seus projetos hoje mesmo!
 Explore esses recursos para aprofundar sua compreensão e aproveitar ao máximo **Aspose.Email para .NET**. Se você tiver mais perguntas, visite o [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10) para assistência.
 
 Seguindo este guia completo, você estará bem equipado para implementar recursos de incorporação de e-mail com eficácia em seus aplicativos. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

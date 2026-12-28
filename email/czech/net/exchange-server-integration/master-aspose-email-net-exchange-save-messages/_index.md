@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ukládat e-maily Exchange jako MSG pomocí Aspose.Email .NET: Kompletní průvodce
 
 ## Zavedení
@@ -167,11 +162,3 @@ Jste připraveni posunout své dovednosti v automatizaci e-mailů na další úr
 - **Nákup**Kupte si licence přímo přes [Nákupní stránka Aspose](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí na [Bezplatná zkušební verze Aspose](https://releases.aspose.com/email/net/)
 - **Podpora**Vyhledejte pomoc a sdílejte poznatky o [Fórum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

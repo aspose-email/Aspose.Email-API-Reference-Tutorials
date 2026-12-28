@@ -72,10 +72,6 @@ url: /hu/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Több naptári esemény beolvasása egy ics fájlból az Aspose Email Java segítségével
 
 ## Bevezetés
@@ -261,10 +257,3 @@ Most már egy stabil, termelésre kész módszered van a **parse ics file java**
 - [Generálj .ics fájlt Java‑ban – Naptármeghívó létrehozása az Aspose.Email for Java‑val – Teljes oktatóanyag](/email/java/)
 - [Mesteri Aspose Email Java Naptári Események](/email/java/calendar-appointments/master-aspose-email-java-calendar-events/)
 - [Aspose Email Java Résztvevő Állapot Beállítása Írás Ics](/email/java/calendar-appointments/aspose-email-java-set-participant-status-write-ics/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

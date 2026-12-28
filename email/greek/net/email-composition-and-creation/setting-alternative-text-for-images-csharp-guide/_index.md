@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός εναλλακτικού κειμένου για εικόνες - Οδηγός C#
-
 
 Αυτός ο οδηγός θα σας καθοδηγήσει στη διαδικασία ορισμού εναλλακτικού κειμένου για εικόνες σε email χρησιμοποιώντας το Aspose.Email για .NET. Το εναλλακτικό κείμενο, γνωστό και ως "alt text", χρησιμοποιείται για την παροχή μιας περιγραφής κειμένου μιας εικόνας σε περίπτωση που η εικόνα δεν μπορεί να εμφανιστεί. Το Aspose.Email για .NET είναι μια ισχυρή βιβλιοθήκη που σας επιτρέπει να εργάζεστε με email και συνημμένα σε διάφορες μορφές. Σε αυτόν τον οδηγό, θα επικεντρωθούμε στον ορισμό εναλλακτικού κειμένου για εικόνες σε μηνύματα email χρησιμοποιώντας C#.
 
@@ -89,11 +82,3 @@ message.Save("output.eml", SaveOptions.DefaultEml);
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση για το Aspose.Email για .NET;
 
 Μπορείτε να βρείτε πιο λεπτομερή τεκμηρίωση, εκπαιδευτικά βίντεο και παραδείγματα σχετικά με την εργασία με το Aspose.Email για .NET στο [Αναφορά API](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

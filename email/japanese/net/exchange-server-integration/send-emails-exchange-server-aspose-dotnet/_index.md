@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して Exchange Server 経由でメールを送信する方法
 
 ## 導入
@@ -155,11 +150,3 @@ Aspose.Email for .NET を使用する場合は、次のヒントを考慮して�
    - ネットワーク設定でサーバーURLへの接続が許可されていることを確認してください。認証情報が正しいことを確認してください。
 3. **Aspose.Email for .NET を商用アプリケーションで使用できますか?**
    - はい。ただし、Aspose からの適切なライセンスがあることを確認してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

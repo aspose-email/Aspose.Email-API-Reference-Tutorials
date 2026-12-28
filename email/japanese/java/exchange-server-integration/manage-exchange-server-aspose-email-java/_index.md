@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java による Exchange Server 管理の習得
 ## 導入
 今日のめまぐるしく変化するビジネス環境において、効率的なメール管理は不可欠です。企業のIT担当者でも、ワークフローの自動化を目指す開発者でも、Exchangeサーバーに接続することで業務を大幅に効率化できます。この包括的なガイドでは、Aspose.Email for Javaを使用してMicrosoft Exchange Serverに接続し、管理する方法を詳しく説明します。
@@ -180,11 +175,3 @@ JavaアプリケーションをExchange Serverに接続することで、プロ�
    - 制限なく全機能を使用するには、有効な購入ライセンスまたは一時ライセンスが必要です。
 4. **Java 16 は厳しい要件ですか?**
    - 推奨されていますが、JDK バージョンとの互換性を確認してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизируйте управление электронной почтой: подключитесь к серверу Exchange с помощью Aspose.Email для .NET
 
 **Автоматизируйте задачи по обработке электронной почты на сервере Exchange с помощью Aspose.Email для .NET и создавайте правила для папки «Входящие» для повышения производительности.**
@@ -171,11 +166,3 @@ client.CreateInboxRule(rule);
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Использование Aspose.Email для .NET может преобразить ваш способ управления сервером Exchange, сделав его мощным инструментом в вашем арсенале разработки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här identifierar du inbäddade meddelanden i e-postmeddelanden med Aspose.Email för .NET
 
 ## Introduktion
@@ -166,11 +161,3 @@ Redo att ta dina kunskaper vidare? Försök att implementera den här lösningen
 - **Gratis provperiod**: [Börja med en gratis provperiod](https://releases.aspose.com/email/net/)
 - **Tillfällig licens**: [Begär här](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Besök forumet](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

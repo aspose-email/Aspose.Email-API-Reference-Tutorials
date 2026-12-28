@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по календарю и встречам по электронной почте с Aspose.Email для Java
 
 Узнайте, как управлять функциональностью календаря в ваших приложениях с помощью наших всеобъемлющих учебных пособий по Java Aspose.Email. Эти пошаговые руководства научат вас создавать и управлять элементами календаря, генерировать запросы на встречи, обрабатывать ответы на встречи и работать с файлами календаря ICS. Каждое учебное пособие содержит практические примеры кода Java для распространенных операций с календарем, помогая вам создавать более эффективные приложения, которые могут обрабатывать планирование и управление встречами с профессиональными результатами.
@@ -144,11 +139,3 @@
 - [Форум Aspose.Email](https://forum.aspose.com/c/email)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

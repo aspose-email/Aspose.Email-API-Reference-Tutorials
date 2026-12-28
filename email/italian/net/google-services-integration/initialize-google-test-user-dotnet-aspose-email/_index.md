@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come inizializzare un utente di prova di Google in .NET utilizzando Aspose.Email per un'integrazione e-mail senza interruzioni
 
 ## Introduzione
@@ -200,11 +195,3 @@ Per ulteriori approfondimenti, ti consigliamo di approfondire le funzionalità c
 - Supporto: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Intraprendi oggi stesso il tuo viaggio con Aspose.Email per .NET e scopri nuove possibilità nell'integrazione della posta elettronica!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

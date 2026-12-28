@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como extrair texto e links de tags âncora HTML usando Aspose.Email para .NET
 
 ## Introdução
@@ -182,11 +177,3 @@ Experimente diferentes estruturas HTML ou amplie a funcionalidade integrando rec
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Seguindo este guia, você adquiriu o conhecimento necessário para extrair e gerenciar com eficiência dados de hiperlinks em aplicativos .NET usando o Aspose.Email para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

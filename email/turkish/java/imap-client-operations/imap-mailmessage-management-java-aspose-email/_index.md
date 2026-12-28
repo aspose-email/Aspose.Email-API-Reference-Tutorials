@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da Aspose.Email ile IMAP MailMessage Yönetimine Kapsamlı Kılavuz
 
 Günümüzün dijital ortamında, programlama yoluyla e-postaları etkin bir şekilde yönetmek geliştiriciler ve işletmeler için olmazsa olmazdır. E-posta iş akışlarını otomatikleştirmek veya e-posta işlevlerini uygulamalara entegre etmek güçlü araçlar gerektirir. Bu kılavuz, IMAP klasörleri oluşturmak, yönetmek ve bunlarla etkileşim kurmak için Aspose.Email for Java'yı kullanma konusunda kapsamlı bir yol gösterici bilgi sağlar.
@@ -216,11 +211,3 @@ Bu kılavuz, IMAP posta iletilerini etkili bir şekilde yönetmek için Aspose.E
    - Toplu işlemeyi uygulayın ve bağlantının yeniden kullanımını optimize edin.
 5. **Aspose.Email kurumsal uygulamalar için uygun mudur?**
    - Evet, iş ihtiyaçlarına göre ölçeklenebilecek şekilde tasarlanmıştır ve çeşitli gelişmiş özellikleri destekler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

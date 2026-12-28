@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook PST-bestandsbeheer onder de knie krijgen met Aspose.Email voor Java
 
 ## Invoering
@@ -195,11 +190,3 @@ public class RetrieveParentFolderInformation {
 ```
 
 **Uitleg**:In dit voorbeeld worden de berichten in een specifieke map doorlopen en worden het onderwerp van elk bericht en informatie over de bovenliggende map weergegeven.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

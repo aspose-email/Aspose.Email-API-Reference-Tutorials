@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování příloh z e-mailu - Návod v C#
-
 
 ## Úvod do extrakce příloh z e-mailů - Návod v C# s využitím Aspose.Email pro .NET
 
@@ -122,11 +115,3 @@ Aspose.Email podporuje .NET Framework a .NET Core.
 ### Kde najdu více informací o Aspose.Email?
 
 Podrobnou dokumentaci a příklady naleznete v [Dokumentace k Aspose.Email](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

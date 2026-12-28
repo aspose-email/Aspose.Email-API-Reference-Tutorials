@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να υλοποιήσετε ένα πρόγραμμα-πελάτη POP3 σε .NET χρησιμοποιώντας το Aspose.Email
 
 ## Εισαγωγή
@@ -178,11 +173,3 @@ finally
    - Ναι, απλώς ενημερώστε το `host` μεταβλητή που να ταιριάζει με τη διεύθυνση διακομιστή POP3 του παρόχου σας.
 4. **Ποια μέτρα ασφαλείας πρέπει να λάβω υπόψη όταν χρησιμοποιώ το Aspose.Email για την ανάκτηση email;**
    - Να διασφαλίζετε πάντα ασφαλείς συνδέσεις και να χειρίζεστε ευαίσθητα δεδομένα, όπως κωδικούς πρόσβασης, με υπευθυνότητα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

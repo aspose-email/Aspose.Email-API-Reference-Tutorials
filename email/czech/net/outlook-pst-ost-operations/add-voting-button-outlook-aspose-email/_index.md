@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přidání hlasovacích tlačítek do e-mailů Outlooku pomocí Aspose.Email .NET
 
 ## Zavedení
@@ -165,11 +160,3 @@ Další informace a nástroje naleznete na adrese:
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
 
 S těmito zdroji a novými dovednostmi jste dobře vybaveni k vylepšení své e-mailové komunikace pomocí Aspose.Email pro .NET. Přeji vám hodně štěstí při programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

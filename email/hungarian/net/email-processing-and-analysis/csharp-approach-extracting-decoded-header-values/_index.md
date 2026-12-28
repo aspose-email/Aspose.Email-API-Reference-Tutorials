@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# megközelítés - Dekódolt fejlécértékek kinyerése
-
 
 Ebben az oktatóanyagban végigvezetünk az Aspose.Email for .NET használatán, amellyel dekódolt fejlécértékeket lehet kinyerni e-mail üzenetekből. Az Aspose.Email for .NET egy robusztus függvénytár, amely lehetővé teszi a fejlesztők számára, hogy az e-mail üzenetek különböző aspektusaival dolgozzanak, beleértve az e-mail fejlécek olvasását és kezelését.
 
@@ -85,11 +78,3 @@ Az Aspose.Email for .NET egy kereskedelmi célú könyvtár. A funkcióit a köv
 ## Következtetés
 
 Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.Email for .NET eszközt dekódolt fejlécértékek kinyerésére e-mail üzenetekből. Az Aspose.Email for .NET átfogó eszközkészletet biztosít, amely lehetővé teszi a fejlesztők számára, hogy hatékonyan dolgozzanak az e-mail üzenetekkel, beleértve a fejlécek kezelését is.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

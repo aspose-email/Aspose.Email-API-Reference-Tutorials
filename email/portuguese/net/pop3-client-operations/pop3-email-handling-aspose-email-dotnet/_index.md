@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o manuseio de e-mail POP3 com Aspose.Email para .NET: um guia completo
 
 ## Introdução
@@ -192,11 +187,3 @@ Sinta-se à vontade para entrar em contato com o [Fórum de suporte Aspose](http
 - [Baixe o Aspose.Email para .NET](https://releases.aspose.com/email/net/)
 - [Comprar uma licença](https://purchase.aspose.com/buy)
 - [Opções de teste gratuito e licença temporária](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

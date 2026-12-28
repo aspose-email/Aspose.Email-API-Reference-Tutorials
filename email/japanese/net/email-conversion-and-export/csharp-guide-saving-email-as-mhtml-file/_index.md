@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ガイド - メールを MHTML ファイルとして保存する
-
 
 ## メールをMHTMLファイルとして保存する方法の紹介
 
@@ -113,11 +106,3 @@ Aspose.Email for .NETの最新バージョンは以下からダウンロード�
 ### Aspose.Email for .NET の使用にはライセンス料金がかかりますか?
 
 はい、Aspose.Emailは商用ライブラリです。ライセンスと価格に関する詳細は、 [Aspose.Email ウェブサイト](https://www。aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

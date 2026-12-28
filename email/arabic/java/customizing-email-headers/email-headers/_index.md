@@ -15,12 +15,6 @@ url: /ar/java/customizing-email-headers/email-headers/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية قراءة الرأس وإنشاء رؤوس بريد إلكتروني مخصصة باستخدام Aspose.Email
 
 ## مقدمة عن رؤوس البريد الإلكتروني
@@ -111,11 +105,3 @@ String sender = message.getHeaders().get("From");
 **آخر تحديث:** 2026-04-02  
 **تم الاختبار مع:** Aspose.Email for Java 24.11 (2024‑2026)  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

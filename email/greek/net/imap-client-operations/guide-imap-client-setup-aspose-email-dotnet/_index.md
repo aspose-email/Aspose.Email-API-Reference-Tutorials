@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πλήρης οδηγός για την υλοποίηση του Aspose.Email .NET: Ρύθμιση ενός προγράμματος-πελάτη IMAP και διαχείριση φακέλων ηλεκτρονικού ταχυδρομείου
 
 ## Εισαγωγή
@@ -168,11 +163,3 @@ foreach (ImapFolderInfo folderInfo in folderInfoCol)
 - **Δωρεάν δοκιμή**: [Δοκιμάστε το Aspose.Email δωρεάν.](https://releases.aspose.com/email/net/)
 - **Προσωρινή Άδεια**: [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη μέσω email από την Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

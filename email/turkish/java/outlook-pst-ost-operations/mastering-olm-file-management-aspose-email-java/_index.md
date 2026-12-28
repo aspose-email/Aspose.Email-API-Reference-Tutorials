@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java ile OLM Dosya Yönetiminde Ustalaşma: Kapsamlı Bir Kılavuz
 
 Java uygulamalarında e-posta yönetimi için güçlü bir araç olan Aspose.Email for Java'yı kullanarak Outlook'un Çevrimdışı Depolama Dosyalarını (OLM) yönetme sürecini sorunsuz bir şekilde keşfedin.
@@ -193,11 +188,3 @@ Becerilerinizi uygulamaya koymaya hazır mısınız? Daha derinlemesine dalın [
 - [Ücretsiz Deneme Sürümü](https://releases.aspose.com/email/java/)
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Send Secure Emails in .NET Using Aspose.Email: An SSL SMTP Client Guide
 
 ## Introduction
@@ -193,11 +188,3 @@ Certainly! You can configure and loop through a list of recipients or messages t
 - **Support Forum:** [Aspose Email Support](https://forum.aspose.com/c/email/10)
 
 Embark on your secure email journey with Aspose.Email for .NET today and enhance the security of your applications!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

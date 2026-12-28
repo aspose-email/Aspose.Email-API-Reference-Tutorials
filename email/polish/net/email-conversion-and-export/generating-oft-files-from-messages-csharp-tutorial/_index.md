@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generowanie plików OFT z wiadomości — samouczek C#
-
 
 ## Wprowadzenie do generowania plików OFT
 
@@ -122,11 +115,3 @@ Oczywiście! Możesz zdefiniować własne symbole zastępcze w szablonie i zast�
 ### Jak mogę mieć pewność, że wygenerowane przeze mnie wiadomości e-mail nie trafią do folderu ze spamem u odbiorcy?
 
 Aby uniknąć oznaczania wiadomości e-mail jako spam, należy przestrzegać najlepszych praktyk dostarczalności wiadomości e-mail. Stosuj legalne praktyki wysyłania, unikaj nadmiernej liczby linków i dołącz właściwe informacje o nadawcy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

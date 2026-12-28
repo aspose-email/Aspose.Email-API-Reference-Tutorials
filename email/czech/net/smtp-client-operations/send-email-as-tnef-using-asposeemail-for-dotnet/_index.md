@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odesílat e-maily jako TNEF pomocí Aspose.Email pro .NET: Průvodce pro vývojáře
 
 ## Zavedení
@@ -184,11 +179,3 @@ Nyní jste zvládli odesílání e-mailů ve formátu TNEF pomocí Aspose.Email 
 - **Dočasná licence**Získejte dočasnou licenci prostřednictvím [Stránka s dočasnou licencí společnosti Aspose](https://purchase.aspose.com/temporary-license/)
 
 Jste připraveni to vyzkoušet? Implementace tohoto řešení ve vašich projektech zlepší způsob, jakým zpracováváte e-mailovou komunikaci, a zajistí, že bohatý obsah bude doručován přesně a efektivně.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

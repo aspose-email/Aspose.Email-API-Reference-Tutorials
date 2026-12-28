@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan konfiguráljunk egy SMTP klienst többkapcsolatos e-mail küldéshez az Aspose.Email for .NET segítségével?
 
 ## Bevezetés
@@ -189,11 +184,3 @@ Készen állsz arra, hogy új tudásodat a gyakorlatban is alkalmazd? Merülj el
    - Több kapcsolat lerövidítheti a nagy mennyiségű e-mail küldéséhez szükséges időt az egyidejű küldések lehetővé tételével.
 2. **Használhatom az Aspose.Emailt .NET-en kívüli alkalmazásokhoz?**
    - Igen, az Aspose Java, C++ és más platformokhoz kínál könyvtárakat, amelyek mindegyike hasonló funkciókkal rendelkezik.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

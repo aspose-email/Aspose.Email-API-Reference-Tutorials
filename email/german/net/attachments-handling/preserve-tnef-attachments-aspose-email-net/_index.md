@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # TNEF-Anhänge mit Aspose.Email für .NET aufbewahren: Eine vollständige Anleitung
 
 Stehen Sie vor Herausforderungen bei der Wahrung der Integrität von TNEF-Anhängen während der E-Mail-Konvertierung? Viele Entwickler kämpfen mit beschädigten oder unvollständigen Dateien aufgrund verlorener Originalgrenzen. Diese Anleitung zeigt Ihnen, wie Sie mit Aspose.Email für .NET diese wichtigen Anhangsgrenzen nahtlos erhalten.
@@ -147,11 +142,3 @@ Bereit für die Umsetzung? Probieren Sie diese Lösungen aus und überzeugen Sie
 - **Unterstützung**: [Aspose E-Mail-Forum](https://forum.aspose.com/c/email/10)
 
 Wir hoffen, dass dieser Leitfaden Ihnen hilft, TNEF-Anhänge in Ihren .NET-Projekten mit Aspose.Email effektiv zu verwalten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

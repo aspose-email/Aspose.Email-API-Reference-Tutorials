@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email for .NET을 사용한 이메일 첨부 파일 처리 마스터하기
 
 ## 소개
@@ -54,12 +48,3 @@ C#과 Aspose.Email for .NET을 사용하여 MSG 파일에서 내장된 첨부 �
 Aspose.Email for .NET을 사용하여 내장된 MSG 형식을 유지하는 방법을 알아보세요. 소스 코드가 포함된 단계별 가이드입니다.
 ### [메시지를 읽을 때 TNEF 첨부 파일 보존 - C# 접근 방식](./preserving-tnef-attachments-when-reading-messages-csharp-approach/)
 소스 코드가 포함된 단계별 가이드를 통해 Aspose.Email for .NET을 사용하여 TNEF 첨부 파일을 보존하는 방법을 알아보세요.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

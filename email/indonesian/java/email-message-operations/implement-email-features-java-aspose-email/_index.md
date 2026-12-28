@@ -53,11 +53,6 @@ url: /id/java/email-message-operations/implement-email-features-java-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengirim Email di Java Menggunakan Aspose.Email
 
 ## Pendahuluan
@@ -208,12 +203,3 @@ A: Verifikasi aturan firewall jaringan, pastikan port SMTP dapat diakses, dan pe
 - [Menguasai Aspose.Email untuk Java: Panduan Komprehensif Otomatisasi Email dan Operasi Klien SMTP](/email/java/smtp-client-operations/aspose-email-java-automation-guide/)
 - [Kirim Email melalui Exchange Server Menggunakan Aspose.Email untuk Java: Panduan Komprehensif](/email/java/exchange-server-integration/send-emails-exchange-server-aspose-java/)
 - [Kirim Email dengan Opsi Voting menggunakan Aspose.Email untuk Java: Panduan Komprehensif](/email/java/smtp-client-operations/send-emails-voting-options-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

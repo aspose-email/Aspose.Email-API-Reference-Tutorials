@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementacja przypomnień o spotkaniach w .NET z Aspose.Email: Kompletny przewodnik
 
 **Wstęp**
@@ -217,11 +212,3 @@ Optymalizacja wydajności jest kluczowa podczas pracy z przypomnieniami w środo
 ## Wniosek
 
 Dzięki Aspose.Email dla .NET możesz ulepszyć swoje aplikacje o dynamiczne funkcje przypominania. Niezależnie od tego, czy są to alerty audio, powiadomienia e-mail czy wyzwalacze proceduralne, te funkcje pomagają zapewnić, że żadne spotkanie nie zostanie pominięte. Poznaj je dalej, integrując je z szerszymi systemami, aby poprawić wydajność i niezawodność przepływu pracy.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

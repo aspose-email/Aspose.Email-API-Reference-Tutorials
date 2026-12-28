@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange-distributielijsten beheren met Aspose.Email voor .NET
 
 In de snelle digitale wereld van vandaag is het effectief beheren van e-maildistributielijsten cruciaal voor organisaties die afhankelijk zijn van communicatietools zoals Microsoft Exchange Server. Of u nu een IT-professional bent of een ontwikkelaar die uw workflow wilt stroomlijnen, de integratie van Aspose.Email voor .NET kan dit proces aanzienlijk vereenvoudigen. Deze uitgebreide handleiding begeleidt u bij het verbinden met een Exchange-server, het maken en configureren van distributielijsten en het beheren van de leden ervan met Aspose.Email voor .NET.
@@ -187,11 +182,3 @@ Klaar om er dieper op in te gaan? Probeer deze oplossing vandaag nog in een test
 - **Aankoop**: Overweeg de aanschaf van een licentie voor langdurig gebruik op [Aspose Aankoop](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: Begin met een proefperiode van 30 dagen vanaf [Aspose gratis proefperiode](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie**: Vraag een tijdelijke vergunning aan bij [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

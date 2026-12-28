@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で新しいメールメッセージを作成する
-
 
 C#アプリケーションにプログラムによるメール送信機能を追加して強化したいとお考えですか？Aspose.Email for .NETを使えば、メール機能をアプリケーションにシームレスに統合できます。このステップバイステップガイドでは、Aspose.Email for .NETを使って新しいメールメッセージを作成する手順を、ソースコード例とともに解説します。
 
@@ -131,11 +124,3 @@ catch (Exception ex)
    包括的なドキュメントとコード例については、 [Aspose.Email API リファレンス](https://reference。aspose.com/email/net/).
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

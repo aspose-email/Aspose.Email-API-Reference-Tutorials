@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menerapkan Template Email dengan Aspose.Email
-
 
 ## Perkenalan
 
@@ -130,12 +123,3 @@ public class EmailTemplate {
 
 ### 6. Apakah ada praktik terbaik untuk merancang templat email yang efektif?
    - Ya, ada praktik terbaik untuk desain templat email, termasuk desain responsif, menghindari gambar yang berlebihan, dan mengoptimalkan untuk berbagai klien email. Pertimbangkan hal ini saat membuat templat.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

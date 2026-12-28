@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 載入和顯示電子郵件附件
 
 ## 介紹
@@ -136,11 +131,3 @@ foreach (Attachment attachment in message.Attachments)
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 探索這些資源，進一步提升您使用 Aspose.Email for .NET 的知識與能力。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

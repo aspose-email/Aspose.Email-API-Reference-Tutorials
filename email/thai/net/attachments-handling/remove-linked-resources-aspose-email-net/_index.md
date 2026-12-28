@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการลบทรัพยากรที่เชื่อมโยงออกจากเนื้อหาข้อความอีเมลโดยใช้ Aspose.Email .NET
 
 ## การแนะนำ
@@ -34,7 +29,6 @@
 ### ไลบรารีและเวอร์ชันที่จำเป็น
 - **Aspose.Email สำหรับ .NET**:ขอแนะนำเวอร์ชัน 21.11 ขึ้นไป
   
-
 ### ข้อกำหนดการตั้งค่าสภาพแวดล้อม
 - สภาพแวดล้อมการพัฒนาที่มีการติดตั้ง .NET (เช่น Visual Studio)
 - ความรู้พื้นฐานในการเขียนโปรแกรม C#
@@ -146,11 +140,3 @@ foreach (var attachment in mailMessage.Attachments)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 เราหวังว่าบทช่วยสอนนี้จะเป็นประโยชน์ อย่าลังเลที่จะอ่านทรัพยากรและเอกสารเพื่อดูคำแนะนำโดยละเอียดเพิ่มเติมเกี่ยวกับการใช้ Aspose.Email กับ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

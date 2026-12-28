@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء جهة اتصال في Outlook باستخدام Aspose.Email لـ Java: دليل شامل
 
 ## مقدمة
@@ -160,11 +155,3 @@ A4: يزيل الترخيص المؤقت القيود الموجودة في إص
 - **شراء**:لشراء ترخيص، قم بزيارة [صفحة شراء Aspose](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية وترخيص مؤقت**:جرب الميزات ذات الوظائف المحدودة عبر [نسخة تجريبية مجانية](https://releases.aspose.com/email/java/) أو الحصول على ترخيص مؤقت في [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:لأي استفسارات، قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

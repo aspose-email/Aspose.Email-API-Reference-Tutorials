@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kết nối và cấu hình máy khách IMAP bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -178,11 +173,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách kết nối v
 - Tài liệu: [Tài liệu Aspose Email .NET](https://reference.aspose.com/email/net/)
 - Tải xuống: [Tải xuống bản phát hành mới nhất](https://releases.aspose.com/email/net/)
 - Mua: [Mua Aspose.Email](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

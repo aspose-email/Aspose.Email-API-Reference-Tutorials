@@ -7,17 +7,9 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email에서 IMAP 프로토콜 사용
 
-
 이 종합 가이드에서는 Aspose.Email for Java에서 IMAP(인터넷 메시지 액세스 프로토콜)을 사용하는 방법을 안내해 드립니다. IMAP은 메일 서버에서 이메일 메시지에 액세스하고 관리하는 데 널리 사용되는 프로토콜입니다. Aspose.Email for Java를 사용하면 IMAP 기능을 Java 애플리케이션에 쉽게 통합할 수 있습니다. 시작해 볼까요!
-
 
 ## 1. IMAP 프로토콜 소개
 
@@ -190,11 +182,3 @@ Aspose.Email for Java에서 IMAP 프로토콜을 사용하는 방법을 알아�
    Java API 문서에 대한 Aspose.Email을 방문하세요. [https://reference.aspose.com/email/java/](https://reference.aspose.com/email/java/) 포괄적인 가이드, API 참조, 코드 샘플을 확인하세요.
 
 이제 Aspose.Email for Java에서 IMAP 프로토콜을 사용하는 방법을 확실히 이해했으므로, 특정 요구 사항에 맞는 강력한 이메일 관리 솔루션을 구축할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

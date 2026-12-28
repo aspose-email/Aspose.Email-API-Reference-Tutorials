@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการโหลดและแสดงไฟล์แนบอีเมลโดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -136,11 +131,3 @@ foreach (Attachment attachment in message.Attachments)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มพูนความรู้และความสามารถของคุณด้วย Aspose.Email สำหรับ .NET เขียนโค้ดอย่างมีความสุข!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

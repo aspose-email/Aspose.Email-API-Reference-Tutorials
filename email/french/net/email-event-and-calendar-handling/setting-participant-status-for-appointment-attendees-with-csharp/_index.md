@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Définition du statut des participants aux rendez-vous avec C#
-
 
 ## Introduction à Aspose.Email pour .NET
 
@@ -117,11 +110,3 @@ Oui, vous pouvez facilement intégrer les fonctionnalités décrites dans ce gui
 ### Où puis-je trouver plus de documentation et de ressources ?
 
 Pour une documentation et des ressources plus détaillées, reportez-vous à la documentation Aspose.Email pour .NET : [Documentation Aspose.Email pour .NET](https://reference.aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

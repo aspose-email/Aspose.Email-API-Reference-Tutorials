@@ -88,11 +88,6 @@ url: /es/java/calendar-appointments/aspose-email-java-outlook-follow-up-flags/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Configurar bandera de Outlook Java usando Aspose.Email para Java
 
 ## Introducción
@@ -314,17 +309,8 @@ R: Recorre tu colección de mensajes y llama a `FollowUpManager.clearFlag` en ca
 **Probado con:** Aspose.Email for Java 25.4 (JDK 16)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriales relacionados
 
 - [Gestionar categorías de Outlook con Aspose.Email para Java - Guía completa](/email/java/calendar-appointments/manage-outlook-categories-aspose-email-java/)
 - [Crear notas de Outlook en Java con Aspose.Email – Guía completa](/email/java/calendar-appointments/create-customize-outlook-notes-aspose-email-java/)
 - [Crear tareas en Microsoft Exchange usando Aspose.Email para Java: Guía completa](/email/java/exchange-server-integration/create-tasks-exchange-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

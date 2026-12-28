@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การเชื่อมต่อ Exchange Server ด้วย Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -78,11 +73,3 @@ public static void ConnectToExchangeServer()
     // สร้างอินสแตนซ์ของ ExchangeClient พร้อมด้วยข้อมูลประจำตัวและ URI
     ExchangeClient client = new ExchangeClient("http://ex07sp1/exchange/ผู้ดูแลระบบ\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

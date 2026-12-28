@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # A Google OAuth hitelesítés elsajátítása és a Gmail naptárak kezelése az Aspose.Email for .NET segítségével
 
 ## Bevezetés
@@ -176,11 +171,3 @@ Mi a következő lépés? Fedezze fel a további funkciókat a következőben: [
 - **Támogatás**: [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
 
 Ezzel a tudással most már felkészült vagy arra, hogy az Aspose.Email for .NET összes lehetőségét kihasználd a projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

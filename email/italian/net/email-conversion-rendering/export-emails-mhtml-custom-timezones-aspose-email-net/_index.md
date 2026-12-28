@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come esportare email in MHTML con fusi orari personalizzati utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -163,11 +158,3 @@ A5: Controllare i percorsi dei file, assicurarsi che i formati EML siano validi 
 - **Prova gratuita:** [Per iniziare](https://releases.aspose.com/email/net/)
 - **Licenza temporanea:** [Fai domanda qui](https://purchase.aspose.com/temporary-license/)
 - **Forum di supporto:** [Supporto e-mail Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Lisensi Aspose.Email di Java
 
 ## Perkenalan
@@ -171,11 +166,3 @@ A5: Kunjungi [Dokumentasi Aspose](https://reference.aspose.com/email/java/) untu
 - **Uji Coba Gratis**:Coba fitur dengan [versi uji coba gratis](https://releases.aspose.com/email/java/).
 - **Lisensi Sementara**: Ajukan permohonan lisensi sementara pada [Situs web Aspose](https://purchase.aspose.com/temporary-license/).
 - **Mendukung**: Dapatkan bantuan dari forum dukungan Aspose atau dokumentasi jika Anda mengalami masalah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

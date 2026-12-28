@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisera årliga återkommande uppgifter med Aspose.Email för .NET
 
 Att automatisera årliga uppgifter kan spara tid och förhindra missade deadlines. I den här handledningen lär du dig hur du konfigurerar en årlig återkommande uppgift med Aspose.Email för .NET.
@@ -169,11 +164,3 @@ Utforska ytterligare funktioner i Aspose.Email eller försök att integrera med 
 - [Supportforum](https://forum.aspose.com/c/email/10)
 
 Den här omfattande guiden bör hjälpa dig att effektivt konfigurera en årligt återkommande uppgift med Aspose.Email för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

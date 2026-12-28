@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Panduan C# - Memeriksa Pesan untuk Enkripsi
-
 
 Di era digital saat ini, memastikan keamanan informasi sensitif adalah hal yang terpenting. Enkripsi memainkan peran penting dalam menjaga data dari mata-mata yang mengintip. Jika Anda seorang pengembang .NET yang bekerja dengan komunikasi email, Anda akan senang mengetahui bahwa Aspose.Email menyediakan alat yang hebat untuk memfasilitasi enkripsi pesan. Dalam panduan ini, kami akan memandu Anda melalui proses langkah demi langkah untuk memeriksa pesan untuk enkripsi menggunakan Aspose.Email untuk .NET. Jadi, mari kita mulai!
 
@@ -164,11 +157,3 @@ Ya, Aspose.Email memungkinkan Anda mengenkripsi secara selektif bagian tertentu 
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Email untuk .NET?
 
 Untuk informasi lebih rinci, contoh, dan dokumentasi, kunjungi [Dokumentasi Aspose.Email untuk .NET](https://reference.aspose.com/email/net) halaman.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

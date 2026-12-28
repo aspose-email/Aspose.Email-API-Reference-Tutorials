@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 將 EML 轉換為 MHT 時的自訂字體
 
 將電子郵件從 EML 格式轉換為 MHT 格式時，自訂字體可以增強顯示效果並保持品牌形象的一致性。本指南示範如何使用 Aspose.Email for .NET 套用自訂字體樣式。
@@ -131,11 +126,3 @@ message.Save(outputFile, mhtSaveOptions);
 - **購買和許可**： [Aspose.購買頁面](https://purchase.aspose.com/buy)
 - **免費試用**： [免費試用 Aspose](https://releases.aspose.com/email/net/)
 - **支援論壇**： [Aspose 電子郵件支持](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

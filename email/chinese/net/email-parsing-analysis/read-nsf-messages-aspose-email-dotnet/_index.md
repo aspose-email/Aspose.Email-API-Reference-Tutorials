@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 NSF 消息访问
 
 您在访问或管理 Novell GroupWise (NSF) 文件时是否面临挑战？无论是数据迁移、备份还是系统集成，如果没有合适的工具，访问这些文件可能是一项艰巨的任务。本指南将介绍一种有效的解决方案，使用 **Aspose.Email for .NET**—一个强大的库，可简化各种电子邮件格式（包括 NSF 文件）的处理。
@@ -156,11 +151,3 @@ foreach (MailMessage eml in nsf.EnumerateMessages())
 - [免费试用](https://releases.aspose.com/email/net/)
 - [临时许可证申请](https://purchase.aspose.com/temporary-license/)
 - [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

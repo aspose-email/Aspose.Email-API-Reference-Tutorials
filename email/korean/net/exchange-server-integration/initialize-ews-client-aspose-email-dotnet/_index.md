@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용하여 통합 메시징 구성을 초기화하고 검색하는 방법
 
 ## 소개
@@ -169,11 +164,3 @@ Aspose.Email이 제공하는 기능에 대해 더 자세히 알아보려면 광�
 - **지원하다**: [Aspose 이메일 포럼](https://forum.aspose.com/c/email/10)
 
 오늘부터 이러한 기능 구현을 시작하고 애플리케이션에서 이메일 통합의 모든 잠재력을 활용해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

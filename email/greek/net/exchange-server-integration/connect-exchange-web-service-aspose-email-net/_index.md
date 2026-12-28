@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Σύνδεση στην υπηρεσία Exchange Web Service με το Aspose.Email για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -194,11 +189,3 @@ client.Dispose();
    - Χρησιμοποιήστε μαζική επεξεργασία και ασύγχρονες λειτουργίες.
 3. **Μπορώ να συνδεθώ σε διαφορετικές εκδόσεις του Exchange Server;**
    - Ναι, το Aspose.Email υποστηρίζει διάφορες εκδόσεις διακομιστή Exchange μέσω του EWS.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment ajouter des rappels audio aux événements du calendrier avec Aspose.Email .NET
 
 Vous manquez des réunions ou des échéances importantes parce que vos calendriers numériques ne sont pas assez efficaces ? Avec l'essor du télétravail et de la planification numérique, il est facile d'oublier des événements cruciaux sans rappels appropriés. Ce tutoriel vous montrera comment enrichir vos événements de calendrier avec des rappels audio grâce à Aspose.Email pour .NET.
@@ -166,11 +161,3 @@ R : Commencez par un essai gratuit. Pour une utilisation prolongée, pensez à 
 - **Forum d'assistance**: [Assistance par e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 En suivant ce guide, vous aurez les connaissances nécessaires pour intégrer des rappels audio à vos événements de calendrier avec Aspose.Email pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

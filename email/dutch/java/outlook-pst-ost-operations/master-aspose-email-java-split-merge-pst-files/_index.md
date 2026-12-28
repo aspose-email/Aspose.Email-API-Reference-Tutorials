@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java onder de knie krijgen: PST-bestanden splitsen en samenvoegen voor efficiënt e-mailbeheer
 
 ## Invoering
@@ -225,11 +220,3 @@ Ontdek de meer geavanceerde functies van Aspose.Email en overweeg de integratie 
 ## FAQ-sectie
 **V1: Hoe zorg ik ervoor dat de samengevoegde PST niet beschadigd raakt?**
 A1: Valideer altijd de bron-PST-bestanden voordat u ze samenvoegt. Gebruik de validatietools van Aspose.Email om te controleren op fouten of corruptie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

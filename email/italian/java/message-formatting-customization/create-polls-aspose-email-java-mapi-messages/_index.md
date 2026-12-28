@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare sondaggi interattivi nelle e-mail utilizzando Aspose.Email Java e messaggi MAPI
 
 ## Introduzione
@@ -184,11 +179,3 @@ Pronti a migliorare le vostre email? Iniziate a implementare queste potenti funz
 - **Forum di supporto e comunità**: [Supporto e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Sfruttando Aspose.Email per Java, puoi creare comunicazioni email interattive e coinvolgenti che generano risultati. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

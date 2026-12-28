@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące formatowania i dostosowywania wiadomości e-mail dla Aspose.Email Java
 
 Opanuj formatowanie treści wiadomości e-mail dzięki naszym szczegółowym samouczkom Aspose.Email Java. Te przewodniki krok po kroku pokazują, jak tworzyć bogato sformatowane wiadomości e-mail w formacie HTML, ustawiać alternatywną treść tekstową, manipulować nagłówkami wiadomości e-mail i dostosowywać wygląd wiadomości. Każdy samouczek zawiera działające przykłady kodu Java, uwagi dotyczące implementacji i najlepsze praktyki, które pomogą Ci tworzyć aplikacje generujące profesjonalnie wyglądające wiadomości e-mail z odpowiednim formatowaniem i dostosowywaniem.
@@ -54,11 +49,3 @@ Dowiedz się, jak skutecznie zapisywać szablony wiadomości e-mail za pomocą A
 - [Forum e-mailowe Aspose](https://forum.aspose.com/c/email)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

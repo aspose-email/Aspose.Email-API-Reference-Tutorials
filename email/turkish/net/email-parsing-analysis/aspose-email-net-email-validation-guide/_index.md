@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak E-posta Adreslerini Doğrulama: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -162,11 +157,3 @@ Bunu uygulamaya koymaya hazır mısınız? Bugün basit bir uygulamayı deneyere
 - **Destek**: [Aspose E-posta Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kılavuz, Aspose.Email kullanarak .NET uygulamalarınızda e-posta doğrulamasını etkili bir şekilde uygulamanız ve kullanmanız için gereken araçları sağlar. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

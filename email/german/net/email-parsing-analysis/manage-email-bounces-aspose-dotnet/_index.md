@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Effizientes Verwalten von E-Mail-Bounces mit Aspose.Email für .NET
 
 ## Einführung
@@ -172,11 +167,3 @@ A: Ja, Sie können den Prozess automatisieren, indem Sie Aspose.Email in Ihre Sy
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
 
 Wir hoffen, dieses Tutorial war hilfreich für Sie. Beginnen Sie noch heute mit der Implementierung von Aspose.Email für .NET und übernehmen Sie die Kontrolle über Ihren E-Mail-Verwaltungsprozess!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

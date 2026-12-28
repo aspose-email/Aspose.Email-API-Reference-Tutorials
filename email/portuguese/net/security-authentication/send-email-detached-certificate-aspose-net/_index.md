@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como enviar e-mails com certificados separados usando Aspose.Email para .NET
 
 ## Introdução
@@ -167,11 +162,3 @@ Os próximos passos podem incluir explorar recursos adicionais do Aspose.Email o
 - **Teste gratuito:** https://releases.aspose.com/email/net/
 - **Licença temporária:** https://purchase.aspose.com/temporary-license/
 - **Fórum de suporte:** https://forum.aspose.com/c/email/10
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

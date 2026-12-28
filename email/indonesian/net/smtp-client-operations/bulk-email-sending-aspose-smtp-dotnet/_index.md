@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengirim Email Massal Menggunakan Aspose.Email dan SMTP di C#
 
 Mengirim email massal secara efisien dapat menjadi pengubah permainan bagi bisnis, pemasar, dan pengembang. Baik Anda menjangkau pelanggan, mengirim buletin, atau mengelola komunikasi dalam skala besar, alat yang tepat dapat membuat semua perbedaan. Tutorial ini akan memandu Anda menggunakan Aspose.Email untuk .NET untuk mengirim beberapa email secara massal dengan klien SMTP.
@@ -199,11 +194,3 @@ Tentu saja. Aspose.Email kompatibel dengan berbagai lingkungan .NET, termasuk Az
 - **Forum Dukungan**: [Dukungan Email Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan mengikuti tutorial ini, Anda kini siap menerapkan solusi email massal yang tangguh menggunakan Aspose.Email for .NET. Selamat berkirim email!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

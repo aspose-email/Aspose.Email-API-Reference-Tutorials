@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Kullanarak Java'da SMTP ve Randevu Otomasyonu Nasıl Uygulanır
 
 ## giriiş
@@ -234,11 +229,3 @@ Bu özellikleri uygulayabileceğiniz birkaç gerçek dünya kullanım örneği �
 3. **İK Yazılım Çözümleri**:Mülakatlar veya performans değerlendirmeleri için otomatik randevu ayarlama özelliğiyle İK araçlarını geliştirin.
 
 Aspose.Email for Java'yı kullanarak uygulamalarınızda e-posta iletişimini ve randevu yönetimini kolaylaştırabilir, böylece daha verimli iş akışlarına ve gelişmiş üretkenliğe ulaşabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

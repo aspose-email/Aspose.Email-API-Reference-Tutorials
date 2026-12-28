@@ -77,10 +77,6 @@ url: /el/java/configuring-smtp-servers/customizing-smtp-headers-and-footers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να προσθέσετε υποσέλιδο και να προσαρμόσετε τις κεφαλίδες SMTP σε Java
 
 ## Εισαγωγή
@@ -218,10 +214,3 @@ A: Χρησιμοποιήστε τις ρυθμίσεις SMTP που παρέχ
 - [Πώς να προσθέσετε κεφαλίδες σε email Java με Aspose.Email](/email/java/customizing-email-headers/)
 - [Πώς να στέλνετε email χρησιμοποιώντας Aspose.Email σε Java: Ένας ολοκληρωμένος οδηγός για λειτουργίες πελάτη SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [Δημιουργία και διαμόρφωση μηνύματος email Aspose Email Java](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

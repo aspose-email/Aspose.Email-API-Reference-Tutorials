@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Email Java: настройка пользовательских заголовков электронной почты и отправка писем через SMTP
 
 ## Введение
@@ -102,11 +97,3 @@ message.setSubject("test mail");
 // Добавить пользовательский заголовок
 message.getHeaders().add("secret-header\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

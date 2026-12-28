@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o gerenciamento de e-mail com Aspose.Email para .NET: Carregar e verificar e-mails devolvidos e configurar POP3
 
 ## Introdução
@@ -191,11 +186,3 @@ O Aspose.Email suporta vários formatos de dados e protocolos, facilitando a int
 - **Comprar:** [Compre Aspose.Email](https://purchase.aspose.com/buy)
 - **Teste gratuito:** [Experimente o Aspose Email gratuitamente](https://releases.aspose.com/email/net/)
 - **Licença temporária:** [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 在电子邮件中插入自定义标题：综合教程
 
 ## 介绍
@@ -176,11 +171,3 @@ eml.Save(outputDir + "/Updated-MessageHeaders_out.eml");
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 本指南将为您提供使用 Aspose.Email for .NET 有效管理电子邮件自定义标头所需的所有工具和知识。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

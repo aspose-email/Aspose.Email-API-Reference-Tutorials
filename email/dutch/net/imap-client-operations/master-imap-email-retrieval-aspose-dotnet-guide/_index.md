@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP-e-mail ophalen onder de knie krijgen met Aspose.Email .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -171,11 +166,3 @@ A5: Haal alleen de noodzakelijke gegevens op, gebruik filters om de resultaten t
 - **Ondersteuningsforum**: [Aspose E-mailondersteuning](https://forum.aspose.com/c/email/10) 
 
 Met deze hulpmiddelen bent u goed toegerust om Aspose.Email te gebruiken voor uw .NET-projecten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

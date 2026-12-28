@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wdrożyć klienta SMTP Bind ze specyficznym adresem IP przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -160,11 +155,3 @@ tym samouczku dowiedziałeś się, jak skonfigurować klienta SMTP ze szczególn
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
 
 Postępując zgodnie z tym przewodnikiem, możesz pewnie zaimplementować klienta SMTP bind ze specyficznym adresem IP, używając Aspose.Email dla .NET w swoich aplikacjach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

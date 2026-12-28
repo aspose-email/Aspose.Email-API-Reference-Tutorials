@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 擷取 IMAP 功能：逐步指南
 
 ## 介紹
@@ -139,11 +134,3 @@ foreach (string getCap in getCapabilities)
 - [免費試用和臨時許可證](https://releases.aspose.com/email/net/)
 
 如需進一步協助，請聯絡 Aspose 支援論壇 [Aspose 論壇](https://forum.aspose.com/c/email/10).祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

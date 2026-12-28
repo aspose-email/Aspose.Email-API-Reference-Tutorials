@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So verbinden und löschen Sie IMAP-Ordner mit Aspose.Email für .NET
 
 ## Einführung
@@ -164,11 +159,3 @@ Für weitere Erkundungen tauchen Sie ein in die [Aspose-Dokumentation](https://r
 - **Kostenlose Testversion**: [Kostenlose Testversion starten](https://releases.aspose.com/email/net/)
 - **Temporäre Lizenz**: [Beantragung einer temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - **Unterstützung**: [Aspose Support Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

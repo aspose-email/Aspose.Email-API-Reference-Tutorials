@@ -69,11 +69,6 @@ url: /it/java/exchange-server-integration/aspose-email-java-ews-client-user-mana
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la gestione della posta elettronica: Aspose.Email Java per client EWS, utente e impersonificazione
 
 ## Introduzione
@@ -252,12 +247,3 @@ Per mantenere l'applicazione reattiva quando si gestiscono grandi cassette posta
 - [Come creare un'istanza EWSClient usando Aspose.Email per Java: Guida all'integrazione con Exchange Server](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Come connettersi a Microsoft Exchange Server usando Aspose.Email per Java e EWS](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-ews-java/)
 - [Automatizzare la gestione della posta elettronica con Aspose.Email e Java EWS Client: Guida completa](/email/java/exchange-server-integration/aspose-email-java-ews-client-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

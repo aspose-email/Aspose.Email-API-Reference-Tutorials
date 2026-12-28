@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Detekce přílohy nebo vložené zprávy - Průvodce C#
-
 
 ## Úvod do detekce příloh nebo vložených zpráv - Průvodce C#
 
@@ -114,11 +107,3 @@ Měli byste implementovat správné mechanismy pro zpracování chyb pomocí blo
 ### Mohu si přizpůsobit zpracování příloh a vložených zpráv?
 
 Zpracování příloh a vložených zpráv si samozřejmě můžete přizpůsobit potřebám vaší konkrétní aplikace. Aspose.Email pro tento účel poskytuje flexibilní API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

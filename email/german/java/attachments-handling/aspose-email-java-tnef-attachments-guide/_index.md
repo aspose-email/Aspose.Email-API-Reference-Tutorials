@@ -79,10 +79,6 @@ url: /de/java/attachments-handling/aspose-email-java-tnef-attachments-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Meistern von add attachment to eml und convert msg to eml java mit Aspose.Email Java: Umgang mit TNEF & E‑Mail‑Anhängen  
 
 ## Schnelle Antworten
@@ -277,10 +273,3 @@ A: Absolut. Durchlaufen Sie die Dateien, wenden Sie die oben gezeigten Konvertie
     <classifier>jdk16</classifier>
 </dependency>
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách cấu hình ImapClient với Aspose.Email cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -185,11 +180,3 @@ Khám phá thêm với [Bản dùng thử miễn phí của Aspose](https://rele
 - **Dùng thử miễn phí**: Bắt đầu hành trình của bạn với bản dùng thử miễn phí tại [Bản dùng thử miễn phí của Aspose](https://releases.aspose.com/email/net/)
 
 Việc thực hiện các bước này sẽ cung cấp cho bạn nền tảng vững chắc để quản lý email trong các ứng dụng .NET bằng Aspose.Email. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

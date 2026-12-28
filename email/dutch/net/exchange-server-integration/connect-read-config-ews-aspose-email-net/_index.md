@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verbinding maken met en configuraties lezen van Exchange Web Services met Aspose.Email voor .NET
 
 ## Invoering
@@ -196,11 +191,3 @@ Door deze handleiding te volgen, hebt u geleerd hoe u verbinding kunt maken met 
 - **Aankoop**: Koop een licentie voor alle functies op hun [aankooppagina](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: Begin met experimenteren met een gratis proefversie die beschikbaar is op [Aspose-downloads](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie**Koop er een voor uitgebreidere tests op de Aspose-website
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

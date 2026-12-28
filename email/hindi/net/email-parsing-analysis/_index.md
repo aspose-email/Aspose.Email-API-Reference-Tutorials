@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java के लिए ईमेल पार्सिंग और विश्लेषण ट्यूटोरियल
 
 हमारे ईमेल पार्सिंग और विश्लेषण ट्यूटोरियल आपको दिखाते हैं कि जावा में Aspose.Email का उपयोग करके ईमेल संदेशों से मूल्यवान जानकारी कैसे निकालें। ये चरण-दर-चरण मार्गदर्शिकाएँ प्रदर्शित करती हैं कि ईमेल हेडर को कैसे पार्स करें, प्राप्तकर्ता की जानकारी निकालें, संदेश सामग्री का विश्लेषण करें, बाउंस सूचनाओं को संसाधित करें और उन्नत ईमेल इंटेलिजेंस को प्रोग्रामेटिक रूप से लागू करें। प्रत्येक ट्यूटोरियल में सामान्य ईमेल विश्लेषण परिदृश्यों के लिए व्यावहारिक जावा कोड उदाहरण शामिल हैं, जो आपको ऐसे एप्लिकेशन बनाने में मदद करते हैं जो ईमेल डेटा को प्रभावी ढंग से निकाल सकते हैं, संसाधित कर सकते हैं और उसका उपयोग कर सकते हैं।
@@ -69,11 +64,3 @@ Aspose.Email का उपयोग करके .NET अनुप्रयो�
 - [Aspose.ईमेल फोरम](https://forum.aspose.com/c/email)
 - [निःशुल्क सहायता](https://forum.aspose.com/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

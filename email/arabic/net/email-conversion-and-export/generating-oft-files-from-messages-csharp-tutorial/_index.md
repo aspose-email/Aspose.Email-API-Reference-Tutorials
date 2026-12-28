@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء ملفات OFT من الرسائل - برنامج تعليمي C#
-
 
 ## مقدمة حول إنشاء ملفات OFT
 
@@ -122,11 +115,3 @@ template.Save("path/to/generated_email.oft", SaveOptions.DefaultOft);
 ### كيف يمكنني التأكد من أن رسائل البريد الإلكتروني التي تم إنشاؤها لا تنتهي في مجلد البريد العشوائي الخاص بالمستلم؟
 
 لتجنب تصنيف رسائل البريد الإلكتروني كرسائل غير مرغوب فيها، تأكد من اتباع أفضل ممارسات توصيل البريد الإلكتروني. اتبع ممارسات إرسال سليمة، وتجنب الإفراط في الروابط، وأدرج معلومات المُرسِل الصحيحة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

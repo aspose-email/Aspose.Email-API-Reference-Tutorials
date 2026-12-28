@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet a odesílat e-maily pomocí Aspose.Email .NET: Komplexní průvodce SMTP klientem
 
 V dnešním digitálním světě je automatizace e-mailové komunikace nezbytná pro firmy i vývojáře. Efektivní zpracování e-mailů může ušetřit čas a zvýšit produktivitu. Tento tutoriál vás provede vytvářením a odesíláním e-mailů pomocí výkonných funkcí Aspose.Email .NET s nastavením SMTP klienta.
@@ -165,11 +160,3 @@ Rozhodně. Použijte `message.To.Add()` pro každou adresu příjemce.
 - **Fórum podpory**: [Podpora Aspose.Email](https://forum.aspose.com/c/email/10)
 
 Ponořte se ještě dnes do Aspose.Email pro .NET a zefektivnite své e-mailové komunikační procesy. Přejeme vám hodně štěstí při programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

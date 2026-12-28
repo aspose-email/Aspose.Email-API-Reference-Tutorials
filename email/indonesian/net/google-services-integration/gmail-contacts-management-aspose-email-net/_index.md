@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manajemen Kontak Gmail dengan Aspose.Email untuk .NET
 
 Dalam lanskap digital saat ini, manajemen kontak email yang efisien sangatlah penting, baik untuk penggunaan pribadi maupun komunikasi bisnis. Panduan lengkap ini akan memandu Anda menggunakan Aspose.Email for .NET untuk mengelola kontak Gmail Anda dengan lancar. Di akhir tutorial ini, Anda akan mahir dalam menginisialisasi helper Google OAuth, mengambil semua kontak Gmail Anda, dan menghapus kontak tertentu—semuanya dalam lingkungan .NET.
@@ -190,11 +185,3 @@ A3: Tentu saja. Gunakan `UpdateContact` metode dalam `IGmailClient` untuk mengub
 
 **Q4: Apa implikasi keamanan dari penyimpanan token OAuth?**
 A4: Simpan token akses dan penyegaran secara aman, sebaiknya dienkripsi, untuk mencegah akses tidak sah.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crear y guardar borradores de correo electrónico con Aspose.Email para .NET: guía paso a paso
 
 ## Introducción
@@ -152,11 +147,3 @@ R: Sí, puedes manipular las propiedades de los mensajes antes de convertirlos y
 - **Apoyo:** [Foro de correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
 
 ¡Da el siguiente paso hoy y comienza a implementar esta poderosa solución de gestión de correo electrónico en tus aplicaciones .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

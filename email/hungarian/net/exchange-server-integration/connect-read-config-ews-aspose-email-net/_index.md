@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange webszolgáltatások konfigurációinak csatlakoztatása és olvasása az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -196,11 +191,3 @@ Az útmutató követésével megtanulta, hogyan csatlakozhat a Microsoft Exchang
 - **Vásárlás**: Vásároljon licencet a teljes funkcionalitás eléréséhez a webhelyükön [vásárlási oldal](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**: Kezdjen kísérletezni egy ingyenes próbaverzióval, amely elérhető a következő címen: [Aspose letöltések](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély**Szerezzen be egyet az Aspose weboldaláról alaposabb teszteléshez
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

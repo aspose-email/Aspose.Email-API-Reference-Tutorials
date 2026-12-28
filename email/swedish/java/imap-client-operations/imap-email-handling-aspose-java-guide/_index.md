@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Effektiv IMAP-e-posthantering i Java med Aspose.Email: En guide till paginerad hämtning och visning
 
 ## Introduktion
@@ -166,11 +161,3 @@ Redo att testa det? Implementera det du lärt dig idag i ett testprojekt och utf
 - **Gratis provperiod**: [Aspose Gratis Testperioder](https://releases.aspose.com/email/java/)
 - **Tillfällig licens**: [Skaffa tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose-forum för support](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

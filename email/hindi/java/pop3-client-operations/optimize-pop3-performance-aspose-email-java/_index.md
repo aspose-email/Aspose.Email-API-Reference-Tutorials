@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email के साथ Java में POP3 प्रदर्शन को अनुकूलित करें: बहु-कनेक्शन बनाम एकल कनेक्शन गाइड
 
 ## परिचय
@@ -164,11 +159,3 @@ Aspose.Email for Java में मल्टी-कनेक्शन और स
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
 
 अपनी ईमेल पुनर्प्राप्ति प्रक्रियाओं को अनुकूलित करने और प्रदर्शन को बढ़ाने के लिए आज ही इन रणनीतियों को लागू करने का प्रयास करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

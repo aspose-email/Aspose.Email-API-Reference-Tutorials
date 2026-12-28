@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με την Java: Ανάγνωση αρχείων OLM με το Aspose.Email - Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -190,11 +185,3 @@ public static void processSubFolders(OlmFolder folder) {
    - Διασφαλίστε τον σωστό χειρισμό και χρήση εξαιρέσεων `try-finally` μπλοκ για την αποτελεσματική διαχείριση των πόρων.
 5. **Πώς μπορώ να ενημερώσω την έκδοση της βιβλιοθήκης στο Maven;**
    - Τροποποιήστε το `<version>` ετικέτα στο δικό σας `pom.xml` αρχείο με τον τελευταίο διαθέσιμο αριθμό έκδοσης από την Aspose's [Αποθετήριο Maven](https://repository.aspose.com/webapp/#/artifacts/browse/tree/General/repo/com/aspose).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

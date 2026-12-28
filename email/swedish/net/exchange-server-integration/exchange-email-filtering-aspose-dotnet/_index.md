@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra Skiftlägeskänslig e-postfiltrering i .NET med Aspose.Email för Exchange-servrar
 
 ## Introduktion
@@ -173,11 +168,3 @@ För att ytterligare förbättra dina färdigheter kan du utforska ytterligare f
 - **Gratis provperiod**: [Prova Aspose.Email](https://releases.aspose.com/email/net/)
 - **Tillfällig licens**: [Begär här](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose Community Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การดึงอีเมล IMAP แบบอะซิงโครนัสด้วย Aspose.Email .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -206,11 +201,3 @@ A: แม้ว่าจะไม่มีขีดจำกัดที่แ�
 - **ดาวน์โหลด**- [การเผยแพร่อีเมล Aspose](https://releases.aspose.com/email/net/)
 - **ซื้อใบอนุญาต**- [หน้าสั่งซื้อ Aspose](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**- [ทดลองใช้ Aspose ฟรี](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

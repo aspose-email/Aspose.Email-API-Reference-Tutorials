@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Erstellen einer neuen E-Mail-Nachricht in C#
-
 
 Möchten Sie Ihre C#-Anwendung um die Möglichkeit erweitern, E-Mails programmgesteuert zu versenden? Mit Aspose.Email für .NET können Sie E-Mail-Funktionen nahtlos in Ihre Anwendung integrieren. Diese Schritt-für-Schritt-Anleitung führt Sie durch die Erstellung einer neuen E-Mail-Nachricht mit Aspose.Email für .NET, inklusive Quellcodebeispielen.
 
@@ -131,11 +124,3 @@ Herzlichen Glückwunsch! Sie haben erfolgreich gelernt, wie Sie mit Aspose.Email
    Eine umfassende Dokumentation und Codebeispiele finden Sie auf der [Aspose.Email API-Referenz](https://reference.aspose.com/email/net/).
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

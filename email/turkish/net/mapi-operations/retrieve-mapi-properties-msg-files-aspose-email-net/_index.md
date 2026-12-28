@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak MSG Dosyalarından MAPI Özelliklerini Çıkarma: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -138,11 +133,3 @@ Artık, Aspose.Email for .NET kullanarak MSG dosyalarından MAPI özelliklerini 
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu çözümü projelerinize uygulamaya hazır mısınız? Belgelere göz atın ve bugün kodlamaya başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo conectarse a Exchange Server mediante EWS con Aspose.Email para Java
 
 ## Introducción
@@ -177,11 +172,3 @@ A5: Aspose.Email ofrece una amplia gama de funciones, como la gestión de calend
 - [Únase al foro de la comunidad para obtener ayuda](https://forum.aspose.com/c/email/10)
 
 Implemente su conexión a Exchange Server con confianza y considere unirse al foro de la comunidad de Aspose si tiene más preguntas. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

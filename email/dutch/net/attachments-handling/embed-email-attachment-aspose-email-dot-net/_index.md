@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een e-mail als bijlage insluiten met Aspose.Email voor .NET
 
 ## Invoering
@@ -167,11 +162,3 @@ Geïnspireerd? Probeer deze oplossingen vandaag nog in uw projecten te implement
 Ontdek deze bronnen om uw begrip te verdiepen en er het maximale uit te halen **Aspose.Email voor .NET**Als u nog vragen heeft, bezoek dan de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10) voor hulp.
 
 Door deze uitgebreide handleiding te volgen, bent u goed toegerust om e-mail embedding-functies effectief in uw applicaties te implementeren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

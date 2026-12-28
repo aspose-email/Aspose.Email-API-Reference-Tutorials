@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して Exchange Server に接続する
 ## 導入
 JavaアプリケーションをMicrosoftの堅牢なExchange Serverとシームレスに統合したいとお考えですか？この包括的なガイドは、メール管理用に設計された強力なライブラリであるAspose.Email for Javaを使用して、サーバーへの接続と操作を簡単に行う方法を説明します。このチュートリアルでは、接続の確立方法、認証情報の設定方法、そしてExchangeとのやり取りにおけるアプリケーションのパフォーマンスを最適化する方法について解説します。
@@ -133,11 +128,3 @@ A: はい、Aspose はコミュニティや公式サポートチームからサ�
 - **ダウンロード：** 最新リリースにアクセスする [Aspose メールのダウンロード](https://releases。aspose.com/email/java/).
 - **購入または無料トライアル:** 前述の各リンクにアクセスして、使用ニーズを決定します。
 - **サポート：** さらに質問がある場合は、Aspose フォーラムにアクセスするか、サポートに直接お問い合わせください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

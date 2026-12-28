@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java で PST 内の MAPI タスクを管理する
 
 Microsoft Outlook MAPIタスクを効率的に管理することは、個人の生産性と企業プロジェクトの成功の両方にとって不可欠です。この包括的なガイドでは、強力なAspose.Email for Javaライブラリを使用してMAPIタスクを作成および管理する方法を詳しく説明します。
@@ -178,11 +173,3 @@ Aspose.Email の使用中にパフォーマンスを最適化するには:
 - [無料トライアル](https://releases.aspose.com/email/java/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

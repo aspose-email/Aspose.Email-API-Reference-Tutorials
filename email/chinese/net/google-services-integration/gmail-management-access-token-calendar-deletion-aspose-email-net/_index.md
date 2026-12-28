@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 掌握 Gmail 日历管理：访问令牌检索和自动删除
 
 ## 介绍
@@ -166,11 +161,3 @@ foreach (ExtendedCalendar calendar in calendars)
 - **支持：** [Aspose 论坛](https://forum.aspose.com/c/email/10)
 
 遵循本指南，您将能够充分利用 Aspose.Email for .NET 的强大功能来优化您的 Gmail 管理任务。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

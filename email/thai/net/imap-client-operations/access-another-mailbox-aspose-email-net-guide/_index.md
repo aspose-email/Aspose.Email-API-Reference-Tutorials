@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เข้าถึงกล่องจดหมายอื่นโดยใช้ Aspose.Email .NET: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -76,11 +71,3 @@ using Aspose.Email.Clients.Exchange;
 ExchangeClient client = new ExchangeClient(
     "http://ชื่อเครื่อง/exchange/ชื่อผู้ใช้\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

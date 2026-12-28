@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java'da Ustalaşma: Exchange'de Kullanıcı Yapılandırmalarını Yönetme
 
 Microsoft Exchange'de kullanıcı yapılandırmalarını yönetmek zor olabilir, ancak Aspose.Email for Java bu süreci önemli ölçüde basitleştirir. Bu eğitim, Aspose.Email for Java kullanarak bir Exchange sunucusunda kullanıcı yapılandırmalarını yönetmenizde size rehberlik eder ve yapılandırmaları okuma, oluşturma, güncelleme ve silmeyi kapsar.
@@ -183,11 +178,3 @@ Daha fazla bilgi ve kaynak için:
 - **Satın almak**: Ziyaret etmek [Aspose'un satın alma sayfası](https://purchase.aspose.com/buy) lisanslama için.
 - **Ücretsiz Deneme**: Taahhüt olmaksızın test özellikleri [deneme indirme sayfası](https://releases.aspose.com/email/java/).
 - **Geçici Lisans**: Geçici bir lisans almak için: [bu bağlantı](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

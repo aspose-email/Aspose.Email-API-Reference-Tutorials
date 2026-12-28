@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 自動執行年度重複任務
 
 自動執行年度任務可以節省時間並避免錯過截止日期。在本教學中，您將學習如何使用 Aspose.Email for .NET 設定年度重複任務。
@@ -169,11 +164,3 @@ task.Save("YOUR_OUTPUT_DIRECTORY\SetYearlyNeverEndRecurrence_out.msg", TaskSaveF
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 本指南將協助您有效率地使用 Aspose.Email for .NET 設定年度重複任務。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

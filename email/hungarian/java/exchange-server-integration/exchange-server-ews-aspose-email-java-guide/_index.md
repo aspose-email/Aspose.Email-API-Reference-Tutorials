@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan lehet csatlakozni az Exchange Serverhez EWS használatával az Aspose.Email for Java segítségével
 
 ## Bevezetés
@@ -177,11 +172,3 @@ A5: Az Aspose.Email számos funkciót kínál, beleértve a naptárkezelést és
 - [Csatlakozz a Közösségi Fórumhoz a Támogatásért](https://forum.aspose.com/c/email/10)
 
 Merülj el magabiztosan az Exchange szerverkapcsolatod megvalósításában, és ha további kérdéseid vannak, csatlakozz az Aspose közösségi fórumához. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

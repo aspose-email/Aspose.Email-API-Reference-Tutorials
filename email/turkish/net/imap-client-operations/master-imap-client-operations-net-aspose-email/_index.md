@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email ile .NET'te IMAP İstemci İşlemlerinde Ustalaşma
 
 ## giriiş
@@ -207,11 +202,3 @@ Artık Aspose.Email .NET kitaplığını kullanarak klasörleri nasıl bağlayac
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kılavuzu takip ederek, artık Aspose.Email for .NET kullanarak IMAP istemci işlemlerini güvenle yapabilecek donanıma sahipsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

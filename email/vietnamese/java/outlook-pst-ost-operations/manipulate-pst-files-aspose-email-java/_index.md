@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thao tác với các tệp PST bằng Aspose.Email cho Java
 
 ## Giới thiệu
@@ -177,11 +172,3 @@ A: Xử lý chúng thành từng đợt nhỏ hơn và đảm bảo quản lý t
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
 
 Bằng cách tận dụng thư viện Aspose.Email, bạn có thể quản lý hiệu quả các tệp PST của mình trong Java. Hãy bắt đầu thử nghiệm và tích hợp các tính năng mạnh mẽ này vào ứng dụng của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

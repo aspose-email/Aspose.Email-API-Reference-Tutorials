@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como se conectar ao Exchange Server usando EWS e Aspose.Email para .NET
 
 ## Introdução
@@ -179,11 +174,3 @@ Este tutorial orientou você na conexão com um servidor Exchange usando o Aspos
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
 
 Seguindo este guia completo, você estará preparado para aproveitar o poder do Aspose.Email para .NET no gerenciamento de comunicações do servidor Exchange. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Прикрепление файлов к электронным письмам с помощью Aspose.Email
 
 ## Введение
@@ -142,11 +136,3 @@ public class EmailWithAttachments {
 
 ### Существуют ли ограничения по размеру вложений в электронные письма?
    Почтовые серверы и клиенты могут иметь ограничения по размеру вложений. Убедитесь, что ваши вложения находятся в допустимых пределах размера, чтобы избежать проблем с отправкой или получением писем.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

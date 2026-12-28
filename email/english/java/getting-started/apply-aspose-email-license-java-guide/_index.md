@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Apply an Aspose.Email License in Java
 
 ## Introduction
@@ -176,11 +171,3 @@ A5: Visit the [Aspose documentation](https://reference.aspose.com/email/java/) f
 - **Free Trial**: Try out features with the [free trial version](https://releases.aspose.com/email/java/).
 - **Temporary License**: Apply for a temporary license on [Aspose's website](https://purchase.aspose.com/temporary-license/).
 - **Support**: Get help from Aspose support forums or documentation if you encounter issues.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้ Aspose.Email Java อย่างเชี่ยวชาญ: การจัดการการกำหนดค่าผู้ใช้ใน Exchange
 
 การจัดการการกำหนดค่าผู้ใช้บน Microsoft Exchange อาจเป็นเรื่องท้าทาย แต่ Aspose.Email สำหรับ Java ช่วยลดความซับซ้อนของกระบวนการนี้ได้อย่างมาก บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการจัดการการกำหนดค่าผู้ใช้บนเซิร์ฟเวอร์ Exchange โดยใช้ Aspose.Email สำหรับ Java ซึ่งครอบคลุมถึงการอ่าน การสร้าง การอัปเดต และการลบการกำหนดค่า
@@ -183,11 +178,3 @@ A: ใช่ค่ะ [เอกสารประกอบ Aspose](https://refe
 - **ซื้อ**: เยี่ยม [หน้าการซื้อของ Aspose](https://purchase.aspose.com/buy) เพื่อการออกใบอนุญาต
 - **ทดลองใช้งานฟรี**:ทดสอบคุณสมบัติโดยไม่ต้องมีการผูกมัดใดๆ [หน้าดาวน์โหลดทดลองใช้งาน](https://releases-aspose.com/email/java/).
 - **ใบอนุญาตชั่วคราว**: การขอใบอนุญาตชั่วคราวผ่านทาง [ลิงค์นี้](https://purchase-aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,10 +51,6 @@ url: /sv/java/advanced-email-attachments/working-with-inline-attachments/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man bäddar in bild i HTML-e-post med Aspose.Email för Java
 
 Att bädda in en bild direkt i ett e‑postmeddelande får dina meddelanden att se professionella ut och garanterar att mottagaren ser grafiken utan att behöva ladda ner separata filer. **Hur man bäddar in bild** i ett HTML‑e‑postmeddelande är ett vanligt krav för varumärkesbyggande, marknadsföring och transaktionskommunikation. I den här handledningen lär du dig hur du bäddar in bild i HTML‑e‑post med Aspose.Email för Java, och täcker allt från bibliotekskonfiguration till att skapa ett HTML‑e‑postmeddelande, lägga till inline‑resurser och slutligen skicka meddelandet via SMTP.
@@ -142,14 +138,6 @@ Du har nu ett komplett, produktionsklart recept för **hur man bäddar in bild**
 **Testat med:** Aspose.Email for Java 24.12 (senaste vid skrivande)  
 **Författare:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 // Import necessary classes
 import com.aspose.email.MailAddress;
@@ -203,11 +191,3 @@ LinkedResourceCollection inlineAttachments = receivedMessage.getLinkedResources(
 - [Extrahera inline‑bilagor Msg‑filer Java Aspose Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Hur man skickar e‑post Java med bilagor med Aspose.Email](/email/java/advanced-email-attachments/using-aspose-email-for-document-attachments/)
 - [Hur man skickar e‑post med Aspose.Email i Java: En omfattande guide för SMTP‑klientoperationer](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

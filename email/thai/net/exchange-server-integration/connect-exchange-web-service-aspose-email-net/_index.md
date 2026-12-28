@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเชื่อมต่อกับ Exchange Web Service ด้วย Aspose.Email สำหรับ .NET: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -194,11 +189,3 @@ Aspose.Email สำหรับ .NET มีความหลากหลาย 
    - ใช้การประมวลผลแบบแบตช์และการดำเนินการแบบอะซิงโครนัส
 3. **ฉันสามารถเชื่อมต่อกับ Exchange Server เวอร์ชันต่างๆ ได้หรือไม่**
    - ใช่ Aspose.Email รองรับเซิร์ฟเวอร์ Exchange เวอร์ชันต่างๆ ผ่านทาง EWS
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menginisialisasi dan Mengambil Konfigurasi Unified Messaging Menggunakan Aspose.Email .NET
 
 ## Perkenalan
@@ -169,11 +164,3 @@ Untuk informasi dan sumber daya lebih lanjut:
 - **Mendukung**: [Forum Email Aspose](https://forum.aspose.com/c/email/10)
 
 Mulailah menerapkan fitur-fitur ini hari ini, dan buka potensi penuh integrasi email di aplikasi Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,15 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zadávání adres příjemců v C#
-
-
 
 Tato příručka vás provede procesem zadávání adres příjemců v jazyce C# pomocí knihovny Aspose.Email pro .NET. Aspose.Email je výkonné .NET API, které vám umožňuje pracovat s e-mailovými zprávami a různými úkoly souvisejícími s e-mailem. V tomto tutoriálu se budeme zabývat tím, jak pomocí knihovny přidat adresy příjemců do e-mailové zprávy.
 
@@ -127,11 +119,3 @@ catch (Exception ex)
 Další informace a pokročilé funkce Aspose.Email pro .NET naleznete v [Reference API Aspose](https://reference.aspose.com/email/net/).
 
 Tímto končí průvodce zadáváním adres příjemců v C# pomocí knihovny Aspose.Email pro .NET. Naučili jste se, jak vytvořit e-mailovou zprávu, přidat adresy příjemců a odeslat e-mail pomocí funkcí knihovny.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

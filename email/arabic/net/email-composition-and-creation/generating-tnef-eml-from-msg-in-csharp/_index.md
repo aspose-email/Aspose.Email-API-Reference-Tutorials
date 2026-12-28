@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء TNEF EML من MSG في C#
-
 
 ## مقدمة
 
@@ -105,11 +98,3 @@ TNEF EML هو تنسيق يستخدم لتغليف محتوى البريد ال�
 
 ### 5. أين يمكنني العثور على مزيد من الوثائق؟
 يمكنك العثور على وثائق API التفصيلية على Aspose.Email لـ .NET [هنا](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

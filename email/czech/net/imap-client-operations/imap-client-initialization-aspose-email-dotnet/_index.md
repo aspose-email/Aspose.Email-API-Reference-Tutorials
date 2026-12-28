@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí inicializace a konfigurace klienta IMAP pomocí Aspose.Email .NET
 
 ## Zavedení
@@ -35,7 +30,6 @@ Abyste mohli efektivně sledovat tento tutoriál, ujistěte se, že máte splně
 - Spuštěná instance serveru IMAP (např. Gmail, Outlook).
 - Správné přístupové údaje pro e-mailový účet, který budete používat s Aspose.Email.
   
-
 ### Předpoklady znalostí
 - Základní znalost programování v C# a .NET.
 - Znalost e-mailových protokolů, zejména IMAP.
@@ -158,11 +152,3 @@ A5: Mezi běžné použití patří filtrování e-mailů, automatické odpověd
 - **Bezplatná zkušební verze**: [Zahájit bezplatnou zkušební verzi](https://releases.aspose.com/email/net/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

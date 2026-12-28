@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Implementazione di modelli di posta elettronica con Aspose.Email
-
 
 ## Introduzione
 
@@ -130,12 +123,3 @@ public class EmailTemplate {
 
 ### 6. Esistono delle buone pratiche per progettare modelli di email efficaci?
    - Sì, esistono buone pratiche per la progettazione di modelli di email, tra cui il design responsive, l'evitamento di immagini eccessive e l'ottimizzazione per diversi client di posta elettronica. Teneteli in considerazione quando create i vostri modelli.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

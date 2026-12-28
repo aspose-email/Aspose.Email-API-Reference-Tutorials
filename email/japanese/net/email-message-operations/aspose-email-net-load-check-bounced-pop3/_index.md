@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET によるメール管理のマスター: バウンスメールの読み込みとチェック、POP3 の設定
 
 ## 導入
@@ -191,11 +186,3 @@ Aspose.Email はさまざまなデータ形式とプロトコルをサポート�
 - **購入：** [Aspose.Email を購入](https://purchase.aspose.com/buy)
 - **無料トライアル:** [Aspose Emailを無料でお試しください](https://releases.aspose.com/email/net/)
 - **一時ライセンス:** [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

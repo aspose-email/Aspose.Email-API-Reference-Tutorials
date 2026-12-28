@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo tệp MSG Outlook có phần thân RTF bằng Aspose.Email cho .NET
 ## Giới thiệu
 Tạo tệp tin nhắn Outlook (MSG) từ email HTML có thể là một nhiệm vụ phức tạp nếu không có đúng công cụ. Với Aspose.Email for .NET, quá trình này trở nên liền mạch, cho phép bạn chuyển đổi email dựa trên HTML sang định dạng MSG tương thích với Outlook một cách hiệu quả.
@@ -132,11 +127,3 @@ Hãy thử triển khai giải pháp này vào dự án của bạn để hợp 
 - [Đơn xin cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 Khám phá các tài nguyên này để hiểu sâu hơn về khả năng của Aspose.Email và bắt đầu xây dựng các giải pháp email mạnh mẽ ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

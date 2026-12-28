@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email による一括メール送信
-
 
 ## 導入
 
@@ -123,7 +116,6 @@ public class BulkEmailSender {
 
 このガイドでは、Aspose.Email for Java を使用して一括メールを送信する方法を学習しました。メールメッセージをカスタマイズし、受信者を追加して複数の受信者に効率的に送信できるため、メールマーケティングやコミュニケーションに役立つツールとなります。
 
-
 ## FAQ（よくある質問）
 
 ### Aspose.Email for Java を使用して多数の受信者に電子メールを送信できますか?
@@ -140,11 +132,3 @@ public class BulkEmailSender {
 
 ### 一括送信でバウンスしたメールや失敗したメールを処理するにはどうすればよいですか?
    Aspose.Email は、配信状況通知（DSN）の処理とメール配信状況の追跡機能を提供します。必要に応じて、バウンスメールや失敗したメールを処理するロジックを実装できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

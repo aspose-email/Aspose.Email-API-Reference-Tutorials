@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 載入並顯示電子郵件收件人
 ## 介紹
 在當今的數位世界中，有效管理電子郵件資料對於企業和開發人員至關重要。無論您是開發內部工具還是自動化電子郵件工作流程，從電子郵件中提取和顯示收件者資訊都可以提高工作效率。本指南將指導您如何使用 Aspose.Email for .NET 載入電子郵件並顯示其收件者的詳細資訊。
@@ -131,11 +126,3 @@ foreach (MapiRecipient recip in message.Recipients)
 - **臨時執照**： [申請臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援論壇**： [Aspose 電子郵件支持](https://forum.aspose.com/c/email/10)
 希望本指南能夠幫助您了解如何使用 Aspose.Email for .NET 管理電子郵件收件者資訊。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

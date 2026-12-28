@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lấy Email Java từ Tệp PST: Tối ưu hóa bằng Aspose.Email
 
 ## Giới thiệu
@@ -179,11 +174,3 @@ Việc tối ưu hóa hiệu suất khi làm việc với các tệp PST là r�
 - Sử dụng bộ lọc một cách khôn ngoan để giảm số lượng email được xử lý.
 - Quản lý bộ nhớ bằng cách đóng luồng và đối tượng sau khi sử dụng.
 - Cập nhật Aspose.Email for Java thường xuyên để được hưởng những cải tiến và sửa lỗi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

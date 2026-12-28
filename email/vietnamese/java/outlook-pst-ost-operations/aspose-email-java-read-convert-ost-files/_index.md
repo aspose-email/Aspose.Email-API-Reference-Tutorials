@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Email Java: Cách đọc và chuyển đổi tệp OST
 
 ## Giới thiệu
@@ -210,11 +205,3 @@ A2: Đảm bảo JDK 16 trở lên được cài đặt cùng với IDE tương 
 
 **Câu hỏi 3: Làm thế nào để xử lý các tệp OST lớn một cách hiệu quả?**
 A3: Xử lý theo từng đợt, quản lý việc sử dụng bộ nhớ cẩn thận và cân nhắc các hoạt động không đồng bộ khi có thể.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

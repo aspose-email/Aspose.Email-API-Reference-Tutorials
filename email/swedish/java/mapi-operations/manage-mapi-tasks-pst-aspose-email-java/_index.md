@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hantera MAPI-uppgifter i PST med Aspose.Email för Java
 
 Att hantera MAPI-uppgifter i Microsoft Outlook effektivt är avgörande för både personlig produktivitet och framgång i företagsprojekt. Den här omfattande guiden guidar dig genom att skapa och hantera MAPI-uppgifter med hjälp av det kraftfulla Aspose.Email för Java-biblioteket.
@@ -178,11 +173,3 @@ Genom att följa den här guiden har du lärt dig hur du skapar och hanterar MAP
 - [Gratis provperiod](https://releases.aspose.com/email/java/)
 - [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

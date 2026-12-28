@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Daftar Pesan Exchange Menggunakan Aspose.Email untuk Java: Panduan Lengkap
 
 ## Perkenalan
@@ -199,11 +194,3 @@ Tentu saja. Pastikan URL server Anda diperbarui untuk mencerminkan titik akhir O
 - **Forum Dukungan**: [Dukungan Email Aspose](https://forum.aspose.com/c/email/10)
 
 Mulailah perjalanan Anda dengan Aspose.Email untuk Java untuk menyederhanakan manajemen email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektywne zarządzanie prywatnymi listami dystrybucyjnymi Exchange za pomocą Aspose.Email dla Java
 
 dzisiejszym dynamicznym świecie biznesu skuteczne zarządzanie komunikacją jest kluczem do zwiększenia produktywności i współpracy. Organizacje często stają przed wyzwaniami w obsłudze list dystrybucyjnych e-mail na serwerach Microsoft Exchange. Dzięki Aspose.Email for Java możesz usprawnić proces tworzenia, pobierania, modyfikowania i usuwania prywatnych list dystrybucyjnych, usprawniając w ten sposób przepływ pracy w swojej organizacji.
@@ -181,11 +176,3 @@ A: Typowe wyzwania obejmują konflikty zależności i konfigurację licencjonowa
 - **Pobierz bibliotekę**: Rozpocznij pracę z Aspose.Email dla Java od [Tutaj](https://releases.aspose.com/email/java/)
 - **Kup licencję**:Rozważ zakup licencji na pełen zakres funkcji [Tutaj](https://purchase.aspose.com/buy)
 - **Forum wsparcia**:Dołącz do społeczności i zadawaj pytania na [Forum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

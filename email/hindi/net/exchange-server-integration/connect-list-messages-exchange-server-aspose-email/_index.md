@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके Exchange सर्वर से संदेशों को कैसे कनेक्ट और सूचीबद्ध करें
 
 ## परिचय
@@ -157,11 +152,3 @@ ExchangeMessageInfoCollection inboxMessages = client.listMessages(inboxUri);
 - **अस्थायी लाइसेंस:** से अस्थायी लाइसेंस प्राप्त करें [लाइसेंस अधिग्रहण](https://purchase.aspose.com/temporary-license/)
 
 यह मार्गदर्शिका आपके जावा अनुप्रयोगों में Aspose.Email को एकीकृत करने में मदद करती है, एक्सचेंज सर्वर पर ईमेल के प्रबंधन और प्रसंस्करण के लिए इसकी शक्तिशाली सुविधाओं का लाभ उठाती है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

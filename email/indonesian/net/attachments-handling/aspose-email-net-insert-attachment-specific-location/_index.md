@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memasukkan Lampiran MSG di Lokasi Tertentu Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -183,11 +178,3 @@ Evaluasi cakupan proyek Anda, termasuk jumlah pengguna dan volume email yang dip
 - **Mendukung**: [Kunjungi Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan mengintegrasikan praktik-praktik ini ke dalam proyek Anda, Anda akan diperlengkapi dengan baik untuk mengelola lampiran email dengan presisi dan efisiensi menggunakan Aspose.Email untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用してプロキシ付き POP3 クライアントを設定する方法
 
 ## 導入
@@ -157,11 +152,3 @@ A5: hMailServer や MailHog などのローカル電子メール サーバー設
 - [無料トライアルと一時ライセンス](https://releases.aspose.com/email/net/)
 
 今すぐ Aspose.Email を使い始め、.NET アプリケーション内での電子メール通信の可能性を最大限に引き出しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

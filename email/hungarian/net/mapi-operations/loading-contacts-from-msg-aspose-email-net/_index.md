@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan tölthetünk be névjegyeket MSG fájlokból az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -141,11 +136,3 @@ Készen áll arra, hogy még jobban kihasználja alkalmazása képességeit? Pr�
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Ezt az átfogó útmutatót követve felkészülhetsz arra, hogy az Aspose.Email for .NET-et integráld az alkalmazásaidba, és kihasználd a robusztus funkcióit. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

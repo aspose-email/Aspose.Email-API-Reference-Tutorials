@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 高效加载和保存联系人
 
 ## 介绍
@@ -159,11 +154,3 @@ Aspose.Email 为实际场景提供了多种解决方案：
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 开始探索 Aspose.Email for .NET 的强大功能，看看它如何改变您的联系人管理流程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

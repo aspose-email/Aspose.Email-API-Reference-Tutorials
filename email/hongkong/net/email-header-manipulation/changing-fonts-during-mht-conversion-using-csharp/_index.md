@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 在 MHT 轉換期間變更字體
-
 
 在當今的數位時代，文件格式和呈現方式對於有效傳達訊息至關重要。在電子郵件溝通中，確保電子郵件的一致性和專業性至關重要。本文將引導您使用 C# 和 Aspose.Email for .NET 程式庫在 MHT（MIME HTML）轉換過程中變更字體。
 
@@ -114,11 +107,3 @@ message.Save("output.mht", SaveOptions.DefaultMhtml);
 ### 5. 我可以在我的應用程式中自動執行字體變更過程嗎？
 
    是的，您可以透過將 Aspose.Email for .NET 整合到您的程式碼中來自動更改應用程式中的字體。這允許根據應用程式的邏輯進行動態字體自訂。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mesterszintű e-mail automatizálás: Exchange listák csatlakoztatása és kezelése az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -148,11 +143,3 @@ Készen állsz arra, hogy integrációs készségeidet a következő szintre eme
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Merülj el az e-mail automatizálás világában az Aspose.Email for .NET segítségével, és növeld alkalmazása képességeit még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Recupera in modo sicuro le email con il client IMAP .NET utilizzando Aspose.Email
 
 ## Introduzione
@@ -170,11 +165,3 @@ Passaggi successivi: sperimenta integrando la configurazione del client IMAP nel
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
 
 Sfrutta la potenza di Aspose.Email per .NET e rivoluziona il modo in cui gestisci le comunicazioni e-mail nelle tue applicazioni!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

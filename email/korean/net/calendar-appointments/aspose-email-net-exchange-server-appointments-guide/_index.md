@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server 약속 관리를 위한 Aspose.Email .NET 마스터하기
 
 Exchange 서버에서 약속을 관리하는 것은 특히 대용량 데이터를 처리할 때 어려울 수 있습니다. 이 포괄적인 가이드에서는 다음 방법을 안내합니다. **.NET용 Aspose.Email** Exchange Server에 원활하게 연결하고, 여러 개의 약속을 만들고, 페이징 지원을 사용하여 약속을 나열하고, 성능을 최적화합니다.
@@ -195,11 +190,3 @@ A: 페이징은 주로 약속 목록을 작성하는 데 사용됩니다. 다른
 
 **질문: 애플리케이션을 배포할 때 라이선스를 어떻게 관리하나요?**
 답변: 라이선스 파일을 안전하게 저장하고 런타임에 로드하여 중요한 정보가 노출되는 것을 방지하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

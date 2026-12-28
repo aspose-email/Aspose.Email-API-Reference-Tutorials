@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TNEF-berichtdetectie in C# - Uitleg
-
 
 Deze handleiding biedt een gedetailleerde, stapsgewijze uitleg over hoe u TNEF-berichten (Transport Neutral Encapsulation Format) kunt detecteren met behulp van de Aspose.Email voor .NET-bibliotheek. TNEF is een formaat dat door Microsoft Outlook wordt gebruikt om RTF-tekst en bijlagen in e-mailberichten te encapsuleren. Aspose.Email voor .NET biedt een krachtige set API's voor e-mails en bijlagen, waaronder TNEF-berichten.
 
@@ -123,14 +116,3 @@ Voor meer gedetailleerde informatie en API-referenties, raadpleeg de [Aspose.Ema
 ## Conclusie
 
 In deze handleiding hebt u geleerd hoe u TNEF-berichten (Transport Neutral Encapsulation Format) kunt detecteren met behulp van de Aspose.Email for .NET-bibliotheek. TNEF-berichten, vaak gebruikt door Microsoft Outlook, kapselen rich text en bijlagen in e-mails in. Door de stappen in deze handleiding te volgen, kunt u TNEF-berichten efficiënt identificeren en de bijlagen eruit halen voor verdere verwerking.
-
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

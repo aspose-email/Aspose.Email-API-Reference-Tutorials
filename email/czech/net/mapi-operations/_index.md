@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro zprávy a vlastnosti MAPI pro Aspose.Email v Javě
 
 Zvládněte manipulaci se zprávami MAPI s našimi podrobnými tutoriály Aspose.Email pro vývojáře v Javě. Tyto podrobné návody ukazují, jak pracovat s vlastnostmi MAPI, vytvářet a upravovat položky kompatibilní s Outlookem, jako jsou kontakty, úkoly a poznámky, a implementovat pokročilé přizpůsobení zpráv pomocí atributů MAPI. Každý tutoriál poskytuje praktické příklady kódu Java pro práci se základním formátem zpráv položek Outlooku, což vám pomůže vytvářet specializované e-mailové aplikace, které vyžadují přímý přístup k vlastnostem zpráv.
@@ -129,11 +124,3 @@ Naučte se, jak se připojovat a spravovat rozšířené atributy e-mailů na se
 - [Fórum Aspose.Email](https://forum.aspose.com/c/email)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

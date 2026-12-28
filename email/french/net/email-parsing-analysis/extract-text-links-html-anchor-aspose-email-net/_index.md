@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment extraire du texte et des liens à partir de balises d'ancrage HTML avec Aspose.Email pour .NET
 
 ## Introduction
@@ -182,11 +177,3 @@ Expérimentez différentes structures HTML ou étendez les fonctionnalités en i
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 En suivant ce guide, vous aurez les connaissances nécessaires pour extraire et gérer efficacement les données d'hyperliens dans les applications .NET avec Aspose.Email pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

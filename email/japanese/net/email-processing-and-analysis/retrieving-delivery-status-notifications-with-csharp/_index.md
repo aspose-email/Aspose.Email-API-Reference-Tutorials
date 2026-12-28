@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# で配送状況通知を取得する
-
 
 めまぐるしく変化するメールコミュニケーションの世界では、送信したメールが確実に配信されることが不可欠です。メールの配信状況を追跡する方法の一つとして、C#用のAspose.Emailが挙げられます。この包括的なガイドでは、強力なAspose.Emailライブラリを用いて、C#で配信状況通知（DSN）を取得するプロセスを詳しく説明します。
 
@@ -54,7 +47,6 @@ var message = new MailMessage("sender@example.com", "recipient@example.com", "Su
 message.DeliveryNotificationOptions = DeliveryNotificationOptions.OnSuccess | DeliveryNotificationOptions.OnFailure;
 ```
 
-
 ## 8. DSN処理のカスタマイズ
 
 Aspose.Email では、アプリケーションのニーズに合わせて DSN 処理をカスタマイズできます。DSN から詳細な情報を抽出し、適切なアクションを実行できます。
@@ -79,11 +71,3 @@ A5: 訪問 [Aspose.Email for C# API ドキュメント](https://reference.aspose
 ### 10. 結論
 
 このガイドでは、Aspose.Email for C# を使用して、C# で配信状況通知を取得する方法について説明しました。メールの配信状況を追跡することは、効果的なコミュニケーションに不可欠であり、Aspose.Email はこのプロセスを簡素化します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

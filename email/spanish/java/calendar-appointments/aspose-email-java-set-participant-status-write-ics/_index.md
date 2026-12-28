@@ -73,10 +73,6 @@ url: /es/java/calendar-appointments/aspose-email-java-set-participant-status-wri
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo crear un archivo iCalendar Java – exportar ICS con Aspose.Email
 
 Administrar los horarios de reuniones en diferentes zonas horarias puede ser un dolor de cabeza, especialmente cuando necesitas compartir invitaciones con docenas de participantes. En este tutorial aprenderás **cómo crear un archivo iCalendar Java** usando Aspose.Email para Java, establecer el estado de los asistentes y escribir múltiples eventos de calendario en un solo archivo `.ics`. Los fragmentos de código paso a paso están listos para copiar en tu proyecto, y las explicaciones muestran por qué cada pieza es importante.
@@ -300,11 +296,3 @@ Ahora sabes **cómo crear un archivo iCalendar Java**, establecer el estado de l
 - [Generar archivo .ics Java – Crear invitación de calendario con Aspose.Email para Java – Tutorial completo](/email/java/)
 - [Analizar archivo ics java – Leer eventos de calendario con Aspose.Email](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [Crear invitación de uso compartido de calendario con Aspose.Email para Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # C#에서 Aspose.Email과 SMTP를 사용하여 대량 이메일을 보내는 방법
 
 대량 이메일을 효율적으로 발송하는 것은 기업, 마케터, 개발자 모두에게 획기적인 변화를 가져올 수 있습니다. 고객에게 연락하든, 뉴스레터를 발송하든, 대규모 커뮤니케이션을 관리하든, 적절한 도구는 큰 차이를 만들어낼 수 있습니다. 이 튜토리얼에서는 Aspose.Email for .NET을 사용하여 SMTP 클라이언트를 통해 여러 이메일을 대량으로 발송하는 방법을 안내합니다.
@@ -199,11 +194,3 @@ catch 블록 내에 재시도 메커니즘을 구현하고 추가 분석을 위�
 - **지원 포럼**: [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
 
 이 튜토리얼을 따라 하면 이제 Aspose.Email for .NET을 사용하여 강력한 대량 이메일 솔루션을 구현할 수 있습니다. 즐거운 이메일 사용 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

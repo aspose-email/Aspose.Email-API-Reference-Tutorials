@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách chèn tệp đính kèm MSG vào vị trí cụ thể bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -183,11 +178,3 @@ Aspose.Email hỗ trợ nhiều phiên bản .NET Framework và Core. Đảm b�
 - **Ủng hộ**: [Truy cập Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Bằng cách tích hợp các hoạt động này vào dự án của bạn, bạn sẽ được trang bị tốt để quản lý tệp đính kèm email một cách chính xác và hiệu quả bằng Aspose.Email for .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

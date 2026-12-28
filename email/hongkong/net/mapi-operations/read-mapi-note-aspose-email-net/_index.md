@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 讀取 MAPI 註釋
 
 ## 介紹
@@ -162,11 +157,3 @@ MapiNote note2 = (MapiNote)note.ToMapiMessageItem();
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 本指南將協助您有效地實作並擴充使用 Aspose.Email for .NET 讀取 MAPI 筆記的功能。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

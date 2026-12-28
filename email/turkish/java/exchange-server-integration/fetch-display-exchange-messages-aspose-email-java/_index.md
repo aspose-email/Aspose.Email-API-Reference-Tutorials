@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email Kullanarak Exchange Mesajlarını Nasıl Entegre Edebilir ve Görüntüleyebilirsiniz
 
 ## giriiş
@@ -172,11 +167,3 @@ C5: Akışları kapatmak ve bellek ayak izini en aza indirmek için nesne kullan
 - **Ücretsiz Deneme:** [Aspose E-posta İndirmeleri](https://releases.aspose.com/email/java/)
 - **Geçici Lisans:** [Geçici Lisans Başvurusu Yapın](https://purchase.aspose.com/temporary-license/)
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtrisez la récupération des e-mails avec Aspose.Email pour .NET : guide complet sur l'intégration POP3
 
 ## Introduction
@@ -166,11 +161,3 @@ A5 : Aspose.Email prend également en charge l’intégration IMAP ; reportez-
 - **Télécharger**: Obtenez la dernière version d'Aspose.Email pour .NET à partir de [Page des communiqués](https://releases.aspose.com/email/net/)
 - **Achat**: Achetez une licence ou obtenez un essai gratuit sur [Achat Aspose](https://purchase.aspose.com/buy)
 - **Essai gratuit**: Téléchargez et testez Aspose.Email pour .NET avec ce lien : [Essai gratuit](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

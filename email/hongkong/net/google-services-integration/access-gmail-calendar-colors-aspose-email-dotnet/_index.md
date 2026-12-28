@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 存取 Gmail 日曆顏色：綜合指南
 
 使用 Aspose.Email for .NET 無縫整合和管理來自使用者 Gmail 帳戶的日曆顏色資料。
@@ -175,11 +170,3 @@ A5：此函式庫的功能可能取決於 Google 設定的 API 配額限制，�
 - **支援論壇：** [Aspose 社區支持](https://forum.aspose.com/c/email/10)
 
 立即踏上將 Gmail 的日曆顏色整合到您的應用程式中的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

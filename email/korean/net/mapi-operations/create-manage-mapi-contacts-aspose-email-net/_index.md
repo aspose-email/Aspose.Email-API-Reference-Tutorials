@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 MAPI 연락처를 만들고 관리하는 방법: 단계별 가이드
 
 ## 소개
@@ -167,11 +162,3 @@ Microsoft Outlook이나 Google Workspace 등 다른 플랫폼과 통합하면 �
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 이러한 리소스를 활용하여 MAPI 연락처 관리에 대한 Aspose.Email for .NET 구현에 대한 이해를 높이고 더욱 향상된 기능을 경험해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertissez facilement EML en MSG avec Aspose.Email pour .NET : guide étape par étape
 
 ## Introduction
@@ -171,11 +166,3 @@ Prêt à mettre en œuvre cette solution ? Commencez à convertir vos e-mails e
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 Grâce à ce guide, vous serez parfaitement équipé pour gérer et convertir efficacement vos fichiers e-mail avec Aspose.Email pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

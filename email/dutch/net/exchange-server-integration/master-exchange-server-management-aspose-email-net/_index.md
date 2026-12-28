@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server-verbindingen en mapbeheer onder de knie krijgen met Aspose.Email .NET
 
 ## Invoering
@@ -211,11 +206,3 @@ Klaar voor de volgende stap? Implementeer deze oplossing in uw omgeving en zie h
 - **Download**: [Aspose.E-mailberichten](https://releases.aspose.com/email/net/)
 - **Aankoop**: [Koop Aspose.Email](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: [Aspose.Email gratis proefperiode](https://www.aspose.com/purchase/pricing.aspx?id=119)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

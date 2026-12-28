@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 將 TNEF 附件新增至電子郵件
 
 ## 介紹
@@ -144,11 +139,3 @@ Aspose.Email for .NET 適用於各種應用程式：
 - [免費試用和臨時許可證](https://releases.aspose.com/email/net/)
 
 與社區互動或尋求支持 [Aspose 論壇](https://forum.aspose.com/c/email/10) 如有任何疑問，歡迎聯絡。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

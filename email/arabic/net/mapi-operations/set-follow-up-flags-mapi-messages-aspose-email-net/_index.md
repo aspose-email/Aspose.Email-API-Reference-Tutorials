@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تعيين علامات المتابعة على رسائل MAPI باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -172,11 +167,3 @@ A5: استكشف الميزات الإضافية مثل مرفقات البري�
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 باتباع هذا الدليل، يمكنك تحسين تطبيقات البريد الإلكتروني لديك بإمكانيات متابعة فعّالة باستخدام Aspose.Email لـ .NET. جرّب تطبيق هذه الخطوات في مشروعك القادم لتكتشف الفوائد بنفسك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة البريد الإلكتروني IMAP باستخدام Aspose.Email .NET: الاتصال واسترداد معلومات صندوق البريد
 
 ## مقدمة
@@ -166,11 +161,3 @@ string trashUri = mailboxInfo.Trash;
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
 
 من خلال استكشاف هذه الموارد، يمكنك التعمق أكثر في إمكانيات Aspose.Email والاستفادة من إمكاناتها الكاملة في حلول إدارة البريد الإلكتروني لديك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

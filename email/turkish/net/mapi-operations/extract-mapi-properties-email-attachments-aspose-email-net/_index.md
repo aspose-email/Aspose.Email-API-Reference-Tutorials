@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak E-posta Eklerinden Adlandırılmış MAPI Özellikleri Nasıl Çıkarılır
 
 ## giriiş
@@ -178,11 +173,3 @@ A: Bunlar genellikle eklerdeki özel meta veriler için kullanılır ve belirli 
 - **Destek Forumu**: [Aspose.E-posta Desteği](https://forum.aspose.com/c/email/10)
 
 Anlayışınızı derinleştirmek ve Aspose.Email for .NET'ten en iyi şekilde yararlanmak için bu kaynakları keşfedin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

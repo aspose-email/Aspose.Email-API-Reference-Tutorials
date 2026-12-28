@@ -9,12 +9,6 @@ url: /ar/java/configuring-smtp-servers/handling-smtp-errors-and-troubleshooting/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # معالجة أخطاء SMTP واستكشاف الأخطاء مع Aspose.Email
 
 ## مقدمة عن أخطاء SMTP
@@ -148,11 +142,3 @@ try {
 **آخر تحديث:** 2026-03-31  
 **تم الاختبار مع:** Aspose.Email for Java 23.12  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

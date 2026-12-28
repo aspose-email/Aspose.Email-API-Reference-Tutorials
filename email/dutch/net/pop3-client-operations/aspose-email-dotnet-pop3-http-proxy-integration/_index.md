@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Toegang tot POP3-mailboxen via HTTP-proxy met Aspose.Email voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -164,11 +159,3 @@ Voor verdere verkenning kunt u de Aspose.Email-documentatie verder bestuderen en
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Door de inzichten en codefragmenten uit deze handleiding te integreren, kunt u POP3-toegang via HTTP-proxy effectief implementeren in uw .NET-applicaties. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menangani Lampiran TNEF di .NET: Panduan Lengkap Menggunakan Aspose.Email
 
 ## Perkenalan
@@ -188,11 +183,3 @@ A5: Implementasi saat ini berfokus pada pembaruan gambar. Anda dapat memperluasn
 - **Dokumentasi**: [Aspose Email untuk .NET](https://reference.aspose.com/email/net/)
 - **Unduh Perpustakaan**: [Rilis Aspose](https://releases.aspose.com/email/net/)
 - **Beli Lisensi**: [Aspose Pembelian](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

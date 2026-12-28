@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sécurisation des communications par e-mail avec Aspose.Email pour Java
-
 
 À une époque où la communication par e-mail joue un rôle crucial, tant dans les domaines personnel que professionnel, la sécurité des informations sensibles partagées par e-mail est devenue primordiale. Aspose.Email pour Java permet aux développeurs de renforcer leurs communications par e-mail grâce à un chiffrement robuste, des signatures numériques et d'autres fonctionnalités de sécurité. Dans ce tutoriel complet, nous abordons les différents aspects de la sécurisation des communications par e-mail avec Aspose.Email pour Java.
 
@@ -32,11 +25,3 @@ En conclusion, Aspose.Email pour Java fournit aux développeurs les outils néce
 ## Sécuriser les communications par e-mail avec Aspose.Email pour Java (tutoriels)
 ### [Chiffrement TLS avec Aspose.Email](./tls-encryption/)
 Découvrez comment implémenter le chiffrement TLS avec Aspose.Email pour Java. Suivez notre guide étape par étape avec code source et FAQ pour une communication sécurisée par e-mail.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

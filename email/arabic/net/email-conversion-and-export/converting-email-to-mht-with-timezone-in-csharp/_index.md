@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل البريد الإلكتروني إلى MHT باستخدام المنطقة الزمنية في C#
-
 
 ## مقدمة لتحويل البريد الإلكتروني إلى MHT باستخدام المنطقة الزمنية
 
@@ -113,11 +106,3 @@ mhtStream.CopyTo(fileStream);
 ### كيف يمكنني تنزيل الإصدار الأحدث من Aspose.Email لـ .NET؟
 
 يمكنك تنزيل الإصدار الأحدث من صفحة الإصدارات: [تنزيل Aspose.Email لـ .NET](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

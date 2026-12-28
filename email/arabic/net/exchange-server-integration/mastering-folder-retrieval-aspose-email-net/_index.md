@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # استرجاع المجلدات بكفاءة من Exchange Server باستخدام Aspose.Email لـ .NET
 ## مقدمة
 هل ترغب في إدارة واسترجاع معلومات المجلدات بكفاءة من خادم Exchange باستخدام .NET؟ سواء كنت مطورًا تُدير حلول بريد إلكتروني على مستوى المؤسسة أو كنت ببساطة تسعى لتحسين أداء نظامك، فإن استرجاع المجلدات مع دعم الترحيل يُبسط سير عملك. في هذا الدليل، سنتناول كيفية تسهيل Aspose.Email لـ .NET للتفاعل السلس مع خوادم Microsoft Exchange، مع التركيز على استرجاع معلومات المجلدات بكفاءة.
@@ -126,11 +121,3 @@ foreach (ExchangeFolderPageInfo pageCol in pages)
 - [نسخة تجريبية مجانية](https://releases.aspose.com/email/net/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

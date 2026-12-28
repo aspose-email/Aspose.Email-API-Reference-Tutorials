@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak číst pojmenované vlastnosti MAPI pomocí Aspose.Email v Javě
 
 ## Zavedení
@@ -201,11 +196,3 @@ Proč to nezkusit? Implementace tohoto řešení může výrazně vylepšit způ
    - Ano, iterujte nad kolekcí příloh a pro každou položku použijte podobnou logiku extrakce vlastností.
 3. **Co když moje aplikace potřebuje zpracovávat e-maily v jiných formátech než MSG nebo EML?**
    - Aspose.Email podporuje různé formáty e-mailů; viz [Dokumentace Aspose](https://docs.aspose.com/email/java/) pro podrobnosti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

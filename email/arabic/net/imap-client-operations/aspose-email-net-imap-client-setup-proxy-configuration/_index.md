@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية توصيل عميل IMAP وتكوينه باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -178,11 +173,3 @@ catch (Exception ex)
 - التوثيق: [توثيق Aspose Email .NET](https://reference.aspose.com/email/net/)
 - تحميل: [تنزيلات أحدث الإصدارات](https://releases.aspose.com/email/net/)
 - شراء: [شراء Aspose.Email](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

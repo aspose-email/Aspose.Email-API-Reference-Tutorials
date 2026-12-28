@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية الاتصال بخادم Microsoft Exchange Server باستخدام Aspose.Email لـ Java وEWS
 
 يُعد دمج خدمات البريد الإلكتروني في التطبيقات أمرًا بالغ الأهمية للتواصل الفعال وإدارة البيانات. يوفر ربط تطبيق Java بخادم Microsoft Exchange Server باستخدام خدمة Exchange Web Service (EWS) وصولاً سلسًا إلى وظائف صندوق البريد. يرشدك هذا البرنامج التعليمي إلى كيفية الاتصال بخادم Exchange Server باستخدام Aspose.Email لـ Java، مما يتيح تفاعلات فعّالة عبر خدمة Exchange Web Service.
@@ -157,11 +152,3 @@ EWS تعني Exchange Web Service، وهي خدمة ويب تتيح للمطور
 - **التوثيق**:استكشف الأدلة التفصيلية في [توثيق البريد الإلكتروني لـ Aspose](https://reference.aspose.com/email/java/).
 - **تحميل**:احصل على أحدث مكتبة Aspose.Email من [هنا](https://releases.aspose.com/email/java/).
 - **الشراء والتجربة**:فكر في الحصول على نسخة تجريبية مجانية أو شراء التراخيص من خلال [موقع Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

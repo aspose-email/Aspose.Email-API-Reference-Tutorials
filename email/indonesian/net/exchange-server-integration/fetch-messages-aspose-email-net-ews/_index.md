@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengambil Pesan dari Layanan Web Exchange Menggunakan Aspose.Email .NET
 
 ## Perkenalan
@@ -201,11 +196,3 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara terhubung secara efek
 - **Forum Dukungan:** [Dukungan Email Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan mengikuti panduan ini, Anda sekarang akan siap menerapkan solusi yang kuat untuk mengambil pesan dari server Exchange menggunakan Aspose.Email dalam .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

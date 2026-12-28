@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ansluter du till en IMAP-server med Aspose.Email för Java: En omfattande guide
 
 ## Introduktion
@@ -163,11 +158,3 @@ Ta nästa steg genom att tillämpa den här lösningen i ett verkligt scenario e
 - **Stöd**: [Aspose Supportforum](https://forum.aspose.com/c/email/10)
 
 Ta dina kunskaper inom e-postautomation till nästa nivå genom att utnyttja Aspose.Email för Java, och tveka inte att höra av dig om du har frågor!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

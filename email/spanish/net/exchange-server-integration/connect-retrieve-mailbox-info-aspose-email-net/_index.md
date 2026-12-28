@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo conectarse y recuperar información del buzón mediante Aspose.Email .NET
 
 ## Introducción
@@ -156,11 +151,3 @@ Para explorar más a fondo, considere profundizar en las funciones adicionales q
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
 
 ¡Comience a implementar sus soluciones de gestión de correo electrónico con Aspose.Email .NET hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

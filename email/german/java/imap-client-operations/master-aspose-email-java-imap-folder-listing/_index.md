@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email für Java meistern: IMAP-Verbindungen und Ordnerlisten
 
 **Schöpfen Sie das volle Potenzial des E-Mail-Managements mit Aspose.Email für Java**
@@ -180,11 +175,3 @@ Bereit für die Herausforderung? Beginnen Sie noch heute mit der Umsetzung!
 - [Kostenlose Testversion](https://releases.aspose.com/email/java/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

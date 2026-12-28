@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een PST-bestand laden in .NET met Aspose.Email: een uitgebreide handleiding voor ontwikkelaars
 
 ## Invoering
@@ -145,11 +140,3 @@ Klaar om het uit te proberen? Begin vandaag nog met de implementatie van deze op
 - **Download**: Download de nieuwste versie van Aspose. E-mail van [Aspose-releases](https://releases.aspose.com/email/net/).
 - **Aankoop en licenties**: Koop een licentie of proefversie via [Aspose Aankoop](https://purchase.aspose.com/buy) En [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/).
 - **Steun**: Voor vragen kunt u terecht op de [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

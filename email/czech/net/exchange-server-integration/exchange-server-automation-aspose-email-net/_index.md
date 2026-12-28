@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizace Exchange Serveru s Aspose.Email pro .NET: Pravidla pro připojení a načtení
 
 ## Zavedení
@@ -174,11 +169,3 @@ V tomto tutoriálu jste se naučili, jak se připojit k serveru Exchange pomocí
 - [Fórum podpory Aspose](https://forum.aspose.com/c/email/10)
 
 Vydejte se na cestu ke zjednodušení automatizace a správy e-mailů s Aspose.Email pro .NET ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

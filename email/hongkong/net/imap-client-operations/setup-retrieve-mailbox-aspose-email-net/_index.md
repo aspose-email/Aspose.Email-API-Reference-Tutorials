@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email .NET 為 IMAP 用戶端設定和檢索郵箱資訊
 
 ## 介紹
@@ -174,11 +169,3 @@ A5：請使用前面提到的 .NET CLI 或套件管理器控制台指令。更�
 - **免費試用：** [嘗試 Aspose.Email](https://releases.aspose.com/email/net/)
 - **臨時執照：** [在此請求](https://purchase.aspose.com/temporary-license/)
 - **支援論壇：** [Aspose 支援](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

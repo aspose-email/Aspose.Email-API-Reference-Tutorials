@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membuat Pesan Email Baru di C#
-
 
 Apakah Anda ingin menyempurnakan aplikasi C# Anda dengan menambahkan kemampuan untuk mengirim email secara terprogram? Dengan kekuatan Aspose.Email untuk .NET, Anda dapat mengintegrasikan fungsionalitas email ke dalam aplikasi Anda dengan lancar. Dalam panduan langkah demi langkah ini, kami akan memandu Anda melalui proses pembuatan pesan email baru menggunakan Aspose.Email untuk .NET, lengkap dengan contoh kode sumber.
 
@@ -131,11 +124,3 @@ Selamat! Anda telah berhasil mempelajari cara membuat pesan email baru menggunak
    Anda dapat menemukan dokumentasi lengkap dan contoh kode di [Referensi API Aspose.Email](https://reference.aspose.com/email/net/).
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で Exchange 連絡先管理を自動化
 
 ## Aspose.Email for .NET を使用して Exchange の連絡先を削除および管理する方法
@@ -190,11 +185,3 @@ A5: Aspose.Email の API を使用して、他のアプリケーションと互�
 - **購入**： [Aspose Emailを購入する](https://purchase.aspose.com/buy)
 - **無料トライアル**： [Aspose Email 無料トライアル](https://releases.aspose.com/email/net/)
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

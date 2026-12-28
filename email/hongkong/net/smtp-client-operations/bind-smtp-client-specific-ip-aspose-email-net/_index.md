@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 實作與特定 IP 綁定的 SMTP 用戶端
 
 ## 介紹
@@ -160,11 +155,3 @@ client.BeforeSend += (sender, e) =>
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
 
 按照本指南，您可以自信地在應用程式中使用 Aspose.Email for .NET 實作綁定特定 IP 的 SMTP 用戶端。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

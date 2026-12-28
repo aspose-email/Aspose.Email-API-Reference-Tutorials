@@ -74,10 +74,6 @@ url: /pl/java/advanced-email-attachments/extracting-attachments-from-email-messa
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak zapisać załączniki e‑mail przy użyciu Aspose Email for Java
 
 Kiedy potrzebujesz **zapisać załączniki e‑mail** z plików MSG lub EML, Aspose Email for Java sprawia, że zadanie jest bezproblemowe. W tym **samouczku Aspose Email** przeprowadzimy Cię przez wszystko, co musisz wiedzieć, aby **wyodrębnić i zapisać załączniki e‑mail** z pliku MSG lub EML, krok po kroku. Po zakończeniu przewodnika będziesz mieć gotowy do uruchomienia program Java, który pobierze każdy załącznik z wiadomości i zapisze go na dysku.
@@ -180,11 +176,3 @@ Zapisywanie załączników e‑mail jest powszechnym zadaniem w aplikacjach prze
 - [Wyodrębnianie załączników e‑mail Java z Aspose.Email – Kompletny przewodnik](/email/java/attachments-handling/)
 - [Wyodrębnianie wbudowanych załączników z plików Msg Java Aspose Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Aspose Email Java Master – Parsowanie załączników Msg](/email/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

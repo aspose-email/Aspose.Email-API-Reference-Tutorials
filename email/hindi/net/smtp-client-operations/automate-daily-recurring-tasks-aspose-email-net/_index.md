@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ दैनिक आवर्ती कार्यों को स्वचालित करें
 
 ## परिचय
@@ -205,11 +200,3 @@ task.Save(@"YOUR_OUTPUT_DIRECTORY\SetRecurrenceEveryDayInterval_out.msg", TaskSa
 
 4. **यदि मेरे कार्य Outlook में सही ढंग से सहेजे नहीं जा रहे हैं तो मुझे क्या करना चाहिए?**
    सुनिश्चित करें कि आपका Outlook क्लाइंट MAPI कार्यों का समर्थन करता है और सहेजते समय सत्यापित करें कि फ़ाइल पथ सही है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

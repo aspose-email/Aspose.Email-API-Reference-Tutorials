@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 将电子邮件转换为 MHT 文件：综合指南
 
 教程类别：电子邮件转换和渲染
@@ -205,11 +200,3 @@ license.SetLicense("Aspose.Total.lic");
 - **支持**： [Aspose 电子邮件论坛](https://forum.aspose.com/c/email/10)
 
 试用这些功能，看看它们如何简化您的电子邮件处理流程。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

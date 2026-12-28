@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Conceptberichten verwerken in C# - E-mail opslaan als concept
-
 
 ## Invoering
 
@@ -111,11 +104,3 @@ Jazeker, als u de stappen in deze handleiding volgt, kunt u de verwerking van co
 ### Ondersteunt de Aspose.Email-bibliotheek andere e-mailgerelateerde functionaliteiten?
 
 Ja, de Aspose.Email-bibliotheek biedt een breed scala aan functies voor het werken met e-mailberichten, waaronder het verzenden, ontvangen en bewerken van e-mails en bijlagen. Raadpleeg de documentatie voor meer informatie: [hier](https://reference.aspose.com)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

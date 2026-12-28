@@ -50,10 +50,6 @@ url: /cs/java/attachments-handling/mastering-attachment-manipulation-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vkládání a nahrazování příloh MSG pomocí Aspose.Email Java: komplexní průvodce
 
 E‑mailové pracovní postupy, které používají soubory Outlook *.MSG*, často vyžadují programovou kontrolu nad vloženými přílohami. Ať už vytváříte automatizovanou archivaci nebo generátor zpráv řízený shodou, **jak vložit přílohu** a **jak nahradit přílohu** jsou nezbytné dovednosti. Tento tutoriál vám krok za krokem ukáže, jak přidat novou přílohu a vyměnit existující pomocí Aspose.Email pro Java, přičemž zdůrazní reálné scénáře, tipy na výkon a běžné úskalí.
@@ -289,10 +285,3 @@ Pro prohloubení znalostí zkuste připojit různé formáty e‑mailů a prostu
 - [Jak extrahovat přílohy ze souborů msg pomocí Aspose.Email pro Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
 - [Automatizace vytváření Outlook MSG v Javě s Aspose.Email: kompletní průvodce](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
 - [Jak načíst a parsovat soubory Outlook MSG pomocí Aspose.Email pro Java: komplexní průvodce](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

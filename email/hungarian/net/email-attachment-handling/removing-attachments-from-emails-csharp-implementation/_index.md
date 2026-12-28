@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mellékletek eltávolítása e-mailekből - C# implementáció
-
 
 ## Bevezetés az e-mailek mellékleteinek eltávolításába
 
@@ -105,11 +98,3 @@ Az Aspose.Email for .NET programmal kapcsolatos részletesebb információkért 
 ### Tesztelhetem az Aspose.Email könyvtárat, mielőtt integrálnám a projektembe?
 
 Igen, az Aspose próbaverziókat biztosít a könyvtáraiból, amelyeket letölthet és kipróbálhat, mielőtt döntést hozna a vásárlásról. További információkért látogassa meg weboldalukat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

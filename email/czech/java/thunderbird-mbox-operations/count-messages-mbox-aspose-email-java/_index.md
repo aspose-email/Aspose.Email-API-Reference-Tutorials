@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Počítání zpráv v souboru MBOX pomocí Aspose.Email Java: Komplexní průvodce
 
 ## Zavedení
@@ -145,11 +140,3 @@ A5: Prozkoumejte další metody poskytované `MboxrdStorageReader` extrahovat a 
 - **Bezplatná zkušební verze**: [Bezplatná zkušební verze e-mailu Aspose](https://releases.aspose.com/email/java/)
 - **Dočasná licence**: [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Podpora fóra Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

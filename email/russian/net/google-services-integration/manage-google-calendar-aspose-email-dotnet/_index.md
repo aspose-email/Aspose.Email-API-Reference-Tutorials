@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Управление встречами в Google Календаре с помощью Aspose.Email для .NET
 
 ## Введение
@@ -173,11 +168,3 @@ Aspose.Email для .NET предоставляет надежную функц�
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/email/10)
 
 Следуя этому руководству, вы теперь готовы эффективно управлять встречами в Google Calendar с помощью Aspose.Email for .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

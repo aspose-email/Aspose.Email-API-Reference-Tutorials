@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استخراج النصوص والروابط من علامات HTML باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -182,11 +177,3 @@ Console.WriteLine(plainText); // الإخراج: مثال
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 باتباع هذا الدليل، ستكتسب المعرفة اللازمة لاستخراج بيانات الروابط التشعبية وإدارتها بكفاءة في تطبيقات .NET باستخدام Aspose.Email لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mails verbinden en toevoegen met Aspose.Email voor .NET
 
 ## Invoering
@@ -189,11 +184,3 @@ Als u de functies van Aspose.Email verder wilt verkennen, kunt u ook dieper inga
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Verken deze bronnen om uw begrip te verdiepen en het potentieel van Aspose.Email in uw .NET-toepassingen te maximaliseren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

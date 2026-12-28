@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ορισμός κατάστασης συμμετέχοντα σε ραντεβού με το Aspose.Email για .NET
 ## Πώς να διαχειριστείτε την κατάσταση του συμμετέχοντα σε ραντεβού χρησιμοποιώντας το Aspose.Email για .NET
 Στο σημερινό γρήγορο επιχειρηματικό περιβάλλον, η αποτελεσματική οργάνωση και διαχείριση συσκέψεων είναι ζωτικής σημασίας. Ο ορισμός καταστάσεων συμμετεχόντων, όπως "Αποδοχή" ή "Απορρίφθηκε", μπορεί να απλοποιήσει σημαντικά τη διαδικασία προγραμματισμού ραντεβού. Αυτός ο οδηγός θα σας καθοδηγήσει στην εφαρμογή αυτής της λειτουργίας χρησιμοποιώντας το Aspose.Email για .NET.
@@ -160,11 +155,3 @@ if (!Directory.Exists(outputDirectory))
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη μέσω email από την Aspose](https://forum.aspose.com/c/email/10)
 
 Δοκιμάστε να εφαρμόσετε αυτές τις λύσεις στα έργα σας και ζήστε την βελτιστοποιημένη δύναμη του Aspose.Email για .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

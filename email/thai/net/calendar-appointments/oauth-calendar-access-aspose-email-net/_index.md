@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การตรวจสอบสิทธิ์ OAuth และการจัดการการเข้าถึงปฏิทินด้วย Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -178,11 +173,3 @@ A5: กำหนดกฎโดยใช้ `AccessControlRule` โดยมี�
 - **สนับสนุน:** [ฟอรั่มอีเมล์ Aspose](https://forum.aspose.com/c/email/10)
 
 หากทำตามคำแนะนำนี้ คุณก็พร้อมที่จะนำการตรวจสอบสิทธิ์ OAuth ไปใช้และจัดการกฎการเข้าถึงปฏิทินโดยใช้ Aspose.Email สำหรับ .NET ในโปรเจ็กต์ของคุณแล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

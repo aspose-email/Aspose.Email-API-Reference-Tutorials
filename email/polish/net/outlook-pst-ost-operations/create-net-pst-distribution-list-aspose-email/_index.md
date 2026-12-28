@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak utworzyć listę dystrybucyjną .NET PST przy użyciu Aspose.Email: przewodnik krok po kroku
 
 ## Wstęp
@@ -150,11 +145,3 @@ A: Upewnij się, że Twój system spełnia wymagania dotyczące wersji .NET Fram
 - **Wsparcie**:Odwiedź [Forum Aspose](https://forum.aspose.com/c/email/10) Aby uzyskać więcej pomocy.
 
 Dzięki temu przewodnikowi będziesz dobrze wyposażony do implementacji list dystrybucyjnych PST przy użyciu Aspose.Email dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Email .NET: توصيل مهام Exchange وإدارتها بسهولة
 
 ## مقدمة
@@ -227,11 +222,3 @@ public class DeleteExchangeTask {
 - قم بمراقبة زمن انتقال الشبكة وحمل الخادم لتحسين أوقات الاستجابة.
 
 قم بتنفيذ هذه الممارسات لتعزيز قابلية التوسع وموثوقية حلول إدارة المهام الخاصة بك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

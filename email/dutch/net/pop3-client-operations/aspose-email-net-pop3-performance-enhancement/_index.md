@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verhoog de snelheid van het ophalen van e-mails: de POP3-modus met meerdere verbindingen van Aspose.Email .NET
 
 ## Invoering
@@ -154,11 +149,3 @@ Vervolgens gaat u dieper in op de geavanceerde functies van Aspose.Email of past
    
 2. **Hoe installeer ik Aspose.Email voor .NET?**
    - Gebruik de meegeleverde installatieopdrachten via .NET CLI of Package Manager om Aspose.Email aan uw project toe te voegen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

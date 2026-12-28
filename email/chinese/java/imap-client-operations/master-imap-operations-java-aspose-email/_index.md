@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 库掌握 Java 中的 IMAP 操作
 
 ## 介绍
@@ -245,11 +240,3 @@ public class DeleteFolder {
 - “Java 中的 IMAP 操作”
 - “Aspose.Email for Java”
 - 《Java电子邮件管理》
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

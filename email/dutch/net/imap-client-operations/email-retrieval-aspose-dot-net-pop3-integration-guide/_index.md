@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheers e-mailophaling met Aspose.Email voor .NET: een uitgebreide handleiding voor POP3-integratie
 
 ## Invoering
@@ -166,11 +161,3 @@ A5: Aspose.Email ondersteunt ook IMAP-integratie; raadpleeg hun documentatie op 
 - **Download**: Download de nieuwste versie van Aspose.Email voor .NET van [Releases-pagina](https://releases.aspose.com/email/net/)
 - **Aankoop**: Koop een licentie of ontvang een gratis proefversie op [Aspose Aankoop](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: Download en test Aspose.Email voor .NET met deze link: [Gratis proefperiode](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

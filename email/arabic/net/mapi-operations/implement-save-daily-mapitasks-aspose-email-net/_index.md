@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تنفيذ وحفظ مهام MapiTasks المتكررة يوميًا باستخدام Aspose.Email في .NET
 
 ## مقدمة
@@ -213,11 +208,3 @@ A2: استخدم كتل try-catch لإدارة أي استثناءات إدخا�
 
 **س5: كيف يمكنني ضمان التوافق عبر بيئات .NET المختلفة؟**
 A5: اختبر تنفيذك في كل بيئة مستهدفة واستخدم التجميع الشرطي إذا لزم الأمر.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

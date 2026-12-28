@@ -7,17 +7,9 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion du codage de texte par défaut – Implémentation C#
 
-
 Dans le domaine du développement logiciel, la gestion de l'encodage de texte est essentielle pour garantir l'intégrité des données et une communication fluide entre les différents systèmes. Avec C# et Aspose.Email pour .NET, la gestion de l'encodage de texte par défaut devient une tâche fondamentale. Cet article vous guidera pas à pas dans la gestion de l'encodage de texte par défaut dans une implémentation C# à l'aide de la bibliothèque Aspose.Email.
-
 
 ## Introduction au codage de texte dans le développement de logiciels
 
@@ -144,11 +136,3 @@ UTF-8 est un codage polyvalent qui prend en charge une large gamme de caractère
 ### Comment puis-je gérer l'encodage du texte lors de la réception d'e-mails ?
 
 Lors de la réception d'e-mails, vérifiez l'encodage utilisé dans les en-têtes. Décodez ensuite le corps de l'e-mail avec l'encodage correspondant pour garantir un affichage correct.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

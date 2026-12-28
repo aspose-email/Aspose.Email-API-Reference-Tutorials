@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Outlook 메일링 목록을 읽는 방법: 완전한 가이드
 
 이메일 관리 및 자동화의 역동적인 환경에서 Microsoft Outlook, 특히 PST 파일에서 메일 그룹을 효과적으로 처리하는 것은 어려울 수 있습니다. 엔터프라이즈 개발자든 .NET 개발 초보자든 원활한 커뮤니케이션 워크플로를 위해서는 이 작업을 완벽하게 숙달하는 것이 필수적입니다. 이 종합 가이드는 Aspose.Email for .NET을 사용하여 PST 파일에서 메일 그룹을 효율적으로 읽는 방법을 안내합니다.
@@ -58,11 +53,3 @@ Aspose.Email을 설치한 후에는 프로젝트에서 초기화하는 것이 �
    - 입력 및 출력 디렉토리를 정의하고 존재하는지 확인합니다.
      ```csharp
      string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

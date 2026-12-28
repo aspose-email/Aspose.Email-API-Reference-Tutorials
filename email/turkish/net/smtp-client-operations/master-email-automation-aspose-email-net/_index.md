@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ana E-posta Otomasyonu: Aspose.Email for .NET Kullanarak Exchange Listelerini Bağlayın ve Yönetin
 
 ## giriiş
@@ -148,11 +143,3 @@ Entegrasyon becerilerinizi bir üst seviyeye taşımaya hazır mısınız? Bu ç
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET ile e-posta otomasyonunun dünyasına dalın ve uygulamanızın yeteneklerini bugünden yükseltin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Добавление новых вложений TNEF в C#
-
 
 ## Введение в вложения TNEF и Aspose.Email для .NET
 
@@ -96,11 +89,3 @@ message.Save("path/to/modified_email.eml", emlSaveOptions);
 ### Где я могу найти больше документации и примеров?
 
 Более подробную документацию и примеры кода можно найти на сайте [Документация Aspose.Email для .NET](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

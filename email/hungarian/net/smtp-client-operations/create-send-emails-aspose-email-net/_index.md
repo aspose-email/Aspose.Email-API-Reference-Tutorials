@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailek létrehozása és küldése az Aspose.Email for .NET használatával: Átfogó oktatóanyag
 
 ## Bevezetés
@@ -186,11 +181,3 @@ A5: Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/email/10) közö
 - **Licenc vásárlása**teljes funkcionalitásért vásároljon licencet a következő címen: [Aspose vásárlás](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió és ideiglenes licenc**Próbálja ki az Aspose.Emailt ingyenes próbaverzióval vagy ideiglenes licenccel a következő címen: [Aspose letöltések](https://releases.aspose.com/email/net/) és [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/), rendre.
 - **Támogatás**További segítségért látogassa meg a következőt: [Aspose támogatás](https://support.aspose.com) oldal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

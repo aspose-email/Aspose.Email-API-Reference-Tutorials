@@ -74,10 +74,6 @@ url: /ru/java/advanced-email-attachments/extracting-attachments-from-email-messa
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как сохранять вложения электронных писем с помощью Aspose Email for Java
 
 Когда вам нужно **сохранять вложения электронных писем** из файлов MSG или EML, Aspose Email for Java делает эту задачу простой. В этом **уроке Aspose Email** мы пройдемся по всему, что вам нужно знать, чтобы **извлекать и сохранять вложения электронных писем** из файла MSG или EML, шаг за шагом. К концу руководства у вас будет готовая к запуску Java‑программа, которая извлекает каждое вложение из сообщения и сохраняет его на диск.
@@ -180,10 +176,3 @@ A: По любым техническим вопросам или запроса
 - [Извлечение вложений электронных писем Java с Aspose.Email – Полное руководство](/email/java/attachments-handling/)
 - [Извлечение встроенных вложений из файлов Msg Java Aspose Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Aspose Email Java Master: разбор вложений Msg](/email/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

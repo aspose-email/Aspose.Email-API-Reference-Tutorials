@@ -56,11 +56,6 @@ url: /zh/java/exchange-server-integration/aspose-email-exchange-mailbox-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 在 Java 中访问 Exchange 邮箱
 
 ## 介绍
@@ -278,12 +273,3 @@ A: 单个开发者或服务器许可证可在授权机器上无限次部署。
 - [如何使用 Aspose.Email for Java 创建 EWSClient 实例：Exchange Server 集成指南](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [如何在 Java 中使用 Aspose.Email 连接 Exchange Server：分步指南](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [如何使用 Aspose.Email for Java 访问共享邮箱：完整指南](/email/java/exchange-server-integration/aspose-email-java-access-shared-mailbox/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

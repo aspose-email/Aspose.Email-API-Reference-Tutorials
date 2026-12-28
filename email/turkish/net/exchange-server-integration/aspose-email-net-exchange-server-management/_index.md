@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET ile Exchange Server Yönetiminde Uzmanlaşma
 
 ## giriiş
@@ -151,11 +146,3 @@ Daha fazla bilgi ve araçlar için şu bağlantılara bakın:
 - **Destek Forumu**: [Aspose E-posta Forumu](https://forum.aspose.com/c/email/10)
 
 Exchange Server dağıtım listelerini yönetmede Aspose.Email .NET'i anlamanızı ve uygulamanızı geliştirmek için bu kaynakları inceleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

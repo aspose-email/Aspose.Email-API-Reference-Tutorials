@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So listen Sie öffentliche Ordner in .NET mit dem EWS-Client von Aspose.Email auf
 
 ## Einführung
@@ -175,11 +170,3 @@ Bereit, diese Lösungen zu implementieren? Testen Sie den Code auf Ihrem System 
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
 
 Beginnen Sie noch heute mit der einfachen Verwaltung Ihrer öffentlichen Ordner mit Aspose.Email für .NET und steigern Sie Ihre Produktivität!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

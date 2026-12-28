@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET için Aspose.Email'i Ustalaştırın: E-posta Özelliklerini Zahmetsizce Yapılandırın
 
 ## giriiş
@@ -213,11 +208,3 @@ E-postanın önceliğini atayarak ayarlayabilirsiniz. `MailPriority.High`, `Mail
 
 ### E-postalar için teslimat bildirimlerini yapılandırabilir miyim?
 Evet, teslimat bildirimi seçeneklerini etkinleştirebilirsiniz. `OnSuccess` Ve `OnError` kullanarak `DeliveryNotificationOptions` mülk.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دليل شامل لإدارة مهام Exchange باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -165,11 +160,3 @@ Install-Package Aspose.Email
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 ابدأ رحلتك لإتقان إدارة مهام Exchange باستخدام Aspose.Email لـ .NET اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

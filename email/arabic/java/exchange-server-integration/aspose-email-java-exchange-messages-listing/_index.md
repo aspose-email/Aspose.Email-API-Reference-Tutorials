@@ -67,10 +67,6 @@ url: /ar/java/exchange-server-integration/aspose-email-java-exchange-messages-li
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية الاتصال بـ Exchange وإدراج المجلدات العامة في Java
 
 ## مقدمة
@@ -276,10 +272,3 @@ void listMessagesFromSubFolders(IEWSClient client, ExchangeFolderInfo folder) {
 - [كيفية الاتصال بخادم Exchange باستخدام Aspose.Email في Java: دليل خطوة بخطوة](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [كيفية الاتصال وإدراج مجلدات خادم Exchange باستخدام Aspose.Email for Java](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
 - [إدارة مجلدات خادم Exchange باستخدام Aspose.Email for Java: دليل شامل](/email/java/exchange-server-integration/exchange-server-folders-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

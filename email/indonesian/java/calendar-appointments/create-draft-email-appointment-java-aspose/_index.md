@@ -63,11 +63,6 @@ url: /id/java/calendar-appointments/create-draft-email-appointment-java-aspose/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Buat file ics java dan draf janji dengan Aspose
 
 ## Pendahuluan
@@ -260,12 +255,3 @@ A: Kunjungi dokumentasi resmi di [Aspose's Documentation Page](https://reference
 - [Cara Membaca Beberapa Acara Kalender dari File ICS Menggunakan Aspose.Email di Java](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [Buat Undangan Berbagi Kalender dengan Aspose.Email untuk Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [Cara Mengekstrak Item Kalender Outlook ke ICS Menggunakan Aspose.Email untuk Java](/email/java/calendar-appointments/extract-outlook-calendar-to-ics-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

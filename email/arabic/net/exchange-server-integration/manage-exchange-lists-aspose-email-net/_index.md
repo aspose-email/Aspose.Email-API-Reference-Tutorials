@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إدارة قوائم توزيع Exchange باستخدام Aspose.Email لـ .NET
 
 في عالمنا الرقمي المتسارع، تُعدّ إدارة قوائم توزيع البريد الإلكتروني بفعالية أمرًا بالغ الأهمية للمؤسسات التي تعتمد على أدوات اتصال مثل Microsoft Exchange Server. سواء كنت متخصصًا في تكنولوجيا المعلومات أو مطورًا يسعى لتبسيط سير عملك، فإن دمج Aspose.Email لـ .NET يُبسّط هذه العملية بشكل كبير. سيرشدك هذا الدليل الشامل خلال عملية الاتصال بخادم Exchange، وإنشاء قوائم التوزيع وتكوينها، وإدارة أعضائها باستخدام Aspose.Email لـ .NET.
@@ -187,11 +182,3 @@ client.DeleteFromDistributionList(distributionList, membersToDelete);
 - **شراء**:فكر في شراء ترخيص للاستخدام طويل الأمد في [شراء Aspose](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مدتها 30 يومًا من [نسخة تجريبية مجانية من Aspose](https://releases.aspose.com/email/net/)
 - **رخصة مؤقتة**:تقدم بطلب للحصول على ترخيص مؤقت في [ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

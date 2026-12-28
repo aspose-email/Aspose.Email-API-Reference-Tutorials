@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Handledning: Så här laddar du en Outlook-mallfil i .NET med hjälp av Aspose.Email
 
 ## Introduktion
@@ -148,11 +143,3 @@ Utforska ytterligare funktioner i Aspose.Email för .NET för att utöka din app
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/email/10)
 
 Med den här kunskapen är du nu rustad att effektivt ladda och hantera Outlook-mallar i dina .NET-applikationer med hjälp av Aspose.Email. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Javaでメールマージをマスター：Aspose.Emailでパーソナライズされたメールを作成する
 
 ## 導入
@@ -225,11 +220,3 @@ CRM システムとの統合により、データベースから受信者デー�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 次のステップに進み、Aspose.Email for Java を使用してパーソナライズされた電子メール ソリューションの実装を今すぐ開始しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

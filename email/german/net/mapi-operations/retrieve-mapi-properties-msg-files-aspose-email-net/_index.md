@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrahieren Sie MAPI-Eigenschaften aus MSG-Dateien mit Aspose.Email für .NET: Eine vollständige Anleitung
 
 ## Einführung
@@ -138,11 +133,3 @@ Sie sollten nun ein solides Verständnis dafür haben, wie Sie MAPI-Eigenschafte
 - [Support-Forum](https://forum.aspose.com/c/email/10)
 
 Sind Sie bereit, diese Lösung in Ihren Projekten zu implementieren? Tauchen Sie ein in die Dokumentation und beginnen Sie noch heute mit dem Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

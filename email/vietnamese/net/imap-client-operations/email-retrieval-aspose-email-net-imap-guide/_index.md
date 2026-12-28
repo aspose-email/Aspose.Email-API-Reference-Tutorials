@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc truy xuất email với Aspose.Email cho .NET: Hướng dẫn truy vấn và máy khách IMAP tối ưu của bạn
 
 ## Giới thiệu
@@ -218,11 +213,3 @@ Khám phá thêm bằng cách tích hợp các khả năng khác của Aspose.Em
    - Sử dụng xử lý hàng loạt và cấu trúc truy vấn hiệu quả để quản lý tài nguyên hiệu quả.
 4. **Có giải pháp thay thế nào cho Aspose.Email để truy xuất email trong .NET không?**
    - Hãy xem xét các thư viện như MailKit hoặc System.Net.Mail, nhưng Aspose.Email cung cấp chức năng rộng hơn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

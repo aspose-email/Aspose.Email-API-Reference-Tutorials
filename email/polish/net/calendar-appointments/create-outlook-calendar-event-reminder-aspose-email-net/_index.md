@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak utworzyć i zapisać wydarzenie w kalendarzu programu Outlook z przypomnieniem przy użyciu Aspose.Email dla platformy .NET
 
 ## Wstęp
@@ -166,11 +161,3 @@ Gotowy, aby przenieść swoje umiejętności zarządzania kalendarzem na wyższy
 - [Wsparcie](https://forum.aspose.com/c/email/10)
 
 Rozpocznij już dziś podróż ku efektywnemu zarządzaniu kalendarzem z Aspose.Email dla .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

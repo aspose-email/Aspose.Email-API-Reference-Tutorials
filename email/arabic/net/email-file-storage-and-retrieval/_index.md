@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تخزين واسترجاع ملفات البريد الإلكتروني بكفاءة
-
 
 ## مقدمة
 
@@ -35,11 +28,3 @@
 تعلّم كيفية قراءة رسائل تخزين NSF باستخدام C# وAspose.Email لـ .NET. دليل خطوة بخطوة مع أمثلة برمجية.
 ### [حفظ الرسائل من وحدة تخزين Zimbra TGZ باستخدام C#](./saving-messages-from-zimbra-tgz-storage-with-csharp/)
 تعرّف على كيفية استخراج رسائل البريد الإلكتروني Zimbra TGZ باستخدام Aspose.Email لـ .NET. دليل خطوة بخطوة مع الكود المصدري لإدارة بريد إلكتروني فعّالة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

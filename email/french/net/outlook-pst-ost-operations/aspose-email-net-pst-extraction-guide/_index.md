@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Email .NET pour l'extraction de messages PST : Guide du développeur
 
 ## Introduction
@@ -212,11 +207,3 @@ A5 : Oui, Aspose.Email prend en charge l’ouverture des fichiers PST chiffrés
 - **Soutien:** Pour obtenir de l'aide, visitez le [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
 
 Commencez à explorer et à mettre en œuvre ces fonctionnalités pour rationaliser vos processus de gestion des e-mails dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

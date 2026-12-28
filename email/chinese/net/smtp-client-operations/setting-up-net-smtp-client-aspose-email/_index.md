@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email 设置 .NET SMTP 客户端：综合指南
 
 ## 介绍
@@ -167,11 +162,3 @@ SmtpClient client = new SmtpClient("smtp.domain.com", 25);
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
 
 现在您已经掌握了知识和工具，请开始在您的 .NET 项目中实施 Aspose.Email，以实现无缝电子邮件集成。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

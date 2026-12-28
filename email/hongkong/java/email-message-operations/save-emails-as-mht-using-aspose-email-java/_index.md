@@ -60,10 +60,6 @@ url: /zh-hant/java/email-message-operations/save-emails-as-mht-using-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Email 授權將電子郵件儲存為 MHT
 
 ## 介紹
@@ -280,10 +276,3 @@ A: 完全支援。`MailMessage.load` 能讀取 EML、MSG 以及其他支援的�
 - [精通 Aspose.Email for Java：授權與電子郵件處理指南](/email/java/getting-started/mastering-aspose-email-java-license-email-handling/)
 - [如何使用 Aspose.Email for Java 將 MSG 轉換為 MHT – 步驟指南](/email/java/email-conversion-rendering/convert-mapi-messages-to-mht-aspose-email-java/)
 - [如何使用 Aspose.Email for Java 儲存 MSG 電子郵件](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

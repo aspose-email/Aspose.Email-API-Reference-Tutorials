@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailek biztonságos lekérése .NET IMAP klienssel az Aspose.Email használatával
 
 ## Bevezetés
@@ -170,11 +165,3 @@ Következő lépések: Kísérletezz az IMAP kliens beállításainak integrál�
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Használja ki az Aspose.Email for .NET erejét, és forradalmasítsa az e-mail kommunikáció kezelését alkalmazásaiban!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

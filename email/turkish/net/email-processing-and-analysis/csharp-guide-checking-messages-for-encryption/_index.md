@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# Kılavuzu - Mesajların Şifrelenmesinin Denetlenmesi
-
 
 Günümüzün dijital çağında, hassas bilgilerin güvenliğini sağlamak çok önemlidir. Şifreleme, verileri meraklı gözlerden korumada önemli bir rol oynar. E-posta iletişimiyle çalışan bir .NET geliştiricisiyseniz, Aspose.Email'in mesaj şifrelemesini kolaylaştırmak için güçlü araçlar sağladığını bilmek sizi memnun edecektir. Bu kılavuzda, .NET için Aspose.Email kullanarak mesajların şifrelenmesi için adım adım kontrol etme sürecini ele alacağız. Hadi başlayalım!
 
@@ -164,11 +157,3 @@ Evet, Aspose.Email, ekler veya e-posta gövdesinin belirli bölümleri gibi bir 
 ### Aspose.Email for .NET hakkında daha fazla bilgiyi nerede bulabilirim?
 
 Daha ayrıntılı bilgi, örnekler ve belgeler için şu adresi ziyaret edin: [Aspose.Email for .NET Belgeleri](https://reference.aspose.com/email/net) sayfa.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

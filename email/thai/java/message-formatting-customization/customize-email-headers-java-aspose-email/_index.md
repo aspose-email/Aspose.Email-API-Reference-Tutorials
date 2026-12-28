@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การปรับแต่งส่วนหัวอีเมลใน Java โดยใช้ Aspose.Email
 
 ## การแนะนำ
@@ -166,11 +161,3 @@ message.addHeader("X-Custom-Header", "HeaderValue");
 - **ทดลองใช้งานฟรี:** [ทดลองใช้ Aspose Email ฟรี](https://releases.aspose.com/email/java/)
 - **ใบอนุญาตชั่วคราว:** [รับใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน:** [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

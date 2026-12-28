@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как сохранить электронные письма из файлов PST в MemoryStream в .NET с помощью Aspose.Email
 ## Введение
 Извлечение писем из файлов PST без сохранения их на диск может значительно упростить архивацию и обработку данных. В этом руководстве показано, как использовать Aspose.Email для .NET для сохранения сообщений непосредственно в `MemoryStream`, повышая как эффективность, так и гибкость.
@@ -135,11 +130,3 @@ foreach (MessageInfo messageInfo in inbox.EnumerateMessages())
 - [Бесплатная пробная версия](https://releases.aspose.com/email/net/)
 - [Запрос на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

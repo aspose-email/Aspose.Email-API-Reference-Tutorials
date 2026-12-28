@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man ansluter och säkerhetskopierar Exchange Server-mappar med Aspose.Email för Java
 
 ## Introduktion
@@ -201,11 +196,3 @@ Redo att implementera dessa lösningar i dina projekt? Utforska våra resurser n
 - **Köp en licens:** [Köp Aspose.Email](https://purchase.aspose.com/buy)
 - **Gratis provperiod:** [Starta gratis provperiod](https://releases.aspose.com/email/java/)
 - **Tillfällig licens:** [Få tillfällig licens](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

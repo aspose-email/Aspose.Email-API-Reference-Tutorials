@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP-inactiviteitsbewaking in Java onder de knie krijgen met Aspose.Email
 
 ## Invoering
@@ -186,11 +181,3 @@ U beheerst nu de configuratie van IMAP Idle Monitoring en e-mailsynchronisatie m
 - Ontdek integratiemogelijkheden met andere systemen of services.
 
 Klaar om uw Java-applicaties naar een hoger niveau te tillen? Implementeer deze oplossingen vandaag nog!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

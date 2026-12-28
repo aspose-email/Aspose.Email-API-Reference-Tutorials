@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestion sécurisée des messages : chiffrement et déchiffrement en C#
-
 
 À l'ère du numérique, garantir la sécurité des informations sensibles lors des communications est primordial. Les cybermenaces évoluent constamment, rendant cruciale la mise en œuvre de mécanismes de chiffrement et de déchiffrement robustes pour protéger nos données. Cet article vous guidera dans la gestion sécurisée des messages grâce au chiffrement et au déchiffrement en C#, à l'aide d'Aspose.Email pour .NET.
 
@@ -106,11 +99,3 @@ Il est recommandé de se tenir au courant des dernières normes et bonnes pratiq
 ### Où puis-je trouver plus d’informations sur l’utilisation d’Aspose.Email pour .NET ?
 
 Vous pouvez trouver une documentation complète et des exemples sur l'utilisation d'Aspose.Email pour .NET à l'adresse [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

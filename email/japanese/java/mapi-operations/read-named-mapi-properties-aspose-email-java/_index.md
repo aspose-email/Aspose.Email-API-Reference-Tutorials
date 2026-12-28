@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JavaでAspose.Emailを使用して名前付きMAPIプロパティを読み取る方法
 
 ## 導入
@@ -201,11 +196,3 @@ Java で Aspose.Email を使用する場合は、次の点に注意してくだ�
    - はい、添付ファイルのコレクションを反復処理し、各アイテムに同様のプロパティ抽出ロジックを適用します。
 3. **アプリケーションで MSG または EML 以外の形式の電子メールを処理する必要がある場合はどうなりますか?**
    - Aspose.Emailはさまざまなメール形式をサポートしています。 [Asposeのドキュメント](https://docs.aspose.com/email/java/) 詳細については。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie zarządzania serwerem Exchange za pomocą Aspose.Email dla Java
 ## Wstęp
 W dzisiejszym dynamicznym środowisku biznesowym efektywne zarządzanie pocztą e-mail jest kluczowe. Niezależnie od tego, czy jesteś profesjonalistą IT w przedsiębiorstwie, czy deweloperem, który chce zautomatyzować przepływy pracy, połączenie z serwerem Exchange może znacznie usprawnić Twoje operacje. Ten kompleksowy przewodnik przeprowadzi Cię przez korzystanie z Aspose.Email for Java w celu połączenia i zarządzania serwerem Microsoft Exchange.
@@ -180,11 +175,3 @@ Następne kroki obejmują eksplorację bardziej zaawansowanych funkcji bibliotek
    - Aby uzyskać pełną funkcjonalność bez ograniczeń, konieczny jest ważny zakup lub tymczasowa licencja.
 4. **Czy Java 16 jest ścisłym wymogiem?**
    - Chociaż jest to zalecane, sprawdź zgodność z wersją JDK.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

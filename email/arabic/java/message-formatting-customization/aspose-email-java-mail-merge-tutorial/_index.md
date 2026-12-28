@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان دمج البريد في جافا: إنشاء رسائل بريد إلكتروني مخصصة باستخدام Aspose.Email
 
 ## مقدمة
@@ -225,11 +220,3 @@ try {
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
 
 اتخذ الخطوة التالية وابدأ في تنفيذ حلول البريد الإلكتروني المخصصة مع Aspose.Email لـ Java اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

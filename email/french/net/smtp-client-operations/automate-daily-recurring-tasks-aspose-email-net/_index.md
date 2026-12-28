@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisez les tâches quotidiennes récurrentes avec Aspose.Email pour .NET
 
 ## Introduction
@@ -205,11 +200,3 @@ Prêt à mettre cela en pratique ? Essayez d'intégrer une tâche quotidienne r
 
 4. **Que dois-je faire si mes tâches ne sont pas enregistrées correctement dans Outlook ?**
    Assurez-vous que votre client Outlook prend en charge les tâches MAPI et vérifiez que le chemin du fichier est correct lors de l’enregistrement.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Integrazione di Google OAuth e contatti Gmail tramite Aspose.Email per .NET
 
 ## Introduzione
@@ -177,11 +172,3 @@ A5: Esplora il [Documentazione di Aspose](https://reference.aspose.com/email/net
 - **Forum di supporto**: [Supporto Aspose](https://forum.aspose.com/c/email/10)
 
 Seguendo questa guida, puoi integrare efficacemente il recupero dei token OAuth e gli aggiornamenti dei contatti Gmail nelle tue applicazioni .NET utilizzando Aspose.Email. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

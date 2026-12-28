@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les tâches MAPI avec récurrence mensuelle grâce à Aspose.Email pour .NET
 
 ## Introduction
@@ -162,11 +157,3 @@ A5 : Vous pouvez accéder aux forums communautaires et au support professionnel 
 - **Achat:** [Acheter Aspose.Email](https://purchase.aspose.com/buy)
 - **Essai gratuit :** [Essayez Aspose.Email](https://releases.aspose.com/email/net/)
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

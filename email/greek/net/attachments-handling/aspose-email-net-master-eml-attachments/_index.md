@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αποτελεσματική διαχείριση email με το Aspose.Email .NET: Φόρτωση και εμφάνιση συνημμένων EML
 
 ## Εισαγωγή
@@ -158,11 +153,3 @@ foreach (Attachment attachment in mailMsg.Attachments)
 - **Δωρεάν δοκιμή**Ξεκινήστε με μια δωρεάν δοκιμή στο [Σελίδα Δωρεάν Δοκιμής του Aspose](https://releases.aspose.com/email/net/).
 - **Προσωρινή Άδεια**Αποκτήστε προσωρινή πρόσβαση για όλες τις λειτουργίες μέσω [Σελίδα Προσωρινής Άδειας Χρήσης Aspose](https://purchase.aspose.com/temporary-license/).
 - **Φόρουμ Υποστήριξης**: Γίνετε μέλος της κοινότητας στο [Φόρουμ υποστήριξης ηλεκτρονικού ταχυδρομείου Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

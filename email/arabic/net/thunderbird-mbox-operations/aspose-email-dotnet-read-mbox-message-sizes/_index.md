@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # قراءة أحجام رسائل MBOX باستخدام Aspose.Email لـ .NET: دليل كامل
 
 ## مقدمة
@@ -163,11 +158,3 @@ A1: يقوم ملف MBOX بتخزين رسائل البريد الإلكترون
 - **منتدى الدعم:** [دعم Aspose](https://forum.aspose.com/c/email/10)
 
 قم بأخذ تطبيقات .NET الخاصة بك إلى المستوى التالي مع Aspose.Email لـ .NET، وابدأ في معالجة رسائل البريد الإلكتروني بكفاءة اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

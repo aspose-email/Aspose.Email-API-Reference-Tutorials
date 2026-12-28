@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email .NET 初始化和檢索統一訊息配置
 
 ## 介紹
@@ -169,11 +164,3 @@ catch (Exception ex)
 - **支援**： [Aspose 電子郵件論壇](https://forum.aspose.com/c/email/10)
 
 立即開始實施這些功能，並充分發揮應用程式中電子郵件整合的潛力！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

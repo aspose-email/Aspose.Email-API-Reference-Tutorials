@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เพิ่มประสิทธิภาพการทำงานของ POP3 ใน Java ด้วย Aspose อีเมล: คำแนะนำการเชื่อมต่อหลายจุดเทียบกับการเชื่อมต่อจุดเดียว
 
 ## การแนะนำ
@@ -164,11 +159,3 @@ pop3Client.setUseMultiConnection(โหมด MultiConnection.เปิดใช
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 ลองใช้กลยุทธ์เหล่านี้วันนี้เพื่อเพิ่มประสิทธิภาพกระบวนการค้นหาอีเมลและเพิ่มประสิทธิภาพการทำงาน!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

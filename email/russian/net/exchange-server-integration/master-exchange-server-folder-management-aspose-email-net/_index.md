@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления папками Exchange Server с помощью Aspose.Email для .NET
 
 Эффективное управление папками в почтовом ящике Exchange Server необходимо для организованной электронной переписки и повышения производительности. Это всеобъемлющее руководство покажет вам, как использовать библиотеку Aspose.Email for .NET для создания, управления и удаления папок на вашем сервере Exchange, используя ее мощные функции.
@@ -246,11 +241,3 @@ public class CheckAndDeleteFolders
 - **Пакетная обработка:** Выполняйте операции с папками пакетами, чтобы снизить нагрузку на сервер.
 - **Обработка ошибок:** Реализуйте надежную обработку ошибок при сетевых неполадках и несанкционированном доступе.
 - **Управление памятью:** Незамедлительно избавляйтесь от неиспользуемых предметов, чтобы освободить ресурсы.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

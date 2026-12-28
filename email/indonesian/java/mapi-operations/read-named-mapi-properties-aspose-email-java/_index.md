@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membaca Properti MAPI Bernama Menggunakan Aspose.Email di Java
 
 ## Perkenalan
@@ -201,11 +196,3 @@ Mengapa tidak mencobanya? Menerapkan solusi ini dapat meningkatkan cara Anda men
    - Ya, ulangi koleksi lampiran dan terapkan logika ekstraksi properti yang serupa untuk setiap item.
 3. **Bagaimana jika aplikasi saya perlu menangani email dalam format selain MSG atau EML?**
    - Aspose.Email mendukung berbagai format email; lihat [Dokumentasi Aspose](https://docs.aspose.com/email/java/) untuk rinciannya.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

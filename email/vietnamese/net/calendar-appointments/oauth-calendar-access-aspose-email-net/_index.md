@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ xác thực OAuth và quản lý quyền truy cập lịch với Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -178,11 +173,3 @@ A5: Xác định các quy tắc sử dụng `AccessControlRule` với phạm vi 
 - **Ủng hộ:** [Diễn đàn Email Aspose](https://forum.aspose.com/c/email/10)
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn đã được trang bị đầy đủ để triển khai xác thực OAuth và quản lý các quy tắc truy cập lịch bằng Aspose.Email cho .NET trong các dự án của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

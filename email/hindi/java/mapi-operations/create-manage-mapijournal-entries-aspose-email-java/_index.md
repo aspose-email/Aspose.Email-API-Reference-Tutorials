@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Email के साथ MAPI जर्नल प्रविष्टियाँ कैसे बनाएँ और प्रबंधित करें
 
 ईमेल से संबंधित कार्यों को प्रोग्रामेटिक रूप से प्रबंधित करना चुनौतीपूर्ण हो सकता है, खासकर जब किसी PST फ़ाइल के भीतर जर्नल प्रविष्टियाँ बनाने और प्रबंधित करने जैसी जटिल सुविधाओं से निपटना हो। यह ट्यूटोरियल आपको जावा में Aspose.Email लाइब्रेरी का उपयोग करके MAPI जर्नल प्रविष्टियाँ और अनुलग्नक कुशलतापूर्वक बनाने और प्रबंधित करने के लिए मार्गदर्शन करेगा। जावा के लिए Aspose.Email का लाभ उठाकर, आप अपनी ईमेल प्रबंधन प्रक्रियाओं को सुव्यवस्थित करेंगे।
@@ -195,11 +190,3 @@ Aspose.Email की अन्य सुविधाओं को तलाशन
 - **खरीद लाइसेंस**: [Aspose.Email खरीदें](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण**: [मूल्यांकन के लिए अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच**: [Aspose ईमेल फोरम](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

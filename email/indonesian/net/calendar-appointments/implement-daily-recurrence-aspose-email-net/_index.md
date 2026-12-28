@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Pola Pengulangan Harian dengan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -54,11 +49,3 @@ Install-Package Aspose.Email
 
 **Antarmuka Pengguna Pengelola Paket NuGet:**
 - Buka Pengelola Paket NuGet di Visual Studio, cari "Aspose.Email\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

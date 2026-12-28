@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Umfassende Anleitung zum Konfigurieren eines SMTP-Clients und Weiterleiten von E-Mails mit Aspose.Email für Java
 
 ## Einführung
@@ -165,11 +160,3 @@ Bereit, diese Lösungen zu implementieren? Beginnen Sie mit der Einrichtung Ihre
 - **Kostenlose Testversion**: [30 Tage kostenlos testen](https://releases.aspose.com/email/java/)
 - **Temporäre Lizenz**: [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose E-Mail-Support](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

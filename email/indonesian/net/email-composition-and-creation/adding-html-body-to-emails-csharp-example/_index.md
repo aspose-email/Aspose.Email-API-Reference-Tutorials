@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menambahkan Isi HTML ke Email - Contoh C#
-
 
 Komunikasi email telah menjadi bagian tak terpisahkan dari interaksi bisnis dan pribadi modern. Meskipun email teks biasa memenuhi tujuannya, memasukkan konten HTML ke dalam email dapat meningkatkan daya tarik visual dan fungsionalitasnya secara signifikan. Dalam artikel ini, kami akan memberi Anda panduan langkah demi langkah yang komprehensif, lengkap dengan contoh kode sumber dalam C#, tentang cara menambahkan isi HTML ke email menggunakan Aspose.Email untuk .NET.
 
@@ -88,11 +81,3 @@ Memasukkan konten HTML ke dalam pesan email Anda menggunakan Aspose.Email for .N
 
 ### Di mana saya dapat menemukan dokumentasi lengkap untuk Aspose.Email for .NET?
    Anda dapat mengunjungi dokumentasi Aspose di [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

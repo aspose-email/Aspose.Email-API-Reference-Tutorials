@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Email का उपयोग करके लोकेल कैसे सेट करें और PST फ़ाइल कैसे बनाएँ
 
 ## परिचय
@@ -153,11 +148,3 @@ Aspose.Email Java बहुमुखी है। यहाँ कुछ वा�
 - **मुफ्त परीक्षण**: निःशुल्क परीक्षण के साथ आरंभ करें [Aspose का निःशुल्क परीक्षण पृष्ठ](https://releases.aspose.com/email/java/).
 - **अस्थायी लाइसेंस**: अस्थायी लाइसेंस प्राप्त करें [यहाँ](https://purchase.aspose.com/temporary-license/).
 - **सहायता**: समुदाय में शामिल हों या प्रश्न पूछें [एस्पोज फोरम](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

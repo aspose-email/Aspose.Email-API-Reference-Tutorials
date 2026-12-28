@@ -67,10 +67,6 @@ url: /el/java/attachments-handling/extract-email-attachments-pst-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να εξάγετε συνημμένα από το Outlook PST σε Java
 
 ## Εισαγωγή
@@ -256,11 +252,3 @@ A: Απολύτως. Συσκευάστε τον κώδικα σε JAR, ρυθμ
 - [Αποτελεσματική Φόρτωση και Επεξεργασία Αρχείων Outlook PST Χρησιμοποιώντας το Aspose.Email για Java](/email/java/outlook-pst-ost-operations/aspose-email-java-outlook-pst-processing/)
 - [Πώς να Εξάγετε Μηνύματα Outlook PST Χρησιμοποιώντας το Aspose.Email για Java: Ένας Πλήρης Οδηγός](/email/java/outlook-pst-ost-operations/extract-outlook-pst-messages-aspose-email-java/)
 - [Διαχείριση Αρχείων PST Χρησιμοποιώντας το Aspose.Email για Java: Ένας Πλήρης Οδηγός](/email/java/outlook-pst-ost-operations/manipulate-pst-files-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

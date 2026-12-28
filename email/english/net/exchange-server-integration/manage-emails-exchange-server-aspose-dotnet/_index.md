@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Connect and Manage Emails on Exchange Server Using Aspose.Email for .NET
 
 In today's fast-paced digital world, managing emails efficiently is crucial for businesses and individuals alike. With the growing need to automate email management tasks on Microsoft Exchange Servers, developers often face challenges in connecting to these servers programmatically. This comprehensive guide will show you how to seamlessly integrate with an Exchange Server using Aspose.Email for .NET—a powerful library designed to simplify email operations.
@@ -197,11 +192,3 @@ As next steps, consider exploring additional features like filtering emails base
    - Besides EML, Aspose.Email supports various formats like MSG, MHTML, etc.
 4. **Is there support for different versions of Exchange Server?**
    - Yes, Aspose.Email is compatible with multiple versions of Microsoft Exchange Server.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

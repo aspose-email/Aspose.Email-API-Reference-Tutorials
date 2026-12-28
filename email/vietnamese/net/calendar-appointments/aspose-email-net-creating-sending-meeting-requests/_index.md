@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và gửi yêu cầu họp bằng Aspose.Email cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -206,11 +201,3 @@ Bạn đã sẵn sàng triển khai giải pháp này vào dự án của mình 
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/email/10) 
 
 Hãy bắt đầu khám phá Aspose.Email ngay hôm nay để thay đổi cách bạn quản lý các cuộc họp và giao tiếp trong ứng dụng của mình!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

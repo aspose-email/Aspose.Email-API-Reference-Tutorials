@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีเชื่อมต่อและดึงข้อมูลกล่องจดหมายโดยใช้ Aspose.Email .NET
 
 ## การแนะนำ
@@ -156,11 +151,3 @@ string draftsUri = mailboxInfo.DraftsUri;
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/email/10)
 
 เริ่มต้นใช้งานโซลูชั่นการจัดการอีเมลของคุณด้วย Aspose.Email .NET วันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

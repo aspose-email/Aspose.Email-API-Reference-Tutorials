@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak IMAP İstemcisi Nasıl Kurulur: Adım Adım Kılavuz
 
 ## giriiş
@@ -170,11 +165,3 @@ Bu kılavuzda, Aspose.Email for .NET kullanarak bir IMAP istemcisinin nasıl kur
 - **Destek:** [Aspose E-posta Forumu](https://forum.aspose.com/c/email/10)
 
 Aspose.Email ile .NET uygulamalarınızda güçlü e-posta yeteneklerinin kilidini açmak için bu stratejileri uygulayın. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

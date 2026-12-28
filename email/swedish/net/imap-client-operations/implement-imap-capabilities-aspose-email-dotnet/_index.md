@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hämta IMAP-funktioner med Aspose.Email för .NET: En steg-för-steg-guide
 
 ## Introduktion
@@ -139,11 +134,3 @@ Redo att komma igång? Försök att implementera dessa steg i ditt nästa projek
 - [Gratis provperiod och tillfällig licens](https://releases.aspose.com/email/net/)
 
 För ytterligare hjälp, kontakta Aspose supportforum på [Aspose-forumet](https://forum.aspose.com/c/email/10)Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dostęp do właściwości MAPI w .NET za pomocą Aspose.Email: kompleksowy przewodnik
 
 ## Wstęp
@@ -195,11 +190,3 @@ Tak, zarządzaj wydajnie operacjami na plikach i korzystaj z odpowiednich techni
 ## Zasoby
 - **Dokumentacja**: [Dokumentacja Aspose.Email dla .NET](https://reference.aspose.com/email/net/)
 - **Pobierać**: [Wydania Aspose.Email](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

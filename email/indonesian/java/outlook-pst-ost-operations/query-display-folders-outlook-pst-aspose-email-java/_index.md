@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menanyakan dan Menampilkan Folder Buatan Pengguna di Outlook PST Menggunakan Aspose.Email untuk Java
 
 ## Perkenalan
@@ -179,11 +174,3 @@ Untuk mengeksplorasi lebih jauh kemampuan Aspose.Email, pertimbangkan untuk memp
 - Uji Coba Gratis: [Unduh Uji Coba](https://releases.aspose.com/email/java/)
 
 Dengan mengikuti panduan ini, Anda dapat memanfaatkan kekuatan Aspose.Email untuk Java untuk mengelola file PST Outlook Anda secara lebih efektif!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

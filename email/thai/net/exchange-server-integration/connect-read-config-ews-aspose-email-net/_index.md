@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเชื่อมต่อและอ่านการกำหนดค่าจาก Exchange Web Services โดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -196,11 +191,3 @@ UserConfigurationName userConfigName = new UserConfigurationName("inbox.config")
 - **ซื้อ**:ซื้อใบอนุญาตเพื่อใช้คุณสมบัติเต็มรูปแบบบน [หน้าการซื้อ](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**:เริ่มทดลองใช้งานฟรีได้ที่ [ดาวน์โหลด Aspose](https://releases.aspose.com/email/net/)
 - **ใบอนุญาตชั่วคราว**:รับการทดสอบที่ครอบคลุมมากขึ้นได้จากเว็บไซต์ Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

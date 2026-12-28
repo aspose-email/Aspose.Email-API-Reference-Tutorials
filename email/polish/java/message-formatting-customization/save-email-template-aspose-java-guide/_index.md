@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zapisz wiadomość e-mail jako szablon w Javie za pomocą Aspose.Email
 
 ## Wstęp
@@ -154,11 +149,3 @@ Aspose.Email oferuje rozbudowaną funkcjonalność, w tym czytanie, pisanie i ko
 - **Bezpłatna wersja próbna:** [Aspose.Email Darmowe Pobieranie](https://releases.aspose.com/email/java/)
 - **Licencja tymczasowa:** [Poproś o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** [Wsparcie e-mailowe Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

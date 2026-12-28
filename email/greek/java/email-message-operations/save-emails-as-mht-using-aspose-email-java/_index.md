@@ -64,10 +64,6 @@ url: /el/java/email-message-operations/save-emails-as-mht-using-aspose-email-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να χρησιμοποιήσετε μια άδεια Aspose.Email για να αποθηκεύσετε email ως MHT
 
 ## Εισαγωγή
@@ -275,10 +271,3 @@ A: Απολύτως. Η `MailMessage.load` μπορεί να διαβάσει EM
 - [Κατάκτηση Aspose.Email για Java: Οδηγός Άδειας & Διαχείρισης Email](/email/java/getting-started/mastering-aspose-email-java-license-email-handling/)
 - [Πώς να Μετατρέψετε MSG σε MHT Χρησιμοποιώντας Aspose.Email για Java – Οδηγός Βήμα‑βήμα](/email/java/email-conversion-rendering/convert-mapi-messages-to-mht-aspose-email-java/)
 - [Πώς να Αποθηκεύσετε Emails MSG με Aspose.Email για Java](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

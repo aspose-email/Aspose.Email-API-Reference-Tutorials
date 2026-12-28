@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การดึงข้อมูลอีเมลด้วย Aspose.Email สำหรับ .NET: คู่มือไคลเอนต์ IMAP และแบบสอบถามขั้นสูงสุด
 
 ## การแนะนำ
@@ -218,11 +213,3 @@ Console.WriteLine($"Number of messages found: {messages.Count}");
    - ใช้การประมวลผลแบบแบตช์และโครงสร้างแบบสอบถามที่มีประสิทธิภาพเพื่อจัดการทรัพยากรอย่างมีประสิทธิผล
 4. **มีทางเลือกอื่นใดอีกบ้างสำหรับ Aspose.Email สำหรับการดึงข้อมูลอีเมลใน .NET?**
    - ลองพิจารณาไลบรารี เช่น MailKit หรือ System.Net.Mail แต่ Aspose.Email นั้นมีฟังก์ชันที่ครอบคลุมกว่า
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

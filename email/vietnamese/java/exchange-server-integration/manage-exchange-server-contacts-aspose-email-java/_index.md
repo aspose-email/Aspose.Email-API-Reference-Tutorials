@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý danh bạ Exchange Server bằng Aspose.Email cho Java: Hướng dẫn đầy đủ
 
 Trong thế giới kết nối ngày nay, việc quản lý danh bạ hiệu quả là điều cần thiết đối với cả doanh nghiệp và cá nhân. Giao tiếp tập trung vào email đòi hỏi phải quản lý danh bạ liền mạch trên máy chủ Exchange. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng Aspose.Email cho Java để kết nối với Máy chủ Exchange, tạo danh bạ mới và điền thông tin chi tiết toàn diện như số điện thoại, người liên quan, URL và email.
@@ -262,11 +257,3 @@ Tiếp theo, hãy cân nhắc khám phá các tính năng nâng cao hơn của A
 - "Quản lý danh bạ máy chủ Exchange"
 - "Thư viện Java Aspose.Email"
 - "Tích hợp máy chủ Exchange"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

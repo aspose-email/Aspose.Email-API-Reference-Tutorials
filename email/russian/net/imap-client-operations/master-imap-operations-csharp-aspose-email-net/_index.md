@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освойте операции IMAP в C# с помощью Aspose.Email для .NET: подробное руководство
 
 ## Введение
@@ -163,11 +158,3 @@ A5: Распространенные проблемы включают непр�
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Теперь, когда вы обладаете знаниями, необходимыми для освоения операций IMAP с помощью Aspose.Email для .NET, приступайте к автоматизации задач по управлению электронной почтой как профессионал!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

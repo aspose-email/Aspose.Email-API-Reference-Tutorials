@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytváření ročně se opakujících úloh MAPI pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -137,11 +132,3 @@ Nyní jste se naučili, jak vytvářet a ukládat úlohy MAPI s ročním opakov�
    - Zkontrolujte si dvakrát `DayOfMonth` a `MonthOfYear` nastavení, abyste se ujistili, že odpovídají vašemu zamýšlenému harmonogramu.
 5. **Kde najdu další zdroje o MapiTasks?**
    - Navštivte [Dokumentace k Aspose.Email](https://reference.aspose.com/email/net/) pro komplexní průvodce a reference API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

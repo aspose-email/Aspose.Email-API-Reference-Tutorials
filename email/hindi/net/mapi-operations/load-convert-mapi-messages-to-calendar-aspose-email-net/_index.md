@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके MAPI संदेशों को कैलेंडर ईवेंट में बदलें
 
 ## परिचय
@@ -165,11 +160,3 @@ calendar.EndDateTimeZone = timeZone;
 - **मुफ्त परीक्षण**: यहां से परीक्षण संस्करण डाउनलोड करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/email/net/).
 - **अस्थायी लाइसेंस**: के माध्यम से अनुरोध करें [अस्थायी लाइसेंस पृष्ठ](https://purchase.aspose.com/temporary-license/).
 - **सहयता मंच**: समुदाय के साथ जुड़ें [Aspose फ़ोरम](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

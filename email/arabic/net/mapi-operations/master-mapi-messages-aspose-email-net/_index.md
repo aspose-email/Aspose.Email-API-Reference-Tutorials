@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان رسائل MAPI باستخدام Aspose.Email لـ .NET
 
 في عصرنا الرقمي، تُعدّ إدارة البريد الإلكتروني الفعّالة أمرًا بالغ الأهمية لضمان تواصل سلس في الشركات والمهام الشخصية على حد سواء. هل سبق لك أن احتجت إلى إنشاء رسائل بريد إلكتروني برمجيًا تتضمن خيارات متابعة محددة أو أزرار تصويت؟ سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام الأداة الفعّالة **Aspose.Email** مكتبة في .NET لتحقيق ذلك فقط.
@@ -192,11 +187,3 @@ msgWithPoll.Save(dataDir + "/MapiMsgUpdated.msg");
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
 
 قم بتعزيز قدرات التعامل مع البريد الإلكتروني لديك باستخدام Aspose.Email لـ .NET اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

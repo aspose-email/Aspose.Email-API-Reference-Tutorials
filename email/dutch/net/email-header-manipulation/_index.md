@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulatie van e-mailheaders
-
 
 ## Invoering
 
@@ -41,11 +34,3 @@ Leer hoe u de MHTML-volgorde kunt aanpassen met C# en Aspose.Email voor .NET. St
 Leer hoe u e-mailheaders extraheert in C# met Aspose.Email voor .NET. Stapsgewijze handleiding met broncode voor efficiënte e-mailanalyse. 
 ### [Aangepaste headers specificeren in C#](./specifying-custom-headers-in-csharp/)
 Leer hoe u aangepaste headers in C# kunt specificeren met Aspose.Email voor .NET om e-mailcommunicatie te verbeteren. Deze stapsgewijze handleiding biedt inzicht in het maken van gepersonaliseerde e-mailheaders voor een betere interactie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

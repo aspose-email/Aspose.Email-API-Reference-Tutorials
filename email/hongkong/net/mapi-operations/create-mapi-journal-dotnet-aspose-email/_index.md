@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email 在 .NET 中建立 MAPI 日誌：逐步指南
 
 ## 介紹
@@ -170,11 +165,3 @@ using (PersonalStorage personalStorage = PersonalStorage.Create(
 - **支援論壇：** [提出問題](https://forum.aspose.com/c/email/10)
 
 按照本指南，您現在就可以有效地在 .NET 應用程式中管理 MAPI 日誌。深入了解提供的資源，進一步學習和探索！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

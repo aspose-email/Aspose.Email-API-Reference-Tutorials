@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Penanganan Email Utama: Memuat dan Menyimpan Email dengan Aspose.Email .NET
 
 ## Perkenalan
@@ -180,11 +175,3 @@ A5: Verifikasi versi paket, pastikan referensi proyek yang benar, dan konsultasi
 - **Mendukung:** [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Kami harap panduan ini membantu Anda menguasai penanganan email dengan Aspose.Email untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Przewodnik C# - Zapisywanie wiadomości e-mail jako pliku MHTML
-
 
 ## Wprowadzenie do zapisywania wiadomości e-mail jako pliku MHTML
 
@@ -113,11 +106,3 @@ Oczywiście! Aspose.Email jest zaprojektowany tak, aby sprostać potrzebom zaró
 ### Czy z korzystaniem z Aspose.Email dla .NET wiążą się jakieś opłaty licencyjne?
 
 Tak, Aspose.Email jest biblioteką komercyjną. Szczegółowe informacje o licencjonowaniu i cenach można znaleźć na stronie [Strona internetowa Aspose.Email](https://www.aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

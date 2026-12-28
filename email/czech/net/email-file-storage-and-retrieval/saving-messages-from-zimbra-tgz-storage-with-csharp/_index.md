@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ukládání zpráv z úložiště Zimbra TGZ pomocí C#
-
 
 Ve světě moderních technologií je ochrana a správa dat prvořadá. Firmy se pro různé účely silně spoléhají na e-mailovou komunikaci a jako vývojář se můžete setkat s potřebou extrahovat zprávy z úložiště Zimbra TGZ. Tento článek poskytuje podrobný návod, jak toho dosáhnout pomocí rozhraní Aspose.Email pro .NET API. Snadno si ukážeme proces ukládání zpráv z úložiště Zimbra TGZ.
 
@@ -86,11 +79,3 @@ Ano, Aspose.Email pro .NET je vhodný pro projekty všech velikostí. Nabízí f
 ### 5. Kde najdu další zdroje a podporu pro Aspose.Email pro .NET?
 
 Můžete si prohlédnout komplexní dokumentaci a získat přístup k podpoře na [Referenční příručka k Aspose.Email pro .NET API](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

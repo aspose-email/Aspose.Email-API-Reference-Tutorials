@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Veilige e-mails verzenden in .NET met Aspose.Email: een handleiding voor SSL SMTP-clients
 
 ## Invoering
@@ -188,11 +183,3 @@ Zeker! Je kunt een lijst met ontvangers of berichten configureren en doorlopen o
 - **Ondersteuningsforum:** [Aspose E-mailondersteuning](https://forum.aspose.com/c/email/10)
 
 Begin vandaag nog aan uw veilige e-mailreis met Aspose.Email voor .NET en verbeter de beveiliging van uw applicaties!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إعداد عميل SMTP وإرسال رسائل البريد الإلكتروني في C# باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -186,11 +181,3 @@ catch (Exception ex)
 - **منتدى الدعم**: [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
 
 باتباع هذا الدليل، ستكون على الطريق الصحيح لتطبيق حلول بريد إلكتروني فعّالة في تطبيقات .NET الخاصة بك باستخدام Aspose.Email. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

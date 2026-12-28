@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Verbeter de communicatie met e-mailmeldingen en tracking
-
 
 ## Invoering
 
@@ -35,11 +28,3 @@ Leer hoe u e-mailmeldingen kunt ontvangen in C# met Aspose.Email voor .NET. Er w
 Leer hoe u C#-code kunt gebruiken om e-mailleesbevestigingen aan te vragen met Aspose.Email voor .NET, waarmee u het bijhouden van communicatie kunt verbeteren.
 ### [De voortgang van e-maildocumentconversie volgen met C#-code](./tracking-email-document-conversion-progress-with-csharp-code/)
 Leer hoe u e-mailmeldingen en -tracking implementeert met Aspose.Email voor .NET. Stapsgewijze handleiding met codevoorbeelden. Verbeter uw e-mailcommunicatie vandaag nog!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

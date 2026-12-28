@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och sparar en återkommande uppgift med Aspose.Email för .NET
 
 ## Introduktion
@@ -197,11 +192,3 @@ Nästa steg kan innefatta att utforska mer avancerade funktioner som att integre
 - **Supportforum**: [Aspose-gemenskapen](https://forum.aspose.com/c/email/10)
 
 Experimentera gärna med koden och anpassa den efter dina specifika behov. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

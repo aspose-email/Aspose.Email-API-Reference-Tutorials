@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تحليل البريد الإلكتروني وتفسيره باستخدام Aspose.Email Java
 
 توضح لك دروسنا التعليمية حول تحليل البريد الإلكتروني كيفية استخراج معلومات قيّمة من رسائل البريد الإلكتروني باستخدام Aspose.Email في جافا. توضح هذه الأدلة خطوة بخطوة كيفية تحليل عناوين البريد الإلكتروني، واستخراج معلومات المستلم، وتحليل محتوى الرسالة، ومعالجة إشعارات الارتداد، وتطبيق ذكاء البريد الإلكتروني المتقدم برمجيًا. يتضمن كل درس أمثلة عملية على أكواد جافا لسيناريوهات تحليل البريد الإلكتروني الشائعة، مما يساعدك على بناء تطبيقات يمكنها استخراج بيانات البريد الإلكتروني ومعالجتها واستخدامها بفعالية.
@@ -69,11 +64,3 @@
 - [منتدى Aspose.Email](https://forum.aspose.com/c/email)
 - [دعم مجاني](https://forum.aspose.com/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

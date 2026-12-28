@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как заменить встроенные вложения MSG с помощью Aspose.Email для .NET
 
 ## Введение
@@ -168,11 +163,3 @@ message.Attachments.Replace(1, "new 1");
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Начните свой путь к освоению обработки электронной почты в .NET с Aspose.Email и выведите свои навыки разработки приложений на новый уровень!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

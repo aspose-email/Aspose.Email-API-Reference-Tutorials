@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Özel E-posta Başlıkları Nasıl Ayarlanır: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -172,11 +167,3 @@ A: Kesinlikle! Eklentileri kullanarak ekleyebilirsiniz. `Attachments.Add()` yön
 - **Destek**: [Aspose E-posta Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kılavuzla, Aspose.Email for .NET kullanarak özel e-posta başlıklarını işlemek için gereken donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ställer du in uppföljningsflaggor i MapiMessage-utkast med Aspose.Email för .NET
 
 ## Introduktion
@@ -162,11 +157,3 @@ A5: Innebär vanligtvis att använda Aspose.Emails API för att skapa eller mani
 - **Köplicens:** [Köp Aspose.Email](https://purchase.aspose.com/buy)
 - **Gratis provperiod:** [Kom igång gratis](https://releases.aspose.com/email/net/)
 - **Tillfällig licens:** [Begär tillfällig åtkomst](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

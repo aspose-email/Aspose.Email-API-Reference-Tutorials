@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mails maken en verzenden met Aspose.Email voor .NET: een uitgebreide tutorial
 
 ## Invoering
@@ -186,11 +181,3 @@ A5: Bezoek de [Aspose Forum](https://forum.aspose.com/c/email/10) voor gemeensch
 - **Licentie kopen**Voor alle functies kunt u een licentie kopen bij [Aspose Aankoop](https://purchase.aspose.com/buy)
 - **Gratis proefversie en tijdelijke licentie**: Test Aspose.Email met een gratis proefversie of tijdelijke licentie beschikbaar op [Aspose-downloads](https://releases.aspose.com/email/net/) En [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/), respectievelijk.
 - **Steun**: Voor verdere hulp kunt u terecht op de [Aspose-ondersteuning](https://support.aspose.com) pagina.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

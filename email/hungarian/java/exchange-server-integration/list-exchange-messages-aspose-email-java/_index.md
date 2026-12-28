@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange üzenetek listázása Aspose.Email használatával Java-ban: Teljes útmutató
 
 ## Bevezetés
@@ -199,11 +194,3 @@ Feltétlenül. Győződjön meg róla, hogy a szerver URL-címe frissült, és t
 - **Támogatási fórum**: [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
 
 Kezdje az útját az Aspose.Email Java verziójával, hogy egyszerűsítse az e-mail-kezelést.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

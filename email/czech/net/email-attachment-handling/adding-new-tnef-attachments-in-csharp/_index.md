@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidávání nových příloh TNEF v C#
-
 
 ## Úvod do příloh TNEF a Aspose.Email pro .NET
 
@@ -96,11 +89,3 @@ Ano, Aspose.Email pro .NET můžete používat v osobních i komerčních projek
 ### Kde najdu další dokumentaci a příklady?
 
 Podrobnější dokumentaci a příklady kódu naleznete na [Dokumentace k Aspose.Email pro .NET](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

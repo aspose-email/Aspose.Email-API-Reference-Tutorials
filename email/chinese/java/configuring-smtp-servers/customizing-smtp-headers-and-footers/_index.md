@@ -74,10 +74,6 @@ url: /zh/java/configuring-smtp-servers/customizing-smtp-headers-and-footers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中添加页脚并自定义 SMTP 标头
 
 ## 介绍
@@ -213,10 +209,3 @@ client.send(message);
 - [如何在 Java 邮件中使用 Aspose.Email 添加标头](/email/java/customizing-email-headers/)
 - [如何使用 Aspose.Email 在 Java 中发送邮件：SMTP 客户端操作的综合指南](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [创建并配置邮件消息（Aspose Email Java）](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

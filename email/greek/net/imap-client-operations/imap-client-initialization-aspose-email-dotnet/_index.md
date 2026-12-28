@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με την αρχικοποίηση και τη διαμόρφωση προγράμματος-πελάτη IMAP με το Aspose.Email .NET
 
 ## Εισαγωγή
@@ -35,7 +30,6 @@
 - Μια εκτελούμενη παρουσία ενός διακομιστή IMAP (π.χ., Gmail, Outlook).
 - Τα κατάλληλα διαπιστευτήρια πρόσβασης για τον λογαριασμό email που θα χρησιμοποιείτε με το Aspose.Email.
   
-
 ### Προαπαιτούμενα Γνώσεων
 - Βασική κατανόηση προγραμματισμού C# και .NET.
 - Εξοικείωση με τα πρωτόκολλα ηλεκτρονικού ταχυδρομείου, ιδιαίτερα με το IMAP.
@@ -158,11 +152,3 @@ A5: Συνήθεις χρήσεις περιλαμβάνουν φιλτράρι�
 - **Δωρεάν δοκιμή**: [Ξεκινήστε μια δωρεάν δοκιμή](https://releases.aspose.com/email/net/)
 - **Προσωρινή Άδεια**: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

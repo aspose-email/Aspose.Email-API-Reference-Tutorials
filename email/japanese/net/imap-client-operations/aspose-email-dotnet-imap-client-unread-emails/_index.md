@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET をマスターする: IMAP 経由で未読メールを効率的に取得する
 
 ## 導入
@@ -205,11 +200,3 @@ Aspose.Email for .NET を使用する際に最適なパフォーマンスを確�
 
 4. **Aspose.Email .NET で添付ファイルをダウンロードすることは可能ですか?**
    - もちろんです！Aspose.Email の API を使用して、電子メールの添付ファイルを取得して保存できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

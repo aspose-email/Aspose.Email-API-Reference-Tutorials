@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение подключений к серверу IMAP в .NET с помощью Aspose.Email
 
 ## Введение
@@ -132,11 +127,3 @@ client.Connect(true); // Используйте SSL для безопасных 
 - [Бесплатная пробная версия и временная лицензия](https://releases.aspose.com/email/net/)
 
 Следуя этому руководству, вы будете на пути к освоению подключений к серверу IMAP в .NET с Aspose.Email. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

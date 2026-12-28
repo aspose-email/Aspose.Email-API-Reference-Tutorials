@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailadressen valideren met Aspose.Email voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -162,11 +157,3 @@ Klaar om dit in de praktijk te brengen? Probeer vandaag nog een eenvoudige imple
 - **Steun**: [Aspose E-mail Forum](https://forum.aspose.com/c/email/10)
 
 Deze handleiding biedt u de tools om e-mailvalidatie effectief te implementeren en te benutten in uw .NET-toepassingen met behulp van Aspose.Email. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Kullanarak .NET'te POP3 İstemcisi Nasıl Uygulanır
 
 ## giriiş
@@ -178,11 +173,3 @@ Tebrikler! Başarılı bir şekilde bir POP3 istemci bağlantısı kurdunuz ve A
    - Evet, sadece güncelleyin `host` sağlayıcınızın POP3 sunucusunun adresiyle eşleşecek değişken.
 4. **Aspose.Email'i e-postaları almak için kullanırken hangi güvenlik önlemlerini dikkate almalıyım?**
    - Her zaman güvenli bağlantılar sağlayın ve parolalar gibi hassas verileri sorumlu bir şekilde kullanın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

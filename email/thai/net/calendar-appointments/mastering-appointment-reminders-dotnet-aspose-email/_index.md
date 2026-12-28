@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การนำการแจ้งเตือนการนัดหมายไปใช้ใน .NET ด้วย Aspose.Email: คู่มือฉบับสมบูรณ์
 
 **การแนะนำ**
@@ -217,11 +212,3 @@ target.Save(@"YOUR_OUTPUT_DIRECTORY\savedFile_out.ics");
 ## บทสรุป
 
 ด้วย Aspose.Email สำหรับ .NET คุณสามารถปรับปรุงแอปพลิเคชันของคุณด้วยคุณสมบัติการแจ้งเตือนแบบไดนามิก ไม่ว่าจะเป็นการแจ้งเตือนด้วยเสียง การแจ้งเตือนทางอีเมล หรือตัวกระตุ้นตามขั้นตอน คุณสมบัติเหล่านี้ช่วยให้มั่นใจได้ว่าจะไม่มีการพลาดการนัดหมาย สำรวจเพิ่มเติมโดยการรวมคุณสมบัติเหล่านี้เข้ากับระบบที่กว้างขึ้นเพื่อปรับปรุงประสิทธิภาพและความน่าเชื่อถือของเวิร์กโฟลว์
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

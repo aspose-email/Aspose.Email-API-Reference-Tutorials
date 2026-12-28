@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية حفظ رسائل البريد الإلكتروني من ملفات PST إلى MemoryStream في .NET باستخدام Aspose.Email
 ## مقدمة
 استخراج رسائل البريد الإلكتروني من ملفات PST دون حفظها على القرص يُسهّل أرشفة البيانات ومعالجتها بشكل كبير. يوضح هذا البرنامج التعليمي كيفية استخدام Aspose.Email لـ .NET لحفظ الرسائل مباشرةً في `MemoryStream`، مما يعزز كل من الكفاءة والمرونة.
@@ -135,11 +130,3 @@ foreach (MessageInfo messageInfo in inbox.EnumerateMessages())
 - [نسخة تجريبية مجانية](https://releases.aspose.com/email/net/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

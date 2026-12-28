@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء وإدارة إدخالات دفتر اليومية MAPI باستخدام Aspose.Email لـ Java
 
 قد تُشكّل إدارة مهام البريد الإلكتروني برمجيًا تحديًا، خاصةً عند التعامل مع ميزات مُعقّدة مثل إنشاء وإدارة مُدخلات دفتر اليومية ضمن ملف PST. سيُرشدك هذا البرنامج التعليمي إلى كيفية استخدام مكتبة Aspose.Email في Java لإنشاء مُدخلات دفتر اليومية ومرفقاتها وإدارتها بكفاءة. باستخدام Aspose.Email في Java، ستُبسّط عمليات إدارة بريدك الإلكتروني.
@@ -195,11 +190,3 @@ journal.save("YOUR_OUTPUT_DIRECTORY/JournalWithAttachments_out.msg");
 - **شراء الترخيص**: [شراء Aspose.Email](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**: [رخصة مؤقتة للتقييم](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [منتدى البريد الإلكتروني Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

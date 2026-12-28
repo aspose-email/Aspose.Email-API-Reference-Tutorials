@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนการแยกวิเคราะห์และวิเคราะห์อีเมลสำหรับ Aspose.Email Java
 
 บทช่วยสอนการแยกและวิเคราะห์อีเมลของเราจะแสดงให้คุณเห็นถึงวิธีการแยกข้อมูลอันมีค่าจากข้อความอีเมลโดยใช้ Aspose.Email ใน Java คำแนะนำทีละขั้นตอนเหล่านี้จะแสดงวิธีการแยกส่วนหัวของอีเมล แยกข้อมูลผู้รับ วิเคราะห์เนื้อหาข้อความ ประมวลผลการแจ้งเตือนอีเมลตีกลับ และนำระบบวิเคราะห์อีเมลขั้นสูงมาใช้ในโปรแกรม บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด Java ในทางปฏิบัติสำหรับสถานการณ์การวิเคราะห์อีเมลทั่วไป ช่วยให้คุณสร้างแอปพลิเคชันที่สามารถแยก ประมวลผล และใช้ข้อมูลอีเมลได้อย่างมีประสิทธิภาพ
@@ -69,11 +64,3 @@
 - [ฟอรั่ม Aspose.Email](https://forum.aspose.com/c/email)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

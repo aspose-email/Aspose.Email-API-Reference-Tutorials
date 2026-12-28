@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して埋め込まれた MSG 添付ファイルを置き換える方法
 
 ## 導入
@@ -168,11 +163,3 @@ Aspose.Email ライブラリのさらなる機能を調べたり、C# プログ�
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 Aspose.Email を使用して .NET での電子メール処理をマスターし、アプリケーション開発スキルを次のレベルに引き上げましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

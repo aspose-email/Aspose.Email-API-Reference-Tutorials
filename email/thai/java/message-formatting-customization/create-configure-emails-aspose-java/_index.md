@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและกำหนดค่าข้อความอีเมลโดยใช้ Aspose.Email สำหรับ Java
 
 ## การแนะนำ
@@ -174,11 +169,3 @@ message.save(dataDir + "UseMailMessageFeatures_out.eml");
 - **สนับสนุน**- [ฟอรั่มอีเมล์ Aspose](https://forum.aspose.com/c/email/10)
 
 เราหวังว่าบทช่วยสอนนี้จะเป็นประโยชน์ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

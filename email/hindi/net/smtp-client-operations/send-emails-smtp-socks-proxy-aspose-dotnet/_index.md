@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ SMTP क्लाइंट और SOCKS प्रॉक्सी का उपयोग करके ईमेल कैसे भेजें
 
 ## परिचय
@@ -197,11 +192,3 @@ A5: नहीं, Aspose.Email SSL/TLS जैसे अन्य सुरक्
 - [Aspose.Email का निःशुल्क परीक्षण](https://releases.aspose.com/email/net/)
 - [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - [Aspose ईमेल सहायता फ़ोरम](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

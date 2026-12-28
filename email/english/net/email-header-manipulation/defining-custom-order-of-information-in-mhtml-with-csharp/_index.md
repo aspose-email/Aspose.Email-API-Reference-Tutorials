@@ -7,14 +7,7 @@ weight: 14
 url: /net/email-header-manipulation/defining-custom-order-of-information-in-mhtml-with-csharp/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Defining Custom Order of Information in MHTML with C#
-
 
 In the realm of email management, the ability to customize the order of information in MHTML emails is a valuable feature. Aspose.Email for .NET offers a robust solution for achieving this. In this article, we will guide you through the process step by step.
 
@@ -88,12 +81,3 @@ For comprehensive documentation and more details, you can visit the [Aspose.Emai
 ### 5. Where can I find additional resources and support for Aspose.Email for .NET?
 
 - You can access extensive documentation, code examples, and support on the [Aspose.Email for .NET API Documentation](https://reference.aspose.com/email/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

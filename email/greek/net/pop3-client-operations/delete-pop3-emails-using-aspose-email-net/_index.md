@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να διαγράψετε τα email POP3 ανά ευρετήριο χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -145,11 +140,3 @@ A5: Ενώ το Aspose.Email είναι αποτελεσματικό, λάβετ
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη μέσω email από την Aspose](https://forum.aspose.com/c/email/10)
 
 Εφαρμόστε αυτήν τη λύση στα έργα .NET σας για να διαχειριστείτε αποτελεσματικά τα εισερχόμενα του email σας και να εξερευνήσετε περαιτέρω δυνατότητες που προσφέρει το Aspose.Email για .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

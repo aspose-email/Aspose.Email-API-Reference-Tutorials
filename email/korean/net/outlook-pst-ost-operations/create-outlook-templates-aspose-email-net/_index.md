@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET으로 Outlook 템플릿 만들기
 
 이메일 템플릿을 효율적으로 관리하면 시간을 절약하고 소통의 일관성을 유지할 수 있습니다. Aspose.Email for .NET을 사용하여 Outlook에서 이메일 템플릿을 만들고 수정하는 프로세스를 자동화하세요.
@@ -151,11 +146,3 @@ using Aspose.Email.Mapi;
 - [무료 체험](https://releases.aspose.com/email/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

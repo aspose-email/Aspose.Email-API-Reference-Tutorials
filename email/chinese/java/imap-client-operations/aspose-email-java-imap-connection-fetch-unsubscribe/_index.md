@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 连接到 IMAP 服务器：综合指南
 
 ## 介绍
@@ -163,11 +158,3 @@ for (ImapMessageInfo imapMessageInfo : messageInfoCol) {
 - **支持**： [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
 
 利用 Aspose.Email for Java 将您的电子邮件自动化技能提升到一个新的水平，如果您有任何问题，请随时联系我们！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

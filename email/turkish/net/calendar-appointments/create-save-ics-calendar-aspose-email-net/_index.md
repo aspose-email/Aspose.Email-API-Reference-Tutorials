@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Takvim Öğelerini ICS Dosyaları Olarak Nasıl Oluşturur ve Kaydedersiniz
 
 ## giriiş
@@ -161,11 +156,3 @@ Bu eğitimde, Aspose.Email for .NET kullanarak takvim randevularının nasıl ol
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kılavuzun, Aspose.Email for .NET ile takvim yönetiminizi geliştirmenize yardımcı olmasını umuyoruz. Bu adımları uygulamaya çalışın ve kütüphanenin tüm potansiyelini keşfedin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

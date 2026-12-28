@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytvoření nového e-mailu - implementace v C#
 
-
 Ve světě moderní komunikace zůstává e-mail základní metodou korespondence. Programové vytváření a odesílání e-mailů může výrazně zefektivnit různé obchodní procesy, jako je odesílání transakčních oznámení, marketingových kampaní a další. V tomto článku se podíváme na to, jak vytvořit nový e-mail pomocí jazyka C# s pomocí knihovny Aspose.Email pro .NET. Vše si krok za krokem probereme, od nastavení prostředí až po odeslání e-mailu, a to včetně příkladů zdrojového kódu.
-
 
 ## Předpoklady
 
@@ -114,11 +106,3 @@ Rozhodně! Aspose.Email je všestranný a lze jej použít jak pro osobní, tak 
 ### Mohu odesílat e-maily ve formátu HTML pomocí Aspose.Email?
 
 Jistě! Můžete vytvářet a odesílat e-maily ve formátu HTML pomocí `HtmlBody` majetek `MailMessage` třída. To vám umožní zahrnout do e-mailů bohatý obsah a styl.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

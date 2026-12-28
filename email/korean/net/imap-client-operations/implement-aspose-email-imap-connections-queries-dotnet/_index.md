@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 .NET에서 IMAP 연결 및 쿼리 마스터하기
 
 ## 소개
@@ -185,11 +180,3 @@ A: 호스트 주소와 자격 증명을 포함한 모든 연결 매개변수를 
 - **지원하다:** [Aspose 포럼 지원](https://forum.aspose.com/c/email/10)
 
 이러한 리소스를 살펴보면 Aspose.Email for .NET에 대한 이해가 깊어지고 애플리케이션 개발도 더욱 강화될 것입니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

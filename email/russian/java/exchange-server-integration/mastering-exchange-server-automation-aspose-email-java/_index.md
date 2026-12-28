@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение автоматизации сервера Exchange с помощью Aspose.Email для Java: эффективное подключение и архивация электронных писем
 
 ## Введение
@@ -206,11 +201,3 @@ A5: Посетите [Форум Aspose](https://forum.aspose.com/c/email/10) с
 
 - **Документация**: Изучите подробные руководства и справочники API по адресу [Документация по электронной почте Aspose](https://reference.aspose.com/email/java/).
 - **Скачать**: Получите последнюю версию Aspose.Email из [Releases](https://releases.aspose.com/email/java/
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

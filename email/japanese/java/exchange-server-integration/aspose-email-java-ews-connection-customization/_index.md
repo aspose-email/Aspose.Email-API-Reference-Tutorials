@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java のマスター: EWS リクエストの接続とカスタマイズ
 
 今日の急速に変化するデジタル世界において、メールコミュニケーションの効率的な管理は、企業にとっても開発者にとっても不可欠です。Aspose.Email for Javaは、Microsoft Exchange Web Services（EWS）とのやり取りを効率化する堅牢なソリューションを提供します。このチュートリアルでは、Aspose.Email for Javaを使用してEWSに接続し、リクエストにカスタムヘッダーを追加し、受信トレイのメッセージを一覧表示する方法について解説します。これらは、メール管理機能を強化したいと考えているすべての人にとって必須のスキルです。
@@ -151,11 +146,3 @@ Aspose.Email for Java を使用してEWSリクエストの接続とカスタマ�
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 今すぐ Aspose.Email for Java を使い始めて、電子メール操作の処理方法に革命を起こしましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

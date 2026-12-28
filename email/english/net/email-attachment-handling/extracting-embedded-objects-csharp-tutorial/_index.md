@@ -7,14 +7,7 @@ weight: 15
 url: /net/email-attachment-handling/extracting-embedded-objects-csharp-tutorial/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extracting Embedded Objects - C# Tutorial
-
 
 ## Introduction to Extracting Embedded Objects - C# Tutorial
 
@@ -113,11 +106,3 @@ Absolutely! Aspose.Email for .NET is compatible with ASP.NET web applications, d
 ### Where can I find more documentation about Aspose.Email?
 
 You can find detailed documentation and code examples for Aspose.Email on [Aspose.Email for .NET API Reference](https://reference.aspose.com/email/net/) page.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

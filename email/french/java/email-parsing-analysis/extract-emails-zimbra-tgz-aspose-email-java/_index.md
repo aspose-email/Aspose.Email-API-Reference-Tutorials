@@ -51,11 +51,6 @@ url: /fr/java/email-parsing-analysis/extract-emails-zimbra-tgz-aspose-email-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment utiliser Aspose.Email pour Java : extraire les e‑mails des archives Zimbra TGZ
 
 ## Introduction
@@ -229,14 +224,6 @@ R : Enregistrez chaque `MailMessage` au format EML, JSON ou XML à l’aide de
 - [Tutoriels d’analyse et de parsing d’e‑mail pour Aspose.Email Java](/email/java/email-parsing-analysis/)
 - [Extraire les pièces jointes d’un e‑mail avec Aspose.Email pour Java](/email/java/advanced-email-attachments/)
 - [Charger et afficher efficacement les e‑mails EML avec Aspose.Email pour Java](/email/java/email-message-operations/load-display-eml-emails-aspose-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```xml
 <dependency>

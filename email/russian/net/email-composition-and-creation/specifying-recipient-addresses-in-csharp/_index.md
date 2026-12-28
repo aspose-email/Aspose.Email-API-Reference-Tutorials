@@ -7,15 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Указание адресов получателей в C#
-
-
 
 Это руководство проведет вас через процесс указания адресов получателей в C# с использованием библиотеки Aspose.Email для .NET. Aspose.Email — это мощный API .NET, который позволяет вам работать с сообщениями электронной почты и различными задачами, связанными с электронной почтой. В этом руководстве мы рассмотрим, как добавлять адреса получателей в сообщение электронной почты с помощью библиотеки.
 
@@ -127,11 +119,3 @@ catch (Exception ex)
 Для получения дополнительной информации и дополнительных функций Aspose.Email для .NET см. [Ссылки API Aspose](https://reference.aspose.com/email/net/).
 
 На этом завершается руководство по указанию адресов получателей в C# с использованием Aspose.Email для .NET. Вы узнали, как создать сообщение электронной почты, добавить адреса получателей и отправить письмо с помощью функций библиотеки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

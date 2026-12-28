@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 MAPI 메시지를 MHTML로 로드하고 저장하는 방법
 
 ## 소개
@@ -172,11 +167,3 @@ dynamic msg.Save(outputFile, opt);
    - 대용량 파일을 읽고 쓸 때는 스트리밍과 같은 메모리 효율적인 기술을 사용하세요.
 4. **이 기능을 웹 애플리케이션에 통합할 수 있나요?**
    - 물론입니다! 이 기능은 이메일 관리 기능이 필요한 웹 애플리케이션에 이상적입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

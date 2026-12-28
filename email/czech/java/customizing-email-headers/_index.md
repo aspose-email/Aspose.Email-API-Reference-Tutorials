@@ -10,12 +10,6 @@ url: /cs/java/customizing-email-headers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak přidat hlavičky do Java e‑mailu pomocí Aspose.Email
 
 E‑mailové hlavičky jsou neviditelným základem každé zprávy, která informuje poštovní servery a klienty *kdo ji odeslal, jak má být směrována a jak má být zpracována*. Pokud potřebujete **přidat hlavičky** do Java e‑mailu — ať už pro zlepšení doručitelnosti, vložení sledovacích dat nebo splnění firemních standardů — Aspose.Email pro Java vám poskytuje čistý programový způsob, jak to provést. V tomto tutoriálu projdeme nejčastější scénáře, od nastavení standardních polí jako `Priority` po vložení vlastních `X‑` hlaviček a dokonce i aplikaci DKIM podpisů.
@@ -113,11 +107,3 @@ Vylepšete metadata e‑mailu s Aspose.Email pro Java. Naučte se, jak obohatit 
 **Poslední aktualizace:** 2026-03-31  
 **Testováno s:** Aspose.Email pro Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

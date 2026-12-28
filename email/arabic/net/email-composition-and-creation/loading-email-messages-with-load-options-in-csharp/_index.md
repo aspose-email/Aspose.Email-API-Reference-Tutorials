@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحميل رسائل البريد الإلكتروني باستخدام خيارات التحميل في C#
-
 
 ## مقدمة إلى Aspose.Email لـ .NET
 
@@ -165,11 +158,3 @@ var email = MailMessage.Load(filePath, loadOptions);
 ### ماذا يجب أن أفعل إذا واجهت أخطاء أثناء تحميل رسائل البريد الإلكتروني؟
 
 إذا واجهتَ أخطاءً أثناء تحميل البريد الإلكتروني، فتأكد من تضمين رمز التحميل في كتلة try-catch لمعالجة الاستثناءات. سيساعدك هذا على تحديد أي مشاكل قد تظهر ومعالجتها.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

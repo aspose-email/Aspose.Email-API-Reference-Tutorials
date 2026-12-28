@@ -6,12 +6,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tutoriels Aspose.Email pour .NET : Maîtriser la composition, la conversion et le traitement des e-mails
 
 Le **Tutoriels Aspose.Email pour .NET** Offrez une ressource complète et précieuse aux développeurs C# souhaitant améliorer leurs capacités de messagerie. Ces tutoriels abordent trois aspects essentiels de la gestion avancée des e-mails : **composition**, **conversion**, et **traitement**Grâce à des instructions claires, étape par étape, et à des exemples de code C# pratiques, les développeurs peuvent intégrer de manière transparente Aspose.Email pour .NET dans leurs applications, débloquant ainsi de puissantes fonctionnalités pour créer, transformer et traiter efficacement les messages électroniques.
@@ -107,11 +101,3 @@ Voici quelques-uns de nos tutoriels les plus populaires pour vous aider à déma
 
 * ### [Sécurité et signatures des e-mails dans .NET](./email-security-and-signatures/)
     Mettez en œuvre des mesures de sécurité de messagerie robustes et personnalisez les signatures avec **Aspose.Email pour .NET** Tutoriels. Assurez une communication sécurisée, authentifiez les expéditeurs et établissez une image de marque professionnelle.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

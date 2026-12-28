@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bijlagen uit Outlook PST-bestanden extraheren met Aspose.Email .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -173,11 +168,3 @@ Ontdek de [Aspose-documentatie](https://reference.aspose.com/email/net/) en comm
 - **Steun**: Bezoek de [Aspose Forum](https://forum.aspose.com/c/email/10) voor ondersteuning en discussies in de community.
 
 Met deze uitgebreide handleiding bent u nu in staat om efficiënt bijlagen uit PST-bestanden te halen met Aspose.Email .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách đọc ghi chú MAPI bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -162,11 +157,3 @@ Sẵn sàng thử chưa? Hãy thử nghiệm với nhiều loại tin nhắn kh�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Hướng dẫn này sẽ giúp bạn triển khai và mở rộng hiệu quả chức năng đọc ghi chú MAPI bằng Aspose.Email cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

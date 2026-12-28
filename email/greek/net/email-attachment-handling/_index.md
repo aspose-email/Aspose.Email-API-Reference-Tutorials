@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός κύριου συνημμένου ηλεκτρονικού ταχυδρομείου με το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -54,12 +48,3 @@
 Μάθετε πώς να διατηρήσετε την ενσωματωμένη μορφή MSG χρησιμοποιώντας το Aspose.Email για .NET. Οδηγός βήμα προς βήμα με πηγαίο κώδικα.
 ### [Διατήρηση συνημμένων TNEF κατά την ανάγνωση μηνυμάτων - Προσέγγιση C#](./preserving-tnef-attachments-when-reading-messages-csharp-approach/)
 Μάθετε πώς να διατηρείτε τα συνημμένα TNEF χρησιμοποιώντας το Aspose.Email για .NET σε αυτόν τον αναλυτικό οδηγό με πηγαίο κώδικα.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

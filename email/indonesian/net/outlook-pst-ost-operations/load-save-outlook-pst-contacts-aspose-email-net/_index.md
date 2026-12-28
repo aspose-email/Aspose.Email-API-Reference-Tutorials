@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat dan Menyimpan Kontak PST Outlook Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -193,11 +188,3 @@ Siap untuk mempraktikkan keterampilan baru Anda? Bereksperimenlah dengan berbaga
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Tutorial ini berfungsi sebagai gerbang menuju manajemen kontak email yang efisien dengan Aspose.Email untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

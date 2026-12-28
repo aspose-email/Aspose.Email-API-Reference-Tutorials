@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ansluter du till Exchange Server med Aspose.Email för Java: Steg-för-steg-guide
 
 ## Introduktion
@@ -174,11 +169,3 @@ Redo att implementera den här lösningen? Börja med att konfigurera din miljö
 - **Gratis provperiod:** [Starta din gratis provperiod](https://releases.aspose.com/email/java/)
 - **Tillfällig licens:** [Ansök här](https://purchase.aspose.com/temporary-license/)
 - **Stöd:** [Aspose-forumet](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

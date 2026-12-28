@@ -53,11 +53,6 @@ url: /hi/java/email-message-operations/implement-email-features-java-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java में Aspose.Email का उपयोग करके ईमेल कैसे भेजें
 
 ## परिचय
@@ -208,12 +203,3 @@ license.setLicense("path_to_your_license_file.lic");
 - [Aspose.Email for Java में महारत: ईमेल ऑटोमेशन और SMTP क्लाइंट ऑपरेशन्स का व्यापक गाइड](/email/java/smtp-client-operations/aspose-email-java-automation-guide/)  
 - [Aspose.Email for Java का उपयोग करके एक्सचेंज सर्वर के माध्यम से ईमेल भेजना: एक व्यापक गाइड](/email/java/exchange-server-integration/send-emails-exchange-server-aspose-java/)  
 - [Aspose.Email for Java के साथ वोटिंग विकल्पों के साथ ईमेल भेजना: एक व्यापक गाइड](/email/java/smtp-client-operations/send-emails-voting-options-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

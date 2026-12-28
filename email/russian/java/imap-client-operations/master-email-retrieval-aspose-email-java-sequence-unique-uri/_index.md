@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер извлечения электронной почты с помощью Aspose.Email Java: использование порядковых номеров и уникальных URI
 
 ## Введение
@@ -172,11 +167,3 @@ for (int i = 1; i < iMessageCount; i++) {
 2. **Миграция данных**Передача электронных писем между серверами или платформами с сохранением их структуры и метаданных.
 3. **Системы фильтрации спама**: Предварительная обработка электронных писем для выявления и фильтрации нежелательных сообщений до того, как они попадут к пользователям.
 4. **Автоматизация поддержки клиентов**: Извлекайте необходимые данные из электронных писем для оптимизации процессов поддержки клиентов.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

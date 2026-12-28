@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-mail biztonság és aláírások
-
 
 ## Bevezetés
 
@@ -28,16 +21,7 @@ Az e-mail biztonsági oktatóanyagok az Aspose.Email for .NET használatával t�
 
 Az e-mail aláírással kapcsolatos oktatóanyagok arra összpontosítanak, hogy a fejlesztők személyre szabott e-mail aláírásokat hozhatnak létre és kezelhessenek az Aspose.Email for .NET segítségével. A fejlesztők felfedezhetik azokat a technikákat, amelyekkel márkaelemeket, elérhetőségi adatokat és jogi nyilatkozatokat építhetnek be az e-mail aláírásokba. Ezek az oktatóanyagok lépésről lépésre bemutatják az e-mail aláírás sablonok beállítását, képek és linkek beágyazását, valamint az aláírás beszúrásának automatizálását. Az Aspose.Email for .NET leegyszerűsíti az e-mail aláírások kezelését, lehetővé téve a fejlesztők számára, hogy professzionális és egységes e-mail márkaépítéssel fejlesszék alkalmazásaikat.
 
-
 ## E-mail biztonság és aláírások oktatóanyagok
 
 ### [E-mailek aláírása DKIM-mel C# kód használatával](./signing-emails-with-dkim-using-csharp-code/)
 Tanuld meg az e-mailek biztonságossá tételét DKIM segítségével C# és Aspose.Email for .NET használatával. Lépésről lépésre útmutató forráskóddal. Növeld az e-mailek bizalmát és hitelességét.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

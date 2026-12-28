@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zapisywanie wiadomości PST do strumieni i plików za pomocą Aspose.Email dla Java
 
 ## Wstęp
@@ -209,11 +204,3 @@ Eksperymentuj z różnymi konfiguracjami i poznaj dodatkowe funkcje Aspose.Email
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Rozpocznij przygodę z Aspose.Email for Java już dziś i usprawnij procesy zarządzania pocztą elektroniczną!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

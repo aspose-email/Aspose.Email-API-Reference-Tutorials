@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#을 사용하여 MSG에서 TNEF 형식 만들기
-
 
 ##  TNEF 형식 및 MSG 파일 소개
 
@@ -110,11 +103,3 @@ TNEF 형식을 사용하면 이메일 메시지에 서식 있는 텍스트와 �
 ### Aspose.Email for .NET에 대한 자세한 내용은 어디에서 알아볼 수 있나요?
 
 Aspose.Email for .NET에 대한 자세한 설명서와 리소스는 다음에서 찾을 수 있습니다. [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/)이 문서는 라이브러리의 기능과 성능을 탐색하는 데 도움이 될 것입니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

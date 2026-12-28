@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で毎日の繰り返しパターンを実装する方法
 
 ## 導入
@@ -54,11 +49,3 @@ Install-Package Aspose.Email
 
 **NuGet パッケージ マネージャー UI:**
 - Visual StudioでNuGetパッケージマネージャーを開き、「Aspose.Email\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

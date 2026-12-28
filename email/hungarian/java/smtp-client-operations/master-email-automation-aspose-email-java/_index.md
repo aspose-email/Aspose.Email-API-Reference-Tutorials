@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail automatizálás elsajátítása: Exchange Beérkezett üzenetek szabályainak létrehozása és kezelése Aspose.Email for Java segítségével
 
 mai gyorsan változó digitális környezetben az e-mailek hatékony kezelése elengedhetetlen a termelékenység fenntartásához. A bejövő üzenetek adott kritériumok szerinti rendezésének automatizálása időt takaríthat meg, és csökkentheti a fontos kommunikáció elmulasztásának kockázatát. Ez az oktatóanyag végigvezeti Önt az Aspose.Email Java használatán, hogy csatlakozhasson egy Exchange-kiszolgálóhoz, és hatékonyan kezelhesse a beérkező levelek szabályait.
@@ -201,12 +196,3 @@ A3: Igen, programozottan olvashatja, frissítheti és kezelheti a meglévő szab
 - **Vásárlás:** Tudjon meg többet a jogosítvány megszerzéséről a következő címen: [vásárlási oldal](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió:** Tesztelje a funkciókat ingyenes próbaverzióval a következő címen: [Az Aspose kiadási oldala](https://releases.aspose.com/email/java/).
 - **Ideiglenes engedély:** Szerezzen be egy ideiglenes licencet az Aspose teljes funkcióhozzáféréséhez.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

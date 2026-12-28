@@ -66,11 +66,6 @@ url: /ar/java/exchange-server-integration/aspose-email-java-autodiscover-ews-cal
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة البريد الإلكتروني المتقدمة: Aspose.Email Java و EWS لتكامل خادم Exchange
 
 في بيئة رقمية سريعة الوتيرة اليوم، **كيفية اكتشاف Exchange تلقائيًا** هي مهارة أساسية لأي شخص يبني تطبيقات Java تتواصل مع Microsoft Exchange. باستخدام Aspose.Email for Java مع Exchange Web Services (EWS)، يمكنك تحديد نقطة النهاية الصحيحة لـ EWS تلقائيًا وكتابة بيانات التقويم دون الحاجة إلى ترميز عناوين URL يدويًا. يوجهك هذا البرنامج التعليمي خلال كل خطوة، من إعداد Maven إلى إنشاء أحداث التقويم، لتتمكن من تبسيط سير عمل البريد الإلكتروني وزيادة الإنتاجية.
@@ -239,15 +234,7 @@ writer.write(calendarMessage);
 **تم الاختبار مع:** Aspose.Email for Java 23.12 (أحدث إصدار وقت الكتابة)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 - [How to Connect to Exchange Server using Aspose.Email in Java: Step-by-Step Guide](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [How to Create an EWSClient Instance Using Aspose.Email for Java: Exchange Server Integration Guide](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Guide to Connecting Exchange Calendar with Aspose.Email for Java | Exchange Server Integration](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI terjesztési listák kezelése PST fájlokban az Aspose.Email Java segítségével
 Az e-mail terjesztési listák kezelése létfontosságú a kommunikációs folyamatok egyszerűsítésére törekvő vállalkozások számára, különösen nagy mennyiségű kapcsolat vagy dinamikus csapatok kezelése esetén. Ez az oktatóanyag végigvezeti Önt MAPI (Messaging Application Programming Interface) terjesztési listák létrehozásán és PST (Personal Storage Table) fájlhoz való hozzáadásában a Java hatékony Aspose.Email könyvtárának használatával.
 
@@ -164,11 +159,3 @@ A: Használjon hatékony adatkezelési technikákat, például kötegelt feldolg
 
 **K: Lehetséges meglévő névjegyeket importálni egy új PST fájlba?**
 V: Természetesen. Különböző forrásokból származó névjegyeket olvashat be, és programozottan hozzáadhatja azokat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

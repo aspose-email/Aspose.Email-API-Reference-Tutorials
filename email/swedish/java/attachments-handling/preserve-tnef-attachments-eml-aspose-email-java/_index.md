@@ -65,10 +65,6 @@ url: /sv/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bevara TNEF-bilagor i EML med Maven Aspose Email
 
 ## Introduktion
@@ -240,11 +236,3 @@ A: Absolut. När du har `MailMessage`‑objektet kan du använda alla Aspose.Ema
 - [Aspose Email Java Tnef Bilagor Guide](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
 - [Spara EML med TNEF med Aspose.Email för Java – Fullständig handledning](/email/java/attachments-handling/aspose-email-java-eml-tnef-handling/)
 - [Extrahera e‑postbilagor Java med Aspose.Email – Komplett guide](/email/java/attachments-handling/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

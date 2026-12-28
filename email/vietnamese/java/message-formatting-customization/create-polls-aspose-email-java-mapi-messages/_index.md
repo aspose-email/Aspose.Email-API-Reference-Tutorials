@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo cuộc thăm dò tương tác trong email bằng Aspose.Email Java và tin nhắn MAPI
 
 ## Giới thiệu
@@ -184,11 +179,3 @@ Bạn đã sẵn sàng cải thiện email của mình chưa? Hãy bắt đầu 
 - **Diễn đàn hỗ trợ và cộng đồng**: [Hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
 
 Bằng cách tận dụng Aspose.Email for Java, bạn có thể tạo ra các thông tin liên lạc qua email tương tác và hấp dẫn, mang lại kết quả. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

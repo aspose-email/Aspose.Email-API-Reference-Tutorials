@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimieren Sie MSG-Anhänge durch Entfernen von Eigenschaften mit Aspose.Email für .NET
 
 ## Einführung
@@ -176,11 +171,3 @@ A5: Zu den Vorteilen zählen eine robuste Unterstützung für E-Mail-Verarbeitun
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Machen Sie den nächsten Schritt zur Beherrschung der E-Mail-Verarbeitung mit Aspose.Email für .NET und optimieren Sie Ihre Anhänge noch heute!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

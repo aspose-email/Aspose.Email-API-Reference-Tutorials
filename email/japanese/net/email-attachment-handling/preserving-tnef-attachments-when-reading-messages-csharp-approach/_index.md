@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # メッセージを読むときにTNEF添付ファイルを保持する - C#アプローチ
-
 
 ## TNEF添付ファイルの概要
 
@@ -140,11 +133,3 @@ Aspose.Email for .NET はリリース ページからダウンロードできま
 ### Aspose.Email は定期的に更新されますか?
 
 はい、Aspose は最新のテクノロジーとプラットフォームとの互換性を確保するために定期的に更新を行っています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

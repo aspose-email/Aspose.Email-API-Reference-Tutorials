@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Umgang mit TNEF-Anhängen in .NET: Eine umfassende Anleitung mit Aspose.Email
 
 ## Einführung
@@ -188,11 +183,3 @@ A5: Die aktuelle Implementierung konzentriert sich auf Bildaktualisierungen. Sie
 - **Dokumentation**: [Aspose Email für .NET](https://reference.aspose.com/email/net/)
 - **Download-Bibliothek**: [Aspose-Veröffentlichungen](https://releases.aspose.com/email/net/)
 - **Lizenz erwerben**: [Aspose Kauf](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

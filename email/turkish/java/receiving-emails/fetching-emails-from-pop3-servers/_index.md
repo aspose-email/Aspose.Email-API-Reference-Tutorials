@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email ile POP3 Sunucularından E-postaları Alma
 
 Bu kapsamlı kılavuzda, güçlü Aspose.Email for Java kütüphanesini kullanarak POP3 sunucularından e-posta alma sürecinde size yol göstereceğiz. İster bir e-posta istemcisi oluşturuyor olun, ister e-posta işlemeyi otomatikleştiriyor olun veya sadece bir POP3 sunucusundan e-posta almanız gereksin, bu adım adım eğitim size ihtiyacınız olan bilgi ve kaynak kodunu sağlayacaktır.
@@ -167,11 +161,3 @@ Evet, Aspose.Email for Java çok çeşitli Java sürümleriyle uyumludur ve bu d
 
 ### 4. Aspose.Email for Java ile e-posta alma görevlerini zamanlayabilir miyim?
 Evet, Java'nın zamanlama kütüphanelerini veya Quartz Scheduler gibi çerçeveleri kullanarak e-posta alma görevlerini zamanlayabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Email .NET pro extrakci PST zpráv: Průvodce pro vývojáře
 
 ## Zavedení
@@ -212,11 +207,3 @@ A5: Ano, Aspose.Email podporuje otevírání šifrovaných PST souborů, pokud m
 - **Podpora:** Pro další pomoc navštivte [Fórum podpory Aspose](https://forum.aspose.com/c/email/10)
 
 Začněte s prozkoumáváním a implementací těchto funkcí pro zefektivnění procesů správy e-mailů ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

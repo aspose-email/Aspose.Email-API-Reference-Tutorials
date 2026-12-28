@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้การเริ่มต้นและกำหนดค่าไคลเอนต์ IMAP ด้วย Aspose.Email .NET
 
 ## การแนะนำ
@@ -35,7 +30,6 @@
 - อินสแตนซ์ที่กำลังทำงานของเซิร์ฟเวอร์ IMAP (เช่น Gmail, Outlook)
 - ข้อมูลรับรองการเข้าถึงที่เหมาะสมสำหรับบัญชีอีเมลที่คุณจะใช้กับ Aspose.Email
   
-
 ### ข้อกำหนดเบื้องต้นของความรู้
 - ความเข้าใจพื้นฐานเกี่ยวกับการเขียนโปรแกรม C# และ .NET
 - มีความคุ้นเคยกับโปรโตคอลอีเมล์ โดยเฉพาะ IMAP
@@ -158,11 +152,3 @@ A5: การใช้งานทั่วไป ได้แก่ การ�
 - **ทดลองใช้งานฟรี**- [เริ่มทดลองใช้งานฟรี](https://releases.aspose.com/email/net/)
 - **ใบอนุญาตชั่วคราว**- [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء رسائل بريد إلكتروني مُوقّعة بـ DKIM باستخدام Aspose.Email لـ Java: دليل شامل
 
 في عصرنا الرقمي، يُعدّ ضمان مصداقية البريد الإلكتروني أمرًا بالغ الأهمية للتواصل الشخصي والمهني. ومن الطرق الفعّالة للتحقق من مصداقية البريد الإلكتروني تطبيق البريد المُعرَّف بمفاتيح النطاق (DKIM). سيوضح لك هذا الدليل الشامل كيفية إنشاء وإرسال رسائل بريد إلكتروني مُوقَّعة بمفاتيح النطاق (DKIM) باستخدام Aspose.Email لجافا.
@@ -85,11 +80,3 @@ RSACryptoServiceProvider rsa = PemReader.getPrivateKey(privateKeyFile);
 ```java
 DKIMSignatureInfo signInfo = new DKIMSignatureInfo("test\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Task Management in .NET: Create MapiTask with Monthly Recurrence Using Aspose.Email
 
 ## Introduction
@@ -192,11 +187,3 @@ By following this tutorial, you've learned how to leverage Aspose.Email for .NET
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
 
 By integrating Aspose.Email for .NET into your project, you can streamline task management processes efficiently. Try implementing these features today to see the benefits firsthand!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 实现贝叶斯垃圾邮件过滤器：分步指南
 
 ## 介绍
@@ -221,11 +216,3 @@ Aspose.Email for .NET 是一个功能强大的库，专为 .NET 环境中的电�
 
 **问题 5：我应该多久更新一次垃圾邮件过滤数据库？**
 定期更新可确保过滤器适应新类型的垃圾邮件，并长期保持其有效性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

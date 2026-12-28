@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแยกความแตกต่างระหว่างไฟล์แนบแบบอินไลน์และแบบปกติ - แนวทาง C#
-
 
 ## บทนำสู่การแยกความแตกต่างระหว่างไฟล์แนบแบบอินไลน์และแบบปกติ - แนวทาง C#
 
@@ -115,11 +108,3 @@ foreach (Attachment attachment in attachments)
 ### ฉันสามารถบันทึกสิ่งที่แนบมาปกติไปยังตำแหน่งเฉพาะบนดิสก์ได้หรือไม่
 
 แน่นอน! คุณสามารถบันทึกสิ่งที่แนบมาเป็นประจำไปยังตำแหน่งเฉพาะบนดิสก์ได้โดยใช้ `Save` วิธีการของวัตถุแนบและระบุเส้นทางไฟล์ที่ต้องการ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

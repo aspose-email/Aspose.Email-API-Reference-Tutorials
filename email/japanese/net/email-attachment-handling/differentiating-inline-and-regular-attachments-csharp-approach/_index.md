@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # インライン添付ファイルと通常の添付ファイルの区別 - C# アプローチ
-
 
 ## インライン添付ファイルと通常の添付ファイルの区別入門 - C# アプローチ
 
@@ -115,11 +108,3 @@ Aspose.Email ライブラリが提供する適切なプロパティを使用す�
 ### 通常の添付ファイルをディスク上の特定の場所に保存できますか?
 
 もちろんです！通常の添付ファイルは、 `Save` 添付ファイルオブジェクトのメソッドを呼び出して、必要なファイル パスを指定します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

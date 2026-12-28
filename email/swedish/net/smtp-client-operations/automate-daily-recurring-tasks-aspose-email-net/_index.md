@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatisera dagliga återkommande uppgifter med Aspose.Email för .NET
 
 ## Introduktion
@@ -205,11 +200,3 @@ Redo att omsätta detta i praktiken? Försök att implementera en daglig återko
 
 4. **Vad ska jag göra om mina uppgifter inte sparas korrekt i Outlook?**
    Se till att din Outlook-klient stöder MAPI-uppgifter och verifiera att filsökvägen är korrekt när du sparar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

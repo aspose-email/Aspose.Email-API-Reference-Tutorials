@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí ověřování OAuth a správy přístupu ke kalendáři s Aspose.Email pro .NET
 
 ## Zavedení
@@ -178,11 +173,3 @@ A5: Definujte pravidla pomocí `AccessControlRule` s konkrétními rozsahy zamě
 - **Podpora:** [E-mailové fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Dodržováním tohoto návodu byste nyní měli být dobře vybaveni k implementaci ověřování OAuth a správě pravidel přístupu ke kalendáři pomocí Aspose.Email pro .NET ve vašich projektech. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

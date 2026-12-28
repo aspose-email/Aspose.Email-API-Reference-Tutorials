@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa HTML-formaterade e-postmeddelanden med Aspose.Email
-
 
 ## Introduktion
 
@@ -128,13 +121,3 @@ Ja, Aspose.Email för Java är lämpligt för att skapa både enkla och komplexa
 Aspose.Email för Java erbjuder funktioner för att hantera aviseringar om e-postleveransstatus (DSN) och spåra e-postleverans. Du kan implementera logik för att spåra e-postöppningar, avvisningar och andra leveransrelaterade händelser.
 ### Var kan jag hitta ytterligare resurser och dokumentation för Aspose.Email för Java?
 Du hittar omfattande dokumentation, handledningar och exempel på dokumentationssidan för Aspose.Email för Java API: [Aspose.Email för Java API-dokumentation](https://reference.aspose.com/email/java/)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

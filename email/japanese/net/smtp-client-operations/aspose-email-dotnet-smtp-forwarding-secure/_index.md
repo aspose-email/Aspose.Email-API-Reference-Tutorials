@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 安全な SMTP 転送とメール自動化のための Aspose.Email .NET の習得
 
 ## 導入
@@ -170,11 +165,3 @@ Aspose.Email for .NET の使用に関するよくある質問と回答を以下�
 - **購入**： [Aspose.Email を購入](https://purchase.aspose.com/buy)
 - **無料トライアル**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Aspose コミュニティフォーラム](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la gestione PST: spostare sottocartelle e messaggi di Outlook utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -217,11 +212,3 @@ Padroneggiare lo spostamento di sottocartelle e messaggi all'interno dei file PS
 
 **D1: Qual è il vantaggio principale dell'utilizzo di Aspose.Email per .NET?**
 A1: Fornisce funzionalità robuste per gestire i dati di posta elettronica a livello di programmazione, offrendo flessibilità ed efficienza nella gestione dei file PST di Outlook.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

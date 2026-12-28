@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Toegang tot MAPI-eigenschappen in .NET met Aspose.Email: een uitgebreide handleiding
 
 ## Invoering
@@ -195,11 +190,3 @@ Ja, beheer bestandsbewerkingen efficiënt en gebruik de juiste geheugenbeheertec
 ## Bronnen
 - **Documentatie**: [Aspose.Email voor .NET-documentatie](https://reference.aspose.com/email/net/)
 - **Download**: [Aspose.E-mailberichten](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

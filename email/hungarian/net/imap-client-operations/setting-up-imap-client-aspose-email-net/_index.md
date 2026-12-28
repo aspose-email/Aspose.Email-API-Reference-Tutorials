@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP kliens beállítása az Aspose.Email for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -170,11 +165,3 @@ Ebben az útmutatóban azt vizsgáltuk meg, hogyan állíthat be egy IMAP kliens
 - **Támogatás:** [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
 
 Alkalmazd ezeket a stratégiákat, hogy az Aspose.Email segítségével hatékony e-mail funkciókat oldj fel .NET alkalmazásaidban. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

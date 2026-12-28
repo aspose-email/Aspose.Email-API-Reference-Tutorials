@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como enviar e-mails com CC/BCC usando Aspose.Email para .NET
 
 No mundo interconectado de hoje, gerenciar a comunicação por e-mail com eficiência é crucial. Seja coordenando um projeto ou distribuindo newsletters, os e-mails precisam chegar a vários destinatários sem problemas. Com o poder do Aspose.Email para .NET, você pode agilizar esse processo enviando mensagens personalizadas com as opções CC e BCC, garantindo que seus e-mails sejam enviados com segurança e confiabilidade. Este tutorial guiará você na configuração de uma mensagem de e-mail e na configuração de um cliente SMTP usando o Aspose.Email para .NET.
@@ -179,11 +174,3 @@ R: Considere enviar e-mails em lote e garantir o tratamento adequado de erros pa
 - **Fórum de Suporte**: [Suporte por e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Agora é a sua vez de implementar esta solução e explorar os vastos recursos do Aspose.Email para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

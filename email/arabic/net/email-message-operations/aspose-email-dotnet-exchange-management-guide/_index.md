@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة البريد الإلكتروني Exchange باستخدام Aspose.Email .NET
 
 ## مقدمة
@@ -151,11 +146,3 @@ public static void SendEmailMessage(IEWSClient client, MailMessage email)
 - [نسخة تجريبية مجانية وترخيص مؤقت](https://releases.aspose.com/email/net/)
 
 بفضل هذه الموارد المتاحة، ستكون جاهزًا تمامًا للاستفادة من كامل إمكانات Aspose.Email لـ .NET في إدارة رسائل البريد الإلكتروني على خوادم Exchange. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

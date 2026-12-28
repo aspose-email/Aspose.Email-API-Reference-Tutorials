@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la surveillance d'inactivité IMAP en Java avec Aspose.Email
 
 ## Introduction
@@ -186,11 +181,3 @@ Vous maîtrisez désormais la configuration de la surveillance d'inactivité IMA
 - Explorez les possibilités d’intégration avec d’autres systèmes ou services.
 
 Prêt à propulser vos applications Java au niveau supérieur ? Mettez en œuvre ces solutions dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

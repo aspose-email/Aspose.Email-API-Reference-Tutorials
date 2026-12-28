@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan őrizhetjük meg a beágyazott üzenetformátumokat e-mailek betöltésekor .NET-ben az Aspose.Email segítségével
 
 ## Bevezetés
@@ -145,11 +140,3 @@ Készen áll a mélyebb elmélyülésre? Implementálja ezt a megoldást a proje
 - **Ingyenes próbaverzió**: Töltsd le az Aspose.Email ingyenes próbaverzióját [itt](https://releases.aspose.com/email/net/).
 - **Ideiglenes engedély**: Ideiglenes licenc igénylése az összes funkció felfedezéséhez [itt](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Bármilyen kérdés vagy probléma esetén látogassa meg a [támogatási fórum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

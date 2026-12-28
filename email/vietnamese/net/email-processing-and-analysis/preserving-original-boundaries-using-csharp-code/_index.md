@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo tồn ranh giới ban đầu bằng cách sử dụng mã C#
-
 
 ## Giới thiệu về việc bảo tồn ranh giới ban đầu
 
@@ -115,11 +108,3 @@ Bạn có thể sử dụng thư viện Aspose.Email để tải và chỉnh s�
 ### Tôi có thể tìm thêm thông tin về Aspose.Email cho .NET ở đâu?
 
 Bạn có thể tìm thấy tài liệu và ví dụ toàn diện trên [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/) trang.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание и сохранение заметок MAPI в файлах PST с помощью Aspose.Email для .NET: подробное руководство
 
 ## Введение
@@ -172,11 +167,3 @@ notesFolder.AddMapiMessageItem(note3);
 - **Форум поддержки**: [Присоединяйтесь к обсуждению](https://forum.aspose.com/c/email/10)
 
 Теперь вы вооружены знаниями, чтобы использовать Aspose.Email для .NET для управления заметками MAPI в файлах PST. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

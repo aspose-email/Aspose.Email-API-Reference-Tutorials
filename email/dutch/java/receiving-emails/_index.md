@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-mails ontvangen met Aspose.Email voor Java
-
 
 ## Ontvang moeiteloos e-mails
 
@@ -37,11 +30,3 @@ Begin vandaag nog met het onder de knie krijgen van de kunst van het ontvangen v
 Leer hoe u met het IMAP-protocol in Aspose.Email voor Java kunt werken om uw e-mailcommunicatie efficiënt te beheren.
 ### [E-mailbijlagen verwerken in Aspose.Email](./handling-email-attachments/)
 Leer hoe u e-mailbijlagen verwerkt in Aspose.Email voor Java. Stapsgewijze handleiding met broncode en veelgestelde vragen voor efficiënt beheer van e-mailbijlagen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

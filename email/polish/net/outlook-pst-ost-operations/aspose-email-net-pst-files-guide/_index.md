@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie plików PST z Aspose.Email dla .NET: kompleksowy przewodnik po ładowaniu i uzyskiwaniu dostępu do danych programu Outlook
 
 ## Wstęp
@@ -134,11 +129,3 @@ Opanowałeś już podstawy ładowania i uzyskiwania dostępu do plików PST za p
 - **Zakup**: [Kup Aspose.Email](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**: [Aspose Email Bezpłatna wersja próbna](https://releases.aspose.com/email/net/)
 - **Licencja tymczasowa**: [Złóż wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriels sur les opérations de messagerie électronique avec Aspose.Email pour Java
 
 Nos tutoriels sur les opérations de messagerie fournissent des conseils complets pour gérer les fichiers de messagerie par programmation en Java. Suivez ces guides étape par étape pour apprendre à créer des messages, à ouvrir des fichiers existants provenant de différentes sources, à les enregistrer dans différents formats et à les convertir entre les formats courants. Ces tutoriels pratiques incluent des exemples de code complets pour la conversion de messages, la gestion des propriétés des e-mails et des techniques d'optimisation pour créer des applications de traitement d'e-mails robustes en Java.
@@ -126,11 +121,3 @@ Découvrez comment optimiser vos opérations de messagerie dans Microsoft Exchan
 - [Forum de messagerie Aspose.](https://forum.aspose.com/c/email)
 - [Assistance gratuite](https://forum.aspose.com/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

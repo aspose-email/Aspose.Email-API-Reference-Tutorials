@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI संचालन के लिए Aspose.Email का उपयोग करके .NET में एक कस्टम TestUser क्लास बनाना
 
 ## परिचय
@@ -211,11 +206,3 @@ public override string ToString()
 - **सहायता**: [एस्पोज फोरम](https://forum.aspose.com/c/email/10)
 
 इन चरणों को लागू करके, आप .NET में कस्टम उपयोगकर्ता वर्गों को प्रभावी ढंग से बना और प्रबंधित कर सकते हैं, जबकि उन्नत ईमेल संचालन के लिए Aspose.Email की शक्तिशाली सुविधाओं का लाभ उठा सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java'da Ustalaşma: Özel E-posta Başlıkları Ayarlama ve E-postaları SMTP ile Gönderme
 
 ## giriiş
@@ -102,11 +97,3 @@ message.setSubject("test mail");
 // Özel bir başlık ekleyin
 message.getHeaders().add("secret-header\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -68,11 +68,6 @@ url: /zh-hant/java/calendar-appointments/master-appointment-management-aspose-em
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 精通 Aspose.Email Java 的約會管理：EWS API 整合完整指南
 
 ## 介紹
@@ -267,12 +262,3 @@ A: 絕對適合——它為企業環境設計，能處理高流量操作。
 - [使用 Aspose.Email 建立 Exchange 行事曆 Java – 完整指南](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
 - [精通使用 Aspose.Email for Java 建立與儲存行事曆項目](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [使用 Aspose.Email for Java 建立行事曆共享邀請](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -88,11 +88,6 @@ url: /el/java/calendar-appointments/aspose-email-java-outlook-follow-up-flags/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ορισμός Σημαίας Outlook Java με Aspose.Email για Java
 
 ## Εισαγωγή
@@ -314,16 +309,8 @@ FollowUpOptions options = FollowUpManager.getOptions(mapi);
 **Δοκιμάστηκε Με:** Aspose.Email for Java 25.4 (JDK 16)  
 **Συγγραφέας:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικές Οδηγίες
 
 - [Διαχείριση Κατηγοριών Outlook με Aspose.Email για Java - Αναλυτικός Οδηγός](/email/java/calendar-appointments/manage-outlook-categories-aspose-email-java/)
 - [Δημιουργία σημειώσεων Outlook Java με Aspose.Email – Πλήρης Οδηγός](/email/java/calendar-appointments/create-customize-outlook-notes-aspose-email-java/)
 - [Δημιουργία Εργασιών στο Microsoft Exchange με Aspose.Email για Java: Πλήρης Οδηγός](/email/java/exchange-server-integration/create-tasks-exchange-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

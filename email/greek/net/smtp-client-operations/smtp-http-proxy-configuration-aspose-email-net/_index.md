@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ρυθμίσετε έναν διακομιστή μεσολάβησης HTTP για SMTP σε .NET χρησιμοποιώντας το Aspose.Email
 ## Εισαγωγή
 Η αποστολή email μέσω προγραμματισμού είναι απαραίτητη για επιχειρήσεις και προγραμματιστές, ειδικά όταν οι περιορισμοί δικτύου απαιτούν τη χρήση proxy. Αυτός ο οδηγός θα σας καθοδηγήσει στη ρύθμιση ενός HTTP proxy με τη βιβλιοθήκη Aspose.Email στις εφαρμογές .NET σας, εξασφαλίζοντας απρόσκοπτη επικοινωνία μέσω email ακόμη και πίσω από περιοριστικά δίκτυα.
@@ -148,11 +143,3 @@ mailMessage.Dispose();
 - [Δωρεάν δοκιμή](https://releases.aspose.com/email/net/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - [Υποστήριξη Κοινότητας](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

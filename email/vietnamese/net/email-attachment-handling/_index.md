@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xử lý tệp đính kèm email chính với Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -54,12 +48,3 @@ Tìm hiểu cách trích xuất tệp đính kèm nhúng từ tệp MSG bằng C
 Tìm hiểu cách bảo toàn định dạng MSG nhúng bằng Aspose.Email cho .NET. Hướng dẫn từng bước có mã nguồn.
 ### [Bảo toàn tệp đính kèm TNEF khi đọc tin nhắn - Phương pháp tiếp cận C#](./preserving-tnef-attachments-when-reading-messages-csharp-approach/)
 Tìm hiểu cách lưu giữ tệp đính kèm TNEF bằng Aspose.Email cho .NET trong hướng dẫn từng bước này kèm theo mã nguồn.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

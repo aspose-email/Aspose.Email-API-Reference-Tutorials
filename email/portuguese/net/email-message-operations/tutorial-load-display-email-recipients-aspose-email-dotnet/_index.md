@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Carregar e exibir destinatários de e-mail usando Aspose.Email para .NET
 ## Introdução
 No mundo digital de hoje, gerenciar dados de e-mail com eficácia é essencial para empresas e desenvolvedores. Seja desenvolvendo uma ferramenta interna ou automatizando fluxos de trabalho de e-mail, extrair e exibir informações dos destinatários de e-mails pode aumentar a produtividade. Este guia completo mostrará como usar o Aspose.Email para .NET para carregar uma mensagem de e-mail e exibir os detalhes dos destinatários.
@@ -131,11 +126,3 @@ Como próximos passos, considere explorar recursos adicionais do Aspose.Email pa
 - **Licença Temporária**: [Solicitar Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de Suporte**: [Suporte por e-mail Aspose](https://forum.aspose.com/c/email/10)
 Esperamos que este guia tenha sido útil para demonstrar como usar o Aspose.Email para .NET para gerenciar informações de destinatários de e-mail. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

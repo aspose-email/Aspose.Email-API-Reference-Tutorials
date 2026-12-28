@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo tác vụ MAPI định kỳ hàng năm bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -137,11 +132,3 @@ Bây giờ bạn đã biết cách tạo và lưu các tác vụ MAPI với tầ
    - Kiểm tra lại của bạn `DayOfMonth` Và `MonthOfYear` cài đặt để đảm bảo chúng phù hợp với lịch trình dự định của bạn.
 5. **Tôi có thể tìm thêm tài nguyên về MapiTasks ở đâu?**
    - Ghé thăm [Tài liệu Aspose.Email](https://reference.aspose.com/email/net/) để có hướng dẫn toàn diện và tài liệu tham khảo API.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

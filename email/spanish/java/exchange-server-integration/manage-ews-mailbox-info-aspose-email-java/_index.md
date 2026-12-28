@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Administrar la información del buzón de EWS con Aspose.Email para Java
 
 ## Introducción
@@ -151,11 +146,3 @@ Para explorar más a fondo las capacidades de Aspose.Email, considere profundiza
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
 
 Siguiendo esta guía, estará bien preparado para aprovechar al máximo el potencial de Aspose.Email para Java y gestionar y automatizar sus flujos de trabajo de correo electrónico de forma eficiente. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

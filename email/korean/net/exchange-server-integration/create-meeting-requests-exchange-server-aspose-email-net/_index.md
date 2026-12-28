@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Exchange Server를 통해 모임 요청을 만들고 보내는 방법
 
 오늘날처럼 빠르게 변화하는 비즈니스 환경에서는 효율적인 소통이 매우 중요합니다. Exchange 서버를 통해 회의를 관리하면 업무 흐름을 크게 간소화할 수 있습니다. 이 튜토리얼에서는 WebDAV 프로토콜을 사용하여 Exchange 서버에 연결하고 Aspose.Email for .NET을 사용하여 회의 요청을 생성하고 전송하는 방법을 안내합니다.
@@ -208,11 +203,3 @@ Aspose.Email을 사용할 때 최적의 성능을 보장하려면:
 - [지원하다](https://forum.aspose.com/c/email/10)
 
 이러한 리소스를 활용하여 Aspose.Email의 기능을 더 자세히 살펴보고 프로젝트에 구현해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

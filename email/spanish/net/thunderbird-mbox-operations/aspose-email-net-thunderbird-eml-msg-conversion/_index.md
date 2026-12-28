@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo usar Aspose.Email .NET para leer y guardar correos electrónicos de Thunderbird en formato EML/MSG
 
 ## Introducción
@@ -189,11 +184,3 @@ Los próximos pasos podrían incluir explorar funciones adicionales que ofrece A
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
 
 ¡Comience hoy mismo a integrar Aspose.Email para .NET en sus proyectos para mejorar sus flujos de trabajo de procesamiento de correo electrónico!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

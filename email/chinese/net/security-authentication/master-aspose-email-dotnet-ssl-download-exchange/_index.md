@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email .NET：实现 SSL 证书验证并从 Exchange Server 递归下载消息
 
 ## 介绍
@@ -209,11 +204,3 @@ IEWSClient client = EWSClient.GetEWSClient("https://outlook.office365.com/ews/ex
 
 ## 结论
 通过实施 SSL 证书验证处理并从 Exchange Server 递归下载邮件，您可以确保 .NET 应用程序中的安全连接和高效的电子邮件管理。这些技术简化了操作，并增强了使用 Microsoft Exchange 服务器的组织的数据安全性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

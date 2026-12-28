@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้ Aspose.Email สำหรับ .NET: การตั้งค่าไคลเอนต์ EWS สำหรับการบูรณาการ Exchange Server
 
 ## การแนะนำ
@@ -205,11 +200,3 @@ IEWSClient client = EWSClient.GetEWSClient("https://your_exchange_server/ews/exc
 - [ดาวน์โหลดทดลองใช้งานฟรี](https://releases.aspose.com/email/net/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

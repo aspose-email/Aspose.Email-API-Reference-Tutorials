@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la gestion des fichiers EML dans .NET : guide complet d'utilisation d'Aspose.Email
 
 ## Introduction
@@ -203,11 +198,3 @@ A5 : Il existe différentes options de licence, notamment un essai gratuit et d
 - **Soutien:** Rejoignez le forum communautaire pour obtenir de l'aide à [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 En suivant ce guide, vous serez sur la bonne voie pour maîtriser la gestion des fichiers EML dans .NET avec Aspose.Email. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

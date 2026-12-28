@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Java 邮件合并：使用 Aspose.Email 创建个性化电子邮件
 
 ## 介绍
@@ -225,11 +220,3 @@ try {
 - [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
 
 采取下一步行动，立即开始使用 Aspose.Email for Java 实施个性化电子邮件解决方案！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

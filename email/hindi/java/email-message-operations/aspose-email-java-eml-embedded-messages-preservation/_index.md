@@ -56,11 +56,6 @@ url: /hi/java/email-message-operations/aspose-email-java-eml-embedded-messages-p
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java का उपयोग करके EML फ़ाइलों में एम्बेडेड संदेशों को संरक्षित करने का तरीका
 
 ## परिचय
@@ -220,12 +215,3 @@ A: सुनिश्चित करें कि अटैचमेंट क�
 - [Aspose.Email के साथ जावा में EML फ़ाइलों को लोड और सेव कैसे करें: पूर्ण गाइड](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [Aspose.Email for Java का उपयोग करके EML फ़ाइलों में TNEF अटैचमेंट को संरक्षित करें - एक व्यापक गाइड](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
 - [जावा में ईमेल प्रोसेसिंग में महारत: Aspose.Email के साथ EML फ़ाइलें लोड करें](/email/java/email-message-operations/master-email-processing-java-aspose-email/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εφαρμόσετε SMTP και αυτοματοποίηση ραντεβού σε Java χρησιμοποιώντας το Aspose.Email
 
 ## Εισαγωγή
@@ -234,11 +229,3 @@ public class SendMeetingRequest {
 3. **Λύσεις Λογισμικού Ανθρώπινου Δυναμικού**Βελτιώστε τα εργαλεία HR με αυτοματοποιημένο ορισμό ραντεβού για συνεντεύξεις ή αξιολογήσεις απόδοσης.
 
 Αξιοποιώντας το Aspose.Email για Java, μπορείτε να βελτιστοποιήσετε την επικοινωνία μέσω email και τη διαχείριση ραντεβού στις εφαρμογές σας, οδηγώντας σε πιο αποτελεσματικές ροές εργασίας και βελτιωμένη παραγωγικότητα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

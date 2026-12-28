@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET ve SMTP Yapılandırması ile Eşzamansız E-posta Gönderimi Nasıl Uygulanır
 
 ## giriiş
@@ -202,11 +197,3 @@ C: Aspose.Email, .NET Core ve .NET Framework dahil olmak üzere birden fazla .NE
 - **Destek Forumu**: [Aspose E-posta Desteği](https://forum.aspose.com/c/email/10)
 
 Bu kapsamlı kılavuzu takip ederek, Aspose.Email kullanarak .NET uygulamalarınızda eşzamansız e-posta göndermeyi etkili bir şekilde uygulayabilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

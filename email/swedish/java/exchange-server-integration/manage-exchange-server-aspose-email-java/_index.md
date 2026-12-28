@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra Exchange Server-hantering med Aspose.Email för Java
 ## Introduktion
 I dagens snabba affärsmiljö är effektiv e-posthantering avgörande. Oavsett om du är en IT-expert på ett stort företag eller en utvecklare som vill automatisera arbetsflöden, kan anslutning till en Exchange-server effektivisera din verksamhet avsevärt. Den här omfattande guiden guidar dig genom hur du använder Aspose.Email för Java för att ansluta och hantera din Microsoft Exchange Server.
@@ -180,11 +175,3 @@ Nästa steg inkluderar att utforska mer avancerade funktioner i Aspose.Email-bib
    - Ett giltigt köp eller en tillfällig licens krävs för full funktionalitet utan begränsningar.
 4. **Är Java 16 ett strikt krav?**
    - Även om det rekommenderas, kontrollera kompatibiliteten med din JDK-version.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

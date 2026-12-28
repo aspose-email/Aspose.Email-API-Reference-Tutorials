@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra Exchange Server-anslutningar och mapphantering med Aspose.Email .NET
 
 ## Introduktion
@@ -211,11 +206,3 @@ Redo att ta nästa steg? Försök att implementera den här lösningen i din mil
 - **Ladda ner**: [Aspose.Email-utgåvor](https://releases.aspose.com/email/net/)
 - **Köpa**: [Köp Aspose.Email](https://purchase.aspose.com/buy)
 - **Gratis provperiod**: [Aspose.Email Gratis provperiod](https://www.aspose.com/purchase/pricing.aspx?id=119)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

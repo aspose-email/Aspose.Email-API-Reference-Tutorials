@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # คู่มือฉบับสมบูรณ์ในการจัดการเซิร์ฟเวอร์ IMAP ด้วย Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -71,11 +66,3 @@ using Aspose.Email.Clients.Imap;
 // สร้าง ImapClient ด้วยรายละเอียดเซิร์ฟเวอร์ของคุณ
 ImapClient client = new ImapClient("your.imapserver.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

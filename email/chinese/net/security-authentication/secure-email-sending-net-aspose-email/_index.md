@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email 在 .NET 中发送安全电子邮件：SSL SMTP 客户端指南
 
 ## 介绍
@@ -188,11 +183,3 @@ catch (Exception ex)
 - **支持论坛：** [Aspose 电子邮件支持](https://forum.aspose.com/c/email/10)
 
 立即使用 Aspose.Email for .NET 踏上您的安全电子邮件之旅，并增强应用程序的安全性！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

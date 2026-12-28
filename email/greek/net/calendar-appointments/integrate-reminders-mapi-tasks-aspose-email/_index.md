@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τις υπενθυμίσεις εργασιών MAPI με το Aspose.Email για .NET: Ένας ολοκληρωμένος οδηγός
 
 ## Εισαγωγή
@@ -139,11 +134,3 @@ testTask.ReminderTime = DateTime.Now.AddMinutes(30); // Ορίστε την ώρ
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/email/10)
 
 Ξεκινήστε το ταξίδι σας για να βελτιώσετε τη διαχείριση εργασιών με το Aspose.Email για .NET σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

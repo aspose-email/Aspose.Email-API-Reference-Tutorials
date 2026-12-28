@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menetapkan Status Peserta untuk Peserta Janji Temu dengan C#
-
 
 ## Pengantar Aspose.Email untuk .NET
 
@@ -117,11 +110,3 @@ Ya, Anda dapat dengan mudah mengintegrasikan fungsionalitas yang dibahas dalam p
 ### Di mana saya dapat menemukan lebih banyak dokumentasi dan sumber daya?
 
 Untuk dokumentasi dan sumber daya yang lebih rinci, lihat dokumentasi Aspose.Email untuk .NET: [Dokumentasi Aspose.Email untuk .NET](https://reference.aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να υποβάλλετε ερωτήματα και να εμφανίζετε φακέλους που δημιουργούνται από χρήστες στο Outlook PST χρησιμοποιώντας το Aspose.Email για Java
 
 ## Εισαγωγή
@@ -179,11 +174,3 @@ finally {
 - Δωρεάν δοκιμή: [Λήψη δοκιμαστικής έκδοσης](https://releases.aspose.com/email/java/)
 
 Ακολουθώντας αυτόν τον οδηγό, μπορείτε να αξιοποιήσετε τη δύναμη του Aspose.Email για Java για να διαχειριστείτε τα αρχεία PST του Outlook πιο αποτελεσματικά!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,15 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo especificar encabezados personalizados en C#
-
-
 
 ## Introducción
 
@@ -105,11 +97,3 @@ Por supuesto, Aspose.Email para .NET satisface una amplia gama de necesidades de
 En el dinámico mundo de la comunicación por correo electrónico, los encabezados personalizados pueden ser revolucionarios, permitiendo interacciones personalizadas y efectivas. Con Aspose.Email para .NET, el proceso de especificar encabezados personalizados en C# se simplifica y optimiza. Siguiendo los pasos descritos en esta guía, podrá aprovechar el potencial de los encabezados personalizados para mejorar la categorización, la personalización y la interacción en sus comunicaciones por correo electrónico.
 
 Si está listo para llevar sus comunicaciones por correo electrónico al siguiente nivel, sumérjase en el mundo de los encabezados personalizados con Aspose.Email para .NET. Al dominar esta técnica, podrá enviar correos electrónicos que conecten con los destinatarios y brinden una experiencia fluida y atractiva.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

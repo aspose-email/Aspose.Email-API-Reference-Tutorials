@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment lire les listes de distribution Outlook avec Aspose.Email pour .NET : guide complet
 
 Dans le paysage dynamique de la gestion et de l'automatisation des e-mails, gérer efficacement les listes de distribution dans Microsoft Outlook, notamment à partir de fichiers PST, peut s'avérer complexe. Que vous soyez développeur en entreprise ou débutant en développement .NET, maîtriser cette tâche est essentiel pour des flux de communication fluides. Ce guide complet vous explique comment lire efficacement les listes de distribution à partir de fichiers PST avec Aspose.Email pour .NET.
@@ -58,11 +53,3 @@ Une fois Aspose.Email installé, son initialisation dans votre projet est simple
    - Définissez les répertoires d’entrée et de sortie, en vous assurant qu’ils existent :
      ```csharp
      string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

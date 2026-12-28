@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استخراج خصائص MAPI المسماة من مرفقات البريد الإلكتروني باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -178,11 +173,3 @@ foreach (MapiNamedProperty namedProperty in mapi.Attachments[0].NamedProperties.
 - **منتدى الدعم**: [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
 
 استكشف هذه الموارد لتعميق فهمك والحصول على أقصى استفادة من Aspose.Email لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

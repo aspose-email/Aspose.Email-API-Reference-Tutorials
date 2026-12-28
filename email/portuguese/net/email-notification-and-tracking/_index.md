@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Melhore a comunicação com notificação e rastreamento por e-mail
-
 
 ## Introdução
 
@@ -35,11 +28,3 @@ Aprenda a receber notificações por e-mail em C# usando Aspose.Email para .NET.
 Aprenda a usar código C# para solicitar confirmações de leitura de e-mail usando o Aspose.Email para .NET, aprimorando o rastreamento da comunicação.
 ### [Acompanhamento do progresso da conversão de documentos de e-mail com código C#](./tracking-email-document-conversion-progress-with-csharp-code/)
 Aprenda a implementar notificações e rastreamento por e-mail usando o Aspose.Email para .NET. Guia passo a passo com exemplos de código. Aprimore sua comunicação por e-mail hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

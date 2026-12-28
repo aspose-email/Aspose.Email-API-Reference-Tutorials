@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Email Management with Aspose.Email .NET: A Comprehensive Guide to Using ExchangeClient
 
 In today's fast-paced digital world, efficient email management is essential for both personal productivity and professional success. This guide will show you how to filter emails effectively using Aspose.Email for .NET's powerful ExchangeClient feature.
@@ -201,11 +196,3 @@ By mastering Aspose.Email's ExchangeClient, you can significantly enhance your e
    - Yes, using query builders like `ExchangeQueryBuilder`, you can specify content types including delivery notifications.
 5. **What if my application crashes when accessing large mailboxes?**
    - Ensure efficient memory management and connection handling as outlined in the performance considerations section.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

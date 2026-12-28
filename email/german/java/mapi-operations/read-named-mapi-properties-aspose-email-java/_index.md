@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So lesen Sie benannte MAPI-Eigenschaften mit Aspose.Email in Java
 
 ## Einführung
@@ -201,11 +196,3 @@ Probieren Sie es doch einfach mal aus! Die Implementierung dieser Lösung kann d
    - Ja, iterieren Sie über die Anhangssammlung und wenden Sie für jedes Element eine ähnliche Eigenschaftsextraktionslogik an.
 3. **Was ist, wenn meine Anwendung E-Mails in anderen Formaten als MSG oder EML verarbeiten muss?**
    - Aspose.Email unterstützt verschiedene E-Mail-Formate; siehe [Asposes Dokumentation](https://docs.aspose.com/email/java/) für Details.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 创建和保存 Outlook 便笺
 
 ## 介绍
@@ -152,11 +147,3 @@ note3.Save(outputDir + "MapiNote_out.msg");
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 现在，继续在您的项目中实施此解决方案！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحميل رئيسي وطباعة التسلسل الهرمي OLM باستخدام Aspose.Email لـ Java
 
 ## مقدمة
@@ -158,11 +153,3 @@ for (OlmFolder folder : folders) {
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
 
 نأمل أن يساعدك هذا البرنامج التعليمي في تنفيذ تسلسل OLM للتحميل والطباعة باستخدام Aspose.Email في جافا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

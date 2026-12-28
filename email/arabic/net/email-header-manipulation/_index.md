@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التلاعب برأس البريد الإلكتروني
-
 
 ## مقدمة
 
@@ -41,11 +34,3 @@
 تعلّم كيفية استخراج عناوين البريد الإلكتروني بلغة C# باستخدام Aspose.Email لـ .NET. دليل خطوة بخطوة مع الكود المصدري لتحليل البريد الإلكتروني بكفاءة. 
 ### [تحديد الرؤوس المخصصة في C#](./specifying-custom-headers-in-csharp/)
 تعرّف على كيفية تحديد عناوين بريد إلكتروني مخصصة بلغة C# باستخدام Aspose.Email لـ .NET لتحسين التواصل عبر البريد الإلكتروني. يقدم هذا الدليل التفصيلي رؤىً حول إنشاء عناوين بريد إلكتروني مخصصة لتحسين التفاعل.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manajemen Email Exchange dengan Aspose.Email .NET
 
 ## Perkenalan
@@ -196,11 +191,3 @@ A5: Kunjungi [Halaman pembelian Aspose](https://purchase.aspose.com/buy) untuk m
 
 ## Sumber daya
 - **Dokumentasi:** Untuk panduan terperinci tentang penggunaan Aspose.Email dengan Exchange, lihat situs web resmi [Dokumentasi Aspose](https://docs.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

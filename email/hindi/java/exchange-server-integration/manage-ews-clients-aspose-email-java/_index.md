@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Email के साथ EWS क्लाइंट्स को कैसे प्रबंधित करें
 
 ## परिचय
@@ -164,11 +159,3 @@ Aspose.Email JDK 6 और उच्चतर का समर्थन करत
 ## संसाधन
 - **प्रलेखन**: [Aspose.Email जावा दस्तावेज़ीकरण](https://reference.aspose.com/email/java/)
 - **डाउनलोड करना**: [Java के लिए Aspose.Email की नवीनतम रिलीज़](https://releases.aspose.com/email/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

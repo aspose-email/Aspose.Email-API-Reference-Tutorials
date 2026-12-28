@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用してメールに画像を埋め込む方法：包括的なステップバイステップガイド
 
 メールマーケティングは現代のビジネスコミュニケーションに不可欠な要素であり、メールを視覚的に魅力的にすることでエンゲージメント率を大幅に向上させることができます。これを実現する方法の一つは、メール本文に直接画像を埋め込むことです。このチュートリアルでは、Aspose.Email for .NETを使用してメールに画像を埋め込む手順を説明します。
@@ -193,11 +188,3 @@ Aspose.Email は、JPEG、PNG、GIF といった一般的な画像形式をサ�
 - **無料トライアル:** [無料トライアルを受ける](https://releases.aspose.com/email/net/)
 - **一時ライセンス:** [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポート：** [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -77,10 +77,6 @@ url: /nl/java/configuring-smtp-servers/customizing-smtp-headers-and-footers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe voeg je een voettekst toe en pas je SMTP-headers aan in Java
 
 ## Introductie
@@ -218,10 +214,3 @@ A: Gebruik de SMTP‑instellingen die door je e‑mailserviceprovider of de IT�
 - [Hoe headers toevoegen in Java‑e‑mail met Aspose.Email](/email/java/customizing-email-headers/)
 - [Hoe e‑mails verzenden met Aspose.Email in Java&#58; Een uitgebreide gids voor SMTP‑client‑operaties](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [Mailbericht maken en configureren Aspose Email Java](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

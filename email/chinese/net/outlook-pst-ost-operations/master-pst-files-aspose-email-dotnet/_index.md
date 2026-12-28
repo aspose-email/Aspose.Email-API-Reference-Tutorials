@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 PST 文件管理
 ## 如何使用 Aspose.Email for .NET 加载和处理 PST 文件
 ### 介绍
@@ -164,11 +159,3 @@ Aspose.Email for .NET 可以在各种场景中使用：
    - 使用异常处理来捕获 `FolderNotFoundException` 并在您的应用程序中优雅地管理它。
 4. **Aspose.Email 可以免费使用吗？**
    - 它提供免费试用，但长期或商业使用则需要购买许可证。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

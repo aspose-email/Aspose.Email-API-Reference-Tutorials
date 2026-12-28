@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET による IMAP メール管理の習得: メールボックス情報の接続と取得
 
 ## 導入
@@ -166,11 +161,3 @@ Aspose.Email を使用する際のパフォーマンスの最適化には次の�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 これらのリソースを調べることで、Aspose.Email の機能を詳しく理解し、電子メール管理ソリューションでその潜在能力を最大限に活用できるようになります。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

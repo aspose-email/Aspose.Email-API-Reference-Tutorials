@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Email Automation: Łączenie i zarządzanie listami Exchange za pomocą Aspose.Email dla .NET
 
 ## Wstęp
@@ -148,11 +143,3 @@ Gotowy, aby przenieść swoje umiejętności integracyjne na wyższy poziom? Wdr
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Zanurz się w świecie automatyzacji poczty e-mail z Aspose.Email for .NET i już dziś zwiększ możliwości swojej aplikacji!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

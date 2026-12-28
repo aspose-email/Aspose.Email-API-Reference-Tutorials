@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 建立和管理 MAPI 行事曆約會
 
 ## 介紹
@@ -88,11 +83,3 @@ string dataDir = \@"YOUR_DOCUMENT_DIRECTORY";
 MapiCalendar appointment = new MapiCalendar(
     "LAKE ARGYLE WA 6743\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

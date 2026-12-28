@@ -78,10 +78,6 @@ url: /java/attachments-handling/aspose-email-java-tnef-attachments-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mastering add attachment to eml and convert msg to eml java with Aspose.Email Java: handling TNEF & email attachments  
 
 In modern email‑centric applications you often need to **add attachment to eml**, **convert msg to eml java**, and preserve special formats like TNEF. Whether you’re building an archiving service, a migration tool, or a client‑side mail viewer, Aspose.Email for Java gives you a clean, programmatic way to do it. In this tutorial you’ll see exactly how to **add attachment to eml**, **convert msg to eml java**, work with batch msg to eml scenarios, and handle TNEF data using the Aspose.Email Java library.
@@ -271,13 +267,6 @@ A: Absolutely. Loop through the files, apply the conversion steps shown above, a
 - [How to Add Aspose.Email Maven Dependency and Retrieve Email Attachment Content Descriptions (Java)](/email/java/attachments-handling/retrieve-email-attachment-content-descriptions-aspose-email-java/)
 - [Extract Email Attachments Java with Aspose.Email – Complete Guide](/email/java/attachments-handling/)
 
-
-
-
-
-
-
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -286,10 +275,3 @@ A: Absolutely. Loop through the files, apply the conversion steps shown above, a
     <classifier>jdk16</classifier>
 </dependency>
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

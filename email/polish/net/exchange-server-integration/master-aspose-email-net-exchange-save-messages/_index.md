@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zapisywać wiadomości e-mail programu Exchange jako MSG za pomocą Aspose.Email .NET: kompletny przewodnik
 
 ## Wstęp
@@ -167,11 +162,3 @@ Gotowy, aby przenieść swoje umiejętności automatyzacji poczty e-mail na wyż
 - **Zakup**:Kup licencje bezpośrednio przez [Strona zakupu Aspose](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**:Rozpocznij bezpłatny okres próbny na [Bezpłatna wersja próbna Aspose](https://releases.aspose.com/email/net/)
 - **Wsparcie**:Szukaj pomocy i dziel się spostrzeżeniami na temat [Forum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

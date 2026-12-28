@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # คำแนะนำการเชื่อมต่อและดึงข้อมูลอีเมลใน Aspose.Email .NET สำหรับการบูรณาการ Exchange Server
 
 การจัดการอีเมลขององค์กรอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับธุรกิจ การใช้ Aspose.Email .NET เพื่อเชื่อมต่อกับเซิร์ฟเวอร์ Exchange และดึงข้อมูลอีเมลสามารถปรับปรุงประสิทธิภาพของระบบอีเมลของคุณได้อย่างมาก บทช่วยสอนนี้จะแนะนำคุณตลอดกระบวนการ ซึ่งจะช่วยปรับปรุงวิธีจัดการการแจ้งเตือนอีเมลของคุณ
@@ -191,11 +186,3 @@ foreach (MailTips tip in tips)
 4. **ฉันจะอัปเดตแพ็คเกจ Aspose.Email สำหรับ .NET ได้อย่างไร?**
    - ใช้คำสั่ง NuGet Package Manager หรือ CLI เพื่อดึงไลบรารีเวอร์ชันล่าสุด
 5. **มีวิธีใช้เคล็ดลับเมล์ใน n ไหม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

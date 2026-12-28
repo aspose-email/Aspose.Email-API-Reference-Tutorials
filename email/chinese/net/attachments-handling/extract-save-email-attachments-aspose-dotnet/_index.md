@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 提取和保存电子邮件附件：分步指南
 
 ## 介绍
@@ -200,11 +195,3 @@ A5：参观 [Aspose 的许可页面](https://purchase.aspose.com/buy) 了解有�
 - **支持：** [Aspose 电子邮件论坛](https://forum.aspose.com/c/email/10)
 
 按照本指南，您可以充分利用 Aspose.Email for .NET 的强大功能，高效地管理电子邮件附件。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

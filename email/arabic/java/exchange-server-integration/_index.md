@@ -39,11 +39,6 @@ url: /ar/java/exchange-server-integration/
 weight: 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تكامل خدمات الويب لتبادل Java لـ Aspose.Email
 
 دمج **exchange web services java** في تطبيقاتك يتيح لك التواصل مباشرة مع خادم Microsoft Exchange، مما يمنحك تحكمًا برمجيًا في صناديق البريد، المجلدات، المواعيد، وجهات الاتصال. في هذه الصفحة ستجد مجموعة مختارة من الدروس خطوة بخطوة التي توضح كيفية استخدام Aspose.Email for Java لبناء حلول بريد إلكتروني قوية على مستوى المؤسسات. سواء كنت تحتاج إلى نقل رسائل البريد، نسخ المجلدات احتياطيًا، أو أتمتة أحداث التقويم، تغطي هذه الأدلة جميع السيناريوهات الشائعة مع كود Java جاهز للتنفيذ.
@@ -271,12 +266,3 @@ weight: 6
 - [الاتصال بخادم Exchange باستخدام Aspose.Email for Java: دليل شامل](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-java/)
 - [الوصول إلى صناديق بريد Exchange في Java باستخدام Aspose.Email: دليل شامل](/email/java/exchange-server-integration/aspose-email-exchange-mailbox-java/)
 - [نسخ مجلدات Exchange احتياطيًا بسهولة باستخدام Aspose.Email for Java: دليل شامل](/email/java/exchange-server-integration/backup-exchange-folders-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

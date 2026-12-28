@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email IMAP İstemcisini C# ile Kurma: .NET Geliştiricileri İçin Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -101,11 +96,3 @@ static void Main()
 {
     using (ImapClient client = new ImapClient("imap.gmail.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

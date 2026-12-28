@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook PST fájlok hatékony betöltése és feldolgozása az Aspose.Email for Java használatával
 
 ## Bevezetés
@@ -230,11 +225,3 @@ A4: Igen, a PST fájlformátumok széles skáláját támogatja a különböző 
 - **Ingyenes próbaverzió:** [Aspose e-mail ingyenes próbaverziók](https://releases.aspose.com/email/java/)
 - **Ideiglenes engedély:** [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Aspose közösségi támogatás](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

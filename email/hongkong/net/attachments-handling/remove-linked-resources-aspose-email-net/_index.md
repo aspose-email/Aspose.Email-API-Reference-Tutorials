@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email .NET 從電子郵件正文中刪除連結資源
 
 ## 介紹
@@ -34,7 +29,6 @@
 ### 所需的庫和版本
 - **Aspose.Email for .NET**：建議使用 21.11 或更高版本。
   
-
 ### 環境設定要求
 - 安裝了 .NET 的開發環境（例如 Visual Studio）。
 - C# 程式設計的基本知識。
@@ -146,11 +140,3 @@ foreach (var attachment in mailMessage.Attachments)
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 希望本教學對您有所幫助。歡迎您深入了解相關資源和文檔，以獲取更多關於如何在 .NET 中使用 Aspose.Email 的詳細指導！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

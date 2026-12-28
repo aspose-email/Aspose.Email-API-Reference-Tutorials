@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrahieren Sie HTML-Textkörper als Klartext mit Aspose.Email .NET zur E-Mail-Datenverarbeitung
 
 ## Einführung
@@ -149,11 +144,3 @@ Bereit, Ihr Projekt weiter voranzutreiben? Entdecken Sie weitere Funktionen im [
 - **Unterstützung:** [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Email .NET und optimieren Sie Ihre E-Mail-Verarbeitungsaufgaben!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

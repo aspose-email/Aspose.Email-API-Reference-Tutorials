@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tăng tốc độ truy xuất email: Chế độ kết nối đa POP3 của Aspose.Email .NET
 
 ## Giới thiệu
@@ -154,11 +149,3 @@ Các bước tiếp theo bao gồm tìm hiểu sâu hơn về các tính năng n
    
 2. **Làm thế nào để cài đặt Aspose.Email cho .NET?**
    - Sử dụng các lệnh cài đặt được cung cấp thông qua .NET CLI hoặc Package Manager để thêm Aspose.Email vào dự án của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

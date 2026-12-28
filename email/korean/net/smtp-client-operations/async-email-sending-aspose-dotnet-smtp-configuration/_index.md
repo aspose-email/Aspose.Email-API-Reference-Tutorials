@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET 및 SMTP 구성을 사용하여 비동기 이메일 전송을 구현하는 방법
 
 ## 소개
@@ -202,11 +197,3 @@ static AsyncCallback Callback = delegate(IAsyncResult ar)
 - **지원 포럼**: [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
 
 이 포괄적인 가이드를 따라 하면 Aspose.Email을 사용하여 .NET 애플리케이션에서 비동기 이메일 전송을 효과적으로 구현할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

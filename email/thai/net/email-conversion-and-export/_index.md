@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การสำรวจการแปลงและการส่งออกอีเมล
-
 
 ## การแนะนำ
 
@@ -47,11 +40,3 @@
 เรียนรู้วิธีสร้างไฟล์อีเมล HTML โดยใช้ C# และ Aspose.Email สำหรับ .NET คำแนะนำทีละขั้นตอนพร้อมโค้ดต้นฉบับสำหรับการปรับแต่งอีเมลอย่างราบรื่น
 ### [การสร้างไฟล์ OFT จากข้อความ - บทช่วยสอน C#](./generating-oft-files-from-messages-csharp-tutorial/)
 เรียนรู้วิธีสร้างไฟล์ OFT จากข้อความโดยใช้ Aspose.Email สำหรับ .NET คำแนะนำทีละขั้นตอนพร้อมโค้ดต้นฉบับสำหรับการสร้างเทมเพลตอีเมลอย่างมีประสิทธิภาพ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

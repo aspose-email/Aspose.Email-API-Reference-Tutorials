@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheersing van Exchange Server-verbindingen en -gesprekken met Aspose.Email voor .NET
 
 ## Invoering
@@ -173,11 +168,3 @@ Klaar om actie te ondernemen? Implementeer deze technieken in uw volgende projec
 - **Steun**: https://forum.aspose.com/c/email/10
 
 Implementeer deze technieken en verbeter uw e-mailbeheer met Aspose.Email voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u ongeldige SSL-certificaten in .NET kunt omzeilen met Aspose.Email
 
 ## Invoering
@@ -164,11 +159,3 @@ Klaar om dit in de praktijk te brengen? Ga naar de bronnensectie hieronder en be
 - **Steun:** [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Door deze oplossing te implementeren met Aspose.Email voor .NET kunt u uw ontwikkelingsproces aanzienlijk verbeteren. U kunt zich dan concentreren op het bouwen van robuuste applicaties zonder onderbrekingen door SSL-certificaten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

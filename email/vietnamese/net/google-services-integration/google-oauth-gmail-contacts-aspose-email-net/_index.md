@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tích hợp Google OAuth và Gmail Contacts bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -177,11 +172,3 @@ A5: Khám phá [Tài liệu Aspose](https://reference.aspose.com/email/net/) đ�
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Bằng cách làm theo hướng dẫn này, bạn có thể tích hợp hiệu quả việc truy xuất mã thông báo OAuth và cập nhật danh bạ Gmail vào các ứng dụng .NET của mình bằng Aspose.Email. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

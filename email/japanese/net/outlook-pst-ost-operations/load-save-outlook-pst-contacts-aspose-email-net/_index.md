@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して Outlook PST 連絡先を読み込み、保存する方法
 
 ## 導入
@@ -193,11 +188,3 @@ Aspose.Email for .NET の使用中にパフォーマンスを最適化するに�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 このチュートリアルは、Aspose.Email for .NET を使った効率的なメール連絡先管理への入り口となります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

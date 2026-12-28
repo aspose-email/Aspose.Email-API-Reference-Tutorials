@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como carregar contatos VCF usando Aspose.Email para .NET: um guia completo
 
 ## Introdução
@@ -152,11 +147,3 @@ Certifique-se de que o caminho e a codificação do arquivo estejam corretos. Co
 - **Teste grátis**: Experimente os recursos com um teste gratuito disponível [aqui](https://releases.aspose.com/email/net/).
 - **Licença Temporária**: Solicite uma licença temporária para acesso estendido [aqui](https://purchase.aspose.com/temporary-license/).
 - **Apoiar**: Junte-se à comunidade e procure ajuda em [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

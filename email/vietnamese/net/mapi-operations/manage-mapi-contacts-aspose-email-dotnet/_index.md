@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo và quản lý danh bạ MAPI với Aspose.Email cho .NET: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -227,11 +222,3 @@ Trong hướng dẫn này, bạn đã học cách tạo và quản lý danh bạ
 - **Dùng thử miễn phí & Giấy phép tạm thời**: Dùng thử các tính năng miễn phí hoặc yêu cầu giấy phép tạm thời tại [Tải xuống Aspose](https://releases.aspose.com/email/net/). 
 
 Hãy thực hiện bước đầu tiên ngay hôm nay,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

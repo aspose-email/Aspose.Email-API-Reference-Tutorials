@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como consultar e exibir pastas criadas pelo usuário no Outlook PST usando Aspose.Email para Java
 
 ## Introdução
@@ -179,11 +174,3 @@ Para explorar ainda mais os recursos do Aspose.Email, considere consultar sua ex
 - Teste gratuito: [Baixar versão de teste](https://releases.aspose.com/email/java/)
 
 Seguindo este guia, você pode aproveitar o poder do Aspose.Email para Java para gerenciar seus arquivos PST do Outlook com mais eficiência!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beágyazott MSG-mellékletek cseréje az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -168,11 +163,3 @@ Készen állsz a megoldás megvalósítására? Látogass el az erőforrások r�
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Kezdje el az e-mail-feldolgozás elsajátítását .NET-ben az Aspose.Email segítségével, és emelje alkalmazásfejlesztési készségeit a következő szintre!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

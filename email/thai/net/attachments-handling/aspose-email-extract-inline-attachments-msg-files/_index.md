@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแยกไฟล์แนบอินไลน์จากไฟล์ MSG โดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -179,11 +174,3 @@ A: Aspose.Email รองรับโปรโตคอลต่างๆ เช
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 เมื่อทำตามบทช่วยสอนนี้แล้ว คุณจะปลดล็อกเครื่องมืออันทรงพลังสำหรับจัดการข้อมูลอีเมลภายในแอปพลิเคชัน .NET ของคุณ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

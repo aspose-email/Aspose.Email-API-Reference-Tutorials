@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления PST: перемещение подпапок и сообщений Outlook с помощью Aspose.Email для .NET
 
 ## Введение
@@ -217,11 +212,3 @@ using (PersonalStorage personalStorage = PersonalStorage.FromFile(dataDir + "/Ou
 
 **В1: В чем заключается основное преимущество использования Aspose.Email для .NET?**
 A1: Он предоставляет надежную функциональность для программного управления данными электронной почты, обеспечивая гибкость и эффективность при обработке файлов Outlook PST.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

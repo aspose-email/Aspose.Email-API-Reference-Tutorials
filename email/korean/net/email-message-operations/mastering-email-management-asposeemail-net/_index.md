@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용한 이메일 관리 마스터하기: IMAP 사서함에서 사용자 정의 플래그 만들기, 추가 및 관리
 
 오늘날처럼 빠르게 변화하는 디지털 세상에서 IMAP 서버를 통해 이메일을 효율적으로 관리하는 것은 개인과 기업 모두에게 매우 중요합니다. 이 튜토리얼은 Aspose.Email for .NET의 기능을 활용하여 IMAP 사서함 내 이메일 메시지에 사용자 지정 플래그를 생성, 추가 및 관리하는 방법을 안내합니다. 이메일 워크플로 자동화부터 원활한 커뮤니케이션 보장까지, 이 가이드는 실용적인 예시를 통해 포괄적인 단계를 제공합니다.
@@ -206,11 +201,3 @@ A5: 방문하세요 [Aspose.Email .NET 설명서](https://reference.aspose.com/e
 - **지원 포럼**: [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET을 사용하여 이메일 관리를 마스터하는 여정을 시작하고 조직에서 이메일을 처리하는 방식을 혁신하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

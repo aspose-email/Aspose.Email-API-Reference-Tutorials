@@ -62,10 +62,6 @@ url: /vi/java/email-message-operations/save-emails-as-mht-using-aspose-email-jav
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách sử dụng giấy phép Aspose.Email để lưu email dưới dạng MHT
 
 ## Giới thiệu
@@ -280,11 +276,3 @@ Khám phá, triển khai và biến đổi cách xử lý email của bạn vớ
 - [Làm chủ Aspose.Email cho Java: Hướng dẫn Giấy phép & Xử lý Email](/email/java/getting-started/mastering-aspose-email-java-license-email-handling/)
 - [Cách chuyển đổi MSG sang MHT bằng Aspose.Email cho Java – Hướng dẫn từng bước](/email/java/email-conversion-rendering/convert-mapi-messages-to-mht-aspose-email-java/)
 - [Cách lưu email MSG với Aspose.Email cho Java](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

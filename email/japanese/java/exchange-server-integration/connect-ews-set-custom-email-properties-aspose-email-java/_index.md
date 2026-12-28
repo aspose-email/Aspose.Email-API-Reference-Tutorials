@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java を使用して EWS に接続し、カスタム電子メール プロパティを設定する方法
 
 ## 導入
@@ -186,11 +181,3 @@ EWS サーバーに接続すると、電子メール メッセージをプログ
 ## リソース
 - [ドキュメント](https://reference.aspose.com/email/java/)
 - [Aspose.Email for Java をダウンロード](https://releases.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

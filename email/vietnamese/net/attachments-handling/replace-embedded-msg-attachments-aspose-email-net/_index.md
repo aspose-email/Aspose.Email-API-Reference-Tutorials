@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thay thế tệp đính kèm MSG nhúng bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -168,11 +163,3 @@ Sẵn sàng triển khai giải pháp này? Hãy đến phần tài nguyên củ
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Bắt đầu hành trình làm chủ xử lý email trong .NET với Aspose.Email và nâng cao kỹ năng phát triển ứng dụng của bạn lên một tầm cao mới!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

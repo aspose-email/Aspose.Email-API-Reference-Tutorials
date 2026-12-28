@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email 绕过 .NET 中的无效 SSL 证书
 
 ## 介绍
@@ -164,11 +159,3 @@ private static bool RemoteCertificateValidationHandler(object sender, X509Certif
 - **支持：** [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
 
 使用 Aspose.Email for .NET 实施此解决方案可以显著增强您的开发过程，使您能够专注于构建强大的应用程序，而不会受到 SSL 证书中断的影响。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

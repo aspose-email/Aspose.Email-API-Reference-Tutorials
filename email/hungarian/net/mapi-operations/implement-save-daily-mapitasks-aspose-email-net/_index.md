@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Naponta ismétlődő MapiTask feladatok megvalósítása és mentése Aspose.Email segítségével .NET-ben
 
 ## Bevezetés
@@ -213,11 +208,3 @@ A4: Természetesen. Frissítheted a `Recurrence` egy meglévő MapiTask tulajdon
 
 **5. kérdés: Hogyan biztosíthatom a kompatibilitást a különböző .NET környezetek között?**
 A5: Teszteld a megvalósításodat minden célkörnyezetben, és szükség esetén használj feltételes fordítást.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как извлечь вложенные вложения электронной почты с помощью Aspose.Email для .NET
 
 ## Введение
@@ -188,11 +183,3 @@ mailMessage.Save(outputDir + "NestedMailMessageAttachments_out.eml");
 
 5. **Есть ли ограничение на размер писем, которые я могу обработать этим методом?**
    - Несмотря на то, что Aspose.Email надежен, для очень больших писем могут потребоваться дополнительные стратегии управления памятью.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

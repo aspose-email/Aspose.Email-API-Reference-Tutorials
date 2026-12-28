@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manipulasi Header Email
-
 
 ## Perkenalan
 
@@ -41,11 +34,3 @@ Pelajari cara menyesuaikan urutan MHTML menggunakan C# & Aspose.Email untuk .NET
 Pelajari cara mengekstrak header email dalam C# menggunakan Aspose.Email untuk .NET. Panduan langkah demi langkah dengan kode sumber untuk analisis email yang efisien. 
 ### [Menentukan Header Kustom di C#](./specifying-custom-headers-in-csharp/)
 Pelajari cara menentukan header khusus dalam C# menggunakan Aspose.Email for .NET untuk meningkatkan komunikasi email. Panduan langkah demi langkah ini memberikan wawasan tentang cara membuat header email yang dipersonalisasi untuk meningkatkan interaksi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

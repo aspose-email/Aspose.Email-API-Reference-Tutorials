@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Υλοποίηση ενός φίλτρου Bayesian Spam χρησιμοποιώντας το Aspose.Email .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -221,11 +216,3 @@ void PrintResult(double probability)
 
 **Ε5: Πόσο συχνά πρέπει να ενημερώνω τη βάση δεδομένων φίλτρου ανεπιθύμητης αλληλογραφίας μου;**
 Οι τακτικές ενημερώσεις διασφαλίζουν ότι το φίλτρο προσαρμόζεται σε νέους τύπους ανεπιθύμητης αλληλογραφίας, διατηρώντας την αποτελεσματικότητά του με την πάροδο του χρόνου.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 在 Java 中实现高效的电子邮件系统
 ## SMTP 客户端操作
 **当前 SEO URL：** 高效电子邮件系统-java-aspose-email-smtp设置
@@ -161,11 +156,3 @@ smtpClient.send(messages); // 发送这批电子邮件
 - **支持：** [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
 
 现在您已经掌握了知识和工具，今天就开始优化您的 Java 电子邮件发送流程吧！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

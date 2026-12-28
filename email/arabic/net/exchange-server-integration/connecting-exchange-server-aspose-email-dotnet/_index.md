@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # الاتصال بخادم Microsoft Exchange Server باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -178,11 +173,3 @@ A4: قم بتنفيذ منطق إعادة المحاولة ومعالجة الا
 - **نسخة تجريبية مجانية**: [تجارب مجانية لبريد Aspose الإلكتروني](https://releases.aspose.com/email/net/)
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم**: [منتدى Aspose - قسم البريد الإلكتروني](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Java 和 Aspose.Email 透過 Exchange Server 連線並傳送電子郵件
 
 在當今互聯互通的世界裡，高效管理電子郵件工作流程對於各種規模的企業都至關重要。無論是發送新聞通訊、處理客戶諮詢或內部溝通，電子郵件在組織溝通中都扮演著至關重要的角色。然而，建立一個與現有基礎設施無縫整合的自動化電子郵件系統可能頗具挑戰性。本教學將指導您使用 Aspose.Email for Java 連線 Exchange Server 並傳送電子郵件。
@@ -184,11 +179,3 @@ client.send(msg);
 - [文件](https://reference.aspose.com/email/java/)
 - [下載 Aspose.Email](https://releases.aspose.com/email/java/)
 - [購買許可證](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So richten Sie monatliche Wiederholungsmuster in Outlook-Aufgaben mit Aspose.Email .NET ein
 
 ## Einführung
@@ -193,11 +188,3 @@ Entdecken Sie zusätzliche Funktionen von Aspose.Email oder experimentieren Sie 
 - **Support-Forum:** [Treten Sie der Community bei, um Hilfe und Tipps zu erhalten](https://forum.aspose.com/c/email/10)
 
 Dieses Tutorial bietet eine solide Grundlage für die Implementierung monatlicher Wiederholungsmuster in Outlook-Aufgaben mit Aspose.Email .NET. Tauchen Sie tiefer in die Dokumentation ein, um weitere Funktionen zu entdecken und die Planungsfunktionen Ihrer Anwendung zu verbessern!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

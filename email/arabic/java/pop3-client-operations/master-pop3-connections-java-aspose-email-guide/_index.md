@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان اتصالات POP3 في Java باستخدام Aspose.Email: دليل شامل
 
 ## مقدمة
@@ -166,11 +161,3 @@ long nOccupiedSize = mailBoxInfo.getOccupiedSize();
 - **النسخة التجريبية المجانية والتراخيص المؤقتة:** [احصل على نسختك التجريبية المجانية](https://releases.aspose.com/email/java/) | [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 
 يهدف هذا الدليل إلى توفير أساس متين للعمل مع خوادم البريد الإلكتروني في جافا باستخدام Aspose.Email. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

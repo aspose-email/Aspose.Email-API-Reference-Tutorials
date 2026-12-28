@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Průvodce C# - Kontrola šifrování zpráv
-
 
 dnešní digitální době je zajištění bezpečnosti citlivých informací prvořadé. Šifrování hraje klíčovou roli v ochraně dat před zvědavými zraky. Pokud jste .NET vývojář pracující s e-mailovou komunikací, potěší vás, že Aspose.Email poskytuje výkonné nástroje pro usnadnění šifrování zpráv. V této příručce vás provedeme krok za krokem procesem kontroly šifrování zpráv pomocí Aspose.Email pro .NET. Tak pojďme na to!
 
@@ -164,11 +157,3 @@ Ano, Aspose.Email umožňuje selektivně šifrovat určité části e-mailové z
 ### Kde najdu více informací o Aspose.Email pro .NET?
 
 Pro podrobnější informace, příklady a dokumentaci navštivte [Dokumentace k Aspose.Email pro .NET](https://reference.aspose.com/email/net) strana.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

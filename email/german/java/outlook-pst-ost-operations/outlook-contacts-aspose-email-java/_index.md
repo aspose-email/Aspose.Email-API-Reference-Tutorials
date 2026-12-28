@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen und Verwalten von Outlook-Kontakten mit Aspose.Email für Java: Ein umfassender Leitfaden
 
 ## Einführung
@@ -165,11 +160,3 @@ Bereit zum Einstieg? Setzen Sie diese Lösungen in Ihren Projekten ein und über
    - Stellen Sie sicher, dass der Pfad Ihrer Lizenzdatei korrekt ist und dass er angewendet wurde, bevor Sie Objekte erstellen.
 4. **Wie gehe ich mit Ausnahmen beim Speichern von Kontakten um?**
    - Umschließen Sie Ihren Speichervorgang mit einem Try-Catch-Block, um `IOException` oder andere damit verbundene Ausnahmen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

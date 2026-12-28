@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Получение писем с серверов POP3 с помощью Aspose.Email
 
 В этом подробном руководстве мы проведем вас через процесс получения писем с серверов POP3 с помощью мощной библиотеки Aspose.Email for Java. Независимо от того, создаете ли вы почтовый клиент, автоматизируете обработку электронной почты или просто хотите получить письма с сервера POP3, это пошаговое руководство предоставит вам необходимые знания и исходный код.
@@ -167,11 +161,3 @@ public class EmailFetcher {
 
 ### 4. Можно ли запланировать задачи по получению электронной почты с помощью Aspose.Email для Java?
 Да, вы можете запланировать задачи по загрузке электронной почты, используя библиотеки планирования Java или фреймворки, такие как Quartz Scheduler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

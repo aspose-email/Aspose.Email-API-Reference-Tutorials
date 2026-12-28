@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nahradit vložené přílohy MSG pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -168,11 +163,3 @@ Jste připraveni implementovat toto řešení? Přejděte do sekce zdrojů a za�
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
 
 Vydejte se na cestu k zvládnutí zpracování e-mailů v .NET s Aspose.Email a posuňte své dovednosti ve vývoji aplikací na další úroveň!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 掌握加载和打印 OLM 层次结构
 
 ## 介绍
@@ -158,11 +153,3 @@ for (OlmFolder folder : folders) {
 - [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
 
 希望本教程能帮助您使用 Aspose.Email for Java 实现加载和打印 OLM 层次结构。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

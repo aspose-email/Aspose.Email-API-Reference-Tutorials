@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o gerenciamento de e-mail do Exchange com Aspose.Email .NET
 
 ## Introdução
@@ -151,11 +146,3 @@ Pronto para dar o próximo passo? Implemente essas estratégias em seus projetos
 - [Teste gratuito e licença temporária](https://releases.aspose.com/email/net/)
 
 Com esses recursos à sua disposição, você estará bem equipado para aproveitar todo o potencial do Aspose.Email para .NET no gerenciamento de e-mails em servidores Exchange. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

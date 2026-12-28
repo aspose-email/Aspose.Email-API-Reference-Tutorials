@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menerapkan dan Menyimpan MapiTasks Berulang Harian dengan Aspose.Email di .NET
 
 ## Perkenalan
@@ -213,11 +208,3 @@ A4: Tentu saja. Anda dapat memperbarui `Recurrence` properti dari MapiTask yang 
 
 **Q5: Bagaimana cara memastikan kompatibilitas di berbagai lingkungan .NET?**
 A5: Uji implementasi Anda di setiap lingkungan target dan gunakan kompilasi bersyarat jika perlu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

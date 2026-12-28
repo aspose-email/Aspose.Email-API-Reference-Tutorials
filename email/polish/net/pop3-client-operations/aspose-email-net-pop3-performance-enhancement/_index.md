@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zwiększ prędkość pobierania wiadomości e-mail: tryb wielokrotnych połączeń POP3 w Aspose.Email .NET
 
 ## Wstęp
@@ -154,11 +149,3 @@ Kolejne kroki obejmują dokładniejsze zapoznanie się z zaawansowanymi funkcjam
    
 2. **Jak zainstalować Aspose.Email dla .NET?**
    - Aby dodać Aspose.Email do swojego projektu, użyj udostępnionych poleceń instalacyjnych za pośrednictwem interfejsu wiersza poleceń .NET CLI lub Menedżera pakietów.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

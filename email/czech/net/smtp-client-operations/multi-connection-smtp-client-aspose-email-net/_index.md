@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nakonfigurovat SMTP klienta pro odesílání e-mailů s více připojeními pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -189,11 +184,3 @@ Jste připraveni uvést své nové znalosti do praxe? Ponořte se do složitěj�
    - Více připojení může zkrátit čas potřebný k odesílání velkého množství e-mailů tím, že umožňuje souběžné odesílání.
 2. **Mohu Aspose.Email použít pro aplikace mimo .NET?**
    - Ano, Aspose nabízí knihovny pro Javu, C++ a další platformy, přičemž každá má podobné funkce.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

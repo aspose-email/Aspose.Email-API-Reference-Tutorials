@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 高效的电子邮件管理：使用 Aspose.Email for .NET 在 EWS 中通过分页枚举消息
 
 ## 介绍
@@ -147,11 +142,3 @@ while (!pagedMessageInfoCol.LastPage)
 - **支持**：访问 [Aspose 电子邮件论坛](https://forum.aspose.com/c/email/10)
 
 使用 Aspose.Email for .NET 开始掌握电子邮件管理的旅程，并改变您在应用程序中处理大型数据集的方式。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

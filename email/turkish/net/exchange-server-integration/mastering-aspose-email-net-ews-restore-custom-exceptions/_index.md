@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Email .NET: Özel İstisnalarla EWS Geri Yüklemeyi Uygulayın
 
 ## giriiş
@@ -198,11 +193,3 @@ Bir sonraki adımı atmaya hazır mısınız? Bu stratejileri projelerinize uygu
    - Paketi projenize eklemek için NuGet Paket Yöneticisi'ni veya .NET CLI'yi kullanın.
 3. **Aspose.Email'i .NET Framework'ün eski sürümleriyle kullanabilir miyim?**
    - Evet, ancak kütüphanenin belgelerini kontrol ederek uyumluluğundan emin olun.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

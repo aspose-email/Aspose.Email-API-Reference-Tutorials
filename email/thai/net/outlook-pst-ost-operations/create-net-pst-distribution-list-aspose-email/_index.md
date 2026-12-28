@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างรายชื่อการแจกจ่าย PST ของ .NET โดยใช้ Aspose.Email: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -150,11 +145,3 @@ A: แน่นอน! มันมีความยืดหยุ่นเพ
 - **สนับสนุน**: เยี่ยมชม [ฟอรั่ม Aspose](https://forum.aspose.com/c/email/10) สำหรับความช่วยเหลือเพิ่มเติม
 
 ด้วยคู่มือนี้ คุณจะพร้อมแล้วในการนำรายการแจกจ่าย PST ไปใช้โดยใช้ Aspose.Email สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

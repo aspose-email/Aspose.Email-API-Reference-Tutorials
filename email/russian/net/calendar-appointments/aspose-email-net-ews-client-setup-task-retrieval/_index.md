@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Управление основными задачами с помощью Aspose.Email для .NET
 ## Введение
 Эффективное управление задачами имеет решающее значение в современных быстро меняющихся рабочих средах, особенно при взаимодействии с Microsoft Exchange Server. В этом руководстве показано, как автоматизировать извлечение задач с помощью Aspose.Email для .NET, настроив клиент EWS и извлекая задачи на основе определенных критериев.
@@ -195,11 +190,3 @@ messageInfoCol = client.ListMessages(client.MailboxInfo.TasksUri, query);
 - [Скачать](https://releases.aspose.com/email/net/)
 - [Покупка](https://purchase.aspose.com/buy)
 - [Бесплатная пробная версия](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

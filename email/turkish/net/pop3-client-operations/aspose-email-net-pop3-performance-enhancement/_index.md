@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-posta Alma Hızını Artırın: Aspose.Email .NET'in POP3 Çoklu Bağlantı Modu
 
 ## giriiş
@@ -154,11 +149,3 @@ Sonraki adımlar arasında Aspose.Email'in gelişmiş özelliklerini daha derinl
    
 2. **Aspose.Email for .NET'i nasıl yüklerim?**
    - Aspose.Email'i projenize eklemek için .NET CLI veya Paket Yöneticisi aracılığıyla sağlanan kurulum komutlarını kullanın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

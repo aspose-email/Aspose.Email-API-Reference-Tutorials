@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Yeni Bir E-posta Oluşturma - C# Uygulaması
 
-
 Modern iletişim dünyasında e-posta, temel bir yazışma yöntemi olmaya devam ediyor. E-postaları programatik olarak hazırlamak ve göndermek, işlemsel bildirimler, pazarlama kampanyaları ve daha fazlası gibi çeşitli iş süreçlerini büyük ölçüde kolaylaştırabilir. Bu makalede, Aspose.Email for .NET kütüphanesinin yardımıyla C# kullanarak yeni bir e-postanın nasıl oluşturulacağını inceleyeceğiz. Ortamı kurmaktan e-postayı göndermeye kadar her şeyi adım adım ele alacağız ve kaynak kodu örnekleriyle birlikte sunacağız.
-
 
 ## Ön koşullar
 
@@ -114,11 +106,3 @@ Kesinlikle! Aspose.Email çok yönlüdür ve hem kişisel hem de kurumsal e-post
 ### Aspose.Email kullanarak HTML formatlı e-postalar gönderebilir miyim?
 
 Elbette! HTML biçimli e-postaları kullanarak oluşturabilir ve gönderebilirsiniz. `HtmlBody` mülkiyeti `MailMessage` sınıf. Bu, e-postalarınıza zengin içerik ve stil eklemenizi sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thunderbird E-postalarını EML/MSG Formatında Okumak ve Kaydetmek İçin Aspose.Email .NET Nasıl Kullanılır
 
 ## giriiş
@@ -189,11 +184,3 @@ Sonraki adımlar arasında Aspose.Email tarafından sunulan e-posta gönderme ve
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 E-posta işleme iş akışlarınızı geliştirmek için bugün Aspose.Email for .NET'i projelerinize entegre etmeye başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

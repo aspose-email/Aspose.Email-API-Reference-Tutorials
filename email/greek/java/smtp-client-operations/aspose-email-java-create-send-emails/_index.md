@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πλήρης οδηγός για τη δημιουργία και αποστολή email χρησιμοποιώντας το Aspose.Email για Java
 ## Εισαγωγή
 Η αποστολή email μέσω προγραμματισμού από μια εφαρμογή Java είναι ζωτικής σημασίας για διάφορες εργασίες, όπως η διαχείριση καμπανιών μάρκετινγκ ή η αυτοματοποίηση της επικοινωνίας με τους πελάτες. Αυτό το σεμινάριο καλύπτει τη χρήση **Aspose.Email για Java** για να δημιουργείτε και να στέλνετε μηνύματα email μέσω SMTP, επιτρέποντάς σας να ρυθμίσετε το περιβάλλον σας, να διαμορφώσετε τις ιδιότητες των μηνυμάτων και να χειρίζεστε αποτελεσματικά τις λειτουργίες αποστολής.
@@ -170,11 +165,3 @@ try {
 - **Δωρεάν δοκιμή:** [Δωρεάν Δοκιμές](https://releases.aspose.com/email/java/)
 - **Προσωρινή Άδεια:** [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη:** [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

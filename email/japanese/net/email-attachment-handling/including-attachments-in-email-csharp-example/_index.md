@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # メールに添付ファイルを含める - C# の例
-
 
 ## メールにファイルを添付する方法の紹介
 
@@ -119,11 +112,3 @@ Aspose.Email ライブラリは Aspose.Releases からダウンロードでき�
 ### Aspose.Email の機能に関する詳細情報はどこで入手できますか?
 
 Aspose.Emailの機能、クラス、メソッドの詳細については、 [Aspose.Email API リファレンス](https://reference。aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

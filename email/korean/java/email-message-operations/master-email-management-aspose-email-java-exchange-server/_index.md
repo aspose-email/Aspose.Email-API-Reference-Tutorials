@@ -80,10 +80,6 @@ url: /ko/java/email-message-operations/master-email-management-aspose-email-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email for Java를 사용한 Exchange Server에서 마스터 이메일 관리
 
 현대 기업 환경에서 **exchange web services java**는 Microsoft Exchange에 대한 프로그래밍 접근의 핵심입니다. Aspose.Email for Java를 사용하면 원시 SOAP 호출을 우회하여, 메일함 작업(생성, 추가, 검색 등)을 자동화할 수 있는 깔끔하고 타입‑안전한 API를 제공합니다.
@@ -273,11 +269,3 @@ A: 자격 증명을 다시 확인하고 계정이 잠겨 있지 않은지 확인
 - [Java에서 Aspose.Email을 사용해 Exchange Server에 연결하는 방법: 단계별 가이드](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Aspose.Email for Java를 사용해 Exchange 메시지를 효율적으로 연결하고 목록화하기: 종합 가이드](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Aspose.Email Java를 사용해 Exchange Server에서 이메일 다운로드하는 방법](/email/java/exchange-server-integration/aspose-email-java-exchange-server-download/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

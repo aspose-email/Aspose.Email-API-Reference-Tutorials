@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Email pour .NET : configurer les propriétés de messagerie sans effort
 
 ## Introduction
@@ -213,11 +208,3 @@ Vous pouvez définir la priorité de l'e-mail en attribuant `MailPriority.High`,
 
 ### Puis-je configurer des notifications de livraison pour les e-mails ?
 Oui, vous pouvez activer les options de notification de livraison telles que `OnSuccess` et `OnError` en utilisant le `DeliveryNotificationOptions` propriété.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

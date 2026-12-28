@@ -50,12 +50,6 @@ url: /ar/java/advanced-email-attachments/using-aspose-email-for-document-attachm
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إرسال بريد إلكتروني Java مع مرفقات باستخدام Aspose.Email
 
 في هذا الدرس ستتعلم **كيفية إرسال بريد إلكتروني Java** مع مرفق أو أكثر من المستندات باستخدام مكتبة Aspose.Email for Java القوية. سواء كنت تبني نظام إشعارات آلي، أو أداة إرسال رسائل جماعية، أو خدمة تقارير، فإن التعامل مع المرفقات هو طلب شائع، وتجعل Aspose.Email ذلك بسيطًا وموثوقًا.
@@ -179,11 +173,3 @@ public class ExtractAttachments {
 - [كيفية إرسال بريد إلكتروني مع مرفقات باستخدام Aspose.Email for Java](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
 - [استخراج المرفقات من البريد الإلكتروني باستخدام Aspose.Email for Java](/email/java/advanced-email-attachments/)
 - [إتقان إدارة البريد الإلكتروني في Java مع Aspose.Email: إنشاء وحفظ الرسائل بسهولة](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

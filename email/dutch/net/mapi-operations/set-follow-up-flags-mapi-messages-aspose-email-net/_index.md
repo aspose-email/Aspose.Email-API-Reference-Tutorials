@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u vervolgvlaggen in MAPI-berichten instelt met Aspose.Email voor .NET
 
 ## Invoering
@@ -172,11 +167,3 @@ A5: Ontdek extra functies zoals e-mailbijlagen, ondersteuning voor HTML-inhoud o
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Door deze handleiding te volgen, kunt u uw e-mailtoepassingen uitbreiden met krachtige follow-upmogelijkheden met Aspose.Email voor .NET. Probeer deze stappen in uw volgende project om de voordelen zelf te ervaren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

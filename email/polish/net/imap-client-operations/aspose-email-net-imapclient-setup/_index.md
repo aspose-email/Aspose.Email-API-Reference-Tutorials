@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak skonfigurować ImapClient z Aspose.Email dla .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -185,11 +180,3 @@ Odkryj więcej dzięki [Bezpłatna wersja próbna Aspose](https://releases.aspos
 - **Bezpłatna wersja próbna**:Rozpocznij swoją podróż od bezpłatnego okresu próbnego na [Bezpłatne wersje próbne Aspose](https://releases.aspose.com/email/net/)
 
 Wdrożenie tych kroków zapewni Ci solidną podstawę do zarządzania wiadomościami e-mail w aplikacjach .NET przy użyciu Aspose.Email. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

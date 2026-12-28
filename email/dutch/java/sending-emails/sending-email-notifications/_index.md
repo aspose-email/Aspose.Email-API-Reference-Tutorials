@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-mailmeldingen verzenden met Aspose.Email
-
 
 ## Invoering
 
@@ -117,11 +110,3 @@ public class EmailNotification {
 
 ### Hoe kan ik de bezorgstatus en tracking van e-mailmeldingen beheren?
    - U kunt logica implementeren om meldingen over de bezorgstatus van e-mails (DSN's) te verwerken en het openen en aanklikken van e-mails bij te houden met behulp van aanvullende hulpmiddelen of services.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

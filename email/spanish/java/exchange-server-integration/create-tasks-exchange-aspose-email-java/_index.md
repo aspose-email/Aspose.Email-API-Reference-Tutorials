@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear una nueva tarea en Microsoft Exchange usando Aspose.Email para Java
 
 ## Introducción
@@ -162,11 +157,3 @@ Siguiendo este tutorial, has aprendido a aprovechar **Aspose.Email para Java** P
 - [Versión de prueba gratuita](https://releases.aspose.com/email/java/)
 - [Información sobre la licencia temporal](https://purchase.aspose.com/temporary-license/)
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

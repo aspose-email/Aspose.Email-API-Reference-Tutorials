@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 중첩된 이메일 첨부 파일을 추출하는 방법
 
 ## 소개
@@ -188,11 +183,3 @@ Aspose.Email을 사용할 때 성능을 최적화하는 것이 중요합니다.
 
 5. **이 방법으로 처리할 수 있는 이메일 크기에 제한이 있나요?**
    - Aspose.Email은 견고하지만, 매우 큰 이메일의 경우 추가적인 메모리 관리 전략이 필요할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # อ่านขนาดข้อความ MBOX โดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -163,11 +158,3 @@ A5: ด้วย API ที่ครอบคลุม ช่วยให้ส�
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุน Aspose](https://forum.aspose.com/c/email/10)
 
 ยกระดับแอปพลิเคชัน .NET ของคุณสู่ระดับถัดไปด้วย Aspose.Email สำหรับ .NET และเริ่มประมวลผลอีเมลอย่างมีประสิทธิภาพวันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

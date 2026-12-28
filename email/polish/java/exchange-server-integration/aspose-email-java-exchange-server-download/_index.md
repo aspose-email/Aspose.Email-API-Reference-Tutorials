@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak pobierać wiadomości e-mail z serwera Exchange przy użyciu Aspose.Email Java
 
 ## Wstęp
@@ -177,11 +172,3 @@ Bardziej szczegółowe informacje i pomoc znajdziesz w zasobach podanych poniże
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Wdróż to rozwiązanie już dziś i z łatwością usprawnij proces zarządzania pocztą e-mail!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

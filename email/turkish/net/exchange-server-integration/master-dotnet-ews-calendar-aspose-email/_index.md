@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Exchange Server Entegrasyonu ile .NET EWS Takvim Yönetiminde Uzmanlaşma
 
 ## giriiş
@@ -215,11 +210,3 @@ Bu kod, takvim klasöründe listelenen ilk randevuyu iptal eder. İstenmeyen ipt
 ## Çözüm
 
 Bu kılavuzu takip ederek artık Aspose.Email for .NET kullanarak Exchange Web Services takvimlerini verimli bir şekilde yönetmek için gereken araçlara ve bilgiye sahipsiniz. Yeni randevular oluşturmak, mevcut olanları güncellemek veya takvim klasörlerini yönetmek olsun, bu beceriler iş akışınızı kolaylaştırmanıza ve kurumsal ortamlarda üretkenliği artırmanıza yardımcı olacaktır. Daha fazla araştırma için Aspose.Email ve EWS'nin daha gelişmiş özelliklerine dalmayı düşünün.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

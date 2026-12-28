@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تعزيز التواصل من خلال الإشعارات والتتبع عبر البريد الإلكتروني
-
 
 ## مقدمة
 
@@ -35,11 +28,3 @@
 تعرف على كيفية استخدام كود C# لطلب إيصالات قراءة البريد الإلكتروني باستخدام Aspose.Email لـ .NET، مما يعزز تتبع الاتصالات.
 ### [تتبع تقدم تحويل مستندات البريد الإلكتروني باستخدام كود C#](./tracking-email-document-conversion-progress-with-csharp-code/)
 تعرّف على كيفية تنفيذ إشعارات البريد الإلكتروني وتتبعها باستخدام Aspose.Email لـ .NET. دليل خطوة بخطوة مع أمثلة برمجية. حسّن تواصلك عبر البريد الإلكتروني اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

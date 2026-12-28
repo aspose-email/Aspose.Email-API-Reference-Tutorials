@@ -37,12 +37,6 @@ url: /th/java/customizing-email-headers/setting-priority-and-importance-headers/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีตั้งหัวข้อ Priority และ Importance ด้วย Aspose.Email
 
 ในบทแนะนำที่ครอบคลุมนี้, **คุณจะได้เรียนรู้วิธีตั้ง priority** และหัวข้อ importance ในข้อความอีเมล Java ของคุณโดยใช้ Aspose.Email. ไม่ว่าคุณจะต้อง **ส่งอีเมลระดับความสำคัญสูง** สำหรับข้อเสนอธุรกิจที่ต้องการความเร่งด่วน หรือเพียงต้องการทำเครื่องหมายข้อความว่าเป็นสำคัญ, ขั้นตอนต่อไปนี้จะพาคุณผ่านกระบวนการทั้งหมด—ตั้งแต่การตั้งค่าโครงการจนถึงการส่งข้อความสุดท้าย.
@@ -158,12 +152,3 @@ A: ใช้ `mailMessage.getAttachments().add(new Attachment("filePath"))`. ไ
 - [การปรับแต่งหัวข้ออีเมลใน Java ด้วย Aspose.Email: คู่มือฉบับสมบูรณ์](/email/java/message-formatting-customization/customize-email-headers-java-aspose-email/)
 - [เชี่ยวชาญ Aspose.Email Java: ตั้งหัวข้ออีเมลแบบกำหนดเองและส่งอีเมลโดยใช้ SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [Aspose.Email for Java: คู่มือครบวงจรในการสร้างและส่งอีเมลผ่าน SMTP](/email/java/smtp-client-operations/aspose-email-java-create-send-emails/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

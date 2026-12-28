@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare le connessioni del server IMAP in .NET con Aspose.Email
 
 ## Introduzione
@@ -132,11 +127,3 @@ Prova a implementare questa soluzione nel tuo prossimo progetto e scopri la semp
 - [Prova gratuita e licenza temporanea](https://releases.aspose.com/email/net/)
 
 Seguendo questa guida, sarai sulla buona strada per padroneggiare le connessioni al server IMAP in .NET con Aspose.Email. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

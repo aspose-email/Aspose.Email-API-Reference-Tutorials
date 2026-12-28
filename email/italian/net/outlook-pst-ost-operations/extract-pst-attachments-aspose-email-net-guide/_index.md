@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come estrarre gli allegati dai file PST di Outlook utilizzando Aspose.Email .NET: una guida passo passo
 
 ## Introduzione
@@ -173,11 +168,3 @@ Esplora il [Documentazione di Aspose](https://reference.aspose.com/email/net/) e
 - **Supporto**: Visita il [Forum Aspose](https://forum.aspose.com/c/email/10) per supporto e discussioni nella comunità.
 
 Con questa guida completa, ora sei pronto per estrarre gli allegati dai file PST utilizzando Aspose.Email .NET in modo efficiente. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

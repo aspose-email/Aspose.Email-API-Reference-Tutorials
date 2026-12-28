@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET を使用してユニファイド メッセージング構成を初期化および取得する方法
 
 ## 導入
@@ -169,11 +164,3 @@ Aspose.Email が提供する機能をさらに詳しく知るには、豊富な�
 - **サポート**： [Aspose メールフォーラム](https://forum.aspose.com/c/email/10)
 
 今すぐこれらの機能を実装し、アプリケーションでの電子メール統合の可能性を最大限に引き出しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

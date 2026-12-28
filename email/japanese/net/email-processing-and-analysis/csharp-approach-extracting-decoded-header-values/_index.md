@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#アプローチ - デコードされたヘッダー値の抽出
-
 
 このチュートリアルでは、Aspose.Email for .NET を使用してメールメッセージからデコードされたヘッダー値を抽出する手順を説明します。Aspose.Email for .NET は、メールヘッダーの読み取りや操作など、メールメッセージのさまざまな側面を操作できる強力なライブラリです。
 
@@ -85,11 +78,3 @@ Aspose.Email for .NETは商用ライブラリです。その機能について�
 ## 結論
 
 このチュートリアルでは、Aspose.Email for .NET を利用してメールメッセージからデコードされたヘッダー値を抽出する方法を学習しました。Aspose.Email for .NET は、開発者がヘッダー処理を含むメールメッセージを効率的に操作するための包括的なツールセットを提供します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

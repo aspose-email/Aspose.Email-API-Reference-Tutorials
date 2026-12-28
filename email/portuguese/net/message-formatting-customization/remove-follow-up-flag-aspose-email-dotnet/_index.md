@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como remover o sinalizador de acompanhamento em e-mails do Outlook usando Aspose.Email para .NET
 
 ## Introdução
@@ -172,11 +167,3 @@ Como próximo passo, integre essas habilidades aos seus projetos ou automatize m
 - **Teste grátis**: Comece com um teste em [Testes gratuitos do Aspose](https://releases.aspose.com/email/net/).
 - **Licença Temporária**: Solicite aqui: [Licença Temporária Aspose](https://purchase.aspose.com/temporary-license/).
 - **Apoiar**: Participe das discussões sobre o [Fórum Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Email .NET: تنفيذ مهام التكرار الشهرية
 
 ## مقدمة
@@ -160,11 +155,3 @@ A4: استخدم مدير الحزم .NET CLI أو NuGet ضمن بيئة الت�
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/email/10)
 
 يعمل هذا الدليل الشامل على تمكين تطبيقاتك من خلال إمكانيات جدولة متقدمة باستخدام Aspose.Email لـ .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

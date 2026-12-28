@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการรวมโฟลเดอร์ PST โดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -166,11 +161,3 @@ destinationFolder.ItemMoved += (sender, e) => totalAdded++;
 - **ฟอรั่มสนับสนุน**- [ชุมชนอาโพส](https://forum.aspose.com/c/email/10)
 
 เราหวังว่าคู่มือนี้จะช่วยให้คุณจัดการไฟล์ PST ได้อย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

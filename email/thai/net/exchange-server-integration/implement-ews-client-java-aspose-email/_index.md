@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การนำ Exchange Web Services (EWS) Client ไปใช้งานใน Java โดยใช้ Aspose.Email
 
 ## การแนะนำ
@@ -226,11 +221,3 @@ A5: เยี่ยมชม [หน้าใบอนุญาตชั่ว�
 - **เอกสารประกอบ:** [เอกสารประกอบ Aspose.Email .NET](https://reference.aspose.com/email/net/)
 - **ดาวน์โหลด:** [การเปิดตัวอีเมล Aspose](https://releases.aspose.com/email/net/)
 - **ซื้อ:** [ซื้อใบอนุญาต Aspose Email สำหรับ .NET](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

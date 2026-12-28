@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีเชื่อมต่อกับ Exchange Server โดยใช้ EWS และ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -179,11 +174,3 @@ client.Dispose(); // ปลดปล่อยทรัพยากรโดย�
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/email/10)
 
 เมื่อปฏิบัติตามคำแนะนำที่ครอบคลุมนี้แล้ว คุณก็พร้อมที่จะใช้ประโยชน์จากความสามารถของ Aspose.Email สำหรับ .NET ในการจัดการการสื่อสารของเซิร์ฟเวอร์ Exchange แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

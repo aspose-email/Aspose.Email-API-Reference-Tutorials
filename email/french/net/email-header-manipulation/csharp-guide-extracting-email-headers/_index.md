@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guide C# : Extraction des en-têtes d'e-mails
-
 
 Vous êtes-vous déjà demandé comment extraire les en-têtes d'e-mails avec C# ? Les en-têtes contiennent des informations précieuses sur l'expéditeur, le destinataire, l'objet et bien d'autres détails. Dans ce guide, nous vous guiderons pas à pas pour extraire les en-têtes d'e-mails à l'aide de la puissante bibliothèque Aspose.Email pour .NET. Cette bibliothèque offre un ensemble complet de fonctionnalités pour gérer les e-mails dans vos applications .NET.
 
@@ -171,11 +164,3 @@ if (subject.Contains("urgent"))
 ### Où puis-je accéder à la documentation Aspose.Email et télécharger la bibliothèque ?
 
 Vous pouvez trouver la documentation à [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/)Pour télécharger la bibliothèque, visitez [https://releases.aspose.com/email/net/](https://releases.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

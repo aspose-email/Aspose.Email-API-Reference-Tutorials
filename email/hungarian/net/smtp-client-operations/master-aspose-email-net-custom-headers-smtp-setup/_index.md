@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az Aspose.Email .NET elsajátítása: Átfogó útmutató az e-mail fejlécek és az SMTP konfigurációjának testreszabásához
 
 ## Bevezetés
@@ -185,11 +180,3 @@ A: Használjon try-catch blokkokat az SMTP-kliens küldési metódusa körül a 
 - **Ingyenes próbaverzió**: [Kezdje el egy ingyenes licenccel](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély**: [Ideiglenes hozzáférés igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

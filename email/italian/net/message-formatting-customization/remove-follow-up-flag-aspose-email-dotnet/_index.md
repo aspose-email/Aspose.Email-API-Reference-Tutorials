@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come rimuovere il flag di follow-up nelle email di Outlook utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -172,11 +167,3 @@ Come passo successivo, integra queste competenze nei tuoi progetti o automatizza
 - **Prova gratuita**: Inizia con una prova a [Prove gratuite di Aspose](https://releases.aspose.com/email/net/).
 - **Licenza temporanea**: Richiedi qui: [Licenza temporanea Aspose](https://purchase.aspose.com/temporary-license/).
 - **Supporto**: Partecipa alle discussioni su [Forum Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

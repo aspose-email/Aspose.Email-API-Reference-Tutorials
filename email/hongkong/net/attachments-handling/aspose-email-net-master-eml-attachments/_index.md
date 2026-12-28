@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 實現高效率的電子郵件管理：載入和顯示 EML 附件
 
 ## 介紹
@@ -158,11 +153,3 @@ foreach (Attachment attachment in mailMsg.Attachments)
 - **免費試用**：立即開始免費試用 [Aspose 的免費試用頁面](https://releases。aspose.com/email/net/).
 - **臨時執照**：透過以下方式取得完整功能的臨時存取權限 [Aspose 臨時許可證頁面](https://purchase。aspose.com/temporary-license/).
 - **支援論壇**：加入社區 [Aspose 電子郵件支援論壇](https://forum。aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

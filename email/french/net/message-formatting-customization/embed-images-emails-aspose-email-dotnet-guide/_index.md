@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment intégrer des images dans des e-mails avec Aspose.Email pour .NET : guide complet étape par étape
 
 L'e-mailing est un élément essentiel de la communication d'entreprise moderne. Rendre vos e-mails visuellement attrayants peut considérablement améliorer votre taux d'engagement. Pour y parvenir, vous pouvez intégrer des images directement dans vos e-mails. Ce tutoriel vous guidera dans l'intégration d'images dans vos e-mails avec Aspose.Email pour .NET.
@@ -193,11 +188,3 @@ Certains clients bloquent les images par défaut. Assurez-vous que l'affichage d
 - **Essai gratuit :** [Obtenez un essai gratuit](https://releases.aspose.com/email/net/)
 - **Licence temporaire :** [Demande de permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien:** [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

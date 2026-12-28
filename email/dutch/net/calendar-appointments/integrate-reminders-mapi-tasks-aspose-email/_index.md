@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI-taakherinneringen onder de knie krijgen met Aspose.Email voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -139,11 +134,3 @@ Voor meer informatie en bronnen, bezoek:
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Begin vandaag nog met het verbeteren van taakbeheer met Aspose.Email voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

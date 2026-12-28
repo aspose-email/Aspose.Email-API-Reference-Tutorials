@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ kết nối Exchange Server với Aspose.Email cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -78,11 +73,3 @@ public static void ConnectToExchangeServer()
     // Tạo một phiên bản của ExchangeClient với thông tin xác thực và URI
     ExchangeClient client = new ExchangeClient("http://ex07sp1/exchange/Quản trị viên\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

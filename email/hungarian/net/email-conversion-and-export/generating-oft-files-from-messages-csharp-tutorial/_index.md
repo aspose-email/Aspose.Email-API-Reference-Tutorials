@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # OFT fájlok generálása üzenetekből - C# oktatóanyag
-
 
 ## Bevezetés az OFT fájlok generálásába
 
@@ -122,11 +115,3 @@ Természetesen! A sablonban saját helyőrzőket definiálhatsz, és C# kóddal 
 ### Hogyan biztosíthatom, hogy a létrehozott e-mailjeim ne kerüljenek a címzett spam mappájába?
 
 Annak elkerülése érdekében, hogy az e-maileket spamként jelöljék meg, ügyeljen az e-mail kézbesítésére vonatkozó legjobb gyakorlatok betartására. Használjon legitim küldési gyakorlatokat, kerülje a túlzott mennyiségű linket, és adja meg a megfelelő feladóadatokat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

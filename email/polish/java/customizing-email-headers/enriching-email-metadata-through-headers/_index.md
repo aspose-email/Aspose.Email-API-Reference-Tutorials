@@ -16,12 +16,6 @@ url: /pl/java/customizing-email-headers/enriching-email-metadata-through-headers
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wzbogacanie metadanych e‑maili za pomocą nagłówków z Aspose.Email
 
 ## Wprowadzenie do wzbogacania metadanych e‑maili za pomocą nagłówków z Aspose.Email
@@ -123,11 +117,3 @@ Ucząc się **jak dodać nagłówek** przy użyciu Aspose.Email dla Javy, odblok
 **Ostatnia aktualizacja:** 2026-04-02  
 **Testowano z:** Aspose.Email for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

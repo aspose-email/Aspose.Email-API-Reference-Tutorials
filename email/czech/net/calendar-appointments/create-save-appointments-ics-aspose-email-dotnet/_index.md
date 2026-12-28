@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytváření a ukládání schůzek ve formátu ICS pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -163,11 +158,3 @@ Jste připraveni ponořit se hlouběji? Implementujte toto řešení ve svém pr
 - **Bezplatná zkušební verze:** [Vyzkoušejte Aspose.Email](https://releases.aspose.com/email/net/)
 - **Dočasná licence:** [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [E-mailové fórum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

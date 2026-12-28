@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET 마스터하기: Exchange Server 대화 연결 및 관리
 
 ## 소개
@@ -160,11 +155,3 @@ Exchange 대화를 연결하고 관리하는 것이 유용한 실제 시나리�
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
 
 이 튜토리얼을 통해 Aspose.Email for .NET을 사용하여 이메일 관리 프로세스를 개선할 수 있게 되었습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

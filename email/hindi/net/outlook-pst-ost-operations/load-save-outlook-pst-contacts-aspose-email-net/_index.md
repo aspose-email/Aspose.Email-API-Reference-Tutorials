@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके Outlook PST संपर्कों को कैसे लोड और सेव करें
 
 ## परिचय
@@ -193,11 +188,3 @@ foreach (MessageInfo messageInfo in messageInfoCollection)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/email/10)
 
 यह ट्यूटोरियल .NET के लिए Aspose.Email के साथ कुशल ईमेल संपर्क प्रबंधन के लिए आपके प्रवेश द्वार के रूप में कार्य करता है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

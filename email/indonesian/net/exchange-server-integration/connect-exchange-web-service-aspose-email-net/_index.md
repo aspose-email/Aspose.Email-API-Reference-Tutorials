@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menghubungkan ke Layanan Web Exchange dengan Aspose.Email untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -194,11 +189,3 @@ Siap menerapkan konsep ini? Cobalah dan lihat bagaimana Aspose.Email dapat menye
    - Memanfaatkan pemrosesan batch dan operasi asinkron.
 3. **Dapatkah saya terhubung ke versi Exchange Server yang berbeda?**
    - Ya, Aspose.Email mendukung berbagai versi server Exchange melalui EWS.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

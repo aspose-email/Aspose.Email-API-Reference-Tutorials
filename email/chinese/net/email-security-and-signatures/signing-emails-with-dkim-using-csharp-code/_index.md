@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 代码通过 DKIM 签名电子邮件
-
 
 在当今的数字世界中，确保电子邮件通信的真实性和完整性至关重要。实现此目标的方法之一是使用域名密钥识别邮件 (DKIM) 签名。在本分步指南中，我们将探索如何使用 C# 和强大的 Aspose.Email for .NET 库使用 DKIM 签名电子邮件。
 
@@ -131,11 +124,3 @@ DKIM 签名中包含的常见标头有“发件人”、“主题”以及任何
 ### 问题5：DKIM 是电子邮件身份验证的唯一方法吗？
 
 不，还有其他方法，如 SPF 和 DMARC，可与 DKIM 结合使用以增强电子邮件安全性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

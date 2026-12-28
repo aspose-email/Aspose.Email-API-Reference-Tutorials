@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tải và lưu tệp EML bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -32,7 +27,6 @@ Trước khi bắt đầu, hãy đảm bảo bạn có những điều sau:
 ### Thư viện, Phiên bản và Phụ thuộc bắt buộc
 - **Aspose.Email cho .NET**: Thiết yếu để xử lý các hoạt động email. Đảm bảo khả năng tương thích với thiết lập dự án của bạn.
   
-
 ### Yêu cầu thiết lập môi trường
 - Môi trường phát triển được thiết lập bằng .NET (tốt nhất là .NET Core hoặc .NET Framework).
 - Kiến thức cơ bản về C# và quen thuộc với các thao tác I/O tệp.
@@ -130,11 +124,3 @@ Sử dụng `MailMessage.Save` với `SaveOptions.DefaultEml` để viết lại
 // Lưu MailMessage đã tải trở lại thành tệp EML theo định dạng mặc định
 mailMessage.Save(outputDir + "/LoadAndSaveFileAsEML_out.eml\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí operací s klienty IMAP s Aspose.Email pro .NET: Průvodce pro vývojáře
 
 ## Zavedení
@@ -234,11 +229,3 @@ Zde jsou některé reálné scénáře, kde lze tyto funkce použít:
 1. **Automatizovaná archivace e-mailů**: Ukládejte důležité e-maily lokálně jako součást strategie zálohování.
 2. **Systémy pro správu e-mailů**Vyvíjet nástroje pro efektivní správu velkého množství e-mailů.
 3. **Analýza dat a reporting**Extrahujte a analyzujte e-mailová data pro účely business intelligence.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

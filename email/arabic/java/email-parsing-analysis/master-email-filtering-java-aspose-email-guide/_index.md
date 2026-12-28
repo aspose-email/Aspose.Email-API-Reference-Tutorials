@@ -59,11 +59,6 @@ url: /ar/java/email-parsing-analysis/master-email-filtering-java-aspose-email-gu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تصفية رسائل البريد الإلكتروني في Java باستخدام Aspose.Email – دليل المطور
 
 ## مقدمة
@@ -353,12 +348,3 @@ queryBuilder.hasNoFlags(ImapMessageFlags.keyword("custom2"));
 - [جلب رسائل البريد الإلكتروني من خادم IMAP باستخدام Aspose.Email for Java: دليل خطوة بخطوة](/email/java/imap-client-operations/fetch-emails-imap-aspose-java/)
 - [إتقان تهيئة عميل IMAP في Java باستخدام Aspose.Email: دليل شامل](/email/java/imap-client-operations/imap-client-initialization-java-aspose-email/)
 - [كيفية نسخ رسائل IMAP احتياطيًا باستخدام Aspose.Email for Java: دليل خطوة بخطوة](/email/java/imap-client-operations/imap-backup-aspose-email-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

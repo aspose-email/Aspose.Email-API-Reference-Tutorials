@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从消息生成 OFT 文件 - C# 教程
-
 
 ## 生成 OFT 文件简介
 
@@ -122,11 +115,3 @@ OFT 文件主要设计用于 Microsoft Outlook。虽然其他一些电子邮件�
 ### 如何确保我生成的电子邮件不会进入收件人的垃圾邮件文件夹？
 
 为避免电子邮件被标记为垃圾邮件，请务必遵循电子邮件送达的最佳做法。使用合法的发送方式，避免过多的链接，并包含正确的发件人信息。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

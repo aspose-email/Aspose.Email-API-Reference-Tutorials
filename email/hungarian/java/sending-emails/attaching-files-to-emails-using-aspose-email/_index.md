@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Fájlok csatolása e-mailekhez az Aspose.Email használatával
 
 ## Bevezetés
@@ -142,11 +136,3 @@ Ha további kérdései vannak, vagy segítségre van szüksége, kérjük, fordu
 
 ### Vannak méretkorlátozások az e-mail mellékletekre vonatkozóan?
    Az e-mail szerverek és kliensek korlátozhatják a mellékletek méretét. Győződjön meg arról, hogy a mellékletek mérete az elfogadható korlátokon belül van, hogy elkerülje az e-mailek küldésével vagy fogadásával kapcsolatos problémákat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SMTP Email Forwarding Using Aspose.Email for Java: A Comprehensive Guide
 
 In the digital era, managing emails programmatically is essential for developers working on enterprise or customer communication systems. This guide provides a detailed walkthrough of setting up an SMTP client with Aspose.Email for Java to forward emails efficiently without using `MailMessage`. Let’s explore how this powerful tool can meet your email automation needs.
@@ -133,11 +128,3 @@ try {
     // Forward the email using the SmtpClient instance and recipients collection.
     client.forward("Sender@domain.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

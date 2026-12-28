@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で複数の PST ファイルを 1 つに結合する方法
 
 ## 導入
@@ -195,11 +190,3 @@ Aspose.Email for .NET は、PST、MSG、EML などのさまざまな電子メー
 - **サポートフォーラム:** [Aspose メールサポート](https://forum.aspose.com/c/email/10)
 
 これらのリソースを活用して、Aspose.Email for .NET の理解を深め、実装を強化しましょう。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

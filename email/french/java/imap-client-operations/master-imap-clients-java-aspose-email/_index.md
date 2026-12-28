@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les clients IMAP en Java avec Aspose.Email
 
 ## Introduction
@@ -206,11 +201,3 @@ Prêt à passer au niveau supérieur en matière d'automatisation des e-mails Ja
 
 3. **Puis-je utiliser cette configuration pour les comptes Gmail ?**
    Oui, mais assurez-vous d'activer « Autoriser les applications moins sécurisées » dans les paramètres de votre compte Google ou d'utiliser l'authentification OAuth 2.0.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

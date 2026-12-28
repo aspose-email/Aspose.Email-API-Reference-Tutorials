@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET ile Outlook E-posta Kategorilerine Hakim Olun: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -167,11 +162,3 @@ Uygulamaya hazır mısınız? Sağlanan kod parçacıklarını denemeye başlay�
 - **Lisans Satın Al:** [Aspose.E-posta satın al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme:** [Aspose.Email'i Ücretsiz Deneyin](https://releases.aspose.com/email/net/)
 - **Destek Forumu:** [Aspose E-posta Desteği](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

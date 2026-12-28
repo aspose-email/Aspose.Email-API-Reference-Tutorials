@@ -61,11 +61,6 @@ url: /zh/java/email-message-operations/aspose-email-java-create-save-emails/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 在 Java 中使用 Aspose.Email 进行邮件管理：轻松创建和保存电子邮件
 
 ## 介绍
@@ -259,11 +254,3 @@ Aspose.Email for Java 在真实项目中大放异彩：
 - [使用 Aspose.Email for Java 创建和配置电子邮件消息：完整指南](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)
 - [如何在 Java 中使用 Aspose.Email 加载和保存 EML 文件：完整指南](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [使用 Aspose.Email for Java 将 EML 转换为 MSG：完整指南](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

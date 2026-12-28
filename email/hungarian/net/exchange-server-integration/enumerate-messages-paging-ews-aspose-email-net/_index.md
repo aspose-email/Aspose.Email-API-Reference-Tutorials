@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hatékony e-mail-kezelés: Üzenetek számozása lapozással az EWS-ben az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -147,11 +142,3 @@ Frissítse a `IEWSClient` példányt az új URL-címmel a kapcsolat fenntartása
 - **Támogatás**Látogassa meg a [Aspose fórum e-mailekhez](https://forum.aspose.com/c/email/10)
 
 Kezdje el az e-mail-kezelés elsajátításának útját az Aspose.Email for .NET segítségével, és alakítsa át a nagy adathalmazok alkalmazásaiban való kezelését.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

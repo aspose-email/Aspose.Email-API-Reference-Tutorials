@@ -85,10 +85,6 @@ url: /zh-hant/java/attachments-handling/aspose-email-java-eml-tnef-handling/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Email 以 EML 格式封存含 TNEF 的 Outlook 電子郵件
 
 ## 介紹
@@ -380,10 +376,3 @@ TNEF（Transport Neutral Encapsulation Format）是 Microsoft Outlook 的專屬�
 - [使用 Aspose.Email for Java 在 EML 檔案中保留 TNEF 附件 – 完整指南](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
 - [將 msg 轉換為 eml java – Aspose.Email TNEF 附件指南](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
 - [使用 Aspose.Email 讀取 eml 檔案並檢查附件](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

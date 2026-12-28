@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как настроить SMTP-клиент .NET с Aspose.Email: подробное руководство
 
 ## Введение
@@ -167,11 +162,3 @@ A: Распространенные проблемы включают невер
 - **Поддерживать**: [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
 
 Теперь, когда вы вооружены знаниями и инструментами, начните внедрять Aspose.Email в свои проекты .NET для беспрепятственной интеграции электронной почты.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

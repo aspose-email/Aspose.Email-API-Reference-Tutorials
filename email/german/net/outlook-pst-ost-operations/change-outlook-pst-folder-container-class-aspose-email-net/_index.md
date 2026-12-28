@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So ändern Sie die Containerklasse eines Outlook-PST-Ordners mit Aspose.Email für .NET
 
 ## Einführung
@@ -156,11 +151,3 @@ A: Verarbeiten Sie Daten in überschaubaren Blöcken, verwenden Sie effiziente S
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Beginnen Sie Ihre Reise mit Aspose.Email für .NET noch heute und verändern Sie die Art und Weise, wie Sie mit Outlook-PST-Dateien umgehen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

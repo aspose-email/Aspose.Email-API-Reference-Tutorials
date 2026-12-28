@@ -49,10 +49,6 @@ url: /hi/java/calendar-appointments/mastering-exchange-calendar-management-aspos
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email के साथ एक्सचेंज कैलेंडर जावा बनाएं
 
 ## परिचय
@@ -293,10 +289,3 @@ A: सीमाएँ एक्सचेंज सर्वर कॉन्फ�
 - [Aspose.Email for Java के साथ एक्सचेंज कैलेंडर कनेक्ट करने के लिए गाइड | Exchange Server Integration](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Aspose Email Java एक्सचेंज अपॉइंटमेंट मैनेजमेंट](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
 - [Aspose.Email for Java के साथ एक्सचेंज फ़ोल्डर अनुमतियों का प्रबंधन: चरण‑दर‑चरण गाइड](/email/java/exchange-server-integration/manage-exchange-folder-permissions-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

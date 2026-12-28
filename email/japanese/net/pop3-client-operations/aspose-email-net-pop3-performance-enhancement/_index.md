@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # メールの取得速度を向上: Aspose.Email .NET の POP3 マルチ接続モード
 
 ## 導入
@@ -154,11 +149,3 @@ double performanceRelation = singleConnectionModeTimeSpan.TotalMilliseconds / mu
    
 2. **Aspose.Email for .NET をインストールするにはどうすればよいですか?**
    - .NET CLI またはパッケージ マネージャー経由で提供されたインストール コマンドを使用して、Aspose.Email をプロジェクトに追加します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

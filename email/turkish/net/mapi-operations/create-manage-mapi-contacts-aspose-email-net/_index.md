@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak MAPI Kişileri Nasıl Oluşturulur ve Yönetilir: Adım Adım Kılavuz
 
 ## giriiş
@@ -167,11 +162,3 @@ Daha fazlasını keşfetmekten ve bu çözümleri projelerinize uygulamaktan çe
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 MAPI kişilerini yönetmede Aspose.Email for .NET'in anlayışınızı derinleştirmek ve uygulamanızı geliştirmek için bu kaynaklardan yararlanın. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

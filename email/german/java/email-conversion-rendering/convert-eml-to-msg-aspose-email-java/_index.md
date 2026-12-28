@@ -70,12 +70,6 @@ url: /de/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wie man Aspose.Email für Java verwendet, um EML in MSG zu konvertieren
 
 Das Konvertieren von E‑Mail‑Dateien von **EML** (dem RFC 822‑Standard) zu **MSG** (Microsoft Outlooks proprietärem Format) ist eine gängige Aufgabe, wenn Java‑Back‑Ends in Outlook‑basierte Workflows integriert werden. In diesem Leitfaden erfahren Sie **wie Sie Aspose** einsetzen, um diese Konvertierung schnell, zuverlässig und skalierbar durchzuführen. Wir gehen durch die Umgebungseinrichtung, Maven‑Abhängigkeitskonfiguration, Lizenzierung, das Laden einer EML‑Datei, das Anwenden benutzerdefinierter Konvertierungsoptionen und schließlich das Speichern einer sauberen MSG‑Datei. Am Ende können Sie einzelne Nachrichten oder Tausende von EML‑Dateien stapelweise mit nur wenigen Zeilen Java‑Code verarbeiten.
@@ -261,8 +255,6 @@ A: Ja. Aspose.Email kopiert automatisch alle Anhänge von der EML‑ in die MSG�
 **Getestet mit:** Aspose.Email für Java 25.4 (JDK 16 Classifier)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -331,10 +323,3 @@ try {
 - [Wie man eingebettete Nachrichten in EML‑Dateien mit Aspose.Email für Java beibehält](/email/java/email-message-operations/aspose-email-java-eml-embedded-messages-preservation/)
 - [Wie man MSG zu MHT mit Aspose.Email für Java konvertiert – Ein umfassender Leitfaden](/email/java/email-conversion-rendering/convert-mapi-messages-to-mht-aspose-email-java/)
 - [Wie man E‑Mail‑Anhänge aus EML‑Dateien mit Aspose.Email für Java extrahiert – Ein vollständiger Leitfaden](/email/java/attachments-handling/manage-eml-attachments-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

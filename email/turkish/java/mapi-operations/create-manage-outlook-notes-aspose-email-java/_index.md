@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java Kullanarak Outlook Notları Oluşturun ve Yönetin
 
 ## giriiş
@@ -193,11 +188,3 @@ Artık, Aspose.Email for Java kullanarak Outlook Notları'nın nasıl oluşturul
 - **Ücretsiz Deneme**Kütüphaneyi herhangi bir sınırlama olmaksızın indirin ve test edin [Aspose Ücretsiz Denemeler](https://releases.aspose.com/email/java/)
 - **Geçici Lisans**: Geçici lisans için başvuruda bulunun [Aspose'un Lisanslama Sayfası](https://purchase.aspose.com/temporary-license/)
 - **Destek**: Tartışmalara katılın veya yardım isteyin [Aspose Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

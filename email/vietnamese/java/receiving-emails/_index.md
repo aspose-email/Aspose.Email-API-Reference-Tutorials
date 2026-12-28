@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Nhận Email với Aspose.Email cho Java
-
 
 ## Nhận Email dễ dàng
 
@@ -37,11 +30,3 @@ Hãy bắt đầu làm chủ nghệ thuật nhận email bằng Java với Hư�
 Tìm hiểu cách làm việc với giao thức IMAP trong Aspose.Email for Java để quản lý hiệu quả hoạt động giao tiếp qua email của bạn.
 ### [Xử lý tệp đính kèm email trong Aspose.Email](./handling-email-attachments/)
 Học cách xử lý tệp đính kèm email trong Aspose.Email cho Java. Hướng dẫn từng bước với mã nguồn và câu hỏi thường gặp để quản lý tệp đính kèm email hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

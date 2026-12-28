@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تعيين الإعدادات المحلية وإنشاء ملف PST باستخدام Aspose.Email لـ Java
 
 ## مقدمة
@@ -153,11 +148,3 @@ Aspose.Email Java متعدد الاستخدامات. إليك بعض السين�
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية من [صفحة التجربة المجانية لـ Aspose](https://releases.aspose.com/email/java/).
 - **رخصة مؤقتة**:الحصول على ترخيص مؤقت [هنا](https://purchase.aspose.com/temporary-license/).
 - **يدعم**:انضم إلى المجتمع أو اطرح الأسئلة على [منتدى أسبوزي](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa en distributionslista med Aspose.Email för Java
 
 ## Introduktion
@@ -156,11 +151,3 @@ Du bör nu förstå hur man skapar och sparar en distributionslista med Aspose.E
 - **Köpa**Överväg att köpa en fullständig licens för kommersiellt bruk på [Aspose köpsida](https://purchase.aspose.com/buy).
 - **Gratis provperiod och tillfällig licens**Testa med en gratis eller tillfällig licens som finns tillgänglig via deras respektive länkar.
 - **Stöd**Gå med i gemenskapen och få stöd på [Aspose-forumet](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

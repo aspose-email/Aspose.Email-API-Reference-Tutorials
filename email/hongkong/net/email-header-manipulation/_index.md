@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 電子郵件標題操作
-
 
 ## 介紹
 
@@ -41,11 +34,3 @@ Aspose.Email for .NET 教學「郵件頭和操作」為開發人員提供了在�
 學習如何使用 Aspose.Email for .NET 在 C# 中擷取電子郵件標頭。包含原始碼的逐步指南，幫助您有效率地分析電子郵件。 
 ### [在 C# 中指定自訂標頭](./specifying-custom-headers-in-csharp/)
 了解如何使用 Aspose.Email for .NET 在 C# 中指定自訂標頭，以增強電子郵件通訊。本逐步指南將深入解說如何建立個人化電子郵件標頭，進而提升使用者參與度。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

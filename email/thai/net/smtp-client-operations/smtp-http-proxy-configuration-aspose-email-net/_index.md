@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีตั้งค่าพร็อกซี HTTP สำหรับ SMTP ใน .NET โดยใช้ Aspose.Email
 ## การแนะนำ
 การส่งอีเมลผ่านโปรแกรมถือเป็นสิ่งสำคัญสำหรับธุรกิจและนักพัฒนา โดยเฉพาะอย่างยิ่งเมื่อข้อจำกัดของเครือข่ายจำเป็นต้องใช้พร็อกซี คู่มือนี้จะแนะนำคุณเกี่ยวกับการตั้งค่าพร็อกซี HTTP ด้วยไลบรารี Aspose.Email ในแอปพลิเคชัน .NET ของคุณ เพื่อให้แน่ใจว่าการสื่อสารทางอีเมลจะราบรื่นแม้จะอยู่หลังเครือข่ายที่มีข้อจำกัด
@@ -148,11 +143,3 @@ mailMessage.Dispose();
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/email/net/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [การสนับสนุนชุมชน](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

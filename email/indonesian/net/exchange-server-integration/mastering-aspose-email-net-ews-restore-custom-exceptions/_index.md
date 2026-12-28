@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Email .NET: Terapkan Pemulihan EWS dengan Pengecualian Kustom
 
 ## Perkenalan
@@ -198,11 +193,3 @@ Siap untuk melangkah ke tahap berikutnya? Terapkan strategi ini dalam proyek And
    - Gunakan NuGet Package Manager atau .NET CLI untuk menambahkan paket ke proyek Anda.
 3. **Dapatkah saya menggunakan Aspose.Email dengan versi .NET Framework yang lebih lama?**
    - Ya, tetapi pastikan kompatibilitas dengan memeriksa dokumentasi perpustakaan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

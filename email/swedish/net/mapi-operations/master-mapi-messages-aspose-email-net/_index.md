@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra MAPI-meddelanden med Aspose.Email för .NET
 
 I dagens digitala tidsålder är effektiv e-posthantering avgörande för smidig kommunikation inom både företag och personliga uppgifter. Har du någonsin behövt skapa e-postmeddelanden programmatiskt som inkluderar specifika uppföljningsalternativ eller röstknappar? Den här handledningen guidar dig genom att använda den kraftfulla **Aspose.E-post** bibliotek i .NET för att uppnå just det.
@@ -192,11 +187,3 @@ Ta nästa steg genom att integrera dessa lösningar i dina projekt eller utforsk
 - [Aspose Supportforum](https://forum.aspose.com/c/email/10)
 
 Stärk dina e-posthanteringsmöjligheter med Aspose.Email för .NET idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

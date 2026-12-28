@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mails verbinden en weergeven met Aspose.Email voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -153,11 +148,3 @@ Deze handleiding behandelde het verbinden met Microsoft Exchange Server en het w
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Begin vandaag nog met het automatiseren van e-mailbeheer in .NET-toepassingen door gebruik te maken van de krachtige Aspose.Email-bibliotheek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

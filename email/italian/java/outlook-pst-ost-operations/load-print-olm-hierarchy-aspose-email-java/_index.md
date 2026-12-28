@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Caricamento e stampa della gerarchia OLM tramite Aspose.Email per Java
 
 ## Introduzione
@@ -158,11 +153,3 @@ Esplora ulteriormente sperimentando altre funzionalità di Aspose.Email, come l'
 - [Forum di supporto Aspose](https://forum.aspose.com/c/email/10)
 
 Speriamo che questo tutorial vi aiuti a implementare la gerarchia OLM di caricamento e stampa con Aspose.Email per Java. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

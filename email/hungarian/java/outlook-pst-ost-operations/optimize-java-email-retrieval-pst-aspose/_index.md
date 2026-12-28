@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java e-mail lekérése PST fájlokból: Optimalizálás az Aspose.Email használatával
 
 ## Bevezetés
@@ -179,11 +174,3 @@ A teljesítmény optimalizálása kulcsfontosságú a PST fájlokkal való munka
 - Használj okosan szűrőket a feldolgozott e-mailek számának csökkentése érdekében.
 - A memória kezelése a streamek és objektumok használat utáni lezárásával.
 - Rendszeresen frissítsd az Aspose.Email for Java fájlt, hogy kihasználhasd a fejlesztéseket és hibajavításokat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

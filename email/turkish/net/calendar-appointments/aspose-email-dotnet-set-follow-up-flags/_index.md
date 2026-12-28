@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak MapiMessage Taslaklarında Takip Bayrakları Nasıl Ayarlanır
 
 ## giriiş
@@ -162,11 +157,3 @@ C5: Genellikle e-postaları oluşturmak veya düzenlemek için Aspose.Email'in A
 - **Lisans Satın Al:** [Aspose.E-posta satın al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme:** [Ücretsiz Başlayın](https://releases.aspose.com/email/net/)
 - **Geçici Lisans:** [Geçici Erişim Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

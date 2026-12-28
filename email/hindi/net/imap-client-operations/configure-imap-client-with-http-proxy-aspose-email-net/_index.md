@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके HTTP प्रॉक्सी के साथ IMAP क्लाइंट को कैसे कॉन्फ़िगर करें: एक संपूर्ण गाइड
 
 ## परिचय
@@ -153,11 +148,3 @@ Aspose.Email की अतिरिक्त सुविधाओं को त
 - **सहयता मंच**: [Aspose ईमेल समर्थन](https://forum.aspose.com/c/email/10)
 
 अपने ईमेल प्रोजेक्ट्स में आत्मविश्वास के साथ आगे बढ़ें, वर्कफ़्लो को सरल बनाने और सुरक्षा बढ़ाने के लिए .NET के लिए Aspose.Email का लाभ उठाएँ। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

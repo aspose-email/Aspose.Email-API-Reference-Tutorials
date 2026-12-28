@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak utworzyć i zapisać plik MSG programu Outlook przy użyciu Aspose.Email dla platformy .NET
 
 ## Wstęp
@@ -158,11 +153,3 @@ A: Upewnij się, że środowisko .NET jest poprawnie skonfigurowane. Sprawdź zg
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Eksperymentuj z kodem i odkrywaj dalej, aby w pełni wykorzystać potencjał Aspose.Email dla .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

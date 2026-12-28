@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用した Outlook PST ファイルの効率的な作成と変更
 
 ## 導入
@@ -163,11 +158,3 @@ A5: 基本的な操作を超えて PST ファイルをカスタマイズする�
 - **サポート**： [Aspose フォーラム - メールセクション](https://forum.aspose.com/c/email/10)
 
 Aspose.Email .NET を使用して PST ファイルの操作をマスターし、今すぐ電子メール管理機能を強化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

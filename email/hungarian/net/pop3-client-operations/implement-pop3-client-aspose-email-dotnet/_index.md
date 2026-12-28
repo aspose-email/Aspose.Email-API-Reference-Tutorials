@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan implementáljunk POP3 klienst .NET-ben az Aspose.Email használatával
 
 ## Bevezetés
@@ -178,11 +173,3 @@ Gratulálunk! Sikeresen beállított egy POP3 klienskapcsolatot, és megtanulta,
    - Igen, csak frissítsd a `host` változót, hogy megegyezzen a szolgáltató POP3-kiszolgáló címével.
 4. **Milyen biztonsági intézkedéseket kell figyelembe vennem, amikor az Aspose.Emailt használom e-mailek lekéréséhez?**
    - Mindig ügyeljen a biztonságos kapcsolatokra, és felelősségteljesen kezelje az olyan érzékeny adatokat, mint a jelszavak.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

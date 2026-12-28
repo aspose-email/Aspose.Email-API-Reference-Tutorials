@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email'i Kullanarak IMAP Sunucusundan E-postaları Getirme: Adım Adım Kılavuz
 
 ## giriiş
@@ -168,11 +163,3 @@ Ekleri yönetme veya POP3 ve SMTP gibi diğer e-posta protokolleriyle bütünle�
 - [Ücretsiz Deneme](https://releases.aspose.com/email/java/)
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

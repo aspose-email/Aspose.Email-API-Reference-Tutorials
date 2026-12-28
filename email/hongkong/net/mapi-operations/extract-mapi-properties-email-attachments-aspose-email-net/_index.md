@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 從電子郵件附件中擷取命名 MAPI 屬性
 
 ## 介紹
@@ -178,11 +173,3 @@ foreach (MapiNamedProperty namedProperty in mapi.Attachments[0].NamedProperties.
 - **支援論壇**： [Aspose.Email支持](https://forum.aspose.com/c/email/10)
 
 探索這些資源以加深您的理解並充分利用 Aspose.Email for .NET！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

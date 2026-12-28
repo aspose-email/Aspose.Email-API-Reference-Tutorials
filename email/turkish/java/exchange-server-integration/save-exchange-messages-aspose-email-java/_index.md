@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email Kullanarak Exchange Mesajlarını EML ve MSG Olarak Nasıl Kaydedilir
 
 ## giriiş
@@ -182,12 +177,3 @@ A: İleti URI'lerinin ve dizinlerinin var olduğunu ve doğru şekilde belirtild
 - **İndirmek**: [Son Sürüm](https://releases.aspose.com/email/java/)
 - **Satın almak**: [Aspose.E-posta satın al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: [Ücretsiz Deneme Alın](https://releases.aspose.com/email/java/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lägg till röstningsknappar i Outlook-e-postmeddelanden med Aspose.Email .NET
 
 ## Introduktion
@@ -165,11 +160,3 @@ För ytterligare läsning och verktyg, besök:
 - [Supportforum](https://forum.aspose.com/c/email/10)
 
 Med dessa resurser och dina nya färdigheter är du väl rustad att förbättra din e-postkommunikation med hjälp av Aspose.Email för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

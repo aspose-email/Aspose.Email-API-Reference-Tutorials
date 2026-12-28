@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Szavazási opciókkal rendelkező üzenetek létrehozása és küldése az Aspose.Email for .NET használatával
 
 Üdvözlünk ebben az átfogó útmutatóban, amely bemutatja az Aspose.Email for .NET könyvtár használatát szavazási lehetőségekkel rendelkező e-mailek létrehozásához és küldéséhez. A mai dinamikus üzleti környezetben kulcsfontosságú a visszajelzések hatékony gyűjtése. Akár felmérést végez, akár csapatjóváhagyást kér, a szavazógombok e-mailekbe integrálása egyszerűsítheti a döntéshozatali folyamatokat.
@@ -149,11 +144,3 @@ Most már megtanulta, hogyan hozhat létre és küldhet szavazási lehetőségek
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

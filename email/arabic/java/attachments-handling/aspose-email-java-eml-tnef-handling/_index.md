@@ -87,10 +87,6 @@ url: /ar/java/attachments-handling/aspose-email-java-eml-tnef-handling/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # أرشفة بريد Outlook مع TNEF في EML باستخدام Aspose.Email
 
 ## المقدمة
@@ -371,10 +367,3 @@ TNEF (Transport Neutral Encapsulation Format) هو حاوية مملوكة لـ 
 - [حفظ مرفقات TNEF في ملفات EML باستخدام Aspose.Email للـ Java – دليل شامل](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
 - [تحويل msg إلى eml java – دليل مرفقات TNEF من Aspose.Email](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
 - [قراءة ملف eml java وفحص المرفقات باستخدام Aspose.Email](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

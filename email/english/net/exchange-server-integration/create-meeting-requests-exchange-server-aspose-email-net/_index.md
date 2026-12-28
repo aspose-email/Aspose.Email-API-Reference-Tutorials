@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Create and Send Meeting Requests via Exchange Server Using Aspose.Email for .NET
 
 In today's fast-paced business environment, efficient communication is crucial. Managing meetings through an Exchange server can streamline your workflow significantly. This tutorial will guide you on how to connect to an Exchange server using the WebDAV protocol and create/send meeting requests using Aspose.Email for .NET.
@@ -213,11 +208,3 @@ We encourage you to try implementing this solution in your projects and see how 
 - [Support](https://forum.aspose.com/c/email/10)
 
 With these resources, you can explore more and implement Aspose.Email's capabilities in your projects. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

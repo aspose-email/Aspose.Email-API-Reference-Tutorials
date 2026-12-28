@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Récupération des notifications d'état de livraison avec C#
-
 
 Dans le monde effréné de la communication par e-mail, il est crucial de garantir la bonne distribution de vos e-mails. Pour suivre l'état de distribution de vos e-mails, utilisez Aspose.Email pour C#. Dans ce guide complet, nous vous expliquerons comment récupérer les notifications d'état de distribution (DSN) en C# grâce à la puissante bibliothèque Aspose.Email.
 
@@ -54,7 +47,6 @@ var message = new MailMessage("sender@example.com", "recipient@example.com", "Su
 message.DeliveryNotificationOptions = DeliveryNotificationOptions.OnSuccess | DeliveryNotificationOptions.OnFailure;
 ```
 
-
 ## 8. Personnalisation de la gestion DSN
 
 Aspose.Email vous permet de personnaliser la gestion des DSN en fonction des besoins de votre application. Vous pouvez extraire des informations détaillées des DSN et prendre les mesures appropriées.
@@ -79,11 +71,3 @@ A5 : Visitez le [Documentation de l'API Aspose.Email pour C#](https://reference.
 ### 10. Conclusion
 
 Dans ce guide, nous avons découvert comment récupérer les notifications d'état de livraison en C# grâce à Aspose.Email. Suivre vos envois d'e-mails est essentiel pour une communication efficace, et Aspose.Email simplifie ce processus.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

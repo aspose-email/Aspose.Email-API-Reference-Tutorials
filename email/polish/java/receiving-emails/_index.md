@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Odbieranie wiadomości e-mail za pomocą Aspose.Email dla Java
-
 
 ## Bezproblemowe odbieranie wiadomości e-mail
 
@@ -37,11 +30,3 @@ Już dziś opanuj sztukę odbierania wiadomości e-mail w języku Java dzięki s
 Dowiedz się, jak korzystać z protokołu IMAP w Aspose.Email for Java, aby efektywnie zarządzać komunikacją e-mail.
 ### [Obsługa załączników e-mail w Aspose.Email](./handling-email-attachments/)
 Naucz się obsługiwać załączniki e-mail w Aspose.Email for Java. Przewodnik krok po kroku z kodem źródłowym i FAQ dla wydajnego zarządzania załącznikami e-mail.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

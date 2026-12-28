@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak extrahovat hlasovací tlačítka z MapiMessage pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -197,11 +192,3 @@ A: Ano, podporu můžete získat prostřednictvím jejich fór nebo kontaktovat 
 - **Podpora**: [Fórum podpory e-mailů Aspose](https://forum.aspose.com/c/email/10)
 
 Využitím těchto zdrojů budete mít vše, co potřebujete k zvládnutí Aspose.Email pro .NET a ke zlepšení vašich pracovních postupů pro zpracování e-mailů. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

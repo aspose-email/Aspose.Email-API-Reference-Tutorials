@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare i file PST di Outlook con Aspose.Email per .NET
 
 ## Introduzione
@@ -204,11 +199,3 @@ A5: Aspose.Email supporta sia i file PST ANSI che Unicode, ma se riscontri probl
 - **Prova gratuita:** [Prova gratuita di Aspose Email](https://releases.aspose.com/email/net/)
 - **Licenza temporanea:** [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum Aspose - Supporto e discussioni della community](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

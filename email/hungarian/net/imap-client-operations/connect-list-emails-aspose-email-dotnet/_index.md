@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailek összekapcsolása és listázása az Aspose.Email for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -153,11 +148,3 @@ Ez az útmutató a Microsoft Exchange Serverhez való csatlakozást és a beérk
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Kezdje el az e-mail-kezelés automatizálását .NET alkalmazásokban még ma az Aspose.Email hatékony könyvtárának kihasználásával!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

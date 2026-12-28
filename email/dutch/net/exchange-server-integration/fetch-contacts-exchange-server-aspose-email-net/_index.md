@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Contacten ophalen van Exchange Server met Aspose.Email voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -162,11 +157,3 @@ Klaar om verder te gaan? Bekijk de officiële documentatie om dieper in te gaan 
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Zet de volgende stap in uw reis met Aspose.Email voor .NET en ontdek vandaag nog nieuwe mogelijkheden op het gebied van e-mailbeheer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

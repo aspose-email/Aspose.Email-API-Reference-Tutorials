@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst zprávy z webové služby Exchange pomocí Aspose.Email .NET
 
 ## Zavedení
@@ -201,11 +196,3 @@ Díky tomuto tutoriálu jste se naučili, jak se efektivně připojit k serveru 
 - **Fórum podpory:** [Podpora e-mailem od Aspose](https://forum.aspose.com/c/email/10)
 
 Dodržováním tohoto návodu byste nyní měli být vybaveni k implementaci robustního řešení pro načítání zpráv ze serveru Exchange pomocí Aspose.Email v .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

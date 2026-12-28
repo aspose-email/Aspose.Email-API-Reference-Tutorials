@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak połączyć się z serwerem Exchange i wykonać zapytanie za pomocą Aspose.Email dla .NET
 
 Witamy w naszym kompleksowym przewodniku na temat łączenia się z Exchange Web Service (EWS) przy użyciu Aspose.Email dla .NET. Ten samouczek jest idealny dla deweloperów, którzy chcą zautomatyzować zadania związane z pocztą e-mail lub administratorów systemów, którzy chcą zwiększyć możliwości serwera.
@@ -184,11 +179,3 @@ Aby kontynuować swoją podróż z Aspose.Email, zapoznaj się z innymi funkcjam
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 
 Mamy nadzieję, że ten przewodnik był pomocny. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

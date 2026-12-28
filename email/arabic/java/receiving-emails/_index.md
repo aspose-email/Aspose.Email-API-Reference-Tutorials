@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استلام رسائل البريد الإلكتروني باستخدام Aspose.Email لـ Java
-
 
 ## تلقي رسائل البريد الإلكتروني بسهولة
 
@@ -37,11 +30,3 @@
 تعرف على كيفية العمل مع بروتوكول IMAP في Aspose.Email لـ Java لإدارة اتصالات البريد الإلكتروني الخاصة بك بكفاءة.
 ### [التعامل مع مرفقات البريد الإلكتروني في Aspose.Email](./handling-email-attachments/)
 تعلم كيفية التعامل مع مرفقات البريد الإلكتروني باستخدام Aspose.Email لجافا. دليل خطوة بخطوة مع الكود المصدري والأسئلة الشائعة لإدارة مرفقات البريد الإلكتروني بكفاءة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

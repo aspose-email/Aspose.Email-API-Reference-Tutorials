@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando lembretes de tarefas MAPI com Aspose.Email para .NET: um guia completo
 
 ## Introdução
@@ -139,11 +134,3 @@ Para mais informações e recursos, visite:
 - **Apoiar**: [Fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Embarque hoje mesmo em sua jornada para aprimorar o gerenciamento de tarefas com o Aspose.Email para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

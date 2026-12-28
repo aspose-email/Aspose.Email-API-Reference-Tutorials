@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment se connecter et lire les configurations des services Web Exchange à l'aide d'Aspose.Email pour .NET
 
 ## Introduction
@@ -196,11 +191,3 @@ En suivant ce guide, vous avez appris à vous connecter aux services Web Microso
 - **Achat**: Achetez une licence pour toutes les fonctionnalités sur leur [page d'achat](https://purchase.aspose.com/buy)
 - **Essai gratuit**: Commencez à expérimenter avec un essai gratuit disponible sur [Téléchargements d'Aspose](https://releases.aspose.com/email/net/)
 - **Licence temporaire**Obtenez-en un pour des tests plus approfondis sur le site Web d'Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

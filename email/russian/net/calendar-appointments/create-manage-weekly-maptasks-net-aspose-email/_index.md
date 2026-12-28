@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать еженедельно повторяющиеся MapiTasks в .NET с помощью Aspose.Email
 
 ## Введение
@@ -190,11 +185,3 @@ A: MapiTask представляет собой задачу Outlook со сво
 
 **В: Могу ли я дополнительно настроить шаблоны повторения?**
 A: Да, вы можете использовать различные типы повторения, например, ежедневно или ежемесячно, настроив `PatternType` собственность `MapiCalendarRecurrencePattern`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

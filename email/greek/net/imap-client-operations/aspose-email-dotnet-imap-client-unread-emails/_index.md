@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Email .NET: Αποτελεσματική ανάκτηση μη αναγνωσμένων μηνυμάτων ηλεκτρονικού ταχυδρομείου μέσω IMAP
 
 ## Εισαγωγή
@@ -205,11 +200,3 @@ imapClient.SecurityOptions = SecurityOptions.SSLImplicit;
 
 4. **Είναι δυνατή η λήψη συνημμένων με το Aspose.Email .NET;**
    - Απολύτως! Μπορείτε να ανακτήσετε και να αποθηκεύσετε συνημμένα ηλεκτρονικού ταχυδρομείου χρησιμοποιώντας το API του Aspose.Email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

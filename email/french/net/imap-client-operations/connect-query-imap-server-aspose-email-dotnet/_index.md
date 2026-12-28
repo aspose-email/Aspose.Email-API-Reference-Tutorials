@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Connexion et interrogation d'un serveur IMAP avec Aspose.Email pour .NET
 
 ## Introduction
@@ -238,11 +233,3 @@ Nous vous encourageons à essayer de mettre en œuvre ces solutions dans vos pro
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
 
 En suivant ce tutoriel, vous serez prêt à intégrer les fonctionnalités IMAP à vos applications .NET avec Aspose.Email. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

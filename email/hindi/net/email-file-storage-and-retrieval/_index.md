@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कुशल ईमेल फ़ाइल संग्रहण और पुनर्प्राप्ति
-
 
 ## परिचय
 
@@ -35,11 +28,3 @@
 .NET के लिए C# और Aspose.Email का उपयोग करके NSF संग्रहण संदेशों को पढ़ना सीखें। कोड उदाहरणों के साथ चरण-दर-चरण मार्गदर्शिका।
 ### [C# के साथ Zimbra TGZ स्टोरेज से संदेश सहेजना](./saving-messages-from-zimbra-tgz-storage-with-csharp/)
 जानें कि .NET के लिए Aspose.Email का उपयोग करके Zimbra TGZ ईमेल कैसे निकालें। कुशल ईमेल प्रबंधन के लिए स्रोत कोड के साथ चरण-दर-चरण मार्गदर्शिका।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

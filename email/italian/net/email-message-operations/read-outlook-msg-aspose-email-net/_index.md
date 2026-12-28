@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come leggere i file .msg di Outlook utilizzando Aspose.Email per .NET: una guida completa
 
 ## Introduzione
@@ -151,11 +146,3 @@ Pronto a iniziare? Prova i passaggi di questa guida e scopri come Aspose.Email t
 - **Licenza temporanea**: Richiedilo [Qui](https://purchase.aspose.com/temporary-license/)
 
 Non esitate a contattare il forum di supporto in caso di problemi. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

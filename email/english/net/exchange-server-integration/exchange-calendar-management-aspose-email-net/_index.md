@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Calendar Management with Aspose.Email .NET: A Comprehensive Guide
 
 Efficiently managing your calendar in a business setting is crucial, especially when leveraging tools like Microsoft's Exchange Server. This guide walks you through using the Aspose.Email .NET library to seamlessly manage calendar appointments on an Exchange server.
@@ -162,11 +157,3 @@ A: Yes, Aspose.Email supports creating and managing recurring appointments. Refe
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
 
 Dive into the world of calendar management with Aspose.Email for .NET, and streamline your business processes today!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

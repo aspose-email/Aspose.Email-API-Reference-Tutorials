@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Identificación de mensajes TNEF con código C#
-
 
 Aspose.Email para .NET es una potente biblioteca que ofrece compatibilidad completa con diversos formatos y protocolos de correo electrónico en C#. En esta guía paso a paso, exploraremos cómo identificar mensajes TNEF (Transport Neutral Encapsulation Format) mediante código C# y la biblioteca Aspose.Email. TNEF es un formato de correo electrónico propietario que utiliza Microsoft Outlook para encapsular texto enriquecido y archivos adjuntos en los mensajes.
 
@@ -56,7 +49,6 @@ else
 }
 ```
 
-
 ## Manejo de archivos adjuntos dentro de mensajes TNEF
 
 Los mensajes TNEF suelen contener archivos adjuntos. Para extraerlos y guardarlos, puede usar el siguiente código:
@@ -94,7 +86,6 @@ if (message.IsTnef)
 
 En esta guía, hemos explorado cómo identificar mensajes TNEF usando código C# y la biblioteca Aspose.Email para .NET. Hemos aprendido a cargar mensajes de correo electrónico, determinar si son mensajes TNEF, extraer texto y archivos adjuntos, e incluso convertir TNEF a formatos estándar. Siguiendo estos pasos, podrá trabajar eficazmente con mensajes TNEF y garantizar la compatibilidad entre diferentes clientes de correo electrónico.
 
-
 ## Preguntas frecuentes
 
 ### ¿Cómo puedo instalar la biblioteca Aspose.Email para .NET?
@@ -112,11 +103,3 @@ Sí, puede encontrar documentación detallada y ejemplos de código sobre cómo 
 ### ¿Puede Aspose.Email gestionar el procesamiento de correo electrónico en diferentes plataformas?
 
 Por supuesto, Aspose.Email es una biblioteca multiplataforma que se puede utilizar para desarrollar aplicaciones en varias plataformas, incluidas Windows, macOS y Linux.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET'te Ustalaşma: Exchange Server Konuşmalarını Bağlama ve Yönetme
 
 ## giriiş
@@ -160,11 +155,3 @@ Bu eğitimde, bir Exchange sunucusuna bağlanmak ve e-posta konuşmalarınızı 
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu eğitimle artık Aspose.Email for .NET kullanarak e-posta yönetim sürecinizi geliştirmek için donanımlısınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

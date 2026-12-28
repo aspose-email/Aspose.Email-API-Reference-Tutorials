@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email ile Dağıtım Listesi Oluşturun
 
 ## giriiş
@@ -156,11 +151,3 @@ Artık Aspose.Email for Java kullanarak bir dağıtım listesinin nasıl oluştu
 - **Satın almak**: Ticari kullanım için tam lisans satın almayı düşünün [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme ve Geçici Lisans**:İlgili bağlantılardan edinebileceğiniz ücretsiz veya geçici lisansla deneyin.
 - **Destek**: Topluluğa katılın ve destek alın [Aspose Forum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

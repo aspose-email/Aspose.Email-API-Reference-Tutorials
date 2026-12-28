@@ -82,10 +82,6 @@ url: /id/java/email-message-operations/master-email-management-aspose-email-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kelola email secara master dengan Aspose.Email untuk Java pada Server Exchange
 
 Dalam lingkungan perusahaan modern, **exchange web services java** adalah tulang punggung untuk akses programatik ke Microsoft Exchange. Menggunakan Aspose.Email untuk Java memungkinkan Anda melewati panggilan SOAP mentah, memberikan API yang bersih dan tipe‑aman untuk mengotomatisasi operasi kotak surat seperti membuat, menambahkan, dan mengambil pesan.
@@ -275,11 +271,3 @@ Dengan mengikuti panduan ini, Anda sekarang tahu **how to use exchange web servi
 - [Cara Menghubungkan ke Server Exchange menggunakan Aspose.Email di Java: Panduan Langkah demi Langkah](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Menghubungkan dan Mendaftar Pesan Exchange secara Efisien dengan Aspose.Email untuk Java: Panduan Komprehensif](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Cara Mengunduh Email dari Server Exchange Menggunakan Aspose.Email Java](/email/java/exchange-server-integration/aspose-email-java-exchange-server-download/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

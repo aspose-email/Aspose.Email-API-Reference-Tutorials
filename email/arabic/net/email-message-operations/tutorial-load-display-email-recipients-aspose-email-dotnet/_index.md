@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحميل وعرض مستلمي البريد الإلكتروني باستخدام Aspose.Email لـ .NET
 ## مقدمة
 في عالمنا الرقمي اليوم، تُعدّ إدارة بيانات البريد الإلكتروني بفعالية أمرًا بالغ الأهمية للشركات والمطورين. سواء كنت تُطوّر أداة داخلية أو تُؤتمت سير عمل البريد الإلكتروني، فإن استخراج معلومات المستلمين وعرضها من رسائل البريد الإلكتروني يُعزز الإنتاجية. سيُرشدك هذا الدليل الشامل إلى كيفية استخدام Aspose.Email لـ .NET لتحميل رسالة بريد إلكتروني وعرض تفاصيل المستلمين.
@@ -131,11 +126,3 @@ foreach (MapiRecipient recip in message.Recipients)
 - **رخصة مؤقتة**: [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **منتدى الدعم**: [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
 نأمل أن يكون هذا الدليل مفيدًا في توضيح كيفية استخدام Aspose.Email لـ .NET لإدارة معلومات مستلمي البريد الإلكتروني. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

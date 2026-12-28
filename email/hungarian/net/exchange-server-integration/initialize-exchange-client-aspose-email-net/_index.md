@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ExchangeClient inicializálása az Aspose.Email for .NET segítségével: Teljes körű útmutató
 
 ## Bevezetés
@@ -178,11 +173,3 @@ Készen állsz arra, hogy alkalmazása e-mail képességeit a következő szintr
 - **Vásárlás**: Fontolja meg a teljes funkcionalitás eléréséhez szükséges licenc megvásárlását a következő címen: [Vásárlás](https://purchase.aspose.com/buy).
 - **Ingyenes próbaverzió és ideiglenes licenc**: Tesztelje a funkciókat a következővel: [Ingyenes próbaverzió](https://releases.aspose.com/email/net/) vagy ideiglenes jogosítványt szerezzen.
 - **Támogatás**Segítségre van szüksége? Látogassa meg a [Aspose Fórum](https://forum)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

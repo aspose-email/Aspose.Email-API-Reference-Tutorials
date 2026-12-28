@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen und speichern Sie ein Outlook-Kalenderereignis mit Erinnerung mithilfe von Aspose.Email für .NET
 
 ## Einführung
@@ -166,11 +161,3 @@ Sind Sie bereit, Ihre Kalenderverwaltungsfähigkeiten auf die nächste Stufe zu 
 - [Unterstützung](https://forum.aspose.com/c/email/10)
 
 Begeben Sie sich noch heute mit Aspose.Email für .NET auf die Reise zu einer effizienten Kalenderverwaltung!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 指南 - 將電子郵件儲存為 MHTML 文件
-
 
 ## 將電子郵件儲存為 MHTML 檔案簡介
 
@@ -113,11 +106,3 @@ MHTML 檔案還可以保留電子郵件元數據，確保電子郵件的真實�
 ### 使用 Aspose.Email for .NET 是否需要支付授權費用？
 
 是的，Aspose.Email 是一個商業庫。您可以在 [Aspose.Email網站](https://www。aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

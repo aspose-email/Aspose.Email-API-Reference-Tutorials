@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Memuat dan Menyimpan Kontak Secara Efisien dengan Aspose.Email .NET
 
 ## Perkenalan
@@ -159,11 +154,3 @@ Sebagai langkah selanjutnya, pertimbangkan untuk menjelajahi lebih banyak fitur 
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Mulailah menjelajahi fitur-fitur tangguh Aspose.Email untuk .NET dan lihat bagaimana ia dapat mengubah proses manajemen kontak Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

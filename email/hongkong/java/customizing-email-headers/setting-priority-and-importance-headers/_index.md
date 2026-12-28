@@ -37,12 +37,6 @@ url: /zh-hant/java/customizing-email-headers/setting-priority-and-importance-hea
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Email 設定優先順序與重要性標頭
 
 在本完整教學中，**您將學會如何在 Java 電子郵件訊息中設定優先順序**與重要性標頭。無論是需要**發送高優先級郵件**以應對時間緊迫的商業提案，或只是想將訊息標示為重要，以下步驟將帶您從專案設定一路到最終發送訊息的完整流程。
@@ -158,12 +152,3 @@ A: 使用 `mailMessage.getAttachments().add(new Attachment("filePath"))`。此�
 - [精通 Aspose.Email Java：自訂郵件標頭與 SMTP 發送完整指南](/email/java/message-formatting-customization/customize-email-headers-java-aspose-email/)  
 - [掌握 Aspose.Email Java：設定自訂郵件標頭並使用 SMTP 發送](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)  
 - [Aspose.Email for Java：透過 SMTP 建立與發送郵件的完整指南](/email/java/smtp-client-operations/aspose-email-java-create-send-emails/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Eğitim: Aspose.Email Kullanarak .NET'te Outlook Şablon Dosyası Nasıl Yüklenir
 
 ## giriiş
@@ -148,11 +143,3 @@ Uygulamanızın yeteneklerini genişletmek için Aspose.Email for .NET'in diğer
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Bu bilgiyle artık Aspose.Email kullanarak .NET uygulamalarınızda Outlook şablonlarını verimli bir şekilde yüklemek ve yönetmek için donanımlısınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Διαχείριση πληροφοριών γραμματοκιβωτίου EWS με το Aspose.Email για Java
 
 ## Εισαγωγή
@@ -151,11 +146,3 @@ System.out.println("Drafts URI: " + draftsUri);
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
 
 Ακολουθώντας αυτόν τον οδηγό, θα είστε πλήρως εξοπλισμένοι για να αξιοποιήσετε τη δύναμη του Aspose.Email για Java στη διαχείριση και αυτοματοποίηση των ροών εργασίας του email σας αποτελεσματικά. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

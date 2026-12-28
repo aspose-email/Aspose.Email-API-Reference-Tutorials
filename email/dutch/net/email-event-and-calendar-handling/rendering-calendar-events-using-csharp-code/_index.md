@@ -7,15 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kalendergebeurtenissen weergeven met C#-code
-
-
 
 In het digitale tijdperk van vandaag is het efficiënt beheren van agenda-afspraken cruciaal voor zowel bedrijven als particulieren. Aspose.Email voor .NET biedt een krachtige set tools om met agenda-afspraken te werken en uw planning optimaal te benutten. In deze stapsgewijze handleiding leiden we u door het proces van het renderen van agenda-afspraken met behulp van C#-code met Aspose.Email voor .NET.
 
@@ -98,11 +90,3 @@ Nu kunt u de kracht van Aspose.Email voor .NET benutten om agenda-evenementen na
    Ja, Aspose.Email biedt een breed scala aan functies voor e-mailbeheer, waaronder het verzenden, ontvangen en verwerken van e-mails.
 
 Voel je vrij om de [Aspose.Email API-documentatie](https://reference.aspose.com/email/net/) voor meer details en geavanceerde gebruiksscenario's. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

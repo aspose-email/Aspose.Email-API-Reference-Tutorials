@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So senden Sie E-Mails mit Zustellbenachrichtigungen mit Aspose.Email .NET
 
 ## Einführung
@@ -192,11 +187,3 @@ A5: Innerhalb der Bibliothek gibt es keine inhärente Beschränkung, beachten Si
 - **Unterstützung**: [Aspose E-Mail-Forum](https://forum.aspose.com/c/email/10)
 
 Wir hoffen, dieses Tutorial war hilfreich für Sie. Viel Spaß beim Programmieren und entdecken Sie die weiteren Funktionen von Aspose.Email .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

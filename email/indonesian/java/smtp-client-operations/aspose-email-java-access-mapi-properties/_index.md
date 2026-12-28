@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Otomatisasi Email Utama: Mengakses dan Memanipulasi Properti Outlook MAPI menggunakan Aspose.Email Java
 
 ## Perkenalan
@@ -204,11 +199,3 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara mengakses dan memanip
    - Aspose.Email terutama berfokus pada berkas Microsoft Outlook MSG.
 5. **Bagaimana saya dapat mengintegrasikan ini ke dalam sistem yang ada?**
    - Gunakan API untuk terhubung dengan CRM atau platform lain, memanfaatkan kemampuan integrasi Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

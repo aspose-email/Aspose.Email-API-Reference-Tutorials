@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementieren und speichern Sie täglich wiederkehrende MapiTasks mit Aspose.Email in .NET
 
 ## Einführung
@@ -213,11 +208,3 @@ A4: Absolut. Sie können die `Recurrence` Eigenschaft einer vorhandenen MapiTask
 
 **F5: Wie stelle ich die Kompatibilität zwischen verschiedenen .NET-Umgebungen sicher?**
 A5: Testen Sie Ihre Implementierung in jeder Zielumgebung und verwenden Sie bei Bedarf die bedingte Kompilierung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

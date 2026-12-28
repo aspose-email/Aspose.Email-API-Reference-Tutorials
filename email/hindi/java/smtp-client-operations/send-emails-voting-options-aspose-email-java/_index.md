@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Email को कैसे लागू करें: वोटिंग विकल्पों के साथ ईमेल भेजना
 
 आज की तेज़ गति वाली डिजिटल दुनिया में, कुशल संचार महत्वपूर्ण है - खासकर जब इसमें निर्णय लेने की प्रक्रियाओं में कई हितधारक शामिल होते हैं। ईमेल वोटिंग जल्दी से प्रतिक्रिया एकत्र करके परियोजना प्रबंधन को सुव्यवस्थित कर सकती है। यह ट्यूटोरियल आपको वोटिंग विकल्पों के साथ ईमेल भेजने के लिए जावा के लिए Aspose.Email का उपयोग करने के बारे में मार्गदर्शन करेगा, जो आपकी संचार रणनीति को महत्वपूर्ण रूप से बढ़ाएगा।
@@ -195,11 +190,3 @@ A4: अपनी ईमेल सर्वर सेटिंग जांचे
 - **मुफ्त परीक्षण**: [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/email/java/)
 - **अस्थायी लाइसेंस**: [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहयता मंच**: [Aspose समर्थन](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

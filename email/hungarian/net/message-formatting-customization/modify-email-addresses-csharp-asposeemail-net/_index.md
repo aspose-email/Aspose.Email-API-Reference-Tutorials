@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan módosíthatjuk az e-mail címeket C#-ban az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -166,11 +161,3 @@ A továbblépéshez fedezze fel az Aspose.Email további funkcióit, például a
 - **Támogatás**Kérdések esetén látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/email/10)
 
 Reméljük, hogy ez az oktatóanyag segített elkezdeni az Aspose.Email for .NET használatát. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

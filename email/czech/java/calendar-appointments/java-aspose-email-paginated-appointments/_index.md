@@ -88,11 +88,6 @@ url: /cs/java/calendar-appointments/java-aspose-email-paginated-appointments/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak stránkovat schůzky v Javě s Aspose.Email
 
 ## Úvod
@@ -353,11 +348,3 @@ while (!pagedAppointmentCol.getLastPage()) {
 - [Stránkování podadresářů Exchange pomocí Aspose.Email Java: Efektivní průvodce](/email/java/exchange-server-integration/paginate-exchange-subfolders-aspose-email-java/)
 - [Správa schůzek Exchange s Aspose.Email pro Javu: Komplexní průvodce](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
 - [Vytvoření Exchange kalendáře v Javě s Aspose.Email – Kompletní průvodce](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

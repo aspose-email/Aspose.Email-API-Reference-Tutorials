@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email ile .NET'te E-postaları Yüklerken Gömülü Mesaj Biçimleri Nasıl Korunur
 
 ## giriiş
@@ -145,11 +140,3 @@ Daha derinlere dalmaya hazır mısınız? Bu çözümü projelerinize uygulayın
 - **Ücretsiz Deneme**: Aspose.Email'i ücretsiz deneme sürümüyle indirerek test sürüşü yapın [Burada](https://releases.aspose.com/email/net/).
 - **Geçici Lisans**: Tüm özellikleri keşfetmek için geçici bir lisans talep edin [Burada](https://purchase.aspose.com/temporary-license/).
 - **Destek**Herhangi bir soru veya sorun için şu adresi ziyaret edin: [destek forumu](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

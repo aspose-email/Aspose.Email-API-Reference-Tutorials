@@ -68,11 +68,6 @@ url: /ja/java/calendar-appointments/master-appointment-management-aspose-email-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java で予約管理をマスターする：EWS API 統合の包括的ガイド
 
 ## はじめに
@@ -274,12 +269,3 @@ A: もちろんです。エンタープライズ環境向けに設計されて�
 - [Aspose.Email を使用した Exchange カレンダー Java の作成 – 完全ガイド](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
 - [Aspose.Email for Java でカレンダーアイテムの作成と保存をマスターする](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [Aspose.Email for Java でカレンダー共有招待を作成する](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

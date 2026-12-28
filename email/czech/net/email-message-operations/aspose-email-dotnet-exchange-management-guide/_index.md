@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí správy e-mailů na Exchange s Aspose.Email .NET
 
 ## Zavedení
@@ -151,11 +146,3 @@ Jste připraveni udělat další krok? Implementujte tyto strategie ve svých pr
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/email/net/)
 
 S těmito zdroji na dosah ruky jste dobře vybaveni k využití plného potenciálu Aspose.Email pro .NET při správě e-mailů na serverech Exchange. Přeji vám šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

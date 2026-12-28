@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hämta säkert e-postmeddelanden med .NET IMAP-klient med Aspose.Email
 
 ## Introduktion
@@ -170,11 +165,3 @@ Nästa steg: Experimentera genom att integrera IMAP-klientinställningarna i din
 - [Supportforum](https://forum.aspose.com/c/email/10)
 
 Omfamna kraften i Aspose.Email för .NET och revolutionera hur du hanterar e-postkommunikation i dina applikationer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Behoud originele grenzen in e-mailbijlagen met Aspose.Email voor .NET
 
 ## Invoering
@@ -150,11 +145,3 @@ A: Controleer of uw licentiebestand correct is geplaatst en geïnitialiseerd in 
 - **Gratis proefperiode**: [Start een gratis proefperiode](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie verkrijgen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose E-mail Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

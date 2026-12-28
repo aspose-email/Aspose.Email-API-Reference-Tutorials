@@ -74,10 +74,6 @@ url: /sv/java/advanced-email-attachments/extracting-attachments-from-email-messa
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hur man sparar e‑postbilagor med Aspose Email för Java
 
 När du behöver **spara e‑postbilagor** från MSG‑ eller EML‑filer gör Aspose Email för Java uppgiften enkel. I den här **Aspose e‑posthandledningen** går vi igenom allt du behöver veta för att **extrahera och spara e‑postbilagor** från en MSG‑ eller EML‑fil, steg för steg. I slutet av guiden har du ett färdigt Java‑program som hämtar varje bilaga från ett meddelande och sparar den till disk.
@@ -180,11 +176,3 @@ Att spara e‑postbilagor är en vanlig uppgift i e‑postbearbetningsapplikatio
 - [Extrahera e‑postbilagor Java med Aspose.Email – Komplett guide](/email/java/attachments-handling/)
 - [Extrahera inline‑bilagor i Msg‑filer Java Aspose Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Aspose Email Java Master Msg‑bilagor Parsing](/email/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

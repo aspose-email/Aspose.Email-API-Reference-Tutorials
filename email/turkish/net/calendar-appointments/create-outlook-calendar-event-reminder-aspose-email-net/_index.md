@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Hatırlatıcılı Outlook Takvim Etkinliği Nasıl Oluşturulur ve Kaydedilir
 
 ## giriiş
@@ -166,11 +161,3 @@ Takvim yönetimi becerilerinizi bir üst seviyeye taşımaya hazır mısınız? 
 - [Destek](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET ile bugün etkili takvim yönetimi yolculuğunuza başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

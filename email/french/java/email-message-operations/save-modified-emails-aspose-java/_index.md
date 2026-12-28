@@ -49,10 +49,6 @@ tags:
 title: Enregistrement groupé d'e-mails avec Aspose.Email for Java
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Enregistrement groupé d'e-mails avec Aspose.Email pour Java
 
 Dans ce guide, vous découvrirez comment **enregistrer en lot des e-mails** et modifier leur contenu en utilisant Aspose.Email pour Java. Que vous ayez besoin d'archiver des milliers de messages, de renommer les sujets ou de convertir des fichiers EML, les étapes ci‑dessous couvrent tout — de la licence à l'intégration Maven en passant par l'enregistrement aux formats MSG ou EML.
@@ -176,10 +172,3 @@ R : Parcourez une liste de chemins de fichiers, chargez chaque message, appliq
 - [Comment enregistrer les messages Exchange en EML et MSG avec Aspose.Email pour Java](/email/java/exchange-server-integration/save-exchange-messages-aspose-email-java/)
 - [Comment enregistrer des e‑mails MSG avec Aspose.Email pour Java](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
 - [Convertir EML en MSG avec Aspose.Email pour Java – Guide étape par étape](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

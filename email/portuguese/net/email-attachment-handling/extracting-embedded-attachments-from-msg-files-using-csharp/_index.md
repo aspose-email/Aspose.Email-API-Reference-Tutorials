@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraindo anexos incorporados de arquivos MSG usando C#
-
 
 ## Introdução aos anexos incorporados
 
@@ -111,11 +104,3 @@ Sim, Aspose.Email é uma biblioteca comercial. Você pode encontrar informaçõe
 ### Onde posso encontrar mais exemplos e documentação?
 
 Você pode encontrar exemplos detalhados e documentação sobre o uso do Aspose.Email para .NET no [documentação](https://reference.aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Xác thực và xác minh Email
-
 
 ## Giới thiệu
 
@@ -31,11 +24,3 @@ Hướng dẫn xác minh email tập trung vào việc cho phép các nhà phát
 ## Hướng dẫn xác thực và xác minh email
 ### [Kỹ thuật xác thực email trong mã C#](./email-validation-techniques-in-csharp-code/)
 Tìm hiểu cách xác thực địa chỉ email hiệu quả trong C# bằng Aspose.Email cho .NET. Hướng dẫn từng bước có cung cấp mã nguồn. Nâng cao độ chính xác của dữ liệu và trải nghiệm người dùng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

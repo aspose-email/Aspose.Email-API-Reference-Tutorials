@@ -37,12 +37,6 @@ url: /ar/java/customizing-email-headers/setting-priority-and-importance-headers/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية تعيين رؤوس الأولوية والأهمية باستخدام Aspose.Email
 
 في هذا الدرس الشامل، **ستتعلم كيفية تعيين الأولوية** ورؤوس الأهمية في رسائل البريد الإلكتروني Java الخاصة بك باستخدام Aspose.Email. سواء كنت بحاجة إلى **إرسال بريد إلكتروني عالي الأولوية** للمقترحات التجارية ذات الوقت الحرج أو ترغب ببساطة في وضع علامة على رسالة كأهمية، فإن الخطوات أدناه ستقودك عبر العملية بالكامل — من إعداد المشروع إلى إرسال الرسالة النهائية.
@@ -158,11 +152,3 @@ client.send(message);
 - [إتقان تخصيص رؤوس البريد الإلكتروني في Java باستخدام Aspose.Email: دليل كامل](/email/java/message-formatting-customization/customize-email-headers-java-aspose-email/)
 - [إتقان Aspose.Email Java: تعيين رؤوس بريد إلكتروني مخصصة وإرسال رسائل باستخدام SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [Aspose.Email for Java: دليل شامل لإنشاء وإرسال رسائل البريد عبر SMTP](/email/java/smtp-client-operations/aspose-email-java-create-send-emails/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

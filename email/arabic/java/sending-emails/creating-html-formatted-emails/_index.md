@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إنشاء رسائل بريد إلكتروني بتنسيق HTML باستخدام Aspose.Email
-
 
 ## مقدمة
 
@@ -128,13 +121,3 @@ public class HTMLFormattedEmail {
 يوفر Aspose.Email لجافا ميزاتٍ لمعالجة إشعارات حالة تسليم البريد الإلكتروني (DSNs) وتتبع تسليمه. يمكنك تطبيق منطقٍ لتتبع عمليات فتح البريد الإلكتروني، وارتداداته، وغيرها من الأحداث المتعلقة بالتسليم.
 ### أين يمكنني العثور على موارد ووثائق إضافية لـ Aspose.Email لـ Java؟
 يمكنك العثور على وثائق شاملة ودروس تعليمية وأمثلة على صفحة وثائق واجهة برمجة تطبيقات Aspose.Email لـ Java: [توثيق واجهة برمجة تطبيقات Aspose.Email لـ Java](https://reference.aspose.com/email/java/)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

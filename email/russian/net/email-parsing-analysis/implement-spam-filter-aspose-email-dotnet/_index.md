@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Реализация байесовского спам-фильтра с использованием Aspose.Email .NET: пошаговое руководство
 
 ## Введение
@@ -221,11 +216,3 @@ Aspose.Email для .NET — мощная библиотека, предназн
 
 **В5: Как часто следует обновлять базу данных спам-фильтра?**
 Регулярные обновления гарантируют адаптацию фильтра к новым типам спама, сохраняя его эффективность с течением времени.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

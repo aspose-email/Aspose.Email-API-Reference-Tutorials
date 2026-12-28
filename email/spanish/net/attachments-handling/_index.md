@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriales de gestión de archivos adjuntos de correo electrónico para Aspose.Email Java
 
 Nuestros tutoriales de gestión de archivos adjuntos ofrecen una guía detallada para trabajar con archivos adjuntos de correo electrónico en Java. Siga estas guías prácticas para aprender a añadir, extraer, eliminar y guardar archivos adjuntos de diversos formatos de mensaje, trabajar con archivos adjuntos en línea y regulares, gestionar objetos incrustados e implementar operaciones avanzadas con archivos adjuntos. Estos tutoriales incluyen ejemplos completos de código Java para escenarios comunes de archivos adjuntos, lo que le ayudará a crear aplicaciones que gestionen eficazmente los archivos adjuntos de correo electrónico.
@@ -93,11 +88,3 @@ Aprenda a conservar archivos adjuntos TNEF al guardar correos electrónicos como
 - [Foro de Aspose.Email](https://forum.aspose.com/c/email)
 - [Soporte gratuito](https://forum.aspose.com/)
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

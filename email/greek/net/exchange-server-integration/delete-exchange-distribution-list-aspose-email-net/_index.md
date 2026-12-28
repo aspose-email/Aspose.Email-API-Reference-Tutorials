@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Διαγραφή λιστών διανομής Exchange με το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -162,11 +157,3 @@ client.Dispose();
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
 
 Εξερευνήστε αυτούς τους πόρους για πιο λεπτομερείς πληροφορίες και υποστήριξη σχετικά με τη χρήση **Aspose.Email .NET** αποτελεσματικά.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

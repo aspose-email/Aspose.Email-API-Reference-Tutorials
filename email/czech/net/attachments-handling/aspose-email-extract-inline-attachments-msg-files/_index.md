@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak extrahovat vložené přílohy ze souborů MSG pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -179,11 +174,3 @@ A: Zvažte použití asynchronních metod a optimalizaci logiky zpracování sou
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
 
 Dodržováním tohoto tutoriálu jste odemkli výkonný nástroj pro správu e-mailových dat ve vašich .NET aplikacích. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

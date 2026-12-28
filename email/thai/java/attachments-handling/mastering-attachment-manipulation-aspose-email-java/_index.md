@@ -48,10 +48,6 @@ url: /th/java/attachments-handling/mastering-attachment-manipulation-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # แทรกและแทนที่ไฟล์แนบ MSG ด้วย Aspose.Email Java: คู่มือฉบับสมบูรณ์
 
 กระบวนการทำงานของอีเมลที่พึ่งพาไฟล์ Outlook *.MSG* มักต้องการการควบคุมแบบโปรแกรมต่อไฟล์แนบที่ฝังอยู่ ไม่ว่าคุณจะกำลังสร้างบริการจัดเก็บอัตโนมัติหรือเครื่องมือสร้างข้อความที่ขับเคลื่อนด้วยการปฏิบัติตามกฎ, **วิธีแทรกไฟล์แนบ** และ **วิธีแทนที่ไฟล์แนบ** เป็นทักษะที่สำคัญ บทแนะนำนี้จะแสดงให้คุณเห็นขั้นตอนต่อขั้นตอนว่าอย่างไรจึงจะเพิ่มไฟล์แนบใหม่และสลับไฟล์แนบที่มีอยู่ด้วย Aspose.Email for Java พร้อมเน้นสถานการณ์จริง, เคล็ดลับด้านประสิทธิภาพ, และข้อผิดพลาดทั่วไป
@@ -286,10 +282,3 @@ A: เยี่ยมชม [Aspose Support Forum](https://forum.aspose.com/c/em
 - [วิธีดึงไฟล์แนบจากไฟล์ msg ด้วย Aspose.Email for Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
 - [อัตโนมัติการสร้าง Outlook MSG ใน Java ด้วย Aspose.Email: คู่มือฉบับสมบูรณ์](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
 - [วิธีโหลดและแยกวิเคราะห์ไฟล์ Outlook MSG ด้วย Aspose.Email for Java: คู่มือฉบับสมบูรณ์](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

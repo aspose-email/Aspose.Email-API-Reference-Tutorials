@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Управление сообщениями Exchange с помощью Aspose.Email Java
 
 ## Как использовать Aspose.Email Java с API SAAJ для интеграции с Exchange Server
@@ -220,11 +215,3 @@ public class AutoDiscoverExample {
 Следуя этому руководству, вы узнали, как использовать Aspose.Email с API SAAJ для подключения к серверу Exchange и эффективного управления сообщениями. Экспериментируйте дальше, интегрируя эти методы в свои приложения или исследуя другие функции, предлагаемые Aspose.Email.
 
 **Следующие шаги**: Попробуйте расширить функциональность вашей интеграции для более сложных рабочих процессов и автоматизации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء جهة اتصال VCard وحفظها باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -208,11 +203,3 @@ contact.Save(YOUR_OUTPUT_DIRECTORY + "/V30.vcf", opt);
 
 5. **ماذا يجب أن أفعل إذا واجهت أخطاء أثناء الإعداد؟**
    - تأكد من تثبيت الإصدار الصحيح من .NET ومن إضافة Aspose.Email بشكل صحيح إلى تبعيات مشروعك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

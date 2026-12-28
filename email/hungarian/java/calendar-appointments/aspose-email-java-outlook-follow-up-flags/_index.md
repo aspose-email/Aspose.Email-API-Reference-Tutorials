@@ -88,11 +88,6 @@ url: /hu/java/calendar-appointments/aspose-email-java-outlook-follow-up-flags/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook jelző beállítása Java-ban az Aspose.Email for Java használatával
 
 ## Bevezetés
@@ -315,16 +310,8 @@ A: Iterálj a üzenetgyűjteményeden, és hívd a `FollowUpManager.clearFlag`�
 **Tesztelve:** Aspose.Email for Java 25.4 (JDK 16)  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó útmutatók
 
 - [Outlook kategóriák kezelése Aspose.Email for Java-val – átfogó útmutató](/email/java/calendar-appointments/manage-outlook-categories-aspose-email-java/)
 - [Outlook jegyzetek létrehozása Java-val az Aspose.Email segítségével – teljes útmutató](/email/java/calendar-appointments/create-customize-outlook-notes-aspose-email-java/)
 - [Feladatok létrehozása a Microsoft Exchange-ben Aspose.Email for Java-val: teljes útmutató](/email/java/exchange-server-integration/create-tasks-exchange-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

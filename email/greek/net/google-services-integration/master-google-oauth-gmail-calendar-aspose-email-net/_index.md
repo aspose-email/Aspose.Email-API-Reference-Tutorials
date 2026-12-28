@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με την ενσωμάτωση του Google OAuth και του Ημερολογίου Gmail με το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -181,11 +176,3 @@ finally
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Email για .NET σήμερα για να βελτιστοποιήσετε τις λειτουργίες email και ημερολογίου σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

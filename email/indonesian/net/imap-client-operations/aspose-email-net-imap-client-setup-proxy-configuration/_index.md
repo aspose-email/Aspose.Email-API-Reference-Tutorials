@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghubungkan dan Mengonfigurasi Klien IMAP Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -178,11 +173,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara terhubung ke server IM
 - Dokumentasi: [Dokumentasi Aspose Email .NET](https://reference.aspose.com/email/net/)
 - Unduh: [Unduhan Rilis Terbaru](https://releases.aspose.com/email/net/)
 - Pembelian: [Beli Aspose.Email](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

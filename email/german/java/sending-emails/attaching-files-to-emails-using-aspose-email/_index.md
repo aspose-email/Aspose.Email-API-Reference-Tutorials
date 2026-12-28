@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Anhängen von Dateien an E-Mails mit Aspose.Email
 
 ## Einführung
@@ -142,11 +136,3 @@ Wenn Sie weitere Fragen haben oder Hilfe benötigen, können Sie sich gerne an u
 
 ### Gibt es Größenbeschränkungen für E-Mail-Anhänge?
    E-Mail-Server und -Clients unterliegen möglicherweise Größenbeschränkungen für Anhänge. Stellen Sie sicher, dass Ihre Anhänge die zulässige Größe nicht überschreiten, um Probleme beim Senden und Empfangen von E-Mails zu vermeiden.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

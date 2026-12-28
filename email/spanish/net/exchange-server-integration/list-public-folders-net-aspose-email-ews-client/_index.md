@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo listar carpetas públicas en .NET usando el cliente EWS de Aspose.Email
 
 ## Introducción
@@ -175,11 +170,3 @@ Aprendió a enumerar todas las carpetas públicas en un entorno .NET utilizando 
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
 
 ¡Comience a administrar sus carpetas públicas fácilmente usando Aspose.Email para .NET y aumente su productividad hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

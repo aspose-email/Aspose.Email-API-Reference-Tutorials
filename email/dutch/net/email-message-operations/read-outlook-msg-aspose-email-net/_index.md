@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook .msg-bestanden lezen met Aspose.Email voor .NET: een complete handleiding
 
 ## Invoering
@@ -151,11 +146,3 @@ Klaar om te beginnen? Probeer de stappen in deze handleiding en zie hoe Aspose.E
 - **Tijdelijke licentie**: Vraag het aan [hier](https://purchase.aspose.com/temporary-license/)
 
 Neem gerust contact op met het supportforum als je problemen ondervindt. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

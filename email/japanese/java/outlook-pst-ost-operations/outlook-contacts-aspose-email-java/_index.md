@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java で Outlook 連絡先の作成と管理をマスターする: 包括的なガイド
 
 ## 導入
@@ -165,11 +160,3 @@ Aspose.Email for Java を使用して Outlook の連絡先を作成および管�
    - オブジェクトを作成する前に、ライセンス ファイルのパスが正しいことと、ライセンス ファイルが適用されていることを確認してください。
 4. **連絡先を保存するときに例外を処理するにはどうすればよいですか?**
    - 保存操作をtry-catchブロックで囲んで管理します `IOException` またはその他の関連する例外。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

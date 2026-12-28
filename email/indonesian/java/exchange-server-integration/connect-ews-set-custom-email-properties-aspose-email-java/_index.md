@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghubungkan ke EWS dan Mengatur Properti Email Kustom Menggunakan Aspose.Email untuk Java
 
 ## Perkenalan
@@ -186,11 +181,3 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara menghu
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/java/)
 - [Unduh Aspose.Email untuk Java](https://releases.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

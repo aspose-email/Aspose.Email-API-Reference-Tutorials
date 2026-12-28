@@ -48,10 +48,6 @@ url: /ja/java/advanced-email-attachments/working-with-inline-attachments/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTMLメールに画像を埋め込む方法（Aspose.Email for Java）
 
 画像をメール本文に直接埋め込むことで、メッセージが洗練された印象になり、受信者は別ファイルをダウンロードせずにグラフィックを見ることができます。**HTMLメールに画像を埋め込む方法**は、ブランディング、マーケティング、取引系コミュニケーションでよく求められます。このチュートリアルでは、Aspose.Email for Java を使用して画像を HTML メールに埋め込む手順を、ライブラリのセットアップから HTML メール作成、インラインリソースの追加、SMTP での送信まで網羅的に解説します。
@@ -139,14 +135,6 @@ A: はい。SMTP、IMAP、POP3 のいずれのサーバーでも動作します�
 **テスト環境:** Aspose.Email for Java 24.12（執筆時点の最新バージョン）  
 **作者:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 // Import necessary classes
 import com.aspose.email.MailAddress;
@@ -200,11 +188,3 @@ LinkedResourceCollection inlineAttachments = receivedMessage.getLinkedResources(
 - [Extract Inline Attachments Msg Files Java Aspose Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [How to Send Email Java with Attachments using Aspose.Email](/email/java/advanced-email-attachments/using-aspose-email-for-document-attachments/)
 - [How to Send Emails Using Aspose.Email in Java: A Comprehensive Guide for SMTP Client Operations](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

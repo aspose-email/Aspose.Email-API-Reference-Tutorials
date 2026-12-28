@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Определение различных форматов файлов с использованием кода C#
-
 
 Для разработчика определение формата файла имеет решающее значение для обработки и манипуляции. С Aspose.Email для .NET вы можете точно определять форматы файлов. Это руководство содержит пошаговое руководство с исходным кодом о том, как определять различные форматы файлов с помощью C# и Aspose.Email для .NET.
 
@@ -127,11 +120,3 @@ namespace FileFormatDetectionDemo
 ### Где можно найти подробную документацию по Aspose.Email для .NET?
 
 Для получения полной документации, примеров кода и ресурсов посетите [Справочник API Aspose.Email для .NET](https://reference.aspose.com/email/net) страница.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

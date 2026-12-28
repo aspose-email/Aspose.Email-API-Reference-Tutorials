@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้ Aspose.Email .NET สำหรับการจัดการ Google OAuth และปฏิทิน
 
 ## การแนะนำ
@@ -193,11 +188,3 @@ Appointment fetchedAppointment = client.FetchAppointment(calendarId, insertedApp
 ## ทรัพยากร
 - **เอกสารประกอบ:** [เอกสารประกอบอีเมล์ Aspose](https://reference.aspose.com/email/net/)
 - **ดาวน์โหลด:** [หมายเหตุการเผยแพร่อีเมล Aspose](https://downloads.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

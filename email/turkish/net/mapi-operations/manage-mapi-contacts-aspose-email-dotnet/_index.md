@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile MAPI Kişileri Oluşturun ve Yönetin: Geliştirici Kılavuzu
 
 ## giriiş
@@ -227,11 +222,3 @@ Daha fazla araştırma için Aspose.Email tarafından sunulan daha gelişmiş i�
 - **Ücretsiz Deneme ve Geçici Lisans**: Özellikleri ücretsiz deneyin veya geçici bir lisans talep edin [Aspose İndirmeleri](https://releases.aspose.com/email/net/). 
 
 Bugün ilk adımı atın,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

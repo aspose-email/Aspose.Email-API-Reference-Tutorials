@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να στέλνετε email μέσω προγραμματισμού χρησιμοποιώντας το Aspose.Email σε .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -99,11 +94,3 @@ private static SmtpClient GetSmtpClient()
     // Αρχικοποίηση με τα στοιχεία του διακομιστή SMTP του Gmail
     SmtpClient client = new SmtpClient("smtp.gmail.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

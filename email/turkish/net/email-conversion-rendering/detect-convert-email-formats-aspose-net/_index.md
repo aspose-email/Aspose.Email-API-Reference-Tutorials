@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile Ana E-posta Formatı Algılama ve Dönüştürme
 
 Günümüzün dijital ortamında, etkili e-posta iletişimi hem kişisel hem de profesyonel etkileşimler için hayati önem taşır. Farklı e-posta biçimlerini yönetmek, özellikle Transport Neutral Encapsulation Format (TNEF) gibi tescilli biçimlerle uğraşırken zor olabilir. Bu kapsamlı kılavuz, bir e-posta mesajının TNEF biçiminde olup olmadığını nasıl tespit edeceğinizi ve Aspose.Email for .NET kullanarak diğer biçimlere nasıl dönüştüreceğinizi gösterir.
@@ -172,11 +167,3 @@ Resmi dokümantasyon ve topluluk forumları, pratik kullanım durumlarını ve k
 - **Destek**: [Aspose Topluluk Forumu](https://forum.aspose.com/c/email/10)
 
 Keyifli kodlamalar ve Aspose.Email for .NET ile e-posta işleme dünyasını keşfedin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizza gli allegati e-mail con Aspose.Email per .NET
 ## Come aggiungere più allegati a un'e-mail utilizzando Aspose.Email per .NET
 ### Introduzione
@@ -147,11 +142,3 @@ R: Il limite pratico dipende dall'ambiente, ma in genere è consigliabile manten
 - **Prova gratuita**: [Scarica la versione gratuita](https://releases.aspose.com/email/net/)
 - **Licenza temporanea**: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum di posta elettronica Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

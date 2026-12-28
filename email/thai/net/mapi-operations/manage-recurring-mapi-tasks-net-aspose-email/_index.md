@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการใช้และจัดการงาน MAPI ที่เกิดขึ้นซ้ำใน .NET ด้วย Aspose.Email
 
 ## การแนะนำ
@@ -223,11 +218,3 @@ task.Recurrence = yearlyRecurrence;
 ### ขั้นตอนต่อไป
 - ทดลองด้วยการกำหนดค่าการเกิดซ้ำที่แตกต่างกัน
 - สำรวจเอกสารประกอบที่ครอบคลุมของ Aspose.Email เพื่อดูคุณลักษณะขั้นสูงเพิ่มเติม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

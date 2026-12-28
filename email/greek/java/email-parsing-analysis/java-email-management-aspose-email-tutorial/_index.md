@@ -52,11 +52,6 @@ url: /el/java/email-parsing-analysis/java-email-management-aspose-email-tutorial
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose Email Maven: Φόρτωση και Ανάλυση Email σε Java
 
 **Κατηγορία**: Email Parsing & Analysis  
@@ -236,11 +231,3 @@ MailMessage message = MailMessage.load(dataDir + "messageWithAtt.eml");
 - [How to Load EML with Aspose.Email for Java: Best Practices](/email/java/email-message-operations/aspose-email-java-load-emails/)
 - [Extract attachments from email using Aspose.Email for Java](/email/java/advanced-email-attachments/)
 - [Email Parsing and Analysis Tutorials for Aspose.Email Java](/email/java/email-parsing-analysis/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

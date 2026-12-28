@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo detectar mensajes incrustados en correos electrónicos usando Aspose.Email para .NET
 
 ## Introducción
@@ -166,11 +161,3 @@ En esta guía, aprendió a detectar mensajes incrustados en archivos adjuntos de
 - **Prueba gratuita**: [Comience con una prueba gratuita](https://releases.aspose.com/email/net/)
 - **Licencia temporal**: [Solicitar aquí](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Visita el foro](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

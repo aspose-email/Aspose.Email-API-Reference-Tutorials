@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email for .NET ile E-posta Eki İşlemede Ustalaşın
 
 ## giriiş
@@ -54,12 +48,3 @@ MSG dosyalarından gömülü ekleri C# ve Aspose.Email for .NET kullanarak nası
 Aspose.Email for .NET kullanarak gömülü MSG formatının nasıl korunacağını öğrenin. Kaynak kodlu adım adım kılavuz.
 ### [Mesajları Okurken TNEF Eklerini Koruma - C# Yaklaşımı](./preserving-tnef-attachments-when-reading-messages-csharp-approach/)
 Kaynak kodlu bu adım adım kılavuzda Aspose.Email for .NET kullanarak TNEF eklerinin nasıl korunacağını öğrenin.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

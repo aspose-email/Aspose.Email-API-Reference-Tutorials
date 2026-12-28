@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtrisez la gestion des tâches avec Aspose.Email pour .NET
 ## Introduction
 Une gestion efficace des tâches est essentielle dans les environnements de travail dynamiques d'aujourd'hui, notamment lors de l'utilisation de Microsoft Exchange Server. Ce tutoriel montre comment automatiser la récupération des tâches avec Aspose.Email pour .NET en configurant un client EWS et en récupérant les tâches selon des critères spécifiques.
@@ -195,11 +190,3 @@ Essayez d’implémenter ces solutions dans vos projets dès aujourd’hui et vo
 - [Télécharger](https://releases.aspose.com/email/net/)
 - [Achat](https://purchase.aspose.com/buy)
 - [Essai gratuit](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

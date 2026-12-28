@@ -48,10 +48,6 @@ url: /ar/java/attachments-handling/mastering-attachment-manipulation-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدراج واستبدال مرفقات MSG باستخدام Aspose.Email Java: دليل شامل
 
 تتطلب سير عمل البريد الإلكتروني الذي يعتمد على ملفات Outlook *.MSG* غالبًا التحكم البرمجي في المرفقات المدمجة. سواء كنت تبني خدمة أرشفة آلية أو مولد رسائل مدفوع بالامتثال، فإن **كيفية إدراج مرفق** و**كيفية استبدال مرفق** هما مهارتان أساسيتان. يوضح هذا الدليل، خطوة بخطوة، كيفية إضافة مرفق جديد وتبديل مرفق موجود باستخدام Aspose.Email for Java، مع تسليط الضوء على سيناريوهات واقعية، ونصائح الأداء، ومشكلات شائعة.
@@ -288,10 +284,3 @@ msg.save("YOUR_OUTPUT_DIRECTORY" + "/replaceEmbeddedMSGAttachment_out.msg");
 - [كيفية استخراج المرفقات من ملفات msg باستخدام Aspose.Email for Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
 - [أتمتة إنشاء Outlook MSG في Java باستخدام Aspose.Email: دليل كامل](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
 - [كيفية تحميل وتحليل ملفات Outlook MSG باستخدام Aspose.Email for Java: دليل شامل](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

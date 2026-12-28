@@ -48,10 +48,6 @@ url: /ar/java/advanced-email-attachments/managing-large-attachments/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة حد حجم مرفق البريد الإلكتروني باستخدام Aspose.Email
 
 إدارة **email attachment size limit** قد تكون صعبة، خاصةً عندما تحتاج إلى إرسال أو استقبال ملفات كبيرة في تطبيقات Java. في هذا الدرس سنستعرض إنشاء وإرسال وتنزيل مرفقات بريد إلكتروني كبيرة باستخدام Aspose.Email for Java، مع الحفاظ على حجم المرفق تحت السيطرة. في النهاية ستعرف كيفية إنشاء كائنات **create email attachment java**، وبث الملفات الكبيرة بكفاءة، وتنزيل ملفات **download email attachment java** دون استنزاف الذاكرة.
@@ -232,10 +228,3 @@ public class DownloadAttachmentFromEmail {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

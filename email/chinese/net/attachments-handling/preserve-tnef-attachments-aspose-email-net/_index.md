@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 保存 TNEF 附件：完整指南
 
 在电子邮件转换过程中，您是否面临维护 TNEF 附件完整性的挑战？许多开发人员因丢失原始边界而面临文件损坏或不完整的问题。本指南将向您展示如何使用 Aspose.Email for .NET 无缝保存这些关键的附件边界。
@@ -147,11 +142,3 @@ message.Save(emlFilePath, Aspose.Email.SaveOptions.DefaultEml);
 - **支持**： [Aspose 电子邮件论坛](https://forum.aspose.com/c/email/10)
 
 我们希望本指南能够帮助您使用 Aspose.Email 有效地管理 .NET 项目中的 TNEF 附件。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία προσαρμοσμένης κλάσης TestUser στο .NET χρησιμοποιώντας το Aspose.Email για λειτουργίες MAPI
 
 ## Εισαγωγή
@@ -211,11 +206,3 @@ public override string ToString()
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/email/10)
 
 Εφαρμόζοντας αυτά τα βήματα, μπορείτε να δημιουργήσετε και να διαχειριστείτε αποτελεσματικά προσαρμοσμένες κλάσεις χρηστών στο .NET, αξιοποιώντας παράλληλα τις ισχυρές δυνατότητες του Aspose.Email για βελτιωμένες λειτουργίες email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

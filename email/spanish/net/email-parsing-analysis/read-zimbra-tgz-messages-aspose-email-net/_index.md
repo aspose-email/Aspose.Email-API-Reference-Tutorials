@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Lectura eficiente de correos electrónicos Zimbra TGZ con Aspose.Email para .NET
 
 ## Introducción
@@ -169,11 +164,3 @@ Este tutorial le ha guiado en la lectura de mensajes de archivos TGZ de Zimbra c
 - **Prueba gratuita y licencia temporal**:Acceda a versiones de prueba en [Lanzamientos de Aspose](https://releases.aspose.com/email/net/)
 
 Sumérjase en el mundo de la gestión de correo electrónico con Aspose.Email para .NET y transforme sus capacidades de manejo de datos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

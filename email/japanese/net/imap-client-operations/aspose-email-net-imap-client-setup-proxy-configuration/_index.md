@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して IMAP クライアントに接続および構成する方法
 
 ## 導入
@@ -178,11 +173,3 @@ catch (Exception ex)
 - ドキュメント: [Aspose Email .NET ドキュメント](https://reference.aspose.com/email/net/)
 - ダウンロード： [最新リリースのダウンロード](https://releases.aspose.com/email/net/)
 - 購入： [Aspose.Email を購入](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

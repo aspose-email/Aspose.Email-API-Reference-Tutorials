@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo một phiên bản EWSClient bằng Aspose.Email cho Java
 ## Giới thiệu
 Việc điều hướng thế giới tự động hóa email có thể là một thách thức, đặc biệt là khi xử lý Exchange Web Services (EWS). Cho dù bạn đang quản lý email của một doanh nghiệp lớn hay tích hợp các dịch vụ của bên thứ ba, việc tạo kết nối mạnh mẽ là rất quan trọng. Hướng dẫn này sẽ hướng dẫn bạn thiết lập phiên bản EWSClient bằng Aspose.Email for Java, cho phép tích hợp liền mạch và chức năng nâng cao.
@@ -105,11 +100,3 @@ Khám phá các chức năng bổ sung trong thư viện Aspose.Email, chẳng h
 - [Khuyến mãi dùng thử miễn phí](https://releases.aspose.com/email/java/)
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

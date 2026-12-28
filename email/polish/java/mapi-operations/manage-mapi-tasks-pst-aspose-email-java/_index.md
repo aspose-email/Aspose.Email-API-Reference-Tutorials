@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zarządzaj zadaniami MAPI w PST za pomocą Aspose.Email dla Java
 
 Efektywne zarządzanie zadaniami MAPI programu Microsoft Outlook jest kluczowe zarówno dla osobistej produktywności, jak i sukcesu projektów korporacyjnych. Ten kompleksowy przewodnik przeprowadzi Cię przez proces tworzenia i zarządzania zadaniami MAPI przy użyciu potężnej biblioteki Aspose.Email for Java.
@@ -178,11 +173,3 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak tworzyć i zarz�
 - [Bezpłatna wersja próbna](https://releases.aspose.com/email/java/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

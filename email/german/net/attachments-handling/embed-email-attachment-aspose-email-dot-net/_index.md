@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So betten Sie eine E-Mail als Anhang mit Aspose.Email für .NET ein
 
 ## Einführung
@@ -167,11 +162,3 @@ Fühlen Sie sich inspiriert? Versuchen Sie, diese Lösungen noch heute in Ihren 
 Erkunden Sie diese Ressourcen, um Ihr Verständnis zu vertiefen und das Beste aus **Aspose.Email für .NET**. Wenn Sie weitere Fragen haben, besuchen Sie die [Aspose Support Forum](https://forum.aspose.com/c/email/10) um Hilfe.
 
 Mit dieser umfassenden Anleitung sind Sie bestens gerüstet, um E-Mail-Einbettungsfunktionen effektiv in Ihre Anwendungen zu implementieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

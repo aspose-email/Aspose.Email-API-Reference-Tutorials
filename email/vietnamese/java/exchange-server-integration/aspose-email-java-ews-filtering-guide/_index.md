@@ -46,11 +46,6 @@ url: /vi/java/exchange-server-integration/aspose-email-java-ews-filtering-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm Chủ Việc Lọc Email với Aspose.Email Java & EWS: Hướng Dẫn Toàn Diện
 
 ## Giới thiệu
@@ -228,15 +223,6 @@ A: Có—truyền một `SortDirection` và thuộc tính bạn muốn sắp x�
 - [Cách tạo một thể hiện EWSClient bằng Aspose.Email cho Java: Hướng dẫn tích hợp máy chủ Exchange](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Cách tải email từ máy chủ Exchange bằng Aspose.Email Java](/email/java/exchange-server-integration/aspose-email-java-exchange-server-download/)
 - [Quản lý thông tin hộp thư EWS bằng Aspose.Email cho Java: Hướng dẫn toàn diện](/email/java/exchange-server-integration/manage-ews-mailbox-info-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.email.MailQueryBuilder;

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manajemen Tugas di .NET: Membuat MapiTask dengan Pengulangan Bulanan Menggunakan Aspose.Email
 
 ## Perkenalan
@@ -187,11 +182,3 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara memanfaatkan Aspose.E
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan mengintegrasikan Aspose.Email for .NET ke dalam proyek Anda, Anda dapat menyederhanakan proses manajemen tugas secara efisien. Cobalah menerapkan fitur-fitur ini hari ini untuk melihat manfaatnya secara langsung!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

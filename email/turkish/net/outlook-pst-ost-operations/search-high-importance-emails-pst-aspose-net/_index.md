@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET Kullanarak Yüksek Önem Taşıyan Mesajlar İçin PST Dosyalarını Verimli Şekilde Nasıl Ararsınız
 
 ## giriiş
@@ -155,11 +150,3 @@ A: İşlenmemiş istisnaları kontrol edin ve tüm kaynakların düzgün bir şe
 - **Destek**: Ek yardım için toplulukla iletişime geçin [Aspose Destek Forumu](https://forum.aspose.com/c/email/10). 
 
 Aspose.Email for .NET'i kullanarak, PST dosyalarını etkili bir şekilde yönetme ve arama yeteneğinizi önemli ölçüde artırabilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

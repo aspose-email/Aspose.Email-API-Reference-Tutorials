@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment vérifier la protection par mot de passe PST avec Aspose.Email .NET
 
 ## Introduction
@@ -144,11 +139,3 @@ Pour améliorer davantage vos compétences, explorez davantage de fonctionnalit�
 - **Soutien:** [Forum Aspose - Assistance par e-mail](https://forum.aspose.com/c/email/10)
 
 Ce guide complet devrait vous permettre de gérer et de sécuriser efficacement vos fichiers PST avec Aspose.Email pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

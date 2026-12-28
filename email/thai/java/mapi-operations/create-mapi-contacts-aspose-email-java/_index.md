@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีสร้างรายชื่อผู้ติดต่อ MAPI ใน Java โดยใช้ Aspose.Email: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -178,11 +173,3 @@ public static void createPstAndAddContacts(MapiContact[] contacts) {
 1. **ระบบ CRM:** สร้างระบบอัตโนมัติในการสร้างการติดต่อในซอฟต์แวร์การจัดการความสัมพันธ์กับลูกค้า
 2. **ไคลเอนต์อีเมล์:** ปรับปรุงไคลเอนต์อีเมลโดยการผสานรวมฟีเจอร์การจัดการรายชื่อติดต่อที่แข็งแกร่ง
 3. **การซิงโครไนซ์สมุดที่อยู่:** ใช้ฟังก์ชันนี้เพื่อซิงโครไนซ์ข้อมูลติดต่อระหว่างแพลตฟอร์มและอุปกรณ์ที่แตกต่างกัน
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

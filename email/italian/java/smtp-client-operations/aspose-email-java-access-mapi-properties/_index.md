@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automazione della posta elettronica: accesso e manipolazione delle proprietà MAPI di Outlook tramite Aspose.Email Java
 
 ## Introduzione
@@ -204,11 +199,3 @@ Seguendo questo tutorial, hai imparato come accedere e manipolare efficacemente 
    - Aspose.Email si concentra principalmente sui file MSG di Microsoft Outlook.
 5. **Come posso integrarlo nei sistemi esistenti?**
    - Utilizza le API per connetterti a CRM o ad altre piattaforme, sfruttando le capacità di integrazione di Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

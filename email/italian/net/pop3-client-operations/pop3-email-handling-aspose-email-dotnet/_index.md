@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la gestione della posta elettronica POP3 con Aspose.Email per .NET: una guida completa
 
 ## Introduzione
@@ -192,11 +187,3 @@ Sentiti libero di contattare il [Forum di supporto di Aspose](https://forum.aspo
 - [Scarica Aspose.Email per .NET](https://releases.aspose.com/email/net/)
 - [Acquista una licenza](https://purchase.aspose.com/buy)
 - [Opzioni di prova gratuita e licenza temporanea](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

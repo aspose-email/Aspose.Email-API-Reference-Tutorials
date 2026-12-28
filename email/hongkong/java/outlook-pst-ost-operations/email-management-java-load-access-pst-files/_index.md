@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Java 和 Aspose.Email 載入和存取 Outlook PST 文件
 
 ## 介紹
@@ -147,11 +142,3 @@ Aspose.Email for Java 提供了多種可能性：
    - 是的，透過建立單獨的 PST 檔案來管理多個 PST 文件 `PersonalStorage` 每個文件的實例並獨立處理它們。
 3. **如何處理大型 PST 檔案而不耗盡記憶體？**
    - 實施延遲載入策略並優化程式碼以更小的區塊處理數據，而不是一次將所有內容載入到記憶體中。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

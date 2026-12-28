@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como excluir e desfazer a exclusão de e-mails POP3 usando Aspose.Email para .NET
 
 Na era digital atual, o gerenciamento eficiente de e-mails é crucial para manter a produtividade e a segurança. Gerenciar e-mails pode ser complexo, especialmente quando envolve a exclusão e a recuperação de mensagens importantes. Este tutorial guiará você na conexão a um servidor POP3 usando o Aspose.Email para .NET, na exclusão de e-mails e, posteriormente, no cancelamento dessas exclusões. Ao final deste artigo, você terá aprendido a implementar essas funcionalidades perfeitamente.
@@ -86,11 +81,3 @@ using Aspose.Email.Clients.Pop3;
 
 Pop3Client client = new Pop3Client("mail.aspose.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

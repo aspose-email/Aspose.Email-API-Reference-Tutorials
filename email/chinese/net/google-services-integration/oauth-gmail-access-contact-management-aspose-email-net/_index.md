@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 将 OAuth Gmail 访问和联系人管理与 Aspose.Email for .NET 集成
 
 ## 介绍
@@ -176,11 +171,3 @@ contact.Save(outputDir + "/contact_out.vcf", ContactSaveFormat.VCard);
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 立即开始在您的项目中实施这些技术，并通过安全、高效的电子邮件管理增强您的 .NET 应用程序的功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

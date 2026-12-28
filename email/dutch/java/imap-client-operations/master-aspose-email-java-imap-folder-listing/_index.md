@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email voor Java onder de knie krijgen: IMAP-verbindingen en maplijsten
 
 **Benut het volledige potentieel van e-mailbeheer met Aspose.Email voor Java**
@@ -180,11 +175,3 @@ Klaar om de uitdaging aan te gaan? Begin vandaag nog met implementeren!
 - [Gratis proefperiode](https://releases.aspose.com/email/java/)
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

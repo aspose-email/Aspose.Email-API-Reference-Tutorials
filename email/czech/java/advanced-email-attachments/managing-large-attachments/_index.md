@@ -47,10 +47,6 @@ url: /cs/java/advanced-email-attachments/managing-large-attachments/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa limitu velikosti přílohy e‑mailu s Aspose.Email
 
 Správa **email attachment size limit** může být složitá, zejména když potřebujete v Java aplikacích odesílat nebo přijímat velké soubory. V tomto tutoriálu vás provedeme vytvářením, odesíláním a stahováním velkých příloh e‑mailu pomocí Aspose.Email pro Java, přičemž udržíme velikost přílohy pod kontrolou. Na konci budete vědět, jak **create email attachment java** objekty, efektivně streamovat velké soubory a **download email attachment java** soubory bez vyčerpání paměti.
@@ -237,10 +233,3 @@ public class DownloadAttachmentFromEmail {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

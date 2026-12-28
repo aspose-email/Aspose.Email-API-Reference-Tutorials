@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Interaktív szavazások létrehozása e-mailekben Aspose.Email Java és MAPI üzenetek használatával
 
 ## Bevezetés
@@ -184,11 +179,3 @@ Készen állsz arra, hogy javítsd az e-mailjeidet? Kezdd el bevezetni ezeket a 
 - **Támogatási és közösségi fórum**: [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
 
 Az Aspose.Email Java-alapú változatának használatával interaktív és lebilincselő e-mail kommunikációt hozhatsz létre, amely eredményeket hoz. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email을 사용하여 HTML 형식의 이메일 만들기
-
 
 ## 소개
 
@@ -128,13 +121,3 @@ Aspose.Email for Java는 SMTP를 통한 이메일 전송 기능을 제공합니�
 Aspose.Email for Java는 이메일 전송 상태 알림(DSN)을 처리하고 이메일 전송을 추적하는 기능을 제공합니다. 이메일 열람, 반송 및 기타 전송 관련 이벤트를 추적하는 로직을 구현할 수 있습니다.
 ### Java용 Aspose.Email에 대한 추가 리소스와 문서는 어디에서 찾을 수 있나요?
 Aspose.Email for Java API 문서 페이지에서 포괄적인 문서, 튜토리얼 및 예제를 찾을 수 있습니다. [Java용 Aspose.Email API 문서](https://reference.aspose.com/email/java/)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

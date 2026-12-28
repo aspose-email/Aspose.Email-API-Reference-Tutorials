@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment se connecter et rechercher des e-mails POP3 avec Aspose.Email pour .NET
 
 **Maîtrisez la gestion des e-mails avec Aspose.Email pour .NET : guide complet sur la connexion et la recherche POP3**
@@ -210,11 +205,3 @@ Prêt à mettre en œuvre ces solutions ? Testez-les dans votre prochain projet
    - Il prend en charge les connexions sécurisées (POP3S) et adhère aux meilleures pratiques en matière de sécurité et de protection des données.
 5. **Où puis-je trouver plus de ressources ou de soutien ?**
    - Visitez le [Documentation Aspose](https://docs.aspose.com/email/net/) et des forums communautaires pour une assistance supplémentaire.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

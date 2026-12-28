@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak se bezpečně připojit k Exchange Serveru pomocí Aspose.Email pro .NET
 
 dnešní digitální době je zabezpečení e-mailové komunikace klíčové, zejména při připojování k serveru Exchange. Tento tutoriál vás provede používáním knihovny Aspose.Email v prostředí .NET k navázání zabezpečeného připojení pomocí šifrování SSL. Na konci budete schopni bezpečně přistupovat k e-mailům a spravovat je.
@@ -60,11 +55,3 @@ using Aspose.Email.Clients.Imap;
 // Inicializace ImapClienta s přihlašovacími údaji serveru
 ImapClient imapClient = new ImapClient("server\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

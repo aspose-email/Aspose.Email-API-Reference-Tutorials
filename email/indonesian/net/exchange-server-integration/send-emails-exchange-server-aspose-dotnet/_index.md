@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengirim Email Menggunakan Aspose.Email untuk .NET melalui Exchange Server
 
 ## Perkenalan
@@ -155,11 +150,3 @@ Dalam tutorial ini, kami telah mempelajari cara mengirim email melalui server Ex
    - Pastikan pengaturan jaringan Anda mengizinkan koneksi ke URL server. Verifikasi kredensial autentikasi sudah benar.
 3. **Dapatkah saya menggunakan Aspose.Email untuk .NET dalam aplikasi komersial?**
    - Ya, tetapi pastikan Anda memiliki lisensi yang sesuai dari Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

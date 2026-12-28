@@ -5,11 +5,6 @@
 "weight": 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-Mail-Kalender und Termin-Tutorials mit Aspose.Email für Java
 
 Erfahren Sie mit unseren umfassenden Aspose.Email Java-Tutorials, wie Sie die Kalenderfunktionen Ihrer Anwendungen verwalten. Diese Schritt-für-Schritt-Anleitungen zeigen Ihnen, wie Sie Kalenderelemente erstellen und bearbeiten, Besprechungsanfragen generieren, Terminantworten verarbeiten und mit ICS-Kalenderdateien arbeiten. Jedes Tutorial bietet praktische Java-Codebeispiele für gängige Kalendervorgänge und hilft Ihnen, effizientere Anwendungen zu erstellen, die Terminplanung und Terminverwaltung professionell durchführen.
@@ -144,11 +139,3 @@ Erfahren Sie, wie Sie mit Aspose.Email für .NET einen robusten wöchentlichen A
 - [Aspose.Email Forum](https://forum.aspose.com/c/email)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

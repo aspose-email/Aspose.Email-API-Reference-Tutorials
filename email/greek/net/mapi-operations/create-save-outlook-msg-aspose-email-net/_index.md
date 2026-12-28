@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε και να αποθηκεύσετε ένα αρχείο MSG του Outlook χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -158,11 +153,3 @@ outlookMsg.Save(dst);
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/email/10)
 
 Πειραματιστείτε με τον κώδικα και εξερευνήστε περαιτέρω για να αξιοποιήσετε όλα όσα έχει να προσφέρει το Aspose.Email για .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

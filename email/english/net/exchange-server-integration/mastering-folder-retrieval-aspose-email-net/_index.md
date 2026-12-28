@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efficient Folder Retrieval from Exchange Server Using Aspose.Email for .NET
 ## Introduction
 Are you looking to efficiently manage and retrieve folder information from an Exchange Server using .NET? Whether you're a developer maintaining enterprise-level email solutions or simply aiming to optimize your system's performance, retrieving folders with paging support can streamline your workflow. In this guide, we'll delve into how Aspose.Email for .NET facilitates seamless interaction with Microsoft Exchange Servers, focusing on retrieving folder information efficiently.
@@ -131,11 +126,3 @@ In this tutorial, you’ve learned how to efficiently retrieve folder informatio
 - [Free Trial](https://releases.aspose.com/email/net/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 - [Support Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

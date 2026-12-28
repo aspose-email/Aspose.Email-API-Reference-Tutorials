@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách bỏ qua chứng chỉ SSL không hợp lệ trong .NET với Aspose.Email
 
 ## Giới thiệu
@@ -164,11 +159,3 @@ Sẵn sàng áp dụng điều này vào thực tế chưa? Hãy chuyển đến
 - **Ủng hộ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Việc triển khai giải pháp này với Aspose.Email cho .NET có thể cải thiện đáng kể quy trình phát triển của bạn, cho phép bạn tập trung vào việc xây dựng các ứng dụng mạnh mẽ mà không bị gián đoạn bởi chứng chỉ SSL.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและบันทึกรายชื่อผู้ติดต่อ VCard โดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -208,11 +203,3 @@ contact.Save(YOUR_OUTPUT_DIRECTORY + "/V30.vcf", opt);
 
 5. **ฉันควรทำอย่างไรหากพบข้อผิดพลาดระหว่างการตั้งค่า?**
    - ตรวจสอบให้แน่ใจว่าคุณได้ติดตั้ง .NET เวอร์ชันที่ถูกต้อง และ Aspose.Email ได้รับการเพิ่มลงในโครงการของคุณอย่างถูกต้อง
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

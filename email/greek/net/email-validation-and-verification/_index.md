@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Επικύρωση και επαλήθευση email
-
 
 ## Εισαγωγή
 
@@ -31,11 +24,3 @@
 ## Εκπαιδευτικά σεμινάρια επικύρωσης και επαλήθευσης email
 ### [Τεχνικές επικύρωσης email σε κώδικα C#](./email-validation-techniques-in-csharp-code/)
 Μάθετε πώς να επικυρώνετε αποτελεσματικά τις διευθύνσεις email σε C# χρησιμοποιώντας το Aspose.Email για .NET. Οδηγός βήμα προς βήμα με παρεχόμενο πηγαίο κώδικα. Βελτιώστε την ακρίβεια των δεδομένων και την εμπειρία χρήστη.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

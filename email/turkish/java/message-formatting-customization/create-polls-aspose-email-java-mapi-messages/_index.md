@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java ve MAPI Mesajlarını Kullanarak E-postalarda Etkileşimli Anketler Nasıl Oluşturulur
 
 ## giriiş
@@ -184,11 +179,3 @@ E-postalarınızı geliştirmeye hazır mısınız? Bu güçlü özellikleri bug
 - **Destek ve Topluluk Forumu**: [Aspose E-posta Desteği](https://forum.aspose.com/c/email/10)
 
 Java için Aspose.Email'i kullanarak, sonuç getiren etkileşimli ve ilgi çekici e-posta iletişimleri oluşturabilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

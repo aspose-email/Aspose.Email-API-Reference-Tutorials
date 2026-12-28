@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления PST-файлами с помощью Aspose.Email для .NET
 
 ## Введение
@@ -148,11 +143,3 @@ A5: Хотя существуют и другие библиотеки, Aspose.E
 - **Поддерживать**: [Форум сообщества Aspose](https://forum.aspose.com/c/email/10)
 
 Цель этого руководства — предоставить вам знания и инструменты, необходимые для эффективного управления файлами OST/PST с помощью Aspose.Email для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

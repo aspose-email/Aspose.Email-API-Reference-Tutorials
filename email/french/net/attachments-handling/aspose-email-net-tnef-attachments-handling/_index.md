@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestion des pièces jointes TNEF dans .NET : guide complet avec Aspose.Email
 
 ## Introduction
@@ -188,11 +183,3 @@ A5 : L'implémentation actuelle se concentre sur les mises à jour d'images. Vo
 - **Documentation**: [Aspose Email pour .NET](https://reference.aspose.com/email/net/)
 - **Télécharger la bibliothèque**: [Sorties d'Aspose](https://releases.aspose.com/email/net/)
 - **Licence d'achat**: [Achat Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

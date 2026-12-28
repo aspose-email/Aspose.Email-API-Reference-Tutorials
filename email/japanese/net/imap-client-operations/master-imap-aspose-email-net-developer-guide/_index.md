@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET による IMAP クライアント操作の習得: 開発者ガイド
 
 ## 導入
@@ -234,11 +229,3 @@ public class SaveIMAPMessageLocally
 1. **自動メールアーカイブ**バックアップ戦略の一環として、重要なメールをローカルに保存します。
 2. **メール管理システム**大量の電子メールを効率的に管理するためのツールを開発します。
 3. **データ分析とレポート**ビジネス インテリジェンスの目的で電子メール データを抽出して分析します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

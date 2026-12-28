@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Exchange 메일링 목록을 관리하는 방법
 
 오늘날처럼 빠르게 변화하는 디지털 세상에서 Microsoft Exchange Server와 같은 커뮤니케이션 도구를 사용하는 조직에게는 이메일 배포 목록을 효과적으로 관리하는 것이 매우 중요합니다. IT 전문가든 워크플로우를 간소화하려는 개발자든 Aspose.Email for .NET을 통합하면 이 과정을 크게 간소화할 수 있습니다. 이 종합 가이드는 Aspose.Email for .NET을 사용하여 Exchange 서버 연결, 배포 목록 생성 및 구성, 그리고 배포 목록 구성원 관리 방법을 안내합니다.
@@ -187,11 +182,3 @@ Exchange 목록을 관리하는 것이 유익한 실제 시나리오는 다음�
 - **구입**: 장기 사용을 위해 라이센스 구매를 고려하세요. [Aspose 구매](https://purchase.aspose.com/buy)
 - **무료 체험**: 30일 체험판으로 시작하세요 [Aspose 무료 체험판](https://releases.aspose.com/email/net/)
 - **임시 면허**: 임시면허 신청 [Aspose 임시 면허](https://purchase.aspose.com/temporary-license/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

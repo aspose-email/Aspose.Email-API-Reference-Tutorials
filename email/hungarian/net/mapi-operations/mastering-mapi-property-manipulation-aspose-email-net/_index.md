@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET: MAPI tulajdonságmanipuláció elsajátítása a továbbfejlesztett e-mail-kezeléshez
 
 Az e-mail kommunikáció dinamikus világában az üzenetek tulajdonságainak hatékony kezelése és testreszabása kulcsfontosságú a gördülékenyebb munkafolyamatok és a fokozott adat-interoperabilitás érdekében. **Aspose.Email .NET-hez**A fejlesztők több értéktulajdonságot is beállíthatnak a MAPI üzenetekhez, hogy megfeleljenek a változatos üzleti igényeknek. Ez az oktatóanyag részletesen bemutatja ezen képességek megvalósítását az Aspose.Email használatával, biztosítva, hogy teljes mértékben kihasználhassa a benne rejlő lehetőségeket.
@@ -231,11 +226,3 @@ Ne feledd, a hatékony e-mail-kezelés kulcsa a rendelkezésedre álló eszköz�
 - "Aspose.Email .NET"
 - "MAPI tulajdonságok manipulálása"
 - "E-mail kezelés optimalizálása"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

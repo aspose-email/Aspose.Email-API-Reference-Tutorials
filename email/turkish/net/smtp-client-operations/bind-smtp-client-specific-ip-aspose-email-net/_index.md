@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET kullanarak Belirli IP ile Bind SMTP İstemcisi Nasıl Uygulanır
 
 ## giriiş
@@ -160,11 +155,3 @@ Bu eğitimde, Aspose.Email for .NET kullanarak belirli bir IP adresiyle bir SMTP
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kılavuzu takip ederek, uygulamalarınızda Aspose.Email for .NET kullanarak belirli IP'li bir bind SMTP istemcisini güvenle uygulayabilirsiniz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

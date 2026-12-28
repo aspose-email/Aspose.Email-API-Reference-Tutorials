@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Invio di notifiche e-mail con Aspose.Email
-
 
 ## Introduzione
 
@@ -117,11 +110,3 @@ public class EmailNotification {
 
 ### Come posso gestire lo stato di recapito e il monitoraggio delle notifiche via email?
    - È possibile implementare la logica per gestire le notifiche sullo stato di recapito delle e-mail (DSN) e monitorare le aperture e i clic delle e-mail utilizzando strumenti o servizi aggiuntivi.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email .NET 從 Outlook PST 檔案中擷取附件：逐步指南
 
 ## 介紹
@@ -173,11 +168,3 @@ Aspose.Email 功能強大，但請確保您擁有適當的授權才能獲得完�
 - **支援**：訪問 [Aspose 論壇](https://forum.aspose.com/c/email/10) 以獲得支持和社區討論。
 
 有了這份全面的指南，您現在就可以使用 Aspose.Email .NET 有效率地從 PST 檔案中提取附件了。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

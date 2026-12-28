@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で毎日の定期タスクを自動化
 
 ## 導入
@@ -205,11 +200,3 @@ Aspose.Email for .NET を使って毎日繰り返し実行されるタスクを�
 
 4. **タスクが Outlook に正しく保存されない場合はどうすればいいですか?**
    Outlook クライアントが MAPI タスクをサポートしていることを確認し、保存時にファイル パスが正しいことを確認します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

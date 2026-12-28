@@ -67,11 +67,6 @@ url: /hu/java/exchange-server-integration/aspose-email-java-autodiscover-ews-cal
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mester Email Automatizálás: Aspose.Email Java & EWS az Exchange Server integrációhoz
 
 A mai gyors tempójú digitális környezetben a **how to autodiscover exchange** alapvető készség mindenki számára, aki Java‑alkalmazásokat fejleszt, amelyek a Microsoft Exchange‑szel kommunikálnak. Az Aspose.Email for Java és az Exchange Web Services (EWS) használatával automatikusan megtalálhatja a megfelelő EWS végpontot, és naptári adatokat írhat anélkül, hogy URL‑eket kódolna be. Ez az útmutató minden lépést végigvezet, a Maven beállítástól a naptáresemények létrehozásáig, hogy egyszerűsítse az e‑mail munkafolyamatokat és növelje a termelékenységet.
@@ -251,17 +246,8 @@ V: Látogassa meg a hivatalos vásárlási oldalt – lásd a [Aspose vásárlá
 **Tesztelt verzió:** Aspose.Email for Java 23.12 (a cikk írásakor legújabb)  
 **Szerző:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Kapcsolódó oktatóanyagok
 
 - [Hogyan csatlakoztassuk az Exchange Server‑t Aspose.Email‑lel Java‑ban: Lépésről‑lépésre útmutató](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Hogyan hozzunk létre egy EWSClient példányt Aspose.Email for Java‑val: Exchange Server integrációs útmutató](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Útmutató az Exchange Calendar csatlakoztatásához Aspose.Email for Java‑val | Exchange Server integráció](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

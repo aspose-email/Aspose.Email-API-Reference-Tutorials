@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية ربط وإضافة رسائل البريد الإلكتروني باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -189,11 +184,3 @@ finally
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 استكشف هذه الموارد لتعميق فهمك وتعظيم إمكانات Aspose.Email في تطبيقات .NET الخاصة بك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

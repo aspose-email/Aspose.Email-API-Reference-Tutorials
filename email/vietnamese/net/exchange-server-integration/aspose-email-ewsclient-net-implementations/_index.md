@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Triển khai Aspose.Email với EWSClient & Impersonation trong .NET để tích hợp Exchange Server
 
 ## Giới thiệu
@@ -197,11 +192,3 @@ Các bước tiếp theo bao gồm khám phá các tính năng nâng cao của t
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Với hướng dẫn này, bạn đã được trang bị đầy đủ để bắt đầu tận dụng Aspose.Email cho .NET trong các dự án của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

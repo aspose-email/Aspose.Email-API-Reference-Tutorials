@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 連線和設定 IMAP 用戶端
 
 ## 介紹
@@ -178,11 +173,3 @@ catch (Exception ex)
 - 文件: [Aspose Email .NET 文檔](https://reference.aspose.com/email/net/)
 - 下載： [最新版本下載](https://releases.aspose.com/email/net/)
 - 購買： [購買 Aspose.Email](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

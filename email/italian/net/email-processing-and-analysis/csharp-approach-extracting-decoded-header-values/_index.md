@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Approccio C# - Estrazione dei valori di intestazione decodificati
-
 
 In questo tutorial, ti guideremo attraverso il processo di utilizzo di Aspose.Email per .NET per estrarre i valori decodificati delle intestazioni dai messaggi email. Aspose.Email per .NET è una libreria robusta che consente agli sviluppatori di lavorare con vari aspetti dei messaggi email, tra cui la lettura e la manipolazione delle intestazioni.
 
@@ -85,11 +78,3 @@ Aspose.Email per .NET è una libreria commerciale. Puoi esplorarne le funzionali
 ## Conclusione
 
 In questo tutorial, hai imparato come utilizzare Aspose.Email per .NET per estrarre i valori decodificati delle intestazioni dai messaggi email. Aspose.Email per .NET offre un set completo di strumenti che consentono agli sviluppatori di lavorare in modo efficiente con i messaggi email, inclusa la gestione delle intestazioni.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

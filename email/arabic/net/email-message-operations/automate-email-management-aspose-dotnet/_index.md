@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة إدارة البريد الإلكتروني في .NET باستخدام Aspose.Email: دليل شامل لتكامل Exchange Server
 
 ## مقدمة
@@ -194,11 +189,3 @@ public static void MoveMessageToFolder(IEWSClient client, ExchangeMailboxInfo ma
 - **تحميل**:احصل على أحدث إصدار من [تنزيلات Aspose](https://releases.aspose.com/email/net/)
 - **شراء**:فكر في شراء ترخيص من [صفحة شراء Aspose](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية عبر [إصدار Aspose المجاني](https://releases.aspose.com/email/ne
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

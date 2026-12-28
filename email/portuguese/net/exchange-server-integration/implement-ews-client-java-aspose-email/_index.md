@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementar o cliente Exchange Web Services (EWS) em Java usando Aspose.Email
 
 ## Introdução
@@ -226,11 +221,3 @@ A5: Visita [Página de Licença Temporária da Aspose](https://purchase.aspose.c
 - **Documentação:** [Documentação do Aspose.Email .NET](https://reference.aspose.com/email/net/)
 - **Download:** [Comunicados de e-mail do Aspose](https://releases.aspose.com/email/net/)
 - **Comprar:** [Compre a licença do Aspose Email para .NET](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

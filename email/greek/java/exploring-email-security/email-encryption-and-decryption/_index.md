@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Κρυπτογράφηση και αποκρυπτογράφηση email με το Aspose.Email
-
 
 ## Εισαγωγή
 
@@ -103,11 +96,3 @@ String decryptedBody = encryptedMessage.getBodyText();
 Επισκεφθείτε την τεκμηρίωση του API [εδώ](https://reference.aspose.com/email/java/) για λεπτομερείς πληροφορίες και παραδείγματα.
 
 Τώρα έχετε μια ολοκληρωμένη κατανόηση της κρυπτογράφησης και αποκρυπτογράφησης email χρησιμοποιώντας το Aspose.Email για Java. Ξεκινήστε να ασφαλίζετε τα email σας σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

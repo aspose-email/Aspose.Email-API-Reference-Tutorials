@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Rozlišování vložených a regulárních příloh - přístup v C#
-
 
 ## Úvod do rozlišování vložených a regulárních příloh - přístup v C#
 
@@ -115,11 +108,3 @@ K obsahu vložené přílohy můžete přistupovat pomocí příslušných vlast
 ### Mohu ukládat běžné přílohy na určité místo na disku?
 
 Rozhodně! Běžné přílohy můžete ukládat na určité místo na disku pomocí `Save` metodu objektu přílohy a poskytnutí požadované cesty k souboru.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

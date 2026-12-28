@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheers IMAP-verbindingen en -query's met Aspose.Email voor .NET
 
 ## Invoering
@@ -233,11 +228,3 @@ A: Ja, na het ophalen van berichten, gebruik de `DownloadAttachment()` methode d
 - **Download Bibliotheek**: [Aspose e-mailreleases](https://releases.aspose.com/email/net/)
 - **Licentie kopen**: [Koop Aspose.Email](https://purchase.aspose.com/buy)
 - **Gratis proefperiode en tijdelijke licentie**: [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

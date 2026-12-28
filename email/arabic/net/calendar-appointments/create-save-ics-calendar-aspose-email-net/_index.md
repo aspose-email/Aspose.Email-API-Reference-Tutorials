@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء عناصر التقويم وحفظها كملفات ICS باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -161,11 +156,3 @@ calendar.Save(dataDir + "CalendarItem_out.ics", AppointmentSaveFormat.Ics);
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 نأمل أن يُمكّنك هذا الدليل من تحسين إدارة تقويمك باستخدام Aspose.Email لـ .NET. جرّب تطبيق هذه الخطوات واستكشف الإمكانات الكاملة للمكتبة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

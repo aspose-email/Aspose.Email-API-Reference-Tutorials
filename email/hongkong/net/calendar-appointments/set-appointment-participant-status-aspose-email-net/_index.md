@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 設定預約參與者狀態
 ## 如何使用 Aspose.Email for .NET 管理預約中的參與者狀態
 在當今快節奏的商業環境中，有效率地組織和管理會議至關重要。設定參與者狀態（例如「已接受」或「已拒絕」）可以顯著簡化預約安排流程。本指南將指導您使用 Aspose.Email for .NET 實現此功能。
@@ -160,11 +155,3 @@ if (!Directory.Exists(outputDirectory))
 - **支援論壇**： [Aspose 電子郵件支持](https://forum.aspose.com/c/email/10)
 
 嘗試在您的專案中實施這些解決方案並體驗 Aspose.Email for .NET 的強大功能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

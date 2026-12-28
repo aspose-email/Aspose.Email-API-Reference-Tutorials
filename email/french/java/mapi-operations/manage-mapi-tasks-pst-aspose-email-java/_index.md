@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gérer les tâches MAPI dans PST avec Aspose.Email pour Java
 
 Gérer efficacement les tâches MAPI de Microsoft Outlook est essentiel à la productivité personnelle et à la réussite des projets d'entreprise. Ce guide complet vous guidera dans la création et la gestion de tâches MAPI à l'aide de la puissante bibliothèque Aspose.Email pour Java.
@@ -178,11 +173,3 @@ En suivant ce guide, vous avez appris à créer et gérer des tâches MAPI dans 
 - [Essai gratuit](https://releases.aspose.com/email/java/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Truy xuất thư mục hiệu quả từ Exchange Server bằng Aspose.Email cho .NET
 ## Giới thiệu
 Bạn có muốn quản lý và truy xuất thông tin thư mục hiệu quả từ Exchange Server bằng .NET không? Cho dù bạn là nhà phát triển duy trì các giải pháp email cấp doanh nghiệp hay chỉ đơn giản là muốn tối ưu hóa hiệu suất hệ thống của mình, việc truy xuất thư mục có hỗ trợ phân trang có thể hợp lý hóa quy trình làm việc của bạn. Trong hướng dẫn này, chúng tôi sẽ đi sâu vào cách Aspose.Email for .NET tạo điều kiện cho tương tác liền mạch với Microsoft Exchange Server, tập trung vào việc truy xuất thông tin thư mục hiệu quả.
@@ -126,11 +121,3 @@ Trong hướng dẫn này, bạn đã học cách lấy thông tin thư mục hi
 - [Dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

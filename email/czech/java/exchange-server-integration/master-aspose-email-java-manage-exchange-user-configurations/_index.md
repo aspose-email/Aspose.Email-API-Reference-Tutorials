@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Email v Javě: Správa uživatelských konfigurací v Exchange
 
 Správa uživatelských konfigurací na serveru Microsoft Exchange může být náročná, ale Aspose.Email pro Javu tento proces výrazně zjednodušuje. Tento tutoriál vás provede správou uživatelských konfigurací na serveru Exchange pomocí Aspose.Email pro Javu a zahrnuje čtení, vytváření, aktualizaci a mazání konfigurací.
@@ -183,11 +178,3 @@ Pro další informace a zdroje:
 - **Nákup**Navštivte [Nákupní stránka Aspose](https://purchase.aspose.com/buy) pro licencování.
 - **Bezplatná zkušební verze**Testování funkcí bez závazků [stránka ke stažení zkušební verze](https://releases.aspose.com/email/java/).
 - **Dočasná licence**Získejte dočasnou licenci prostřednictvím [tento odkaz](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

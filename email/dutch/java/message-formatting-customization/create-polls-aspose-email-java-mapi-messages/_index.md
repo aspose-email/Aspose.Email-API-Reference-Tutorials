@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Interactieve peilingen in e-mails maken met Aspose.Email Java en MAPI-berichten
 
 ## Invoering
@@ -184,11 +179,3 @@ Klaar om je e-mails te verbeteren? Begin vandaag nog met de implementatie van de
 - **Ondersteunings- en communityforum**: [Aspose E-mailondersteuning](https://forum.aspose.com/c/email/10)
 
 Met Aspose.Email voor Java kunt u interactieve en boeiende e-mailcommunicatie creëren die resultaat oplevert. Veel plezier met programmeren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

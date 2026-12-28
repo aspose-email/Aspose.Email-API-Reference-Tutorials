@@ -86,11 +86,6 @@ url: /ko/java/calendar-appointments/aspose-email-java-outlook-follow-up-flags/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용한 Outlook 플래그 설정 (Java)
 
 ## 소개
@@ -314,17 +309,8 @@ A: 메시지 컬렉션을 순회하면서 각 `MapiMessage`에 `FollowUpManager.
 **테스트 환경:** Aspose.Email for Java 25.4 (JDK 16)  
 **작성자:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Email for Java로 Outlook 카테고리 관리 - 종합 가이드](/email/java/calendar-appointments/manage-outlook-categories-aspose-email-java/)
 - [Aspose.Email으로 Outlook 메모 만들기 Java – 전체 가이드](/email/java/calendar-appointments/create-customize-outlook-notes-aspose-email-java/)
 - [Aspose.Email for Java를 사용한 Microsoft Exchange 작업 생성: 완전 가이드](/email/java/exchange-server-integration/create-tasks-exchange-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

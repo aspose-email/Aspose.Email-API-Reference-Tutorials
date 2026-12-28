@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come elencare i messaggi di Exchange utilizzando Aspose.Email per Java: una guida completa
 
 ## Introduzione
@@ -199,11 +194,3 @@ Assolutamente sì. Assicurati che l'URL del server sia aggiornato in modo da rif
 - **Forum di supporto**: [Supporto e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Inizia il tuo percorso con Aspose.Email per Java per semplificare la gestione della posta elettronica.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

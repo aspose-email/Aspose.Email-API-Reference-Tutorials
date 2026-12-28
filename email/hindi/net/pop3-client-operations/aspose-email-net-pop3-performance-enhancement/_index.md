@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ईमेल पुनर्प्राप्ति गति बढ़ाएँ: Aspose.Email .NET का POP3 मल्टी-कनेक्शन मोड
 
 ## परिचय
@@ -154,11 +149,3 @@ double performanceRelation = singleConnectionModeTimeSpan.TotalMilliseconds / mu
    
 2. **मैं .NET के लिए Aspose.Email कैसे स्थापित करूं?**
    - अपने प्रोजेक्ट में Aspose.Email जोड़ने के लिए .NET CLI या पैकेज मैनेजर के माध्यम से दिए गए इंस्टॉलेशन कमांड का उपयोग करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

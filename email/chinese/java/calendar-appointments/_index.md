@@ -74,10 +74,6 @@ url: /zh/java/calendar-appointments/
 weight: 5
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 生成 ics 文件 Java – 电子邮件日历和约会，使用 Aspose.Email
 
 在本教程中，您将了解如何使用 Aspose.Email **generate ics file java** 程序。无论您是构建会议调度器、与 Microsoft Exchange 集成，还是仅需导出日历数据，我们都会一步步引导您完成整个过程——从创建事件对象到保存符合标准的 .ics 文件。您还将看到如何 **create calendar event java**，以便发送、存储或导入到任何日历客户端。
@@ -182,10 +178,3 @@ weight: 5
 - [解析 ics 文件 Java – 使用 Aspose.Email 读取日历事件](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [如何导出 ICS – 设置状态 – Aspose.Email Java](/email/java/calendar-appointments/aspose-email-java-set-participant-status-write-ics/)
 - [如何使用 Aspose.Email 创建日历项 Java](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

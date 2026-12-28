@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektivní správa poštovních schránek Exchange pomocí Aspose.Email pro Javu: Komplexní průvodce
 
 ## Zavedení
@@ -201,11 +196,3 @@ A5: Importujte Aspose.Email jako závislost, nakonfigurujte ji s vaší licencí
 - **Nákup:** [Koupit Aspose.Email](https://purchase.aspose.com/buy)
 - **Bezplatná zkušební verze:** [Bezplatné zkušební verze e-mailů Aspose](https://releases.aspose.com/email/java/)
 - **Dočasná licence:** [Žádost o dočasnou licenci](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

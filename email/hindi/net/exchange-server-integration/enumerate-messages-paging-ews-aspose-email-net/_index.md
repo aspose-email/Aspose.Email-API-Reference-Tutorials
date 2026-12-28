@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # कुशल ईमेल प्रबंधन: .NET के लिए Aspose.Email का उपयोग करके EWS में पेजिंग के साथ संदेशों की गणना करें
 
 ## परिचय
@@ -147,11 +142,3 @@ while (!pagedMessageInfoCol.LastPage)
 - **सहायता**: दौरा करना [ईमेल के लिए Aspose फ़ोरम](https://forum.aspose.com/c/email/10)
 
 .NET के लिए Aspose.Email के साथ ईमेल प्रबंधन में निपुणता प्राप्त करने की अपनी यात्रा आरंभ करें, तथा अपने अनुप्रयोगों में बड़े डेटासेट को संभालने के तरीके में परिवर्तन लाएं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

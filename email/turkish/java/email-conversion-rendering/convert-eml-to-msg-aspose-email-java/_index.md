@@ -70,12 +70,6 @@ url: /tr/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email for Java'ı Kullanarak EML'yi MSG'ye Dönüştürme
 
 EML (**RFC 822** standardı) dosyalarını **MSG** (Microsoft Outlook'un tescilli formatı) formatına dönüştürmek, Java arka uçlarını Outlook tabanlı iş akışlarıyla entegre ederken yaygın bir görevdir. Bu rehberde **Aspose** kullanarak bu dönüşümü hızlı, güvenilir ve ölçeklenebilir bir şekilde nasıl yapacağınızı öğreneceksiniz. Ortam kurulumunu, Maven bağımlılık yapılandırmasını, lisanslamayı, bir EML dosyasını yüklemeyi, özel dönüşüm seçeneklerini uygulamayı ve sonunda temiz bir MSG dosyası kaydetmeyi adım adım inceleyeceğiz. Sonunda tek bir mesajı ya da binlerce EML dosyasını sadece birkaç satır Java kodu ile toplu olarak dönüştürebileceksiniz.
@@ -261,8 +255,6 @@ C: Kesinlikle. Aspose.Email, EML'den MSG'ye tüm ekleri dosya adları ve MIME ti
 **Test Edilen Sürüm:** Aspose.Email for Java 25.4 (JDK 16 sınıflandırıcısı)  
 **Yazar:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>
@@ -331,10 +323,3 @@ try {
 - [Aspose.Email for Java Kullanarak EML Dosyalarındaki Gömülü Mesajları Korumak](/email/java/email-message-operations/aspose-email-java-eml-embedded-messages-preservation/)
 - [Aspose.Email for Java ile MSG'yi MHT'ye Dönüştürme – Kapsamlı Kılavuz](/email/java/email-conversion-rendering/convert-mapi-messages-to-mht-aspose-email-java/)
 - [Aspose.Email for Java Kullanarak EML Dosyalarından E‑posta Eklerini Çıkarma – Tam Kılavuz](/email/java/attachments-handling/manage-eml-attachments-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

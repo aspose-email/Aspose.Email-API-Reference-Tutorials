@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET Kullanarak MSG'yi TNEF Çok Parçalı E-postaya Nasıl Dönüştürebilirsiniz
 
 ## giriiş
@@ -163,11 +158,3 @@ Uygulamaya başlamaya hazır mısınız? Daha derinlemesine inceleyin [Aspose.E-
 - **Geçici Lisans**: [Geçici Lisans Başvurusu Yapın](https://purchase.aspose.com/temporary-license/)
 
 E-posta dönüşümlerinde ustalaşma yolculuğunuza başlayın ve sisteminizin birlikte çalışabilirliğini bugünden geliştirin!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

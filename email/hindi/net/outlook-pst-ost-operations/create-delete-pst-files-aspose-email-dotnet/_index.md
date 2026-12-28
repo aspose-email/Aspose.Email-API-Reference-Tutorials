@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके PST फ़ाइलें कैसे बनाएँ और हटाएँ: एक संपूर्ण गाइड
 
 ## परिचय
@@ -193,11 +188,3 @@ folder.AddFile(Path.Combine(dataDir, "attachment_1.doc"), null);
 - **मुफ्त परीक्षण**: Aspose.Email को निःशुल्क आज़माएँ, यहाँ से एक परीक्षण लें [यहाँ](https://releases.aspose.com/email/net/).
 - **अस्थायी लाइसेंस**: अस्थायी लाइसेंस के लिए आवेदन करें [इस लिंक](https://purchase.aspose.com/temporary-license/).
 - **सहयता मंच**: प्रश्नों या समस्याओं के लिए, यहां जाएं [Aspose ईमेल सहायता फ़ोरम](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

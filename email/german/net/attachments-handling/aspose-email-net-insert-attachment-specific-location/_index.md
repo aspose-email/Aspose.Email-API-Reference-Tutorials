@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fügen Sie MSG-Anhänge an einem bestimmten Ort mit Aspose.Email für .NET ein
 
 ## Einführung
@@ -183,11 +178,3 @@ Bewerten Sie den Umfang Ihres Projekts, einschließlich der Anzahl der Benutzer 
 - **Unterstützung**: [Besuchen Sie das Aspose Support Forum](https://forum.aspose.com/c/email/10)
 
 Durch die Integration dieser Vorgehensweisen in Ihre Projekte sind Sie bestens gerüstet, um E-Mail-Anhänge mit Aspose.Email für .NET präzise und effizient zu verwalten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -46,10 +46,6 @@ url: /nl/java/calendar-appointments/create-mapi-calendar-daily-recurrence-aspose
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Maak outlook calendar java met dagelijkse herhaling en uitzonderingen
 
 Het efficiënt beheren van terugkerende gebeurtenissen kan een uitdaging zijn, vooral wanneer je een **outlook calendar java** nodig hebt die dagelijkse herhalingspatronen en occasionele uitzonderingen ondersteunt. In deze tutorial leer je hoe je Outlook calendar Java‑objecten maakt, dagelijkse herhaling configureert, uitzonderingsinstanties toevoegt, en uiteindelijk **save calendar to PST** gebruikt met Aspose.Email for Java. Aan het einde heb je een herbruikbare code‑snippet die je in elke Java‑gebaseerde planningsservice kunt gebruiken.
@@ -267,11 +263,3 @@ A: Absoluut – de hier getoonde stappen vormen een kernonderdeel van elke Aspos
 - [Outlook‑kalender PST exporteren met Aspose.Email – Java](/email/java/calendar-appointments/create-save-mapi-calendar-aspose-email-java/)
 - [Hoe een kalenderitem maken in Java met Aspose.Email](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [Kalenderdeeluitnodiging maken met Aspose.Email voor Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

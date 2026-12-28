@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как запрашивать и отображать созданные пользователем папки в Outlook PST с помощью Aspose.Email для Java
 
 ## Введение
@@ -179,11 +174,3 @@ finally {
 - Бесплатная пробная версия: [Загрузить пробную версию](https://releases.aspose.com/email/java/)
 
 Следуя этому руководству, вы сможете использовать возможности Aspose.Email для Java для более эффективного управления файлами Outlook PST!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

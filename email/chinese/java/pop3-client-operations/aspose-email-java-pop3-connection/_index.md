@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email 在 Java 中安全地连接到 POP3 服务器
 ## 介绍
 使用 Java 连接 POP3 服务器遇到困难？本指南将帮助您使用 Aspose.Email for Java 安全地连接 POP3 服务器，无论它们是需要 SSL 还是需要通过 HTTP 代理访问。学完本教程后，您将能够轻松设置安全的电子邮件连接。
@@ -120,11 +115,3 @@ Aspose.Email for Java 提供集成电子邮件功能的解决方案：
 - **临时执照：** [获得临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持论坛：** [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
 本指南为您提供使用 Aspose.Email for Java 自信地实现和管理 POP3 服务器连接的知识，增强您的电子邮件管理能力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

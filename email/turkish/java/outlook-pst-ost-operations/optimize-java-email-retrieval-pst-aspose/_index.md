@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PST Dosyalarından Java E-posta Alma: Aspose.Email Kullanarak Optimize Etme
 
 ## giriiş
@@ -179,11 +174,3 @@ PST dosyalarıyla çalışırken performansı optimize etmek hayati önem taşı
 - İşlenen e-posta sayısını azaltmak için filtreleri akıllıca kullanın.
 - Kullanımdan sonra akışları ve nesneleri kapatarak belleği yönetin.
 - Geliştirmelerden ve hata düzeltmelerinden faydalanmak için Aspose.Email for Java'yı düzenli olarak güncelleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

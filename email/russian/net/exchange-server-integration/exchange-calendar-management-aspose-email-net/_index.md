@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Управление календарем Exchange с помощью Aspose.Email .NET: подробное руководство
 
 Эффективное управление календарем в бизнес-среде имеет решающее значение, особенно при использовании таких инструментов, как Microsoft Exchange Server. Это руководство проведет вас через использование библиотеки Aspose.Email .NET для бесперебойного управления встречами в календаре на сервере Exchange.
@@ -157,11 +152,3 @@ A: Да, Aspose.Email поддерживает создание и управл�
 - [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
 
 Погрузитесь в мир управления календарем с Aspose.Email для .NET и оптимизируйте свои бизнес-процессы уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

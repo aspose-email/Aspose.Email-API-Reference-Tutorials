@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java でメールを暗号化・復号化する方法
 
 ## 導入
@@ -228,11 +223,3 @@ if (dMsg != null && !dMsg.isEncrypted()) {
 このチュートリアルでは、Aspose.Email for Java を使用してメールメッセージを暗号化および復号化する方法を学びました。セットアッププロセス、詳細な実装手順、実用的なアプリケーション、パフォーマンスに関する考慮事項についても解説しました。 
 
 スキルをさらに強化するには、これらの機能を実際のアプリケーションに統合したり、Aspose.Email for Java が提供する追加機能を調べたりしてみてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

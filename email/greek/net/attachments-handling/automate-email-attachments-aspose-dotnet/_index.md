@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποιήστε τα συνημμένα ηλεκτρονικού ταχυδρομείου με το Aspose.Email για .NET
 ## Πώς να προσθέσετε πολλά συνημμένα σε ένα email χρησιμοποιώντας το Aspose.Email για .NET
 ### Εισαγωγή
@@ -147,11 +142,3 @@ message.Save(outputFile, SaveOptions.DefaultMsgUnicode);
 - **Δωρεάν δοκιμή**: [Λήψη δωρεάν έκδοσης](https://releases.aspose.com/email/net/)
 - **Προσωρινή Άδεια**: [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 - **Υποστήριξη**: [Φόρουμ ηλεκτρονικού ταχυδρομείου Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

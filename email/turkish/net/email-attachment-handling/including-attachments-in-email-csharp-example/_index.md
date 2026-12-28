@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-postaya Ekler Ekleme - C# Örneği
-
 
 ## E-postaya Ekler Eklemeye Giriş
 
@@ -119,11 +112,3 @@ Evet, Aspose.Email'i SMTPS veya STARTTLS gibi protokolleri kullanarak güvenli b
 ### Aspose.Email'in yetenekleri hakkında daha fazla bilgiyi nerede bulabilirim?
 
 Aspose.Email'in özellikleri, sınıfları ve yöntemleri hakkında daha ayrıntılı bilgi için şuraya bakın: [Aspose.Email API Referansı](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

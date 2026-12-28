@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytváření e-mailů ve formátu HTML pomocí Aspose.Email
-
 
 ## Zavedení
 
@@ -128,13 +121,3 @@ Ano, Aspose.Email pro Javu je vhodný pro vytváření jednoduchých i složitý
 Aspose.Email pro Javu nabízí funkce pro zpracování oznámení o stavu doručení e-mailů (DSN) a sledování doručení e-mailů. Můžete implementovat logiku pro sledování otevírání e-mailů, nedoručení a dalších událostí souvisejících s doručením.
 ### Kde najdu další zdroje a dokumentaci k Aspose.Email pro Javu?
 Komplexní dokumentaci, návody a příklady naleznete na stránce s dokumentací k Aspose.Email pro Java API: [Dokumentace k Aspose.Email pro Java API](https://reference.aspose.com/email/java/)
-
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

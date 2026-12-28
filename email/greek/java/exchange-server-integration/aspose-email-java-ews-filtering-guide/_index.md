@@ -48,11 +48,6 @@ url: /el/java/exchange-server-integration/aspose-email-java-ews-filtering-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αποκτώντας τον έλεγχο του φιλτραρίσματος email με Aspose.Email Java & EWS: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -228,15 +223,6 @@ SearchFilter.Or συγχωνεύει φίλτρα ώστε οποιαδήποτ�
 - [Πώς να δημιουργήσετε μια παρουσία EWSClient χρησιμοποιώντας Aspose.Email για Java: Οδηγός ενσωμάτωσης Exchange Server](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Πώς να κατεβάσετε email από Exchange Server χρησιμοποιώντας Aspose.Email Java](/email/java/exchange-server-integration/aspose-email-java-exchange-server-download/)
 - [Διαχείριση πληροφοριών γραμματοκιβωτίου EWS χρησιμοποιώντας Aspose.Email για Java: Ένας ολοκληρωμένος οδηγός](/email/java/exchange-server-integration/manage-ews-mailbox-info-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.email.MailQueryBuilder;

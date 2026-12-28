@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email ile Exchange Mesajları EML/MSG Olarak Nasıl Kaydedilir
 
 ## giriiş
@@ -234,11 +229,3 @@ A2: Şunu kullanın: `saveMessage` yöntemden `IEWSClient` Mesaj URI'sini ve ç�
 
 **S3: Aspose.Email'i Microsoft dışındaki e-posta sunucuları için kullanabilir miyim?**
 C3: Evet, Aspose.Email IMAP, POP3, SMTP ve daha fazlası dahil olmak üzere birden fazla protokolü destekler ve bu da onu çeşitli e-posta sistemleri için çok yönlü hale getirir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

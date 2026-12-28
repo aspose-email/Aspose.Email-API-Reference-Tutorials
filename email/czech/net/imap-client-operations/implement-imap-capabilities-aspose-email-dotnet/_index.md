@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Získání možností IMAP pomocí Aspose.Email pro .NET: Podrobný návod
 
 ## Zavedení
@@ -139,11 +134,3 @@ Jste připraveni začít? Zkuste tyto kroky implementovat ve svém dalším proj
 - [Bezplatná zkušební verze a dočasná licence](https://releases.aspose.com/email/net/)
 
 Pro další pomoc se obraťte na fórum podpory Aspose na adrese [Fórum Aspose](https://forum.aspose.com/c/email/10)Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

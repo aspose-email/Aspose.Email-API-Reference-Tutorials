@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mails verzenden met CC/BCC met Aspose.Email voor .NET
 
 In de huidige, onderling verbonden wereld is het efficiënt beheren van e-mailcommunicatie cruciaal. Of het nu gaat om de coördinatie van een project of het versturen van nieuwsbrieven, e-mails moeten meerdere ontvangers naadloos bereiken. Met de kracht van Aspose.Email voor .NET kunt u dit proces stroomlijnen door gepersonaliseerde berichten te versturen met CC- en BCC-opties, zodat uw e-mails veilig en betrouwbaar worden verzonden. Deze tutorial begeleidt u bij het instellen van een e-mailbericht en het configureren van een SMTP-client met Aspose.Email voor .NET.
@@ -179,11 +174,3 @@ A: Overweeg om e-mails in batches te versturen en zorg voor een goede foutverwer
 - **Ondersteuningsforum**: [Aspose E-mailondersteuning](https://forum.aspose.com/c/email/10)
 
 Nu is het jouw beurt om deze oplossing te implementeren en de uitgebreide mogelijkheden van Aspose.Email voor .NET te verkennen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

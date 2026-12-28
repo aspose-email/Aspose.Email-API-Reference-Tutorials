@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyiapkan Klien IMAP Menggunakan Aspose.Email untuk .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -170,11 +165,3 @@ Dalam panduan ini, kami mengeksplorasi cara menyiapkan klien IMAP dan mengambil 
 - **Mendukung:** [Forum Email Aspose](https://forum.aspose.com/c/email/10)
 
 Terapkan strategi ini untuk membuka kemampuan email yang hebat di aplikasi .NET Anda dengan Aspose.Email. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

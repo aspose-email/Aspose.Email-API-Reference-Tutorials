@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestión de tareas maestras en .NET: Crear MapiTask con periodicidad mensual mediante Aspose.Email
 
 ## Introducción
@@ -187,11 +182,3 @@ Siguiendo este tutorial, aprendió a aprovechar Aspose.Email para .NET para crea
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
 
 Al integrar Aspose.Email para .NET en su proyecto, podrá optimizar la gestión de tareas. ¡Pruebe estas funciones hoy mismo y compruebe los beneficios de primera mano!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

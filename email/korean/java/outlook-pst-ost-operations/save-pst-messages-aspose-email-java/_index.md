@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용하여 PST 메시지를 스트림 및 파일에 저장
 
 ## 소개
@@ -209,11 +204,3 @@ Aspose.Email for Java를 사용하여 PST 메시지를 저장하는 방법을 �
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 지금 Aspose.Email for Java로 여정을 시작하고 이메일 관리 프로세스를 간소화하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

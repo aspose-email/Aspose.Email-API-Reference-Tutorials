@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して、毎月の定期的な MAPI タスクをマスターする
 
 ## 導入
@@ -162,11 +157,3 @@ A5: コミュニティフォーラムや専門家によるサポートには、 
 - **購入：** [Aspose.Email を購入](https://purchase.aspose.com/buy)
 - **無料トライアル:** [Aspose.Email を試す](https://releases.aspose.com/email/net/)
 - **一時ライセンス:** [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

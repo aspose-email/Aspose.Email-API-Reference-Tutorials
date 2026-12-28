@@ -83,10 +83,6 @@ url: /el/java/attachments-handling/aspose-email-java-master-msg-attachments-pars
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ενσωμάτωση email σε email – μετατροπή MSG σε EML με Aspose.Email for Java
 
 ## Εισαγωγή
@@ -301,20 +297,11 @@ outer.save("outer_with_embedded.msg");
 **Δοκιμάστηκε με:** Aspose.Email 25.4 for Java (JDK 16)  
 **Συγγραφέας:** Aspose
 
-
-
 ## Σχετικοί οδηγοί
 
 - [Πώς να φορτώσετε και να αναλύσετε αρχεία Outlook MSG χρησιμοποιώντας το Aspose.Email for Java: Ένας ολοκληρωμένος οδηγός](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [Πώς να εξάγετε συνημμένα email από μηνύματα email χρησιμοποιώντας το Aspose.Email for Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
 - [Πώς να εισάγετε συνημμένο σε αρχεία MSG χρησιμοποιώντας το Aspose.Email for Java](/email/java/attachments-handling/mastering-attachment-manipulation-aspose-email-java/)
-
-
-
-
-
-
-
 
 ```java
 // Direct answer: Convert MSG to EML in two lines
@@ -326,10 +313,3 @@ msg.save("output.eml", SaveOptions.getDefaultEml());
 License license = new License();
 license.setLicense("path/to/your/license/file");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

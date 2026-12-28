@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So ersetzen Sie eingebettete MSG-Anhänge mit Aspose.Email für .NET
 
 ## Einführung
@@ -168,11 +163,3 @@ Bereit für die Implementierung dieser Lösung? Besuchen Sie unseren Ressourcenb
 - [Support-Forum](https://forum.aspose.com/c/email/10)
 
 Begeben Sie sich mit Aspose.Email auf Ihre Reise, um die E-Mail-Verarbeitung in .NET zu meistern, und bringen Sie Ihre Fähigkeiten in der Anwendungsentwicklung auf die nächste Stufe!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guida C# - Estrazione delle intestazioni delle email
-
 
 Ti sei mai chiesto come estrarre le intestazioni delle email usando C#? Le intestazioni delle email contengono informazioni preziose su mittente, destinatario, oggetto e altri dettagli. In questa guida, ti guideremo passo passo attraverso il processo di estrazione delle intestazioni delle email utilizzando la potente libreria Aspose.Email per .NET. Questa libreria offre un set completo di funzionalità per lavorare con le email nelle tue applicazioni .NET.
 
@@ -171,11 +164,3 @@ if (subject.Contains("urgent"))
 ### Dove posso accedere alla documentazione di Aspose.Email e scaricare la libreria?
 
 Puoi trovare la documentazione su [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/)Per scaricare la libreria, visitare [https://releases.aspose.com/email/net/](https://releases.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

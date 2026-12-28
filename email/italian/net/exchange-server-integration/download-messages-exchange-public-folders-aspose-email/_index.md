@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come scaricare messaggi dalle cartelle pubbliche di Exchange utilizzando Aspose.Email per .NET: una guida completa
 
 ## Introduzione
@@ -173,11 +168,3 @@ Come passaggi successivi, valuta la possibilità di esplorare altre funzionalit�
 - **Licenza temporanea**: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Supporto del forum Aspose](https://forum.aspose.com/c/email/10)
 Seguendo questa guida completa, sarai pronto a implementare e ampliare la funzionalità di download dei messaggi dalle cartelle pubbliche di Exchange utilizzando Aspose.Email per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

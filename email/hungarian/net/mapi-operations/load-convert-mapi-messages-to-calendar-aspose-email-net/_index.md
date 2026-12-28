@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI üzenetek konvertálása naptári eseményekké az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -165,11 +160,3 @@ V: A [Aspose fórumok](https://forum.aspose.com/c/email/10) nagyszerű hely, aho
 - **Ingyenes próbaverzió**: Tölts le egy próbaverziót innen: [Aspose ingyenes próbaverziók](https://releases.aspose.com/email/net/).
 - **Ideiglenes engedély**: Igényeljen egyet a következőn keresztül: [Ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/).
 - **Támogatási fórum**: Lépj kapcsolatba a közösséggel a következőn: [Aspose Fórumok](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

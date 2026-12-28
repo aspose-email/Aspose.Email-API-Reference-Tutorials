@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 기술 - HTML 본문을 일반 텍스트로 변환
-
 
 오늘날 디지털 시대에 이메일 커뮤니케이션은 우리의 개인적, 직업적 삶에서 중요한 역할을 합니다. 이메일에는 더 나은 표현을 위해 HTML 형식의 콘텐츠가 포함되는 경우가 많습니다. 하지만 이메일의 HTML 본문에서 일반 텍스트를 추출해야 하는 경우가 있습니다. 이 글에서는 C#, Aspose.Email, Aspose.Words for .NET을 사용하여 이 작업을 효율적으로 수행하는 방법을 안내합니다.
 
@@ -83,11 +76,3 @@ A4: 네, Aspose.Email은 이메일 자동화를 위한 광범위한 기능을 �
 A5: Aspose 웹사이트에서 API 문서와 리소스를 탐색할 수 있습니다. [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/) 그리고 [https://reference.aspose.com/words/net/](https://reference.aspose.com/words/net/).
 
 이제 HTML 이메일 콘텐츠를 일반 텍스트로 변환하는 기술을 익혔으니, C#에서 이메일 처리 능력을 향상시킬 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

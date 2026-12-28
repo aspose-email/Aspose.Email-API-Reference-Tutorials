@@ -14,12 +14,6 @@ keywords:
 - read email subject header
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # How to Read Header and Create Email Custom Headers with Aspose.Email
 
 ## Introduction to Email Headers
@@ -111,11 +105,3 @@ A: Use Aspose.Email’s `MailMessage.load` in a loop or leverage its `MailMessag
 **Last Updated:** 2026-04-02  
 **Tested With:** Aspose.Email for Java 24.11 (2024‑2026)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

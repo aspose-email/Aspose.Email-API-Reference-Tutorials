@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Автоматизируйте управление электронной почтой в .NET с помощью Aspose.Email: полное руководство по интеграции с Exchange Server
 
 ## Введение
@@ -194,11 +189,3 @@ public static void MoveMessageToFolder(IEWSClient client, ExchangeMailboxInfo ma
 - **Скачать**: Получите последнюю версию с сайта [Загрузки Aspose](https://releases.aspose.com/email/net/)
 - **Покупка**: Рассмотрите возможность приобретения лицензии на [Страница покупки Aspose](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**: Начните с бесплатной пробной версии через [Aspose Free Release](https://releases.aspose.com/email/ne
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

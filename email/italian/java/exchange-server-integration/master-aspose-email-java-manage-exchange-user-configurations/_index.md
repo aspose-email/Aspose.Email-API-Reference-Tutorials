@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Email Java: gestione delle configurazioni utente in Exchange
 
 Gestire le configurazioni utente su Microsoft Exchange può essere complicato, ma Aspose.Email per Java semplifica notevolmente questo processo. Questo tutorial illustra la gestione delle configurazioni utente su un server Exchange utilizzando Aspose.Email per Java, illustrando le procedure di lettura, creazione, aggiornamento ed eliminazione delle configurazioni.
@@ -183,11 +178,3 @@ Per ulteriori informazioni e risorse:
 - **Acquistare**: Visita [Pagina di acquisto di Aspose](https://purchase.aspose.com/buy) per la concessione di licenza.
 - **Prova gratuita**: Prova le funzionalità senza impegno su [pagina di download di prova](https://releases.aspose.com/email/java/).
 - **Licenza temporanea**: Ottieni una licenza temporanea tramite [questo collegamento](https://purchase.aspose.com/temporary-license/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

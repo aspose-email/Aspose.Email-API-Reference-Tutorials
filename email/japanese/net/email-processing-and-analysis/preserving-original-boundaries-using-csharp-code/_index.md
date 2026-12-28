@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# コードを使用して元の境界を保持する
-
 
 ## 元の境界の保存について
 
@@ -115,11 +108,3 @@ Aspose.Email ライブラリを使用すると、元の境界が保持された�
 ### Aspose.Email for .NET の詳細情報はどこで入手できますか?
 
 包括的なドキュメントと例については、 [Aspose.Email ドキュメント](https://reference.aspose.com/email/net/) ページ。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

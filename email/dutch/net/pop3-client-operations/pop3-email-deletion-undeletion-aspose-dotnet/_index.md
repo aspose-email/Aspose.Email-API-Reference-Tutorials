@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u POP3-e-mails verwijdert en ongedaan maakt met Aspose.Email voor .NET
 
 In het huidige digitale tijdperk is efficiënt e-mailbeheer cruciaal voor productiviteit en beveiliging. Het beheren van e-mails kan complex zijn, vooral als het gaat om het verwijderen en herstellen van belangrijke berichten. Deze tutorial begeleidt je bij het verbinden met een POP3-server met Aspose.Email voor .NET, het verwijderen van e-mails en het vervolgens annuleren van de verwijdering. Aan het einde van dit artikel heb je geleerd hoe je deze functionaliteiten naadloos kunt implementeren.
@@ -86,11 +81,3 @@ using Aspose.Email.Clients.Pop3;
 
 Pop3Client client = new Pop3Client("mail.aspose.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

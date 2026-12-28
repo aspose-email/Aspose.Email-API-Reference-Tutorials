@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ kết nối POP3 trong Java với Aspose.Email: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -166,11 +161,3 @@ Nếu bạn thích hướng dẫn này, hãy chia sẻ nó với những ngườ
 - **Bản dùng thử miễn phí và giấy phép tạm thời:** [Nhận bản dùng thử miễn phí của bạn](https://releases.aspose.com/email/java/) | [Đơn xin cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Hướng dẫn này nhằm mục đích cung cấp nền tảng vững chắc để làm việc với máy chủ email trong Java bằng Aspose.Email. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

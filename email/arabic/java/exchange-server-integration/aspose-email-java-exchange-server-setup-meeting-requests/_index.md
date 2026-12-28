@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إعداد Aspose.Email واستخدامه لـ Java مع Microsoft Exchange Server
 
 ## مقدمة
@@ -199,11 +194,3 @@ import com.aspose.email.Appointment;
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 ابدأ رحلتك لإتقان أتمتة البريد الإلكتروني باستخدام Aspose.Email لـ Java اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

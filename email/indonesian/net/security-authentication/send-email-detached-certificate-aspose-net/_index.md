@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengirim Email dengan Sertifikat Terpisah Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -167,11 +162,3 @@ Langkah selanjutnya dapat mencakup penjelajahan fitur tambahan Aspose.Email atau
 - **Uji Coba Gratis:** https://releases.aspose.com/email/net/
 - **Lisensi Sementara:** https://purchase.aspose.com/lisensi-sementara/
 - **Forum Dukungan:** https://forum.aspose.com/c/email/10
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

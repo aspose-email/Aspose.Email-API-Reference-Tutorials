@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come implementare eventi ricorrenti in .NET con Aspose.Email: una guida passo passo
 
 ## Introduzione
@@ -147,11 +142,3 @@ Per ulteriori informazioni e supporto:
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
 
 Con questo tutorial, sarai pronto a implementare eventi ricorrenti utilizzando la libreria Aspose.Email nei tuoi progetti .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

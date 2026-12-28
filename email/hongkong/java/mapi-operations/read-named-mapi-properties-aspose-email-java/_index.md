@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Java 中使用 Aspose.Email 讀取命名 MAPI 屬性
 
 ## 介紹
@@ -201,11 +196,3 @@ public class ReadMapiPropertyFromAttachmentFeature {
    - 是的，遍歷附件集合並對每個項目應用類似的屬性提取邏輯。
 3. **如果我的應用程式需要處理 MSG 或 EML 以外格式的電子郵件怎麼辦？**
    - Aspose.Email 支援多種電子郵件格式；請參閱 [Aspose 的文檔](https://docs.aspose.com/email/java/) 了解詳情。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

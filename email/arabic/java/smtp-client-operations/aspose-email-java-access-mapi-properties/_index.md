@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان أتمتة البريد الإلكتروني: الوصول إلى خصائص Outlook MAPI ومعالجتها باستخدام Aspose.Email Java
 
 ## مقدمة
@@ -204,11 +199,3 @@ System.out.println("Reloaded = " + mapi2.getAttachments().get_Item(mapi2.getAtta
    - يركز Aspose.Email بشكل أساسي على ملفات Microsoft Outlook MSG.
 5. **كيف يمكنني دمج هذا في الأنظمة الحالية؟**
    - استخدم واجهات برمجة التطبيقات للاتصال بـ CRM أو منصات أخرى، والاستفادة من إمكانيات تكامل Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

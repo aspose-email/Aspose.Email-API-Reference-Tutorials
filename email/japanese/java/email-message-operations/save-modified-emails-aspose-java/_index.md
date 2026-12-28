@@ -47,10 +47,6 @@ tags:
 title: Aspose.Email for Java を使用したメールの一括保存
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email for Java を使用したメールのバッチ保存
 
 このガイドでは、Aspose.Email for Java を使用して **メールをバッチ保存** し、コンテンツを変更する方法を紹介します。数千通のメッセージをアーカイブしたり、件名をリネームしたり、EML ファイルを変換したりする必要がある場合でも、以下の手順でライセンス設定から Maven 連携、MSG または EML 形式での保存まで網羅しています。
@@ -173,10 +169,3 @@ A: ファイルパスのリストをループし、各メッセージをロー�
 - [Aspose.Email for Java を使用して Exchange メッセージを EML と MSG に保存する方法](/email/java/exchange-server-integration/save-exchange-messages-aspose-email-java/)
 - [Aspose.Email for Java で MSG メールを保存する方法](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
 - [Aspose.Email for Java で EML を MSG に変換する – ステップバイステップガイド](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

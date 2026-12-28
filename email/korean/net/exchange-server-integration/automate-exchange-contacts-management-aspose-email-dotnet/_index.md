@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Exchange 연락처 관리 자동화
 
 ## Aspose.Email for .NET을 사용하여 Exchange 연락처를 삭제하고 관리하는 방법
@@ -190,11 +185,3 @@ A5: Aspose.Email의 API를 사용하여 다른 애플리케이션과 호환되�
 - **구입**: [Aspose 이메일 구매](https://purchase.aspose.com/buy)
 - **무료 체험**: [Aspose 이메일 무료 체험판](https://releases.aspose.com/email/net/)
 - **임시 면허**: [임시 면허를 받으세요](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

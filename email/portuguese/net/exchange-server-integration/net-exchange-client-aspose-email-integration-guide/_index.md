@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Integrando o cliente .NET Exchange com o Aspose.Email: um guia completo para desenvolvedores
 
 ## Introdução
@@ -197,11 +192,3 @@ A5: Verifique as permissões da pasta e certifique-se de que o URI especificado 
 - **Fórum de Suporte**: [Suporte Aspose](https://forum.aspose.com/c/email/10)
 
 Este guia completo deve fornecer a você o conhecimento necessário para integrar e gerenciar e-mails com o Aspose.Email para .NET de forma eficaz. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

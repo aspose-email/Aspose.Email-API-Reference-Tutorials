@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manajemen Tugas Utama di Exchange Server Menggunakan Aspose.Email untuk .NET
 
 Mengelola tugas secara efektif sangat penting dalam lingkungan bisnis apa pun, terutama saat menangani komunikasi dan penjadwalan email yang ekstensif. Panduan komprehensif ini akan menunjukkan cara menggunakan Aspose.Email untuk .NET guna menyederhanakan pengelolaan tugas di server Exchange.
@@ -176,11 +171,3 @@ Siap untuk menerapkan solusi ini? Kunjungi [Dokumentasi Aspose](https://referenc
 - **Uji Coba Gratis**Mulailah dengan uji coba gratis untuk mengevaluasi fitur di [tautan ini](https://releases.aspose.com/email/net/).
 - **Lisensi Sementara**: Dapatkan lisensi sementara untuk pengujian yang diperpanjang dari [Di Sini](https://purchase.aspose.com/temporary-license/).
 - **Mendukung**: Butuh bantuan? Bergabunglah dengan forum komunitas Aspose atau hubungi bagian dukungan secara langsung.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

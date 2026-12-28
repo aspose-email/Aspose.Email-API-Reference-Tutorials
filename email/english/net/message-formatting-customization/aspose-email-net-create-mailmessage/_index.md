@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creating and Configuring a MailMessage with Aspose.Email for .NET
 
 Welcome to this comprehensive guide on creating and configuring a `MailMessage` using the powerful Aspose.Email for .NET library. Whether you're managing email communications programmatically or integrating email functionalities into your applications, mastering how to configure emails efficiently is crucial. This tutorial will walk you through setting up a mail message complete with recipients, CCs, and BCCs, ensuring that your communication flow is smooth and organized.
@@ -187,11 +182,3 @@ For further exploration:
 - **Support Forum**: [Aspose.Email Support](https://forum.aspose.com/c/email/10)
 
 Feel free to reach out for support or join the Aspose community discussions if you have further questions. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

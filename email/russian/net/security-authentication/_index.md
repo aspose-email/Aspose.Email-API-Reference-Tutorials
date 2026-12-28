@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по безопасности электронной почты и аутентификации для Aspose.Email Java
 
 Наши руководства по безопасности и аутентификации демонстрируют, как защитить электронную почту с помощью Aspose.Email для Java. Эти практические руководства охватывают внедрение шифрования электронной почты, добавление цифровых подписей, настройку подписи DKIM, настройку безопасной аутентификации и программное управление соединениями SSL/TLS. Каждое руководство содержит подробные примеры кода Java для распространенных сценариев безопасности, помогая вам создавать приложения, которые поддерживают конфиденциальность и целостность электронной почты, обеспечивая при этом надлежащую аутентификацию отправителя.
@@ -51,11 +46,3 @@
 - [Форум Aspose.Email](https://forum.aspose.com/c/email)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

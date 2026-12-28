@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java で UID を使用して IMAP メッセージを効率的に削除する
 
 ## 導入
@@ -211,11 +206,3 @@ Aspose.Email for Java を使って効率的な IMAP メッセージ管理を行�
 - [無料トライアルと一時ライセンス](https://releases.aspose.com/email/java/)
 
 さらに詳しいサポートについては、 [Asposeフォーラム](https://forum.aspose.com/c/email/10) 他のユーザーや専門家と交流しましょう。楽しいコーディングを！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

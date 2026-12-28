@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل رسائل MAPI وحفظها بتنسيق MHTML باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -172,11 +167,3 @@ dynamic msg.Save(outputFile, opt);
    - استخدم تقنيات فعالة للذاكرة مثل البث لقراءة/كتابة الملفات الكبيرة.
 4. **هل يمكنني دمج هذه الميزة في تطبيق الويب؟**
    - بالتأكيد! هذه الميزة مثالية لتطبيقات الويب التي تتطلب ميزات إدارة البريد الإلكتروني.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý dữ liệu email hiệu quả: Tải và trích xuất tệp OLM bằng Aspose.Email .NET
 
 ## Giới thiệu
@@ -177,11 +172,3 @@ Trong hướng dẫn này, bạn đã học cách tải và trích xuất tin nh
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Bằng cách tận dụng Aspose.Email cho .NET, bạn có thể dễ dàng nâng cao quy trình quản lý dữ liệu email của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

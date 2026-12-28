@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके PST फ़ोल्डरों को कैसे मर्ज करें: एक व्यापक गाइड
 
 ## परिचय
@@ -166,11 +161,3 @@ Microsoft Outlook द्वारा आपके कंप्यूटर प�
 - **सहयता मंच**: [एस्पोज समुदाय](https://forum.aspose.com/c/email/10)
 
 हमें उम्मीद है कि यह गाइड आपको .NET के लिए Aspose.Email का उपयोग करके अपनी PST फ़ाइलों को कुशलतापूर्वक प्रबंधित करने में सक्षम बनाती है। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

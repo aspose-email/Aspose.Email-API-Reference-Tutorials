@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la gestione della posta elettronica IMAP con Aspose.Email .NET: connettersi e recuperare le informazioni sulla casella di posta
 
 ## Introduzione
@@ -166,11 +161,3 @@ Pronti a fare un ulteriore passo avanti? Provate a implementare queste soluzioni
 - [Forum di supporto Aspose](https://forum.aspose.com/c/email/10)
 
 Esplorando queste risorse, puoi approfondire le funzionalità di Aspose.Email e sfruttarne appieno il potenziale nelle tue soluzioni di gestione della posta elettronica.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

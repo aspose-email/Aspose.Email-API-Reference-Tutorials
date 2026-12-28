@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κρυπτογράφηση email σε .NET με Aspose.Email: Ένας πλήρης οδηγός για προγραμματιστές
 
 ## Εισαγωγή
@@ -171,11 +166,3 @@ msg.Encrypt(publicCert);
 - **Δωρεάν δοκιμή:** [Δωρεάν δοκιμή Aspose](https://releases.aspose.com/email/net/)
 - **Προσωρινή Άδεια:** [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ υποστήριξης:** [Υποστήριξη μέσω email από την Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

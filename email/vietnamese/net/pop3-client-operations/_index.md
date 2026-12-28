@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn sử dụng POP3 Email Client cho Aspose.Email Java
 
 Làm chủ việc triển khai ứng dụng thư POP3 với hướng dẫn chi tiết Aspose.Email dành cho các nhà phát triển Java. Các hướng dẫn từng bước này trình bày cách kết nối với máy chủ POP3, tải xuống tin nhắn, truy xuất thông tin thư và xử lý email theo chương trình. Mỗi hướng dẫn cung cấp các ví dụ mã Java thực tế cho các tình huống ứng dụng thư POP3 phổ biến, giúp bạn xây dựng các ứng dụng có thể tải xuống và quản lý email hiệu quả từ máy chủ thư POP3 với hiệu suất đáng tin cậy và xác thực an toàn.
@@ -87,11 +82,3 @@ Tìm hiểu cách lấy biên lai đã đọc và gửi email hiệu quả bằn
 - [Diễn đàn Aspose.Email](https://forum.aspose.com/c/email)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

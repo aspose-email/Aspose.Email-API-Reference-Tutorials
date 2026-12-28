@@ -15,12 +15,6 @@ url: /th/java/customizing-email-headers/extracting-and-analyzing-email-headers/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # สกัดหัวข้ออีเมลด้วย Aspose.Email – บทแนะนำ Java
 
 ## แนะนำการสกัดและวิเคราะห์หัวข้ออีเมลด้วย Aspose.Email
@@ -147,11 +141,3 @@ A: แน่นอน API ของไลบรารีสามารถเข
 **อัปเดตล่าสุด:** 2026-04-05  
 **ทดสอบด้วย:** Aspose.Email for Java 23.12 (ล่าสุด ณ เวลาที่เขียน)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

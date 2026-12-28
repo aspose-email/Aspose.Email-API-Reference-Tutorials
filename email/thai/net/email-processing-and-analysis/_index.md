@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การประมวลผลและวิเคราะห์อีเมลอย่างมีประสิทธิภาพด้วย Aspose.Email สำหรับ .NET
-
 
 ## การแนะนำ
 
@@ -51,11 +44,3 @@
 เรียนรู้การแปลงเนื้อหาอีเมล HTML เป็นข้อความธรรมดาได้อย่างง่ายดายโดยใช้ Aspose.Email สำหรับ .NET คำแนะนำและโค้ดโดยละเอียด สำรวจเลยตอนนี้!
 ### [การรักษาขอบเขตดั้งเดิมโดยใช้โค้ด C#](./preserving-original-boundaries-using-csharp-code/)
 เรียนรู้วิธีการรักษาขอบเขตดั้งเดิมของไฟล์แนบอีเมลโดยใช้ C# และ Aspose.Email สำหรับ .NET คำแนะนำทีละขั้นตอนพร้อมโค้ดต้นฉบับ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

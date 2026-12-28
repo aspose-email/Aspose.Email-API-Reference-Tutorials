@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zautomatyzuj tworzenie wiadomości MSG w programie Outlook za pomocą Aspose.Email dla języka Java
 ## Kompleksowy przewodnik po tworzeniu i zarządzaniu plikami wiadomości programu Outlook za pomocą Aspose.Email dla języka Java
 ### Wstęp
@@ -157,11 +152,3 @@ Gotowy do działania? Zacznij wdrażać to, czego się nauczyłeś już dziś!
 - **Pobierz Aspose.Email:** [Wydania Aspose](https://releases.aspose.com/email/java/)
 - **Kup licencję:** [Kup teraz](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna:** [Rozpocznij bezpłatny okres próbny](https://startaspose.com/free-email-trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

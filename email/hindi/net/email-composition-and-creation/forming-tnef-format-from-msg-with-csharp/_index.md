@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ MSG से TNEF प्रारूप बनाना
-
 
 ##  TNEF प्रारूप और MSG फ़ाइलों का परिचय
 
@@ -110,11 +103,3 @@ Aspose.Email आपके विशिष्ट आवश्यकताओं �
 ### मैं .NET के लिए Aspose.Email के बारे में और अधिक जानकारी कहां से प्राप्त कर सकता हूं?
 
 आप .NET के लिए Aspose.Email के लिए विस्तृत दस्तावेज़ और संसाधन यहां पा सकते हैं [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/)यह दस्तावेज़ आपको लाइब्रेरी की विशेषताओं और क्षमताओं को जानने में सहायता करेगा।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

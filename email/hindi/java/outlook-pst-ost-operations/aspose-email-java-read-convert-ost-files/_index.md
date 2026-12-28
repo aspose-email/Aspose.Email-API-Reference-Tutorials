@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java में महारत हासिल करना: OST फ़ाइलें कैसे पढ़ें और परिवर्तित करें
 
 ## परिचय
@@ -210,11 +205,3 @@ A2: सुनिश्चित करें कि JDK 16 या उच्च�
 
 **प्रश्न 3: मैं बड़ी OST फ़ाइलों को कुशलतापूर्वक कैसे संभालूँ?**
 A3: बैचों में प्रक्रिया करें, मेमोरी उपयोग को सावधानीपूर्वक प्रबंधित करें, और जहां संभव हो, वहां अतुल्यकालिक संचालन पर विचार करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

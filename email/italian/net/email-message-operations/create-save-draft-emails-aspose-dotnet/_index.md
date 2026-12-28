@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Creare e salvare bozze di email utilizzando Aspose.Email per .NET: una guida passo passo
 
 ## Introduzione
@@ -152,11 +147,3 @@ R: Sì, puoi modificare le proprietà dei messaggi prima di convertirli e salvar
 - **Supporto:** [Forum di posta elettronica Aspose](https://forum.aspose.com/c/email/10)
 
 Fai oggi stesso il passo successivo e inizia a implementare questa potente soluzione di gestione della posta elettronica nelle tue applicazioni .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

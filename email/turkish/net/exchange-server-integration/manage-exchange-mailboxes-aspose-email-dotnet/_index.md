@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Exchange Posta Kutularını Nasıl Bağlayabilir ve Yönetebilirsiniz
 
 ## giriiş
@@ -195,11 +190,3 @@ A5: Ücretsiz deneme sınırlı işlevselliğe izin verir. Tüm özelliklerin ki
 - **İndirmek**: [GitHub'daki Son Sürüm](https://releases.aspose.com/email/net/)
 - **Satın almak**: [Lisans satın al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: [Aspose.Email'i deneyin](https://downloads.aspose.com/email-net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

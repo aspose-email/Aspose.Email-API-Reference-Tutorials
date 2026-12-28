@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Seguridad y firmas del correo electrónico
-
 
 ## Introducción
 
@@ -28,16 +21,7 @@ Los tutoriales de seguridad de correo electrónico profundizan en los detalles d
 
 Los tutoriales de firmas de correo electrónico se centran en permitir a los desarrolladores crear y administrar firmas de correo electrónico personalizadas con Aspose.Email para .NET. Los desarrolladores pueden explorar técnicas para incorporar elementos de marca, información de contacto y avisos legales en las firmas de correo electrónico. Estos tutoriales ofrecen instrucciones paso a paso para configurar plantillas de firmas de correo electrónico, incrustar imágenes y enlaces, y automatizar la inserción de firmas. Aspose.Email para .NET simplifica la gestión de firmas de correo electrónico, permitiendo a los desarrolladores mejorar sus aplicaciones con una imagen de marca profesional y consistente.
 
-
 ## Tutoriales de seguridad y firmas de correo electrónico
 
 ### [Firmar correos electrónicos con DKIM mediante código C#](./signing-emails-with-dkim-using-csharp-code/)
 Aprenda a proteger sus correos electrónicos con DKIM usando C# y Aspose.Email para .NET. Guía paso a paso con código fuente. Mejore la confianza y la autenticidad de sus correos electrónicos.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके दिनांक के अनुसार PST फ़ाइलों को विभाजित करने के लिए मार्गदर्शिका
 
 ## परिचय
@@ -192,11 +187,3 @@ using (PersonalStorage personalStorage = PersonalStorage.FromFile(dataDir + "Per
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
 
 आज ही .NET के लिए Aspose.Email के साथ कुशल ईमेल प्रबंधन की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

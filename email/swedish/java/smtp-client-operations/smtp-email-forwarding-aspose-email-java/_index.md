@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SMTP-e-postvidarebefordran med Aspose.Email för Java: En omfattande guide
 
 den digitala eran är det viktigt för utvecklare som arbetar med företags- eller kundkommunikationssystem att hantera e-post programmatiskt. Den här guiden ger en detaljerad genomgång av hur man konfigurerar en SMTP-klient med Aspose.Email för Java för att vidarebefordra e-postmeddelanden effektivt utan att använda ... `MailMessage`Låt oss utforska hur det här kraftfulla verktyget kan möta dina behov av e-postautomatisering.
@@ -128,11 +123,3 @@ try {
     // Vidarebefordra e-postmeddelandet med hjälp av SmtpClient-instansen och mottagarsamlingen.
     client.forward("Sender@domain.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

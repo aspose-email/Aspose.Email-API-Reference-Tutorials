@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-posta Yönetimini Otomatikleştirin: .NET için Aspose.Email ile Exchange Server'a Bağlanın
 
 **Aspose.Email for .NET'i kullanarak Exchange sunucunuzda e-posta görevlerini sorunsuz bir şekilde otomatikleştirin ve üretkenliği artırmak için gelen kutusu kuralları oluşturun.**
@@ -171,11 +166,3 @@ Daha karmaşık koşullara göre kuralları özelleştirerek veya bu çözümü 
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET'ten yararlanmak, Exchange sunucunuzu yönetme şeklinizi değiştirebilir ve onu geliştirme cephaneliğinizde güçlü bir araç haline getirebilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

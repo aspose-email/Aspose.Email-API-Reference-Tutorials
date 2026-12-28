@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo conectar y configurar un cliente IMAP usando Aspose.Email para .NET
 
 ## Introducción
@@ -178,11 +173,3 @@ Siguiendo esta guía, ha aprendido a conectarse a un servidor IMAP con Aspose.Em
 - Documentación: [Documentación de Aspose Email .NET](https://reference.aspose.com/email/net/)
 - Descargar: [Descargas de los últimos lanzamientos](https://releases.aspose.com/email/net/)
 - Compra: [Comprar Aspose.Email](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

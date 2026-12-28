@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 加载和显示电子邮件属性
 
 ## 介绍
@@ -157,11 +152,3 @@ A5：当然！Aspose.Email 可以高效地处理批量操作，非常适合自�
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 当您继续使用 Aspose.Email for .NET 时，请随意探索这些资源！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

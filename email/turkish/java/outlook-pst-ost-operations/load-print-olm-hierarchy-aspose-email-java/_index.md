@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email Kullanarak Ana Yük ve Yazdırma OLM Hiyerarşisi
 
 ## giriiş
@@ -158,11 +153,3 @@ E-postaları dışa aktarma veya ekleri yönetme gibi Aspose.Email'in diğer öz
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu eğitimin Aspose.Email for Java ile yükleme ve yazdırma OLM hiyerarşisini uygulamanıza yardımcı olmasını umuyoruz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

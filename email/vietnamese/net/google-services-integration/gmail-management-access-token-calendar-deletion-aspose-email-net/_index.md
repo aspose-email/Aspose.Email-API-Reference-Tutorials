@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Quản lý Lịch Gmail với Aspose.Email .NET: Truy xuất Mã thông báo truy cập và Xóa tự động
 
 ## Giới thiệu
@@ -166,11 +161,3 @@ Khám phá các chức năng bổ sung do Aspose.Email cung cấp cho .NET để
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
 
 Bằng cách làm theo hướng dẫn này, bạn sẽ được trang bị đầy đủ để khai thác sức mạnh của Aspose.Email cho .NET trong việc tối ưu hóa các tác vụ quản lý Gmail của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

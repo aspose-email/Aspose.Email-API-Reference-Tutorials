@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Thêm Tệp Đính Kèm Vào Sự Kiện Lịch Outlook Sử Dụng Aspose.Email Cho .NET
 
 ## Giới thiệu
@@ -168,11 +163,3 @@ Aspose.Email hỗ trợ nhiều trình khách email khác nhau, nhưng các ch�
 - **Ủng hộ**: [Diễn đàn Email Aspose](https://forum.aspose.com/c/email/10)
 
 Khám phá các tài nguyên này để biết thêm hỗ trợ và thông tin khi bạn triển khai giải pháp này vào ứng dụng của mình!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

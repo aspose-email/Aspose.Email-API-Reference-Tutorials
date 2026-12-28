@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajout d'en-têtes personnalisés dans Aspose.Email
-
 
 ## Introduction
 
@@ -123,7 +116,6 @@ public class AddCustomHeadersExample {
 
 Dans ce guide, vous avez appris à ajouter des en-têtes personnalisés à un e-mail avec Aspose.Email pour Java. Vous pouvez personnaliser vos e-mails avec différents en-têtes pour répondre à vos besoins spécifiques.
 
-
 ## FAQ (Foire aux questions)
 
 ### Que sont les en-têtes personnalisés dans les messages électroniques ?
@@ -140,11 +132,3 @@ Dans ce guide, vous avez appris à ajouter des en-têtes personnalisés à un e-
 
 ### Comment puis-je extraire des en-têtes personnalisés des e-mails reçus ?
    Vous pouvez utiliser le `getHeaders` méthode sur les e-mails reçus `MailMessage` objet pour récupérer et traiter les en-têtes personnalisés.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -74,11 +74,6 @@ url: /vi/java/attachments-handling/build-send-emails-attachments-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gửi Email HTML Java với Tệp Đính Kèm Sử Dụng Aspose.Email
 
 ## Giới thiệu
@@ -289,12 +284,3 @@ Bạn hiện đã có một quy trình hoàn chỉnh, sẵn sàng cho môi trư�
 - [Cách Gửi Email Sử Dụng Aspose.Email trong Java: Hướng Dẫn Toàn Diện cho Các Hoạt Động Khách Hàng SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [Làm Chủ Aspose.Email Java: Đặt Header Email Tùy Chỉnh và Gửi Email Sử Dụng SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [Cách Trích Xuất Tệp Đính Kèm Từ Tin Nhắn Email Sử Dụng Aspose.Email cho Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

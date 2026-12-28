@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して MAPI メッセージから投票結果を抽出する
 
 メールメッセージから直接投票結果を読み取るプロセスを効率化したいとお考えですか？今日のデジタルコミュニケーション環境において、回答を効率的に管理・分析することは、状況を一変させる可能性があります。この包括的なガイドでは、Aspose.Email for .NET を使用して、MAPI メッセージから投票情報を簡単に抽出する方法を詳しく説明します。
@@ -140,11 +135,3 @@ CRM システムとの統合を検討して、投票結果からのデータ入�
 - **無料トライアル**： [Aspose Email 無料トライアル](https://releases.aspose.com/email/net/)
 - **一時ライセンス**： [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Aspose コミュニティフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

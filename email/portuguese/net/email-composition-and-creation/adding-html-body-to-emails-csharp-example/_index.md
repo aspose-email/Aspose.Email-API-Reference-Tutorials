@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Adicionando corpo HTML a e-mails - Exemplo em C#
-
 
 A comunicação por e-mail tornou-se parte integrante das interações empresariais e pessoais modernas. Embora os e-mails em texto simples cumpram seu propósito, incorporar conteúdo HTML pode aprimorar significativamente seu apelo visual e funcionalidade. Neste artigo, forneceremos um guia passo a passo completo, com exemplos de código-fonte em C#, sobre como adicionar um corpo HTML a e-mails usando o Aspose.Email para .NET.
 
@@ -88,11 +81,3 @@ Incorporar conteúdo HTML às suas mensagens de e-mail com o Aspose.Email para .
 
 ### Onde posso encontrar documentação completa do Aspose.Email para .NET?
    Você pode visitar a documentação do Aspose em [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

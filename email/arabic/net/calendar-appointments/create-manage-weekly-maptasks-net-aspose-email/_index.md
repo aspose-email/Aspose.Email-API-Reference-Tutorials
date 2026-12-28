@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء مهام MapiTask أسبوعية متكررة في .NET باستخدام Aspose.Email
 
 ## مقدمة
@@ -190,11 +185,3 @@ task.Save(dataDir + "/SetWeeklyEndAfterDateMultipleDaysRecurrence_out.msg", Task
 
 **س: هل يمكنني تخصيص أنماط التكرار بشكل أكبر؟**
 ج: نعم، يمكنك استخدام أنواع تكرار مختلفة مثل اليومي أو الشهري عن طريق تعديل `PatternType` ممتلكات `MapiCalendarRecurrencePattern`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

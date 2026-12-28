@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile E-posta Alımında Ustalaşma: Nihai IMAP İstemciniz ve Sorgu Kılavuzunuz
 
 ## giriiş
@@ -218,11 +213,3 @@ Diğer Aspose.Email özelliklerini entegre ederek veya gelişmiş sorgu teknikle
    - Kaynakları etkili bir şekilde yönetmek için toplu işleme ve verimli sorgu yapılarını kullanın.
 4. **.NET'te e-posta almak için Aspose.Email'e alternatifler nelerdir?**
    - MailKit veya System.Net.Mail gibi kütüphaneleri düşünün, ancak Aspose.Email daha geniş işlevsellik sunar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

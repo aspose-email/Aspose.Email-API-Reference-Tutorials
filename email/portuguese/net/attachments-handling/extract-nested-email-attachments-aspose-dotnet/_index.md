@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como extrair anexos de e-mail aninhados usando Aspose.Email para .NET
 
 ## Introdução
@@ -188,11 +183,3 @@ Tome uma atitude hoje mesmo e comece a implementar essas soluções em seus apli
 
 5. **Existe um limite para o tamanho dos e-mails que posso processar com esse método?**
    - Embora o Aspose.Email seja robusto, e-mails muito grandes podem exigir estratégias adicionais de gerenciamento de memória.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Conservare gli allegati TNEF utilizzando Aspose.Email per .NET: una guida completa
 
 Stai riscontrando difficoltà nel mantenere l'integrità degli allegati TNEF durante la conversione delle email? Molti sviluppatori hanno problemi con file corrotti o incompleti a causa della perdita dei limiti originali. Questa guida ti mostrerà come utilizzare Aspose.Email per .NET per preservare perfettamente questi cruciali limiti degli allegati.
@@ -147,11 +142,3 @@ Pronti a metterlo in pratica? Provate a implementare queste soluzioni e scoprite
 - **Supporto**: [Forum di posta elettronica Aspose](https://forum.aspose.com/c/email/10)
 
 Ci auguriamo che questa guida ti aiuti a gestire efficacemente gli allegati TNEF nei tuoi progetti .NET utilizzando Aspose.Email. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

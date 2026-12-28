@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET için Aspose.Email Kullanarak C#'ta SMTP İstemcisi Nasıl Kurulur ve E-postalar Nasıl Gönderilir
 
 ## giriiş
@@ -186,11 +181,3 @@ Uygulamanızı daha da geliştirmek için Aspose.Email'in ekler, e-postalardaki 
 - **Destek Forumu**: [Aspose E-posta Desteği](https://forum.aspose.com/c/email/10)
 
 Bu kılavuzu takip ederek, Aspose.Email ile .NET uygulamalarınızda etkili e-posta çözümleri uygulamaya doğru iyi bir yoldasınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

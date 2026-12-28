@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET の実装に関する包括的なガイド: OAuth を使用した Google カレンダーの管理
 
 ## 導入
@@ -185,11 +180,3 @@ Aspose.Email を使用して既存の Google カレンダーを取得し、そ�
 - **無料トライアル**無料トライアルから始めましょう [ここ](https://releases。aspose.com/email/net/).
 - **一時ライセンス**一時ライセンスを取得する [ここ](https://purchase。aspose.com/temporary-license/).
 - **サポート**サポートについてはAsposeフォーラムをご覧ください [このリンク](https://forum。aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

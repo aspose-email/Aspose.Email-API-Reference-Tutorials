@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java 電子郵件解析與分析教學課程
 
 我們的電子郵件解析和分析教學將向您展示如何使用 Java 中的 Aspose.Email 從電子郵件中提取有價值的資訊。這些逐步指南示範如何解析電子郵件標頭、提取收件者資訊、分析郵件內容、處理退回通知以及如何以程式設計方式實現進階電子郵件智慧。每個教學都包含常見電子郵件分析場景的實用 Java 程式碼範例，可協助您建立能夠有效提取、處理和利用電子郵件資料的應用程式。
@@ -69,11 +64,3 @@
 - [Aspose.Email論壇](https://forum.aspose.com/c/email)
 - [免費支援](https://forum.aspose.com/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

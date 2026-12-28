@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 활용한 Exchange Server 연결 및 대화 관리 마스터하기
 
 ## 소개
@@ -173,11 +168,3 @@ foreach (var messageInfo in messages)
 - **지원하다**: https://forum.aspose.com/c/email/10
 
 이러한 기술을 구현하고 Aspose.Email for .NET으로 이메일 관리 역량을 한 단계 높여보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

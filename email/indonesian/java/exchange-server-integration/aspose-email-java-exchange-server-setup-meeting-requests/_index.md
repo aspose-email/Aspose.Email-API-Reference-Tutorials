@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyiapkan dan Menggunakan Aspose.Email untuk Java dengan Microsoft Exchange Server
 
 ## Perkenalan
@@ -199,11 +194,3 @@ Anda telah berhasil menyiapkan Aspose.Email untuk Java, terhubung dengan Exchang
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Mulailah perjalanan Anda untuk menguasai otomatisasi email dengan Aspose.Email untuk Java hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 向 Thunderbird 發送郵件：逐步指南
 
 ## 介紹
@@ -172,11 +167,3 @@ Aspose.Email 與 Thunderbird 整合可提供多種實用應用：
 - **支持：** [Aspose 電子郵件論壇](https://forum.aspose.com/c/email/10)
 
 探索這些資源，加深您的理解，並使用 Aspose.Email for .NET 增強您的專案。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

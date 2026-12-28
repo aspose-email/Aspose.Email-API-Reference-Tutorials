@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ladda och visa e-postmottagare med Aspose.Email för .NET
 ## Introduktion
 dagens digitala värld är det viktigt för företag och utvecklare att hantera e-postdata effektivt. Oavsett om du utvecklar ett internt verktyg eller automatiserar e-postarbetsflöden kan extrahering och visning av mottagarinformation från e-postmeddelanden öka produktiviteten. Den här omfattande guiden guidar dig genom att använda Aspose.Email för .NET för att ladda ett e-postmeddelande och visa mottagarnas information.
@@ -131,11 +126,3 @@ Som nästa steg, överväg att utforska ytterligare funktioner i Aspose.Email f�
 - **Tillfällig licens**: [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Aspose e-postsupport](https://forum.aspose.com/c/email/10)
 Vi hoppas att den här guiden har varit till hjälp för att visa hur man använder Aspose.Email för .NET för att hantera information om e-postmottagare. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

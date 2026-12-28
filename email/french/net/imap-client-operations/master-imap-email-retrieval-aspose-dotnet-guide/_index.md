@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la récupération des e-mails IMAP avec Aspose.Email .NET : guide étape par étape
 
 ## Introduction
@@ -171,11 +166,3 @@ A5 : Récupérez uniquement les données nécessaires, utilisez des filtres pou
 - **Forum d'assistance**: [Assistance par e-mail Aspose](https://forum.aspose.com/c/email/10) 
 
 Grâce à ces ressources, vous êtes prêt à utiliser Aspose.Email pour vos projets .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

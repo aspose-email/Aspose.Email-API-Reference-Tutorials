@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके Outlook कैलेंडर ईवेंट में अनुलग्नक कैसे जोड़ें
 
 ## परिचय
@@ -168,11 +163,3 @@ Aspose.Email विभिन्न ईमेल क्लाइंट का स
 - **सहायता**: [Aspose ईमेल फोरम](https://forum.aspose.com/c/email/10)
 
 अपने अनुप्रयोगों में इस समाधान को लागू करते समय अतिरिक्त सहायता और जानकारी के लिए इन संसाधनों का अन्वेषण करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

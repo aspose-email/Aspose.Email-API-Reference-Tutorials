@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل ملفات EML وإرسالها باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -191,11 +186,3 @@ catch (Exception ex)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
 
 مع هذا الدليل الشامل، أنت جاهز تمامًا للبدء في استخدام Aspose.Email لـ .NET في مشاريعك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment se connecter à un serveur Exchange et récupérer des conseils de messagerie avec Aspose.Email pour Java
 
 Dans le contexte économique actuel, en constante évolution, une gestion efficace des communications par e-mail est cruciale. De nombreuses organisations rencontrent des difficultés pour gérer de grands volumes d'e-mails et assurer une distribution fluide. Se connecter à un serveur Exchange peut simplifier ces processus en automatisant des tâches telles que la récupération des conseils de messagerie, qui fournissent des informations précieuses sur l'état de vos e-mails. Dans ce tutoriel, nous découvrirons comment utiliser Aspose.Email pour Java pour vous connecter à un serveur Exchange et récupérer efficacement les conseils de messagerie.
@@ -187,11 +182,3 @@ R : Oui, il est conçu avec des fonctionnalités de niveau entreprise et des cap
 ## Ressources
 - **Documentation**: Pour des références et des guides API détaillés, visitez [Documentation par e-mail Aspose](https://reference.aspose.com/email/java/).
 - **Télécharger**: Obtenez la dernière version d'Aspose.Email pour Java à partir de [Téléchargements d'Aspose](https://releases.aspose.com/email/java/) ou via Maven.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка черновиков сообщений в C# — сохранение электронной почты как черновика
-
 
 ## Введение
 
@@ -111,11 +104,3 @@ loadedDraft.Save("updated_draft.eml", SaveOptions.DefaultEml);
 ### Поддерживает ли библиотека Aspose.Email другие функции, связанные с электронной почтой?
 
 Да, библиотека Aspose.Email предлагает широкий спектр функций для работы с сообщениями электронной почты, включая отправку, получение и обработку писем и вложений. Вы можете обратиться к документации для получения более подробной информации: [здесь](https://reference.aspose.com)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Email .NET: Triển khai EWS Restore với các ngoại lệ tùy chỉnh
 
 ## Giới thiệu
@@ -198,11 +193,3 @@ Sẵn sàng thực hiện bước tiếp theo? Triển khai các chiến lược
    - Sử dụng NuGet Package Manager hoặc .NET CLI để thêm gói vào dự án của bạn.
 3. **Tôi có thể sử dụng Aspose.Email với các phiên bản .NET Framework cũ hơn không?**
    - Có, nhưng hãy đảm bảo khả năng tương thích bằng cách kiểm tra tài liệu của thư viện.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

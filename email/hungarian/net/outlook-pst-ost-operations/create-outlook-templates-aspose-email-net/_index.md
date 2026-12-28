@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook sablonok létrehozása az Aspose.Email for .NET segítségével
 
 Az e-mail sablonok hatékony kezelése időt takaríthat meg és biztosíthatja a kommunikáció egységességét. Automatizálja az e-mail sablonok létrehozásának és módosításának folyamatát az Outlookban az Aspose.Email for .NET segítségével.
@@ -151,11 +146,3 @@ Fedezze fel a további lehetőségeket ezen funkciók nagyobb alkalmazásokba in
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

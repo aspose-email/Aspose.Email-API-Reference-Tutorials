@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menghubungkan dan Menanyakan Server IMAP dengan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -238,11 +233,3 @@ Kami mendorong Anda untuk mencoba menerapkan solusi ini dalam proyek Anda dan be
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan mengikuti tutorial ini, Anda akan siap untuk mulai mengintegrasikan fungsi-fungsi IMAP ke dalam aplikasi .NET Anda menggunakan Aspose.Email. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

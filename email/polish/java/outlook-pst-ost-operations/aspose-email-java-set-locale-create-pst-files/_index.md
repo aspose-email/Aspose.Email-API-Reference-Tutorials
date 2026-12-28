@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ustawić ustawienia regionalne i utworzyć plik PST za pomocą Aspose.Email dla Java
 
 ## Wstęp
@@ -153,11 +148,3 @@ Gotowy do wdrożenia tych rozwiązań? Wypróbuj opisane powyżej kroki i zinteg
 - **Bezpłatna wersja próbna**:Rozpocznij bezpłatny okres próbny od [Strona bezpłatnej wersji próbnej Aspose](https://releases.aspose.com/email/java/).
 - **Licencja tymczasowa**:Uzyskaj tymczasową licencję [Tutaj](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**:Dołącz do społeczności lub zadawaj pytania na [Forum Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

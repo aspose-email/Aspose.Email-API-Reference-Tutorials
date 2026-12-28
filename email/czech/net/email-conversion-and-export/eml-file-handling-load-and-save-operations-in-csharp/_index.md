@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zpracování souborů EML - operace načítání a ukládání v C#
-
 
 ## Úvod do souborů EML
 
@@ -158,11 +151,3 @@ Ano, Aspose.Email umožňuje dávkové načítání více souborů EML, což usn
 ### Je Aspose.Email vhodný pro komerční projekty?
 
 Ano, Aspose.Email je všestranná knihovna vhodná pro osobní i komerční projekty, která nabízí výkonné funkce pro manipulaci s e-maily.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

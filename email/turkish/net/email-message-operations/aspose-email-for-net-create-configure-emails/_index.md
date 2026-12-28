@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile E-posta Mesajları Nasıl Oluşturulur ve Yapılandırılır: Geliştiricinin Kılavuzu
 
 ## giriiş
@@ -165,11 +160,3 @@ C5: Nesneleri doğru şekilde imha ederek bellek kullanımını optimize edin, b
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kapsamlı kılavuz, Aspose.Email for .NET'i etkili bir şekilde kullanmak için gereken tüm araçları sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

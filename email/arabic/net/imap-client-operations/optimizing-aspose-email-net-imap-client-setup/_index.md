@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دليل شامل لإعداد وتحسين عميل Aspose.Email .NET IMAP
 
 ## مقدمة
@@ -151,11 +146,3 @@ imapClient.Dispose();
    - تحقق من إعدادات شبكتك وتأكد من صحة بيانات الخادم. راجع السجلات بحثًا عن رسائل خطأ محددة.
 ## موارد
 - **التوثيق**: [توثيق Aspose.Email .NET](https://reference.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

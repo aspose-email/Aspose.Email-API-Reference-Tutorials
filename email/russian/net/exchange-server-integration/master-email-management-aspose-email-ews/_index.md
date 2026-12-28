@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение управления электронной почтой: подключение к веб-службам Exchange с помощью Aspose.Email для .NET
 
 Хотите оптимизировать управление электронной почтой в корпоративной среде? Независимо от того, являетесь ли вы разработчиком, стремящимся автоматизировать задачи, или ИТ-специалистом, улучшающим рабочие процессы связи, подключение к Exchange Web Services (EWS) с помощью Aspose.Email для .NET является обязательным. Это руководство поможет вам настроить подключения и эффективно управлять списками рассылки.
@@ -175,11 +170,3 @@ A: Команда Aspose предлагает надежную поддержк�
 - **Поддерживать**: [Форум Aspose](https://forum.aspose.com/c/email/10)
 
 С этими ресурсами вы хорошо подготовлены к эффективному управлению списками рассылки электронной почты с помощью Aspose.Email для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

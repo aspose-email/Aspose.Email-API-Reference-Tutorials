@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Teilnehmerstatus für Terminteilnehmer mit C# festlegen
-
 
 ## Einführung in Aspose.Email für .NET
 
@@ -117,11 +110,3 @@ Ja, Sie können die in diesem Handbuch beschriebenen Funktionen problemlos in Ih
 ### Wo finde ich weitere Dokumentation und Ressourcen?
 
 Ausführlichere Dokumentation und Ressourcen finden Sie in der Aspose.Email für .NET-Dokumentation: [Aspose.Email für .NET Dokumentation](https://reference.aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

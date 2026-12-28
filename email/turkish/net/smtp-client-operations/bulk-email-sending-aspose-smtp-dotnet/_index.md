@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # C# ile Aspose.Email ve SMTP Kullanarak Toplu E-postalar Nasıl Gönderilir
 
 Toplu e-postaları verimli bir şekilde göndermek, işletmeler, pazarlamacılar ve geliştiriciler için oyunun kurallarını değiştirebilir. İster müşterilere ulaşın, ister haber bültenleri gönderin veya iletişimleri büyük ölçekte yönetin, doğru araç tüm farkı yaratabilir. Bu eğitim, bir SMTP istemcisiyle toplu olarak birden fazla e-posta göndermek için Aspose.Email for .NET'i kullanma konusunda size rehberlik edecektir.
@@ -199,11 +194,3 @@ Kesinlikle. Aspose.Email, Azure dahil olmak üzere çeşitli .NET ortamlarıyla 
 - **Destek Forumu**: [Aspose E-posta Desteği](https://forum.aspose.com/c/email/10)
 
 Bu eğitimi takip ederek, artık Aspose.Email for .NET kullanarak sağlam toplu e-posta çözümleri uygulamak için donanımlısınız. İyi e-postalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

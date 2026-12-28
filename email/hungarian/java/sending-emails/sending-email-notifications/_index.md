@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-mail értesítések küldése az Aspose.Email segítségével
-
 
 ## Bevezetés
 
@@ -117,11 +110,3 @@ public class EmailNotification {
 
 ### Hogyan kezelhetem az e-mail értesítések kézbesítési állapotát és nyomon követését?
    - További eszközök vagy szolgáltatások segítségével logikát valósíthat meg az e-mail kézbesítési állapotértesítések (DSN) kezelésére, valamint az e-mailek megnyitásainak és kattintásainak nyomon követésére.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

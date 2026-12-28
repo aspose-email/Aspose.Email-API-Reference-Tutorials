@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java için E-posta Ayrıştırma ve Analiz Eğitimleri
 
 E-posta ayrıştırma ve analiz eğitimlerimiz, Java'da Aspose.Email kullanarak e-posta mesajlarından değerli bilgileri nasıl çıkaracağınızı gösterir. Bu adım adım kılavuzlar, e-posta başlıklarını nasıl ayrıştıracağınızı, alıcı bilgilerini nasıl çıkaracağınızı, mesaj içeriğini nasıl analiz edeceğinizi, geri dönen bildirimleri nasıl işleyeceğinizi ve gelişmiş e-posta istihbaratını programatik olarak nasıl uygulayacağınızı gösterir. Her eğitim, e-posta verilerini etkili bir şekilde çıkarabilen, işleyebilen ve kullanabilen uygulamalar oluşturmanıza yardımcı olan yaygın e-posta analizi senaryoları için pratik Java kod örnekleri içerir.
@@ -69,11 +64,3 @@ Aspose.Email for .NET kullanarak NSF mesajlarını nasıl verimli bir şekilde o
 - [Aspose.E-posta Forumu](https://forum.aspose.com/c/email)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

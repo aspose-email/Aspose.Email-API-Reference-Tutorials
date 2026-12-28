@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET का उपयोग करके C# में अनुलग्नकों के साथ MAPI जर्नल प्रविष्टियाँ कैसे बनाएँ
 
 ## परिचय
@@ -145,11 +140,3 @@ journal.Save(outputDirectory + "\\AddAttachmentsToMapiJournal_out.msg");
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
 
 Aspose.Email .NET में महारत हासिल करके, आप उन्नत स्वचालन और संगठन के साथ अपने ईमेल-संबंधी वर्कफ़्लो को सुव्यवस्थित करने के लिए तैयार हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

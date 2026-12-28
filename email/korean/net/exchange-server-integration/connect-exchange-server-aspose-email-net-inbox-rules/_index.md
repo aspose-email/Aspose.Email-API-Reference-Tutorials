@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 이메일 관리 자동화: Aspose.Email for .NET을 사용하여 Exchange Server에 연결
 
 **Aspose.Email for .NET을 사용하여 Exchange 서버에서 이메일 작업을 원활하게 자동화하고, 생산성을 높이기 위한 받은 편지함 규칙을 만드세요.**
@@ -171,11 +166,3 @@ Aspose.Email을 사용할 때 성능을 최적화하려면:
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 .NET용 Aspose.Email을 활용하면 Exchange 서버를 관리하는 방식이 바뀌어 개발 도구에서 강력한 도구가 될 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meistern Sie die .NET PST-Dateiverwaltung mit Aspose.Email
 
 ## Einführung
@@ -91,11 +86,3 @@ using (PersonalStorage personalStorage = PersonalStorage.Create(pstFilePath, Fil
 {
     FolderInfo inboxFolder = personalStorage.CreatePredefinedFolder("Inbox\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

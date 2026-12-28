@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة رسائل Exchange باستخدام Aspose.Email Java
 
 ## كيفية استخدام Aspose.Email Java مع واجهة برمجة التطبيقات SAAJ للتكامل مع Exchange Server
@@ -220,11 +215,3 @@ public class AutoDiscoverExample {
 باتباع هذا الدليل، ستتعلم كيفية استخدام Aspose.Email مع واجهة برمجة تطبيقات SAAJ للاتصال بخادم Exchange وإدارة الرسائل بكفاءة. جرّب المزيد من خلال دمج هذه التقنيات في تطبيقاتك أو استكشاف الميزات الأخرى التي يقدمها Aspose.Email.
 
 **الخطوات التالية**:حاول توسيع وظائف التكامل لديك لتشمل سير العمل والأتمتة الأكثر تعقيدًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

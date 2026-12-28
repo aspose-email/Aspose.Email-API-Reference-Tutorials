@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحفاظ على مرفقات TNEF عند قراءة الرسائل - نهج C#
-
 
 ## مقدمة لمرفقات TNEF
 
@@ -140,11 +133,3 @@ namespace TnefAttachmentExample
 ### هل يتم تحديث Aspose.Email بانتظام؟
 
 نعم، تقوم Aspose بإجراء تحديثات منتظمة لضمان التوافق مع أحدث التقنيات والمنصات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

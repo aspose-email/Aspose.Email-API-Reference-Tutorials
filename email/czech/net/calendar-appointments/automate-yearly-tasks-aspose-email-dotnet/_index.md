@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizujte ročně se opakující úlohy pomocí Aspose.Email pro .NET
 
 Automatizace ročních úkolů může ušetřit čas a zabránit promeškání termínů. V tomto tutoriálu se naučíte, jak nastavit roční opakující se úkol pomocí Aspose.Email pro .NET.
@@ -169,11 +164,3 @@ Prozkoumejte další funkce Aspose.Email nebo zkuste integraci s jinými systém
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
 
 Tato komplexní příručka by vám měla pomoci efektivně nastavit každoročně se opakující úkol s Aspose.Email pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Email Java: Manajemen Email yang Efisien dengan EWS
 
 ## Perkenalan
@@ -184,11 +179,3 @@ Dalam tutorial ini, Anda telah mempelajari cara terhubung ke Microsoft Exchange 
 - Uji Coba Gratis: [Lisensi Sementara dan Uji Coba](https://releases.aspose.com/email/java/)
 - Lisensi Sementara: [Ajukan Permohonan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - Mendukung: [Forum Aspose](https://forum.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So rufen Sie Kontakte vom Exchange-Server mit Aspose.Email für .NET ab: Eine umfassende Anleitung
 
 ## Einführung
@@ -162,11 +157,3 @@ Bereit für den nächsten Schritt? Entdecken Sie die offizielle Dokumentation un
 - [Support-Forum](https://forum.aspose.com/c/email/10)
 
 Machen Sie den nächsten Schritt auf Ihrer Reise mit Aspose.Email für .NET und erschließen Sie noch heute neue Möglichkeiten im E-Mail-Management!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

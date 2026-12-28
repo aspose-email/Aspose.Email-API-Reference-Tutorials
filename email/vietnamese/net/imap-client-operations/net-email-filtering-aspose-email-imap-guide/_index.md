@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Lọc Email .NET với Aspose.Email: Hướng dẫn IMAP toàn diện dành cho nhà phát triển
 
 ## Giới thiệu
@@ -176,12 +171,3 @@ Sẵn sàng thử chưa? Áp dụng các kỹ thuật này vào dự án tiếp 
    - Kiểm tra kết nối mạng, xác minh thông tin chi tiết và thông tin đăng nhập của máy chủ và đảm bảo không có hạn chế tường lửa nào chặn cổng (thường là 143 đối với IMAP).
 4. **Aspose.Email có thể xử lý khối lượng email lớn một cách hiệu quả không?**
    - Có, bằng cách sử dụng các kỹ thuật xây dựng truy vấn và quản lý tài nguyên hiệu quả.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da Aspose.Email Kullanarak Adlandırılmış MAPI Özellikleri Nasıl Okunur
 
 ## giriiş
@@ -201,11 +196,3 @@ Neden denemiyorsunuz? Bu çözümü uygulamak, Java'da e-posta verilerini yönet
    - Evet, ek koleksiyonu üzerinde yineleme yapın ve her bir öğe için benzer özellik çıkarma mantığını uygulayın.
 3. **Uygulamamın MSG veya EML dışındaki formatlardaki e-postaları işlemesi gerekirse ne olur?**
    - Aspose.Email çeşitli e-posta biçimlerini destekler; bkz. [Aspose'un belgeleri](https://docs.aspose.com/email/java/) Ayrıntılar için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

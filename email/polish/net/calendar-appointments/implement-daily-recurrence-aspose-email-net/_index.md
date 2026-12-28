@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wdrożyć wzorce codziennej powtarzalności za pomocą Aspose.Email dla .NET
 
 ## Wstęp
@@ -54,11 +49,3 @@ Install-Package Aspose.Email
 
 **Interfejs użytkownika Menedżera pakietów NuGet:**
 - Otwórz Menedżera pakietów NuGet w programie Visual Studio i wyszukaj „Aspose.Email\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

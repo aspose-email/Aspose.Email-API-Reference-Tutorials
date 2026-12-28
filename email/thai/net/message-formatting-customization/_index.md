@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนเกี่ยวกับการจัดรูปแบบและการปรับแต่งอีเมลสำหรับ Aspose.Email Java
 
 เรียนรู้การจัดรูปแบบเนื้อหาอีเมลด้วยบทช่วยสอน Aspose.Email Java โดยละเอียดของเรา คำแนะนำทีละขั้นตอนเหล่านี้จะแสดงวิธีการสร้างอีเมล HTML ที่มีรูปแบบสมบูรณ์ ตั้งค่าเนื้อหาข้อความทางเลือก จัดการส่วนหัวอีเมล และปรับแต่งลักษณะข้อความ บทช่วยสอนแต่ละบทประกอบด้วยตัวอย่างโค้ด Java ที่ใช้งานได้ หมายเหตุการใช้งาน และแนวทางปฏิบัติที่ดีที่สุดเพื่อช่วยให้คุณสร้างแอปพลิเคชันที่สร้างข้อความอีเมลที่ดูเป็นมืออาชีพด้วยการจัดรูปแบบและการปรับแต่งที่เหมาะสม
@@ -69,11 +64,3 @@
 - [ฟอรั่ม Aspose.Email](https://forum.aspose.com/c/email)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# を使用して EML を MSG 形式に変換する
-
 
 ## 導入
 
@@ -92,11 +85,3 @@ Aspose.Email for .NETライブラリは以下からダウンロードできま�
 ### Aspose.Email を使用して MSG 出力形式をカスタマイズできますか?
 
 確かに、Aspose.Email for .NET は、要件に応じて出力 MSG 形式をカスタマイズするためのさまざまなオプションを提供します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

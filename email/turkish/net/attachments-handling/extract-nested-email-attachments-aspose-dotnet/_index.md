@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanılarak İç İçe E-posta Ekleri Nasıl Çıkarılır
 
 ## giriiş
@@ -188,11 +183,3 @@ Bugün harekete geçin ve bu çözümleri uygulamalarınızda uygulamaya başlay
 
 5. **Bu yöntemle işleyebileceğim e-postaların boyutunda bir sınır var mı?**
    - Aspose.Email sağlam bir yapıda olmasına rağmen, çok büyük e-postalar ek bellek yönetim stratejileri gerektirebilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Email .NET: создание ежегодно повторяющихся задач
 
 Добро пожаловать в полное руководство по созданию ежегодных повторяющихся задач с использованием Aspose.Email для .NET. Это руководство предназначено как для опытных разработчиков, так и для новичков, предоставляя понятные инструкции и примеры кода, которые помогут вам реализовать повторяющиеся задачи в ваших приложениях.
@@ -168,11 +163,3 @@ private static uint GetOccurrenceCount(DateTime start, DateTime endBy, string rr
 - **Временная лицензия**: Запросить здесь [Временная лицензия](https://purchase.aspose.com/temporary-license/)
 
 Воспользуйтесь мощью Aspose.Email для .NET, чтобы оптимизировать процессы управления задачами и повысить производительность ваших приложений. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

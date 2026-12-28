@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java を使用して Exchange Server からメールをダウンロードする方法
 
 ## 導入
@@ -177,11 +172,3 @@ void createDirectory(String directoryName) {
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 今すぐこのソリューションを実装して、電子メール管理ワークフローを簡単に合理化しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

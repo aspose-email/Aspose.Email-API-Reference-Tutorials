@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak HTML Bağlantı Etiketlerinden Metin ve Bağlantılar Nasıl Çıkarılır
 
 ## giriiş
@@ -182,11 +177,3 @@ Farklı HTML yapılarını deneyin veya ek Aspose.Email özelliklerini entegre e
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kılavuzu takip ederek, Aspose.Email for .NET kullanarak .NET uygulamalarında köprü metni verilerini verimli bir şekilde çıkarmak ve yönetmek için gereken bilgiyle kendinizi donatmış olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

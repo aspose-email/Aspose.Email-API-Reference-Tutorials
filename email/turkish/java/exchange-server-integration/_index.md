@@ -39,11 +39,6 @@ url: /tr/java/exchange-server-integration/
 weight: 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email için Exchange Web Services Java Entegrasyon Eğitimleri
 
 Uygulamalarınıza **exchange web services java** entegrasyonu, Microsoft Exchange Server ile doğrudan iletişim kurmanızı sağlar ve posta kutuları, klasörler, randevular ve kişiler üzerinde programatik kontrol sunar. Bu merkezde, Aspose.Email for Java'ı kullanarak sağlam, kurumsal düzeyde e-posta çözümleri oluşturmayı gösteren adım adım eğitimlerin özenle derlenmiş bir koleksiyonunu bulacaksınız. E-postaları taşımanız, klasörleri yedeklemeniz veya takvim etkinliklerini otomatikleştirmeniz gerekse, bu kılavuzlar her yaygın senaryoyu hazır‑çalıştır Java kodu ile kapsar.
@@ -271,11 +266,3 @@ C: Java 8 veya daha yenisi; kütüphane Java 11, 17 ve daha yeni LTS sürüm
 - [Aspose.Email for Java ile Exchange Server'a Bağlanma: Kapsamlı Rehber](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-java/)
 - [Aspose.Email ile Java'da Exchange Mailbox'larına Erişim: Kapsamlı Rehber](/email/java/exchange-server-integration/aspose-email-exchange-mailbox-java/)
 - [Aspose.Email for Java ile Exchange Klasörlerini Kolayca Yedekleme: Kapsamlı Rehber](/email/java/exchange-server-integration/backup-exchange-folders-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET : Maîtriser la manipulation des propriétés MAPI pour une gestion optimisée des e-mails
 
 Dans le monde dynamique de la communication par courrier électronique, la gestion et la personnalisation efficaces des propriétés des messages sont essentielles pour optimiser les flux de travail et améliorer l'interopérabilité des données. **Aspose.Email pour .NET**Les développeurs peuvent définir plusieurs propriétés de valeur sur les messages MAPI pour répondre à divers besoins métier. Ce tutoriel explore la mise en œuvre de ces fonctionnalités avec Aspose.Email, vous permettant ainsi d'exploiter pleinement son potentiel.
@@ -231,11 +226,3 @@ N’oubliez pas que la clé d’une gestion efficace des e-mails est de comprend
 - « Aspose.Email .NET »
 - « Manipulation des propriétés MAPI »
 - « Optimisation de la gestion des e-mails »
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

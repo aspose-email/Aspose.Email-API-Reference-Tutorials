@@ -51,10 +51,6 @@ url: /pt/java/attachments-handling/retrieve-email-attachment-content-description
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Como adicionar aspose email maven e obter a descrição em Java
 
 ## Introdução
@@ -171,11 +167,3 @@ A: Visite os fóruns da Aspose, consulte a documentação online ou entre em con
 - [Aspose Email Java Carregar e Inspecionar Anexos](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
 - [Como adicionar cabeçalho – Enriquecer metadados de e‑mail com Aspose.Email](/email/java/customizing-email-headers/enriching-email-metadata-through-headers/)
 - [Maven Aspose Email: Preservar anexos TNEF em EML (Java)](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

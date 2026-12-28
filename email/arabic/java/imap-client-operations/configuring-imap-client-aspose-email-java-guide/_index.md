@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تكوين عميل IMAP باستخدام Aspose.Email لـ Java: دليل شامل
 
 ## مقدمة
@@ -146,11 +141,3 @@ imapClient.setSecurityOptions(SecurityOptions.SSLImplicit); // تم تمكين S
 - [يدعم](https://forum.aspose.com/c/email/10)
 
 يوفر هذا الدليل شرحًا شاملاً لكيفية تكوين عميل IMAP باستخدام Aspose.Email في Java، مما يضمن لك القدرة على التعامل مع مهام تكامل البريد الإلكتروني بثقة وكفاءة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

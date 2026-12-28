@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přístup v C# - Extrakce dekódovaných hodnot záhlaví
-
 
 tomto tutoriálu vás provedeme procesem použití knihovny Aspose.Email for .NET k extrakci dekódovaných hodnot záhlaví z e-mailových zpráv. Aspose.Email for .NET je robustní knihovna, která vývojářům umožňuje pracovat s různými aspekty e-mailových zpráv, včetně čtení a manipulace s hlavičkami e-mailů.
 
@@ -85,11 +78,3 @@ Aspose.Email pro .NET je komerční knihovna. Její funkce si můžete prohlédn
 ## Závěr
 
 tomto tutoriálu jste se naučili, jak pomocí Aspose.Email for .NET extrahovat dekódované hodnoty záhlaví z e-mailových zpráv. Aspose.Email for .NET poskytuje komplexní sadu nástrojů, které vývojářům umožňují efektivně pracovat s e-mailovými zprávami, včetně zpracování záhlaví.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

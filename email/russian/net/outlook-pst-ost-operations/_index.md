@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по работе с файлами Outlook PST и OST для Aspose.Email Java
 
 Научитесь работать с файлами хранилища Microsoft Outlook, используя наши комплексные руководства Aspose.Email Java. Эти подробные руководства показывают, как создавать, загружать и управлять файлами PST и OST, извлекать и сохранять сообщения, управлять папками и подпапками, а также выполнять расширенные операции с хранилищами данных Outlook программным способом. Каждое руководство включает рабочие примеры кода Java для распространенных сценариев PST/OST, помогая вам создавать приложения, которые могут эффективно обрабатывать и управлять файлами личного хранилища Outlook.
@@ -165,11 +160,3 @@
 - [Форум Aspose.Email](https://forum.aspose.com/c/email)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

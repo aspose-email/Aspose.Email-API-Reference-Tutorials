@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Initialize and Retrieve Unified Messaging Configuration Using Aspose.Email .NET
 
 ## Introduction
@@ -174,11 +169,3 @@ For more information and resources:
 - **Support**: [Aspose Email Forum](https://forum.aspose.com/c/email/10)
 
 Start implementing these features today, and unlock the full potential of email integration in your applications!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان عمليات خادم IMAP باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -247,11 +242,3 @@ public class FeatureDeleteSingleMessageFromIMAPIBox
 
 **س: ماذا يجب أن أفعل إذا لم يكن خادم IMAP الخاص بي يدعم UIDPLUS؟**
 أ: عدّل تطبيقك ليعمل دون الاعتماد على ميزات UIDPLUS. راجع وثائق Aspose للاطلاع على استراتيجيات بديلة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

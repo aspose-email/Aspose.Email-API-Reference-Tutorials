@@ -7,15 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zadávání vlastních záhlaví v C#
-
-
 
 ## Zavedení
 
@@ -105,11 +97,3 @@ Aspose.Email pro .NET rozhodně uspokojuje širokou škálu potřeb manipulace s
 dynamickém světě e-mailové komunikace mohou být vlastní záhlaví průlomové a umožňovat přizpůsobené a efektivní interakce. S Aspose.Email pro .NET se proces specifikace vlastních záhlaví v C# zjednodušuje a zefektivňuje. Dodržováním kroků uvedených v této příručce můžete využít sílu vlastních záhlaví k vylepšení kategorizace, personalizace a zapojení ve vaší e-mailové komunikaci.
 
 Pokud jste připraveni posunout svou e-mailovou komunikaci na další úroveň, ponořte se do světa vlastních hlaviček pomocí Aspose.Email pro .NET. Zvládnutím této techniky můžete doručovat e-maily, které osloví příjemce a poskytnou jim bezproblémový a poutavý zážitek.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

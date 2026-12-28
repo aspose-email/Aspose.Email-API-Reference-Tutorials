@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 合并 PST 文件夹：综合指南
 
 ## 介绍
@@ -166,11 +161,3 @@ Microsoft Outlook 使用 PST（个人存储表）文件在您的计算机本地�
 - **支持论坛**： [Aspose 社区](https://forum.aspose.com/c/email/10)
 
 我们希望本指南能够帮助您使用 Aspose.Email for .NET 高效地管理您的 PST 文件。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

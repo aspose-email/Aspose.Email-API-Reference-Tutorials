@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Haal e-mails veilig op met de .NET IMAP-client met Aspose.Email
 
 ## Invoering
@@ -170,11 +165,3 @@ Volgende stappen: Experimenteer door de IMAP-clientinstellingen te integreren in
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Omarm de kracht van Aspose.Email voor .NET en verander de manier waarop u e-mailcommunicatie in uw applicaties verwerkt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

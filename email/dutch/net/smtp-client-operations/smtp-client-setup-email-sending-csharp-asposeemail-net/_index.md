@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u een SMTP-client instelt en e-mails verzendt in C# met Aspose.Email voor .NET
 
 ## Invoering
@@ -186,11 +181,3 @@ Experimenteer met extra functies van Aspose.Email, zoals bijlagen, HTML-inhoud i
 - **Ondersteuningsforum**: [Aspose E-mailondersteuning](https://forum.aspose.com/c/email/10)
 
 Door deze handleiding te volgen, bent u goed op weg met het implementeren van efficiënte e-mailoplossingen in uw .NET-applicaties met Aspose.Email. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

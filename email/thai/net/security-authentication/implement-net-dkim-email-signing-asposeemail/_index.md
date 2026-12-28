@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การใช้งานการลงนาม DKIM ของ .NET กับ Aspose.Email: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -213,11 +208,3 @@ Aspose.Email ได้รับการออกแบบมาโดยเฉ�
 
 **คำถามที่ 5: ฉันจะแก้ไขปัญหาการลงนาม DKIM ใน .NET ได้อย่างไร**
 ตรวจสอบรูปแบบคีย์ส่วนตัวของคุณ ให้แน่ใจว่ามีการกำหนดค่า SMTP ที่ถูกต้อง และตรวจสอบว่าส่วนหัวที่คุณต้องการลงนามได้รับการเพิ่มอย่างถูกต้อง `DKIMSignatureInfo`-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

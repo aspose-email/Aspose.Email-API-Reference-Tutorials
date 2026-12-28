@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kết nối và quản lý danh bạ Exchange bằng Aspose.Email cho Java
 
 ## Giới thiệu
@@ -163,11 +158,3 @@ Xin chúc mừng! Bạn đã học cách kết nối với Exchange Server, tạ
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
 
 Khám phá các tài nguyên này để mở rộng hiểu biết và khả năng của bạn với Aspose.Email for Java. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

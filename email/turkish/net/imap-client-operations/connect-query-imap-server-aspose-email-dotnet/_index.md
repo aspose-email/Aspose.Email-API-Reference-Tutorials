@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile bir IMAP Sunucusuna Bağlanma ve Sorgulama
 
 ## giriiş
@@ -238,11 +233,3 @@ Bu çözümleri projelerinizde uygulamaya çalışmanızı ve bu süreçte karş
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu öğreticiyi takip ederek, Aspose.Email kullanarak .NET uygulamalarınıza IMAP işlevlerini entegre etmeye başlamak için iyi bir donanıma sahip olursunuz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

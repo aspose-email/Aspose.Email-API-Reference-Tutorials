@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Incluir archivos adjuntos en un correo electrónico: ejemplo en C#
-
 
 ## Introducción a la inclusión de archivos adjuntos en el correo electrónico
 
@@ -119,11 +112,3 @@ Sí, puedes configurar Aspose.Email para enviar correos electrónicos a través 
 ### ¿Dónde puedo encontrar más información sobre las capacidades de Aspose.Email?
 
 Para obtener información más detallada sobre las características, clases y métodos de Aspose.Email, consulte la [Referencia de la API de Aspose.Email](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

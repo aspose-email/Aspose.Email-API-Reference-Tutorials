@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie połączeń z serwerem Exchange i zarządzania folderami za pomocą Aspose.Email .NET
 
 ## Wstęp
@@ -211,11 +206,3 @@ Gotowy na kolejny krok? Spróbuj wdrożyć to rozwiązanie w swoim środowisku i
 - **Pobierać**: [Wydania Aspose.Email](https://releases.aspose.com/email/net/)
 - **Zakup**: [Kup Aspose.Email](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**: [Aspose.Email Bezpłatna wersja próbna](https://www.aspose.com/purchase/pricing.aspx?id=119)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

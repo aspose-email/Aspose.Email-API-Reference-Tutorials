@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email के साथ Java MAPI संदेश पुनरावृत्ति: एक व्यापक गाइड
 
 ## परिचय
@@ -226,11 +221,3 @@ class PatternFileFilter implements FilenameFilter {
 ### निष्कर्ष
 
 इस गाइड में Java के लिए Aspose.Email को सेट अप करने और MAPI संदेशों के पुनरावृत्त संग्रह को लागू करने के बारे में विस्तृत जानकारी दी गई है। इन चरणों का पालन करके, आप अपनी ईमेल स्वचालन प्रक्रियाओं को प्रभावी ढंग से बढ़ा सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

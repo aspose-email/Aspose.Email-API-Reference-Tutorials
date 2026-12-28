@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Trích xuất kết quả bỏ phiếu từ tin nhắn MAPI bằng Aspose.Email cho .NET
 
 Bạn có muốn đơn giản hóa quy trình đọc kết quả bỏ phiếu trực tiếp từ tin nhắn email không? Trong bối cảnh truyền thông kỹ thuật số ngày nay, việc quản lý và phân tích phản hồi hiệu quả có thể là một bước ngoặt. Hướng dẫn toàn diện này sẽ hướng dẫn bạn sử dụng Aspose.Email cho .NET để trích xuất thông tin bỏ phiếu dễ dàng từ tin nhắn MAPI.
@@ -140,11 +135,3 @@ Bước tiếp theo, hãy cân nhắc khám phá các chức năng khác của A
 - **Dùng thử miễn phí**: [Dùng thử miễn phí Aspose Email](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

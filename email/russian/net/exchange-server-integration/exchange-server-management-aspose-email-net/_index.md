@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение подключения к Exchange Server и управление разговорами с помощью Aspose.Email для .NET
 
 ## Введение
@@ -173,11 +168,3 @@ foreach (var messageInfo in messages)
 - **Поддерживать**: https://forum.aspose.com/c/email/10
 
 Реализуйте эти методы и выведите управление электронной почтой на новый уровень с помощью Aspose.Email для .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen Sie MAPI-Kontakte in Java mit Aspose.Email: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -178,11 +173,3 @@ public static void createPstAndAddContacts(MapiContact[] contacts) {
 1. **CRM-Systeme:** Automatisieren Sie die Kontakterstellung in der Kundenbeziehungsmanagement-Software.
 2. **E-Mail-Clients:** Verbessern Sie E-Mail-Clients durch die Integration robuster Kontaktverwaltungsfunktionen.
 3. **Adressbuchsynchronisierung:** Verwenden Sie diese Funktion, um Kontakte über verschiedene Plattformen und Geräte hinweg zu synchronisieren.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

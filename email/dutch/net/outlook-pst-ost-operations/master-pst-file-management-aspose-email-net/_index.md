@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PST-bestandsbeheer onder de knie krijgen met Aspose.Email voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -171,11 +166,3 @@ U zou nu een goed begrip moeten hebben van hoe u PST-bestanden kunt beheren met 
 - **Ondersteuningsforum**: [Aspose-ondersteuning](https://forum.aspose.com/c/email/10)
 
 Met deze handleiding bent u goed op weg om PST-bestandsbeheer met Aspose.Email voor .NET onder de knie te krijgen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 SMTP 서버 기능을 검색하는 방법: 단계별 가이드
 
 ## 소개
@@ -187,11 +182,3 @@ SMTP 서버의 기능을 이해하는 것은 다양한 시나리오에 적용될
 - **선적 서류 비치**: 포괄적인 가이드와 API 참조를 탐색하세요. [Aspose.Email 문서](https://reference.aspose.com/email/net/).
 - **Aspose.Email for .NET 다운로드**: 최신 버전에 액세스하세요 [출시 페이지](https://releases.aspose.com/email/net/).
 - **라이센스 구매**: 다음을 통해 라이센스를 얻으십시오. [Aspose 구매 포털](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

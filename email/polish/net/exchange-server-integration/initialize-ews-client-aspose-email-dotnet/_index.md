@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zainicjować i pobrać konfigurację ujednoliconej obsługi wiadomości za pomocą Aspose.Email .NET
 
 ## Wstęp
@@ -169,11 +164,3 @@ Więcej informacji i zasobów:
 - **Wsparcie**: [Forum e-mailowe Aspose](https://forum.aspose.com/c/email/10)
 
 Zacznij wdrażać te funkcje już dziś i wykorzystaj w pełni potencjał integracji poczty e-mail ze swoimi aplikacjami!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

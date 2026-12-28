@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementación del acceso al token de actualización en .NET con Aspose.Email
 
 ## Introducción
@@ -210,11 +205,3 @@ Asegúrese de detectar excepciones al realizar solicitudes HTTP. Implemente la l
 
 ### ¿Se puede utilizar Aspose.Email tanto para enviar como para recibir correos electrónicos?
 ¡Sí! Admite una amplia gama de protocolos, incluidos SMTP, IMAP y POP3.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

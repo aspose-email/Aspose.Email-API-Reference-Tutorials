@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mails schrijven naar Thunderbird met Aspose.Email voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -172,11 +167,3 @@ Voor meer informatie en bronnen:
 - **Steun:** [Aspose E-mail Forum](https://forum.aspose.com/c/email/10)
 
 Ontdek deze bronnen om je begrip te verdiepen en je projecten met Aspose.Email voor .NET te verbeteren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

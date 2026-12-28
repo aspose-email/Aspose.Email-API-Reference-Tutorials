@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile SMTP İstemcisi ve SOCKS Proxy Kullanarak E-postalar Nasıl Gönderilir
 
 ## giriiş
@@ -197,11 +192,3 @@ C5: Hayır, Aspose.Email SSL/TLS gibi diğer güvenlik seçeneklerini destekler.
 - [Aspose.Email'in Ücretsiz Denemesi](https://releases.aspose.com/email/net/)
 - [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - [Aspose E-posta Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

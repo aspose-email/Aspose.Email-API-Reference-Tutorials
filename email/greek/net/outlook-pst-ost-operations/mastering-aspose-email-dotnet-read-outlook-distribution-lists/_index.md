@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να διαβάσετε λίστες διανομής του Outlook χρησιμοποιώντας το Aspose.Email για .NET: Ένας πλήρης οδηγός
 
 Στο δυναμικό τοπίο της διαχείρισης και του αυτοματισμού email, η αποτελεσματική διαχείριση λιστών διανομής στο Microsoft Outlook, ιδιαίτερα από αρχεία PST, μπορεί να είναι δύσκολη. Είτε είστε προγραμματιστής επιχειρήσεων είτε αρχάριος στην ανάπτυξη .NET, η τελειοποίηση αυτής της εργασίας είναι απαραίτητη για απρόσκοπτες ροές εργασίας επικοινωνίας. Αυτός ο ολοκληρωμένος οδηγός σας καθοδηγεί στην αποτελεσματική ανάγνωση λιστών διανομής από αρχεία PST χρησιμοποιώντας το Aspose.Email για .NET.
@@ -58,11 +53,3 @@
    - Ορίστε τους καταλόγους εισόδου και εξόδου, διασφαλίζοντας ότι υπάρχουν:
      ```csharp
      string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

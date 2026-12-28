@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة ملفات Outlook PST باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -185,11 +180,3 @@ Console.WriteLine("Deleted message with subject: " + message.Subject);
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
 
 باستخدام Aspose.Email لـ .NET، يمكنك التحكم في إدارة ملفات Outlook PST ودمج وظائف البريد الإلكتروني الفعّالة في تطبيقاتك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

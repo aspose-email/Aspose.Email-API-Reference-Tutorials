@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här tar du bort länkade resurser från e-postmeddelandets brödtext med Aspose.Email .NET
 
 ## Introduktion
@@ -34,7 +29,6 @@ Innan vi börjar, se till att du har:
 ### Nödvändiga bibliotek och versioner
 - **Aspose.Email för .NET**Version 21.11 eller senare rekommenderas.
   
-
 ### Krav för miljöinstallation
 - En utvecklingsmiljö med .NET installerat (t.ex. Visual Studio).
 - Grundläggande kunskaper i C#-programmering.
@@ -146,11 +140,3 @@ För vidare utforskning, överväg att integrera dessa metoder i större applika
 - [Supportforum](https://forum.aspose.com/c/email/10)
 
 Vi hoppas att den här handledningen var hjälpsam. Läs gärna igenom resurserna och dokumentationen för mer detaljerad vägledning om hur du använder Aspose.Email med .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

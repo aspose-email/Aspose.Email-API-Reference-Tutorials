@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إدراج عناوين مخصصة في رسائل البريد الإلكتروني باستخدام Aspose.Email لـ .NET: برنامج تعليمي شامل
 
 ## مقدمة
@@ -176,11 +171,3 @@ eml.Save(outputDir + "/Updated-MessageHeaders_out.eml");
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 سيزودك هذا الدليل بجميع الأدوات والمعرفة اللازمة لإدارة العناوين المخصصة في رسائل البريد الإلكتروني بفعالية باستخدام Aspose.Email لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 设置图像的替代文本 - C# 指南
-
 
 本指南将指导您使用 Aspose.Email for .NET 为电子邮件中的图像设置替代文本。替代文本（也称为“alt text”）用于在图像无法显示时提供图像的文本描述。Aspose.Email for .NET 是一个功能强大的库，可让您处理各种格式的电子邮件和附件。在本指南中，我们将重点介绍如何使用 C# 为电子邮件中的图像设置替代文本。
 
@@ -89,11 +82,3 @@ message.Save("output.eml", SaveOptions.DefaultEml);
 ### 在哪里可以找到有关 Aspose.Email for .NET 的更多文档？
 
 您可以在以下位置找到有关使用 Aspose.Email for .NET 的更详细的文档、教程和示例 [API 参考](https://reference。aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

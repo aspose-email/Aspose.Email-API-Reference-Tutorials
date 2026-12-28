@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanuj flagi IMAP z Aspose.Email Java: Efektywne zarządzanie flagami e-mail
 dzisiejszej erze cyfrowej efektywne zarządzanie skrzynką odbiorczą poczty e-mail jest kluczowe. Niezależnie od tego, czy oznaczasz wiadomości e-mail jako przeczytane czy nieprzeczytane, aby śledzić potrzeby uwagi, obsługa tych zadań ręcznie — szczególnie w przypadku dużych wolumenów — może być zniechęcająca. **Aspose.Email dla Java** upraszcza zarządzanie flagami wiadomości IMAP w aplikacjach. W tym samouczku dowiesz się, jak bezproblemowo ustawiać i usuwać te flagi za pomocą Aspose.Email.
 
@@ -137,11 +132,3 @@ Dzięki integracji Aspose.Email for Java ze swoimi projektami możesz sprawnie z
 - **Forum wsparcia**: [Wsparcie e-mailowe Aspose](https://forum.aspose.com/c/email/10)
 
 Zacznij już dziś poznawać możliwości Aspose.Email for Java i usprawnij proces zarządzania pocztą elektroniczną!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

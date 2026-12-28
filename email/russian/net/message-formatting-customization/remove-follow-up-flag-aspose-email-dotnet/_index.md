@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как удалить флаг «Follow-Up» в электронных письмах Outlook с помощью Aspose.Email для .NET
 
 ## Введение
@@ -172,11 +167,3 @@ mapi.Save(outputDir + "RemoveFollowUpflag_out.msg");
 - **Бесплатная пробная версия**: Начните с пробного периода [Бесплатные пробные версии Aspose](https://releases.aspose.com/email/net/).
 - **Временная лицензия**: Запрос здесь: [Временная лицензия Aspose](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**: Присоединяйтесь к обсуждениям на [Форум Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

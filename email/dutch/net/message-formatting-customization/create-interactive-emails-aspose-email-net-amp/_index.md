@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Interactieve e-mails maken met Aspose.Email .NET AMP: een uitgebreide handleiding
 
 ## Invoering
@@ -301,11 +296,3 @@ Door deze handleiding te volgen, kunt u interactieve en boeiende AMP-e-mails mak
 - Experimenteer met verschillende AMP-componenten om de beste match voor uw campagnes te vinden.
 - Test uw e-mails op verschillende apparaten en e-mailclients om de compatibiliteit te garanderen.
 - Houd de betrokkenheidsstatistieken bij om de impact van uw interactieve e-mails te meten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

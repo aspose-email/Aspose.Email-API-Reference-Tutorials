@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć i zapisywać notatki programu Outlook za pomocą Aspose.Email dla platformy .NET
 
 ## Wstęp
@@ -152,11 +147,3 @@ Zachęcamy do zapoznania się z dodatkowymi funkcjami biblioteki Aspose.Email, t
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Teraz możesz śmiało wdrożyć to rozwiązanie w swoim projekcie!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

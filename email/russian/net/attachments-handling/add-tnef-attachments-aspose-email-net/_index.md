@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавлять вложения TNEF к электронным письмам с помощью Aspose.Email для .NET
 
 ## Введение
@@ -144,11 +139,3 @@ Aspose.Email для .NET полезен в различных приложени
 - [Бесплатная пробная версия и временные лицензии](https://releases.aspose.com/email/net/)
 
 Взаимодействуйте с сообществом или ищите поддержку на [Форум Aspose](https://forum.aspose.com/c/email/10) по любым вопросам. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

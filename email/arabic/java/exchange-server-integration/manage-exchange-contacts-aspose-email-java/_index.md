@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية ربط جهات اتصال Exchange وإدارتها باستخدام Aspose.Email لـ Java
 
 ## مقدمة
@@ -163,11 +158,3 @@ MapiContact[] myfolderContacts = client.listContacts(folderInfo.getUri());
 - **يدعم:** [منتديات أسبوزي](https://forum.aspose.com/c/email/10)
 
 استكشف هذه الموارد لتوسيع فهمك وقدراتك مع Aspose.Email لجافا. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

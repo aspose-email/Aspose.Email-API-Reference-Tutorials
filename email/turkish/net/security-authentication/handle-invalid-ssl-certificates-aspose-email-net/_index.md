@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email ile .NET'te Geçersiz SSL Sertifikaları Nasıl Atlatılır
 
 ## giriiş
@@ -164,11 +159,3 @@ Bunu uygulamaya koymaya hazır mısınız? Aşağıdaki kaynaklar bölümüne gi
 - **Destek:** [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu çözümü Aspose.Email for .NET ile uygulamak, geliştirme sürecinizi önemli ölçüde iyileştirebilir ve SSL sertifikası kesintileri olmadan sağlam uygulamalar oluşturmaya odaklanmanızı sağlayabilir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

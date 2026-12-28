@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で ExchangeClient を初期化する方法: 完全ガイド
 
 ## 導入
@@ -178,11 +173,3 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 - **購入**フル機能アクセスのライセンスを購入することを検討してください [購入](https://purchase。aspose.com/buy).
 - **無料トライアルと一時ライセンス**機能をテストする [無料トライアル](https://releases.aspose.com/email/net/) または一時ライセンスを取得します。
 - **サポート**ヘルプが必要ですか？ [Asposeフォーラム](https://forum)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

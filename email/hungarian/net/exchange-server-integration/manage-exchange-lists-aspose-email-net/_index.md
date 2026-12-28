@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az Exchange terjesztési listák kezelése az Aspose.Email for .NET segítségével
 
 A mai gyorsan változó digitális világban az e-mail terjesztési listák hatékony kezelése kulcsfontosságú azoknak a szervezeteknek, amelyek olyan kommunikációs eszközökre támaszkodnak, mint a Microsoft Exchange Server. Akár informatikai szakember, akár fejlesztő, aki egyszerűsíteni szeretné a munkafolyamatát, az Aspose.Email for .NET integrálása jelentősen leegyszerűsítheti ezt a folyamatot. Ez az átfogó útmutató végigvezeti Önt az Exchange szerverhez való csatlakozáson, a terjesztési listák létrehozásán és konfigurálásán, valamint a tagok kezelésén az Aspose.Email for .NET segítségével.
@@ -187,11 +182,3 @@ Készen állsz a mélyebb elmélyülésre? Próbáld ki ezt a megoldást egy tes
 - **Vásárlás**Fontolja meg egy hosszú távú használatra szóló licenc megvásárlását a következő címen: [Aspose vásárlás](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**: Kezdje egy 30 napos próbaverzióval innen: [Aspose ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély**Ideiglenes jogosítvány igénylése a következő címen: [Aspose ideiglenes engedély](https://purchase.aspose.com/temporary-license/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

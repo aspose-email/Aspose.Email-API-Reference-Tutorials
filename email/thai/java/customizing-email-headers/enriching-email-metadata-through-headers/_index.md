@@ -14,12 +14,6 @@ url: /th/java/customizing-email-headers/enriching-email-metadata-through-headers
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การเพิ่มเมตาดาต้าอีเมลผ่านหัวเรื่องด้วย Aspose.Email
 
 ## บทนำสู่การเพิ่มเมตาดาต้าอีเมลผ่านหัวเรื่องด้วย Aspose.Email
@@ -123,11 +117,3 @@ A: สำรวจเอกสารอย่างเป็นทางกา�
 **Last Updated:** 2026-04-02  
 **Tested With:** Aspose.Email for Java 24.12  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

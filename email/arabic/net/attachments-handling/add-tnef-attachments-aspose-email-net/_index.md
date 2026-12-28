@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إضافة مرفقات TNEF إلى رسائل البريد الإلكتروني باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -144,11 +139,3 @@ mailMessage.Save(dataDir + "/test_out.eml", eo);
 - [النسخة التجريبية المجانية والتراخيص المؤقتة](https://releases.aspose.com/email/net/)
 
 التفاعل مع المجتمع أو طلب الدعم على [منتدى أسبوزي](https://forum.aspose.com/c/email/10) لأي استفسار. برمجة سعيدة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

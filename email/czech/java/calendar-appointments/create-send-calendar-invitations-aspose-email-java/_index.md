@@ -74,10 +74,6 @@ url: /cs/java/calendar-appointments/create-send-calendar-invitations-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Správa sdílení kalendáře: Aspose.Email pro Java průvodce
 
 ## Úvod ke správě sdílení kalendáře
@@ -276,11 +272,3 @@ Nyní máte kompletní řešení od začátku do konce pro **vytvoření pozván
 - [Jak vytvořit položku kalendáře v Javě pomocí Aspose.Email](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [Aspose Email Java filtruje schůzky Exchange podle data](/email/java/calendar-appointments/aspose-email-java-filter-exchange-appointments-by-date/)
 - [Vytvoření Exchange kalendáře v Javě s Aspose.Email – Kompletní průvodce](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

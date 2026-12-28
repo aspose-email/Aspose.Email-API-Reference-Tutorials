@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczek: Jak załadować plik szablonu programu Outlook do .NET przy użyciu Aspose.Email
 
 ## Wstęp
@@ -148,11 +143,3 @@ Poznaj więcej funkcji Aspose.Email dla .NET, aby rozszerzyć możliwości swoje
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Dzięki tej wiedzy jesteś teraz wyposażony, aby sprawnie ładować i zarządzać szablonami Outlook w swoich aplikacjach .NET przy użyciu Aspose.Email. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

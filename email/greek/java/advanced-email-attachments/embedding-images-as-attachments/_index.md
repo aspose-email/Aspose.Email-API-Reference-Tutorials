@@ -56,10 +56,6 @@ url: /el/java/advanced-email-attachments/embedding-images-as-attachments/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ενσωματώσετε εικόνες σε email με Aspose.Email για Java
 
 Η ενσωμάτωση εικόνων απευθείας σε ένα HTML email όχι μόνο κάνει το μήνυμα πιο επαγγελματικό, αλλά επίσης **μειώνει το μέγεθος των συνημμένων** επειδή η εικόνα γίνεται μέρος του σώματος MIME αντί για ξεχωριστό αρχείο. Σε αυτό το tutorial θα μάθετε πώς να **δημιουργήσετε email με εικόνα**, να ενσωματώσετε την εικόνα χρησιμοποιώντας αναφορά CID και να εφαρμόσετε βέλτιστες πρακτικές για **βελτιστοποίηση εικόνας για email** ώστε το τελικό payload να παραμένει πολύ κάτω από τα τυπικά όρια των γραμματοκιβωτίων.
@@ -190,10 +186,3 @@ client.send(message);
 - [Διαχείριση ορίου μεγέθους συνημμένων email με Aspose.Email](/email/java/advanced-email-attachments/managing-large-attachments/)
 - [Δημιουργία αποστολής email με συνημμένα Aspose Email Java](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
 - [Πώς να εξάγετε συνημμένα από αρχεία msg χρησιμοποιώντας Aspose.Email για Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

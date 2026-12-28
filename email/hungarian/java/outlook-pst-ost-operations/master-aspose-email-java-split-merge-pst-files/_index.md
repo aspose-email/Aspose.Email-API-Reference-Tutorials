@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java elsajátítása: PST fájlok felosztása és egyesítése a hatékony e-mail-kezelés érdekében
 
 ## Bevezetés
@@ -225,11 +220,3 @@ Fedezze fel az Aspose.Email fejlettebb funkcióit, és fontolja meg más rendsze
 ## GYIK szekció
 **1. kérdés: Hogyan biztosíthatom, hogy az egyesített PST fájl ne legyen sérült?**
 V1: Mindig ellenőrizze a forrás PST fájlokat az egyesítés előtt. Használja az Aspose.Email validációs eszközeit a hibák vagy sérülések ellenőrzéséhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

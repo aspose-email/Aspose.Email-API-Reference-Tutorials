@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här ansluter du till en IMAP-server med Aspose.Email för .NET: En komplett guide
 ## Introduktion
 Att hantera e-post programmatiskt kan vara en svår uppgift, särskilt när det gäller serveranslutningar. Med rätt verktyg kan du dock effektivisera e-posthanteringsuppgifter effektivt och säkert. Den här handledningen guidar dig genom att ansluta till en IMAP-server med hjälp av det kraftfulla Aspose.Email-biblioteket i .NET.
@@ -120,11 +115,3 @@ Nästa steg kan innefatta att fördjupa sig i e-posthantering eller integrera me
 - **Tillfällig licens**: [Få tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/email/10)
 Med den här omfattande guiden är du nu rustad att implementera IMAP-serveranslutningar i dina .NET-projekt med Aspose.Email. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

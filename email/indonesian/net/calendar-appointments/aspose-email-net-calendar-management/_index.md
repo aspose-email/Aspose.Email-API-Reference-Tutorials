@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kuasai Manajemen Kalender dengan Aspose.Email .NET: Hubungkan, Delegasikan, dan Bagikan Kalender Menggunakan EWS
 
 ## Perkenalan
@@ -197,11 +192,3 @@ Untuk informasi dan dukungan lebih lanjut:
 - **Forum Dukungan**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Mulailah perjalanan Anda untuk menyederhanakan manajemen kalender dengan Aspose.Email .NET hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

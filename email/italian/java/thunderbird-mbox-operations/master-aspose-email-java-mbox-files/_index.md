@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Email Java per file MBOX: leggi e scrivi in modo efficiente nelle tue applicazioni
 
 ## Introduzione
@@ -201,11 +196,3 @@ Pronti a portare la gestione delle email Java a un livello superiore? Iniziate a
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
 
 Esplora queste risorse per approfondire le tue conoscenze e migliorare le tue capacità di gestione delle email Java con Aspose.Email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

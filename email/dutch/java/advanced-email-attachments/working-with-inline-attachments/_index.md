@@ -52,10 +52,6 @@ url: /nl/java/advanced-email-attachments/working-with-inline-attachments/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hoe een afbeelding in te sluiten in html-e-mail met Aspose.Email voor Java
 
 Een afbeelding direct in een e‑mail insluiten geeft uw berichten een professionele uitstraling en garandeert dat de ontvanger de afbeeldingen ziet zonder afzonderlijke bestanden te hoeven downloaden. **Hoe een afbeelding in te sluiten** in een HTML‑e‑mail is een veelvoorkomende eis voor branding, marketing en transactionele communicatie. In deze tutorial leert u hoe u een afbeelding in een html‑e‑mail kunt insluiten met Aspose.Email voor Java, van het instellen van de bibliotheek tot het maken van een HTML‑e‑mail, het toevoegen van inline‑resources en uiteindelijk het verzenden van het bericht via SMTP.
@@ -143,14 +139,6 @@ U heeft nu een volledige, productie‑klare handleiding voor **hoe een afbeeldin
 **Getest met:** Aspose.Email for Java 24.12 (latest op het moment van schrijven)  
 **Auteur:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 // Import necessary classes
 import com.aspose.email.MailAddress;
@@ -204,11 +192,3 @@ LinkedResourceCollection inlineAttachments = receivedMessage.getLinkedResources(
 - [Inline‑bijlagen uit Msg‑bestanden Java Aspose Email extraheren](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Hoe e‑mail met bijlagen te verzenden in Java met Aspose.Email](/email/java/advanced-email-attachments/using-aspose-email-for-document-attachments/)
 - [Hoe e‑mails te verzenden met Aspose.Email in Java: Een uitgebreide gids voor SMTP‑clientbewerkingen](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

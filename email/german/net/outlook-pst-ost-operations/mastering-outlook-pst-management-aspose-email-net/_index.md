@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen Sie die Outlook-PST-Dateiverwaltung mit Aspose.Email für .NET
 
 ## Einführung
@@ -185,11 +180,3 @@ Wir ermutigen Sie, das heute Gelernte umzusetzen und das volle Potenzial von Asp
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
 
 Mit Aspose.Email für .NET übernehmen Sie die Kontrolle über Ihre Outlook-PST-Dateiverwaltung und integrieren leistungsstarke E-Mail-Funktionen in Ihre Anwendungen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

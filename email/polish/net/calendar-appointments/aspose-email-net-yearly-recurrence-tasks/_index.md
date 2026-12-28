@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Email .NET: Tworzenie zadań powtarzających się co roku
 
 Witamy w kompleksowym przewodniku po tworzeniu corocznych zadań cyklicznych przy użyciu Aspose.Email dla .NET. Ten samouczek jest przeznaczony zarówno dla doświadczonych programistów, jak i początkujących, zapewniając jasne instrukcje i przykłady kodu, które pomogą Ci wdrożyć zadania cykliczne w Twoich aplikacjach.
@@ -168,11 +163,3 @@ Gotowy do wdrożenia tego rozwiązania? Wypróbuj je w swoim następnym projekci
 - **Licencja tymczasowa**: Zapytaj tutaj [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
 
 Skorzystaj z mocy Aspose.Email dla .NET, aby usprawnić procesy zarządzania zadaniami i zwiększyć produktywność w swoich aplikacjach. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

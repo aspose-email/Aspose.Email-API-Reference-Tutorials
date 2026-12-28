@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Pianificatore di attività settimanale con Aspose.Email .NET: gestione di calendario e appuntamenti
 
 ## Introduzione
@@ -144,11 +139,3 @@ R: Una configurazione errata dei fusi orari o l'utilizzo di una sintassi RRULE n
 - **Supporto:** Partecipa alle discussioni o chiedi assistenza nella [Forum Aspose](https://forum.aspose.com/c/email/10).
 
 Sfruttando Aspose.Email per .NET, puoi creare potenti applicazioni di pianificazione che migliorano la produttività e semplificano la gestione delle attività. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

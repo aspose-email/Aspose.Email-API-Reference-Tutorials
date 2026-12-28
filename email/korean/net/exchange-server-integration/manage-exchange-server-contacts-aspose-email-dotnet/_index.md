@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Exchange Server 연락처를 효율적으로 관리하세요
 
 ## 소개
@@ -187,11 +182,3 @@ Aspose.Email을 사용할 때 성능을 최적화하려면 몇 가지 모범 사
 
 ### 행동 촉구
 연락처 관리 프로세스를 개선할 준비가 되셨나요? 지금 바로 이 솔루션을 구현하여 Aspose.Email for .NET이 워크플로우를 어떻게 혁신하는지 직접 확인해 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

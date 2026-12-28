@@ -74,10 +74,6 @@ url: /ar/java/calendar-appointments/create-send-calendar-invitations-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة مشاركة التقويم: دليل Aspose.Email للـ Java
 
 ## مقدمة لإدارة مشاركة التقويم
@@ -276,11 +272,3 @@ client.delegateAccess(delegateUser, "sharingfrom@domain.com");
 - [كيفية إنشاء عنصر تقويم Java باستخدام Aspose.Email](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [Aspose Email Java تصفية مواعيد Exchange حسب التاريخ](/email/java/calendar-appointments/aspose-email-java-filter-exchange-appointments-by-date/)
 - [إنشاء تقويم Exchange Java باستخدام Aspose.Email – دليل كامل](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

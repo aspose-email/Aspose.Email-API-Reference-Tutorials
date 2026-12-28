@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestion efficace des e-mails avec Aspose.Email .NET : chargement et affichage des pièces jointes EML
 
 ## Introduction
@@ -158,11 +153,3 @@ Dans ce tutoriel, vous avez appris à charger et gérer efficacement les pièces
 - **Essai gratuit**: Commencez par un essai gratuit sur [Page d'essai gratuite d'Aspose](https://releases.aspose.com/email/net/).
 - **Licence temporaire**: Obtenez un accès temporaire aux fonctionnalités complètes via [Page de licence temporaire Aspose](https://purchase.aspose.com/temporary-license/).
 - **Forum d'assistance**:Rejoignez la communauté sur le [Forum d'assistance par e-mail Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

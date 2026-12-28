@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να υλοποιήσετε ένα πρόγραμμα-πελάτη .NET IMAP με το Aspose.Email για την καταχώριση αναγνωριστικών μηνυμάτων MIME
 
 ## Εισαγωγή
@@ -184,11 +179,3 @@ client.Password = "password";  // Ο αντίστοιχος κωδικός πρ�
 - [Δωρεάν δοκιμαστική πρόσβαση](https://releases.aspose.com/email/net/)
 - [Πληροφορίες Προσωρινής Άδειας Χρήσης](https://purchase.aspose.com/temporary-license/)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

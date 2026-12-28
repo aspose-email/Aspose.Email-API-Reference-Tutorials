@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по интеграции службы электронной почты Google для Aspose.Email Java
 
 Научитесь интегрироваться с почтовыми службами Google, используя наши руководства Aspose.Email для Java. Эти комплексные руководства проведут вас через подключение к Gmail, Google Calendar, Google Contacts и другим службам Google, реализацию аутентификации OAuth, доступ к специализированным функциям API и программную обработку требований, специфичных для служб. Каждое руководство включает рабочие примеры кода Java для сценариев интеграции служб, помогая вам создавать приложения, которые легко подключаются к платформам Google, сохраняя при этом надлежащую аутентификацию и соответствие API.
@@ -72,11 +67,3 @@
 - [Форум Aspose.Email](https://forum.aspose.com/c/email)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

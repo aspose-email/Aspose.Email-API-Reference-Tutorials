@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen einer benutzerdefinierten TestUser-Klasse in .NET mit Aspose.Email für MAPI-Operationen
 
 ## Einführung
@@ -211,11 +206,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie eine benutzerdefinierte `TestUser`
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Durch die Implementierung dieser Schritte können Sie benutzerdefinierte Benutzerklassen in .NET effektiv erstellen und verwalten und gleichzeitig die leistungsstarken Funktionen von Aspose.Email für erweiterte E-Mail-Vorgänge nutzen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

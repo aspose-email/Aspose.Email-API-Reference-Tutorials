@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة قوائم توزيع MAPI في ملفات PST باستخدام Aspose.Email Java
 تُعد إدارة قوائم توزيع البريد الإلكتروني أمرًا بالغ الأهمية للشركات التي تسعى إلى تبسيط عمليات التواصل، خاصةً عند التعامل مع أعداد كبيرة من جهات الاتصال أو فرق عمل ديناميكية. سيرشدك هذا البرنامج التعليمي إلى كيفية إنشاء قوائم توزيع MAPI (واجهة برمجة تطبيقات المراسلة) وإضافتها إلى ملف PST (جدول التخزين الشخصي) باستخدام مكتبة Aspose.Email القوية في جافا.
 
@@ -164,11 +159,3 @@ contactFolder.addMapiMessageItem(oneOffList);
 
 **س: هل من الممكن استيراد جهات الاتصال الموجودة إلى ملف PST جديد؟**
 ج: بالتأكيد. يمكنك قراءة جهات الاتصال من مصادر مختلفة وإضافتها برمجيًا.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

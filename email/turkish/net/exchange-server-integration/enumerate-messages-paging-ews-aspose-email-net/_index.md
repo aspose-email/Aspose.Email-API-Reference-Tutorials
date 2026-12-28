@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verimli E-posta Yönetimi: Aspose.Email for .NET Kullanarak EWS'de Sayfalama ile Mesajları Numaralandırma
 
 ## giriiş
@@ -147,11 +142,3 @@ Güncelle `IEWSClient` Bağlantıyı sürdürmek için yeni URL ile örnek.
 - **Destek**: Ziyaret edin [E-posta için Aspose Forumu](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET ile e-posta yönetiminde ustalaşma yolculuğunuza başlayın ve uygulamalarınızda büyük veri kümelerini yönetme biçiminizi dönüştürün.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

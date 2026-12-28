@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 从 HTML 锚标签中提取文本和链接
 
 ## 介绍
@@ -182,11 +177,3 @@ Console.WriteLine(plainText); // 输出：示例
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 通过遵循本指南，您将掌握使用 Aspose.Email for .NET 高效提取和管理 .NET 应用程序中超链接数据的知识。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

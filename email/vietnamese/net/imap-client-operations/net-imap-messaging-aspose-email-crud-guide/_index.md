@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nhắn tin .NET IMAP với Aspose.Email: Hướng dẫn toàn diện về hoạt động CRUD
 
 ## Giới thiệu
@@ -217,11 +212,3 @@ try {
 ## Phần kết luận
 
 Bằng cách làm theo hướng dẫn này, bạn có thể triển khai hiệu quả các hoạt động CRUD bằng Aspose.Email cho .NET trong các ứng dụng dựa trên IMAP của mình. Điều này không chỉ nâng cao chức năng mà còn đảm bảo quản lý email hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

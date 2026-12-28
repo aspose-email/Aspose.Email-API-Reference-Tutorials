@@ -5,11 +5,6 @@
 "weight": 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java 向け Exchange Server 統合チュートリアル
 
 Aspose.Email Javaチュートリアルを使って、Exchange Serverとの統合方法を学びましょう。これらの詳細なガイドでは、Exchangeサーバーへの接続、メールボックスとフォルダーへのアクセス、メッセージと予定の管理、そしてExchange固有の機能をプログラムで実装する方法を解説します。各チュートリアルには、Exchange Webサービス（EWS）やその他のExchangeプロトコルを活用して、Microsoft Exchangeとシームレスに連携する堅牢なメール管理ソリューションを構築する方法を示す、実用的なJavaコードサンプルが含まれています。
@@ -285,11 +280,3 @@ Aspose.Email for .NET を使用して Exchange Server の受信トレイ ルー�
 - [Aspose.Email フォーラム](https://forum.aspose.com/c/email)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

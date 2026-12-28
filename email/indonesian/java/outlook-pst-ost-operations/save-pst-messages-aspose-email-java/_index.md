@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Simpan Pesan PST ke Aliran & File Menggunakan Aspose.Email untuk Java
 
 ## Perkenalan
@@ -209,11 +204,3 @@ Bereksperimenlah dengan konfigurasi yang berbeda dan jelajahi fitur-fitur tambah
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Mulailah perjalanan Anda dengan Aspose.Email untuk Java hari ini dan sederhanakan proses manajemen email Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

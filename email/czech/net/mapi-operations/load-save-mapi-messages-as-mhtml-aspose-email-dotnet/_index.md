@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst a uložit zprávy MAPI jako MHTML pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -172,11 +167,3 @@ V tomto tutoriálu jste se naučili, jak načítat zprávy MAPI ze souborů a uk
    - Pro čtení/zápis velkých souborů používejte paměťově efektivní techniky, jako je streamování.
 4. **Mohu tuto funkci integrovat do webové aplikace?**
    - Rozhodně! Tato funkce je ideální pro webové aplikace vyžadující správu e-mailů.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

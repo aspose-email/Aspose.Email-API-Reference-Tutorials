@@ -64,10 +64,6 @@ url: /zh/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Maven Aspose Email 中保留 EML 的 TNEF 附件
 
 ## 介绍
@@ -241,10 +237,3 @@ for (Attachment attachment : eml.getAttachments()) {
 - [Aspose Email Java Tnef 附件指南](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
 - [使用 Aspose.Email for Java 保存带 TNEF 的 EML – 完整教程](/email/java/attachments-handling/aspose-email-java-eml-tnef-handling/)
 - [使用 Aspose.Email 提取 Java 邮件附件 – 完整指南](/email/java/attachments-handling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

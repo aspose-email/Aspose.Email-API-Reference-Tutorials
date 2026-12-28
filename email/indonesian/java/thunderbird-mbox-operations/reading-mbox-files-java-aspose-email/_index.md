@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membaca File MBOX di Java Menggunakan Aspose.Email
 
 Di dunia digital saat ini, mengelola data email sangat penting bagi bisnis dan pengembang. Tantangan umum adalah mengakses email yang disimpan dalam file MBOX—format populer untuk mengarsipkan pesan. Panduan lengkap ini akan menunjukkan kepada Anda cara membaca file MBOX menggunakan **Aspose.Email untuk Java** perpustakaan.
@@ -137,11 +132,3 @@ Pertimbangkan untuk menjelajahi fitur Aspose.Email yang lebih canggih, seperti m
 - [Uji Coba Gratis](https://releases.aspose.com/email/java/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

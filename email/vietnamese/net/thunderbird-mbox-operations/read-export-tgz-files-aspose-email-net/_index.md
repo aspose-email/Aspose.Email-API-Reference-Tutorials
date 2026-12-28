@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách đọc và xuất tệp TGZ bằng Aspose.Email cho .NET
 
 Chào mừng bạn đến với hướng dẫn toàn diện về cách trích xuất và xuất tệp TGZ bằng thư viện Aspose.Email mạnh mẽ trong .NET. Cho dù bạn đang quản lý kho lưu trữ email hay xử lý các định dạng tệp nén, hướng dẫn này sẽ trang bị cho bạn các kỹ năng cần thiết để xử lý tệp TGZ hiệu quả.
@@ -179,11 +174,3 @@ Bây giờ bạn đã học cách đọc và xuất các tệp TGZ bằng Aspose
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/) 
 
 Hãy tận dụng sức mạnh của Aspose.Email cho .NET để hợp lý hóa quy trình xử lý và trích xuất tệp của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 투표 옵션이 포함된 메시지를 만들고 보내는 방법
 
 Aspose.Email for .NET 라이브러리를 활용하여 투표 옵션이 포함된 이메일을 작성하고 발송하는 방법에 대한 종합 가이드에 오신 것을 환영합니다. 오늘날의 역동적인 비즈니스 환경에서는 피드백을 효과적으로 수집하는 것이 매우 중요합니다. 설문조사를 실시하든 팀의 승인을 구하든, 이메일에 투표 버튼을 통합하면 의사 결정 프로세스를 간소화할 수 있습니다.
@@ -149,11 +144,3 @@ Aspose.Email 기능을 구현할 때 다음과 같은 성능 팁을 고려하세
 - [무료 체험](https://releases.aspose.com/email/net/)
 - [임시 면허](https://purchase.aspose.com/temporary-license/)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

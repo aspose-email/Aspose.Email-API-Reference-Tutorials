@@ -67,11 +67,6 @@ url: /ja/java/exchange-server-integration/aspose-email-java-ews-client-user-mana
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # メール管理のマスター: Aspose.Email Java の EWS クライアント ユーザーとインパーソネーション
 
 ## はじめに
@@ -244,11 +239,3 @@ A: 資格情報は暗号化された設定ファイルに保存するか、Azure
 - [Aspose.Email for Java を使用した EWSClient インスタンスの作成方法: Exchange Server 統合ガイド](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Aspose.Email for Java と EWS を使用して Microsoft Exchange Server に接続する方法](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-ews-java/)
 - [Aspose.Email と Java EWS クライアントでメール管理を自動化する包括的ガイド](/email/java/exchange-server-integration/aspose-email-java-ews-client-tutorial/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

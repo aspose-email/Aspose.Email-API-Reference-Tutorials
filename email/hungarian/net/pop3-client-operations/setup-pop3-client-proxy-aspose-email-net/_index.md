@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # POP3 kliens beállítása proxyval az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -157,11 +152,3 @@ A4: A fő korlátozás annak biztosítása, hogy mind a POP3-kiszolgáló, mind 
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/email/net/)
 
 Induljon el az Aspose.Email útjára még ma, és aknázza ki az e-mailes kommunikáció teljes potenciálját a .NET alkalmazásokon belül!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

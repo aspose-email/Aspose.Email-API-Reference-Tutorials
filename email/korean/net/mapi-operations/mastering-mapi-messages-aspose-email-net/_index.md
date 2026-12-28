@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용한 MAPI 메시지 마스터하기: 단계별 가이드
 
 ## 소개
@@ -208,11 +203,3 @@ public static void Run()
 
 - **선적 서류 비치:** [.NET용 Aspose.Email 문서](https://reference.aspose.com/email/net/)
 - **다운로드:** [Aspose.Email 릴리스](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

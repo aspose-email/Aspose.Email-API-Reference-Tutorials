@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # คู่มือครอบคลุมสำหรับการนำ Aspose.Email ไปใช้กับ .NET: การจัดการ Google Calendars ด้วย OAuth
 
 ## การแนะนำ
@@ -185,11 +180,3 @@ Install-Package Aspose.Email
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรี [ที่นี่](https://releases-aspose.com/email/net/).
 - **ใบอนุญาตชั่วคราว**: การขอใบอนุญาตชั่วคราว [ที่นี่](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**:เยี่ยมชมฟอรัม Aspose เพื่อรับการสนับสนุนได้ที่ [ลิงค์นี้](https://forum-aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

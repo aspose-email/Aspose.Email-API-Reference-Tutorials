@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διαφοροποίηση Ενσωματωμένων και Κανονικών Συνημμένων - Προσέγγιση C#
-
 
 ## Εισαγωγή στη Διαφοροποίηση Ενσωματωμένων και Κανονικών Συνημμένων - Προσέγγιση C#
 
@@ -115,11 +108,3 @@ foreach (Attachment attachment in attachments)
 ### Μπορώ να αποθηκεύσω κανονικά συνημμένα σε μια συγκεκριμένη θέση στο δίσκο;
 
 Απολύτως! Μπορείτε να αποθηκεύσετε κανονικά συνημμένα σε μια συγκεκριμένη θέση στο δίσκο χρησιμοποιώντας το `Save` τη μέθοδο του αντικειμένου συνημμένου και παρέχοντας την επιθυμητή διαδρομή αρχείου.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

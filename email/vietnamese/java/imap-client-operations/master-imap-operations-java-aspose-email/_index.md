@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ các hoạt động IMAP trong Java bằng cách sử dụng thư viện Aspose.Email
 
 ## Giới thiệu
@@ -245,11 +240,3 @@ Sau đây là một số tình huống thực tế mà bạn có thể áp dụn
 - "Hoạt động IMAP trong Java"
 - "Aspose.Email cho Java"
 - "Quản lý Email Java"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

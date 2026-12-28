@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando los clientes IMAP en Java con Aspose.Email
 
 ## Introducción
@@ -206,11 +201,3 @@ En este tutorial, hemos explorado cómo configurar un cliente IMAP con Aspose.Em
 
 3. **¿Puedo utilizar esta configuración para cuentas de Gmail?**
    Sí, pero asegúrate de habilitar “Permitir aplicaciones menos seguras” en la configuración de tu cuenta de Google o usar la autenticación OAuth 2.0.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

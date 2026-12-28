@@ -66,11 +66,6 @@ url: /tr/java/exchange-server-integration/aspose-email-java-ews-client-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # EWS İstemcisi Java Oluştur – Aspose.Email ile E-posta Otomasyonu
 
 ## Giriş
@@ -278,15 +273,8 @@ C: Evet. Kütüphane, **200.000+ mesaj** içeren posta kutularını sunucu taraf
    );
    ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## İlgili Öğreticiler
 
 - [Aspose.Email Java'yı Exchange Sunucusu için Başlat: Posta Kutusu Bilgilerini Al](/email/java/exchange-server-integration/aspose-email-java-exchange-client-mailbox-info/)
 - [Aspose.Email for Java Kullanarak Exchange Mesajlarına Verimli Bağlan ve Listele: Kapsamlı Rehber](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Aspose.Email for Java ile EWS Kullanarak Exchange Sunucusuna Nasıl Bağlanılır: Kapsamlı Rehber](/email/java/exchange-server-integration/exchange-server-ews-aspose-email-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

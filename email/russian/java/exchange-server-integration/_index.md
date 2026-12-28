@@ -39,11 +39,6 @@ url: /ru/java/exchange-server-integration/
 weight: 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Руководства по интеграции Exchange Web Services Java для Aspose.Email
 
 Интеграция **exchange web services java** в ваши приложения позволяет напрямую взаимодействовать с Microsoft Exchange Server, предоставляя программный контроль над почтовыми ящиками, папками, встречами и контактами. В этом центре вы найдёте тщательно отобранную коллекцию пошаговых руководств, демонстрирующих, как использовать Aspose.Email for Java для создания надёжных корпоративных решений для электронной почты. Независимо от того, нужно ли вам перемещать письма, резервировать папки или автоматизировать события календаря, эти руководства охватывают все типичные сценарии с готовым к запуску кодом Java.
@@ -162,11 +157,3 @@ A: Java 8 или новее; библиотека полностью совм�
 - [Подключение к серверу Exchange с Aspose.Email for Java: Полное руководство](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-java/)
 - [Доступ к почтовым ящикам Exchange в Java с Aspose.Email: Полное руководство](/email/java/exchange-server-integration/aspose-email-exchange-mailbox-java/)
 - [Легкое резервное копирование папок Exchange с Aspose.Email for Java: Полное руководство](/email/java/exchange-server-integration/backup-exchange-folders-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

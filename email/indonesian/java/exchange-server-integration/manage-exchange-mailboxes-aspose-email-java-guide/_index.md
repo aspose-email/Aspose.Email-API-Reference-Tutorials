@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengelola Kotak Surat Exchange Secara Efisien Menggunakan Aspose.Email untuk Java: Panduan Lengkap
 
 ## Perkenalan
@@ -201,11 +196,3 @@ A5: Impor Aspose.Email sebagai dependensi, konfigurasikan dengan lisensi Anda, d
 - **Pembelian:** [Beli Aspose.Email](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis:** [Uji Coba Email Aspose Gratis](https://releases.aspose.com/email/java/)
 - **Lisensi Sementara:** [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

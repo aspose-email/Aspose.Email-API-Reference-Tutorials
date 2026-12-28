@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare un'istanza ExchangeClient utilizzando Aspose.Email per Java: una guida passo passo
 
 ## Introduzione
@@ -165,11 +160,3 @@ Pronti a implementare questa soluzione? Provatela e scoprite come può semplific
 - **Prova gratuita:** [Prova Aspose.Email per Java](https://releases.aspose.com/email/java/)
 - **Licenza temporanea:** [Richiedi una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

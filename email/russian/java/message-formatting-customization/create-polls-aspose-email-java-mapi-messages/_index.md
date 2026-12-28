@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создавать интерактивные опросы в электронных письмах с помощью Aspose.Email Java и MAPI Messages
 
 ## Введение
@@ -184,11 +179,3 @@ private static MapiMessage createTestMessage(boolean draft) {
 - **Форум поддержки и сообщества**: [Поддержка по электронной почте Aspose](https://forum.aspose.com/c/email/10)
 
 Используя Aspose.Email для Java, вы можете создавать интерактивные и увлекательные электронные сообщения, которые приносят результаты. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

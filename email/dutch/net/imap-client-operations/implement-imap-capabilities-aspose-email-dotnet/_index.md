@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP-mogelijkheden ophalen met Aspose.Email voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -139,11 +134,3 @@ Klaar om te beginnen? Probeer deze stappen eens in je volgende project!
 - [Gratis proefversie en tijdelijke licentie](https://releases.aspose.com/email/net/)
 
 Voor verdere hulp kunt u contact opnemen met het Aspose-ondersteuningsforum op [Aspose Forum](https://forum.aspose.com/c/email/10)Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

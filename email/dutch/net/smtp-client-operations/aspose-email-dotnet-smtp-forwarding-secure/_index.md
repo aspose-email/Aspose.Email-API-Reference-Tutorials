@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET onder de knie krijgen voor veilige SMTP-doorsturing en e-mailautomatisering
 
 ## Invoering
@@ -170,11 +165,3 @@ Hier volgen enkele veelgestelde vragen en antwoorden met betrekking tot het gebr
 - **Aankoop**: [Koop Aspose.Email](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Community Forum](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

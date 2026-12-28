@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MBOX fájlkezelés elsajátítása az Aspose.Email for .NET segítségével
 
 ## Bevezetés
@@ -192,11 +187,3 @@ A5: Ellenőrizze a [Aspose Támogatási Fórum](https://forum.aspose.com/c/email
 - **Ingyenes próbaverzió**: Tesztelje a funkciókat ingyenes próbaverzióval [itt](https://releases.aspose.com/email/net/).
 - **Ideiglenes engedély**: Szerezzen be ideiglenes engedélyt átfogó tesztelésre [itt](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Látogassa meg a [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10) segítségért.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 在 .NET 中创建自定义 TestUser 类进行 MAPI 操作
 
 ## 介绍
@@ -211,11 +206,3 @@ public override string ToString()
 - **支持**： [Aspose 论坛](https://forum.aspose.com/c/email/10)
 
 通过实施这些步骤，您可以在.NET 中有效地创建和管理自定义用户类，同时利用 Aspose.Email 的强大功能来增强电子邮件操作。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

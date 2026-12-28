@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Toegang tot en configuratie van postbuspaden met Aspose.Email voor .NET
 
 ## Invoering
@@ -164,11 +159,3 @@ U hebt nu geleerd hoe u met EWS toegang krijgt tot een andere mailbox en padaand
 - **Ondersteuningsforum:** [Aspose-gemeenschap](https://forum.aspose.com/c/email/10)
 
 Ontdek deze bronnen om je begrip en implementatie van Aspose.Email voor .NET te verdiepen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

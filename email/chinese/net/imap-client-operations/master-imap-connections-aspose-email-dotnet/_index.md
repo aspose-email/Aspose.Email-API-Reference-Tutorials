@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 IMAP 连接和查询
 
 ## 介绍
@@ -233,11 +228,3 @@ A：初始化时使用超时参数 `ImapClient` 指定等待响应的时间。
 - **下载库**： [Aspose Email 发布](https://releases.aspose.com/email/net/)
 - **购买许可证**： [购买 Aspose.Email](https://purchase.aspose.com/buy)
 - **免费试用和临时许可**： [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

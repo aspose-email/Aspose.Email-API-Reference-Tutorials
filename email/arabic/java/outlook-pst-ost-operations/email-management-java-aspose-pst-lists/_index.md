@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة البريد الإلكتروني في Java: إنشاء ملفات PST وإدارة قوائم التوزيع باستخدام Aspose.Email
 
 يمكن أن تُحدث إدارة رسائل البريد الإلكتروني برمجيًا نقلة نوعية للشركات والمطورين، خاصةً عند التعامل مع كميات كبيرة من البيانات أو أتمتة مهام مثل إنشاء جداول تخزين شخصية (PST) وقوائم التوزيع. **Aspose.Email لـ Java**أنت جاهز لمواجهة هذه التحديات بكفاءة. يرشدك هذا البرنامج التعليمي الشامل إلى كيفية استخدام Aspose.Email لـ Java لإنشاء ملفات PST وإدارة جهات الاتصال فيها.
@@ -75,11 +70,3 @@
            // إنشاء ملف PST جديد بتنسيق Unicode
            PersonalStorage personalStorage = PersonalStorage.create("YOUR_OUTPUT_DIRECTORY/testDL.pst\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

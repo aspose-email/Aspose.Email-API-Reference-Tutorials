@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo lớp TestUser tùy chỉnh trong .NET bằng Aspose.Email cho các hoạt động MAPI
 
 ## Giới thiệu
@@ -211,11 +206,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học được cách thi�
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
 
 Bằng cách thực hiện các bước này, bạn có thể tạo và quản lý hiệu quả các lớp người dùng tùy chỉnh trong .NET đồng thời tận dụng các tính năng mạnh mẽ của Aspose.Email để nâng cao hoạt động email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

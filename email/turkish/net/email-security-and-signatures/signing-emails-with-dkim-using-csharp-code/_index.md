@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# Kodunu Kullanarak DKIM ile E-postaları İmzalama
-
 
 Günümüzün dijital dünyasında, e-posta iletişimlerinin gerçekliğini ve bütünlüğünü sağlamak son derece önemlidir. Bunu başarmanın bir yolu DomainKeys Identified Mail (DKIM) imzalarını kullanmaktır. Bu adım adım kılavuzda, C# ve güçlü Aspose.Email for .NET kitaplığını kullanarak e-postaları DKIM ile nasıl imzalayacağınızı keşfedeceğiz.
 
@@ -131,11 +124,3 @@ DKIM imzasına eklenmesi gereken genel başlıklar "Kimden", "Konu" ve e-posta k
 ### S5: E-posta kimlik doğrulaması için tek yöntem DKIM midir?
 
 Hayır, gelişmiş e-posta güvenliği için DKIM ile birlikte kullanılan SPF ve DMARC gibi başka yöntemler de vardır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

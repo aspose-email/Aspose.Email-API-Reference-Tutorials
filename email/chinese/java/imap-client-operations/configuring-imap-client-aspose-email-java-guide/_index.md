@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 配置 IMAP 客户端：综合指南
 
 ## 介绍
@@ -146,11 +141,3 @@ imapClient.setSecurityOptions(SecurityOptions.SSLImplicit); // 隐式 SSL 已启
 - [支持](https://forum.aspose.com/c/email/10)
 
 本指南提供了使用 Java 中的 Aspose.Email 配置 IMAP 客户端的全面演练，确保您能够自信而高效地处理电子邮件集成任务。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

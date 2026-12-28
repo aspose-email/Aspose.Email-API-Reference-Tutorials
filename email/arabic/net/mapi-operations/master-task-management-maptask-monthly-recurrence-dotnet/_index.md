@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة المهام الرئيسية في .NET: إنشاء MapiTask بتكرار شهري باستخدام Aspose.Email
 
 ## مقدمة
@@ -187,11 +182,3 @@ public class Feature2
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
 
 بدمج Aspose.Email لـ .NET في مشروعك، يمكنك تبسيط عمليات إدارة المهام بكفاءة. جرّب تطبيق هذه الميزات اليوم لتكتشف فوائدها بنفسك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

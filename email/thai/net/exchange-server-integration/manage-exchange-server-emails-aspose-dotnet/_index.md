@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการเชื่อมต่อและจัดการอีเมลบน Exchange Server โดยใช้ Aspose.Email .NET
 
 ในสภาพแวดล้อมทางธุรกิจที่เปลี่ยนแปลงอย่างรวดเร็วในปัจจุบัน การจัดการอีเมลอย่างมีประสิทธิภาพผ่านเซิร์ฟเวอร์ Exchange ถือเป็นสิ่งสำคัญสำหรับการสื่อสารและประสิทธิภาพการทำงานที่คล่องตัว บทช่วยสอนนี้จะแนะนำคุณทีละขั้นตอนเกี่ยวกับวิธีการเชื่อมต่อกับเซิร์ฟเวอร์ Exchange โดยใช้ไลบรารี Aspose.Email .NET เราจะเน้นที่การย้ายอีเมลในกล่องจดหมายของคุณโดยอิงตามเกณฑ์เฉพาะโดยเฉพาะ
@@ -194,11 +189,3 @@ client.MoveItems(msgInfo.UniqueUri, processedFolderUri);
 - **ฟอรั่มสนับสนุน**- [ชุมชนสนับสนุน Aspose](https://forum.aspose.com/c/email/10)
 
 นำแนวคิดเหล่านี้ไปปรับใช้กับสภาพแวดล้อมเฉพาะของคุณ สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

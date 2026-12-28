@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pemrosesan dan Analisis Email yang Efisien dengan Aspose.Email untuk .NET
-
 
 ## Perkenalan
 
@@ -51,11 +44,3 @@ Pelajari cara mengambil Pemberitahuan Status Pengiriman email menggunakan C# dan
 Pelajari cara mengonversi konten email HTML ke teks biasa dengan mudah menggunakan Aspose.Email untuk .NET. Panduan & kode terperinci. Jelajahi sekarang!
 ### [Mempertahankan Batasan Asli menggunakan Kode C#](./preserving-original-boundaries-using-csharp-code/)
 Pelajari cara mempertahankan batasan asli lampiran email menggunakan C# dan Aspose.Email untuk .NET. Panduan langkah demi langkah dengan kode sumber.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

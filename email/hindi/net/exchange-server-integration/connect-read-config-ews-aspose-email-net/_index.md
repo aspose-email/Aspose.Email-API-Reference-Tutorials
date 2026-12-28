@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके Exchange वेब सेवाओं से कॉन्फ़िगरेशन कैसे कनेक्ट करें और पढ़ें
 
 ## परिचय
@@ -196,11 +191,3 @@ EWS के साथ Aspose.Email का उपयोग करते समय 
 - **खरीदना**: उनकी पूर्ण सुविधाओं के लिए लाइसेंस खरीदें [खरीद पृष्ठ](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण**: यहां उपलब्ध निःशुल्क परीक्षण के साथ प्रयोग करना शुरू करें [Aspose डाउनलोड](https://releases.aspose.com/email/net/)
 - **अस्थायी लाइसेंस**अधिक व्यापक परीक्षण के लिए Aspose वेबसाइट से एक प्राप्त करें
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

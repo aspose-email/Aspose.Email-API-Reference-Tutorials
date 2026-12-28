@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 MAPI 任務提醒：綜合指南
 
 ## 介紹
@@ -139,11 +134,3 @@ testTask.ReminderTime = DateTime.Now.AddMinutes(30); // 設定提醒時間
 - **支援**： [Aspose 論壇](https://forum.aspose.com/c/email/10)
 
 立即踏上使用 Aspose.Email for .NET 增強任務管理的旅程！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách triển khai các mẫu lặp lại hàng ngày với Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -54,11 +49,3 @@ Install-Package Aspose.Email
 
 **Giao diện người dùng của Trình quản lý gói NuGet:**
 - Mở NuGet Package Manager trong Visual Studio, tìm kiếm "Aspose.Email\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

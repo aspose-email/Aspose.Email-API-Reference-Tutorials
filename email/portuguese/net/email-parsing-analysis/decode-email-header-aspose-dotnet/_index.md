@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como decodificar valores de cabeçalho de e-mail usando Aspose.Email para .NET
 
 ## Introdução
@@ -190,11 +185,3 @@ Verifique se há `null` retorna de `GetDecodedValue` e implementar lógica de fa
 - **Fórum de Suporte**: [Suporte por e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Com este guia, você agora está preparado para enfrentar os desafios de decodificação de cabeçalhos de e-mail em seus aplicativos .NET usando o Aspose.Email. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hatékony e-mail fájltárolás és -visszakeresés
-
 
 ## Bevezetés
 
@@ -35,11 +28,3 @@ Tanuld meg, hogyan olvashatsz Zimbra TGZ tárolási üzeneteket C# és Aspose.Em
 Tanuld meg, hogyan olvashatsz NSF tárolási üzeneteket C# és Aspose.Email használatával .NET-hez. Lépésről lépésre útmutató kódpéldákkal.
 ### [Üzenetek mentése a Zimbra TGZ tárolóból C#-val](./saving-messages-from-zimbra-tgz-storage-with-csharp/)
 Tanuld meg, hogyan kinyerhetsz Zimbra TGZ e-maileket az Aspose.Email for .NET használatával. Lépésről lépésre útmutató forráskóddal a hatékony e-mail-kezeléshez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

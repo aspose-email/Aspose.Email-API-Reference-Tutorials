@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här konfigurerar du månatliga återkommande mönster i Outlook-uppgifter med hjälp av Aspose.Email .NET
 
 ## Introduktion
@@ -193,11 +188,3 @@ Utforska ytterligare funktioner i Aspose.Email eller experimentera med olika åt
 - **Supportforum:** [Gå med i gemenskapen för hjälp och tips](https://forum.aspose.com/c/email/10)
 
 Den här handledningen ger en solid grund för att implementera månatliga återkommande mönster i Outlook-uppgifter med Aspose.Email .NET. Fördjupa dig i dokumentationen för att utforska fler funktioner och förbättra din applikations schemaläggningsmöjligheter!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как отправлять массовые электронные письма с помощью Aspose.Email и SMTP в C#
 
 Эффективная массовая рассылка писем может стать переломным моментом для бизнеса, маркетологов и разработчиков. Независимо от того, общаетесь ли вы с клиентами, рассылаете информационные бюллетени или управляете коммуникациями в масштабе, правильный инструмент может иметь решающее значение. Это руководство поможет вам использовать Aspose.Email для .NET для массовой отправки нескольких писем с помощью SMTP-клиента.
@@ -199,11 +194,3 @@ catch (Exception ex)
 - **Форум поддержки**: [Поддержка по электронной почте Aspose](https://forum.aspose.com/c/email/10)
 
 Следуя этому руководству, вы теперь готовы реализовать надежные решения для массовых рассылок с помощью Aspose.Email для .NET. Удачной рассылки!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

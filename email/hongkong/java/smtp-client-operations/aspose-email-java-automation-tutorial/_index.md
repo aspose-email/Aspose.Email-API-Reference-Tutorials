@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 掌握電子郵件自動化：傳送和同步訊息
 
 ## 介紹
@@ -163,11 +158,3 @@ Aspose.Email Java 提供多種應用程序，例如：
 - [免費試用和臨時許可證](https://releases.aspose.com/email/java/)
 
 按照本指南，您可以充分利用 Aspose.Email Java 的潛力，有效地實現電子郵件流程的自動化。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

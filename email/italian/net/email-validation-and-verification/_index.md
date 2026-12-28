@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Convalida e verifica dell'email
-
 
 ## Introduzione
 
@@ -31,11 +24,3 @@ tutorial sulla verifica delle email si concentrano sulla possibilità per gli sv
 ## Tutorial sulla convalida e la verifica delle email
 ### [Tecniche di convalida delle email nel codice C#](./email-validation-techniques-in-csharp-code/)
 Scopri come convalidare efficacemente gli indirizzi email in C# utilizzando Aspose.Email per .NET. Guida dettagliata con codice sorgente incluso. Migliora l'accuratezza dei dati e l'esperienza utente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

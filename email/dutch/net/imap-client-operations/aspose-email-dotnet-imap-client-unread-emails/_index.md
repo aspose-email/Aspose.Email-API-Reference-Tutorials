@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET onder de knie krijgen: ongelezen e-mails efficiënt ophalen via IMAP
 
 ## Invoering
@@ -205,11 +200,3 @@ Om uw vaardigheden verder te verbeteren, kunt u de extra functies van Aspose.Ema
 
 4. **Is het mogelijk om bijlagen te downloaden met Aspose.Email .NET?**
    - Absoluut! Je kunt e-mailbijlagen ophalen en opslaan met de API van Aspose.Email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine las banderas IMAP con Aspose.Email Java: gestión eficiente de banderas de correo electrónico
 En la era digital actual, la gestión eficiente de la bandeja de entrada es crucial. Ya sea marcar correos como leídos o no leídos para dar seguimiento a las necesidades de atención, gestionar estas tareas manualmente, especialmente con grandes volúmenes, puede resultar abrumador. **Aspose.Email para Java** Simplifica la gestión de indicadores de mensajes IMAP en tus aplicaciones. En este tutorial, aprenderás a configurar y eliminar estos indicadores fácilmente con Aspose.Email.
 
@@ -137,11 +132,3 @@ Al integrar Aspose.Email para Java en sus proyectos, podrá gestionar eficientem
 - **Foro de soporte**: [Soporte por correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
 
 ¡Comience hoy mismo a explorar las capacidades de Aspose.Email para Java y agilice su proceso de gestión de correo electrónico!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

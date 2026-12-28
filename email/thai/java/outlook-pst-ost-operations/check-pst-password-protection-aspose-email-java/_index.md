@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # คู่มือครอบคลุมในการตรวจสอบการป้องกันรหัสผ่าน PST ด้วย Aspose.Email Java
 
 ## การแนะนำ
@@ -190,11 +185,3 @@ System.out.println("Password is valid - " + isValidPassword);
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองใช้ฟรีเพื่อสำรวจความสามารถโดยไม่มีข้อจำกัด [ที่นี่](https://releases-aspose.com/email/java/).
 - **ใบอนุญาตชั่วคราว**:สมัครขอขยายระยะเวลาประเมินผลผ่านช่องทางนี้ [ลิงค์](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**:หากต้องการความช่วยเหลือ โปรดเข้าร่วม [ฟอรั่มสนับสนุน Aspose](https://forum-aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

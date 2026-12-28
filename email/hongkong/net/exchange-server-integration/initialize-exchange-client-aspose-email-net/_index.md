@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 初始化 ExchangeClient：完整指南
 
 ## 介紹
@@ -178,11 +173,3 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 - **購買**：考慮購買許可證，以便透過以下方式存取全部功能 [購買](https://purchase。aspose.com/buy).
 - **免費試用和臨時許可證**：測試功能 [免費試用](https://releases.aspose.com/email/net/) 或取得臨時執照。
 - **支援**：需要幫助？請訪問 [Aspose 論壇](https://forum)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

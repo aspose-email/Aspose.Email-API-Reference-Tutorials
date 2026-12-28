@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเรียนรู้ Aspose.Email สำหรับ Java: คู่มือครอบคลุมเกี่ยวกับการทำงานอัตโนมัติของอีเมลและการทำงานของไคลเอนต์ SMTP
 
 ## การแนะนำ
@@ -180,11 +175,3 @@ Aspose.Email Java สามารถใช้ในสถานการณ์�
 - **สนับสนุน:** เข้าร่วมชุมชนและขอความช่วยเหลือเกี่ยวกับ [ฟอรั่ม Aspose](https://forum-aspose.com/c/email/10).
 
 พร้อมที่จะเริ่มส่งอีเมลด้วย Java แล้วหรือยัง ลองใช้ Aspose.Email วันนี้เลย!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

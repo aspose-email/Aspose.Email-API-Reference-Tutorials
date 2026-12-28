@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تنفيذ تذكيرات المواعيد في .NET باستخدام Aspose.Email: دليل شامل
 
 **مقدمة**
@@ -217,11 +212,3 @@ target.Save(@"YOUR_OUTPUT_DIRECTORY\savedFile_out.ics");
 ## خاتمة
 
 مع Aspose.Email لـ .NET، يمكنك تحسين تطبيقاتك بإمكانيات تذكير ديناميكية. سواءً كانت تنبيهات صوتية، أو إشعارات بريد إلكتروني، أو مُحفّزات إجرائية، تضمن هذه الميزات عدم تفويت أي موعد. استكشف المزيد من خلال دمجها في أنظمة أوسع لتحسين كفاءة سير العمل وموثوقيته.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

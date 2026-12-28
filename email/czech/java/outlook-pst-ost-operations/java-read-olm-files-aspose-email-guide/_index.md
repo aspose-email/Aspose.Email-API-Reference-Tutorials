@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Javy: Čtení OLM souborů pomocí Aspose.Email - Komplexní průvodce
 
 ## Zavedení
@@ -190,11 +185,3 @@ Prozkoumejte další funkce knihovny Aspose.Email na jejich webových stránkác
    - Zajistěte správné zpracování a použití výjimek `try-finally` bloky pro efektivní správu zdrojů.
 5. **Jak aktualizuji verzi knihovny v Mavenu?**
    - Upravit `<version>` štítek ve vašem `pom.xml` soubor s nejnovějším dostupným číslem verze od Aspose [Maven repozitář](https://repository.aspose.com/webapp/#/artifacts/browse/tree/General/repo/com/aspose).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Email Java: Quản lý email hiệu quả với EWS
 
 ## Giới thiệu
@@ -184,11 +179,3 @@ Trong hướng dẫn này, bạn đã học cách kết nối với Microsoft Ex
 - Dùng thử miễn phí: [Giấy phép tạm thời và thử nghiệm](https://releases.aspose.com/email/java/)
 - Giấy phép tạm thời: [Nộp đơn xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - Ủng hộ: [Diễn đàn Aspose](https://forum.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

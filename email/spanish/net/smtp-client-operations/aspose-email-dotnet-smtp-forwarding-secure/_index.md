@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominio de Aspose.Email .NET para el reenvío seguro de SMTP y la automatización del correo electrónico
 
 ## Introducción
@@ -170,11 +165,3 @@ A continuación se presentan algunas preguntas y respuestas comunes relacionadas
 - **Compra**: [Comprar Aspose.Email](https://purchase.aspose.com/buy)
 - **Prueba gratuita**: [Obtenga una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de la comunidad de Aspose](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

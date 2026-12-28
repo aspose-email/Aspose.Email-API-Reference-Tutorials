@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách triển khai truy xuất email .NET bằng Aspose.Email và giao thức POP3
 
 ## Giới thiệu
@@ -152,11 +147,3 @@ A5: Sử dụng mật khẩu an toàn, kết nối SSL và cập nhật thư vi�
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Hãy bắt đầu triển khai giải pháp thu thập email của bạn ngay hôm nay và khai thác toàn bộ sức mạnh của Aspose.Email trong các dự án .NET của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

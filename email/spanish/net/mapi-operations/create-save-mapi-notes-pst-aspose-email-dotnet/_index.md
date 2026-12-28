@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Crear y guardar notas MAPI en archivos PST con Aspose.Email para .NET: una guía completa
 
 ## Introducción
@@ -172,11 +167,3 @@ Ya domina la creación y el guardado de notas MAPI en un archivo PST con Aspose.
 - **Foro de soporte**: [Únase a la discusión](https://forum.aspose.com/c/email/10)
 
 Ahora ya tienes los conocimientos necesarios para usar Aspose.Email para .NET y gestionar notas MAPI en archivos PST. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

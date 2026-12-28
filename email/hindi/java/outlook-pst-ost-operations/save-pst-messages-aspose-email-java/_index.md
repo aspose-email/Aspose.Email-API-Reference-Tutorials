@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Email का उपयोग करके PST संदेशों को स्ट्रीम और फ़ाइलों में सहेजें
 
 ## परिचय
@@ -209,11 +204,3 @@ Java के लिए Aspose.Email का उपयोग करके PST स�
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
 
 आज ही Aspose.Email for Java के साथ अपनी यात्रा शुरू करें और अपनी ईमेल प्रबंधन प्रक्रियाओं को सुव्यवस्थित करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

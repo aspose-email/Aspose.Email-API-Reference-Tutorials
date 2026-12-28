@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용하여 C#에서 첨부 파일이 있는 MAPI 저널 항목을 만드는 방법
 
 ## 소개
@@ -145,11 +140,3 @@ journal.Save(outputDirectory + "\\AddAttachmentsToMapiJournal_out.msg");
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 Aspose.Email .NET을 완벽하게 활용하면 향상된 자동화 및 구성 기능을 통해 이메일 관련 워크플로를 간소화할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

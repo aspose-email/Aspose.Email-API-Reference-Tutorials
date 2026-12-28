@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 配置 SMTP 客户端进行多连接电子邮件发送
 
 ## 介绍
@@ -189,11 +184,3 @@ smtpClient.Send(messages); // 发送所有准备好的电子邮件。
    - 多个连接可以允许并发发送，从而减少发送大量电子邮件所需的时间。
 2. **我可以将 Aspose.Email 用于 .NET 以外的应用程序吗？**
    - 是的，Aspose 为 Java、C++ 和其他平台提供库，每个库都具有类似的功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

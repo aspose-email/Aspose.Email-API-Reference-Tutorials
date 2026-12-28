@@ -47,10 +47,6 @@ tags:
 title: 使用 Aspose.Email for Java 批次儲存電子郵件
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 批次儲存電子郵件使用 Aspose.Email for Java
 
 在本指南中，您將了解如何 **批次儲存電子郵件** 並使用 Aspose.Email for Java 修改其內容。無論您需要歸檔數千封訊息、重新命名主旨，或轉換電子郵件 EML 檔案，以下步驟涵蓋所有內容——從授權到 Maven 整合以及儲存為 MSG 或 EML 格式。
@@ -171,11 +167,3 @@ A: 迭代檔案路徑清單，載入每封訊息、套用修改，並使用上�
 - [如何使用 Aspose.Email for Java 將 Exchange 訊息儲存為 EML 與 MSG](/email/java/exchange-server-integration/save-exchange-messages-aspose-email-java/)
 - [如何使用 Aspose.Email for Java 儲存 MSG 電子郵件](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
 - [使用 Aspose.Email for Java 將 EML 轉換為 MSG – 步驟說明指南](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

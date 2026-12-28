@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment définir des indicateurs de suivi sur les messages MAPI avec Aspose.Email pour .NET
 
 ## Introduction
@@ -172,11 +167,3 @@ A5 : Explorez des fonctionnalités supplémentaires telles que les pièces join
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 En suivant ce guide, vous pouvez améliorer vos applications de messagerie grâce à de puissantes fonctionnalités de suivi grâce à Aspose.Email pour .NET. Essayez de mettre en œuvre ces étapes dans votre prochain projet pour constater les avantages par vous-même !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

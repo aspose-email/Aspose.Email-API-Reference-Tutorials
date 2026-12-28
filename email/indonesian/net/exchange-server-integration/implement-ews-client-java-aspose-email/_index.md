@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menerapkan Klien Exchange Web Services (EWS) di Java Menggunakan Aspose.Email
 
 ## Perkenalan
@@ -226,11 +221,3 @@ A5: Kunjungi [Halaman Lisensi Sementara Aspose](https://purchase.aspose.com/temp
 - **Dokumentasi:** [Dokumentasi Aspose.Email .NET](https://reference.aspose.com/email/net/)
 - **Unduh:** [Rilis Aspose.Email](https://releases.aspose.com/email/net/)
 - **Pembelian:** [Beli Lisensi Aspose Email untuk .NET](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

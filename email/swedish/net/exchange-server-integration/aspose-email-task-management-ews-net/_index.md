@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Effektiv uppgiftshantering i .NET med Aspose.Email och EWS-integration
 
 I dagens snabba affärsmiljö är effektiv uppgiftshantering avgörande för att hantera flera projekt eller koordinera ett team. Den här handledningen guidar dig genom att integrera Exchange Web Services (EWS) för sömlös uppgiftshantering med Aspose.Email.NET.
@@ -168,11 +163,3 @@ A5: Besök [Aspose-forumet](https://forum.aspose.com/c/email/10) för communitys
 - **Köpa**Köp en licens om det behövs via [Aspose köpsida](https://purchase.aspose.com/buy)
 - **Gratis provperiod**Testa Aspose.Email med en gratis provperiod på [Aspose Gratis Provperiod](https://releases.aspose.com/email/net/)
 - **Tillfällig licens**Ansök om tillfällig licens på [Aspose tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

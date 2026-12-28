@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestire le attività MAPI in PST con Aspose.Email per Java
 
 Gestire in modo efficiente le attività MAPI di Microsoft Outlook è fondamentale sia per la produttività personale che per il successo dei progetti aziendali. Questa guida completa vi guiderà nella creazione e gestione delle attività MAPI utilizzando la potente libreria Aspose.Email per Java.
@@ -178,11 +173,3 @@ Seguendo questa guida, hai imparato a creare e gestire attività MAPI in un file
 - [Prova gratuita](https://releases.aspose.com/email/java/)
 - [Licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - [Forum di supporto Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

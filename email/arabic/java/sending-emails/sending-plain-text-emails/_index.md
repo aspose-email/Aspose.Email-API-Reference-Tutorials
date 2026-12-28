@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إرسال رسائل البريد الإلكتروني بنص عادي باستخدام Aspose.Email
-
 
 ## مقدمة
 
@@ -117,11 +110,3 @@ public class PlainTextEmail {
 
 ### 6. هل هناك أي قيود عند إرسال رسائل البريد الإلكتروني ذات النص العادي باستخدام Aspose.Email لـ Java؟
    - قد تختلف القيود باختلاف مزود خدمة البريد الإلكتروني وخادم SMTP. تأكد من التزامك بحدود الإرسال وسياسات إرسال البريد الإلكتروني.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

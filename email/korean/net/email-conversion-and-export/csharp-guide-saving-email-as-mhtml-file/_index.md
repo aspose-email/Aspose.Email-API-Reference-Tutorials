@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 가이드 - 이메일을 MHTML 파일로 저장
-
 
 ## 이메일을 MHTML 파일로 저장하는 방법 소개
 
@@ -113,11 +106,3 @@ MHTML 파일은 이메일 메타데이터도 보관하여 이메일의 신뢰성
 ### Aspose.Email을 .NET에 사용할 때 라이선스 비용이 발생합니까?
 
 네, Aspose.Email은 상업용 라이브러리입니다. 라이선스 및 가격에 대한 자세한 내용은 다음에서 확인하실 수 있습니다. [Aspose.Email 웹사이트](https://www.aspose.com/purchase/default.aspx).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

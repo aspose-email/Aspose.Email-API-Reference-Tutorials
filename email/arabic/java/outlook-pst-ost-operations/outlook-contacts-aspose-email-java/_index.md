@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إنشاء جهات اتصال Outlook وإدارتها باستخدام Aspose.Email لـ Java: دليل شامل
 
 ## مقدمة
@@ -165,11 +160,3 @@ contact.save(dataDir + "V30.vcf", opt);
    - تأكد من أن مسار ملف الترخيص الخاص بك صحيح وتم تطبيقه قبل إنشاء أي كائنات.
 4. **كيف أتعامل مع الاستثناءات عند حفظ جهات الاتصال؟**
    - قم بتغليف عملية الحفظ الخاصة بك في كتلة try-catch لإدارتها `IOException` أو أي استثناءات أخرى ذات صلة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

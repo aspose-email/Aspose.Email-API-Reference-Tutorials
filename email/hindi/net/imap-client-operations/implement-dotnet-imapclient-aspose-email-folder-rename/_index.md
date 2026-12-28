@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET ImapClient का उपयोग करके फ़ोल्डरों को कैसे लागू करें और उनका नाम बदलें
 
 ## परिचय
@@ -152,11 +147,3 @@ IMAP फ़ोल्डरों को प्रोग्रामेटिक 
 - [निःशुल्क परीक्षण डाउनलोड](https://releases.aspose.com/email/net/)
 - [अस्थायी लाइसेंस आवेदन](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

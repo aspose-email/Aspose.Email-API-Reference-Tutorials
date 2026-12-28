@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan lehet szöveget és linkeket kinyerni HTML horgonycímkékből az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -182,11 +177,3 @@ Kísérletezz különböző HTML struktúrákkal, vagy bővítsd a funkcionalit�
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Az útmutató követésével felvértezve magát azzal a tudással rendelkezik, amellyel hatékonyan kinyerheti és kezelheti a hiperhivatkozások adatait .NET alkalmazásokban az Aspose.Email for .NET használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

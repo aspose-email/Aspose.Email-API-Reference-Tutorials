@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Email .NET: Menerapkan Tugas Pengulangan Bulanan
 
 ## Perkenalan
@@ -160,11 +155,3 @@ A5: Periksa log dan pastikan perhitungan tanggal akurat. Manfaatkan breakpoint u
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Panduan komprehensif ini memberdayakan aplikasi Anda dengan kemampuan penjadwalan tingkat lanjut menggunakan Aspose.Email untuk .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

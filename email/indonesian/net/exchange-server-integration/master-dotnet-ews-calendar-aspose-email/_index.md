@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manajemen Kalender .NET EWS dengan Integrasi Aspose.Email untuk Exchange Server
 
 ## Perkenalan
@@ -215,11 +210,3 @@ Kode ini membatalkan janji temu pertama yang tercantum dalam folder kalender. Sa
 ## Kesimpulan
 
 Dengan mengikuti panduan ini, Anda kini memiliki alat dan pengetahuan untuk mengelola kalender Exchange Web Services secara efisien menggunakan Aspose.Email untuk .NET. Baik itu membuat janji temu baru, memperbarui yang sudah ada, atau mengelola folder kalender, keterampilan ini akan membantu menyederhanakan alur kerja Anda dan meningkatkan produktivitas di lingkungan perusahaan. Untuk eksplorasi lebih lanjut, pertimbangkan untuk mempelajari fitur Aspose.Email dan EWS yang lebih canggih.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

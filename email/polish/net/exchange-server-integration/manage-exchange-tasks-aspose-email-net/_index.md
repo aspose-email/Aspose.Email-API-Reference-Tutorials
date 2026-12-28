@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kompleksowy przewodnik po zarządzaniu zadaniami programu Exchange za pomocą Aspose.Email dla platformy .NET
 
 ## Wstęp
@@ -165,11 +160,3 @@ Rozważ zapoznanie się z bardziej zaawansowanymi funkcjami oferowanymi przez As
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Rozpocznij przygodę z zarządzaniem zadaniami programu Exchange dzięki Aspose.Email for .NET już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

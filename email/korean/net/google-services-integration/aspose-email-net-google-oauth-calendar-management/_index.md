@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET용 Aspose.Email 구현에 대한 포괄적인 가이드: OAuth를 사용한 Google 캘린더 관리
 
 ## 소개
@@ -185,11 +180,3 @@ Aspose.Email을 사용하여 기존 Google 캘린더를 가져와서 정보를 �
 - **무료 체험**: 무료 체험판으로 시작하세요 [여기](https://releases.aspose.com/email/net/).
 - **임시 면허**: 임시면허 취득 [여기](https://purchase.aspose.com/temporary-license/).
 - **지원하다**: 지원을 받으려면 Aspose 포럼을 방문하세요. [이 링크](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

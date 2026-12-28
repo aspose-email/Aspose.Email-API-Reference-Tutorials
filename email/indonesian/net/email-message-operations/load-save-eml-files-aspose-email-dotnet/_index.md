@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pemuatan dan Penyimpanan File EML dengan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -32,7 +27,6 @@ Sebelum kita mulai, pastikan Anda memiliki hal berikut:
 ### Pustaka, Versi, dan Ketergantungan yang Diperlukan
 - **Aspose.Email untuk .NET**: Penting untuk menangani operasi email. Pastikan kompatibilitas dengan pengaturan proyek Anda.
   
-
 ### Persyaratan Pengaturan Lingkungan
 - Lingkungan pengembangan yang disiapkan dengan .NET (sebaiknya .NET Core atau .NET Framework).
 - Pengetahuan dasar tentang C# dan keakraban dengan operasi I/O file.
@@ -130,11 +124,3 @@ Menggunakan `MailMessage.Save` dengan `SaveOptions.DefaultEml` untuk menulis kem
 // Simpan MailMessage yang dimuat kembali ke file EML dalam format default
 mailMessage.Save(outputDir + "/LoadAndSaveFileAsEML_out.eml\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

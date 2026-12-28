@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membaca dan Mengekspor File TGZ Menggunakan Aspose.Email untuk .NET
 
 Selamat datang di panduan lengkap tentang cara mengekstrak dan mengekspor file TGZ menggunakan pustaka Aspose.Email yang canggih dalam .NET. Baik Anda mengelola arsip email atau menangani format file terkompresi, tutorial ini akan membekali Anda dengan keterampilan yang dibutuhkan untuk menangani file TGZ secara efisien.
@@ -179,11 +174,3 @@ Anda kini telah mempelajari cara membaca dan mengekspor file TGZ menggunakan Asp
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/) 
 
 Manfaatkan kekuatan Aspose.Email untuk .NET untuk menyederhanakan proses penanganan dan ekstraksi file Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

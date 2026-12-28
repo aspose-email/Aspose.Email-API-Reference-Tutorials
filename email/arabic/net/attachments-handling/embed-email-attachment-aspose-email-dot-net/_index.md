@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تضمين رسالة بريد إلكتروني كمرفق باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -167,11 +162,3 @@ mainMessage.Attachments.Add(embedMessage);
 استكشف هذه الموارد لتعميق فهمك والاستفادة القصوى منها **Aspose.Email لـ .NET**إذا كانت لديك أسئلة أخرى، قم بزيارة [منتدى دعم Aspose](https://forum.aspose.com/c/email/10) للحصول على المساعدة.
 
 باتباع هذا الدليل الشامل، ستكون جاهزًا تمامًا لتطبيق ميزات تضمين البريد الإلكتروني بفعالية في تطبيقاتك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการบันทึกอีเมลจากไฟล์ PST ไปยัง MemoryStream ใน .NET โดยใช้ Aspose.Email
 ## การแนะนำ
 การดึงอีเมลจากไฟล์ PST โดยไม่บันทึกลงในดิสก์สามารถเพิ่มประสิทธิภาพการเก็บถาวรและการประมวลผลข้อมูลได้อย่างมาก บทช่วยสอนนี้สาธิตวิธีใช้ Aspose.Email สำหรับ .NET เพื่อบันทึกข้อความโดยตรงลงใน `MemoryStream`เพิ่มทั้งประสิทธิภาพและความยืดหยุ่น
@@ -135,11 +130,3 @@ foreach (MessageInfo messageInfo in inbox.EnumerateMessages())
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/email/net/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

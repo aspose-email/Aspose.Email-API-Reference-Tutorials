@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で MAPI タスクリマインダーをマスターする: 総合ガイド
 
 ## 導入
@@ -139,11 +134,3 @@ Aspose.Email for .NET のさらなる機能を確認し、包括的な電子メ�
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/email/10)
 
 今すぐ Aspose.Email for .NET を使用してタスク管理を強化する旅に出ましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

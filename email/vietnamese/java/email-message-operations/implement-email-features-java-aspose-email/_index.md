@@ -53,11 +53,6 @@ url: /vi/java/email-message-operations/implement-email-features-java-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách gửi email trong Java bằng Aspose.Email
 
 ## Giới thiệu
@@ -208,12 +203,3 @@ A: Xác minh quy tắc tường lửa mạng, xác nhận khả năng truy cập
 - [Làm chủ Aspose.Email cho Java: Hướng dẫn toàn diện về Tự động hoá Email và Hoạt động Khách hàng SMTP](/email/java/smtp-client-operations/aspose-email-java-automation-guide/)
 - [Gửi Email qua Exchange Server bằng Aspose.Email cho Java: Hướng dẫn toàn diện](/email/java/exchange-server-integration/send-emails-exchange-server-aspose-java/)
 - [Gửi Email với tùy chọn bỏ phiếu bằng Aspose.Email cho Java: Hướng dẫn toàn diện](/email/java/smtp-client-operations/send-emails-voting-options-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

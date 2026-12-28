@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Java 郵件合併：使用 Aspose.Email 建立個人化電子郵件
 
 ## 介紹
@@ -225,11 +220,3 @@ try {
 - [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
 
 採取下一步行動，立即開始使用 Aspose.Email for Java 實施個人化電子郵件解決方案！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

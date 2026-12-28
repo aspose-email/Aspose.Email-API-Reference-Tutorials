@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile Zimbra TGZ E-postalarını Verimli Şekilde Okuma
 
 ## giriiş
@@ -169,11 +164,3 @@ Uygulamaya hazır mısınız? E-posta yönetim çözümlerinizi bugün geliştir
 - **Ücretsiz Deneme ve Geçici Lisans**: Deneme sürümlerine şu adresten erişin: [Aspose Sürümleri](https://releases.aspose.com/email/net/)
 
 Aspose.Email for .NET ile e-posta yönetimi dünyasına adım atın ve veri işleme yeteneklerinizi dönüştürün!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

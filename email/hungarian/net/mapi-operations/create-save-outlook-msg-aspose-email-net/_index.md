@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook MSG fájl létrehozása és mentése az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -158,11 +153,3 @@ A: Győződjön meg róla, hogy a .NET környezete megfelelően van beállítva.
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/email/10)
 
 Kísérletezz a kóddal, és fedezd fel a továbbiakat, hogy kihasználhasd az Aspose.Email for .NET összes funkcióját!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

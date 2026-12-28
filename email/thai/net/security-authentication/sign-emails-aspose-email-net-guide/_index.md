@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการลงนามอีเมลด้วย Aspose.Email สำหรับ .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -144,11 +139,3 @@ msg.Attachments.Add(new Attachment(privateCert));
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 พร้อมที่จะยกระดับความปลอดภัยอีเมลของคุณหรือยัง ลองใช้ Aspose.Email สำหรับ .NET และเริ่มใช้โซลูชันอีเมลที่ปลอดภัยได้แล้ววันนี้!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Установка нескольких свойств MAPI в Java с помощью Aspose.Email: подробное руководство
 
 ## Введение
@@ -294,11 +289,3 @@
 ## Заключение
 
 В этом руководстве представлен комплексный подход к управлению несколькими свойствами в сообщениях MAPI с использованием Aspose.Email для Java. Выполняя эти шаги, вы сможете эффективно хранить и управлять различными типами данных в своих приложениях.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용한 Exchange Server 연결 마스터링: 종합 가이드
 
 ## 소개
@@ -78,11 +73,3 @@ public static void ConnectToExchangeServer()
     // 자격 증명과 URI를 사용하여 ExchangeClient 인스턴스를 만듭니다.
     ExchangeClient client = new ExchangeClient("http://ex07sp1/exchange/관리자\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Recuperare le funzionalità IMAP utilizzando Aspose.Email per .NET: una guida passo passo
 
 ## Introduzione
@@ -139,11 +134,3 @@ Pronti a iniziare? Provate a implementare questi passaggi nel vostro prossimo pr
 - [Prova gratuita e licenza temporanea](https://releases.aspose.com/email/net/)
 
 Per ulteriore assistenza, contattare il forum di supporto di Aspose all'indirizzo [Forum Aspose](https://forum.aspose.com/c/email/10)Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

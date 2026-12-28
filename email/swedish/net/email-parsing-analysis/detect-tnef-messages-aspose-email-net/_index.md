@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Identifiera meddelanden i TNEF-format med Aspose.Email .NET: En omfattande guide
 
 ## Introduktion
@@ -169,11 +164,3 @@ Besök [Asposes supportforum](https://forum.aspose.com/c/email/10) för hjälp f
 - **Köpa**: [Köp nu](https://purchase.aspose.com/buy)
 - **Gratis provperiod**: [Prova Aspose.Email gratis](https://releases.aspose.com/email/net/)
 - **Tillfällig licens**: [Ansök här](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

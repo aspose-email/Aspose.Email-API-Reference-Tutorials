@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java के साथ ईमेल भेजने के लिए व्यापक गाइड
 
 आज की डिजिटल दुनिया में, ईमेल संचार को स्वचालित करना उन व्यवसायों के लिए आवश्यक है जो उपयोगकर्ता सूचनाओं या न्यूज़लेटर्स जैसी प्रक्रियाओं को सुव्यवस्थित करना चाहते हैं। जावा में Aspose.Email लाइब्रेरी आपके अनुप्रयोगों में इस कार्यक्षमता को एकीकृत करना आसान बनाती है। यह व्यापक मार्गदर्शिका आपको SMTP का उपयोग करके ईमेल भेजने के लिए Java के लिए Aspose.Email को सेट अप करने और कॉन्फ़िगर करने के बारे में बताएगी।
@@ -159,11 +154,3 @@ try {
 - [निःशुल्क परीक्षण संस्करण](https://releases.aspose.com/email/java/)
 - [अस्थायी लाइसेंस अधिग्रहण](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

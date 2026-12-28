@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создавать и управлять записями журнала MAPI с помощью Aspose.Email для Java
 
 Программное управление задачами, связанными с электронной почтой, может быть сложным, особенно при работе со сложными функциями, такими как создание и управление записями журнала в файле PST. Это руководство проведет вас через использование библиотеки Aspose.Email в Java для эффективного создания и управления записями журнала MAPI и вложениями. Используя Aspose.Email для Java, вы оптимизируете процессы управления электронной почтой.
@@ -195,11 +190,3 @@ journal.save("YOUR_OUTPUT_DIRECTORY/JournalWithAttachments_out.msg");
 - **Лицензия на покупку**: [Купить Aspose.Email](https://purchase.aspose.com/buy)
 - **Бесплатная пробная версия**: [Временная лицензия на оценку](https://purchase.aspose.com/temporary-license/)
 - **Форум поддержки**: [Форум электронной почты Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 掌握 .NET 中的 IMAP 伺服器連接
 
 ## 介紹
@@ -132,11 +127,3 @@ client.Connect(true); // 使用 SSL 進行安全連線。
 - [免費試用和臨時許可證](https://releases.aspose.com/email/net/)
 
 請依照本指南操作，您將能夠順利掌握使用 Aspose.Email 在 .NET 中連接 IMAP 伺服器的方法。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

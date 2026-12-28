@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 设置 IMAP 客户端：分步指南
 
 ## 介绍
@@ -170,11 +165,3 @@ foreach (ImapMessageInfo imapMessageInfo in messageInfoCol)
 - **支持：** [Aspose 电子邮件论坛](https://forum.aspose.com/c/email/10)
 
 实施这些策略，使用 Aspose.Email 在您的 .NET 应用程序中解锁强大的电子邮件功能。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

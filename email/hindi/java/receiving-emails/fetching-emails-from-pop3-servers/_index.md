@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email के साथ POP3 सर्वर से ईमेल प्राप्त करना
 
 इस व्यापक गाइड में, हम आपको शक्तिशाली Aspose.Email for Java लाइब्रेरी का उपयोग करके POP3 सर्वर से ईमेल प्राप्त करने की प्रक्रिया से परिचित कराएँगे। चाहे आप ईमेल क्लाइंट बना रहे हों, ईमेल प्रोसेसिंग को स्वचालित कर रहे हों, या बस POP3 सर्वर से ईमेल प्राप्त करने की आवश्यकता हो, यह चरण-दर-चरण ट्यूटोरियल आपको आवश्यक ज्ञान और स्रोत कोड प्रदान करेगा।
@@ -167,11 +161,3 @@ public class EmailFetcher {
 
 ### 4. क्या मैं Aspose.Email for Java के साथ ईमेल प्राप्त करने के कार्यों को शेड्यूल कर सकता हूँ?
 हां, आप जावा की शेड्यूलिंग लाइब्रेरीज़ या क्वार्ट्ज़ शेड्यूलर जैसे फ्रेमवर्क का उपयोग करके ईमेल प्राप्त करने के कार्यों को शेड्यूल कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

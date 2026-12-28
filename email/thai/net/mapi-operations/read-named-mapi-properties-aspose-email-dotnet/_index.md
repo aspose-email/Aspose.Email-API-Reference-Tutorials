@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการอ่านคุณสมบัติ MAPI ที่ตั้งชื่อโดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -158,11 +153,3 @@ emailLicense.SetLicense("Aspose.Total.lic");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 เมื่อคุณเชี่ยวชาญเทคนิคการอ่านคุณสมบัติ MAPI ที่กำหนดแล้ว คุณก็พร้อมที่จะจัดการกับงานประมวลผลอีเมลที่ซับซ้อนได้อย่างมีประสิทธิภาพ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

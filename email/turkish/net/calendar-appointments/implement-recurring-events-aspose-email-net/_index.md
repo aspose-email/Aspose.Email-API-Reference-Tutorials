@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET'te Aspose.Email ile Tekrarlayan Etkinlikler Nasıl Uygulanır: Adım Adım Kılavuz
 
 ## giriiş
@@ -147,11 +142,3 @@ Daha fazla bilgi ve destek için:
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu eğitimle, .NET projelerinizde Aspose.Email kütüphanesini kullanarak tekrarlayan etkinlikleri uygulamak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

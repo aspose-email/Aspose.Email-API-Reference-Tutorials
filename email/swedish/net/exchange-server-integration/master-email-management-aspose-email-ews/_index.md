@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra e-posthantering: Anslut till Exchange Web Services med Aspose.Email för .NET
 
 Vill du effektivisera e-posthanteringen i din företagsmiljö? Oavsett om du är en utvecklare som strävar efter att automatisera uppgifter eller en IT-proffs som förbättrar kommunikationsarbetsflöden, är det viktigt att ansluta till Exchange Web Services (EWS) med hjälp av Aspose.Email för .NET. Den här handledningen guidar dig genom att konfigurera anslutningar och hantera distributionslistor effektivt.
@@ -175,11 +170,3 @@ A: Aspose-teamet erbjuder robust support via sina forum, dokumentation och direk
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/email/10)
 
 Med dessa resurser är du väl rustad för att hantera e-postdistributionslistor effektivt med Aspose.Email för .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

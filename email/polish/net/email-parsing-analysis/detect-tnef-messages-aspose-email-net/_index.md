@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wykrywanie wiadomości w formacie TNEF za pomocą Aspose.Email .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -169,11 +164,3 @@ Odwiedzać [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10) aby uzys
 - **Zakup**: [Kup teraz](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**: [Wypróbuj Aspose.Email za darmo](https://releases.aspose.com/email/net/)
 - **Licencja tymczasowa**: [Złóż wniosek tutaj](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

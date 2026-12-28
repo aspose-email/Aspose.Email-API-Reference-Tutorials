@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn phân tích và phân tích email cho Aspose.Email Java
 
 Hướng dẫn phân tích và phân tích email của chúng tôi sẽ chỉ cho bạn cách trích xuất thông tin có giá trị từ các tin nhắn email bằng Aspose.Email trong Java. Các hướng dẫn từng bước này sẽ trình bày cách phân tích tiêu đề email, trích xuất thông tin người nhận, phân tích nội dung tin nhắn, xử lý thông báo trả lại và triển khai trí thông minh email nâng cao theo chương trình. Mỗi hướng dẫn đều bao gồm các ví dụ mã Java thực tế cho các tình huống phân tích email phổ biến, giúp bạn xây dựng các ứng dụng có thể trích xuất, xử lý và sử dụng dữ liệu email hiệu quả.
@@ -69,11 +64,3 @@ Tìm hiểu cách đọc và quản lý tin nhắn NSF hiệu quả bằng Aspos
 - [Diễn đàn Aspose.Email](https://forum.aspose.com/c/email)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

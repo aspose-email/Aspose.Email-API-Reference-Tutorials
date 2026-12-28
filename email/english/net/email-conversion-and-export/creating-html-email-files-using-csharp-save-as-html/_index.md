@@ -7,14 +7,7 @@ weight: 18
 url: /net/email-conversion-and-export/creating-html-email-files-using-csharp-save-as-html/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Creating HTML Email Files using C# - Save as HTML
-
 
 ## Introduction to Creating HTML Email Files
 
@@ -121,11 +114,3 @@ Yes, Aspose.Email supports .NET Core, allowing you to build cross-platform appli
 ### Where can I find more examples and documentation?
 
 You can explore comprehensive examples and detailed documentation on the [Aspose.Email documentation](https://reference.aspose.com/email/net) page.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

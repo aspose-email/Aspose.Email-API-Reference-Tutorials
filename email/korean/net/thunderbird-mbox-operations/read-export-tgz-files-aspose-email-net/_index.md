@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 TGZ 파일을 읽고 내보내는 방법
 
 .NET의 강력한 Aspose.Email 라이브러리를 사용하여 TGZ 파일을 추출하고 내보내는 방법에 대한 포괄적인 가이드에 오신 것을 환영합니다. 이메일 보관 파일을 관리하든 압축 파일 형식을 처리하든, 이 튜토리얼은 TGZ 파일을 효율적으로 처리하는 데 필요한 기술을 제공합니다.
@@ -179,11 +174,3 @@ if (!Directory.Exists(outputDirectory))
 - [임시 면허](https://purchase.aspose.com/temporary-license/) 
 
 오늘 Aspose.Email for .NET의 힘을 빌려 파일 처리 및 추출 프로세스를 간소화하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

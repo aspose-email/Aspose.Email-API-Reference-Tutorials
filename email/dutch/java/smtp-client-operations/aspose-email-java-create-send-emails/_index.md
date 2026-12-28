@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Uitgebreide handleiding voor het maken en verzenden van e-mails met Aspose.Email voor Java
 ## Invoering
 Het programmatisch verzenden van e-mails vanuit een Java-applicatie is cruciaal voor verschillende taken, zoals het beheren van marketingcampagnes of het automatiseren van klantcommunicatie. Deze tutorial behandelt het gebruik **Aspose.Email voor Java** om e-mailberichten via SMTP te maken en te verzenden, zodat u uw omgeving kunt instellen, berichteigenschappen kunt configureren en verzendbewerkingen efficiënt kunt uitvoeren.
@@ -170,11 +165,3 @@ In deze handleiding hebt u geleerd hoe u e-mails kunt maken en verzenden met Asp
 - **Gratis proefperiode:** [Gratis proefperiodes](https://releases.aspose.com/email/java/)
 - **Tijdelijke licentie:** [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun:** [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

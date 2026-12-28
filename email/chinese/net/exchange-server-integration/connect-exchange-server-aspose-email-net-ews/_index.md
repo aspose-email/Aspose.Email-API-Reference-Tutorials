@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 将 Exchange Server 与 Aspose.Email .NET EWS 集成：分步指南
 
 ## 介绍
@@ -163,11 +158,3 @@ Aspose.Email .NET for EWS 集成可用于各种场景：
 - **下载：** 从以下位置获取 Aspose.Email 的最新版本 [此链接](https://releases。aspose.com/email/net/).
 - **购买和许可：** 探索购买选项或获取临时许可证 [这里](https://purchase.aspose.com/buy) 和 [这里](https://purchase.aspose.com/temporary-license/)， 分别。
 - **支持：** 如果您遇到任何问题，请联系支持论坛 [Aspose 支持](https://forum。aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

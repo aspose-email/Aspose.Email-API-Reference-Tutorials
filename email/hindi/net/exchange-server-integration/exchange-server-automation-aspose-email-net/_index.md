@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ एक्सचेंज सर्वर स्वचालन: कनेक्ट और रिट्रीव नियम
 
 ## परिचय
@@ -174,11 +169,3 @@ foreach (InboxRule inboxRule in inboxRules)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/email/10)
 
 आज ही Aspose.Email for .NET के साथ ईमेल स्वचालन और प्रबंधन को सुव्यवस्थित करने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

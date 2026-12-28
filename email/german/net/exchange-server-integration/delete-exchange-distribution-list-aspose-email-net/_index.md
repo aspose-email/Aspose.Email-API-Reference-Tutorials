@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange-Verteilerlisten mit Aspose.Email für .NET löschen
 
 ## Einführung
@@ -162,11 +157,3 @@ Bereit für die Implementierung dieser Lösung? Testen Sie sie noch heute und op
 - [Support-Forum](https://forum.aspose.com/c/email/10)
 
 Erkunden Sie diese Ressourcen für ausführlichere Informationen und Unterstützung bei der Verwendung **Aspose.Email .NET** effektiv.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

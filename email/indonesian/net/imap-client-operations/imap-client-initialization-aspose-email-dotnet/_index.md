@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Inisialisasi dan Konfigurasi Klien IMAP dengan Aspose.Email .NET
 
 ## Perkenalan
@@ -35,7 +30,6 @@ Untuk mengikuti tutorial ini secara efektif, pastikan beberapa hal sudah terpenu
 - Suatu contoh server IMAP yang sedang berjalan (misalnya, Gmail, Outlook).
 - Kredensial akses yang tepat untuk akun email yang akan Anda gunakan dengan Aspose.Email.
   
-
 ### Prasyarat Pengetahuan
 - Pemahaman dasar tentang pemrograman C# dan .NET.
 - Keakraban dengan protokol email, khususnya IMAP.
@@ -158,11 +152,3 @@ A5: Penggunaan umum meliputi penyaringan email, respons otomatis, dan integrasi 
 - **Uji Coba Gratis**: [Mulai Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara**: [Minta Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

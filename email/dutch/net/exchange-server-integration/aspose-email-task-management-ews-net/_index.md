@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efficiënt taakbeheer in .NET met Aspose.Email en EWS-integratie
 
 In de huidige, snelle zakelijke omgeving is efficiënt taakbeheer essentieel voor het afhandelen van meerdere projecten of het coördineren van een team. Deze tutorial begeleidt u bij de integratie van Exchange Web Services (EWS) voor naadloos taakbeheer met Aspose.Email .NET.
@@ -168,11 +163,3 @@ A5: Bezoek de [Aspose Forum](https://forum.aspose.com/c/email/10) voor community
 - **Aankoop**: Koop indien nodig een licentie via [Aspose Aankooppagina](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: Probeer Aspose.Email uit met een gratis proefperiode op [Aspose gratis proefperiode](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie**: Vraag een tijdelijke vergunning aan bij [Aspose Tijdelijke Licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

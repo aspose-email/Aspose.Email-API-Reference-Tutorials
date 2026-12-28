@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn: Cách tải tệp mẫu Outlook trong .NET bằng Aspose.Email
 
 ## Giới thiệu
@@ -148,11 +143,3 @@ Khám phá thêm các tính năng của Aspose.Email cho .NET để mở rộng 
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
 
 Với kiến thức này, giờ đây bạn đã có thể tải và quản lý hiệu quả các mẫu Outlook trong ứng dụng .NET của mình bằng Aspose.Email. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

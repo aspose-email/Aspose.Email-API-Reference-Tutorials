@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Deelnemersstatus instellen voor deelnemers aan afspraken met C#
-
 
 ## Inleiding tot Aspose.Email voor .NET
 
@@ -117,11 +110,3 @@ Ja, u kunt de functionaliteit die in deze handleiding wordt besproken, eenvoudig
 ### Waar kan ik meer documentatie en bronnen vinden?
 
 Raadpleeg de Aspose.Email voor .NET-documentatie voor meer gedetailleerde documentatie en bronnen: [Aspose.Email voor .NET-documentatie](https://reference.aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

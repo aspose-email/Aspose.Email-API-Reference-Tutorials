@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengambil Email dari Server IMAP Menggunakan Aspose.Email untuk Java: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -168,11 +163,3 @@ Pertimbangkan untuk menjelajahi fitur-fitur Aspose.Email yang lebih canggih, sep
 - [Uji Coba Gratis](https://releases.aspose.com/email/java/)
 - [Permintaan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

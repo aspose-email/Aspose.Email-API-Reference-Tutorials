@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเข้าถึงคุณสมบัติ MAPI ใน .NET ด้วย Aspose.Email: คู่มือที่ครอบคลุม
 
 ## การแนะนำ
@@ -195,11 +190,3 @@ Aspose.Email สำหรับ .NET ทำให้กระบวนการ�
 ## ทรัพยากร
 - **เอกสารประกอบ**- [เอกสาร Aspose.Email สำหรับ .NET](https://reference.aspose.com/email/net/)
 - **ดาวน์โหลด**- [การเปิดตัวอีเมล Aspose](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Save Contact Information as MSG Files Using Aspose.Email for Java (MAPI Operations)
 
 ## Introduction
@@ -163,11 +158,3 @@ Ready to take your project to the next level? Try implementing these steps in yo
 - **Free Trial**: [Start Your Free Trial](https://releases.aspose.com/email/java/)
 - **Temporary License**: [Get Temporary Access](https://purchase.aspose.com/temporary-license/)
 - **Support Forum**: [Aspose Email Support](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

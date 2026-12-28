@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Agenda-items maken en opslaan als ICS-bestanden met Aspose.Email voor .NET
 
 ## Invoering
@@ -161,11 +156,3 @@ In deze tutorial heb je geleerd hoe je agenda-afspraken kunt maken en opslaan me
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 We hopen dat deze handleiding u helpt uw agendabeheer met Aspose.Email voor .NET te verbeteren. Probeer deze stappen uit en ontdek het volledige potentieel van de bibliotheek!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

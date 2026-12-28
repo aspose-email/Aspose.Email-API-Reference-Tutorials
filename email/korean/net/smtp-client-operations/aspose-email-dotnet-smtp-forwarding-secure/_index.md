@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 안전한 SMTP 전달 및 이메일 자동화를 위한 Aspose.Email .NET 마스터링
 
 ## 소개
@@ -170,11 +165,3 @@ private static void SetupSecurityOptions(SmtpClient client)
 - **구입**: [Aspose.Email 구매](https://purchase.aspose.com/buy)
 - **무료 체험**: [임시 면허를 받으세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [Aspose 커뮤니티 포럼](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

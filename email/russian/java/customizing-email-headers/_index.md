@@ -10,12 +10,6 @@ url: /ru/java/customizing-email-headers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как добавить заголовки в Java Email с Aspose.Email
 
 Заголовки электронной почты являются невидимым каркасом любого сообщения, сообщая почтовым серверам и клиентам *кто его отправил, как его следует маршрутизировать и как его следует обрабатывать*. Если вам нужно **добавить заголовки** в Java email — будь то улучшение доставляемости, вставка данных отслеживания или соответствие корпоративным стандартам — Aspose.Email for Java предоставляет чистый программный способ сделать это. В этом руководстве мы пройдем через наиболее распространённые сценарии, от установки стандартных полей, таких как `Priority`, до вставки пользовательских `X‑` заголовков и даже применения DKIM‑подписей.
@@ -113,11 +107,3 @@ weight: 16
 **Последнее обновление:** 2026-03-31  
 **Тестировано с:** Aspose.Email for Java 24.12  
 **Автор:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

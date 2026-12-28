@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hóa email chuyên nghiệp: Truy cập và thao tác các thuộc tính MAPI của Outlook bằng Aspose.Email Java
 
 ## Giới thiệu
@@ -204,11 +199,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách truy cập v�
    - Aspose.Email chủ yếu tập trung vào các tệp MSG của Microsoft Outlook.
 5. **Tôi có thể tích hợp điều này vào các hệ thống hiện có như thế nào?**
    - Sử dụng API để kết nối với CRM hoặc các nền tảng khác, tận dụng khả năng tích hợp của Java.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

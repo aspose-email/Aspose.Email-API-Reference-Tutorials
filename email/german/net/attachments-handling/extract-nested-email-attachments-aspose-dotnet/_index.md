@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So extrahieren Sie verschachtelte E-Mail-Anhänge mit Aspose.Email für .NET
 
 ## Einführung
@@ -188,11 +183,3 @@ Werden Sie noch heute aktiv und beginnen Sie mit der Implementierung dieser Lös
 
 5. **Gibt es eine Größenbeschränkung für E-Mails, die ich mit dieser Methode verarbeiten kann?**
    - Obwohl Aspose.Email robust ist, erfordern sehr große E-Mails möglicherweise zusätzliche Speicherverwaltungsstrategien.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementatie van Refresh Token Access in .NET met Aspose.Email
 
 ## Invoering
@@ -210,11 +205,3 @@ Zorg ervoor dat u uitzonderingen detecteert bij het doen van HTTP-verzoeken. Imp
 
 ### Kan Aspose.Email gebruikt worden voor zowel het verzenden als ontvangen van e-mails?
 Ja! Het ondersteunt een breed scala aan protocollen, waaronder SMTP, IMAP en POP3.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Berichten tellen in een MBOX-bestand met Aspose.Email Java: een uitgebreide handleiding
 
 ## Invoering
@@ -145,11 +140,3 @@ A5: Ontdek aanvullende methoden die worden aangeboden door `MboxrdStorageReader`
 - **Gratis proefperiode**: [Aspose E-mail Gratis Proefperiode](https://releases.aspose.com/email/java/)
 - **Tijdelijke licentie**: [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum Ondersteuning](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

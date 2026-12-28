@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra Java-e-postformatering med Aspose.Email: Anpassad text och HTML-alternativ
 
 ## Introduktion
@@ -170,11 +165,3 @@ Redo att gå vidare? Utforska resurserna nedan för mer information och support!
 - [Supportforum](https://forum.aspose.com/c/email/10)
 
 Med den här omfattande guiden är du redo att utnyttja kraften i Aspose.Email för Java för att formatera dina e-postmöten som ett proffs!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

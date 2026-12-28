@@ -63,10 +63,6 @@ url: /id/java/attachments-handling/manage-eml-attachments-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menganalisis file EML Java – mengekstrak lampiran email dengan Aspose.Email
 
 ## Pendahuluan
@@ -276,10 +272,3 @@ A: Kunjungi [Halaman Pembelian Aspose](https://purchase.aspose.com/buy) untuk me
 - [Baca file EML dan tampilkan dengan Aspose.Email for Java](/email/java/email-message-operations/load-display-eml-emails-aspose-java/)
 - [Konversi EML ke MSG dengan Aspose.Email for Java – Panduan Langkah‑demi‑Langkah](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
 - [Maven Aspose Email: Pertahankan Lampiran TNEF dalam EML (Java)](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

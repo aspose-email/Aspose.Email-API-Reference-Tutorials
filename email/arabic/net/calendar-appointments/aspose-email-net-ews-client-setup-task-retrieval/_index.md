@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة المهام الرئيسية باستخدام Aspose.Email لـ .NET
 ## مقدمة
 تُعدّ إدارة المهام بكفاءة أمرًا بالغ الأهمية في بيئات العمل سريعة التطور اليوم، وخاصةً عند التعامل مع Microsoft Exchange Server. يوضح هذا البرنامج التعليمي كيفية أتمتة استرجاع المهام باستخدام Aspose.Email لـ .NET من خلال إعداد عميل EWS وجلب المهام بناءً على معايير محددة.
@@ -195,11 +190,3 @@ messageInfoCol = client.ListMessages(client.MailboxInfo.TasksUri, query);
 - [تحميل](https://releases.aspose.com/email/net/)
 - [شراء](https://purchase.aspose.com/buy)
 - [نسخة تجريبية مجانية](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

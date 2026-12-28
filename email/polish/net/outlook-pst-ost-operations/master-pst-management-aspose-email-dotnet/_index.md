@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie zarządzania PST: przenoszenie podfolderów i wiadomości programu Outlook przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -217,11 +212,3 @@ Opanowanie ruchu podfolderów i wiadomości w plikach Outlook PST przy użyciu A
 
 **P1: Jaka jest główna zaleta korzystania z Aspose.Email dla .NET?**
 A1: Zapewnia rozbudowaną funkcjonalność umożliwiającą programowe zarządzanie danymi e-mail, oferując elastyczność i wydajność podczas obsługi plików PST programu Outlook.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

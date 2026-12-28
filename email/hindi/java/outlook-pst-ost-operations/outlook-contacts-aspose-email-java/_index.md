@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Email के साथ Outlook संपर्क बनाना और प्रबंधित करना सीखें: एक व्यापक गाइड
 
 ## परिचय
@@ -165,11 +160,3 @@ contact.save(dataDir + "V30.vcf", opt);
    - सुनिश्चित करें कि आपका लाइसेंस फ़ाइल पथ सही है और किसी भी ऑब्जेक्ट को बनाने से पहले इसे लागू किया गया है।
 4. **संपर्कों को सहेजते समय मैं अपवादों को कैसे संभालूँ?**
    - अपने सेव ऑपरेशन को प्रबंधित करने के लिए try-catch ब्लॉक में लपेटें `IOException` या अन्य संबंधित अपवाद.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /ko/java/exchange-server-integration/aspose-email-java-exchange-messages-li
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java에서 Exchange에 연결하고 공개 폴더를 나열하는 방법
 
 ## 소개
@@ -275,10 +271,3 @@ A: `Logger.setLevel(Level.INFO)`를 구성하고 출력을 파일이나 모니�
 - [Java에서 Aspose.Email을 사용하여 Exchange 서버에 연결하는 방법: 단계별 가이드](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Aspose.Email for Java를 사용하여 Exchange 서버 폴더에 연결하고 나열하는 방법](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
 - [Aspose.Email for Java를 사용한 Exchange 서버 폴더 관리: 포괄적인 가이드](/email/java/exchange-server-integration/exchange-server-folders-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

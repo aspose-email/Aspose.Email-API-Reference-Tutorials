@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak utworzyć i zapisać listę dystrybucyjną poczty e-mail przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -156,11 +151,3 @@ Aby jeszcze bardziej rozwinąć swoje umiejętności, zapoznaj się z dodatkowym
 - **Bezpłatna wersja próbna**: [Zacznij od bezpłatnego okresu próbnego](https://releases.aspose.com/email/net/)
 - **Licencja tymczasowa**: [Złóż wniosek o tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Tutaj możesz omówić problemy i rozwiązania](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

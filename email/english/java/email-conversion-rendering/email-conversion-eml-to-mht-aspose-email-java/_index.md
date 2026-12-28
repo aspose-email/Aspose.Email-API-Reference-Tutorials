@@ -53,11 +53,6 @@ schemas:
       may lack MHT support.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convert EML to MHT Using Aspose.Email for Java: A Comprehensive Guide
 
 ## Introduction
@@ -231,14 +226,6 @@ eml.save("YOUR_OUTPUT_DIRECTORY/CustomOrderOfInformationInMHTML_1.mhtml");
 
 ## Related Tutorials
 
-- [How to Save Emails as MHT Files Using Aspose.Email for Java: A Comprehensive Guide]({{< relref "/java/email-message-operations/save-emails-as-mht-using-aspose-email-java/" >}})
-- [Convert EML to MSG Using Aspose.Email for Java: A Comprehensive Guide]({{< relref "/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/" >}})
-- [How to Load and Save EML Files in Java with Aspose.Email: Complete Guide]({{< relref "/java/email-message-operations/load-save-eml-aspose-email-java/" >}})
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
+- [How to Save Emails as MHT Files Using Aspose.Email for Java: A Comprehensive Guide](../../email-message-operations/save-emails-as-mht-using-aspose-email-java/)
+- [Convert EML to MSG Using Aspose.Email for Java: A Comprehensive Guide](../convert-eml-to-msg-aspose-email-java/)
+- [How to Load and Save EML Files in Java with Aspose.Email: Complete Guide](../../email-message-operations/load-save-eml-aspose-email-java/)

@@ -65,10 +65,6 @@ url: /hu/java/exchange-server-integration/aspose-email-java-exchange-appointment
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Exchange-naptár események kezelése Java-val az Aspose.Email segítségével
 
 ## Bevezetés
@@ -280,11 +276,3 @@ Ez az útmutató bemutatta, hogyan **manage exchange appointments java** haszná
 - [Útmutató az Exchange naptár csatlakoztatásához az Aspose.Email for Java-val | Exchange Server integráció](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Aspose Email Java szűrés Exchange események dátum szerint](/email/java/calendar-appointments/aspose-email-java-filter-exchange-appointments-by-date/)
 - [Hogyan hozzunk létre EWSClient példányt az Aspose.Email for Java használatával: Exchange Server integrációs útmutató](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

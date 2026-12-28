@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kelola Folder Exchange Server dengan Aspose.Email untuk Java
 
 ## Perkenalan
@@ -172,11 +167,3 @@ Jelajahi lebih banyak fitur dengan mengunjungi [Dokumentasi Aspose Email untuk J
 - **Uji Coba Gratis**: [Coba Aspose Email Gratis](https://releases.aspose.com/email/java/)
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Aspose - Bagian Email](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

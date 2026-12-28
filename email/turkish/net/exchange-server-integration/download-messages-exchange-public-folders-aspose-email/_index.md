@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Exchange Ortak Klasörlerinden Mesajlar Nasıl İndirilir: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -173,11 +168,3 @@ Bir sonraki adım olarak Aspose.Email tarafından sağlanan diğer özellikleri 
 - **Geçici Lisans**: [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Forum Desteği](https://forum.aspose.com/c/email/10)
 Bu kapsamlı kılavuzu takip ederek, Aspose.Email for .NET kullanarak Exchange Ortak Klasörlerinden mesaj indirme işlevselliğini uygulamak ve genişletmek için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

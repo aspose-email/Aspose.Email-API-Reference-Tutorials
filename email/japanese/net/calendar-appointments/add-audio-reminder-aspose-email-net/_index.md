@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET を使用してカレンダーイベントに音声リマインダーを追加する方法
 
 デジタルカレンダーの使い勝手が悪く、重要な会議や締め切りを忘れていませんか？リモートワークやデジタルスケジュール管理の普及に伴い、適切なリマインダーがないと重要な予定を見落としてしまうことがよくあります。このチュートリアルでは、Aspose.Email for .NET を使って、音声リマインダーでカレンダーの予定を充実させる方法をご紹介します。
@@ -166,11 +161,3 @@ A: まずは無料トライアルから始めてください。長期間ご利�
 - **サポートフォーラム**： [Aspose メールサポート](https://forum.aspose.com/c/email/10)
 
 このガイドに従うことで、Aspose.Email for .NET を使用してカレンダーイベントに音声リマインダーを実装するための知識が身につきました。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

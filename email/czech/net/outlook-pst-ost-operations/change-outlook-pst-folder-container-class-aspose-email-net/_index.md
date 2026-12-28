@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak změnit třídu kontejneru složky PST v aplikaci Outlook pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -156,11 +151,3 @@ A: Zpracovávejte data v zvládnutelných blocích, používejte efektivní post
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Začněte svou cestu s Aspose.Email pro .NET ještě dnes a transformujte způsob, jakým pracujete se soubory PST aplikace Outlook!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

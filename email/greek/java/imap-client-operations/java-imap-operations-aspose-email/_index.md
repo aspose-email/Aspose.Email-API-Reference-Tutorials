@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Μάθετε για τις λειτουργίες IMAP σε Java χρησιμοποιώντας το Aspose.Email
 
 ## Εισαγωγή
@@ -205,11 +200,3 @@ ImapClient client = new ImapClient("exchange.domain.com", "username", "password"
 ## Ενότητα Συχνών Ερωτήσεων
 1. **Τι είναι το Aspose.Email;**
    - Μια βιβλιοθήκη που παρέχει ολοκληρωμένες λειτουργίες χειρισμού και διαχείρισης email, συμπεριλαμβανομένων των λειτουργιών IMAP.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

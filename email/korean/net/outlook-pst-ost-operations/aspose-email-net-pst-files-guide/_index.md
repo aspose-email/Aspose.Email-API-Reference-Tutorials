@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용한 PST 파일 마스터링: Outlook 데이터 로드 및 액세스를 위한 종합 가이드
 
 ## 소개
@@ -134,11 +129,3 @@ PST 파일을 로드하는 것은 이메일, 연락처, 캘린더 일정 등 콘
 - **구입**: [Aspose.Email 구매](https://purchase.aspose.com/buy)
 - **무료 체험**: [Aspose 이메일 무료 체험판](https://releases.aspose.com/email/net/)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

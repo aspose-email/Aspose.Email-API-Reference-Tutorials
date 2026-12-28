@@ -18,12 +18,6 @@ url: /fr/java/customizing-email-headers/managing-x-headers-in-email-messages/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer un e-mail EML et ajouter des en-têtes – Gestion des X‑Headers avec Aspose.Email
 
 ## Introduction
@@ -140,11 +134,3 @@ A : Absolument. Il fournit une API complète pour créer, envoyer, recevoir et
 **Dernière mise à jour :** 2026-04-05  
 **Testé avec :** Aspose.Email for Java 24.11 (dernière version au moment de la rédaction)  
 **Auteur :** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

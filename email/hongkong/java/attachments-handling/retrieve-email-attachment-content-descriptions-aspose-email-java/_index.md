@@ -49,10 +49,6 @@ url: /zh-hant/java/attachments-handling/retrieve-email-attachment-content-descri
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中加入 Aspose Email Maven 並取得描述
 
 ## 介紹
@@ -169,12 +165,3 @@ String description = msg.getAttachments().get_Item(0).getHeaders().get_Item("Con
 - [Aspose Email Java 載入檢查附件](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
 - [如何新增標頭 – 使用 Aspose.Email 豐富電子郵件中繼資料](/email/java/customizing-email-headers/enriching-email-metadata-through-headers/)
 - [Maven Aspose Email：在 EML 中保留 TNEF 附件（Java）](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man hämtar meddelanden från Exchange Web Service med hjälp av Aspose.Email .NET
 
 ## Introduktion
@@ -201,11 +196,3 @@ Genom att följa den här handledningen har du lärt dig hur du effektivt anslut
 - **Supportforum:** [Aspose e-postsupport](https://forum.aspose.com/c/email/10)
 
 Genom att följa den här guiden bör du nu vara rustad att implementera en robust lösning för att hämta meddelanden från en Exchange-server med hjälp av Aspose.Email i .NET. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

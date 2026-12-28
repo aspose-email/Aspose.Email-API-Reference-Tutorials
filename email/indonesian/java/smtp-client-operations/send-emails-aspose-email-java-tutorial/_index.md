@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengirim Email Menggunakan Aspose.Email di Java: Panduan Lengkap
 
 ## Perkenalan
@@ -72,11 +67,3 @@ Setelah menambahkan dependensi, inisialisasi Aspose.Email dengan kredensial Anda
 import com.aspose.email.EWSClient;
 IEWSClient client = EWSClient.getEWSClient("https://pertukaran.aspose.com/exchangeews/Exchange.asmx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

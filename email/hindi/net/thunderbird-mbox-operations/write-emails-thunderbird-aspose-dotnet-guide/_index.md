@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके थंडरबर्ड को ईमेल कैसे लिखें: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -172,11 +167,3 @@ Aspose.Email और .NET के साथ काम करते समय इ�
 - **सहायता:** [Aspose ईमेल फोरम](https://forum.aspose.com/c/email/10)
 
 अपनी समझ को गहरा करने और .NET के लिए Aspose.Email के साथ अपनी परियोजनाओं को बढ़ाने के लिए इन संसाधनों का अन्वेषण करें। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

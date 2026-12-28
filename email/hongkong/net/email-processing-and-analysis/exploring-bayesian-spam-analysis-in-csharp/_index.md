@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 探索 C# 中的貝葉斯垃圾郵件分析
-
 
 打擊垃圾郵件對於電子郵件通訊至關重要。貝葉斯垃圾郵件分析是一種強大的垃圾郵件過濾技術。本指南提供了全面的教程，並附帶原始程式碼，教您如何使用 Aspose.Email for .NET 在 C# 中實現貝葉斯垃圾郵件分析。
 
@@ -160,11 +153,3 @@ Aspose.Email 的貝葉斯垃圾郵件分析同時考慮電子郵件內容和附�
 ### 在哪裡可以找到 Aspose.Email for .NET 的綜合文件？
 
 如需全面的文件、範例和資源，請訪問 [Aspose.Email for .NET API 參考](https://reference.aspose.com/email/net) 頁。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

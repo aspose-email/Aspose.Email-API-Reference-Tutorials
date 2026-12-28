@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Triển khai truy xuất email POP3 an toàn trong C# bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -169,11 +164,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách sử dụng Aspose.
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Với hướng dẫn toàn diện này, giờ đây bạn đã sẵn sàng triển khai và tối ưu hóa kết nối máy khách POP3 bằng Aspose.Email cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

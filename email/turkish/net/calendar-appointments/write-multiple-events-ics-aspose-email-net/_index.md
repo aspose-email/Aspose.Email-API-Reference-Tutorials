@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanılarak Bir ICS Dosyasına Birden Fazla Olay Nasıl Yazılır
 
 ## giriiş
@@ -151,11 +146,3 @@ Uygulamanızın yeteneklerini daha da genişletmek için Aspose.Email'in daha ge
 - **Destek Forumu:** [Aspose Destek Topluluğu](https://forum.aspose.com/c/email/10)
 
 Bu kapsamlı rehberle, projelerinizde Aspose.Email for .NET'i kullanmaya başlamak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email ile .NET'te E-posta Yönetimini Otomatikleştirin: Exchange Server Entegrasyonu için Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -194,11 +189,3 @@ Aspose.Email'in işlevlerini daha derinlemesine incelemek için aşağıdaki kay
 - **İndirmek**: En son sürümü şu adresten edinin: [Aspose İndirmeleri](https://releases.aspose.com/email/net/)
 - **Satın almak**: Lisans satın almayı düşünün [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: [Aspose Ücretsiz Sürüm](https://releases.aspose.com/email/ne) üzerinden ücretsiz denemeye başlayın
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

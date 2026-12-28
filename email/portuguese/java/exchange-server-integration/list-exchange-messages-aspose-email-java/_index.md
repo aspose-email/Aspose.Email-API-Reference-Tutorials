@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como listar mensagens do Exchange usando Aspose.Email para Java: um guia completo
 
 ## Introdução
@@ -199,11 +194,3 @@ Com certeza. Certifique-se de que a URL do seu servidor esteja atualizada para r
 - **Fórum de Suporte**: [Suporte por e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Comece sua jornada com o Aspose.Email para Java para otimizar o gerenciamento de e-mail.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

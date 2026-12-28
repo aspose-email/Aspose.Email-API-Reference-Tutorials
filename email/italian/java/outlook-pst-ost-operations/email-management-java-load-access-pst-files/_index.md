@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Carica e accedi ai file PST di Outlook utilizzando Java con Aspose.Email
 
 ## Introduzione
@@ -147,11 +142,3 @@ In questo tutorial, hai imparato come caricare e accedere ai file PST di Outlook
    - Sì, gestisci più file PST creando file separati `PersonalStorage` istanze per ciascun file ed elaborarle in modo indipendente.
 3. **Come posso gestire file PST di grandi dimensioni senza esaurire la memoria?**
    - Implementa strategie di caricamento differito e ottimizza il tuo codice per elaborare i dati in blocchi più piccoli anziché caricare tutto in memoria in una volta.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

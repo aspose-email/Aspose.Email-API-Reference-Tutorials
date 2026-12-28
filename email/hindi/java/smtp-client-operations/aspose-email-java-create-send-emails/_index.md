@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Email का उपयोग करके ईमेल बनाने और भेजने के लिए व्यापक गाइड
 ## परिचय
 जावा एप्लिकेशन से प्रोग्रामेटिक रूप से ईमेल भेजना मार्केटिंग अभियानों के प्रबंधन या ग्राहक संचार को स्वचालित करने जैसे विभिन्न कार्यों के लिए महत्वपूर्ण है। यह ट्यूटोरियल उपयोग करने के बारे में बताता है **जावा के लिए Aspose.Email** एसएमटीपी के माध्यम से ईमेल संदेश बनाने और भेजने के लिए, जिससे आप अपना वातावरण सेट कर सकते हैं, संदेश गुणों को कॉन्फ़िगर कर सकते हैं, और भेजने के कार्यों को कुशलतापूर्वक संभाल सकते हैं।
@@ -170,11 +165,3 @@ Aspose.Email के साथ काम करते समय:
 - **मुफ्त परीक्षण:** [निःशुल्क परीक्षण](https://releases.aspose.com/email/java/)
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस प्राप्त करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता:** [Aspose समर्थन मंच](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

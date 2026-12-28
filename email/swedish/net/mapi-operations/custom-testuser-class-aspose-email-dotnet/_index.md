@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa en anpassad TestUser-klass i .NET med hjälp av Aspose.Email för MAPI-operationer
 
 ## Introduktion
@@ -211,11 +206,3 @@ Genom att följa den här handledningen har du lärt dig hur du designar en anpa
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/email/10)
 
 Genom att implementera dessa steg kan du effektivt skapa och hantera anpassade användarklasser i .NET samtidigt som du utnyttjar de kraftfulla funktionerna i Aspose.Email för förbättrade e-poståtgärder.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

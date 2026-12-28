@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Создание и сохранение черновиков электронных писем с помощью Aspose.Email для .NET: пошаговое руководство
 
 ## Введение
@@ -152,11 +147,3 @@ A: Да, вы можете изменять свойства сообщений 
 - **Поддерживать:** [Форум электронной почты Aspose](https://forum.aspose.com/c/email/10)
 
 Сделайте следующий шаг сегодня и начните внедрять это мощное решение для управления электронной почтой в свои приложения .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

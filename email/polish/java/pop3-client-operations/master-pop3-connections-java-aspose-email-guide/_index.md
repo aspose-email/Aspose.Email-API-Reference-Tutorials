@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie połączeń POP3 w Javie z Aspose.Email: kompleksowy przewodnik
 
 ## Wstęp
@@ -166,11 +161,3 @@ Jeśli podobał Ci się ten przewodnik, możesz podzielić się nim z innymi, kt
 - **Bezpłatna wersja próbna i licencje tymczasowe:** [Pobierz bezpłatną wersję próbną](https://releases.aspose.com/email/java/) | [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 
 Niniejszy przewodnik ma na celu zapewnienie solidnych podstaw do pracy z serwerami poczty e-mail w Javie przy użyciu Aspose.Email. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

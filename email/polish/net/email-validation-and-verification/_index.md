@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Walidacja i weryfikacja poczty e-mail
-
 
 ## Wstęp
 
@@ -31,11 +24,3 @@ Samouczki weryfikacji poczty e-mail koncentrują się na umożliwieniu deweloper
 ## Samouczki dotyczące walidacji i weryfikacji poczty e-mail
 ### [Techniki walidacji poczty e-mail w kodzie C#](./email-validation-techniques-in-csharp-code/)
 Dowiedz się, jak skutecznie weryfikować adresy e-mail w języku C# przy użyciu Aspose.Email dla .NET. Przewodnik krok po kroku z dostarczonym kodem źródłowym. Zwiększ dokładność danych i doświadczenie użytkownika.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

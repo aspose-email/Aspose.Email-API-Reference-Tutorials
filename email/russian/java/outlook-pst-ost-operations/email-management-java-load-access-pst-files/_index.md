@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Загрузка и доступ к файлам Outlook PST с использованием Java с Aspose.Email
 
 ## Введение
@@ -147,11 +142,3 @@ Aspose.Email для Java предлагает множество возможн�
    - Да, управляйте несколькими файлами PST, создавая отдельные `PersonalStorage` экземпляры для каждого файла и их независимая обработка.
 3. **Как обрабатывать большие PST-файлы, не переполняя память?**
    - Реализуйте стратегии отложенной загрузки и оптимизируйте свой код для обработки данных небольшими порциями, а не для загрузки всех данных в память сразу.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

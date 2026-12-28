@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ενσωματώσετε ένα email ως συνημμένο χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -167,11 +162,3 @@ mainMessage.Attachments.Add(embedMessage);
 Εξερευνήστε αυτούς τους πόρους για να εμβαθύνετε την κατανόησή σας και να αξιοποιήσετε στο έπακρο **Aspose.Email για .NET**. Εάν έχετε περαιτέρω ερωτήσεις, επισκεφθείτε την [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/email/10) για βοήθεια.
 
 Ακολουθώντας αυτόν τον ολοκληρωμένο οδηγό, είστε πλήρως εξοπλισμένοι για να εφαρμόσετε αποτελεσματικά τις λειτουργίες ενσωμάτωσης email στις εφαρμογές σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

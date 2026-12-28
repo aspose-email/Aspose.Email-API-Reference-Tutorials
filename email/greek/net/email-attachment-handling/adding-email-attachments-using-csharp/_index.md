@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Προσθήκη συνημμένων ηλεκτρονικού ταχυδρομείου χρησιμοποιώντας C#
-
 
 ## Εισαγωγή στα συνημμένα ηλεκτρονικού ταχυδρομείου και το Aspose.Email για .NET
 
@@ -100,11 +93,3 @@ client.Send(message);
 ### Υπάρχει διαθέσιμη μια δωρεάν δοκιμαστική έκδοση του Aspose.Email για .NET;
 
 Ναι, μπορείτε να κατεβάσετε μια δωρεάν δοκιμαστική έκδοση του Aspose.Email για .NET για να εξερευνήσετε τις δυνατότητές του πριν κάνετε μια αγορά.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

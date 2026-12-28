@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Φόρτωση και αποθήκευση αρχείων EML με το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -32,7 +27,6 @@
 ### Απαιτούμενες βιβλιοθήκες, εκδόσεις και εξαρτήσεις
 - **Aspose.Email για .NET**Απαραίτητο για τη διαχείριση λειτουργιών email. Διασφαλίστε τη συμβατότητα με τη ρύθμιση του έργου σας.
   
-
 ### Απαιτήσεις Ρύθμισης Περιβάλλοντος
 - Ένα περιβάλλον ανάπτυξης με .NET (κατά προτίμηση .NET Core ή .NET Framework).
 - Βασική γνώση C# και εξοικείωση με τις λειτουργίες εισόδου/εξόδου αρχείων.
@@ -130,11 +124,3 @@ string outputDir = "@YOUR_OUTPUT_DIRECTORY";
 // Αποθηκεύστε το φορτωμένο MailMessage σε ένα αρχείο EML στην προεπιλεγμένη μορφή
 mailMessage.Save(outputDir + "/LoadAndSaveFileAsEML_out.eml\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

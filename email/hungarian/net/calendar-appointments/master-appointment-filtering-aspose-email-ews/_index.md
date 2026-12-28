@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Időpont-szűrés elsajátítása az Exchange webszolgáltatásban (EWS) az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -178,11 +173,3 @@ Most már megtanulta, hogyan csatlakozhat az EWS-hez az Aspose.Email for .NET ha
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Ezekkel az erőforrásokkal és tudással felkészült leszel arra, hogy hatékony időpont-szűrési megoldásokat valósíts meg az Aspose.Email for .NET használatával. Jó programozást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

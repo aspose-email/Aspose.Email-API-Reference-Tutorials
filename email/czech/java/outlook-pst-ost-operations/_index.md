@@ -5,11 +5,6 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Výukové programy pro operace se soubory PST a OST v aplikaci Outlook pro Aspose.Email v Javě
 
 Naučte se pracovat se soubory úložiště Microsoft Outlooku pomocí našich komplexních tutoriálů o Aspose.Email v Javě. Tyto podrobné návody ukazují, jak vytvářet, načítat a manipulovat se soubory PST a OST, extrahovat a ukládat zprávy, spravovat složky a podsložky a programově provádět pokročilé operace s úložišti dat Outlooku. Každý tutoriál obsahuje funkční příklady kódu Java pro běžné scénáře PST/OST, které vám pomohou vytvářet aplikace, které dokáží efektivně zpracovávat a spravovat osobní soubory úložiště Outlooku.
@@ -96,11 +91,3 @@ Naučte se, jak bezproblémově přenášet zprávy mezi soubory PST aplikace Ou
 - [Fórum Aspose.Email](https://forum.aspose.com/c/email)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

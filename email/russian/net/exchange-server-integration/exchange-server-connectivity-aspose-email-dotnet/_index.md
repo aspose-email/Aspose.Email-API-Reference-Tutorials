@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение подключения к Exchange Server с помощью Aspose.Email для .NET: подробное руководство
 
 ## Введение
@@ -78,11 +73,3 @@ public static void ConnectToExchangeServer()
     // Создайте экземпляр ExchangeClient с учетными данными и URI
     ExchangeClient client = new ExchangeClient("http://ex07sp1/exchange/Администратор\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

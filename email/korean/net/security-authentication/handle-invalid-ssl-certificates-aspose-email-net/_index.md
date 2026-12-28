@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 .NET에서 잘못된 SSL 인증서를 우회하는 방법
 
 ## 소개
@@ -164,11 +159,3 @@ SSL 오류를 무시하면 개발이 간소화될 수 있지만 모범 사례를
 - **지원하다:** [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET으로 이 솔루션을 구현하면 개발 프로세스가 크게 향상되어 SSL 인증서 중단 없이 강력한 애플리케이션을 구축하는 데 집중할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

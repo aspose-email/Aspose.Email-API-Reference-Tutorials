@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET में महारत हासिल करें: Exchange कार्यों को आसानी से कनेक्ट और प्रबंधित करें
 
 ## परिचय
@@ -227,11 +222,3 @@ public class DeleteExchangeTask {
 - प्रतिक्रिया समय को अनुकूलित करने के लिए नेटवर्क विलंबता और सर्वर लोड की निगरानी करें।
 
 अपने कार्य प्रबंधन समाधानों की मापनीयता और विश्वसनीयता बढ़ाने के लिए इन प्रथाओं को लागू करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

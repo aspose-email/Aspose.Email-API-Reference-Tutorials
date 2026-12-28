@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 刪除 Outlook 電子郵件中的後續標記
 
 ## 介紹
@@ -172,11 +167,3 @@ mapi.Save(outputDir + "RemoveFollowUpflag_out.msg");
 - **免費試用**：從試用開始 [Aspose 免費試用](https://releases。aspose.com/email/net/).
 - **臨時執照**：在此請求： [Aspose臨時許可證](https://purchase。aspose.com/temporary-license/).
 - **支援**：參與討論 [Aspose 論壇](https://forum。aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

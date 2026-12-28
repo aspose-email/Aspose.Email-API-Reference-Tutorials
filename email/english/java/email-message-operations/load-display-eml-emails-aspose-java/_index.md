@@ -50,11 +50,6 @@ schemas:
     answer: Absolutely; Aspose.Email supports Java 8 through 21.
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Load and Display EML Emails Using Aspose.Email for Java
 
 ## Introduction
@@ -260,12 +255,3 @@ You've now learned how to **read eml file**, load it into a `MailMessage` object
 - [Extracting HTML Body Text from Emails Using Aspose.Email for Java](/email/java/message-formatting-customization/mastering-email-html-extraction-aspose-java/)
 - [Read eml file java and inspect attachments with Aspose.Email](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
 - [Convert EML to MSG Using Aspose.Email for Java: A Comprehensive Guide](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

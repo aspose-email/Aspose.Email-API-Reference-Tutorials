@@ -50,11 +50,6 @@ url: /th/java/email-message-operations/email-automation-java-aspose-email-replie
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แยกไฟล์ MSG ด้วย Java – การทำงานอัตโนมัติของอีเมลด้วย Aspose.Email
 
 ## บทนำ
@@ -279,12 +274,3 @@ A: ห่อขั้นตอน load‑process‑save ด้วย `System.nan
 - [วิธีโหลดและแยกไฟล์ Outlook MSG ด้วย Aspose.Email for Java: คู่มือฉบับสมบูรณ์](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [แยกไฟล์แนบแบบ Inline Java – MSG Files ด้วย Aspose.Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [ทำการสร้าง Outlook MSG อัตโนมัติใน Java ด้วย Aspose.Email: คู่มือฉบับเต็ม](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

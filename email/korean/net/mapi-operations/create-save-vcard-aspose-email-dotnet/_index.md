@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 VCard 연락처를 만들고 저장하는 방법
 
 ## 소개
@@ -208,11 +203,3 @@ vCard 연락처를 만들고 저장하는 기능은 다음과 같은 여러 가�
 
 5. **설정 중에 오류가 발생하면 어떻게 해야 하나요?**
    - 올바른 버전의 .NET이 설치되어 있고 Aspose.Email이 프로젝트 종속성에 제대로 추가되었는지 확인하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Διατήρηση συνημμένων TNEF κατά την ανάγνωση μηνυμάτων - Προσέγγιση C#
-
 
 ## Εισαγωγή στα συνημμένα TNEF
 
@@ -140,11 +133,3 @@ namespace TnefAttachmentExample
 ### Ενημερώνεται τακτικά το Aspose.Email;
 
 Ναι, το Aspose διατηρεί τακτικές ενημερώσεις για να διασφαλίζει τη συμβατότητα με τις πιο πρόσφατες τεχνολογίες και πλατφόρμες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

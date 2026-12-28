@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET を使用したメールの作成と送信方法: 包括的な SMTP クライアント ガイド
 
 今日のデジタル世界において、メールコミュニケーションの自動化は企業や開発者にとって不可欠です。効率的なメール処理は時間を節約し、生産性を向上させます。このチュートリアルでは、SMTPクライアントをセットアップし、Aspose.Email .NETの強力な機能を活用してメールを作成し、送信する方法を説明します。
@@ -165,11 +160,3 @@ Aspose.Emailのより高度な機能をご覧いただくか、他のシステ�
 - **サポートフォーラム**： [Aspose.Email サポート](https://forum.aspose.com/c/email/10)
 
 今すぐAspose.Email for .NETを使いこなして、メールコミュニケーションプロセスを効率化しましょう。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

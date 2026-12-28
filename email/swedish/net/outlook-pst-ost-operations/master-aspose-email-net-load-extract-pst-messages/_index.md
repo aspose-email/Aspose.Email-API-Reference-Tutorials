@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Email .NET: Ladda och extrahera e-postmeddelanden från PST-filer
 
 ## Introduktion
@@ -152,11 +147,3 @@ A: Aspose.Email stöder en mängd olika format, inklusive MSG, EML och mer.
 - **Stöd:** [Aspose Forum Support](https://forum.aspose.com/c/email/10)
 
 Ge dig ut på din resa mot att bemästra e-posthantering med Aspose.Email för .NET idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

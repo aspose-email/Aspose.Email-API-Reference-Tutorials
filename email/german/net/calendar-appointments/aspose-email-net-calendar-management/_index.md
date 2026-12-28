@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meistern Sie die Kalenderverwaltung mit Aspose.Email .NET: Verbinden, Delegieren und Freigeben von Kalendern mit EWS
 
 ## Einführung
@@ -197,11 +192,3 @@ Für weitere Informationen und Unterstützung:
 - **Support-Forum**: [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Begeben Sie sich noch heute auf die Reise zur Optimierung der Kalenderverwaltung mit Aspose.Email .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

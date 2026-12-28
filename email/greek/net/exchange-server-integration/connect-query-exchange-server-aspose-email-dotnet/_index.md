@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να συνδεθείτε και να υποβάλετε ερωτήματα στον Exchange Server χρησιμοποιώντας το Aspose.Email για .NET
 
 Καλώς ορίσατε στον ολοκληρωμένο οδηγό μας σχετικά με τη σύνδεση στην υπηρεσία Exchange Web Service (EWS) χρησιμοποιώντας το Aspose.Email για .NET. Αυτό το σεμινάριο είναι ιδανικό για προγραμματιστές που επιθυμούν να αυτοματοποιήσουν εργασίες email ή για διαχειριστές συστημάτων που στοχεύουν στη βελτίωση των δυνατοτήτων του διακομιστή.
@@ -184,11 +179,3 @@ MailQuery query = builder.GetQuery();
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
 
 Ελπίζουμε ότι αυτός ο οδηγός ήταν χρήσιμος. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان ملفات Outlook PST باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -204,11 +199,3 @@ A5: يدعم Aspose.Email ملفات PST بتنسيق ANSI وUnicode، ولكن 
 - **نسخة تجريبية مجانية:** [تجربة مجانية لبريد Aspose الإلكتروني](https://releases.aspose.com/email/net/)
 - **رخصة مؤقتة:** [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - **يدعم:** [منتدى Aspose - مناقشات الدعم والمجتمع](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

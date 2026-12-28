@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutoriais de mensagens e propriedades MAPI para Aspose.Email Java
 
 Domine a manipulação de mensagens MAPI com nossos tutoriais detalhados do Aspose.Email para desenvolvedores Java. Estes guias passo a passo demonstram como trabalhar com propriedades MAPI, criar e modificar itens compatíveis com o Outlook, como contatos, tarefas e notas, e implementar personalização avançada de mensagens usando atributos MAPI. Cada tutorial fornece exemplos práticos de código Java para trabalhar com o formato de mensagem subjacente dos itens do Outlook, ajudando você a criar aplicativos de e-mail especializados que exigem acesso direto às propriedades das mensagens.
@@ -129,11 +124,3 @@ Aprenda a conectar e gerenciar atributos de e-mail estendidos em servidores Exch
 - [Fórum Aspose.Email](https://forum.aspose.com/c/email)
 - [Suporte gratuito](https://forum.aspose.com/)
 - [Licença Temporária](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

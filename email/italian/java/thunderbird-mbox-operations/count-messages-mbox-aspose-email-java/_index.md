@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Contare i messaggi nel file MBOX utilizzando Aspose.Email Java: una guida completa
 
 ## Introduzione
@@ -145,11 +140,3 @@ A5: Esplora metodi aggiuntivi forniti da `MboxrdStorageReader` per estrarre e an
 - **Prova gratuita**: [Prova gratuita di Aspose Email](https://releases.aspose.com/email/java/)
 - **Licenza temporanea**: [Richiedi licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Supporto del forum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

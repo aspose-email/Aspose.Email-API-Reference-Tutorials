@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile Posta Kutusu Yollarına Erişim ve Yapılandırma
 
 ## giriiş
@@ -164,11 +159,3 @@ Artık EWS kullanarak başka bir posta kutusuna nasıl erişeceğinizi ve Aspose
 - **Destek Forumu:** [Aspose Topluluğu](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET anlayışınızı ve uygulamanızı derinleştirmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

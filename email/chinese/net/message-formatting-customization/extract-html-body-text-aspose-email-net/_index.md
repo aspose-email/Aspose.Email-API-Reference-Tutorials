@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 将 HTML 正文提取为纯文本进行电子邮件数据处理
 
 ## 介绍
@@ -149,11 +144,3 @@ string body_without_url = mail.GetHtmlBodyText(false); // 'false' 排除 URL
 - **支持：** [Aspose 论坛](https://forum.aspose.com/c/email/10)
 
 立即开始使用 Aspose.Email .NET 的旅程并简化您的电子邮件处理任务！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 사서함 경로 액세스 및 구성
 
 ## 소개
@@ -164,11 +159,3 @@ Console.WriteLine($"Output Directory: {outputDirectory}");
 - **지원 포럼:** [Aspose 커뮤니티](https://forum.aspose.com/c/email/10)
 
 다음 리소스를 탐색하여 Aspose.Email for .NET에 대한 이해와 구현을 심화해 보세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí správy kontaktů v Gmailu s Aspose.Email pro .NET
 
 V dnešní digitální krajině je efektivní správa e-mailových kontaktů nezbytná, ať už pro osobní použití nebo obchodní komunikaci. Tato komplexní příručka vás provede používáním Aspose.Email pro .NET pro bezproblémovou správu vašich kontaktů v Gmailu. Po absolvování tohoto tutoriálu budete zběhlí v inicializaci pomocníků Google OAuth, načítání všech kontaktů v Gmailu a mazání konkrétních kontaktů – to vše v prostředí .NET.
@@ -190,11 +185,3 @@ A3: Rozhodně. Použijte `UpdateContact` metoda v `IGmailClient` upravit kontakt
 
 **Otázka 4: Jaké jsou bezpečnostní důsledky ukládání tokenů OAuth?**
 A4: Bezpečně ukládejte přístupové a obnovovací tokeny, nejlépe šifrované, aby se zabránilo neoprávněnému přístupu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

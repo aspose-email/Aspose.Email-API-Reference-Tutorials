@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java 中的电子邮件管理：使用 Aspose.Email 创建 PST 文件并管理分发列表
 
 以编程方式管理电子邮件可能会为企业和开发人员带来翻天覆地的变化，尤其是在处理大量数据或自动执行创建个人存储表 (PST) 和分发列表等任务时。有了 **Aspose.Email for Java**，您就能高效应对这些挑战。本教程将指导您使用 Aspose.Email for Java 创建 PST 文件并管理其中的联系人。
@@ -75,11 +70,3 @@
            // 以 Unicode 格式创建新的 PST 文件
            PersonalStorage personalStorage = PersonalStorage.create("YOUR_OUTPUT_DIRECTORY/testDL.pst\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

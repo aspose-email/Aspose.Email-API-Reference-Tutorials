@@ -62,11 +62,6 @@ url: /ja/java/exchange-server-integration/aspose-email-java-ews-client-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # EWSクライアントJavaの作成 – Aspose.Emailでメールを自動化
 
 ## はじめに
@@ -269,15 +264,8 @@ A: はい。ライブラリはサーバー側ページングを使用して **20
    );
    ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 関連チュートリアル
 
 - [Exchange Server 用 Aspose.Email Java の初期化: メールボックス情報の取得](/email/java/exchange-server-integration/aspose-email-java-exchange-client-mailbox-info/)
 - [Aspose.Email for Java を使用して Exchange メッセージに効率的に接続し一覧表示する包括的ガイド](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Aspose.Email for Java で EWS を使用して Exchange Server に接続する方法: 包括的ガイド](/email/java/exchange-server-integration/exchange-server-ews-aspose-email-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

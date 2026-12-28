@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aktualizowanie reguł skrzynki odbiorczej programu Exchange za pomocą Aspose.Email dla platformy .NET
 
 ## Jak połączyć się i zautomatyzować aktualizacje reguł skrzynki odbiorczej programu Exchange przy użyciu Aspose.Email dla platformy .NET
@@ -175,11 +170,3 @@ Możesz poznać więcej możliwości, integrując tę funkcjonalność z innymi 
 - [Bezpłatna wersja próbna](https://releases.aspose.com/email/net/)
 - [Wniosek o licencję tymczasową](https://purchase.aspose.com/temporary-license/)
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

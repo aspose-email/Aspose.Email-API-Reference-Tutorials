@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gérer les rendez-vous Google Agenda avec Aspose.Email pour .NET
 
 ## Introduction
@@ -173,11 +168,3 @@ Pour une exploration plus approfondie, consultez ces ressources :
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 En suivant ce tutoriel, vous serez désormais en mesure de gérer efficacement vos rendez-vous Google Agenda avec Aspose.Email pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

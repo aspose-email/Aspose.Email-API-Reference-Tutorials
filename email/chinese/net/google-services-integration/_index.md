@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java 的 Google 电子邮件服务集成教程
 
 使用我们的 Aspose.Email Java 教程学习如何与 Google 电子邮件服务集成。这些全面的指南将指导您如何连接 Gmail、Google 日历、Google 通讯录和其他 Google 服务，如何实现 OAuth 身份验证，如何访问专用 API 功能，以及如何以编程方式处理特定于服务的要求。每个教程都包含适用于服务集成场景的 Java 代码示例，帮助您构建与 Google 平台无缝连接的应用程序，同时保持正确的身份验证和 API 合规性。
@@ -72,11 +67,3 @@
 - [Aspose.Email论坛](https://forum.aspose.com/c/email)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

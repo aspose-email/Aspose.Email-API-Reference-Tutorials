@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP kliens konfigurálása az Aspose.Email segítségével Java-ban: Átfogó útmutató
 
 ## Bevezetés
@@ -146,11 +141,3 @@ Most már elsajátítottad az IMAP kliens beállítását az Aspose.Email for Ja
 - [Támogatás](https://forum.aspose.com/c/email/10)
 
 Ez az útmutató átfogó áttekintést nyújt egy IMAP kliens konfigurálásáról az Aspose.Email használatával Java nyelven, biztosítva, hogy magabiztosan és hatékonyan kezelhesse az e-mail integrációs feladatokat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

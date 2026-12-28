@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Pengambilan Email Master dengan Aspose.Email untuk .NET: Panduan Lengkap untuk Integrasi POP3
 
 ## Perkenalan
@@ -166,11 +161,3 @@ A5: Aspose.Email juga mendukung integrasi IMAP; lihat dokumentasinya di [Integra
 - **Unduh**:Dapatkan versi terbaru Aspose.Email untuk .NET dari [Halaman Rilis](https://releases.aspose.com/email/net/)
 - **Pembelian**: Beli lisensi atau dapatkan uji coba gratis di [Aspose Pembelian](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**Unduh dan uji Aspose.Email untuk .NET dengan tautan ini: [Uji Coba Gratis](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

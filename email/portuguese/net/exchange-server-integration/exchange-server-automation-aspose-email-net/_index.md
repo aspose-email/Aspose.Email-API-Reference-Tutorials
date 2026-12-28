@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automação do Exchange Server com Aspose.Email para .NET: Conectar e Recuperar Regras
 
 ## Introdução
@@ -174,11 +169,3 @@ Neste tutorial, você aprendeu como se conectar a um servidor Exchange usando o 
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
 
 Embarque hoje mesmo em sua jornada para otimizar a automação e o gerenciamento de e-mail com o Aspose.Email para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

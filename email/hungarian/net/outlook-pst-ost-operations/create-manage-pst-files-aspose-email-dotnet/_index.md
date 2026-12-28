@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PST fájlok létrehozása és kezelése az Aspose.Email for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -185,11 +180,3 @@ Készen állsz arra, hogy új tudásodat a gyakorlatban is alkalmazd? Próbáld 
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Ez az útmutató átfogó bevezetést nyújt a PST fájlok kezelésébe az Aspose.Email for .NET segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

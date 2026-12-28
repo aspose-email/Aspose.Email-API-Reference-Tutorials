@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 從電子郵件中提取嵌入對象
-
 
 ## 電子郵件中嵌入物件簡介
 
@@ -121,11 +114,3 @@ Aspose.Email for .NET 是一個商業庫，您可能需要獲得許可證才能�
 ### 在哪裡可以找到更多使用 Aspose.Email for .NET 的範例？
 
 您可以在 [API 參考](https://reference。aspose.com/email/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

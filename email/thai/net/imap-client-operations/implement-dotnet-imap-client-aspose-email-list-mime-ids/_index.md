@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีนำไคลเอนต์ .NET IMAP มาใช้กับ Aspose.Email เพื่อแสดงรายการ ID ข้อความ MIME
 
 ## การแนะนำ
@@ -184,11 +179,3 @@ client.Password = "password";  // รหัสผ่านที่สอดค�
 - [เข้าถึงการทดลองใช้ฟรี](https://releases.aspose.com/email/net/)
 - [ข้อมูลใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

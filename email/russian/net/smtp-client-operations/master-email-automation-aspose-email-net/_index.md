@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер автоматизации электронной почты: подключение и управление списками Exchange с помощью Aspose.Email для .NET
 
 ## Введение
@@ -148,11 +143,3 @@ Install-Package Aspose.Email
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Погрузитесь в мир автоматизации электронной почты с Aspose.Email для .NET и расширьте возможности своего приложения уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

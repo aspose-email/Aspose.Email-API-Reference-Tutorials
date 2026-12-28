@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Эффективное управление данными электронной почты: загрузка и извлечение файлов OLM с помощью Aspose.Email .NET
 
 ## Введение
@@ -177,11 +172,3 @@ foreach (OlmFolder folder in storage.FolderHierarchy)
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Используя Aspose.Email для .NET, вы можете с легкостью улучшить рабочие процессы управления данными электронной почты. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

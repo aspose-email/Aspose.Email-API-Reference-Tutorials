@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용하여 중요도가 높은 PST 파일을 효율적으로 검색하는 방법
 
 ## 소개
@@ -155,11 +150,3 @@ A: 처리되지 않은 예외가 있는지 확인하고 모든 리소스가 제�
 - **지원하다**: 추가 도움이 필요하면 커뮤니티에 참여하세요. [Aspose 지원 포럼](https://forum.aspose.com/c/email/10). 
 
 Aspose.Email for .NET을 활용하면 PST 파일을 효과적으로 관리하고 검색하는 능력이 크게 향상됩니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

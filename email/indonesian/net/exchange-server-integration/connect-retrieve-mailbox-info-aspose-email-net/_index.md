@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghubungkan & Mengambil Informasi Kotak Surat Menggunakan Aspose.Email .NET
 
 ## Perkenalan
@@ -156,11 +151,3 @@ Untuk penjelajahan lebih lanjut, pertimbangkan untuk mempelajari fitur tambahan 
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Mulailah menerapkan solusi manajemen email Anda dengan Aspose.Email .NET hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

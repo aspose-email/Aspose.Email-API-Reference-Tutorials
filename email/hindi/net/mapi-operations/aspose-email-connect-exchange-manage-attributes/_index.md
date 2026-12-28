@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET में महारत हासिल करना: Exchange सर्वर से कनेक्ट करना और कस्टम ईमेल विशेषताएँ प्रबंधित करना
 
 ## परिचय
@@ -182,11 +177,3 @@ Aspose.Email मुख्य रूप से एक्सचेंज सर्
 - **मुफ्त परीक्षण:** [निःशुल्क परीक्षण शुरू करें](https://releases.aspose.com/email/net/)
 - **अस्थायी लाइसेंस:** [अस्थायी लाइसेंस के लिए आवेदन करें](https://purchase.aspose.com/temporary-license/)
 - **सहायता:** [Aspose ईमेल फोरम](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

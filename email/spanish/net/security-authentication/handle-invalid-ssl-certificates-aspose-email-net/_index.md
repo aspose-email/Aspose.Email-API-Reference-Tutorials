@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo evitar certificados SSL no válidos en .NET con Aspose.Email
 
 ## Introducción
@@ -164,11 +159,3 @@ Al implementar los pasos anteriores, puede omitir eficazmente los certificados S
 - **Apoyo:** [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
 
 La implementación de esta solución con Aspose.Email para .NET puede mejorar significativamente su proceso de desarrollo, permitiéndole concentrarse en crear aplicaciones sólidas sin interrupciones del certificado SSL.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

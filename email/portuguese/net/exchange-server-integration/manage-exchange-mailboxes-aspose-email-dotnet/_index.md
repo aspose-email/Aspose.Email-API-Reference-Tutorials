@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como conectar e gerenciar caixas de correio do Exchange usando Aspose.Email para .NET
 
 ## Introdução
@@ -195,11 +190,3 @@ R5: O teste gratuito permite funcionalidades limitadas. Para desbloquear todos o
 - **Download**: [Última versão no GitHub](https://releases.aspose.com/email/net/)
 - **Comprar**: [Comprar licença](https://purchase.aspose.com/buy)
 - **Teste grátis**: [Experimente o Aspose.Email](https://downloads.aspose.com/email-net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

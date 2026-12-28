@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como remover recursos vinculados do corpo da mensagem de e-mail usando Aspose.Email .NET
 
 ## Introdução
@@ -34,7 +29,6 @@ Antes de começar, certifique-se de ter:
 ### Bibliotecas e versões necessárias
 - **Aspose.Email para .NET**: Recomenda-se a versão 21.11 ou posterior.
   
-
 ### Requisitos de configuração do ambiente
 - Um ambiente de desenvolvimento com .NET instalado (por exemplo, Visual Studio).
 - Conhecimento básico de programação em C#.
@@ -146,11 +140,3 @@ Para uma exploração mais aprofundada, considere integrar essas práticas em ap
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Esperamos que este tutorial tenha sido útil. Sinta-se à vontade para consultar os recursos e a documentação para obter orientações mais detalhadas sobre como usar o Aspose.Email com .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

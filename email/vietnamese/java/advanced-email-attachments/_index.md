@@ -76,10 +76,6 @@ url: /vi/java/advanced-email-attachments/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách trích xuất tệp đính kèm msg bằng Aspose.Email cho Java
 
 Trong các quy trình công việc hiện đại, bạn thường cần tự động lấy các tệp tin từ email Outlook *.msg*. **Cách trích xuất tệp đính kèm msg** bằng Aspose.Email cho Java cho phép bạn thực hiện điều này mà không cần viết trình phân tích MIME tùy chỉnh, bất kể các tin nhắn nằm trên đĩa cục bộ, máy chủ Exchange, hay trong một kho lưu trữ PST. Hướng dẫn này sẽ đưa bạn qua toàn bộ quy trình, giải thích lý do thư viện là lựa chọn phù hợp, và chỉ ra cách xử lý các định dạng liên quan như EML và PST.
@@ -162,12 +158,3 @@ A: Một giấy phép duy nhất bao phủ tất cả các môi trường (phát
 - [Trích xuất Tệp đính kèm Email Java với Aspose.Email – Hướng dẫn đầy đủ](/email/java/attachments-handling/)
 - [Trích xuất Tệp đính kèm Email PST Aspose Java](/email/java/attachments-handling/extract-email-attachments-pst-aspose-java/)
 - [Hướng dẫn Tệp đính kèm TNEF trong Aspose Email Java](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

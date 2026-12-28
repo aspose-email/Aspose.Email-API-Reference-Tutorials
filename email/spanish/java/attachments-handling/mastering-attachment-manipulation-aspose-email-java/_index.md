@@ -50,10 +50,6 @@ url: /es/java/attachments-handling/mastering-attachment-manipulation-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Insertar y reemplazar archivos adjuntos MSG usando Aspose.Email Java: una guía completa
 
 Los flujos de trabajo de correo electrónico que dependen de archivos Outlook *.MSG* a menudo necesitan control programático sobre los adjuntos incrustados. Ya sea que esté construyendo un servicio de archivado automatizado o un generador de mensajes impulsado por cumplimiento, **how to insert attachment** y **how to replace attachment** son habilidades esenciales. Este tutorial le muestra, paso a paso, cómo agregar un nuevo adjunto y reemplazar uno existente con Aspose.Email for Java, mientras destaca escenarios del mundo real, consejos de rendimiento y errores comunes.
@@ -288,10 +284,3 @@ Para profundizar su comprensión, intente adjuntar diferentes formatos de correo
 - [Cómo extraer adjuntos de archivos msg usando Aspose.Email para Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
 - [Automatizar la creación de MSG de Outlook en Java con Aspose.Email: Una guía completa](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
 - [Cómo cargar y analizar archivos MSG de Outlook usando Aspose.Email para Java: Una guía completa](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

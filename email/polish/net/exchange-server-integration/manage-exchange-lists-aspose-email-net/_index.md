@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak zarządzać listami dystrybucyjnymi programu Exchange za pomocą Aspose.Email dla platformy .NET
 
 W dzisiejszym szybko zmieniającym się cyfrowym świecie skuteczne zarządzanie listami dystrybucyjnymi e-mail jest kluczowe dla organizacji, które polegają na narzędziach komunikacyjnych, takich jak Microsoft Exchange Server. Niezależnie od tego, czy jesteś specjalistą IT, czy deweloperem, który chce usprawnić swój przepływ pracy, integracja Aspose.Email dla .NET może znacznie uprościć ten proces. Ten kompleksowy przewodnik przeprowadzi Cię przez proces łączenia się z serwerem Exchange, tworzenia i konfigurowania list dystrybucyjnych oraz zarządzania ich członkami za pomocą Aspose.Email dla .NET.
@@ -187,11 +182,3 @@ Gotowy na głębsze zanurzenie? Spróbuj wdrożyć to rozwiązanie w środowisku
 - **Zakup**:Rozważ zakup licencji na użytkowanie długoterminowe [Zakup Aspose](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**:Rozpocznij 30-dniowy okres próbny od [Bezpłatna wersja próbna Aspose](https://releases.aspose.com/email/net/)
 - **Licencja tymczasowa**:Złóż wniosek o tymczasową licencję w [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

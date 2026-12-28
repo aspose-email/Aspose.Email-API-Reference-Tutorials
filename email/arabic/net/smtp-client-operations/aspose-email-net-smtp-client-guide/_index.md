@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء رسائل البريد الإلكتروني وإرسالها باستخدام Aspose.Email .NET: دليل شامل لعميل SMTP
 
 في عالمنا الرقمي اليوم، تُعدّ أتمتة مراسلات البريد الإلكتروني أمرًا بالغ الأهمية للشركات والمطورين. فالتعامل الفعّال مع البريد الإلكتروني يُوفّر الوقت ويُعزّز الإنتاجية. يُرشدك هذا البرنامج التعليمي إلى كيفية إنشاء رسائل البريد الإلكتروني وإرسالها باستخدام الإمكانيات الفعّالة لـ Aspose.Email .NET مع إعداد عميل SMTP.
@@ -165,11 +160,3 @@ catch (Exception ex)
 - **منتدى الدعم**: [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
 
 انضم اليوم إلى Aspose.Email لـ .NET، وحسّن عمليات التواصل عبر البريد الإلكتروني لديك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

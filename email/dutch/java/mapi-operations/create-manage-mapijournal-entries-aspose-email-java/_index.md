@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI-journaalposten maken en beheren met Aspose.Email voor Java
 
 Het programmatisch beheren van e-mailgerelateerde taken kan een uitdaging zijn, vooral bij complexe functies zoals het maken en beheren van journaalposten in een PST-bestand. Deze tutorial begeleidt je bij het gebruik van de Aspose.Email-bibliotheek in Java om MAPI-journaalposten en -bijlagen efficiënt te maken en beheren. Door Aspose.Email voor Java te gebruiken, stroomlijn je je e-mailbeheerprocessen.
@@ -195,11 +190,3 @@ Overweeg om andere functies van Aspose.Email te verkennen, zoals het bewerken va
 - **Licentie kopen**: [Koop Aspose.Email](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: [Tijdelijke licentie voor evaluatie](https://purchase.aspose.com/temporary-license/)
 - **Ondersteuningsforum**: [Aspose E-mail Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

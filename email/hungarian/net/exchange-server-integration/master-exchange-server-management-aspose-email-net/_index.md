@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server kapcsolatok és mappakezelés elsajátítása Aspose.Email .NET segítségével
 
 ## Bevezetés
@@ -211,11 +206,3 @@ Készen áll a következő lépésre? Próbálja ki ezt a megoldást a saját k�
 - **Letöltés**: [Aspose.Email kiadások](https://releases.aspose.com/email/net/)
 - **Vásárlás**: [Vásárolja meg az Aspose.Email-t](https://purchase.aspose.com/buy)
 - **Ingyenes próbaverzió**: [Aspose.Email ingyenes próbaverzió](https://www.aspose.com/purchase/pricing.aspx?id=119)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

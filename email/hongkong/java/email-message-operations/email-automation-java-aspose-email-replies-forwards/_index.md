@@ -50,11 +50,6 @@ url: /zh-hant/java/email-message-operations/email-automation-java-aspose-email-r
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 解析 MSG 檔案 Java – 使用 Aspose.Email 的電郵自動化
 
 ## 介紹
@@ -283,12 +278,3 @@ A: 可將載入‑處理‑儲存的流程以 `System.nanoTime()` 或使用如 S
 - [如何使用 Aspose.Email for Java 載入與解析 Outlook MSG 檔案：完整指南](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [在 Java 中提取內嵌附件 – MSG 檔案與 Aspose.Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [在 Java 中使用 Aspose.Email 自動化 Outlook MSG 建立：完整指南](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

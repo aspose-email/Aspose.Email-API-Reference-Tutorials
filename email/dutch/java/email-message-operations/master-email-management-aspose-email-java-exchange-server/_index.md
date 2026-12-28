@@ -82,10 +82,6 @@ url: /nl/java/email-message-operations/master-email-management-aspose-email-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beheer van e-mail met Aspose.Email voor Java op Exchange Server
 
 In moderne bedrijfsomgevingen is **exchange web services java** de ruggengraat voor programmatische toegang tot Microsoft Exchange. Met Aspose.Email voor Java kun je ruwe SOAP‑aanroepen omzeilen, waardoor je een schone, type‑veilige API krijgt om mailbox‑bewerkingen te automatiseren, zoals het maken, toevoegen en ophalen van berichten.
@@ -274,11 +270,3 @@ Door deze gids te volgen, weet je nu **how to use exchange web services java** m
 - [Hoe verbinding te maken met Exchange Server met Aspose.Email in Java: Stapsgewijze gids](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Efficiënt verbinden en Exchange‑berichten weergeven met Aspose.Email voor Java: Een uitgebreide gids](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Hoe e‑mails te downloaden van Exchange Server met Aspose.Email Java](/email/java/exchange-server-integration/aspose-email-java-exchange-server-download/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

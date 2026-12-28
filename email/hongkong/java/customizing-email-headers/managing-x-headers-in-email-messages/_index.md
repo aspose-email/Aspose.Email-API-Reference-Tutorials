@@ -14,12 +14,6 @@ url: /zh-hant/java/customizing-email-headers/managing-x-headers-in-email-message
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何儲存 Email EML 並新增標頭 – 使用 Aspose.Email 管理 X‑Headers
 
 ## 介紹
@@ -143,11 +137,3 @@ A: 絕對適合。它提供完整的 API，支援大規模的 email 建立、發
 **最後更新：** 2026-04-05  
 **測試環境：** Aspose.Email for Java 24.11 (latest at time of writing)  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

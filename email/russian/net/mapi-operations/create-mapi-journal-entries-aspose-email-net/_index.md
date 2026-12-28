@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать записи журнала MAPI с вложениями в C# с помощью Aspose.Email .NET
 
 ## Введение
@@ -145,11 +140,3 @@ journal.Save(outputDirectory + "\\AddAttachmentsToMapiJournal_out.msg");
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Освоив Aspose.Email .NET, вы сможете оптимизировать рабочие процессы, связанные с электронной почтой, с помощью улучшенной автоматизации и организации. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

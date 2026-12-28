@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Add TNEF Attachments to Emails Using Aspose.Email for .NET
 
 ## Introduction
@@ -149,11 +144,3 @@ For further exploration, consider these resources:
 - [Free Trial and Temporary Licenses](https://releases.aspose.com/email/net/)
 
 Engage with the community or seek support on the [Aspose Forum](https://forum.aspose.com/c/email/10) for any queries. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

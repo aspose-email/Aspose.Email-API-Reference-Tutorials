@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie i zarządzanie notatkami programu Outlook przy użyciu Aspose.Email dla języka Java
 
 ## Wstęp
@@ -193,11 +188,3 @@ Teraz powinieneś mieć solidne zrozumienie, jak tworzyć i czytać notatki prog
 - **Bezpłatna wersja próbna**:Pobierz i przetestuj bibliotekę bez ograniczeń z [Bezpłatne wersje próbne Aspose](https://releases.aspose.com/email/java/)
 - **Licencja tymczasowa**:Złóż wniosek o tymczasową licencję na [Strona licencyjna Aspose](https://purchase.aspose.com/temporary-license/)
 - **Wsparcie**:Dołącz do dyskusji lub poszukaj pomocy na [Forum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

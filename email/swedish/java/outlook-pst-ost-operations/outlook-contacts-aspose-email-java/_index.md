@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra skapande och hantering av Outlook-kontakter med Aspose.Email för Java: En omfattande guide
 
 ## Introduktion
@@ -165,11 +160,3 @@ Redo att komma igång? Försök att implementera dessa lösningar i dina projekt
    - Se till att sökvägen till din licensfil är korrekt och att den har tillämpats innan du skapar några objekt.
 4. **Hur hanterar jag undantag när jag sparar kontakter?**
    - Slå in din sparoperation i ett try-catch-block för att hantera `IOException` eller andra relaterade undantag.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java 向け IMAP メール クライアント チュートリアル
 
 IMAPクライアントチュートリアルでは、Aspose.Email for JavaでIMAPプロトコルを使用してメールサーバーを操作する方法を説明します。これらの実践的なガイドでは、IMAPサーバーへの接続、フォルダーの参照、メッセージの取得、メールボックスアイテムの管理、高度な検索およびフィルタリング操作の実装について順を追って説明します。各チュートリアルには、一般的なIMAPシナリオに対応した詳細なJavaコードサンプルが含まれており、IMAPメールサーバーと効率的に連携する強力なメールクライアント機能を備えたアプリケーションの構築に役立ちます。
@@ -171,11 +166,3 @@ Aspose.Email for .NET を使用して IMAP クライアントを設定および�
 - [Aspose.Email フォーラム](https://forum.aspose.com/c/email)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

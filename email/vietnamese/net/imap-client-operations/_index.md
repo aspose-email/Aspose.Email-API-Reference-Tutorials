@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn sử dụng IMAP Email Client cho Aspose.Email Java
 
 Hướng dẫn sử dụng máy khách IMAP của chúng tôi trình bày cách làm việc với máy chủ email bằng giao thức IMAP trong Aspose.Email for Java. Những hướng dẫn thực tế này hướng dẫn cách kết nối với máy chủ IMAP, duyệt thư mục, lấy tin nhắn, quản lý các mục hộp thư và triển khai các hoạt động tìm kiếm và lọc nâng cao. Mỗi hướng dẫn đều bao gồm các ví dụ mã Java chi tiết cho các tình huống IMAP phổ biến, giúp bạn xây dựng các ứng dụng có khả năng sử dụng máy khách email mạnh mẽ tương tác hiệu quả với máy chủ email IMAP.
@@ -171,11 +166,3 @@ Tìm hiểu cách thiết lập và quản lý máy khách IMAP bằng Aspose.Em
 - [Diễn đàn Aspose.Email](https://forum.aspose.com/c/email)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

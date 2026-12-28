@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # EWS lekérdezések elsajátítása ÉS/VAGY logikával az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -177,11 +172,3 @@ Most már elsajátítottad az EWS-hez való csatlakozást és az összetett lek�
 - **Támogatás**: [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
 
 Az útmutató követésével felkészült leszel arra, hogy kihasználd az Aspose.Email for .NET erejét a projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

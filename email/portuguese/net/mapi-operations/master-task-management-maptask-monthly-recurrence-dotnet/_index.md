@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gerenciamento de Tarefas Mestre em .NET: Crie MapiTask com Recorrência Mensal Usando Aspose.Email
 
 ## Introdução
@@ -187,11 +182,3 @@ Seguindo este tutorial, você aprendeu a utilizar o Aspose.Email para .NET para 
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
 
 Ao integrar o Aspose.Email para .NET ao seu projeto, você pode otimizar os processos de gerenciamento de tarefas com eficiência. Experimente implementar esses recursos hoje mesmo e veja os benefícios em primeira mão!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

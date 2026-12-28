@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บันทึกข้อความ PST ไปยังสตรีมและไฟล์โดยใช้ Aspose.Email สำหรับ Java
 
 ## การแนะนำ
@@ -209,11 +204,3 @@ license.setLicense("path/to/your/license.lic");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 เริ่มต้นการเดินทางของคุณด้วย Aspose.Email สำหรับ Java วันนี้ และปรับปรุงกระบวนการจัดการอีเมลของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

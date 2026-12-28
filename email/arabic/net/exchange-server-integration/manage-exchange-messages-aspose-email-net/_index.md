@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة البريد الإلكتروني Exchange باستخدام Aspose.Email .NET
 
 ## مقدمة
@@ -196,11 +191,3 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 
 ## موارد
 - **التوثيق:** للحصول على دليل مفصل حول استخدام Aspose.Email مع Exchange، راجع الموقع الرسمي [وثائق Aspose](https://docs.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

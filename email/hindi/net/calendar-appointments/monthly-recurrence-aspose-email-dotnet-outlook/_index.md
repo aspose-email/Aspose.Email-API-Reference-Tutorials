@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET का उपयोग करके Outlook कार्यों में मासिक पुनरावृत्ति पैटर्न कैसे सेट करें
 
 ## परिचय
@@ -193,11 +188,3 @@ Aspose.Email की अतिरिक्त सुविधाओं का अ
 - **सहयता मंच:** [सहायता और सुझावों के लिए समुदाय से जुड़ें](https://forum.aspose.com/c/email/10)
 
 यह ट्यूटोरियल Aspose.Email .NET का उपयोग करके Outlook कार्यों में मासिक पुनरावृत्ति पैटर्न को लागू करने के लिए एक ठोस आधार प्रदान करता है। अधिक सुविधाओं का पता लगाने और अपने एप्लिकेशन की शेड्यूलिंग क्षमताओं को बढ़ाने के लिए दस्तावेज़ में गहराई से गोता लगाएँ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

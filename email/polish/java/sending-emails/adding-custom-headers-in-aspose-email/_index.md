@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dodawanie niestandardowych nagłówków w Aspose.Email
-
 
 ## Wstęp
 
@@ -123,7 +116,6 @@ public class AddCustomHeadersExample {
 
 W tym przewodniku dowiedziałeś się, jak dodawać niestandardowe nagłówki do wiadomości e-mail za pomocą Aspose.Email for Java. Możesz dostosować wiadomości e-mail za pomocą różnych nagłówków, aby spełnić swoje konkretne wymagania.
 
-
 ## FAQ (najczęściej zadawane pytania)
 
 ### Czym są niestandardowe nagłówki w wiadomościach e-mail?
@@ -140,11 +132,3 @@ W tym przewodniku dowiedziałeś się, jak dodawać niestandardowe nagłówki do
 
 ### Jak mogę wyodrębnić niestandardowe nagłówki z otrzymanych wiadomości e-mail?
    Możesz użyć `getHeaders` metoda na otrzymanej wiadomości e-mail `MailMessage` obiekt umożliwiający pobieranie i przetwarzanie niestandardowych nagłówków.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

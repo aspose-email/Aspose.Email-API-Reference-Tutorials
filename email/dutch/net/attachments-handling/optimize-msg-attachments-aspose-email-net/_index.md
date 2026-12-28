@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Optimaliseer MSG-bijlagen door eigenschappen te verwijderen met Aspose.Email voor .NET
 
 ## Invoering
@@ -176,11 +171,3 @@ A5: Voordelen zijn onder meer de robuuste ondersteuning voor e-mailverwerkingsfu
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Zet de volgende stap in het beheersen van e-mailverwerking met Aspose.Email voor .NET en stroomlijn vandaag nog uw bijlagen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

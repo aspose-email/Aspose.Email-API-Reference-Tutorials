@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용하여 Outlook 작업에서 월별 반복 패턴을 설정하는 방법
 
 ## 소개
@@ -193,11 +188,3 @@ Aspose.Email의 추가 기능을 살펴보거나 다양한 반복 규칙을 실�
 - **지원 포럼:** [도움말과 팁을 얻으려면 커뮤니티에 가입하세요](https://forum.aspose.com/c/email/10)
 
 이 튜토리얼은 Aspose.Email .NET을 사용하여 Outlook 작업에서 월별 반복 패턴을 구현하는 데 필요한 탄탄한 기반을 제공합니다. 더 많은 기능을 살펴보고 애플리케이션의 스케줄링 기능을 향상시키려면 설명서를 자세히 살펴보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

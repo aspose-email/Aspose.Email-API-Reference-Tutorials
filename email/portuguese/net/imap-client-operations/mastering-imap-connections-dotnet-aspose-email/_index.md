@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando conexões de servidor IMAP em .NET com Aspose.Email
 
 ## Introdução
@@ -132,11 +127,3 @@ Experimente implementar esta solução em seu próximo projeto e veja como é f�
 - [Teste gratuito e licença temporária](https://releases.aspose.com/email/net/)
 
 Seguindo este guia, você estará no caminho certo para dominar as conexões de servidor IMAP em .NET com Aspose.Email. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

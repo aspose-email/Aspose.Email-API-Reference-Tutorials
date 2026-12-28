@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 建立和發送電子郵件的綜合指南
 ## 介紹
 以程式設計方式從 Java 應用程式發送電子郵件對於管理行銷活動或自動化客戶溝通等各種任務至關重要。本教學介紹如何使用 **Aspose.Email for Java** 透過 SMTP 建立和傳送電子郵件訊息，讓您設定環境、設定訊息屬性並有效地處理傳送操作。
@@ -170,11 +165,3 @@ try {
 - **免費試用：** [免費試用](https://releases.aspose.com/email/java/)
 - **臨時執照：** [獲得臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支持：** [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

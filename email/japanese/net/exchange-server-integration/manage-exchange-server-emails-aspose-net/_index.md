@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して Exchange Server のメールを簡単に管理する
 
 今日の急速に変化するデジタル社会において、企業は効率的なメール管理システムに大きく依存しています。多くの組織は、その堅牢な機能とシームレスな統合機能から、Microsoft Exchange Serverを主要なソリューションとして採用しています。しかし、プログラムからExchange Serverに接続するのは、特に共有メールボックスを扱う場合やメール取得プロセスを自動化する場合など、困難な場合があります。このチュートリアルでは、Aspose.Email for .NETを使用して、Exchange Serverに簡単に接続し、共有メールボックスのアイテムを一覧表示し、メールの件名を取得する方法を説明します。
@@ -163,11 +158,3 @@ A: 共有メールボックスへのアクセスはサポートされていま�
 - **無料トライアル**トライアルを開始 [Aspose 無料トライアル](https://releases。aspose.com/email/net/).
 - **一時ライセンス**こちらからリクエストしてください: [Aspose 一時ライセンス](https://purchase。aspose.com/temporary-license/).
 - **サポート**議論に参加する [Asposeフォーラム](https://forum。aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

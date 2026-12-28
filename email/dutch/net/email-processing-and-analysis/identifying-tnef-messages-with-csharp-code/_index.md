@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TNEF-berichten identificeren met C#-code
-
 
 Aspose.Email voor .NET is een krachtige bibliotheek die uitgebreide ondersteuning biedt voor het werken met diverse e-mailformaten en -protocollen in C#. In deze stapsgewijze handleiding onderzoeken we hoe u TNEF-berichten (Transport Neutral Encapsulation Format) kunt identificeren met behulp van C#-code en de Aspose.Email-bibliotheek. TNEF is een eigen e-mailformaat dat door Microsoft Outlook wordt gebruikt om tekst met opmaak en bijlagen in e-mailberichten te encapsuleren.
 
@@ -56,7 +49,6 @@ else
 }
 ```
 
-
 ## Bijlagen verwerken in TNEF-berichten
 
 TNEF-berichten bevatten vaak bijlagen. Om deze bijlagen te extraheren en op te slaan, kunt u de volgende code gebruiken:
@@ -94,7 +86,6 @@ if (message.IsTnef)
 
 In deze handleiding hebben we besproken hoe u TNEF-berichten kunt identificeren met behulp van C#-code en de Aspose.Email voor .NET-bibliotheek. We hebben geleerd hoe u e-mailberichten kunt laden, kunt bepalen of het TNEF-berichten zijn, tekst en bijlagen kunt extraheren en zelfs TNEF-berichten naar standaardindelingen kunt converteren. Door deze stappen te volgen, kunt u effectief met TNEF-berichten werken en de compatibiliteit met verschillende e-mailclients garanderen.
 
-
 ## Veelgestelde vragen
 
 ### Hoe kan ik de Aspose.Email voor .NET-bibliotheek installeren?
@@ -112,11 +103,3 @@ Ja, u kunt gedetailleerde documentatie en codevoorbeelden vinden over het gebrui
 ### Kan Aspose.Email e-mailverwerking op verschillende platforms verwerken?
 
 Absoluut, Aspose.Email is een platformonafhankelijke bibliotheek waarmee u applicaties kunt ontwikkelen op verschillende platforms, waaronder Windows, macOS en Linux.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

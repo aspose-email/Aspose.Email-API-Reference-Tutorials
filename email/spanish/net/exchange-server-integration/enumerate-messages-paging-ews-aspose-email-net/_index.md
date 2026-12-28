@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestión eficiente del correo electrónico: enumeración de mensajes con paginación en EWS con Aspose.Email para .NET
 
 ## Introducción
@@ -147,11 +142,3 @@ Actualiza tu `IEWSClient` instancia con la nueva URL para mantener la conectivid
 - **Apoyo**:Visite el [Foro de Aspose para correo electrónico](https://forum.aspose.com/c/email/10)
 
 Embárcate en tu viaje hacia el dominio de la gestión del correo electrónico con Aspose.Email para .NET y transforma el modo en que manejas grandes conjuntos de datos en tus aplicaciones.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

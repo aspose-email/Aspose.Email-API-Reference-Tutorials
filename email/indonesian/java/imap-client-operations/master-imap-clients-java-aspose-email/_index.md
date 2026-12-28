@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Klien IMAP di Java dengan Aspose.Email
 
 ## Perkenalan
@@ -206,11 +201,3 @@ Siap membawa otomatisasi email Java Anda ke tingkat berikutnya? Mulailah menerap
 
 3. **Dapatkah saya menggunakan pengaturan ini untuk akun Gmail?**
    Ya, tetapi pastikan Anda mengaktifkan 'Izinkan aplikasi yang kurang aman' di pengaturan akun Google Anda atau gunakan autentikasi OAuth 2.0.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

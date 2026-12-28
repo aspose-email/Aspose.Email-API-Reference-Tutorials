@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να συνδέσετε και να ανακτήσετε δυνατότητες διακομιστή POP3 χρησιμοποιώντας το Aspose.Email για .NET σε C#
 
 ## Εισαγωγή
@@ -82,11 +77,3 @@ using Aspose.Email.Clients.Pop3;
 // Δημιουργήστε μια παρουσία της κλάσης Pop3Client
 Pop3Client client = new Pop3Client("pop.gmail.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

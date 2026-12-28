@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come recuperare le funzionalità del server SMTP utilizzando Aspose.Email per .NET: una guida passo passo
 
 ## Introduzione
@@ -187,11 +182,3 @@ Pronti a migliorare la vostra applicazione? Provate a implementare questa soluzi
 - **Documentazione**: Esplora guide complete e riferimenti API su [Documentazione di Aspose.Email](https://reference.aspose.com/email/net/).
 - **Scarica Aspose.Email per .NET**: Accedi all'ultima versione da [Pagina delle versioni](https://releases.aspose.com/email/net/).
 - **Acquista una licenza**: Ottieni la tua licenza tramite il [Portale di acquisto Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

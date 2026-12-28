@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email .NET：使用自定义异常实现 EWS 恢复
 
 ## 介绍
@@ -198,11 +193,3 @@ catch (CustomAbortRestoreException)
    - 使用 NuGet 包管理器或 .NET CLI 将包添加到您的项目。
 3. **我可以将 Aspose.Email 与旧版本的 .NET Framework 一起使用吗？**
    - 是的，但请检查库的文档以确保兼容性。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

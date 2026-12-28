@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Google OAuth Kimlik Doğrulamasında Ustalaşma ve Aspose.Email for .NET ile Gmail Takvimlerini Yönetme
 
 ## giriiş
@@ -176,11 +171,3 @@ Sırada ne var? Daha fazla özelliği keşfedin [Aspose belgeleri](https://refer
 - **Destek**: [Aspose E-posta Forumu](https://forum.aspose.com/c/email/10)
 
 Bu bilgiyle artık projelerinizde Aspose.Email for .NET'i tam potansiyeliyle kullanmak için donanımlısınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

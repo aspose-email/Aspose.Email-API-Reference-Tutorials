@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Vytvářejte šablony Outlooku pomocí Aspose.Email pro .NET
 
 Efektivní správa šablon e-mailů může ušetřit čas a udržet konzistenci v komunikaci. Automatizujte proces vytváření a úpravy šablon e-mailů v Outlooku pomocí Aspose.Email pro .NET.
@@ -151,11 +146,3 @@ Prozkoumejte dále integrací těchto funkcí do větších aplikací nebo autom
 - [Bezplatná zkušební verze](https://releases.aspose.com/email/net/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

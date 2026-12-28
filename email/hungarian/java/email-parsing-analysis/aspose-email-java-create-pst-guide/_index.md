@@ -69,11 +69,6 @@ url: /hu/java/email-parsing-analysis/aspose-email-java-create-pst-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az e‑mailkezelés elsajátítása az Aspose.Email for Java segítségével
 
 Ha **how to create pst** fájlokat szeretnél programozottan létrehozni, jó helyen jársz. Ebben az útmutatóban lépésről lépésre végigvezetünk a Unicode PST fájl generálásának, a szabványos Outlook mappák hozzáadásának, az üzenetek importálásának és a kis‑ és nagybetűket figyelmen kívül hagyó keresések végrehajtásának folyamatán – mindezt az Aspose.Email for Java használatával. A végére egy újrahasználható kódmintát kapsz, amely egy néhány e‑mailtől több gigabájtos archívumokig skálázható.
@@ -309,12 +304,3 @@ A: Az Aspose dedikált támogatási fórumot, részletes dokumentációt és e�
 - [How to Create and Manage Outlook PST Files Using Aspose.Email for Java](/email/java/outlook-pst-ost-operations/aspose-email-java-manage-pst-files/)
 - [Manipulate PST Files Using Aspose.Email for Java: A Comprehensive Guide](/email/java/outlook-pst-ost-operations/manipulate-pst-files-aspose-email-java/)
 - [Extract Email Attachments Java - Using Aspose.Email for PST Files – A Step‑by‑Step Guide](/email/java/attachments-handling/extract-email-attachments-pst-aspose-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

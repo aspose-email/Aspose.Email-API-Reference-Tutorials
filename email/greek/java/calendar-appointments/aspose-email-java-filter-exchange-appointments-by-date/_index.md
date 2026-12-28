@@ -67,11 +67,6 @@ url: /el/java/calendar-appointments/aspose-email-java-filter-exchange-appointmen
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία ερωτήματος Exchange Java – Φιλτράρισμα Ραντεβού κατά Ημερομηνία
 
 Η αποτελεσματική διαχείριση ραντεβού είναι κρίσιμη στο σημερινό επιχειρηματικό περιβάλλον, όπου ο αποδοτικός προγραμματισμός ενισχύει την παραγωγικότητα του οργανισμού. Με την **προσθήκη της εξάρτησης Aspose.Email Maven** και **δημιουργώντας ένα exchange query java** που φιλτράρει ραντεβού από έναν διακομιστή Exchange βάσει συγκεκριμένων χρονικών διαστημάτων, μπορείτε να βελτιώσετε τις λειτουργίες και να ενισχύσετε τη διαχείριση του χρόνου. Αυτό το σεμινάριο σας καθοδηγεί σε όλη τη διαδικασία, από τη ρύθμιση του περιβάλλοντος μέχρι την εκτέλεση του ερωτήματος, και σας δείχνει πώς να **ανακτήσετε γεγονότα ημερολογίου Exchange** αξιόπιστα.
@@ -272,11 +267,3 @@ Appointment[] appointments = client.listAppointments(query);
 - [Οδηγός Σύνδεσης Ημερολογίου Exchange με Aspose.Email για Java | Ενσωμάτωση Διακομιστή Exchange](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Καλές Πρακτικές Σελιδοποίησης Java – Υλοποίηση Σελιδοποιημένων Ραντεβού Χρησιμοποιώντας Aspose.Email για Διακομιστές Exchange](/email/java/calendar-appointments/java-aspose-email-paginated-appointments/)
 - [Διαχείριση Ραντεβού Exchange με Aspose.Email για Java: Αναλυτικός Οδηγός](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

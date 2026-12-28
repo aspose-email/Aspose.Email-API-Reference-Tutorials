@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 设置安全的 IMAP 客户端
 
 ## 介绍
@@ -185,11 +180,3 @@ for (int i = 0; i < 20; i++) {
 ## 资源
 如需进一步帮助和更详细的信息：
 - **文档**： [Aspose.Email Java 文档](https://reference.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

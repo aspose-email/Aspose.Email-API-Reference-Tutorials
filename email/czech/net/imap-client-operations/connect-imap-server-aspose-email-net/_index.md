@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Připojení k serveru IMAP pomocí Aspose.Email pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -162,11 +157,3 @@ Dále zkuste tyto koncepty implementovat v projektu a prozkoumejte další zdroj
 - **Podpora:** [E-mailové fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Využitím těchto zdrojů si můžete dále prohloubit znalosti a rozšířit své schopnosti v oblasti Aspose.Email pro .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

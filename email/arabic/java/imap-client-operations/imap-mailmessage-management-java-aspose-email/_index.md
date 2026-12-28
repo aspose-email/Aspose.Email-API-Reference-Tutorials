@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دليل شامل لإدارة رسائل البريد الإلكتروني IMAP في Java باستخدام Aspose.Email
 
 في البيئة الرقمية الحالية، تُعدّ إدارة رسائل البريد الإلكتروني بكفاءة من خلال البرمجة أمرًا بالغ الأهمية للمطورين والشركات على حد سواء. تتطلب أتمتة سير عمل البريد الإلكتروني أو دمج وظائفه في التطبيقات أدوات فعّالة. يُقدّم هذا الدليل شرحًا وافيًا لاستخدام Aspose.Email في Java لإنشاء مجلدات IMAP وإدارتها والتفاعل معها.
@@ -216,11 +211,3 @@ for (ImapMessageInfo inf : messageInfos) {
    - تنفيذ معالجة الدفعات وتحسين إعادة استخدام الاتصال.
 5. **هل Aspose.Email مناسب لتطبيقات المؤسسات؟**
    - نعم، تم تصميمه لتلبية احتياجات العمل ويدعم العديد من الميزات المتقدمة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

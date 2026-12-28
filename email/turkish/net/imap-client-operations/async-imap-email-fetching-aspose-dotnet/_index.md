@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET ile Async IMAP E-posta Alma: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -206,11 +201,3 @@ C: Kesin bir sınır olmamakla birlikte, iş parçacığı kullanımını sunucu
 - **İndirmek**: [Aspose E-posta Bültenleri](https://releases.aspose.com/email/net/)
 - **Lisans Satın Al**: [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: [Aspose Ücretsiz Denemeler](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

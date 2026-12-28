@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la gestion des tâches MAPI en Java avec Aspose.Email
 
 Une gestion efficace des tâches est essentielle à la productivité et à l'organisation. Avec les bons outils, vous pouvez simplifier ce processus en toute simplicité. Dans ce guide complet, nous expliquons comment créer, enregistrer, lire et manipuler des tâches MAPI de type Microsoft Outlook avec Aspose.Email pour Java. Grâce à Aspose.Email, vous pouvez automatiser facilement la gestion des tâches dans vos applications. Que vous soyez un développeur expérimenté ou débutant, ce guide vous permettra d'acquérir les compétences nécessaires pour maîtriser la gestion des tâches MAPI.
@@ -232,11 +227,3 @@ In this guide, you've learned how to set up Aspose.Email for Java, create and sa
 - Explore more features of Aspose.Email for Java.
 - Experiment with different task configurations to suit your needs.
 - Share your knowledge by writing about your experiences or creating tutorials.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

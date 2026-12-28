@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail-kezelés elsajátítása .NET-ben az Aspose.Email segítségével: Átfogó ImapClient útmutató
 
 ## Bevezetés
@@ -163,11 +158,3 @@ Az Aspose átfogó dokumentációt és közösségi fórumot kínál a hibaelhá
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)
 - **Letöltés**: [Aspose.Email kiadások](https://releases.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

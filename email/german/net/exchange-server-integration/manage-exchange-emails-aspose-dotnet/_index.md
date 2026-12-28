@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange-E-Mail-Verwaltung mit Aspose.Email für .NET meistern: EWS-Integrationshandbuch
 
 Die Verwaltung von E-Mails in einer Exchange-Umgebung kann eine Herausforderung sein, insbesondere wenn nahtlose Integration und Automatisierung erforderlich sind. Egal, ob Sie Entwickler sind, der die E-Mail-Verarbeitung optimieren möchte, oder IT-Experte, der Unternehmenslösungen verwaltet – eine effiziente Verbindung zu einem Exchange-Server ist entscheidend. Diese Anleitung führt Sie durch die Verwendung von Aspose.Email für .NET zur Verwaltung von E-Mails über das Exchange Web Services (EWS)-Protokoll.
@@ -171,11 +166,3 @@ Sind Sie bereit, Ihre neuen Fähigkeiten in die Tat umzusetzen? Versuchen Sie, d
 - [Support-Forum](https://forum.aspose.com/c/email/10)
 
 Mit diesem umfassenden Leitfaden sind Sie bestens gerüstet, um mit Aspose.Email für .NET E-Mails in Ihrer Exchange-Umgebung zu verbinden und zu verwalten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Définir l'encodage de texte par défaut avec Aspose.Email dans .NET : votre guide complet
 
 ## Introduction
@@ -180,11 +175,3 @@ Assurez-vous que l'encodage sélectionné prend en charge tous les caractères d
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 
 En suivant ce guide, vous serez désormais bien équipé pour implémenter et optimiser l'encodage de texte dans vos applications de messagerie avec Aspose.Email pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

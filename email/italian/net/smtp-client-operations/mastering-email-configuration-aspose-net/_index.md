@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Email per .NET: configura le proprietà della posta elettronica senza sforzo
 
 ## Introduzione
@@ -213,11 +208,3 @@ Puoi impostare la priorità dell'email assegnando `MailPriority.High`, `MailPrio
 
 ### Posso configurare le notifiche di recapito per le email?
 Sì, puoi abilitare le opzioni di notifica di consegna come `OnSuccess` E `OnError` utilizzando il `DeliveryNotificationOptions` proprietà.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

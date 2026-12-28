@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här bevarar du inbäddade meddelandeformat när du laddar e-postmeddelanden i .NET med Aspose.Email
 
 ## Introduktion
@@ -145,11 +140,3 @@ Redo att dyka djupare? Implementera den här lösningen i dina projekt och utfor
 - **Gratis provperiod**Testa Aspose.Email med en gratis provperiod genom att ladda ner det [här](https://releases.aspose.com/email/net/).
 - **Tillfällig licens**Begär en tillfällig licens för att utforska alla funktioner [här](https://purchase.aspose.com/temporary-license/).
 - **Stöd**Vid frågor eller problem, besök [supportforum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

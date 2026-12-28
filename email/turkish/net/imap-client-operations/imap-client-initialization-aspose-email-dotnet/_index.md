@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET ile IMAP İstemci Başlatma ve Yapılandırmasında Uzmanlaşma
 
 ## giriiş
@@ -35,7 +30,6 @@ Bu eğitimi etkili bir şekilde takip edebilmek için birkaç şeyin yerinde old
 - Çalışan bir IMAP sunucusu örneği (örneğin Gmail, Outlook).
 - Aspose.Email ile kullanacağınız e-posta hesabına ait doğru erişim bilgileri.
   
-
 ### Bilgi Önkoşulları
 - C# ve .NET programlamanın temel bilgisi.
 - Özellikle IMAP olmak üzere e-posta protokollerine aşinalık.
@@ -158,11 +152,3 @@ C5: Yaygın kullanım alanları arasında e-posta filtreleme, otomatik yanıtlar
 - **Ücretsiz Deneme**: [Ücretsiz Denemeye Başlayın](https://releases.aspose.com/email/net/)
 - **Geçici Lisans**: [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

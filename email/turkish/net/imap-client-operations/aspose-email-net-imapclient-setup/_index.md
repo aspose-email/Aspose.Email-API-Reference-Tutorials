@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile ImapClient Nasıl Yapılandırılır: Adım Adım Kılavuz
 
 ## giriiş
@@ -185,11 +180,3 @@ Daha fazlasını keşfedin [Aspose'un Ücretsiz Denemesi](https://releases.aspos
 - **Ücretsiz Deneme**: Yolculuğunuza ücretsiz denemeyle başlayın [Aspose Ücretsiz Denemeler](https://releases.aspose.com/email/net/)
 
 Bu adımları uygulamak, Aspose.Email kullanarak .NET uygulamalarında e-postaları yönetmek için sağlam bir temel sağlayacaktır. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إزالة الموارد المرتبطة من نص رسالة البريد الإلكتروني باستخدام Aspose.Email .NET
 
 ## مقدمة
@@ -34,7 +29,6 @@
 ### المكتبات والإصدارات المطلوبة
 - **Aspose.Email لـ .NET**:يوصى باستخدام الإصدار 21.11 أو الإصدار الأحدث.
   
-
 ### متطلبات إعداد البيئة
 - بيئة تطوير مع تثبيت .NET (على سبيل المثال، Visual Studio).
 - المعرفة الأساسية ببرمجة C#.
@@ -146,11 +140,3 @@ foreach (var attachment in mailMessage.Attachments)
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 نأمل أن يكون هذا البرنامج التعليمي مفيدًا. لا تتردد في الاطلاع على الموارد والوثائق لمزيد من الإرشادات التفصيلية حول استخدام Aspose.Email مع .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

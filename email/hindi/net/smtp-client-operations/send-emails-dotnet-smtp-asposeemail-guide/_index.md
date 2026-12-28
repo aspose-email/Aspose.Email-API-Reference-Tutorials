@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # व्यापक गाइड: Aspose.Email का उपयोग करके .NET में प्रोग्रामेटिक रूप से ईमेल भेजें
 
 ## परिचय
@@ -163,11 +158,3 @@ A5: बिल्कुल! Aspose.Email विभिन्न अनुप्र
 - **सहयता मंच**: [Aspose ईमेल समर्थन](https://forum.aspose.com/c/email/10)
 
 इस गाइड के साथ, आप Aspose.Email का उपयोग करके .NET अनुप्रयोगों में ईमेल कार्यक्षमताओं में महारत हासिल करने के अपने रास्ते पर हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

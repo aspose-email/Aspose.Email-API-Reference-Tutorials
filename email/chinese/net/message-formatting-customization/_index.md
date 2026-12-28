@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java 电子邮件格式和自定义教程
 
 使用我们详细的 Aspose.Email Java 教程，掌握电子邮件内容格式化。这些分步指南演示了如何创建格式丰富的 HTML 电子邮件、设置替代文本内容、操作电子邮件标题以及自定义邮件外观。每个教程都包含 Java 代码示例、实现说明和最佳实践，帮助您构建应用程序，生成具有适当格式和自定义功能的专业外观电子邮件。
@@ -69,11 +64,3 @@ Aspose.Email Net 代码教程
 - [Aspose.Email论坛](https://forum.aspose.com/c/email)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

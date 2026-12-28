@@ -69,11 +69,6 @@ url: /th/java/calendar-appointments/master-appointment-management-aspose-email-j
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การจัดการนัดหมายขั้นสูงด้วย Aspose.Email Java: คู่มือครบวงจรสำหรับการรวม API ของ EWS
 
 ## บทนำ
@@ -240,12 +235,3 @@ A: แน่นอน – ถูกออกแบบมาสำหรับส
 - [สร้างปฏิทิน Exchange ด้วย Java และ Aspose.Email – คู่มือครบวงจร](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
 - [เชี่ยวชาญการสร้างและบันทึกรายการปฏิทินด้วย Aspose.Email สำหรับ Java](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [สร้างคำเชิญการแชร์ปฏิทินด้วย Aspose.Email สำหรับ Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

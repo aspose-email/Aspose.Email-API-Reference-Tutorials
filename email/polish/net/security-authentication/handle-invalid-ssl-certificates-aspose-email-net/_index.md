@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ominąć nieprawidłowe certyfikaty SSL w .NET za pomocą Aspose.Email
 
 ## Wstęp
@@ -164,11 +159,3 @@ Gotowy, aby to wdrożyć? Przejdź do sekcji zasobów poniżej i zacznij wdraża
 - **Wsparcie:** [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
 
 Wdrożenie tego rozwiązania wraz z Aspose.Email dla .NET może znacznie usprawnić proces tworzenia oprogramowania, umożliwiając skupienie się na tworzeniu niezawodnych aplikacji bez przerw w dostępie do certyfikatu SSL.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

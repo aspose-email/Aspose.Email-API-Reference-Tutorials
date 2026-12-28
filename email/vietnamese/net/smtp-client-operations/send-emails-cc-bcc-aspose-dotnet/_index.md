@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách gửi email với CC/BCC bằng Aspose.Email cho .NET
 
 Trong thế giới kết nối ngày nay, việc quản lý hiệu quả giao tiếp qua email là rất quan trọng. Cho dù đó là điều phối một dự án hay phân phối bản tin, email cần phải tiếp cận nhiều người nhận một cách liền mạch. Với sức mạnh của Aspose.Email for .NET, bạn có thể hợp lý hóa quy trình này bằng cách gửi tin nhắn được cá nhân hóa với các tùy chọn CC và BCC, đảm bảo email của bạn được gửi một cách an toàn và đáng tin cậy. Hướng dẫn này sẽ hướng dẫn bạn thiết lập tin nhắn email và cấu hình máy khách SMTP bằng Aspose.Email for .NET.
@@ -179,11 +174,3 @@ A: Hãy cân nhắc việc gửi hàng loạt email và đảm bảo xử lý l�
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
 
 Bây giờ, đến lượt bạn triển khai giải pháp này và khám phá khả năng to lớn của Aspose.Email cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

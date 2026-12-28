@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して毎年の定期タスクを自動化する
 
 年間タスクを自動化することで、時間を節約し、期限の遅れを防ぐことができます。このチュートリアルでは、Aspose.Email for .NET を使用して年間の定期タスクを設定する方法を学びます。
@@ -169,11 +164,3 @@ Aspose.Email のさらなる機能を調べたり、生産性を向上させる�
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 この包括的なガイドは、Aspose.Email for .NET を使って年間の定期タスクを効率的に設定するのに役立ちます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

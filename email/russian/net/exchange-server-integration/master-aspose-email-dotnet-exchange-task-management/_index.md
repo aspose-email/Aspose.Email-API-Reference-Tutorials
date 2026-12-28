@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Email .NET: легкое подключение и управление задачами Exchange
 
 ## Введение
@@ -227,11 +222,3 @@ public class DeleteExchangeTask {
 - Отслеживайте задержку сети и нагрузку на сервер для оптимизации времени отклика.
 
 Внедрите эти практики, чтобы повысить масштабируемость и надежность ваших решений по управлению задачами.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ quyền truy cập tin nhắn NSF với Aspose.Email cho .NET
 
 Bạn có đang gặp khó khăn trong việc truy cập hoặc quản lý các tệp Novell GroupWise (NSF) không? Cho dù đó là di chuyển dữ liệu, sao lưu hay tích hợp hệ thống, việc truy cập các tệp này có thể là một nhiệm vụ khó khăn nếu không có đúng công cụ. Hướng dẫn toàn diện này giới thiệu một giải pháp hiệu quả bằng cách sử dụng **Aspose.Email cho .NET**—một thư viện mạnh mẽ giúp đơn giản hóa việc làm việc với nhiều định dạng email khác nhau, bao gồm cả tệp NSF.
@@ -156,11 +151,3 @@ Bây giờ bạn đã có nền tảng vững chắc để truy cập và quản
 - [Truy cập dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Yêu cầu cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

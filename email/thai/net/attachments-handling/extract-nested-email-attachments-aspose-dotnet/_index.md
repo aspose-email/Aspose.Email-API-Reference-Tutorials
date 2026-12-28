@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแยกไฟล์แนบอีเมลที่ซ้อนกันโดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -188,11 +183,3 @@ mailMessage.Save(outputDir + "NestedMailMessageAttachments_out.eml");
 
 5. **มีข้อจำกัดเกี่ยวกับขนาดของอีเมลที่ฉันสามารถประมวลผลด้วยวิธีนี้หรือไม่**
    - แม้ว่า Aspose.Email จะมีความแข็งแกร่ง แต่อีเมลขนาดใหญ่จำนวนมากอาจต้องใช้กลยุทธ์การจัดการหน่วยความจำเพิ่มเติม
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

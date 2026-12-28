@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تشكيل تنسيق TNEF من MSG باستخدام C#
-
 
 ##  مقدمة إلى تنسيق TNEF وملفات MSG
 
@@ -110,11 +103,3 @@ catch (Exception ex)
 ### أين يمكنني معرفة المزيد عن Aspose.Email لـ .NET؟
 
 يمكنك العثور على وثائق وموارد مفصلة لـ Aspose.Email لـ .NET على [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/)ستساعدك هذه الوثائق في استكشاف ميزات وقدرات المكتبة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

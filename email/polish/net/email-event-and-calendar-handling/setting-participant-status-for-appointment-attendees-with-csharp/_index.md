@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ustawianie statusu uczestnika dla uczestników spotkania za pomocą języka C#
-
 
 ## Wprowadzenie do Aspose.Email dla .NET
 
@@ -117,11 +110,3 @@ Tak, możesz łatwo zintegrować funkcjonalność omówioną w tym przewodniku z
 ### Gdzie mogę znaleźć więcej dokumentacji i materiałów?
 
 Bardziej szczegółową dokumentację i zasoby można znaleźć w dokumentacji Aspose.Email dla platformy .NET: [Dokumentacja Aspose.Email dla .NET](https://reference.aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So erstellen und verwalten Sie Exchange-Ordner mit Aspose.Email für Java
 
 ### Einführung
@@ -171,11 +166,3 @@ In diesem Tutorial haben Sie gelernt, wie Sie Aspose.Email für Java nutzen, um 
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Dieser umfassende Leitfaden vermittelt Ihnen die notwendigen Tools und Kenntnisse, um Exchange-Ordner mit Aspose.Email für Java effizient zu verwalten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# kullanarak EML'yi MSG Formatına Dönüştürme
-
 
 ## giriiş
 
@@ -92,11 +85,3 @@ Evet, sağlanan kod EML'yi MSG formatına dönüştürürken ekleri koruyor.
 ### Aspose.Email kullanarak MSG çıktı formatını özelleştirebilir miyim?
 
 Elbette, Aspose.Email for .NET, ihtiyaçlarınıza göre çıktı MSG formatını özelleştirmek için çeşitli seçenekler sunar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

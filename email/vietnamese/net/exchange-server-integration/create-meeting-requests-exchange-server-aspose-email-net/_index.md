@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và gửi yêu cầu họp qua Exchange Server bằng Aspose.Email cho .NET
 
 Trong môi trường kinh doanh phát triển nhanh như hiện nay, giao tiếp hiệu quả là rất quan trọng. Quản lý các cuộc họp thông qua máy chủ Exchange có thể hợp lý hóa quy trình làm việc của bạn đáng kể. Hướng dẫn này sẽ hướng dẫn bạn cách kết nối với máy chủ Exchange bằng giao thức WebDAV và tạo/gửi yêu cầu họp bằng Aspose.Email cho .NET.
@@ -208,11 +203,3 @@ Chúng tôi khuyến khích bạn thử triển khai giải pháp này vào các
 - [Ủng hộ](https://forum.aspose.com/c/email/10)
 
 Với các tài nguyên này, bạn có thể khám phá thêm và triển khai các khả năng của Aspose.Email vào các dự án của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

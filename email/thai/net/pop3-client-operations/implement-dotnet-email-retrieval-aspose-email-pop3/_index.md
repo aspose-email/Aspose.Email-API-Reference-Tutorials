@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการใช้การเรียกค้นอีเมล .NET โดยใช้ Aspose.Email และโปรโตคอล POP3
 
 ## การแนะนำ
@@ -152,11 +147,3 @@ A5: ใช้รหัสผ่านที่ปลอดภัย การเ
 - **ฟอรั่มสนับสนุน**- [การสนับสนุน Aspose](https://forum.aspose.com/c/email/10)
 
 เริ่มใช้งานโซลูชันการค้นหาอีเมลของคุณวันนี้ และใช้ประโยชน์จาก Aspose.Email ในโครงการ .NET ของคุณอย่างเต็มประสิทธิภาพ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

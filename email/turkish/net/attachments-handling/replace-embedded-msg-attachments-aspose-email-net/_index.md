@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET için Aspose.Email Kullanarak Gömülü MSG Ekleri Nasıl Değiştirilir
 
 ## giriiş
@@ -168,11 +163,3 @@ Bu çözümü uygulamaya hazır mısınız? Kaynaklar bölümümüze gidin ve de
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Aspose.Email ile .NET'te e-posta işleme konusunda uzmanlaşma yolculuğunuza çıkın ve uygulama geliştirme becerilerinizi bir üst seviyeye taşıyın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

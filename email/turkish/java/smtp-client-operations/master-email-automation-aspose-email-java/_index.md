@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-posta Otomasyonunda Ustalaşma: Java için Aspose.Email ile Exchange Gelen Kutusu Kuralları Oluşturma ve Yönetme
 
 Günümüzün hızlı dijital ortamında, üretkenliği sürdürmek için e-postaları etkin bir şekilde yönetmek esastır. Gelen mesajların belirli ölçütlere göre sıralanmasını otomatikleştirmek zamandan tasarruf sağlayabilir ve önemli iletişimleri kaçırma riskini azaltabilir. Bu eğitim, Exchange sunucusuna bağlanmak ve gelen kutusu kurallarını etkin bir şekilde yönetmek için Aspose.Email for Java'yı kullanma konusunda size rehberlik edecektir.
@@ -201,12 +196,3 @@ C5: Sorun giderme için anlamlı hata mesajları sağlayarak, başarısız olabi
 - **Satın almak:** Lisans alma hakkında daha fazla bilgi edinin [satın alma sayfası](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme:** Ücretsiz deneme sürümüyle özellikleri test edin [Aspose'un sürüm sayfası](https://releases.aspose.com/email/java/).
 - **Geçici Lisans:** Aspose'dan tüm özelliklere erişim için geçici bir lisans edinin.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

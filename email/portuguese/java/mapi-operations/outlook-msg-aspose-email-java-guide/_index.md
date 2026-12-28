@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como carregar e analisar arquivos MSG do Outlook usando Aspose.Email para Java
 
 ## Introdução
@@ -179,11 +174,3 @@ Pronto para começar? Experimente implementar esta solução no seu próximo pro
 - **Teste grátis**: [Experimente o Aspose.Email](https://releases.aspose.com/email/java/)
 - **Licença Temporária**: [Solicite aqui](https://purchase.aspose.com/temporary-license/)
 - **Fórum de Suporte**: [Participe da discussão](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

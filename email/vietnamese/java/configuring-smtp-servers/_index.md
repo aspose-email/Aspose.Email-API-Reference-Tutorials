@@ -69,10 +69,6 @@ url: /vi/java/configuring-smtp-servers/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách gửi email java với cấu hình máy chủ SMTP Aspose.Email
 
 Gửi email từ một ứng dụng Java trước đây đòi hỏi phải xử lý socket cấp thấp, mã xác thực tùy chỉnh và rất nhiều thử nghiệm và lỗi. **Aspose.Email for Java** loại bỏ rào cản đó. Trong hướng dẫn này bạn sẽ học **cách gửi email java** bằng cách cấu hình máy chủ SMTP, bật TLS/STARTTLS và áp dụng các thực tiễn tốt nhất cho email hàng loạt. Cho dù bạn đang xây dựng các cảnh báo giao dịch, chiến dịch bản tin, hoặc thông báo giám sát hệ thống, một cấu hình SMTP vững chắc là nền tảng cho việc gửi tin đáng tin cậy.
@@ -178,17 +174,8 @@ A: The library imposes no inherent size limit; you must respect the maximum mess
 **Tested With:** Aspose.Email for Java 24.12  
 **Author:** Aspose  
 
-
 ## Related Tutorials
 
 - [Send Email Java - Choose the Right SMTP Server with Aspose.Email](/email/java/configuring-smtp-servers/choosing-the-right-smtp-server/)
 - [How to Set Up an SMTP Client with Aspose.Email for Java: Step‑By‑Step Guide](/email/java/smtp-client-operations/aspose-email-java-smtp-client-setup/)
 - [Mastering Aspose.Email Java: Set Custom Email Headers and Send Emails Using SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

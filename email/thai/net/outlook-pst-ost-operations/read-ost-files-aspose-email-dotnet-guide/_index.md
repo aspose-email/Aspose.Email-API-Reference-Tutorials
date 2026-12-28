@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีอ่านไฟล์ OST โดยใช้ Aspose.Email สำหรับ .NET: คู่มือสำหรับนักพัฒนาที่ครอบคลุม
 
 ## การแนะนำ
@@ -164,11 +159,3 @@ task<PersonalStorage> personalStorage = PersonalStorage.FromFileAsync(dataDir + 
 - **สนับสนุน:** [ฟอรั่มอีเมล์ Aspose](https://forum.aspose.com/c/email/10)
 
 คู่มือนี้ควรช่วยให้คุณมีความรู้ที่จำเป็นในการเริ่มใช้งานไฟล์ OST โดยใช้ Aspose.Email สำหรับ .NET ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

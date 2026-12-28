@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κύρια διαχείριση email σε .NET: Εισαγωγή αρχείων EML και ρύθμιση παραμέτρων SMTP με το Aspose.Email
 
 ## Εισαγωγή
@@ -161,11 +156,3 @@ A5: Απολύτως. Το `MailMessage` Η κλάση παρέχει μεθόδ
 - **Υποστήριξη**: [Φόρουμ ηλεκτρονικού ταχυδρομείου Aspose](https://forum.aspose.com/c/email/10)
 
 Αυτός ο οδηγός παρέχει όλα τα εργαλεία και τις πληροφορίες που χρειάζεστε για να ξεκινήσετε τη διαχείριση αρχείων email και τη ρύθμιση παραμέτρων SMTP clients χρησιμοποιώντας το Aspose.Email για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

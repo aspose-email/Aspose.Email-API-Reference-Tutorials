@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เทคนิค C# - แปลงเนื้อหา HTML เป็นข้อความธรรมดา
-
 
 ในยุคดิจิทัลทุกวันนี้ การสื่อสารผ่านอีเมลมีบทบาทสำคัญในชีวิตส่วนตัวและการทำงานของเรา อีเมลมักมีเนื้อหาในรูปแบบ HTML เพื่อการนำเสนอที่ดีขึ้น อย่างไรก็ตาม มีบางสถานการณ์ที่คุณอาจต้องแยกข้อความธรรมดาจากเนื้อหา HTML ของอีเมล บทความนี้จะแนะนำคุณตลอดกระบวนการในการบรรลุภารกิจนี้อย่างมีประสิทธิภาพโดยใช้ C#, Aspose.Email และ Aspose.Words สำหรับ .NET
 
@@ -83,11 +76,3 @@ A4: ใช่ Aspose.Email มีความสามารถมากมา�
 A5: คุณสามารถสำรวจเอกสารและทรัพยากร API บนเว็บไซต์ Aspose ได้ที่ [https://reference.aspose.com/อีเมล/เน็ต/](https://reference.aspose.com/email/net/) และ [ภาษาไทย: https://reference.aspose.com/words/net/](https://reference-aspose.com/words/net/).
 
 ตอนนี้คุณได้เรียนรู้ศิลปะในการแปลงเนื้อหาอีเมล HTML เป็นข้อความธรรมดาแล้ว คุณจึงสามารถปรับปรุงความสามารถในการประมวลผลอีเมลด้วย C# ได้ ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

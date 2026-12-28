@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # รักษาไฟล์แนบ TNEF โดยใช้ Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 คุณกำลังเผชิญกับความท้าทายในการรักษาความสมบูรณ์ของไฟล์แนบ TNEF ระหว่างการแปลงอีเมลหรือไม่ นักพัฒนาหลายคนประสบปัญหาเกี่ยวกับไฟล์ที่เสียหายหรือไม่สมบูรณ์เนื่องจากสูญเสียขอบเขตเดิม คู่มือนี้จะแสดงวิธีใช้ Aspose.Email สำหรับ .NET เพื่อรักษาขอบเขตไฟล์แนบที่สำคัญเหล่านี้ได้อย่างราบรื่น
@@ -147,11 +142,3 @@ message.Save(emlFilePath, Aspose.Email.SaveOptions.DefaultEml);
 - **สนับสนุน**- [ฟอรั่มอีเมล์ Aspose](https://forum.aspose.com/c/email/10)
 
 เราหวังว่าคู่มือนี้จะช่วยให้คุณจัดการไฟล์แนบ TNEF ในโปรเจ็กต์ .NET ของคุณได้อย่างมีประสิทธิภาพโดยใช้ Aspose.Email ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man frågar och visar användarskapade mappar i Outlook PST med hjälp av Aspose.Email för Java
 
 ## Introduktion
@@ -179,11 +174,3 @@ För att utforska Aspose.Emails möjligheter ytterligare, överväg att dyka ner
 - Gratis provperiod: [Ladda ner testversionen](https://releases.aspose.com/email/java/)
 
 Genom att följa den här guiden kan du utnyttja kraften i Aspose.Email för Java för att hantera dina Outlook PST-filer mer effektivt!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

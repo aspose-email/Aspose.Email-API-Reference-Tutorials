@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# Rehberi - E-posta Başlıklarını Çıkarma
-
 
 C# kullanarak e-posta başlıklarını nasıl çıkaracağınızı hiç merak ettiniz mi? E-posta başlıkları gönderen, alıcı, konu ve diğer çeşitli ayrıntılar hakkında değerli bilgiler içerir. Bu kılavuzda, güçlü Aspose.Email for .NET kitaplığını kullanarak e-posta başlıklarını çıkarma sürecini adım adım anlatacağız. Bu kitaplık, .NET uygulamalarınızda e-postalarla çalışmak için kapsamlı bir özellik seti sunar.
 
@@ -171,11 +164,3 @@ if (subject.Contains("urgent"))
 ### Aspose.Email dokümantasyonuna nereden ulaşabilirim ve kütüphaneyi nereden indirebilirim?
 
 Belgeleri şu adreste bulabilirsiniz: [https://reference.aspose.com/e-posta/net/](https://reference.aspose.com/email/net/)Kütüphaneyi indirmek için şu adresi ziyaret edin: [https://releases.aspose.com/e-posta/net/](https://releases.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

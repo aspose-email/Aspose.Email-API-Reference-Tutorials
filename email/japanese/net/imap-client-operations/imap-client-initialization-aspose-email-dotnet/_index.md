@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET を使用した IMAP クライアントの初期化と構成の習得
 
 ## 導入
@@ -35,7 +30,6 @@
 - 実行中の IMAP サーバーインスタンス (Gmail、Outlook など)。
 - Aspose.Email で使用する電子メール アカウントの適切なアクセス資格情報。
   
-
 ### 知識の前提条件
 - C# および .NET プログラミングの基本的な理解。
 - 電子メール プロトコル、特に IMAP に関する知識。
@@ -158,11 +152,3 @@ A5: 一般的な用途としては、電子メールのフィルタリング、�
 - **無料トライアル**： [無料トライアルを始める](https://releases.aspose.com/email/net/)
 - **一時ライセンス**： [一時ライセンスの申請](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

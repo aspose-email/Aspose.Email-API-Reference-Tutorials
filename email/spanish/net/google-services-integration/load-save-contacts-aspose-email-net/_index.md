@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cargue y guarde contactos de forma eficiente con Aspose.Email .NET
 
 ## Introducción
@@ -159,11 +154,3 @@ Como próximos pasos, considere explorar más funciones de Aspose.Email o integr
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
 
 ¡Comience a explorar las sólidas funciones de Aspose.Email para .NET y vea cómo puede transformar sus procesos de gestión de contactos!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

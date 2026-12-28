@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET için Aspose.Email Kullanarak MAPI Mesajlarından Oy Sonuçlarını Çıkarma
 
 Oylama sonuçlarını doğrudan e-posta mesajlarından okuma sürecini kolaylaştırmak mı istiyorsunuz? Günümüzün dijital iletişim ortamında, yanıtları etkin bir şekilde yönetmek ve analiz etmek oyunun kurallarını değiştirebilir. Bu kapsamlı kılavuz, MAPI mesajlarından oylama bilgilerini zahmetsizce çıkarmak için Aspose.Email for .NET'i kullanma konusunda size yol gösterecektir.
@@ -140,11 +135,3 @@ Bir sonraki adım olarak, Aspose.Email'in programlı olarak e-posta oluşturma v
 - **Ücretsiz Deneme**: [Aspose E-posta Ücretsiz Deneme](https://releases.aspose.com/email/net/)
 - **Geçici Lisans**: [Geçici Lisans Başvurusu Yapın](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Topluluk Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

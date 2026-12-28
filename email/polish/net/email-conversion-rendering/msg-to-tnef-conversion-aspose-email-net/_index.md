@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konwersja MSG do TNEF przy użyciu Aspose.Email dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -151,11 +146,3 @@ tym przewodniku opisano konwersję plików MSG do TNEF przy użyciu Aspose.Email
 - **Dokumentacja:** Przeglądaj szczegółowe przewodniki na stronie [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/).
 - **Pobierać:** Pobierz najnowszą wersję z [Wydania Aspose](https://releases.aspose.com/email/net/).
 - **Zakup i wersja próbna:** Dowiedz się więcej o opcjach licencjonowania na [Zakup Aspose](https://purchase.aspose.com/buy) I [Bezpłatne wersje próbne](https://releases.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Configurando o cliente IMAP com Aspose.Email para Java: um guia completo
 
 ## Introdução
@@ -146,11 +141,3 @@ Agora você domina a configuração de um cliente IMAP usando o Aspose.Email par
 - [Apoiar](https://forum.aspose.com/c/email/10)
 
 Este guia fornece um passo a passo abrangente para configurar um cliente IMAP usando o Aspose.Email em Java, garantindo que você esteja equipado para lidar com tarefas de integração de e-mail com confiança e eficiência.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

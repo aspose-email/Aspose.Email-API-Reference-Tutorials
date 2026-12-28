@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer et enregistrer un contact VCard avec Aspose.Email pour .NET
 
 ## Introduction
@@ -208,11 +203,3 @@ Tout au long de ce tutoriel, nous avons exploré comment créer et enregistrer u
 
 5. **Que dois-je faire si je rencontre des erreurs lors de l’installation ?**
    - Assurez-vous que la bonne version de .NET est installée et qu'Aspose.Email est correctement ajouté aux dépendances de votre projet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

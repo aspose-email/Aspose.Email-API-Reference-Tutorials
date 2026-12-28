@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการตั้งค่ารูปแบบการเกิดซ้ำรายเดือนในงาน Outlook โดยใช้ Aspose.Email .NET
 
 ## การแนะนำ
@@ -193,11 +188,3 @@ public static uint CalculateOccurrences(DateTime start, DateTime endBy, string r
 - **ฟอรั่มการสนับสนุน:** [เข้าร่วมชุมชนเพื่อรับความช่วยเหลือและเคล็ดลับ](https://forum.aspose.com/c/email/10)
 
 บทช่วยสอนนี้ให้พื้นฐานที่มั่นคงสำหรับการนำรูปแบบการเกิดซ้ำรายเดือนไปใช้ในงาน Outlook โดยใช้ Aspose.Email .NET เจาะลึกเอกสารประกอบเพื่อสำรวจคุณลักษณะเพิ่มเติมและปรับปรุงความสามารถในการจัดกำหนดการของแอปพลิเคชันของคุณ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

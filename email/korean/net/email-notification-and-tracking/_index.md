@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 이메일 알림 및 추적을 통한 커뮤니케이션 강화
-
 
 ## 소개
 
@@ -35,11 +28,3 @@ Aspose.Email for .NET을 사용하여 C#에서 이메일 알림을 받는 방법
 Aspose.Email for .NET을 사용하여 C# 코드를 사용하여 이메일 읽음 확인을 요청하는 방법을 배우고, 커뮤니케이션 추적을 향상시킵니다.
 ### [C# 코드를 사용하여 이메일 문서 변환 진행 상황 추적](./tracking-email-document-conversion-progress-with-csharp-code/)
 Aspose.Email for .NET을 사용하여 이메일 알림 및 추적을 구현하는 방법을 알아보세요. 코드 예제가 포함된 단계별 가이드입니다. 지금 바로 이메일 커뮤니케이션을 강화하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java 마스터하기: Aspose.Email을 사용하여 OLM 파일 읽기 - 종합 가이드
 
 ## 소개
@@ -190,11 +185,3 @@ Aspose.Email 라이브러리의 추가 기능을 탐색하려면 해당 라이�
    - 적절한 예외 처리 및 사용을 보장하세요 `try-finally` 리소스를 효과적으로 관리하기 위한 블록입니다.
 5. **Maven에서 라이브러리 버전을 업데이트하려면 어떻게 해야 하나요?**
    - 수정하다 `<version>` 태그에 추가 `pom.xml` Aspose의 최신 사용 가능한 버전 번호가 있는 파일 [Maven 저장소](https://repository.aspose.com/webapp/#/artifacts/browse/tree/General/repo/com/aspose).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como enviar e-mails usando Aspose.Email para .NET por meio de um servidor Exchange
 
 ## Introdução
@@ -155,11 +150,3 @@ Neste tutorial, exploramos como enviar e-mails por meio de um servidor Exchange 
    - Certifique-se de que suas configurações de rede permitem conexões com a URL do servidor. Verifique se as credenciais de autenticação estão corretas.
 3. **Posso usar o Aspose.Email para .NET em um aplicativo comercial?**
    - Sim, mas certifique-se de ter uma licença apropriada da Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

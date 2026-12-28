@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládněte vytváření a správu kontaktů v Outlooku pomocí Aspose.Email pro Javu: Komplexní průvodce
 
 ## Zavedení
@@ -165,11 +160,3 @@ Jste připraveni začít? Vyzkoušejte implementovat tato řešení ve svých pr
    - Před vytvářením jakýchkoli objektů se ujistěte, že je cesta k licenčnímu souboru správná a že byla použita.
 4. **Jak mám řešit výjimky při ukládání kontaktů?**
    - Zabalte operaci ukládání do bloku try-catch pro správu `IOException` nebo jiné související výjimky.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αντικαταστήσετε τα ενσωματωμένα συνημμένα MSG χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -168,11 +163,3 @@ message.Attachments.Replace(1, "new 1");
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
 
 Ξεκινήστε το ταξίδι σας για να τελειοποιήσετε την επεξεργασία email σε .NET με το Aspose.Email και ανεβάστε τις δεξιότητές σας στην ανάπτυξη εφαρμογών στο επόμενο επίπεδο!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

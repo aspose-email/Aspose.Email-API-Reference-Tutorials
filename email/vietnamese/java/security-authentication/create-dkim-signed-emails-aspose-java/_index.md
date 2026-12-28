@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo email có chữ ký DKIM bằng Aspose.Email cho Java: Hướng dẫn toàn diện
 
 Trong thời đại kỹ thuật số ngày nay, việc đảm bảo tính xác thực của email là rất quan trọng đối với cả giao tiếp cá nhân và chuyên nghiệp. Một phương pháp hiệu quả để xác minh tính hợp pháp của email là triển khai DomainKeys Identified Mail (DKIM). Hướng dẫn toàn diện này sẽ chỉ cho bạn cách tạo và gửi email có chữ ký DKIM bằng Aspose.Email cho Java.
@@ -85,11 +80,3 @@ Việc tạo chữ ký DKIM bao gồm việc chỉ định tên miền và bộ 
 ```java
 DKIMSignatureInfo signInfo = new DKIMSignatureInfo("test\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

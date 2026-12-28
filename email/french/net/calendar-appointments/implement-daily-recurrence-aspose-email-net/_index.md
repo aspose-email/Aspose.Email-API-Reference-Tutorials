@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment implémenter des modèles de récurrence quotidienne avec Aspose.Email pour .NET
 
 ## Introduction
@@ -54,11 +49,3 @@ Install-Package Aspose.Email
 
 **Interface utilisateur du gestionnaire de packages NuGet :**
 - Ouvrez le gestionnaire de packages NuGet dans Visual Studio, recherchez « Aspose.Email\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

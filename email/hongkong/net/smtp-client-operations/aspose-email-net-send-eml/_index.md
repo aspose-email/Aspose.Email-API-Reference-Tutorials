@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 透過 EML 發送電子郵件：綜合指南
 
 ## 介紹
@@ -180,11 +175,3 @@ catch (Exception ex)
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 探索這些資源以充分利用 Aspose.Email for .NET 並增強應用程式的電子郵件功能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

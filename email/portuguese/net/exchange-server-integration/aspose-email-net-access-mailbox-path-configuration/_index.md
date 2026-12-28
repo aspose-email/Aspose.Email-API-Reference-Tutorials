@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Acessando e configurando caminhos de caixa de correio com Aspose.Email para .NET
 
 ## Introdução
@@ -164,11 +159,3 @@ Agora você aprendeu a acessar outra caixa de correio usando o EWS e a configura
 - **Fórum de suporte:** [Comunidade Aspose](https://forum.aspose.com/c/email/10)
 
 Explore estes recursos para aprofundar seu conhecimento e implementação do Aspose.Email para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

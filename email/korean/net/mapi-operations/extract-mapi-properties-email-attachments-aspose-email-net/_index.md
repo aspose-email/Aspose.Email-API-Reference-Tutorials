@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 이메일 첨부 파일에서 명명된 MAPI 속성을 추출하는 방법
 
 ## 소개
@@ -178,11 +173,3 @@ A: 체험판을 이용하실 수 있습니다. 추가 기능 및 지원을 원�
 - **지원 포럼**: [Aspose.Email 지원](https://forum.aspose.com/c/email/10)
 
 이러한 리소스를 탐색하여 Aspose.Email for .NET에 대한 이해를 심화하고 최대한 활용하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

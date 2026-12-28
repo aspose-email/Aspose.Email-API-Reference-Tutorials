@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengakses & Mengonfigurasi Jalur Kotak Surat dengan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -164,11 +159,3 @@ Anda kini telah mempelajari cara mengakses kotak surat lain menggunakan EWS dan 
 - **Forum Dukungan:** [Komunitas Aspose](https://forum.aspose.com/c/email/10)
 
 Jelajahi sumber daya ini untuk memperdalam pemahaman dan penerapan Aspose.Email untuk .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

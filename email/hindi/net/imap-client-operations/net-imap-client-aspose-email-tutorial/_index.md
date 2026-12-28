@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email का उपयोग करके .NET IMAP क्लाइंट के साथ सुरक्षित रूप से ईमेल पुनर्प्राप्त करें
 
 ## परिचय
@@ -170,11 +165,3 @@ catch (Exception ex)
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
 
 .NET के लिए Aspose.Email की शक्ति को अपनाएं और अपने अनुप्रयोगों में ईमेल संचार को संभालने के तरीके में क्रांतिकारी बदलाव लाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

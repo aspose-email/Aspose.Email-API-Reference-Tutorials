@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guide complet pour vérifier la protection des mots de passe PST avec Aspose.Email Java
 
 ## Introduction
@@ -190,11 +185,3 @@ Prêt à mettre en œuvre cette solution ? Essayez-la et découvrez comment Asp
 - **Essai gratuit**: Commencez par un essai gratuit pour explorer les fonctionnalités sans limitations [ici](https://releases.aspose.com/email/java/).
 - **Licence temporaire**:Postulez une période d'évaluation prolongée via ce [lien](https://purchase.aspose.com/temporary-license/).
 - **Soutien**:Pour obtenir de l'aide, rejoignez le [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

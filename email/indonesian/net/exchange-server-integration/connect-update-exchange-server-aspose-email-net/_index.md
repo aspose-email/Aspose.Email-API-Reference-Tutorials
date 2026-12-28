@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghubungkan dan Memperbarui Konfigurasi Exchange Server dengan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -73,11 +68,3 @@ using Aspose.Email.Clients.Exchange.WebService;
 
 // Inisialisasi kredensial jaringan\NetworkCredential credentials = new NetworkCredential("nama pengguna@domain.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

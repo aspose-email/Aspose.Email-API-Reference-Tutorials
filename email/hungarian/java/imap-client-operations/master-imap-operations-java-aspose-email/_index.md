@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP műveletek elsajátítása Java nyelven az Aspose.Email könyvtár használatával
 
 ## Bevezetés
@@ -245,11 +240,3 @@ Az Aspose.Email használata közbeni optimális teljesítmény érdekében:
 - "IMAP műveletek Java nyelven"
 - "Aspose.Email Java-hoz"
 - "Java e-mail kezelés"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

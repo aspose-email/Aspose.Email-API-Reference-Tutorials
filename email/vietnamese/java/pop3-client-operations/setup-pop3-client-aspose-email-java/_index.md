@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách thiết lập máy khách POP3 trong Java bằng thư viện Aspose.Email
 
 ## Giới thiệu
@@ -160,11 +155,3 @@ Hãy thử triển khai giải pháp này vào dự án của bạn ngay hôm na
 - **Giấy phép tạm thời**: [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Với các tài nguyên này, bạn đã được trang bị đầy đủ để bắt đầu tích hợp và tối ưu hóa việc xử lý email trong các ứng dụng Java của mình bằng Aspose.Email. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

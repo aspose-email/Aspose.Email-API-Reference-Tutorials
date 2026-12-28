@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat Kelas TestUser Kustom di .NET Menggunakan Aspose.Email untuk Operasi MAPI
 
 ## Perkenalan
@@ -211,11 +206,3 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara mendesain kustom `Tes
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan menerapkan langkah-langkah ini, Anda dapat secara efektif membuat dan mengelola kelas pengguna khusus di .NET sambil memanfaatkan fitur-fitur Aspose.Email yang canggih untuk operasi email yang lebih baik.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

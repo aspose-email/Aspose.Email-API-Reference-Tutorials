@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้ Aspose.Email Java: การแยกและรวมไฟล์ PST เพื่อการจัดการอีเมลที่มีประสิทธิภาพ
 
 ## การแนะนำ
@@ -225,11 +220,3 @@ destFolder.mergeWith(sourceFolder);
 ## ส่วนคำถามที่พบบ่อย
 **คำถามที่ 1: ฉันจะมั่นใจได้อย่างไรว่า PST ที่รวมกันนั้นไม่เสียหาย**
 A1: ตรวจสอบไฟล์ PST ต้นฉบับเสมอ ก่อนที่จะรวมไฟล์เข้าด้วยกัน ใช้เครื่องมือตรวจสอบของ Aspose.Email เพื่อตรวจสอบข้อผิดพลาดหรือความเสียหาย
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

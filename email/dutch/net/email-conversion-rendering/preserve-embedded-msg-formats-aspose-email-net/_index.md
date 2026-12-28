@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ingesloten berichtformaten behouden bij het laden van e-mails in .NET met Aspose.Email
 
 ## Invoering
@@ -145,11 +140,3 @@ Klaar om dieper te duiken? Implementeer deze oplossing in uw projecten en ontdek
 - **Gratis proefperiode**: Test Aspose. Stuur een e-mail met een gratis proefperiode door het te downloaden [hier](https://releases.aspose.com/email/net/).
 - **Tijdelijke licentie**: Vraag een tijdelijke licentie aan om alle functies te verkennen [hier](https://purchase.aspose.com/temporary-license/).
 - **Steun**Voor vragen of problemen kunt u terecht op de [ondersteuningsforum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

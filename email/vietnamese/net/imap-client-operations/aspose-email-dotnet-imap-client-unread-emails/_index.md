@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Email .NET: Lấy email chưa đọc hiệu quả qua IMAP
 
 ## Giới thiệu
@@ -205,11 +200,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách thiết lập máy 
 
 4. **Có thể tải xuống tệp đính kèm bằng Aspose.Email .NET không?**
    - Hoàn toàn được! Bạn có thể tải và lưu tệp đính kèm email bằng API của Aspose.Email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

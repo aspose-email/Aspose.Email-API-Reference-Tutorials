@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استخراج المرفقات من ملفات Outlook PST باستخدام Aspose.Email .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -173,11 +168,3 @@ foreach (var messageInfo in folder.EnumerateMessagesEntryId())
 - **يدعم**: قم بزيارة [منتدى أسبوزي](https://forum.aspose.com/c/email/10) للحصول على الدعم والمناقشات المجتمعية.
 
 بفضل هذا الدليل الشامل، أصبحتَ الآن جاهزًا لاستخراج المرفقات من ملفات PST باستخدام Aspose.Email .NET بكفاءة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

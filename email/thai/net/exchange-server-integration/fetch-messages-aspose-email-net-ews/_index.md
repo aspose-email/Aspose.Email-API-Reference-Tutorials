@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการดึงข้อความจาก Exchange Web Service โดยใช้ Aspose.Email .NET
 
 ## การแนะนำ
@@ -201,11 +196,3 @@ public static class DirectoryPaths
 - **ฟอรั่มการสนับสนุน:** [การสนับสนุนอีเมล Aspose](https://forum.aspose.com/c/email/10)
 
 เมื่อปฏิบัติตามคำแนะนำนี้แล้ว คุณก็พร้อมที่จะนำโซลูชันที่มีประสิทธิภาพมาใช้ในการดึงข้อความจากเซิร์ฟเวอร์ Exchange โดยใช้ Aspose.Email ใน .NET แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

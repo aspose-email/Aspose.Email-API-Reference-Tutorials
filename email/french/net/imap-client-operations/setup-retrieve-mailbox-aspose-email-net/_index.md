@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment configurer et récupérer les informations de la boîte aux lettres avec Aspose.Email .NET pour les clients IMAP
 
 ## Introduction
@@ -174,11 +169,3 @@ A5 : Utilisez les commandes de la CLI .NET ou de la console du gestionnaire de 
 - **Essai gratuit :** [Essayez Aspose.Email](https://releases.aspose.com/email/net/)
 - **Licence temporaire :** [Demandez ici](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** [Assistance Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

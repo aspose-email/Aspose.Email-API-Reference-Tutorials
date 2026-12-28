@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Pendekatan C# - Mengekstrak Nilai Header yang Didekode
-
 
 Dalam tutorial ini, kami akan memandu Anda melalui proses penggunaan Aspose.Email for .NET untuk mengekstrak nilai header yang didekode dari pesan email. Aspose.Email for .NET adalah pustaka tangguh yang memberdayakan pengembang untuk bekerja dengan berbagai aspek pesan email, termasuk membaca dan memanipulasi header email.
 
@@ -85,11 +78,3 @@ Aspose.Email untuk .NET adalah pustaka komersial. Anda dapat menjelajahi fitur-f
 ## Kesimpulan
 
 Dalam tutorial ini, Anda telah mempelajari cara memanfaatkan Aspose.Email for .NET untuk mengekstrak nilai header yang didekode dari pesan email. Aspose.Email for .NET menyediakan serangkaian alat lengkap yang memungkinkan pengembang bekerja secara efisien dengan pesan email, termasuk menangani header.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

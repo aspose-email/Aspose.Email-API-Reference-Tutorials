@@ -49,12 +49,6 @@ url: /zh-hant/java/advanced-email-attachments/using-aspose-email-for-document-at
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Email 於 Java 發送帶附件的電郵
 
 在本教學中，您將學習 **how to send email java**（如何使用 Java 發送電郵）透過強大的 Aspose.Email for Java 函式庫，附加一個或多個文件。無論您是構建自動通知系統、大量郵件工具，或是報告服務，處理附件都是常見需求，而 Aspose.Email 讓此過程簡單且可靠。
@@ -188,11 +182,3 @@ public class ExtractAttachments {
 - [如何使用 Aspose.Email for Java 發送帶附件的電郵](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
 - [使用 Aspose.Email for Java 從電郵中提取附件](/email/java/advanced-email-attachments/)
 - [精通 Java 中的電郵管理（使用 Aspose.Email）：輕鬆建立與儲存電郵](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengekstrak Lampiran dari File MSG Outlook Menggunakan Aspose.Email untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -146,11 +141,3 @@ A: Lihatlah [Dokumentasi Aspose](https://reference.aspose.com/email/net/) dan fo
 - **Forum Dukungan**: [Komunitas Email Aspose](https://forum.aspose.com/c/email/10)
 
 Ambil langkah berikutnya dan terapkan apa yang Anda pelajari hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Chuyển đổi Email sang Tệp MHT Sử dụng Aspose.Email .NET: Hướng dẫn Toàn diện
 
 DANH MỤC HƯỚNG DẪN: Chuyển đổi & Kết xuất Email
@@ -205,11 +200,3 @@ A: Điều chỉnh `MhtFormatOptions` để loại trừ tiêu đề khi cần t
 - **Ủng hộ**: [Diễn đàn Email Aspose](https://forum.aspose.com/c/email/10)
 
 Hãy thử nghiệm các tính năng này và xem chúng có thể hợp lý hóa quy trình xử lý email của bạn như thế nào. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

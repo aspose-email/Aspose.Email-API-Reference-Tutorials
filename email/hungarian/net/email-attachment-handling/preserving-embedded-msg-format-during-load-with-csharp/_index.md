@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Beágyazott MSG formátum megőrzése C#-val történő betöltés során
-
 
 mai digitális világban az e-mailes kommunikáció kulcsszerepet játszik mind a személyes, mind a szakmai szférában. Sokszor programozottan kell dolgoznunk e-mail fájlokkal, és az EML (e-mail) fájl eredeti határainak megőrzése kulcsfontosságú lehet. Ebben a lépésről lépésre bemutatott útmutatóban megvizsgáljuk, hogyan érhető el ez C# kóddal az Aspose.Email for .NET segítségével.
 
@@ -82,11 +75,3 @@ Az Aspose.Email API for .NET dokumentációjában számos oktatóanyagot és pé
 Az Aspose.Email for .NET legújabb frissítéseinek és kiadásainak eléréséhez látogassa meg a kiadási oldalt: [Aspose.Email .NET kiadásokhoz](https://releases.aspose.com/email/net/).
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

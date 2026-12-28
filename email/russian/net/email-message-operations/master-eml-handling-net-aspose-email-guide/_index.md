@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение обработки файлов EML в .NET: подробное руководство по использованию Aspose.Email
 
 ## Введение
@@ -203,11 +198,3 @@ A5: Существуют различные варианты лицензиро�
 - **Поддерживать:** Присоединяйтесь к форуму сообщества для получения помощи по адресу [Форум Aspose](https://forum.aspose.com/c/email/10)
 
 Следуя этому руководству, вы на пути к освоению обработки файлов EML в .NET с помощью Aspose.Email. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

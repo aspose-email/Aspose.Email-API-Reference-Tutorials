@@ -10,12 +10,6 @@ url: /id/java/customizing-email-headers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara Menambahkan Header di Email Java dengan Aspose.Email
 
 Header email adalah tulang punggung tak terlihat dari setiap pesan, memberi tahu server mail dan klien *siapa yang mengirimnya, bagaimana harus diarahkan, dan bagaimana harus diperlakukan*. Jika Anda perlu **menambahkan header** ke email Java—baik untuk meningkatkan deliverability, menyisipkan data pelacakan, atau memenuhi standar perusahaan—Aspose.Email untuk Java memberi Anda cara yang bersih dan programatis untuk melakukannya. Dalam tutorial ini kami akan membahas skenario paling umum, mulai dari mengatur bidang standar seperti `Priority` hingga menyisipkan header `X‑` khusus dan bahkan menerapkan tanda tangan DKIM.
@@ -113,11 +107,3 @@ A: Secara teknis tidak, tetapi jaga total ukuran tetap wajar (di bawah 8 KB) u
 **Terakhir Diperbarui:** 2026-03-31  
 **Diuji Dengan:** Aspose.Email for Java 24.12  
 **Penulis:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

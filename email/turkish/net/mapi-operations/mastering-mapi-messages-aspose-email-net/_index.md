@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET için Aspose.Email ile MAPI Mesajlarında Ustalaşın: Adım Adım Kılavuz
 
 ## giriiş
@@ -208,11 +203,3 @@ Sonraki adımlar arasında Aspose.Email'in farklı işlevlerini denemek ve bunla
 
 - **Belgeler:** [Aspose.Email for .NET Belgeleri](https://reference.aspose.com/email/net/)
 - **İndirmek:** [Aspose.E-posta Bültenleri](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

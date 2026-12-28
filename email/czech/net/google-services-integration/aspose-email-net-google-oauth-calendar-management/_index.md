@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Komplexní průvodce implementací Aspose.Email pro .NET: Správa Kalendářů Google pomocí OAuth
 
 ## Zavedení
@@ -185,11 +180,3 @@ Dále zvažte prozkoumání dalších funkcí Aspose.Email nebo jeho integraci s
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí [zde](https://releases.aspose.com/email/net/).
 - **Dočasná licence**Získejte dočasnou licenci [zde](https://purchase.aspose.com/temporary-license/).
 - **Podpora**: Navštivte fórum Aspose, kde naleznete podporu na adrese [tento odkaz](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

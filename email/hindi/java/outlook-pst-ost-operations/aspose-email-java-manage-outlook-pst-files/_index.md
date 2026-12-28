@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Email के साथ Outlook PST फ़ाइल प्रबंधन में महारत हासिल करें
 
 ## परिचय
@@ -195,11 +190,3 @@ public class RetrieveParentFolderInformation {
 ```
 
 **स्पष्टीकरण**यह उदाहरण एक विशिष्ट फ़ोल्डर में संदेशों के माध्यम से पुनरावृत्ति करता है, तथा प्रत्येक संदेश के विषय और मूल फ़ोल्डर की जानकारी को प्रिंट करता है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

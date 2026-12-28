@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email ve POP3 Protokolünü Kullanarak .NET E-posta Alımı Nasıl Uygulanır
 
 ## giriiş
@@ -152,11 +147,3 @@ C5: Güvenlik açıklarına karşı korunmak için güvenli parolalar, SSL bağl
 - **Destek Forumu**: [Aspose Desteği](https://forum.aspose.com/c/email/10)
 
 E-posta alma çözümünüzü bugün uygulamaya başlayın ve .NET projelerinizde Aspose.Email'in tüm gücünden yararlanın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

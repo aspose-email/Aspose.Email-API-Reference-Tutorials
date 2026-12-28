@@ -39,11 +39,6 @@ url: /vi/java/exchange-server-integration/
 weight: 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn tích hợp Exchange Web Services Java cho Aspose.Email
 
 Tích hợp **exchange web services java** vào các ứng dụng của bạn cho phép giao tiếp trực tiếp với Microsoft Exchange Server, cung cấp khả năng kiểm soát lập trình các hộp thư, thư mục, cuộc hẹn và danh bạ. Trong trung tâm này, bạn sẽ tìm thấy một bộ sưu tập các hướng dẫn từng bước được biên soạn kỹ lưỡng, minh họa cách sử dụng Aspose.Email for Java để xây dựng các giải pháp email mạnh mẽ, cấp doanh nghiệp. Dù bạn cần di chuyển email, sao lưu thư mục hay tự động hoá sự kiện lịch, các hướng dẫn này bao phủ mọi kịch bản phổ biến với mã Java sẵn sàng chạy.
@@ -271,11 +266,3 @@ A: Java 8 hoặc mới hơn; thư viện hoàn toàn tương thích với Java
 - [Kết nối tới Exchange Server bằng Aspose.Email cho Java: Hướng dẫn toàn diện](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-java/)
 - [Truy cập hộp thư Exchange trong Java bằng Aspose.Email: Hướng dẫn toàn diện](/email/java/exchange-server-integration/aspose-email-exchange-mailbox-java/)
 - [Sao lưu thư mục Exchange dễ dàng với Aspose.Email cho Java: Hướng dẫn toàn diện](/email/java/exchange-server-integration/backup-exchange-folders-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

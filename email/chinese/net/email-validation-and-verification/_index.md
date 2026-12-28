@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 电子邮件验证和确认
-
 
 ## 介绍
 
@@ -31,11 +24,3 @@ Aspose.Email for .NET 教程“电子邮件验证和确认”为开发人员提�
 ## 电子邮件验证和确认教程
 ### [C#代码中的电子邮件验证技术](./email-validation-techniques-in-csharp-code/)
 学习如何使用 Aspose.Email for .NET 在 C# 中有效地验证电子邮件地址。提供包含源代码的分步指南。提升数据准确性和用户体验。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

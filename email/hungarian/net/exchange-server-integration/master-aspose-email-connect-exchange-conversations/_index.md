@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az Aspose.Email .NET elsajátítása: Exchange Server-beszélgetések összekapcsolása és kezelése
 
 ## Bevezetés
@@ -160,11 +155,3 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.Email for .
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Ezzel az oktatóanyaggal most már felkészülhetsz arra, hogy az Aspose.Email for .NET használatával fejlesszd az e-mail-kezelési folyamatodat. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP szerverkapcsolatok elsajátítása .NET-ben az Aspose.Email segítségével
 
 ## Bevezetés
@@ -132,11 +127,3 @@ Próbáld ki ezt a megoldást a következő projektedben, és tapasztald meg az 
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/email/net/)
 
 Ezt az útmutatót követve jó úton haladsz az IMAP szerverkapcsolatok elsajátításában .NET-ben az Aspose.Email segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

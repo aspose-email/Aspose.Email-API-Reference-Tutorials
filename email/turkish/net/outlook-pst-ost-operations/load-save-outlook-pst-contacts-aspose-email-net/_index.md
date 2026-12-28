@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Outlook PST Kişilerini Yükleme ve Kaydetme
 
 ## giriiş
@@ -193,11 +188,3 @@ Yeni kazandığınız becerilerinizi uygulamaya koymaya hazır mısınız? Farkl
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu eğitim, Aspose.Email for .NET ile etkili e-posta iletişim yönetimine giden kapınız olarak hizmet eder. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

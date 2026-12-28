@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและบันทึกรายการปฏิทินเป็นไฟล์ ICS โดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -161,11 +156,3 @@ calendar.Save(dataDir + "CalendarItem_out.ics", AppointmentSaveFormat.Ics);
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 เราหวังว่าคู่มือนี้จะช่วยให้คุณจัดการปฏิทินได้ดีขึ้นด้วย Aspose.Email สำหรับ .NET ลองนำขั้นตอนเหล่านี้ไปใช้และสำรวจศักยภาพทั้งหมดของไลบรารี!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Haladó EWS e-mail szűrés elsajátítása az Aspose.Email .NET segítségével
 
 ## Bevezetés
@@ -249,11 +244,3 @@ catch (Exception ex)
 
 ## Következtetés
 Ez az oktatóanyag az Aspose.Email for .NET és az EWS használatával haladó e-mail-szűrési technikákat ismertette. Ezen készségek elsajátításával hatékonyan kezelheti beérkező leveleit, javítva a nagy mennyiségű e-mail kezelésének hatékonyságát.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

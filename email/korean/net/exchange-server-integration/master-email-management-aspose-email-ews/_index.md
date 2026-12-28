@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 이메일 관리 마스터하기: Aspose.Email for .NET을 사용하여 Exchange 웹 서비스에 연결
 
 기업 환경에서 이메일 관리를 간소화하고 싶으신가요? 작업 자동화를 목표로 하는 개발자든, 커뮤니케이션 워크플로를 개선하는 IT 전문가든 Aspose.Email for .NET을 사용하여 Exchange Web Services(EWS)에 연결하는 것은 필수적입니다. 이 튜토리얼에서는 연결을 설정하고 메일 그룹을 효율적으로 관리하는 방법을 안내합니다.
@@ -175,11 +170,3 @@ A: 커뮤니티에 참여하세요 [Aspose 포럼](https://forum.aspose.com/c/em
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/email/10)
 
 이러한 리소스를 활용하면 Aspose.Email for .NET을 사용하여 이메일 배포 목록을 효율적으로 관리할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

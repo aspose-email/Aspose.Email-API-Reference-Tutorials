@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحسين أداء POP3 في Java باستخدام Aspose.Email: دليل الاتصال المتعدد مقابل الاتصال الفردي
 
 ## مقدمة
@@ -164,11 +159,3 @@ pop3Client.setUseMultiConnection(MultiConnectionMode.Enable);
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 حاول تنفيذ هذه الاستراتيجيات اليوم لتحسين عمليات استرجاع البريد الإلكتروني لديك وتعزيز الأداء!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Aspose.Email .NET để chuyển tiếp SMTP an toàn và tự động hóa email
 
 ## Giới thiệu
@@ -170,11 +165,3 @@ Sau đây là một số câu hỏi và câu trả lời thường gặp liên q
 - **Mua**: [Mua Aspose.Email](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ**: [Diễn đàn cộng đồng Aspose](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

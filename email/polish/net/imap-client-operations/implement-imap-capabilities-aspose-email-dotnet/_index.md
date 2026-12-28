@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Pobieranie możliwości IMAP przy użyciu Aspose.Email dla .NET: przewodnik krok po kroku
 
 ## Wstęp
@@ -139,11 +134,3 @@ Gotowy do rozpoczęcia? Spróbuj wdrożyć te kroki w swoim następnym projekcie
 - [Bezpłatna wersja próbna i licencja tymczasowa](https://releases.aspose.com/email/net/)
 
 Aby uzyskać dalszą pomoc, skontaktuj się z forum pomocy technicznej Aspose pod adresem [Forum Aspose](https://forum.aspose.com/c/email/10). Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

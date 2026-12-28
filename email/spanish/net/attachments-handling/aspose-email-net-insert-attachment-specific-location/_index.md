@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo insertar archivos adjuntos MSG en una ubicación específica usando Aspose.Email para .NET
 
 ## Introducción
@@ -183,11 +178,3 @@ Evalúe el alcance de su proyecto, incluida la cantidad de usuarios y el volumen
 - **Apoyo**: [Visita el foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
 
 Al integrar estas prácticas en tus proyectos, estarás bien preparado para gestionar los archivos adjuntos de correo electrónico con precisión y eficiencia usando Aspose.Email para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

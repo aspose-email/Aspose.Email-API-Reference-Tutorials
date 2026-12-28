@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan menthetjük el az elérhetőségi adatokat MSG fájlként az Aspose.Email for Java használatával (MAPI műveletek)
 
 ## Bevezetés
@@ -158,11 +153,3 @@ Készen állsz, hogy a következő szintre emeld a projektedet? Próbáld ki eze
 - **Ingyenes próbaverzió**: [Indítsa el az ingyenes próbaverziót](https://releases.aspose.com/email/java/)
 - **Ideiglenes engedély**: [Ideiglenes hozzáférés beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

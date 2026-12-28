@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Técnicas de validação de e-mail em código C#
 
-
 A validação de e-mail é um aspecto crucial do desenvolvimento de software, garantindo que os endereços de e-mail inseridos pelos usuários sejam precisos e formatados corretamente. O Aspose.Email para .NET fornece ferramentas poderosas para implementar técnicas eficazes de validação de e-mail em código C#. Neste artigo, guiaremos você pelo processo passo a passo, usando trechos de código e exemplos.
-
 
 ## Introdução à Validação de E-mail
 
@@ -230,11 +222,3 @@ Embora a validação de sintaxe seja uma
 ### Como posso evitar o uso indevido do recurso de validação de e-mail?
 
 Implemente mecanismos de limitação de taxa e CAPTCHA para evitar abusos do seu serviço de validação de e-mail e garantir o uso legítimo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

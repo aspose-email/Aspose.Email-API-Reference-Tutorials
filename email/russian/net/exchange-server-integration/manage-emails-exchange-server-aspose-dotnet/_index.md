@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как подключиться и управлять электронной почтой на сервере Exchange с помощью Aspose.Email для .NET
 
 В современном быстро меняющемся цифровом мире эффективное управление электронной почтой имеет решающее значение как для предприятий, так и для отдельных лиц. С ростом потребности в автоматизации задач управления электронной почтой на серверах Microsoft Exchange разработчики часто сталкиваются с трудностями при программном подключении к этим серверам. Это всеобъемлющее руководство покажет вам, как легко интегрироваться с сервером Exchange с помощью Aspose.Email для .NET — мощной библиотеки, разработанной для упрощения операций с электронной почтой.
@@ -192,11 +187,3 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
    - Помимо EML, Aspose.Email поддерживает различные форматы, такие как MSG, MHTML и т. д.
 4. **Поддерживаются ли разные версии Exchange Server?**
    - Да, Aspose.Email совместим с несколькими версиями Microsoft Exchange Server.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

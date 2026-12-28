@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تنفيذ SMTP وأتمتة المواعيد في Java باستخدام Aspose.Email
 
 ## مقدمة
@@ -234,11 +229,3 @@ public class SendMeetingRequest {
 3. **حلول برامج الموارد البشرية**:تعزيز أدوات الموارد البشرية من خلال تحديد المواعيد تلقائيًا لإجراء المقابلات أو مراجعات الأداء.
 
 من خلال الاستفادة من Aspose.Email لـ Java، يمكنك تبسيط الاتصالات عبر البريد الإلكتروني وإدارة المواعيد في تطبيقاتك، مما يؤدي إلى سير عمل أكثر كفاءة وإنتاجية محسنة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,15 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengirim Email dengan Aspose.Email untuk Java
-
-
 
 ## Memulai dengan Aspose.Email untuk Java
 
@@ -46,11 +38,3 @@ Pelajari cara mengirim email massal secara efisien menggunakan Aspose.Email untu
 Pelajari cara menyempurnakan pesan email Anda dengan menambahkan tajuk khusus menggunakan Aspose.Email untuk Java. Tingkatkan metadata dan pengaturan email.
 ### [Mengirim Pemberitahuan Email dengan Aspose.Email](./sending-email-notifications/)
 Pelajari cara mengirim pemberitahuan email secara efektif dengan Aspose.Email untuk Java. Panduan lengkap dengan contoh kode dan Tanya Jawab Umum untuk komunikasi yang lancar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

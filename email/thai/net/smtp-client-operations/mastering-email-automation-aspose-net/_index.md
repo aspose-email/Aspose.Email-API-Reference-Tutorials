@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการอัตโนมัติของอีเมลด้วย Aspose.Email สำหรับ .NET: คู่มือการดำเนินการไคลเอนต์ SMTP ที่ครอบคลุม
 
 ## การแนะนำ
@@ -161,11 +156,3 @@ msgCollection.forEach(msgInfo => {
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนอีเมล Aspose](https://forum.aspose.com/c/email/10)
 
 หากทำตามคำแนะนำนี้ คุณก็จะสามารถเชี่ยวชาญการจัดการอีเมลอัตโนมัติด้วย Aspose.Email สำหรับ .NET ได้แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

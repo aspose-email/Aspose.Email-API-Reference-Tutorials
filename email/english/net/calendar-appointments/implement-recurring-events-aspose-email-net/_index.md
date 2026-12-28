@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Implement Recurring Events in .NET with Aspose.Email: A Step-by-Step Guide
 
 ## Introduction
@@ -152,11 +147,3 @@ For further information and support:
 - [Support Forum](https://forum.aspose.com/c/email/10)
 
 With this tutorial, you're well-equipped to implement recurring events using the Aspose.Email library in your .NET projects. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

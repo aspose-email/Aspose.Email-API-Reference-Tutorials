@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية الاتصال وإرسال رسائل البريد الإلكتروني عبر Exchange Server باستخدام Java مع Aspose.Email
 
 في عالمنا المترابط اليوم، تُعدّ إدارة سير عمل البريد الإلكتروني بكفاءة أمرًا بالغ الأهمية للشركات بمختلف أحجامها. سواءً كان الأمر يتعلق بإرسال النشرات الإخبارية، أو معالجة استفسارات العملاء، أو التواصل داخليًا، فإن رسائل البريد الإلكتروني تلعب دورًا محوريًا في التواصل المؤسسي. ومع ذلك، قد يكون من الصعب إنشاء نظام بريد إلكتروني آلي يتكامل بسلاسة مع بنيتك التحتية الحالية. سيرشدك هذا البرنامج التعليمي خلال عملية الاتصال بخادم Exchange Server وإرسال رسائل البريد الإلكتروني عبره باستخدام Aspose.Email لـ Java.
@@ -184,11 +179,3 @@ client.send(msg);
 - [التوثيق](https://reference.aspose.com/email/java/)
 - [تنزيل Aspose.Email](https://releases.aspose.com/email/java/)
 - [شراء ترخيص](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

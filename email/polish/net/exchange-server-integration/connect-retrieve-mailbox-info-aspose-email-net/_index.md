@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak połączyć się i pobrać informacje o skrzynce pocztowej za pomocą Aspose.Email .NET
 
 ## Wstęp
@@ -156,11 +151,3 @@ Jeśli chcesz dowiedzieć się więcej, rozważ zapoznanie się z dodatkowymi fu
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
 
 Zacznij wdrażać rozwiązania do zarządzania pocztą e-mail za pomocą Aspose.Email .NET już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

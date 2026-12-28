@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके MapiMessage ड्राफ्ट में फ़ॉलो-अप फ़्लैग कैसे सेट करें
 
 ## परिचय
@@ -162,11 +157,3 @@ A5: इसमें आमतौर पर ईमेल बनाने या �
 - **क्रय लाइसेंस:** [Aspose.Email खरीदें](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण:** [निःशुल्क आरंभ करें](https://releases.aspose.com/email/net/)
 - **अस्थायी लाइसेंस:** [अस्थायी पहुँच का अनुरोध करें](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

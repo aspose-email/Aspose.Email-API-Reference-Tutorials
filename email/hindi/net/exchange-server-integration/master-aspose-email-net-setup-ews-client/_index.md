@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email में महारत हासिल करना: Exchange Server एकीकरण के लिए EWS क्लाइंट सेट अप करना
 
 ## परिचय
@@ -205,11 +200,3 @@ IEWSClient client = EWSClient.GetEWSClient("https://your_exchange_server/ews/exc
 - [निःशुल्क परीक्षण डाउनलोड](https://releases.aspose.com/email/net/)
 - [अस्थायी लाइसेंस अधिग्रहण](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

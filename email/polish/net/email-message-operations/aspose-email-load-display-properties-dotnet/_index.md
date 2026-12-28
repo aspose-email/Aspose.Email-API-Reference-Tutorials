@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ładować i wyświetlać właściwości wiadomości e-mail za pomocą Aspose.Email dla .NET
 
 ## Wstęp
@@ -157,11 +152,3 @@ A5: Oczywiście! Aspose.Email może sprawnie obsługiwać operacje wsadowe, co c
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Zachęcamy do zapoznania się z tymi zasobami podczas dalszej przygody z Aspose.Email dla platformy .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

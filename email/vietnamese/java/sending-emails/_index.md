@@ -7,15 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gửi Email bằng Aspose.Email cho Java
-
-
 
 ## Bắt đầu với Aspose.Email cho Java
 
@@ -46,11 +38,3 @@ Tìm hiểu cách gửi email hàng loạt hiệu quả bằng Aspose.Email for 
 Tìm hiểu cách cải thiện tin nhắn email của bạn bằng cách thêm tiêu đề tùy chỉnh bằng Aspose.Email for Java. Cải thiện siêu dữ liệu và tổ chức email.
 ### [Gửi thông báo qua email với Aspose.Email](./sending-email-notifications/)
 Học cách gửi thông báo email hiệu quả với Aspose.Email for Java. Hướng dẫn toàn diện với các ví dụ về mã và câu hỏi thường gặp để giao tiếp liền mạch.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

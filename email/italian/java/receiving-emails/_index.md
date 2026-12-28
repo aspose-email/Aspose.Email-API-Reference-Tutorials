@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ricezione di e-mail con Aspose.Email per Java
-
 
 ## Ricevi e-mail senza sforzo
 
@@ -37,11 +30,3 @@ Inizia subito a padroneggiare l'arte di ricevere e-mail in Java con Aspose.Email
 Scopri come utilizzare il protocollo IMAP in Aspose.Email per Java per gestire in modo efficiente le tue comunicazioni via email.
 ### [Gestione degli allegati e-mail in Aspose.Email](./handling-email-attachments/)
 Impara a gestire gli allegati email in Aspose.Email per Java. Guida passo passo con codice sorgente e FAQ per una gestione efficiente degli allegati email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

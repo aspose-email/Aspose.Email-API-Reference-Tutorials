@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheer e-mailbeheer met Aspose.Email .NET: een uitgebreide handleiding voor het gebruik van ExchangeClient
 
 In de snelle digitale wereld van vandaag is efficiënt e-mailbeheer essentieel voor zowel persoonlijke productiviteit als professioneel succes. Deze handleiding laat zien hoe u e-mails effectief kunt filteren met de krachtige ExchangeClient-functie van Aspose.Email voor .NET.
@@ -196,11 +191,3 @@ Door de ExchangeClient van Aspose.Email onder de knie te krijgen, kunt u uw e-ma
    - Ja, met behulp van querybouwers zoals `ExchangeQueryBuilder`kunt u inhoudstypen opgeven, inclusief bezorgmeldingen.
 5. **Wat moet ik doen als mijn applicatie crasht bij het benaderen van grote mailboxen?**
    - Zorg voor efficiënt geheugenbeheer en verbindingsafhandeling zoals beschreven in het gedeelte over prestatieoverwegingen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как инициализировать и получить конфигурацию единой системы обмена сообщениями с помощью Aspose.Email .NET
 
 ## Введение
@@ -169,11 +164,3 @@ catch (Exception ex)
 - **Поддерживать**: [Форум электронной почты Aspose](https://forum.aspose.com/c/email/10)
 
 Начните внедрять эти функции уже сегодня и раскройте весь потенциал интеграции электронной почты в ваши приложения!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

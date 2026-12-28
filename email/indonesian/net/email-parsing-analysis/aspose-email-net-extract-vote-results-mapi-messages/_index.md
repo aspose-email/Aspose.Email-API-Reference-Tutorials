@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ekstrak Hasil Pemungutan Suara dari Pesan MAPI Menggunakan Aspose.Email untuk .NET
 
 Apakah Anda ingin menyederhanakan proses membaca hasil pemungutan suara langsung dari pesan email? Dalam lanskap komunikasi digital saat ini, mengelola dan menganalisis respons secara efisien dapat menjadi pengubah permainan. Panduan lengkap ini akan memandu Anda menggunakan Aspose.Email untuk .NET guna mengekstrak informasi pemungutan suara dari pesan MAPI dengan mudah.
@@ -140,11 +135,3 @@ Sebagai langkah berikutnya, pertimbangkan untuk menjelajahi fungsionalitas Aspos
 - **Uji Coba Gratis**: [Uji Coba Email Aspose Gratis](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara**: [Ajukan Permohonan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Komunitas Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Üzenetek számlálása MBOX fájlban az Aspose.Email Java használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -145,11 +140,3 @@ A5: Fedezze fel a(z) `MboxrdStorageReader` az üzenetek tartalmának kinyerésé
 - **Ingyenes próbaverzió**: [Aspose Email ingyenes próbaverzió](https://releases.aspose.com/email/java/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Fórum Támogatás](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

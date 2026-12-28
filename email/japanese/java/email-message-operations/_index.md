@@ -34,11 +34,6 @@ url: /ja/java/email-message-operations/
 weight: 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Javaでメール形式を変換する - Aspose.Email for Java
 
 この包括的なガイドでは、強力な Aspose.Email for Java ライブラリを使用して **convert email format java** を行う方法を紹介します。レガシーな MSG ファイルを最新の EML に移行したり、Web アーカイブ用に MHTML プレビューを生成したり、数千件のメッセージをバッチ処理したりする必要がある場合でも、このチュートリアルはメッセージの読み込みから新しい形式での保存まで、すべての手順を丁寧に案内します。
@@ -168,11 +163,3 @@ A: Aspose は永久ライセンス、サブスクリプション、そして一�
 - [Aspose.Email for JavaでEMLをMSGに変換 – ガイド](/email/java/email-conversion-rendering/)
 - [Aspose.Email for Javaでメールをロードするベストプラクティス&#58; 包括的ガイド](/email/java/email-message-operations/aspose-email-java-load-emails/)
 - [Aspose.Email for Java のメールメッセージ操作チュートリアル](/email/java/email-message-operations/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

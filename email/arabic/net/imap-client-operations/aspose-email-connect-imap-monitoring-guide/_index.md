@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email لـ .NET: الاتصال بخادم IMAP ومراقبته - دليل شامل
 
 ## مقدمة
@@ -213,11 +208,3 @@ manualResetEvent.WaitOne(5000); // تأكد من التعامل مع جميع ا
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 اتخذ الخطوة التالية وابدأ في إنشاء حلول بريد إلكتروني قوية مع Aspose.Email لـ .NET اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

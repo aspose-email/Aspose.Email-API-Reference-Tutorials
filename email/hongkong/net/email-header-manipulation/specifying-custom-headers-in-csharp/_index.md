@@ -7,15 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 C# 中指定自訂標頭
-
-
 
 ## 介紹
 
@@ -105,11 +97,3 @@ client.Send(message);
 在動態的電子郵件通訊世界中，自訂標頭可以改變遊戲規則，實現客製化且高效的互動。使用 Aspose.Email for .NET，在 C# 中指定自訂標頭的過程變得精簡且有效率。請按照本指南中概述的步驟操作，您可以利用自訂標頭的強大功能，增強電子郵件通訊的分類、個人化和參與度。
 
 如果您準備將電子郵件通訊提升到一個新的水平，請使用 Aspose.Email for .NET 深入了解自訂郵件頭的世界。掌握這項技術，您可以發送與收件人產生共鳴的電子郵件，並提供無縫銜接且引人入勝的體驗。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ορίσετε σημαίες παρακολούθησης σε μηνύματα MAPI χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -172,11 +167,3 @@ A5: Εξερευνήστε πρόσθετες λειτουργίες όπως σ
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
 
 Ακολουθώντας αυτόν τον οδηγό, μπορείτε να βελτιώσετε τις εφαρμογές email σας με ισχυρές δυνατότητες παρακολούθησης χρησιμοποιώντας το Aspose.Email για .NET. Δοκιμάστε να εφαρμόσετε αυτά τα βήματα στο επόμενο έργο σας για να δείτε τα οφέλη από πρώτο χέρι!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

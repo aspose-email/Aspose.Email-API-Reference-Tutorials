@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Email Java pour les fichiers MBOX : lecture et écriture efficaces dans vos applications
 
 ## Introduction
@@ -201,11 +196,3 @@ Prêt à améliorer votre gestion des e-mails Java ? Commencez à mettre en œu
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 Explorez ces ressources pour approfondir votre compréhension et améliorer vos capacités de gestion des e-mails Java avec Aspose.Email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

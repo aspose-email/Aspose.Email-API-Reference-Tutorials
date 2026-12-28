@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용하여 MAPI 저널 항목을 만들고 관리하는 방법
 
 이메일 관련 작업을 프로그래밍 방식으로 관리하는 것은 어려울 수 있으며, 특히 PST 파일 내에서 분개 항목을 생성하고 관리하는 것과 같은 복잡한 기능을 다룰 때는 더욱 그렇습니다. 이 튜토리얼에서는 Java에서 Aspose.Email 라이브러리를 사용하여 MAPI 분개 항목과 첨부 파일을 효율적으로 생성하고 관리하는 방법을 안내합니다. Java용 Aspose.Email을 활용하면 이메일 관리 프로세스를 간소화할 수 있습니다.
@@ -195,11 +190,3 @@ journal.save("YOUR_OUTPUT_DIRECTORY/JournalWithAttachments_out.msg");
 - **라이센스 구매**: [Aspose.Email 구매](https://purchase.aspose.com/buy)
 - **무료 체험**: [평가를 위한 임시 라이센스](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [Aspose 이메일 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

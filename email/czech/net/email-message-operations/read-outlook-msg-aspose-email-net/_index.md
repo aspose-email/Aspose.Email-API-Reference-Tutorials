@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak číst soubory Outlooku .msg pomocí Aspose.Email pro .NET: Kompletní průvodce
 
 ## Zavedení
@@ -151,11 +146,3 @@ Jste připraveni začít? Vyzkoušejte kroky v této příručce a podívejte se
 - **Dočasná licence**Požádejte o to [zde](https://purchase.aspose.com/temporary-license/)
 
 Pokud narazíte na nějaké problémy, neváhejte se obrátit na fórum podpory. Přejeme vám šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java için MAPI Mesajı ve Özellik Eğitimleri
 
 Java geliştiricileri için detaylı Aspose.Email eğitimlerimizle MAPI mesaj manipülasyonunda ustalaşın. Bu adım adım kılavuzlar MAPI özellikleriyle nasıl çalışılacağını, kişiler, görevler ve notlar gibi Outlook uyumlu öğelerin nasıl oluşturulacağını ve değiştirileceğini ve MAPI özniteliklerini kullanarak gelişmiş mesaj özelleştirmesinin nasıl uygulanacağını gösterir. Her eğitim, Outlook öğelerinin altta yatan mesaj biçimiyle çalışmak için pratik Java kod örnekleri sunarak, mesaj özelliklerine doğrudan erişim gerektiren özel e-posta uygulamaları oluşturmanıza yardımcı olur.
@@ -69,11 +64,3 @@ Java için Aspose.Email kullanarak MAPI mesajlarındaki birden fazla özelliği 
 - [Aspose.E-posta Forumu](https://forum.aspose.com/c/email)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

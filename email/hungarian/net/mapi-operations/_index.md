@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI üzenet- és tulajdonságok oktatóanyagai az Aspose.Email Java-hoz
 
 Sajátítsa el a MAPI üzenetkezelést részletes Aspose.Email oktatóanyagainkkal Java fejlesztőknek. Ezek a lépésről lépésre bemutatják, hogyan kell használni a MAPI tulajdonságokat, hogyan hozhat létre és módosíthat Outlook-kompatibilis elemeket, például névjegyeket, feladatokat és jegyzeteket, valamint hogyan valósíthat meg speciális üzenet-testreszabást MAPI attribútumok használatával. Minden oktatóanyag gyakorlati Java kódpéldákat tartalmaz az Outlook elemek mögöttes üzenetformátumával való munkához, segítve olyan speciális e-mail alkalmazások létrehozásában, amelyek közvetlen hozzáférést igényelnek az üzenettulajdonságokhoz.
@@ -129,11 +124,3 @@ Tanulja meg, hogyan csatlakozhat és kezelheti a kiterjesztett e-mail attribútu
 - [Aspose.Email fórum](https://forum.aspose.com/c/email)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

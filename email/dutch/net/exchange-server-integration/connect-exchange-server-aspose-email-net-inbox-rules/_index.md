@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiseer e-mailbeheer: maak verbinding met Exchange Server met Aspose.Email voor .NET
 
 **Automatiseer e-mailtaken naadloos op uw Exchange-server met Aspose.Email voor .NET en maak inboxregels om de productiviteit te verbeteren.**
@@ -171,11 +166,3 @@ Ontdek nog verder door regels aan te passen op basis van complexere voorwaarden 
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Door Aspose.Email voor .NET te gebruiken, transformeert u de manier waarop u uw Exchange-server beheert, waardoor het een krachtig hulpmiddel wordt in uw ontwikkelarsenaal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

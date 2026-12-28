@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ Exchange वितरण सूचियों का प्रबंधन कैसे करें
 
 आज की तेज़ गति वाली डिजिटल दुनिया में, ईमेल वितरण सूचियों को प्रभावी ढंग से प्रबंधित करना उन संगठनों के लिए महत्वपूर्ण है जो Microsoft Exchange Server जैसे संचार उपकरणों पर निर्भर हैं। चाहे आप एक IT पेशेवर हों या एक डेवलपर जो अपने वर्कफ़्लो को सुव्यवस्थित करना चाहते हैं, .NET के लिए Aspose.Email को एकीकृत करना इस प्रक्रिया को काफी सरल बना सकता है। यह व्यापक मार्गदर्शिका आपको Exchange सर्वर से कनेक्ट करने, वितरण सूचियों को बनाने और कॉन्फ़िगर करने और .NET के लिए Aspose.Email का उपयोग करके उनके सदस्यों को प्रबंधित करने के बारे में बताएगी।
@@ -187,11 +182,3 @@ client.DeleteFromDistributionList(distributionList, membersToDelete);
 - **खरीदना**: दीर्घकालिक उपयोग के लिए लाइसेंस खरीदने पर विचार करें [Aspose खरीद](https://purchase.aspose.com/buy)
 - **मुफ्त परीक्षण**: 30-दिन के परीक्षण के साथ आरंभ करें [Aspose निःशुल्क परीक्षण](https://releases.aspose.com/email/net/)
 - **अस्थायी लाइसेंस**: अस्थायी लाइसेंस के लिए आवेदन करें [Aspose अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/) 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

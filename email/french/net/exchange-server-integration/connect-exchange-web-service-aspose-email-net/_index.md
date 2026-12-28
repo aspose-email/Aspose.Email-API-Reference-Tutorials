@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Connexion au service Web Exchange avec Aspose.Email pour .NET : guide complet
 
 ## Introduction
@@ -194,11 +189,3 @@ Prêt à mettre en œuvre ces concepts ? Essayez-le et découvrez comment Aspos
    - Utilisez le traitement par lots et les opérations asynchrones.
 3. **Puis-je me connecter à différentes versions d’Exchange Server ?**
    - Oui, Aspose.Email prend en charge différentes versions de serveur Exchange via EWS.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

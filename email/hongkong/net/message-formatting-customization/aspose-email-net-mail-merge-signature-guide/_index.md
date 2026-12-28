@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何實作 Aspose.Email .NET 郵件合併與簽章指南
 
 在競爭激烈的數位環境中，大規模發送個人化電子郵件對於旨在提升客戶參與和簡化溝通的企業至關重要。使用 Aspose.Email for .NET，您可以使用簽章範本引擎自動化郵件合併操作。本教學將引導您建立高效的電子郵件自動化系統，輕鬆實現郵件的個人化。
@@ -182,11 +177,3 @@ static object GetSignature(object[] args)
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 使用 Aspose.Email 的郵件合併和簽名功能，不僅節省時間，還能確保電子郵件通訊的一致性和個人化。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

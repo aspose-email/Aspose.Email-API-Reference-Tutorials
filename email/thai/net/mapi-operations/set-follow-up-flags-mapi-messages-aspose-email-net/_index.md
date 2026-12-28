@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีตั้งค่าแฟล็กติดตามผลบนข้อความ MAPI โดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -172,11 +167,3 @@ A5: สำรวจคุณสมบัติเพิ่มเติม เช
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 หากทำตามคำแนะนำนี้ คุณจะสามารถปรับปรุงแอปพลิเคชันอีเมลของคุณให้มีประสิทธิภาพยิ่งขึ้นด้วยความสามารถในการติดตามผลโดยใช้ Aspose.Email สำหรับ .NET ลองนำขั้นตอนเหล่านี้ไปใช้ในโครงการถัดไปของคุณเพื่อดูประโยชน์ด้วยตัวเอง!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

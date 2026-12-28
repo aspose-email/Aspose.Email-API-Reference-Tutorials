@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skickar säkra e-postmeddelanden i .NET med Aspose.Email: En guide till SSL SMTP-klienter
 
 ## Introduktion
@@ -188,11 +183,3 @@ Absolut! Du kan konfigurera och gå igenom en lista med mottagare eller meddelan
 - **Supportforum:** [Aspose e-postsupport](https://forum.aspose.com/c/email/10)
 
 Ge dig ut på din säkra e-postresa med Aspose.Email för .NET idag och förbättra säkerheten för dina applikationer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

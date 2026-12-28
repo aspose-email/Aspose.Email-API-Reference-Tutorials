@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java Kullanarak Exchange Mesajlarını Yönetin
 
 ## Exchange Server Entegrasyonu için SAAJ API ile Aspose.Email Java Nasıl Kullanılır
@@ -220,11 +215,3 @@ Aspose.Email ve Java ile çalışırken optimum performans için şu ipuçların
 Bu kılavuzu takip ederek, bir Exchange sunucusuna bağlanmak ve mesajları verimli bir şekilde yönetmek için SAAJ API ile Aspose.Email'i nasıl kullanacağınızı öğrendiniz. Bu teknikleri uygulamalarınıza entegre ederek veya Aspose.Email tarafından sunulan diğer özellikleri keşfederek daha fazla deneyin.
 
 **Sonraki Adımlar**:Entegrasyonunuzun işlevselliğini daha karmaşık iş akışları ve otomasyonlar için genişletmeyi deneyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

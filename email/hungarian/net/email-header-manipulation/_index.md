@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-mail fejléc manipuláció
-
 
 ## Bevezetés
 
@@ -41,11 +34,3 @@ Tanuld meg, hogyan szabhatod testre az MHTML sorrendet C# és Aspose.Email haszn
 Tanuld meg, hogyan kinyerhetsz e-mail fejléceket C#-ban az Aspose.Email for .NET használatával. Lépésről lépésre útmutató forráskóddal a hatékony e-mail elemzéshez. 
 ### [Egyéni fejlécek megadása C#-ban](./specifying-custom-headers-in-csharp/)
 Tanuld meg, hogyan adhatsz meg egyéni fejléceket C#-ban az Aspose.Email for .NET használatával az e-mailes kommunikáció javítása érdekében. Ez a lépésről lépésre szóló útmutató betekintést nyújt a személyre szabott e-mail-fejlécek létrehozásába a jobb elköteleződés érdekében.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

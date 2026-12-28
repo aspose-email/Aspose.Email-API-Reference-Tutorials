@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menambahkan Lampiran TNEF ke Email Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -144,11 +139,3 @@ Untuk eksplorasi lebih lanjut, pertimbangkan sumber daya berikut:
 - [Uji Coba Gratis dan Lisensi Sementara](https://releases.aspose.com/email/net/)
 
 Berinteraksi dengan komunitas atau mencari dukungan di [Forum Aspose](https://forum.aspose.com/c/email/10) untuk pertanyaan apa pun. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

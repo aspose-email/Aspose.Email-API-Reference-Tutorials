@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Planificateur de tâches hebdomadaire avec Aspose.Email .NET : maîtriser le calendrier et les rendez-vous
 
 ## Introduction
@@ -144,11 +139,3 @@ R : Une mauvaise configuration des fuseaux horaires ou l’utilisation d’une 
 - **Soutien:** Participez aux discussions ou demandez de l'aide dans le [Forum Aspose](https://forum.aspose.com/c/email/10).
 
 En exploitant Aspose.Email pour .NET, vous pouvez créer de puissantes applications de planification qui améliorent la productivité et simplifient la gestion des tâches. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

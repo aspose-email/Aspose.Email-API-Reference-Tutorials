@@ -11,12 +11,6 @@ url: /ar/java/email-message-operations/master-email-file-handling-java-aspose-em
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إتقان معالجة ملفات البريد الإلكتروني في Java باستخدام Aspose.Email
 
 ## المقدمة
@@ -186,11 +180,3 @@ MapiMessage msg = MapiMessage.fromMailMessage(eml, options);
 **آخر تحديث:** 2026-03-07  
 **تم الاختبار مع:** Aspose.Email 25.4 (JDK 16)  
 **المؤلف:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

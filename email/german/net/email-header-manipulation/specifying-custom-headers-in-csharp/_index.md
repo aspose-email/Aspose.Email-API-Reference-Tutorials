@@ -7,15 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Angeben benutzerdefinierter Header in C#
-
-
 
 ## Einführung
 
@@ -105,11 +97,3 @@ Absolut, Aspose.Email für .NET erfüllt eine breite Palette von Anforderungen z
 In der dynamischen Welt der E-Mail-Kommunikation können benutzerdefinierte Header entscheidend sein und maßgeschneiderte und effektive Interaktionen ermöglichen. Mit Aspose.Email für .NET wird die Festlegung benutzerdefinierter Header in C# optimiert und effizient. Mit den in diesem Handbuch beschriebenen Schritten können Sie die Leistungsfähigkeit benutzerdefinierter Header nutzen, um die Kategorisierung, Personalisierung und Interaktion Ihrer E-Mail-Kommunikation zu verbessern.
 
 Wenn Sie bereit sind, Ihre E-Mail-Kommunikation auf die nächste Stufe zu heben, tauchen Sie mit Aspose.Email für .NET in die Welt der benutzerdefinierten Header ein. Mit dieser Technik können Sie E-Mails versenden, die bei den Empfängern Anklang finden und ein nahtloses und ansprechendes Erlebnis bieten.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

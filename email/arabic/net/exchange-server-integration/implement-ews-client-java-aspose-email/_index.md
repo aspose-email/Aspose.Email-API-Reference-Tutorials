@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تنفيذ عميل Exchange Web Services (EWS) في Java باستخدام Aspose.Email
 
 ## مقدمة
@@ -226,11 +221,3 @@ A4: قد تفرض إعدادات Exchange Server حدودًا؛ استشر مس�
 - **التوثيق:** [توثيق Aspose.Email .NET](https://reference.aspose.com/email/net/)
 - **تحميل:** [إصدارات Aspose.Email](https://releases.aspose.com/email/net/)
 - **شراء:** [شراء ترخيص Aspose Email لـ .NET](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

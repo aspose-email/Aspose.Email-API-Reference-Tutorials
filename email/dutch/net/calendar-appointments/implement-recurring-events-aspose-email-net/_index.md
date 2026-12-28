@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u terugkerende gebeurtenissen in .NET implementeert met Aspose.Email: een stapsgewijze handleiding
 
 ## Invoering
@@ -147,11 +142,3 @@ Voor meer informatie en ondersteuning:
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Met deze tutorial bent u goed toegerust om terugkerende gebeurtenissen te implementeren met behulp van de Aspose.Email-bibliotheek in uw .NET-projecten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

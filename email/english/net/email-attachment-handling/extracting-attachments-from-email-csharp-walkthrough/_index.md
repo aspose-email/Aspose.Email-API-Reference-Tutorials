@@ -7,14 +7,7 @@ weight: 14
 url: /net/email-attachment-handling/extracting-attachments-from-email-csharp-walkthrough/
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extracting Attachments from Email - C# Walkthrough
-
 
 ## Introduction to Extracting Attachments from Email - C# Walkthrough using Aspose.Email for .NET
 
@@ -122,11 +115,3 @@ Aspose.Email supports .NET Framework and .NET Core.
 ### Where can I find more information about Aspose.Email?
 
 For detailed documentation and examples, refer to the [Aspose.Email documentation](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

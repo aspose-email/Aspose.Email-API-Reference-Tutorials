@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Niestandardowe renderowanie hiperłączy w wiadomościach e-mail w języku Java przy użyciu Aspose.Email
 
 ## Wstęp
@@ -179,11 +174,3 @@ Gotowy, aby rozwinąć swoje umiejętności? Poznaj dodatkowe funkcje oferowane 
 - **Bezpłatna wersja próbna**: [Bezpłatne wersje próbne poczty e-mail Aspose](https://releases.aspose.com/email/java/)
 - **Licencja tymczasowa**: [Uzyskaj tymczasową licencję](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Społeczność e-mailowa Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Email Java: эффективное управление электронной почтой с помощью EWS
 
 ## Введение
@@ -184,11 +179,3 @@ for (ExchangeMessageInfo msgInfo : msgCollection) {
 - Бесплатная пробная версия: [Временная лицензия и испытания](https://releases.aspose.com/email/java/)
 - Временная лицензия: [Подать заявку на временную лицензию](https://purchase.aspose.com/temporary-license/)
 - Поддерживать: [Форум Aspose](https://forum.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

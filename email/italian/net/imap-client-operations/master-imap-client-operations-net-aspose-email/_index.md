@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare le operazioni del client IMAP in .NET con Aspose.Email
 
 ## Introduzione
@@ -207,11 +202,3 @@ Ora hai imparato come connettere, eliminare e rinominare le cartelle utilizzando
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
 
 Seguendo questa guida, sarai ora in grado di gestire le operazioni del client IMAP con sicurezza utilizzando Aspose.Email per .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

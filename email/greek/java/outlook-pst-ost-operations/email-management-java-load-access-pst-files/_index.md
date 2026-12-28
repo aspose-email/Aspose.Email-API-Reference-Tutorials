@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Φόρτωση και πρόσβαση σε αρχεία PST του Outlook χρησιμοποιώντας Java με το Aspose.Email
 
 ## Εισαγωγή
@@ -147,11 +142,3 @@ private static void displaySubfolders(FolderInfo folderInfo, PersonalStorage pst
    - Ναι, διαχειριστείτε πολλά αρχεία PST δημιουργώντας ξεχωριστά `PersonalStorage` στιγμιότυπα για κάθε αρχείο και την επεξεργασία τους ανεξάρτητα.
 3. **Πώς μπορώ να χειριστώ μεγάλα αρχεία PST χωρίς να εξαντληθεί η μνήμη;**
    - Εφαρμόστε στρατηγικές αργής φόρτωσης και βελτιστοποιήστε τον κώδικά σας ώστε να επεξεργάζεται δεδομένα σε μικρότερα κομμάτια αντί να φορτώνει τα πάντα στη μνήμη ταυτόχρονα.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

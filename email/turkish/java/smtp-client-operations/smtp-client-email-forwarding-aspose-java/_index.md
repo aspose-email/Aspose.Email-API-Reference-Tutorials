@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java ile SMTP İstemcisini Yapılandırma ve E-postaları İletme Hakkında Kapsamlı Kılavuz
 
 ## giriiş
@@ -165,11 +160,3 @@ Bu çözümleri uygulamaya hazır mısınız? Ortamınızı kurarak başlayın v
 - **Ücretsiz Deneme**: [30 Günlük Ücretsiz Deneme](https://releases.aspose.com/email/java/)
 - **Geçici Lisans**: [Geçici Lisans Talebinde Bulunun](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose E-posta Desteği](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-mailbijlagen toevoegen met C#
-
 
 ## Inleiding tot e-mailbijlagen en Aspose.Email voor .NET
 
@@ -100,11 +93,3 @@ Absoluut! U kunt verschillende eigenschappen van de klasse MailMessage instellen
 ### Is er een gratis proefversie van Aspose.Email voor .NET beschikbaar?
 
 Ja, u kunt een gratis proefversie van Aspose.Email voor .NET downloaden om de functies ervan te ontdekken voordat u tot aankoop overgaat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

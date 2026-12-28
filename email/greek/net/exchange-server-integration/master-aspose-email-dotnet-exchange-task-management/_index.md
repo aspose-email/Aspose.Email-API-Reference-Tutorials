@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το Aspose.Email .NET: Συνδεθείτε και διαχειριστείτε εργασίες Exchange με ευκολία
 
 ## Εισαγωγή
@@ -227,11 +222,3 @@ public class DeleteExchangeTask {
 - Παρακολουθήστε την καθυστέρηση δικτύου και το φόρτο εργασίας διακομιστή για βελτιστοποίηση των χρόνων απόκρισης.
 
 Εφαρμόστε αυτές τις πρακτικές για να βελτιώσετε την επεκτασιμότητα και την αξιοπιστία των λύσεων διαχείρισης εργασιών σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

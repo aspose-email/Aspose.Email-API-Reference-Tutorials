@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ ExchangeClient को कैसे आरंभ करें: एक संपूर्ण गाइड
 
 ## परिचय
@@ -178,11 +173,3 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 - **खरीदना**: पूर्ण सुविधा तक पहुंच के लिए लाइसेंस खरीदने पर विचार करें [खरीदना](https://purchase.aspose.com/buy).
 - **निःशुल्क परीक्षण और अस्थायी लाइसेंस**: सुविधाओं का परीक्षण करें [मुफ्त परीक्षण](https://releases.aspose.com/email/net/) या अस्थायी लाइसेंस प्राप्त करें.
 - **सहायता**: मदद चाहिए? यहाँ जाएँ [एस्पोज फोरम](https://forum)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

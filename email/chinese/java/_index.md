@@ -90,10 +90,6 @@ url: /zh/java/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何使用 Aspose.Email for Java 生成 .ics 文件（Java）
 
 在本教程中，您将了解 **如何在 Java 中生成 .ics 文件**，使用 Aspose.Email 将邀请附加到电子邮件，并可选择对消息进行签名或加密。无论您是构建内部调度工具还是大规模通知服务，以下步骤都为您提供可在 Windows、Linux 和 macOS Java 运行时上运行的生产就绪解决方案。
@@ -268,11 +264,3 @@ A: 获取收件人的公钥证书并调用 `mailMessage.encrypt(publicCertificat
 - [创建并发送日历邀请 Aspose Email Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [读取多个 Ics 事件 Aspose Email Java](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [如何使用 Aspose.Email 在 Java 中创建日历项](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

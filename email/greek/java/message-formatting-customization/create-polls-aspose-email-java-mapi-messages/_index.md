@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε διαδραστικές δημοσκοπήσεις σε email χρησιμοποιώντας Aspose.Email Java και MAPI Messages
 
 ## Εισαγωγή
@@ -184,11 +179,3 @@ private static MapiMessage createTestMessage(boolean draft) {
 - **Φόρουμ Υποστήριξης και Κοινότητας**: [Υποστήριξη μέσω email από την Aspose](https://forum.aspose.com/c/email/10)
 
 Αξιοποιώντας το Aspose.Email για Java, μπορείτε να δημιουργήσετε διαδραστικές και ενδιαφέρουσες επικοινωνίες μέσω email που αποφέρουν αποτελέσματα. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

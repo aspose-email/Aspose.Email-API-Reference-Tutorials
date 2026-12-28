@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestire al meglio gli allegati di posta elettronica con Aspose.Email per .NET
 
 ## Introduzione
@@ -54,12 +48,3 @@ Scopri come estrarre gli allegati incorporati dai file MSG utilizzando C# e Aspo
 Scopri come preservare il formato MSG incorporato utilizzando Aspose.Email per .NET. Guida dettagliata con codice sorgente.
 ### [Preservare gli allegati TNEF durante la lettura dei messaggi - Approccio C#](./preserving-tnef-attachments-when-reading-messages-csharp-approach/)
 Scopri come conservare gli allegati TNEF utilizzando Aspose.Email per .NET in questa guida dettagliata con codice sorgente.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

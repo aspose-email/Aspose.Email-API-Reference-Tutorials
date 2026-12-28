@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 連線和管理 Exchange 聯絡人
 
 ## 介紹
@@ -163,11 +158,3 @@ MapiContact[] myfolderContacts = client.listContacts(folderInfo.getUri());
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/email/10)
 
 探索這些資源，擴展您對 Aspose.Email for Java 的理解和能力。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

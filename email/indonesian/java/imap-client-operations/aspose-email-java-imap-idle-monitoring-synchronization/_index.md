@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pemantauan Idle IMAP di Java dengan Aspose.Email
 
 ## Perkenalan
@@ -186,11 +181,3 @@ Anda kini telah menguasai pengaturan Pemantauan Waktu Siaga IMAP dan Sinkronisas
 - Jelajahi kemungkinan integrasi dengan sistem atau layanan lain.
 
 Siap membawa aplikasi Java Anda ke tingkat berikutnya? Terapkan solusi ini hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

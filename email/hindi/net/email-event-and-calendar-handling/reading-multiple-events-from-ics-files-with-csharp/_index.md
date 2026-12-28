@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ ICS फ़ाइलों से एकाधिक ईवेंट पढ़ना
-
 
 आज के डिजिटल युग में, ईवेंट और अपॉइंटमेंट को कुशलतापूर्वक प्रबंधित करना व्यवसायों और व्यक्तियों दोनों के लिए महत्वपूर्ण है। यदि आप अपने C# एप्लिकेशन में कैलेंडर डेटा के साथ काम कर रहे हैं, तो आप अक्सर ICS (iCalendar) फ़ाइलों पर आएँगे। इन फ़ाइलों में मानकीकृत प्रारूप में ईवेंट जानकारी होती है, जिससे उन्हें साझा करना और संसाधित करना आसान हो जाता है। इस चरण-दर-चरण मार्गदर्शिका में, हम C# और शक्तिशाली Aspose.Email for .NET लाइब्रेरी का उपयोग करके ICS फ़ाइलों से कई ईवेंट पढ़ने का तरीका जानेंगे।
 
@@ -81,11 +74,3 @@ iCalendar (जिसे अक्सर ICS के नाम से जाना
 
 5. ### मैं .NET के लिए Aspose.Email के अधिक उदाहरण और संसाधन कहां पा सकता हूं?
 आप API दस्तावेज़ और कोड नमूने यहां देख सकते हैं [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

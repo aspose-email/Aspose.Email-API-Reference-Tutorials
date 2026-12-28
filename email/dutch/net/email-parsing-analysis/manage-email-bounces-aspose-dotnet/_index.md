@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efficiënt beheer van e-mailretourzendingen met Aspose.Email voor .NET
 
 ## Invoering
@@ -172,11 +167,3 @@ A: Ja, u kunt het proces automatiseren door Aspose.Email te integreren in uw sys
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 We hopen dat je deze tutorial nuttig vond. Begin vandaag nog met de implementatie van Aspose.Email voor .NET en neem de controle over je e-mailbeheer!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

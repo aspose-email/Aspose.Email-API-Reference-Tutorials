@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握电子邮件自动化：使用 Aspose.Email .NET 连接和管理消息
 
 ## 介绍
@@ -163,11 +158,3 @@ Aspose.Email for .NET 的电子邮件管理功能可应用于各种实际场景�
 - **支持论坛**： [Aspose 电子邮件论坛](https://forum.aspose.com/c/email/10)
 
 利用这些资源来加深您对 Aspose.Email for .NET 的理解和技能。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

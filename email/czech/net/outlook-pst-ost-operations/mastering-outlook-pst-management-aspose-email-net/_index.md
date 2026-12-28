@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí správy souborů PST v Outlooku s Aspose.Email pro .NET
 
 ## Zavedení
@@ -185,11 +180,3 @@ Doporučujeme vám, abyste ve svých projektech využili to, co jste se dnes nau
 - [Fórum podpory Aspose](https://forum.aspose.com/c/email/10)
 
 Využitím Aspose.Email pro .NET můžete převzít kontrolu nad správou souborů PST v Outlooku a integrovat výkonné e-mailové funkce do svých aplikací. Hodně štěstí s programováním!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

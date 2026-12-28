@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Manajemen Exchange Server dengan Aspose.Email untuk Java
 ## Perkenalan
 Dalam lingkungan bisnis yang serba cepat saat ini, manajemen email yang efisien sangatlah penting. Baik Anda seorang profesional TI perusahaan atau pengembang yang ingin mengotomatiskan alur kerja, menghubungkan ke server Exchange dapat menyederhanakan operasi Anda secara signifikan. Panduan lengkap ini akan memandu Anda menggunakan Aspose.Email untuk Java guna menghubungkan dan mengelola Microsoft Exchange Server Anda.
@@ -180,11 +175,3 @@ Langkah selanjutnya termasuk menjelajahi fitur-fitur yang lebih canggih dari pus
    - Pembelian yang valid atau lisensi sementara diperlukan untuk fungsionalitas penuh tanpa batasan.
 4. **Apakah Java 16 merupakan persyaratan yang ketat?**
    - Meskipun disarankan, periksa kompatibilitas dengan versi JDK Anda.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

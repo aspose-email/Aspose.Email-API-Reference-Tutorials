@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Definir codificação de texto padrão com Aspose.Email no .NET: seu guia completo
 
 ## Introdução
@@ -180,11 +175,3 @@ Certifique-se de que a codificação selecionada seja compatível com todos os c
 - **Licença temporária:** [Adquira uma Licença Temporária](https://purchase.aspose.com/temporary-license/)
 
 Seguindo este guia, você estará pronto para implementar e otimizar a codificação de texto em seus aplicativos de e-mail usando o Aspose.Email para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

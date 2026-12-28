@@ -73,9 +73,6 @@ url: /ko/java/exchange-server-integration/aspose-email-java-access-shared-mailbo
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email를 사용한 Java 공유 사서함 액세스 – 가이드
 
 ## 소개
@@ -244,10 +241,6 @@ for (String item : items) {
 - [Aspose.Email for Java를 사용해 EWSClient 인스턴스 생성하기: Exchange Server 통합 가이드](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Aspose.Email for Java로 Exchange 메시지를 효율적으로 연결하고 나열하기: 종합 가이드](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< blocks/products/products-backtop-button >}}
-{{< /blocks/products/pf/main-wrap-class >}}
 ```xml
 <dependency>
     <groupId>com.aspose</groupId>

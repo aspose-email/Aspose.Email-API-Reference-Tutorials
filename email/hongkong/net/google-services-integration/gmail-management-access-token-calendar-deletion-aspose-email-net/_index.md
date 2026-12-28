@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 掌握 Gmail 行事曆管理：存取權杖擷取與自動刪除
 
 ## 介紹
@@ -166,11 +161,3 @@ foreach (ExtendedCalendar calendar in calendars)
 - **支持：** [Aspose 論壇](https://forum.aspose.com/c/email/10)
 
 遵循本指南，您將能夠充分利用 Aspose.Email for .NET 的強大功能來最佳化您的 Gmail 管理任務。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

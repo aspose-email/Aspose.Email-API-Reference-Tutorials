@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear una instancia de ExchangeClient con Aspose.Email para Java: guía paso a paso
 
 ## Introducción
@@ -165,11 +160,3 @@ En este tutorial, hemos explicado cómo crear una instancia de `ExchangeClient` 
 - **Prueba gratuita:** [Pruebe Aspose.Email para Java](https://releases.aspose.com/email/java/)
 - **Licencia temporal:** [Solicitar una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo:** [Foro de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

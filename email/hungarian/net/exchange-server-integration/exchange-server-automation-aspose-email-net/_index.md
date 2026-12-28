@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Server automatizálás az Aspose.Email segítségével .NET-hez: Kapcsolódási és lekérési szabályok
 
 ## Bevezetés
@@ -174,11 +169,3 @@ Ebben az oktatóanyagban megtanultad, hogyan csatlakozhatsz egy Exchange szerver
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Kezdje el az e-mail automatizálás és -kezelés egyszerűsítését az Aspose.Email for .NET segítségével még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML törzs hozzáadása e-mailekhez - C# példa
-
 
 Az e-mailes kommunikáció a modern üzleti és személyes interakciók szerves részévé vált. Míg az egyszerű szöveges e-mailek betöltik a céljukat, a HTML-tartalom beépítése az e-mailekbe nagymértékben javíthatja azok vizuális vonzerejét és funkcionalitását. Ebben a cikkben egy átfogó, lépésről lépésre bemutatjuk, hogyan adhatsz hozzá HTML-törzset e-mailekhez az Aspose.Email for .NET használatával.
 
@@ -88,11 +81,3 @@ Az Aspose.Email for .NET segítségével HTML-tartalom beépítése az e-mail ü
 
 ### Hol találok átfogó dokumentációt az Aspose.Email for .NET-hez?
    Az Aspose dokumentációját a következő címen tekintheti meg: [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

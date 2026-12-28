@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az Exchange e-mail-kezelés elsajátítása az Aspose.Email .NET segítségével
 
 ## Bevezetés
@@ -151,11 +146,3 @@ Készen állsz a következő lépésre? Alkalmazd ezeket a stratégiákat a proj
 - [Ingyenes próbaverzió és ideiglenes licenc](https://releases.aspose.com/email/net/)
 
 Ezekkel az erőforrásokkal a kezedben leszel, és mindenben felkészült vagy arra, hogy kihasználd az Aspose.Email for .NET teljes potenciálját az e-mailek Exchange szervereken történő kezelésében. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

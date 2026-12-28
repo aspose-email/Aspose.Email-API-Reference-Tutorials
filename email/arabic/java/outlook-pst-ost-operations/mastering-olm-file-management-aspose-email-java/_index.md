@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة ملفات OLM باستخدام Aspose.Email لـ Java: دليل شامل
 
 اكتشف العملية السلسة لإدارة ملفات التخزين غير المتصلة بالإنترنت (OLM) في Outlook باستخدام Aspose.Email for Java—وهي أداة قوية لإدارة البريد الإلكتروني في تطبيقات Java.
@@ -193,11 +188,3 @@ for (OlmFolder folder : folders) {
 - [نسخة تجريبية مجانية](https://releases.aspose.com/email/java/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

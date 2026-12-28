@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Speichern Sie PST-Nachrichten in Streams und Dateien mit Aspose.Email für Java
 
 ## Einführung
@@ -209,11 +204,3 @@ Experimentieren Sie mit verschiedenen Konfigurationen und entdecken Sie zusätzl
 - [Support-Forum](https://forum.aspose.com/c/email/10)
 
 Begeben Sie sich noch heute auf Ihre Reise mit Aspose.Email für Java und optimieren Sie Ihre E-Mail-Verwaltungsprozesse!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

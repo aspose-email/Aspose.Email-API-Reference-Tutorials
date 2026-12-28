@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Email 從 POP3 伺服器取得電子郵件
 
 在本指南中，我們將引導您使用強大的 Aspose.Email for Java 程式庫從 POP3 伺服器取得電子郵件。無論您是建立電子郵件用戶端、自動化電子郵件處理，還是僅需要從 POP3 伺服器檢索電子郵件，本逐步教學都將為您提供所需的知識和原始程式碼。
@@ -167,11 +161,3 @@ public class EmailFetcher {
 
 ### 4. 我可以使用 Aspose.Email for Java 安排電子郵件來取得任務嗎？
 是的，您可以使用 Java 的排程庫或框架（如 Quartz Scheduler）來安排電子郵件擷取任務。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

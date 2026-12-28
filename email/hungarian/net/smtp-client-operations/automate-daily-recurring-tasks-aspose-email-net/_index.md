@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizálja a napi ismétlődő feladatokat az Aspose.Email for .NET segítségével
 
 ## Bevezetés
@@ -205,11 +200,3 @@ Készen állsz a gyakorlatba ültetni? Próbálj meg egy napi ismétlődő felad
 
 4. **Mit tegyek, ha a feladataim nem mentődnek el megfelelően az Outlookban?**
    Győződjön meg arról, hogy az Outlook kliens támogatja a MAPI feladatokat, és mentéskor ellenőrizze, hogy a fájl elérési útja helyes-e.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

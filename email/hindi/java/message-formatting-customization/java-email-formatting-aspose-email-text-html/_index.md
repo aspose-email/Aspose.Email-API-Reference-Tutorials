@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email के साथ Java ईमेल फ़ॉर्मेटिंग में महारत हासिल करें: कस्टम टेक्स्ट और HTML विकल्प
 
 ## परिचय
@@ -170,11 +165,3 @@ system.out.println(formattedHtml);
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
 
 इस व्यापक गाइड के साथ, आप एक प्रो की तरह अपने ईमेल अपॉइंटमेंट्स को प्रारूपित करने के लिए Java के लिए Aspose.Email की शक्ति का उपयोग करने के लिए तैयार हैं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

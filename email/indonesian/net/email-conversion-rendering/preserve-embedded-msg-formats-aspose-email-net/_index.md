@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mempertahankan Format Pesan Tertanam Saat Memuat Email dalam .NET dengan Aspose.Email
 
 ## Perkenalan
@@ -145,11 +140,3 @@ Siap untuk menyelami lebih dalam? Terapkan solusi ini dalam proyek Anda dan jela
 - **Uji Coba Gratis**: Uji coba Aspose.Email dengan uji coba gratis dengan mengunduhnya [Di Sini](https://releases.aspose.com/email/net/).
 - **Lisensi Sementara**: Minta lisensi sementara untuk menjelajahi semua fitur [Di Sini](https://purchase.aspose.com/temporary-license/).
 - **Mendukung**:Untuk pertanyaan atau masalah apa pun, kunjungi [forum dukungan](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

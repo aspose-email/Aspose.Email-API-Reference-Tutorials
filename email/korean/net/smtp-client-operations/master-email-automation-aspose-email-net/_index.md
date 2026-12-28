@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 마스터 이메일 자동화: Aspose.Email for .NET을 사용하여 Exchange 목록 연결 및 관리
 
 ## 소개
@@ -148,11 +143,3 @@ EWS 연결은 사서함 데이터에 액세스하는 데 필수적입니다. 이
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET으로 이메일 자동화의 세계로 뛰어들어 오늘 귀하의 애플리케이션의 역량을 한 단계 높여보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

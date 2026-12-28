@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo liên hệ Outlook bằng Aspose.Email cho Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -160,11 +155,3 @@ A5: Sử dụng Maven hoặc Gradle dependency để đưa Aspose.Email vào d�
 - **Mua**: Để mua giấy phép, hãy truy cập [Trang mua hàng Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí & Giấy phép tạm thời**: Thử các tính năng có chức năng hạn chế thông qua [Dùng thử miễn phí](https://releases.aspose.com/email/java/) hoặc xin giấy phép tạm thời tại [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Đối với bất kỳ thắc mắc nào, hãy truy cập [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Transfert d'e-mails SMTP avec Aspose.Email pour Java : guide complet
 
 À l'ère du numérique, la gestion programmatique des e-mails est essentielle pour les développeurs travaillant sur des systèmes de communication d'entreprise ou client. Ce guide explique en détail comment configurer un client SMTP avec Aspose.Email pour Java afin de transférer efficacement les e-mails sans utiliser `MailMessage`. Explorons comment cet outil puissant peut répondre à vos besoins d’automatisation des e-mails.
@@ -128,11 +123,3 @@ try {
     // Transférez l'e-mail à l'aide de l'instance SmtpClient et de la collection de destinataires.
     client.forward("Sender@domain.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

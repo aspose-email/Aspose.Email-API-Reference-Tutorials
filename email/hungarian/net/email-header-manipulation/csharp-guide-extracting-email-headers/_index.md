@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# útmutató - E-mail fejlécek kinyerése
-
 
 Elgondolkodtál már azon, hogyan lehet kinyerni az e-mail fejléceket C# használatával? Az e-mail fejlécek értékes információkat tartalmaznak a feladóról, a címzettről, a tárgyról és számos egyéb részletről. Ebben az útmutatóban lépésről lépésre végigvezetünk az e-mail fejlécek kinyerésének folyamatán a hatékony Aspose.Email for .NET könyvtár használatával. Ez a könyvtár átfogó funkciókészletet biztosít az e-mailek kezeléséhez a .NET alkalmazásokban.
 
@@ -171,11 +164,3 @@ if (subject.Contains("urgent"))
 ### Hol tudom elérni az Aspose.Email dokumentációját és letölteni a könyvtárat?
 
 A dokumentációt megtalálod a következő címen: [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/)A könyvtár letöltéséhez látogasson el ide: [https://releases.aspose.com/email/net/](https://releases.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

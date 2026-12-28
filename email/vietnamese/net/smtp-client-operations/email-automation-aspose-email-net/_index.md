@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ tự động hóa email: Kết nối và quản lý tin nhắn với Aspose.Email .NET
 
 ## Giới thiệu
@@ -163,11 +158,3 @@ Các bước tiếp theo có thể bao gồm khám phá các tính năng bổ su
 - **Diễn đàn hỗ trợ**: [Diễn đàn Email Aspose](https://forum.aspose.com/c/email/10)
 
 Hãy tận dụng những tài nguyên này để nâng cao hiểu biết và kỹ năng của bạn với Aspose.Email cho .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email का उपयोग करके .NET में POP3 क्लाइंट कैसे कार्यान्वित करें
 
 ## परिचय
@@ -178,11 +173,3 @@ finally
    - हाँ, बस अपडेट करें `host` अपने प्रदाता के POP3 सर्वर पते से मेल खाने के लिए चर का चयन करें।
 4. **ईमेल प्राप्त करने के लिए Aspose.Email का उपयोग करते समय मुझे किन सुरक्षा उपायों पर विचार करना चाहिए?**
    - हमेशा सुरक्षित कनेक्शन सुनिश्चित करें और पासवर्ड जैसे संवेदनशील डेटा को जिम्मेदारी से संभालें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

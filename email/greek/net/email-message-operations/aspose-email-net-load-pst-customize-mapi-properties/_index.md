@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Διαχείριση Κύριας Ηλεκτρονικής Διεύθυνσης: Φόρτωση Αρχείων PST και Προσαρμογή Ιδιοτήτων MAPI με το Aspose.Email .NET
 
 ## Εισαγωγή
@@ -133,11 +128,3 @@ class Program
         // Δημιουργήστε και προσθέστε προσαρμοσμένες ιδιότητες με όνομα
         MapiProperty namedProperty1 = new MapiNamedProperty(GenerateNamedPropertyTag(0, MapiPropertyType.PT_LONG), "ITEM_ID\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

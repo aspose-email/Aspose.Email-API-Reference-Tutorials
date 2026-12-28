@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET Kullanarak Outlook Görevlerinde Aylık Tekrarlama Desenleri Nasıl Ayarlanır
 
 ## giriiş
@@ -193,11 +188,3 @@ Aspose.Email'in ek özelliklerini keşfedin veya çözümü gereksinimlerinize g
 - **Destek Forumu:** [Yardım ve ipuçları için topluluğa katılın](https://forum.aspose.com/c/email/10)
 
 Bu eğitim, Aspose.Email .NET kullanarak Outlook görevlerinde aylık tekrarlama kalıplarını uygulamak için sağlam bir temel sağlar. Daha fazla özelliği keşfetmek ve uygulamanızın zamanlama yeteneklerini geliştirmek için belgelere daha derinlemesine dalın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

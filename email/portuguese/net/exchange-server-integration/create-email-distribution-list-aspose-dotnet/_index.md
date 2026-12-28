@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar e salvar uma lista de distribuição de e-mail usando Aspose.Email para .NET
 
 ## Introdução
@@ -156,11 +151,3 @@ Para aprimorar ainda mais suas habilidades, explore recursos adicionais do Aspos
 - **Teste grátis**: [Comece com um teste gratuito](https://releases.aspose.com/email/net/)
 - **Licença Temporária**: [Solicitar uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Fórum de Suporte**: [Discuta problemas e soluções aqui](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

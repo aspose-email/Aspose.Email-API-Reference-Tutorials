@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Exchange Server'da Ana Görev Yönetimi
 
 Görevleri etkili bir şekilde yönetmek, özellikle kapsamlı e-posta iletişimi ve planlamasıyla uğraşırken her türlü iş ortamında önemlidir. Bu kapsamlı kılavuz, bir Exchange sunucusunda görev yönetimini kolaylaştırmak için Aspose.Email for .NET'in nasıl kullanılacağını gösterecektir.
@@ -176,11 +171,3 @@ Bu çözümleri uygulamaya hazır mısınız? Şuraya gidin: [Aspose'un belgeler
 - **Ücretsiz Deneme**Özellikleri değerlendirmek için ücretsiz denemeye başlayın [bu bağlantı](https://releases.aspose.com/email/net/).
 - **Geçici Lisans**: Uzun süreli testler için geçici bir lisans edinin [Burada](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Yardıma mı ihtiyacınız var? Aspose topluluk forumlarına katılın veya doğrudan destek ekibiyle iletişime geçin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

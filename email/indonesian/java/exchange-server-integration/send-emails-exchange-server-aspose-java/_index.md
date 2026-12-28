@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengirim Email Menggunakan Aspose.Email untuk Java melalui Exchange Server
 
 ## Perkenalan
@@ -190,11 +185,3 @@ Untuk kinerja optimal:
 
 ## Kesimpulan
 Dengan mengikuti panduan ini, Anda telah mempelajari cara menginisialisasi `ExchangeClient`, membuat sebuah `MailMessage`, dan mengirim email melalui server Exchange Microsoft menggunakan Aspose.Email untuk Java. Pengetahuan ini memungkinkan otomatisasi email yang andal dalam aplikasi Java Anda, meningkatkan efisiensi komunikasi dalam berbagai kasus penggunaan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

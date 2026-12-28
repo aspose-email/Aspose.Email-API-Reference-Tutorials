@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как добавлять вложения в события календаря Outlook с помощью Aspose.Email для .NET
 
 ## Введение
@@ -168,11 +163,3 @@ Aspose.Email поддерживает различные почтовые кли
 - **Поддерживать**: [Форум электронной почты Aspose](https://forum.aspose.com/c/email/10)
 
 Изучите эти ресурсы для получения дополнительной поддержки и информации при внедрении этого решения в свои приложения!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

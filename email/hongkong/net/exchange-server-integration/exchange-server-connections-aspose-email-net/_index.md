@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Exchange Server 與 Aspose.Email .NET 的集成
 
 厭倦了連接到 Microsoft Exchange 伺服器的繁瑣流程？探索 Aspose.Email for .NET 如何簡化這些任務，實現與 Microsoft Exchange Web 服務 (EWS) 的無縫整合。本教學將引導您連接到 Exchange 伺服器並管理「已刪除郵件」資料夾中的電子郵件。學習使用 Aspose.Email 強大工具的高效技巧。
@@ -156,11 +151,3 @@ A5：參觀 [Aspose 購買頁面](https://purchase.aspose.com/buy) 根據您的�
 - **支援**：加入社群論壇，獲取問題和支持 [Aspose 論壇](https://forum。aspose.com/c/email/10).
 
 準備好像專業人士一樣管理您的 Exchange 電子郵件了嗎？立即深入了解 Aspose.Email for .NET！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

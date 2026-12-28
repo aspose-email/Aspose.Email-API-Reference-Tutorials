@@ -69,11 +69,6 @@ url: /cs/java/exchange-server-integration/aspose-email-java-ews-client-user-mana
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ovládání správy e‑mailů: Aspose.Email Java pro uživatele a impersonaci EWS klienta
 
 ## Úvod
@@ -254,12 +249,3 @@ A: Ukládejte je do šifrovaných konfiguračních souborů nebo použijte Azure
 - [Jak vytvořit instanci EWSClient pomocí Aspose.Email pro Java: Průvodce integrací Exchange Serveru](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Jak se připojit k Microsoft Exchange Serveru pomocí Aspose.Email pro Java a EWS](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-ews-java/)
 - [Automatizace správy e‑mailů s Aspose.Email a Java EWS klientem: Kompletní průvodce](/email/java/exchange-server-integration/aspose-email-java-ews-client-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

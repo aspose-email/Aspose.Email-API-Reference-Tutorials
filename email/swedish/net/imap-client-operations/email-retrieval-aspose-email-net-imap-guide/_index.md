@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering email retrieval with Aspose.Email for .NET: Din ultimata IMAP-klient och frågeguide
 
 ## Introduktion
@@ -218,11 +213,3 @@ Utforska vidare genom att integrera andra Aspose.Email-funktioner eller fördjup
    - Använd batchbearbetning och effektiva frågestrukturer för att hantera resurser effektivt.
 4. **Vilka alternativ finns det till Aspose.Email för att hämta e-post i .NET?**
    - Överväg bibliotek som MailKit eller System.Net.Mail, men Aspose.Email erbjuder bredare funktionalitet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

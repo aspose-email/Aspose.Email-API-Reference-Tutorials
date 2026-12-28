@@ -64,10 +64,6 @@ url: /tr/java/attachments-handling/manage-eml-attachments-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EML dosyasını Java’da ayrıştırma – Aspose.Email ile e-posta eklerini çıkarma
 
 ## Giriş
@@ -276,10 +272,3 @@ A: Tam bir lisans edinmek için [Aspose'un Satın Alma Sayfasını](https://purc
 - [Aspose.Email for Java ile EML dosyasını okuyun ve görüntüleyin](/email/java/email-message-operations/load-display-eml-emails-aspose-java/)
 - [Aspose.Email for Java ile EML'yi MSG'ye dönüştürün – Adım‑adım Kılavuz](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
 - [Maven Aspose Email: EML'de TNEF Eklerini Koru (Java)](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

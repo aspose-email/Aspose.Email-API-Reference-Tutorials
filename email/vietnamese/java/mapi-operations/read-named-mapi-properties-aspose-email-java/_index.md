@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách đọc các thuộc tính MAPI được đặt tên bằng Aspose.Email trong Java
 
 ## Giới thiệu
@@ -201,11 +196,3 @@ Tại sao không thử? Việc triển khai giải pháp này có thể cải th
    - Có, lặp lại bộ sưu tập tệp đính kèm và áp dụng logic trích xuất thuộc tính tương tự cho từng mục.
 3. **Nếu ứng dụng của tôi cần xử lý email ở định dạng khác ngoài MSG hoặc EML thì sao?**
    - Aspose.Email hỗ trợ nhiều định dạng email khác nhau; tham khảo [Tài liệu của Aspose](https://docs.aspose.com/email/java/) để biết thêm chi tiết.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

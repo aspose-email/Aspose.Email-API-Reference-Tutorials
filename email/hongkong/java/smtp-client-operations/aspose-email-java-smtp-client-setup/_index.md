@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 設定 SMTP 用戶端：逐步指南
 
 在當今的數位環境中，以程式設計方式發送電子郵件的能力對於客戶通知和自動報告系統等各種應用至關重要。本指南將指導您如何使用 Aspose.Email for Java 簡化可靠且安全的電子郵件用戶端的設定。
@@ -196,11 +191,3 @@ client.noop();
 - **免費試用**：從這裡開始您的免費試用： [Aspose 免費試用](https://releases.aspose.com/email/java/)
 - **臨時執照**：申請臨時許可證 [Aspose臨時許可證](https://purchase.aspose.com/temporary-license/)
 - **支援論壇**：參與討論 [Aspose 支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

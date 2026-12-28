@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Outlook PST Dosyaları Nasıl Oluşturulur ve Yönetilir
 
 ## giriiş
@@ -183,11 +178,3 @@ Bu kılavuzu takip ederek artık Aspose.Email for .NET kullanarak PST dosyaları
 - **Destek Forumu**: [Aspose E-posta Desteği](https://forum.aspose.com/c/email/10)
 
 Bu kapsamlı kılavuzla, Aspose.Email for .NET kullanarak PST dosyaları oluşturmaya ve yönetmeye başlamak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

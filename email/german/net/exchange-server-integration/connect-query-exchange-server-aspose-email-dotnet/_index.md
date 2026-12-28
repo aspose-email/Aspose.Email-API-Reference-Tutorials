@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So stellen Sie eine Verbindung zu einem Exchange-Server her und fragen ihn ab mithilfe von Aspose.Email für .NET
 
 Willkommen zu unserem umfassenden Leitfaden zur Verbindung mit dem Exchange Web Service (EWS) mithilfe von Aspose.Email für .NET. Dieses Tutorial eignet sich ideal für Entwickler, die E-Mail-Aufgaben automatisieren möchten, oder Systemadministratoren, die die Serverfunktionen erweitern möchten.
@@ -184,11 +179,3 @@ Um Ihre Reise mit Aspose.Email fortzusetzen, entdecken Sie weitere Funktionen wi
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 
 Wir hoffen, dieser Leitfaden war hilfreich. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

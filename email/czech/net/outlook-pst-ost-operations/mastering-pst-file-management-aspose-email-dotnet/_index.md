@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí správy PST souborů s Aspose.Email pro .NET
 
 ## Zavedení
@@ -148,11 +143,3 @@ A5: Ačkoli existují i jiné knihovny, Aspose.Email nabízí komplexní funkce 
 - **Podpora**: [Fórum komunity Aspose](https://forum.aspose.com/c/email/10)
 
 Tento tutoriál si klade za cíl poskytnout vám znalosti a nástroje potřebné k efektivní správě souborů OST/PST pomocí Aspose.Email pro .NET. Přeji vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

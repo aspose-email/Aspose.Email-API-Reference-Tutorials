@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Google OAuth ve Takvim Yönetimi için Aspose.Email .NET'te Uzmanlaşma
 
 ## giriiş
@@ -193,11 +188,3 @@ Daha fazla keşif için daha derinlere dalmayı düşünün [Aspose.E-posta belg
 ## Kaynaklar
 - **Belgeler:** [Aspose E-posta Belgeleri](https://reference.aspose.com/email/net/)
 - **İndirmek:** [Aspose E-posta Sürüm Notları](https://downloads.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

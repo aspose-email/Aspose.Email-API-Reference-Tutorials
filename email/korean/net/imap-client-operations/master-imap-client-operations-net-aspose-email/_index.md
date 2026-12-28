@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 .NET에서 IMAP 클라이언트 작업 마스터하기
 
 ## 소개
@@ -207,11 +202,3 @@ Aspose.Email .NET 라이브러리를 사용하여 폴더를 연결, 삭제 및 �
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 이 가이드를 따라 하면 이제 Aspose.Email for .NET을 사용하여 IMAP 클라이언트 작업을 자신 있게 처리할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

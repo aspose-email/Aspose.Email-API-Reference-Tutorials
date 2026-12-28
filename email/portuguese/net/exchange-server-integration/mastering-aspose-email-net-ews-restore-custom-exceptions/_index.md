@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine o Aspose.Email .NET: Implemente a restauração EWS com exceções personalizadas
 
 ## Introdução
@@ -198,11 +193,3 @@ Pronto para dar o próximo passo? Implemente essas estratégias em seus projetos
    - Use o Gerenciador de Pacotes NuGet ou o .NET CLI para adicionar o pacote ao seu projeto.
 3. **Posso usar o Aspose.Email com versões mais antigas do .NET Framework?**
    - Sim, mas garanta a compatibilidade verificando a documentação da biblioteca.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

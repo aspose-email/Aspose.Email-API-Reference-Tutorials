@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Pemformatan dan Kustomisasi Email untuk Aspose.Email Java
 
 Kuasai pemformatan konten email dengan tutorial Java Aspose.Email kami yang terperinci. Panduan langkah demi langkah ini menunjukkan cara membuat email HTML berformat kaya, mengatur konten teks alternatif, memanipulasi tajuk email, dan menyesuaikan tampilan pesan. Setiap tutorial mencakup contoh kode Java yang berfungsi, catatan implementasi, dan praktik terbaik untuk membantu Anda membangun aplikasi yang menghasilkan pesan email yang tampak profesional dengan pemformatan dan penyesuaian yang tepat.
@@ -54,11 +49,3 @@ Pelajari cara menyimpan templat email secara efisien menggunakan Aspose.Email un
 - [Forum Aspose.Email](https://forum.aspose.com/c/email)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

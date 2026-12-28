@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 從 NSF 儲存讀取訊息
-
 
 ## 使用 C# 從 NSF 儲存讀取訊息簡介
 
@@ -26,7 +19,6 @@
 
 1. Visual Studio 或任何首選的 C# 開發環境。
 2. Aspose.Email for .NET 函式庫。您可以從以下位置下載 [這裡](https://releases。aspose.com/email/net).
-
 
 ## 導入必要的庫
 - 在您的 C# 專案中，匯入 Aspose.Email 和 Aspose.Email.Storage.Nsf 命名空間：
@@ -81,11 +73,3 @@ using (NotesStorageFacility nsf = new NotesStorageFacility(dataDir + "SampleNSF.
 
 ### 5. 使用 Aspose.Email for .NET 處理 Zimbra TGZ 儲存時有什麼限制嗎？
 Aspose.Email for .NET 提供了與 Zimbra TGZ 儲存體協同工作的強大功能，但請注意文件中提到的具體限制。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 加载和保存 EML 文件：综合指南
 
 ## 介绍
@@ -189,11 +184,3 @@ Console.WriteLine($"Email saved as MSG at: {outputFilePath}");
 - **文档：** [Aspose Email .NET 参考](https://reference.aspose.com/email/net/)
 - **下载：** [最新发布](https://releases.aspose.com/email/net/)
 - **购买：** [购买 Aspose.Email for .NET]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

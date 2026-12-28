@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Outlook-notities maken en beheren met Aspose.Email voor Java
 
 ## Invoering
@@ -193,11 +188,3 @@ U zou nu een goed begrip moeten hebben van hoe u Outlook-notities kunt maken en 
 - **Gratis proefperiode**Download en test de bibliotheek zonder beperkingen van [Aspose gratis proefversies](https://releases.aspose.com/email/java/)
 - **Tijdelijke licentie**: Vraag een tijdelijke vergunning aan op [Aspose's licentiepagina](https://purchase.aspose.com/temporary-license/)
 - **Steun**: Neem deel aan discussies of zoek hulp op de [Aspose Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

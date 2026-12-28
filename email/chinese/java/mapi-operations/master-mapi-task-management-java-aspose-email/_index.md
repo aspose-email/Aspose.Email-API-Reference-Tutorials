@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 掌握 Java 中的 MAPI 任务管理
 
 高效的任务管理对于生产力和组织至关重要。借助合适的工具，您可以无缝简化此流程。在本指南中，我们将探讨如何使用 Aspose.Email for Java 创建、保存、读取和操作类似 Microsoft Outlook 的 MAPI 任务。利用 Aspose.Email，您可以轻松地在应用程序中实现任务管理的自动化。无论您是经验丰富的开发人员还是刚刚入门，本指南都能帮助您掌握 MAPI 任务管理所需的技能。
@@ -232,11 +227,3 @@ In this guide, you've learned how to set up Aspose.Email for Java, create and sa
 - Explore more features of Aspose.Email for Java.
 - Experiment with different task configurations to suit your needs.
 - Share your knowledge by writing about your experiences or creating tutorials.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -65,11 +65,6 @@ url: /fr/java/calendar-appointments/aspose-email-java-filter-exchange-appointmen
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Construire une requête Exchange en Java – Filtrer les rendez‑vous par date
 
 Une gestion efficace des rendez‑vous est cruciale dans l'environnement professionnel actuel, où une planification efficace améliore la productivité organisationnelle. En **adding the Aspose.Email Maven dependency** et **building an exchange query java** qui filtre les rendez‑vous d'un serveur Exchange en fonction de plages de dates spécifiques, vous pouvez rationaliser les opérations et améliorer la gestion du temps. Ce tutoriel vous guide à travers l'ensemble du processus, de la configuration de l'environnement à l'exécution de la requête, et vous montre comment **retrieve exchange calendar events** de manière fiable.
@@ -253,11 +248,3 @@ Filtering Exchange server appointments by date using Aspose.Email for Java simpl
 - [Guide de connexion du calendrier Exchange avec Aspose.Email pour Java | Intégration du serveur Exchange](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Meilleures pratiques de pagination Java – Implémenter des rendez‑vous paginés avec Aspose.Email pour serveurs Exchange](/email/java/calendar-appointments/java-aspose-email-paginated-appointments/)
 - [Gestion des rendez‑vous Exchange avec Aspose.Email pour Java : guide complet](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

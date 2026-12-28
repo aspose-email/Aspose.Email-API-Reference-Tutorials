@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java ile IMAP İstemcisini Yapılandırma: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -146,11 +141,3 @@ Artık Aspose.Email for Java kullanarak bir IMAP istemcisi kurma konusunda ustal
 - [Destek](https://forum.aspose.com/c/email/10)
 
 Bu kılavuz, Java'da Aspose.Email kullanarak bir IMAP istemcisini yapılandırmaya yönelik kapsamlı bir yol gösterici sağlayarak, e-posta entegrasyon görevlerini güvenle ve etkili bir şekilde halletmenizi sağlar.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

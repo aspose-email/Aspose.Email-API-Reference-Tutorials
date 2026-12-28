@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET ile IMAP E-posta Alımında Ustalaşma: Adım Adım Kılavuz
 
 ## giriiş
@@ -171,11 +166,3 @@ C5: Yalnızca gerekli verileri alın, sonuçları daraltmak için filtreler kull
 - **Destek Forumu**: [Aspose E-posta Desteği](https://forum.aspose.com/c/email/10) 
 
 Bu kaynaklarla, .NET projeleriniz için Aspose.Email'i kullanmaya başlamak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

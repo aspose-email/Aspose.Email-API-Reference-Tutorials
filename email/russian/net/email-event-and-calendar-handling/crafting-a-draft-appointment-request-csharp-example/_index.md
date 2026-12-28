@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Создание проекта запроса на встречу — пример на C#
-
 
 В современном быстро меняющемся мире эффективная коммуникация является ключом к поддержанию успешных деловых отношений. Отправка хорошо структурированных и профессионально составленных писем с запросами на встречу может значительно повысить ваши шансы на проведение важных встреч. В этом руководстве мы рассмотрим процесс создания черновика письма с запросом на встречу с использованием библиотеки Aspose.Email для .NET. Это пошаговое руководство позволит вам легко интегрировать эту функциональность в ваши приложения C#.
 
@@ -122,11 +115,3 @@ draftMessage.AddAlternateView(appointment.RequestApointment());
 ### Где я могу найти более подробную информацию об Aspose.Email для .NET?
 
 Для получения более подробной документации и ресурсов вы можете посетить [Справочник Aspose.Email для .NET](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

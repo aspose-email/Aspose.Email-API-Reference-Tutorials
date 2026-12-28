@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo agregar archivos adjuntos TNEF a correos electrónicos usando Aspose.Email para .NET
 
 ## Introducción
@@ -144,11 +139,3 @@ Para una mayor exploración, considere estos recursos:
 - [Prueba gratuita y licencias temporales](https://releases.aspose.com/email/net/)
 
 Interactúe con la comunidad o busque apoyo en el [Foro de Aspose](https://forum.aspose.com/c/email/10) Para cualquier consulta. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

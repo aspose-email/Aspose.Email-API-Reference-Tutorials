@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 MAPI 메시지 마스터하기
 
 오늘날의 디지털 시대에 효과적인 이메일 관리는 기업 내 원활한 소통과 개인 업무 모두에 필수적입니다. 특정 팔로우업 옵션이나 투표 버튼이 포함된 이메일을 프로그래밍 방식으로 제작해야 했던 적이 있으신가요? 이 튜토리얼에서는 강력한 이메일 관리 도구의 사용법을 안내합니다. **Aspose.Email** 이를 달성하기 위해 .NET에서 라이브러리를 사용합니다.
@@ -192,11 +187,3 @@ Aspose.Email을 사용하는 동안 성능을 최적화하려면:
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
 
 지금 Aspose.Email for .NET으로 이메일 처리 역량을 강화하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

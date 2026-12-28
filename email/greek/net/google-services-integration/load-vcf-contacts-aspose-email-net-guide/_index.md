@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να φορτώσετε επαφές VCF χρησιμοποιώντας το Aspose.Email για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -152,11 +147,3 @@ using Aspose.Email.Mapi;
 - **Δωρεάν δοκιμή**Δοκιμάστε τις λειτουργίες με διαθέσιμη μια δωρεάν δοκιμαστική περίοδο [εδώ](https://releases.aspose.com/email/net/).
 - **Προσωρινή Άδεια**: Αίτημα προσωρινής άδειας για εκτεταμένη πρόσβαση [εδώ](https://purchase.aspose.com/temporary-license/).
 - **Υποστήριξη**Γίνετε μέλος της κοινότητας και ζητήστε βοήθεια στο [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 MSG 파일에서 연락처를 로드하는 방법
 
 ## 소개
@@ -141,11 +136,3 @@ MSG 파일에서 연락처를 로드하는 방법을 이해하면 다양한 실�
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
 
 이 포괄적인 가이드를 따라 하면 Aspose.Email for .NET을 애플리케이션에 통합하고 강력한 기능을 활용할 수 있는 준비가 완료됩니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

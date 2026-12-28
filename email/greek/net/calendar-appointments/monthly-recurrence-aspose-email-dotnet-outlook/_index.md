@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να ρυθμίσετε μηνιαία μοτίβα επανάληψης στις εργασίες του Outlook χρησιμοποιώντας το Aspose.Email .NET
 
 ## Εισαγωγή
@@ -193,11 +188,3 @@ public static uint CalculateOccurrences(DateTime start, DateTime endBy, string r
 - **Φόρουμ υποστήριξης:** [Γίνετε μέλος της κοινότητας για βοήθεια και συμβουλές](https://forum.aspose.com/c/email/10)
 
 Αυτό το σεμινάριο παρέχει μια σταθερή βάση για την εφαρμογή μηνιαίων μοτίβων επανάληψης σε εργασίες του Outlook χρησιμοποιώντας το Aspose.Email .NET. Εμβαθύνετε στην τεκμηρίωση για να εξερευνήσετε περισσότερες λειτουργίες και να βελτιώσετε τις δυνατότητες προγραμματισμού της εφαρμογής σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail címek validálása az Aspose.Email for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -162,11 +157,3 @@ Készen állsz a gyakorlatba ültetni? Kezdd egy egyszerű megvalósítás kipr�
 - **Támogatás**: [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
 
 Ez az útmutató eszközöket biztosít az e-mail-érvényesítés hatékony megvalósításához és kihasználásához .NET-alkalmazásaiban az Aspose.Email használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

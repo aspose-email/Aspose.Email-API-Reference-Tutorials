@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Υλοποίηση ασφαλούς ανάκτησης email POP3 σε C# χρησιμοποιώντας Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -169,11 +164,3 @@ for (int i = 0; i < messageList.Count; i++)
 - [Φόρουμ Υποστήριξης Aspose](https://forum.aspose.com/c/email/10)
 
 Με αυτόν τον ολοκληρωμένο οδηγό, είστε πλέον έτοιμοι να υλοποιήσετε και να βελτιστοποιήσετε μια σύνδεση-πελάτη POP3 χρησιμοποιώντας το Aspose.Email για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

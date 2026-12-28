@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके TNEF अनुलग्नकों को संरक्षित करें: एक संपूर्ण गाइड
 
 क्या आप ईमेल रूपांतरण के दौरान TNEF अनुलग्नकों की अखंडता को बनाए रखने में चुनौतियों का सामना कर रहे हैं? कई डेवलपर्स मूल सीमाओं के खो जाने के कारण दूषित या अधूरी फ़ाइलों से जूझते हैं। यह मार्गदर्शिका आपको बताएगी कि इन महत्वपूर्ण अनुलग्नक सीमाओं को सहजता से संरक्षित करने के लिए .NET के लिए Aspose.Email का उपयोग कैसे करें।
@@ -147,11 +142,3 @@ message.Save(emlFilePath, Aspose.Email.SaveOptions.DefaultEml);
 - **सहायता**: [Aspose ईमेल फोरम](https://forum.aspose.com/c/email/10)
 
 हमें उम्मीद है कि यह गाइड आपको Aspose.Email का उपयोग करके अपने .NET प्रोजेक्ट्स में TNEF अनुलग्नकों को प्रभावी ढंग से प्रबंधित करने में सक्षम बनाएगी। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

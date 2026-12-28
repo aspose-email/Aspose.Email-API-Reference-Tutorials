@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET meistern: Jährlich wiederkehrende Aufgaben erstellen
 
 Willkommen zum umfassenden Leitfaden zum Erstellen jährlich wiederkehrender Aufgaben mit Aspose.Email für .NET. Dieses Tutorial richtet sich sowohl an erfahrene Entwickler als auch an Anfänger und bietet klare Anweisungen und Codebeispiele, die Ihnen bei der Implementierung wiederkehrender Aufgaben in Ihren Anwendungen helfen.
@@ -168,11 +163,3 @@ Bereit für die Implementierung dieser Lösung? Probieren Sie sie in Ihrem näch
 - **Temporäre Lizenz**: Hier anfordern [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
 
 Nutzen Sie die Leistungsfähigkeit von Aspose.Email für .NET, um Ihre Aufgabenverwaltungsprozesse zu optimieren und die Produktivität Ihrer Anwendungen zu steigern. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

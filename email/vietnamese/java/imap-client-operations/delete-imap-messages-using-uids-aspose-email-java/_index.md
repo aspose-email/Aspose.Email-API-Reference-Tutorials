@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Xóa hiệu quả tin nhắn IMAP bằng UID với Aspose.Email cho Java
 
 ## Giới thiệu
@@ -211,11 +206,3 @@ Bây giờ bạn đã hiểu rõ cách sử dụng Aspose.Email for Java để q
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/email/java/)
 
 Để được hỗ trợ thêm, hãy truy cập [Diễn đàn Aspose](https://forum.aspose.com/c/email/10) để kết nối với những người dùng và chuyên gia khác. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

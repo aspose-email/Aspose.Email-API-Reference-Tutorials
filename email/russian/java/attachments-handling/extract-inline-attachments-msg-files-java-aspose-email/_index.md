@@ -64,10 +64,6 @@ url: /ru/java/attachments-handling/extract-inline-attachments-msg-files-java-asp
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Чтение файлов msg java и извлечение встроенных вложений
 
 ## Введение
@@ -280,11 +276,3 @@ static void SaveAttachment(MapiAttachment attachment, String fileName) throws IO
 - [Как загрузить и разобрать файлы Outlook MSG с помощью Aspose.Email for Java: Полное руководство](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [Как извлечь вложения из файлов msg с помощью Aspose.Email for Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
 - [Aspose Email Java Master: разбор вложений Msg](/email/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

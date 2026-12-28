@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用して .NET で PST ファイルから MemoryStream にメールを保存する方法
 ## 導入
 PSTファイルからメールをディスクに保存せずに抽出することで、データのアーカイブと処理を大幅に効率化できます。このチュートリアルでは、Aspose.Email for .NETを使用してメッセージを直接PSTファイルに保存する方法を説明します。 `MemoryStream`効率性と柔軟性の両方が向上します。
@@ -135,11 +130,3 @@ PSTファイルからメールを保存する方法を学びました `MemoryStr
 - [無料トライアル](https://releases.aspose.com/email/net/)
 - [一時ライセンス申請](https://purchase.aspose.com/temporary-license/)
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

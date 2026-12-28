@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man sparar e-postmeddelanden som MHTML med avancerade renderingsalternativ med Aspose.Email för .NET
 
 ## Introduktion
@@ -167,11 +162,3 @@ Du har lärt dig hur du laddar och sparar e-postmeddelanden som MHT-filer med hj
 - [Gratis provperiod](https://releases.aspose.com/email/net/)
 - [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

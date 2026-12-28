@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kết nối an toàn đến máy chủ POP3 trong Java bằng Aspose.Email
 ## Giới thiệu
 Bạn đang gặp khó khăn khi kết nối với máy chủ POP3 bằng Java? Hướng dẫn này sẽ giúp bạn kết nối an toàn với máy chủ POP3 bằng Aspose.Email cho Java, cho dù chúng yêu cầu SSL hay cần truy cập qua proxy HTTP. Đến cuối hướng dẫn này, bạn sẽ được trang bị để thiết lập kết nối email an toàn một cách dễ dàng.
@@ -120,11 +115,3 @@ Bây giờ bạn đã biết cách kết nối với máy chủ POP3 bằng nhi�
 - **Giấy phép tạm thời:** [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 Hướng dẫn này trang bị cho bạn kiến thức để triển khai và quản lý kết nối máy chủ POP3 một cách tự tin bằng Aspose.Email for Java, nâng cao khả năng quản lý email của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

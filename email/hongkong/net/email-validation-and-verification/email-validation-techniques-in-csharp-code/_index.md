@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#程式碼中的電子郵件驗證技術
 
-
 電子郵件驗證是軟體開發中至關重要的環節，它確保使用者輸入的電子郵件地址準確無誤且格式正確。 Aspose.Email for .NET 提供了強大的工具，在 C# 程式碼中實現有效的電子郵件驗證技術。在本文中，我們將使用程式碼片段和範例逐步指導您完成整個過程。
-
 
 ## 電子郵件驗證簡介
 
@@ -230,11 +222,3 @@ Aspose.Email 不直接提供一次性電子郵件偵測。但是，您可以整�
 ### 如何防止電子郵件驗證功能被濫用？
 
 實施速率限制和 CAPTCHA 機制，以防止濫用您的電子郵件驗證服務並確保合法使用。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

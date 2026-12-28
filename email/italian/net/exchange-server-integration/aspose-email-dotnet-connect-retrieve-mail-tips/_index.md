@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guida alla connessione e al recupero dei suggerimenti di posta in Aspose.Email .NET per l'integrazione con Exchange Server
 
 Gestire in modo efficiente le email aziendali è fondamentale per le aziende. L'utilizzo di Aspose.Email .NET per connettersi a un server Exchange e recuperare suggerimenti per le email può migliorare significativamente l'efficienza del sistema di posta elettronica. Questo tutorial vi guiderà attraverso il processo, migliorando la gestione delle notifiche email.
@@ -191,11 +186,3 @@ Connettersi a un server Exchange e recuperare suggerimenti di posta elettronica 
 4. **Come posso aggiornare il mio pacchetto Aspose.Email per .NET?**
    - Utilizzare NuGet Package Manager o i comandi CLI per recuperare la versione più recente della libreria.
 5. **C'è un modo per usare i suggerimenti di posta in n
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

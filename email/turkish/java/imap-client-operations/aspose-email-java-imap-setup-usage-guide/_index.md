@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java IMAP Kurulumu: Geliştiriciler için Güvenli Yapılandırma ve Kullanım Kılavuzu
 
 **giriiş**
@@ -203,11 +198,3 @@ Daha fazla araştırma için, mesaj manipülasyonu veya diğer sistemlerle enteg
 **Kaynaklar**
 - Belgeler: [Aspose.E-posta Java Referansı](https://reference.aspose.com/email/java/)
 - İndirmek:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

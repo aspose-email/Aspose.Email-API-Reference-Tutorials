@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automazione della posta elettronica: connetti e gestisci gli elenchi di Exchange utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -148,11 +143,3 @@ Pronti a portare le vostre competenze di integrazione a un livello superiore? Im
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
 
 Immergiti nel mondo dell'automazione della posta elettronica con Aspose.Email per .NET e potenzia subito le capacità della tua applicazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

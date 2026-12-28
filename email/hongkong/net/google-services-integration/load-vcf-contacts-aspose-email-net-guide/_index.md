@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 載入 VCF 聯絡人：綜合指南
 
 ## 介紹
@@ -152,11 +147,3 @@ Aspose.Email 支援多種字元集，包括 UTF-8 和 ASCII。務必確保 VCF �
 - **免費試用**：免費試用各種功能 [這裡](https://releases。aspose.com/email/net/).
 - **臨時執照**：申請臨時許可證以延長存取權限 [這裡](https://purchase。aspose.com/temporary-license/).
 - **支援**：加入社群並尋求協助 [Aspose 支援論壇](https://forum。aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

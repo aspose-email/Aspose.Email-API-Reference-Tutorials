@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 SMTP 클라이언트와 SOCKS 프록시를 사용하여 이메일을 보내는 방법
 
 ## 소개
@@ -197,11 +192,3 @@ A5: 아니요, Aspose.Email은 SSL/TLS와 같은 다른 보안 옵션을 지원�
 - [Aspose.Email 무료 체험판](https://releases.aspose.com/email/net/)
 - [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - [Aspose 이메일 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando conexões do Exchange Server e gerenciamento de pastas com Aspose.Email .NET
 
 ## Introdução
@@ -211,11 +206,3 @@ Pronto para dar o próximo passo? Experimente implementar esta solução no seu 
 - **Download**: [Comunicados de e-mail do Aspose](https://releases.aspose.com/email/net/)
 - **Comprar**: [Compre Aspose.Email](https://purchase.aspose.com/buy)
 - **Teste grátis**: [Teste grátis do Aspose.Email](https://www.aspose.com/purchase/pricing.aspx?id=119)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

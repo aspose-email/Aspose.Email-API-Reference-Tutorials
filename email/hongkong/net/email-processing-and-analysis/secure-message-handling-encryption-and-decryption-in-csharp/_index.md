@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 安全訊息處理 - C# 中的加密與解密
-
 
 在當今的數位時代，確保通訊過程中敏感資訊的安全至關重要。網路威脅不斷演變，因此實施強大的加密和解密機制來保護我們的資料至關重要。本文將指導您使用 Aspose.Email for .NET 在 C# 中使用加密和解密功能安全地處理訊息。
 
@@ -106,11 +99,3 @@ Aspose.Email for .NET 主要針對 C# 程式設計。不過，Aspose 也為其�
 ### 在哪裡可以找到有關使用 Aspose.Email for .NET 的更多資訊？
 
 您可以在以下位置找到有關使用 Aspose.Email for .NET 的全面文件和範例 [https://reference.aspose.com/email/net/](https://reference。aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

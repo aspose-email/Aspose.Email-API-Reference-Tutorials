@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak pobierać wiadomości z usługi internetowej Exchange przy użyciu Aspose.Email .NET
 
 ## Wstęp
@@ -201,11 +196,3 @@ Dzięki temu samouczkowi nauczyłeś się, jak skutecznie łączyć się z serwe
 - **Forum wsparcia:** [Wsparcie e-mailowe Aspose](https://forum.aspose.com/c/email/10)
 
 Postępując zgodnie z tym przewodnikiem, powinieneś być teraz wyposażony w narzędzia do implementacji solidnego rozwiązania do pobierania wiadomości z serwera Exchange przy użyciu Aspose.Email w .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

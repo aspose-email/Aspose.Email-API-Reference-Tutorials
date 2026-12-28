@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak połączyć się i zarządzać kontaktami Exchange za pomocą Aspose.Email dla Java
 
 ## Wstęp
@@ -163,11 +158,3 @@ Gratulacje! Nauczyłeś się, jak połączyć się z serwerem Exchange, tworzyć
 - **Wsparcie:** [Fora Aspose](https://forum.aspose.com/c/email/10)
 
 Przeglądaj te zasoby, aby poszerzyć swoją wiedzę i możliwości Aspose.Email dla Java. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

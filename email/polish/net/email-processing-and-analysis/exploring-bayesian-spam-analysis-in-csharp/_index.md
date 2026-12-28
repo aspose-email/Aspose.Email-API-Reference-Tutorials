@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Eksploracja analizy spamu bayesowskiego w języku C#
-
 
 Zwalczanie spamu jest kluczowe dla komunikacji e-mailowej. Analiza spamu bayesowskiego to potężna technika filtrowania niechcianych wiadomości e-mail. Ten przewodnik przedstawia kompleksowy samouczek z kodem źródłowym dotyczący implementacji analizy spamu bayesowskiego w C# przy użyciu Aspose.Email dla .NET.
 
@@ -160,11 +153,3 @@ Analiza spamu bayesowska programu Aspose.Email uwzględnia zarówno treść wiad
 ### Gdzie mogę znaleźć kompleksową dokumentację Aspose.Email dla platformy .NET?
 
 Aby uzyskać pełną dokumentację, przykłady i zasoby, odwiedź stronę [Aspose.Email dla .NET API Reference](https://reference.aspose.com/email/net) strona.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

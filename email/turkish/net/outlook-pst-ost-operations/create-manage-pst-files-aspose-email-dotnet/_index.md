@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak PST Dosyaları Oluşturma ve Yönetme: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -185,11 +180,3 @@ Yeni bilginizi eyleme geçirmeye hazır mısınız? Bu çözümleri bir sonraki 
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kılavuz, Aspose.Email for .NET kullanarak PST dosyalarını yönetmeye yönelik kapsamlı bir giriş niteliğinde olmalıdır. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -78,10 +78,6 @@ url: /it/java/configuring-smtp-servers/customizing-smtp-headers-and-footers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Come aggiungere il piè di pagina e personalizzare le intestazioni SMTP in Java
 
 ## Introduzione
@@ -219,10 +215,3 @@ A: Usa le impostazioni SMTP fornite dal tuo provider di servizi email o dal dipa
 - [Come aggiungere intestazioni nelle email Java con Aspose.Email](/email/java/customizing-email-headers/)
 - [Come inviare email usando Aspose.Email in Java: Guida completa per le operazioni del client SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [Creare e configurare un messaggio di posta Aspose Email Java](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

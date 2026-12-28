@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как подключиться и отправлять электронные письма через Exchange Server с помощью Java с Aspose.Email
 
 В современном взаимосвязанном мире эффективное управление рабочими процессами электронной почты имеет решающее значение для предприятий всех размеров. Будь то рассылка информационных бюллетеней, обработка запросов клиентов или внутренняя коммуникация, электронные письма играют ключевую роль в организационной коммуникации. Однако настройка автоматизированной системы электронной почты, которая легко интегрируется с вашей существующей инфраструктурой, может оказаться сложной задачей. Это руководство проведет вас через процесс подключения и отправки электронных писем через Exchange Server с помощью Aspose.Email для Java.
@@ -184,11 +179,3 @@ client.send(msg);
 - [Документация](https://reference.aspose.com/email/java/)
 - [Загрузить Aspose.Email](https://releases.aspose.com/email/java/)
 - [Купить лицензию](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

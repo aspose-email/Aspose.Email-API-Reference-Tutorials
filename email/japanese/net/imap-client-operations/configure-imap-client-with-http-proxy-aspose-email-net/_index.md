@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して HTTP プロキシで IMAP クライアントを構成する方法: 完全ガイド
 
 ## 導入
@@ -153,11 +148,3 @@ Aspose.Email for .NET を使用して、HTTP プロキシを備えた IMAP ク�
 - **サポートフォーラム**： [Aspose メールサポート](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET を活用してワークフローを効率化し、セキュリティを強化し、自信を持ってメールプロジェクトに取り組みましょう。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

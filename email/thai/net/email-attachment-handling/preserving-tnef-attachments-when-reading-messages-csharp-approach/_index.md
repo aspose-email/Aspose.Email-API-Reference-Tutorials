@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การรักษาไฟล์แนบ TNEF เมื่ออ่านข้อความ - แนวทาง C#
-
 
 ## บทนำสู่ไฟล์แนบ TNEF
 
@@ -140,11 +133,3 @@ namespace TnefAttachmentExample
 ### Aspose.Email ได้รับการอัพเดตเป็นประจำหรือไม่?
 
 ใช่ Aspose อัปเดตเป็นประจำเพื่อให้แน่ใจถึงความเข้ากันได้กับเทคโนโลยีและแพลตฟอร์มใหม่ล่าสุด
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # सहज ईमेल एकीकरण के लिए Aspose.Email का उपयोग करके .NET में Google परीक्षण उपयोगकर्ता को कैसे आरंभ करें
 
 ## परिचय
@@ -200,11 +195,3 @@ Aspose.Email के साथ काम करते समय, निम्न�
 - सहायता: [एस्पोज फोरम](https://forum.aspose.com/c/email/10)
 
 आज ही .NET के लिए Aspose.Email के साथ अपनी यात्रा शुरू करें और ईमेल एकीकरण में नई संभावनाओं को अनलॉक करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

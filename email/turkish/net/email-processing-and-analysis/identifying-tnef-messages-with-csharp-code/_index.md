@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TNEF Mesajlarını C# Koduyla Tanımlama
-
 
 Aspose.Email for .NET, C# dilinde çeşitli e-posta biçimleri ve protokolleriyle çalışmak için kapsamlı destek sağlayan güçlü bir kütüphanedir. Bu adım adım kılavuzda, C# kodu ve Aspose.Email kütüphanesini kullanarak TNEF (Transport Neutral Encapsulation Format) mesajlarının nasıl tanımlanacağını inceleyeceğiz. TNEF, Microsoft Outlook tarafından e-posta iletilerindeki zengin metinleri ve ekleri kapsüllemek için kullanılan tescilli bir e-posta biçimidir.
 
@@ -56,7 +49,6 @@ else
 }
 ```
 
-
 ## TNEF Mesajları İçindeki Ekleri İşleme
 
 TNEF iletileri genellikle ekler içerir. Bu ekleri çıkarmak ve kaydetmek için aşağıdaki kodu kullanabilirsiniz:
@@ -94,7 +86,6 @@ if (message.IsTnef)
 
 Bu kılavuzda, C# kodu ve Aspose.Email for .NET kitaplığı kullanarak TNEF mesajlarının nasıl tanımlanacağını inceledik. E-posta mesajlarının nasıl yükleneceğini, TNEF mesajları olup olmadıklarının nasıl belirleneceğini, metin ve eklerin nasıl çıkarılacağını ve hatta TNEF'in standart biçimlere nasıl dönüştürüleceğini öğrendik. Bu adımları izleyerek, TNEF mesajlarıyla etkili bir şekilde çalışabilir ve farklı e-posta istemcileri arasında uyumluluğu sağlayabilirsiniz.
 
-
 ## SSS
 
 ### Aspose.Email for .NET kütüphanesini nasıl kurabilirim?
@@ -112,11 +103,3 @@ Evet, Aspose.Email'in çeşitli görevler için nasıl kullanılacağına ilişk
 ### Aspose.Email farklı platformlarda e-posta işlemlerini gerçekleştirebilir mi?
 
 Kesinlikle, Aspose.Email Windows, macOS ve Linux dahil olmak üzere çeşitli platformlarda uygulama geliştirmek için kullanılabilen çapraz platformlu bir kütüphanedir.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

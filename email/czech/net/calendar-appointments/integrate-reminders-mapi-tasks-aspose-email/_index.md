@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí připomenutí úkolů MAPI s Aspose.Email pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -139,11 +134,3 @@ Pro více informací a zdrojů navštivte:
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Vydejte se na cestu ke zlepšení správy úkolů s Aspose.Email pro .NET ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

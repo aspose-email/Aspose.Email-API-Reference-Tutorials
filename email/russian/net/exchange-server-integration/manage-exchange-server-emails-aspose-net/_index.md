@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Управляйте электронной почтой Exchange Server без усилий с помощью Aspose.Email для .NET
 
 В современном быстро меняющемся цифровом мире компании в значительной степени полагаются на эффективные системы управления электронной почтой. Многие организации используют Microsoft Exchange Server в качестве своего решения из-за его надежных функций и возможностей бесшовной интеграции. Однако программное подключение к серверу Exchange может быть сложным, особенно при работе с общими почтовыми ящиками или автоматизации процессов извлечения электронной почты. Это руководство проведет вас через использование Aspose.Email для .NET для легкого подключения к вашему серверу Exchange, составления списка элементов из общего почтового ящика и извлечения тем электронной почты.
@@ -163,11 +158,3 @@ A: Доступ к общему почтовому ящику поддержив
 - **Бесплатная пробная версия**: Начните с пробного периода [Бесплатная пробная версия Aspose](https://releases.aspose.com/email/net/).
 - **Временная лицензия**: Запросите здесь: [Временная лицензия Aspose](https://purchase.aspose.com/temporary-license/).
 - **Поддерживать**Присоединяйтесь к обсуждению [Форум Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

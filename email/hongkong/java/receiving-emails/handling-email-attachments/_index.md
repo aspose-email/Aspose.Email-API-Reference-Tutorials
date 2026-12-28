@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 在 Aspose.Email 中處理電子郵件附件
-
 
 如果您使用 Java 處理電子郵件，高效的附件處理至關重要。 Aspose.Email for Java 提供了強大的工具來無縫管理電子郵件附件。在本指南中，我們將逐步指導您處理電子郵件附件的過程，並提供完整的原始程式碼範例和常見問題解答，以確保您徹底掌握相關概念。
 
@@ -100,11 +93,3 @@ attachments.remove(0); // 刪除第一個附件
 高效處理電子郵件附件對許多應用程式至關重要。 Aspose.Email for Java 簡化了這項任務，並提供了豐富的附件管理功能。透過本指南，您可以自信地在 Java 專案中處理電子郵件附件。
 
 總而言之，掌握 Aspose.Email for Java 中的附件處理功能，將為您的電子郵件處理需求帶來無限可能。立即將這些功能整合到您的專案中，享受無縫的附件管理體驗。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Write Multiple Events to an ICS File Using Aspose.Email for .NET
 
 ## Introduction
@@ -156,11 +151,3 @@ Consider exploring more advanced features of Aspose.Email or integrating additio
 - **Support Forum:** [Aspose Support Community](https://forum.aspose.com/c/email/10)
 
 With this comprehensive guide, you're well-equipped to start leveraging Aspose.Email for .NET in your projects. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

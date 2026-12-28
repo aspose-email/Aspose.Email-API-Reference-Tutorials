@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email: IMAP सर्वर से कनेक्ट और मॉनिटर करें - विस्तृत गाइड
 
 ## परिचय
@@ -213,11 +208,3 @@ manualResetEvent.WaitOne(5000); // सुनिश्चित करें क�
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
 
 अगला कदम उठाएं और आज ही .NET के लिए Aspose.Email के साथ शक्तिशाली ईमेल समाधान बनाना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

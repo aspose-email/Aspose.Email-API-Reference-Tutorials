@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Java：使用 Aspose.Email 讀取 OLM 檔案 - 綜合指南
 
 ## 介紹
@@ -190,11 +185,3 @@ public static void processSubFolders(OlmFolder folder) {
    - 確保正確處理和使用異常 `try-finally` 區塊來有效地管理資源。
 5. **如何更新 Maven 中的庫版本？**
    - 修改 `<version>` 在你的標籤中 `pom.xml` 具有 Aspose 最新可用版本號的文件 [Maven 儲存庫](https://repository。aspose.com/webapp/#/artifacts/browse/tree/General/repo/com/aspose).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

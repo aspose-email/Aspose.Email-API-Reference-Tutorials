@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Resimler için Alternatif Metin Ayarlama - C# Rehberi
-
 
 Bu kılavuz, Aspose.Email for .NET kullanarak e-postalardaki resimler için alternatif metin ayarlama sürecinde size yol gösterecektir. Alternatif metin, "alt text" olarak da bilinir, bir resim görüntülenemediğinde resmin metinsel bir açıklamasını sağlamak için kullanılır. Aspose.Email for .NET, çeşitli biçimlerdeki e-postalar ve eklerle çalışmanıza olanak tanıyan güçlü bir kütüphanedir. Bu kılavuzda, C# kullanarak e-posta mesajlarındaki resimler için alternatif metin ayarlamaya odaklanacağız.
 
@@ -89,11 +82,3 @@ Bir e-postada bağlantılı kaynaklar olarak görseller eklemek için şunu kull
 ### Aspose.Email for .NET hakkında daha fazla dokümanı nerede bulabilirim?
 
 Aspose.Email for .NET ile çalışma hakkında daha ayrıntılı belgeler, eğitimler ve örnekler bulabilirsiniz. [API Referansı](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

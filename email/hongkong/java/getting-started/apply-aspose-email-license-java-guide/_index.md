@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何在 Java 中套用 Aspose.Email 許可證
 
 ## 介紹
@@ -171,11 +166,3 @@ A5：訪問 [Aspose 文檔](https://reference.aspose.com/email/java/) 以獲得�
 - **免費試用**：試用 [免費試用版](https://releases。aspose.com/email/java/).
 - **臨時執照**申請臨時駕照 [Aspose的網站](https://purchase。aspose.com/temporary-license/).
 - **支援**：如果遇到問題，請從 Aspose 支援論壇或文件取得協助。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

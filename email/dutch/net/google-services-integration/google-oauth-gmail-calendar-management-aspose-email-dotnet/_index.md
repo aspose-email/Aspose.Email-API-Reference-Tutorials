@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Google OAuth-verificatie onder de knie krijgen en Gmail-agenda's beheren met Aspose.Email voor .NET
 
 ## Invoering
@@ -176,11 +171,3 @@ Wat nu? Ontdek meer functies in de [Aspose-documentatie](https://reference.aspos
 - **Steun**: [Aspose E-mail Forum](https://forum.aspose.com/c/email/10)
 
 Met deze kennis bent u nu in staat om Aspose.Email voor .NET optimaal te benutten in uw projecten. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

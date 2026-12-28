@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email 라이브러리를 사용하여 Java에서 POP3 클라이언트를 설정하는 방법
 
 ## 소개
@@ -160,11 +155,3 @@ Aspose.Email이 제공하는 다른 기능을 실험해 보면서 애플리케�
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 
 이러한 리소스를 활용하면 Aspose.Email을 사용하여 Java 애플리케이션에서 이메일 처리를 통합하고 최적화할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

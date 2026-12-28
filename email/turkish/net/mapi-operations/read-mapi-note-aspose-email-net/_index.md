@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak MAPI Notu Nasıl Okunur
 
 ## giriiş
@@ -162,11 +157,3 @@ Denemeye hazır mısınız? Farklı mesaj türlerini deneyin ve başka neler ba�
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kılavuz, MAPI notlarını Aspose.Email for .NET ile okuma işlevselliğini etkili bir şekilde uygulamanıza ve genişletmenize olanak sağlamalıdır. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

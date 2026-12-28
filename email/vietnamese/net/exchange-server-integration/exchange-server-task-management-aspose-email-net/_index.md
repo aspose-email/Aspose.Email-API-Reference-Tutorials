@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý tác vụ chính trên Exchange Server bằng Aspose.Email cho .NET
 
 Quản lý tác vụ hiệu quả là điều cần thiết trong bất kỳ bối cảnh kinh doanh nào, đặc biệt là khi xử lý giao tiếp email và lập lịch rộng rãi. Hướng dẫn toàn diện này sẽ trình bày cách sử dụng Aspose.Email cho .NET để hợp lý hóa việc quản lý tác vụ trên máy chủ Exchange.
@@ -176,11 +171,3 @@ Sẵn sàng để thực hiện các giải pháp này? Hãy đến [Tài liệu
 - **Dùng thử miễn phí**Bắt đầu với bản dùng thử miễn phí để đánh giá các tính năng tại [liên kết này](https://releases.aspose.com/email/net/).
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời để thử nghiệm mở rộng từ [đây](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**: Bạn cần trợ giúp? Hãy tham gia diễn đàn cộng đồng Aspose hoặc liên hệ trực tiếp với bộ phận hỗ trợ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

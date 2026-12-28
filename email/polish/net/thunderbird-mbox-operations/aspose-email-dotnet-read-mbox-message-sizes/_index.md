@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Odczyt rozmiarów wiadomości MBOX przy użyciu Aspose.Email dla .NET: kompletny przewodnik
 
 ## Wstęp
@@ -163,11 +158,3 @@ A5: Dzięki rozbudowanemu interfejsowi API możliwe jest bezproblemowe wymienian
 - **Forum wsparcia:** [Wsparcie Aspose](https://forum.aspose.com/c/email/10)
 
 Przenieś swoje aplikacje .NET na wyższy poziom dzięki Aspose.Email for .NET i zacznij wydajnie przetwarzać wiadomości e-mail już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

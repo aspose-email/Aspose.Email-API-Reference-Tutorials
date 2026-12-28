@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용한 이메일 관리 마스터링: 반송된 이메일 로드 및 확인, POP3 구성
 
 ## 소개
@@ -191,11 +186,3 @@ Aspose.Email은 다양한 데이터 형식과 프로토콜을 지원하므로 �
 - **구입:** [Aspose.Email 구매](https://purchase.aspose.com/buy)
 - **무료 체험:** [Aspose Email을 무료로 사용해 보세요](https://releases.aspose.com/email/net/)
 - **임시 면허:** [임시 면허를 받으세요](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

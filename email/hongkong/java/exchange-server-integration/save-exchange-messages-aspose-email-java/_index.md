@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 將 Exchange 郵件儲存為 EML 和 MSG
 
 ## 介紹
@@ -182,12 +177,3 @@ for (ExchangeMessageInfo msgInfo : msgCollection) {
 - **下載**： [最新版本](https://releases.aspose.com/email/java/)
 - **購買**： [購買 Aspose.Email](https://purchase.aspose.com/buy)
 - **免費試用**： [取得免費試用](https://releases.aspose.com/email/java/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

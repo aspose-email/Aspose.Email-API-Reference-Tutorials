@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Sauvegarde des pièces jointes TNEF – Méthode C#
-
 
 ## Introduction à la protection des pièces jointes TNEF
 
@@ -103,11 +96,3 @@ Aspose publie régulièrement des mises à jour et des améliorations de ses bib
 ### Puis-je utiliser Aspose.Email dans des projets commerciaux ?
 
 Oui, vous pouvez utiliser Aspose.Email dans des projets commerciaux. Cependant, assurez-vous de consulter les conditions de licence d'Aspose pour vous assurer de leur conformité.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

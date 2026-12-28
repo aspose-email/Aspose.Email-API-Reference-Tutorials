@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με την αυτοματοποίηση email με το Aspose.Email για Java: Αποστολή και συγχρονισμός μηνυμάτων
 
 ## Εισαγωγή
@@ -163,11 +158,3 @@
 - [Δωρεάν δοκιμή και προσωρινή άδεια χρήσης](https://releases.aspose.com/email/java/)
 
 Ακολουθώντας αυτόν τον οδηγό, μπορείτε να αξιοποιήσετε πλήρως τις δυνατότητες του Aspose.Email Java για να αυτοματοποιήσετε αποτελεσματικά τις διαδικασίες email σας. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

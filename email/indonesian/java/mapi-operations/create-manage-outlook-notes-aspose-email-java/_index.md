@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat dan Mengelola Catatan Outlook Menggunakan Aspose.Email untuk Java
 
 ## Perkenalan
@@ -193,11 +188,3 @@ Sekarang, Anda seharusnya sudah memiliki pemahaman yang kuat tentang cara membua
 - **Uji Coba Gratis**Unduh dan uji perpustakaan tanpa batasan dari [Uji Coba Gratis Aspose](https://releases.aspose.com/email/java/)
 - **Lisensi Sementara**: Ajukan permohonan lisensi sementara pada [Halaman Lisensi Aspose](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: Bergabunglah dalam diskusi atau cari bantuan di [Forum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

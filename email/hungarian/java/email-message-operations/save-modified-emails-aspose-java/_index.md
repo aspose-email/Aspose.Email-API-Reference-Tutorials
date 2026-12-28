@@ -49,10 +49,6 @@ tags:
 title: E-mailek kötegelt mentése az Aspose.Email for Java segítségével
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-mailek kötegelt mentése Aspose.Email for Java segítségével
 
 Ebben az útmutatóban megtudja, hogyan **kötegelt mentse** az e-maileket, és módosítsa azok tartalmát az Aspose.Email for Java használatával. Akár több ezer üzenetet kell archiválnia, tárgyakat átneveznie, vagy e-mail EML fájlokat konvertálnia, az alábbi lépések mindent lefednek – a licenc beállításától a Maven integráción át az MSG vagy EML formátumokban való mentésig.
@@ -176,11 +172,3 @@ A: Iteráljon egy fájlútvonal‑listán, töltse be minden üzenetet, alkalmaz
 - [How to Save Exchange Messages as EML and MSG Using Aspose.Email for Java](/email/java/exchange-server-integration/save-exchange-messages-aspose-email-java/)
 - [How to Save MSG Emails with Aspose.Email for Java](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
 - [Convert EML to MSG with Aspose.Email for Java – Step‑by‑Step Guide](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

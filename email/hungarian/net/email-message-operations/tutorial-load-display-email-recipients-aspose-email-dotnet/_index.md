@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail címzettek betöltése és megjelenítése az Aspose.Email for .NET használatával
 ## Bevezetés
 mai digitális világban az e-mail adatok hatékony kezelése elengedhetetlen a vállalkozások és a fejlesztők számára. Akár belső eszközt fejleszt, akár e-mail munkafolyamatokat automatizál, a címzettek adatainak kinyerése és megjelenítése az e-mailekből növelheti a termelékenységet. Ez az átfogó útmutató végigvezeti Önt az Aspose.Email for .NET használatán, amellyel betölthet egy e-mail üzenetet és megjelenítheti a címzettek adatait.
@@ -131,11 +126,3 @@ Következő lépésként érdemes lehet megfontolni az Aspose.Email for .NET tov
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum**: [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
 Reméljük, hogy ez az útmutató segített bemutatni, hogyan használható az Aspose.Email for .NET az e-mail címzettek adatainak kezelésére. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI İşlemleri için Aspose.Email Kullanarak .NET'te Özel Bir TestUser Sınıfı Oluşturma
 
 ## giriiş
@@ -211,11 +206,3 @@ Bu eğitimi takip ederek, özel bir tasarım yapmayı öğrendiniz `TestUser` .N
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Bu adımları uygulayarak, gelişmiş e-posta işlemleri için Aspose.Email'in güçlü özelliklerinden yararlanırken .NET'te özel kullanıcı sınıflarını etkili bir şekilde oluşturabilir ve yönetebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

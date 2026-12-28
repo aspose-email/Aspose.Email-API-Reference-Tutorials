@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как создать и сохранить повторяющуюся задачу с помощью Aspose.Email для .NET
 
 ## Введение
@@ -197,11 +192,3 @@ task.Save(dataDir + "\TaskWithRecurrence.msg", TaskSaveFormat.Msg);
 - **Форум поддержки**: [Сообщество Aspose](https://forum.aspose.com/c/email/10)
 
 Не стесняйтесь экспериментировать с кодом и настраивать его под свои нужды. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

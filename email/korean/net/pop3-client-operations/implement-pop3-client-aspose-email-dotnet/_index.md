@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 .NET에서 POP3 클라이언트를 구현하는 방법
 
 ## 소개
@@ -178,11 +173,3 @@ finally
    - 네, 그냥 업데이트하세요 `host` 공급자의 POP3 서버 주소와 일치하도록 변수를 설정합니다.
 4. **Aspose.Email을 사용하여 이메일을 가져올 때 어떤 보안 조치를 고려해야 합니까?**
    - 항상 안전한 연결을 보장하고 비밀번호와 같은 민감한 데이터를 책임감 있게 처리하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

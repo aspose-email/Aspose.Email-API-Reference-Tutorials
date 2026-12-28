@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zautomatyzuj codzienne powtarzające się zadania dzięki Aspose.Email dla .NET
 
 ## Wstęp
@@ -205,11 +200,3 @@ Gotowy, aby to wprowadzić w życie? Spróbuj wdrożyć codzienne powtarzające 
 
 4. **Co mam zrobić, jeśli moje zadania nie zapisują się prawidłowo w programie Outlook?**
    Upewnij się, że Twój klient Outlook obsługuje zadania MAPI i sprawdź, czy ścieżka do pliku jest prawidłowa podczas zapisywania.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

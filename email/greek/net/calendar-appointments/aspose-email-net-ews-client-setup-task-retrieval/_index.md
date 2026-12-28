@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κύρια διαχείριση εργασιών με το Aspose.Email για .NET
 ## Εισαγωγή
 Η αποτελεσματική διαχείριση εργασιών είναι ζωτικής σημασίας στα σημερινά γρήγορα περιβάλλοντα εργασίας, ιδιαίτερα κατά τη διασύνδεση με τον Microsoft Exchange Server. Αυτό το σεμινάριο δείχνει πώς να αυτοματοποιήσετε την ανάκτηση εργασιών χρησιμοποιώντας το Aspose.Email για .NET, ρυθμίζοντας ένα πρόγραμμα-πελάτη EWS και ανακτώντας εργασίες με βάση συγκεκριμένα κριτήρια.
@@ -195,11 +190,3 @@ messageInfoCol = client.ListMessages(client.MailboxInfo.TasksUri, query);
 - [Λήψη](https://releases.aspose.com/email/net/)
 - [Αγορά](https://purchase.aspose.com/buy)
 - [Δωρεάν δοκιμή](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

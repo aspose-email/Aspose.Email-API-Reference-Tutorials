@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用した .NET での IMAP サーバー接続の習得
 
 ## 導入
@@ -132,11 +127,3 @@ Aspose.Email を使用する際に .NET アプリケーションのパフォー�
 - [無料トライアルと一時ライセンス](https://releases.aspose.com/email/net/)
 
 このガイドに従えば、Aspose.Email を使った .NET での IMAP サーバー接続をマスターできます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

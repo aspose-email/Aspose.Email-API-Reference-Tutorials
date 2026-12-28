@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och sparar en Outlook-kalenderhändelse med påminnelse med hjälp av Aspose.Email för .NET
 
 ## Introduktion
@@ -166,11 +161,3 @@ Redo att ta dina kalenderhanteringsfärdigheter till nästa nivå? Testa att imp
 - [Stöd](https://forum.aspose.com/c/email/10)
 
 Ge dig ut på din resa mot effektiv kalenderhantering idag med Aspose.Email för .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

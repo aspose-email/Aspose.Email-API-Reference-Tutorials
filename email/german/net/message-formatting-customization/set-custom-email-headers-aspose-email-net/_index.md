@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So legen Sie benutzerdefinierte E-Mail-Header mit Aspose.Email für .NET fest: Eine vollständige Anleitung
 
 ## Einführung
@@ -172,11 +167,3 @@ A: Absolut! Sie können Anhänge hinzufügen mit dem `Attachments.Add()` Methode
 - **Unterstützung**: [Aspose E-Mail-Forum](https://forum.aspose.com/c/email/10)
 
 Mit dieser Anleitung sind Sie bestens gerüstet, um benutzerdefinierte E-Mail-Header mit Aspose.Email für .NET zu verwalten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

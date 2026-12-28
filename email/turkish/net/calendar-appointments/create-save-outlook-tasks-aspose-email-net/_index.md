@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Outlook Görevleri Nasıl Oluşturulur ve Kaydedilir
 
 ## giriiş
@@ -172,11 +167,3 @@ Bu kılavuzda, Aspose.Email for .NET kullanarak Outlook görevlerinin nasıl olu
 - **Destek:** [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Bu kaynaklarla, görev yönetimi iş akışlarınızda Aspose.Email for .NET'in gücünden yararlanmaya hazırsınız!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

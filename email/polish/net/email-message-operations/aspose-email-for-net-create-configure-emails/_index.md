@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć i konfigurować wiadomości e-mail za pomocą Aspose.Email dla .NET: Podręcznik programisty
 
 ## Wstęp
@@ -165,11 +160,3 @@ A5: Zoptymalizuj wykorzystanie pamięci, prawidłowo usuwając obiekty, rozważ 
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 W tym kompleksowym przewodniku znajdziesz wszystkie narzędzia potrzebne do efektywnego wykorzystania Aspose.Email dla .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

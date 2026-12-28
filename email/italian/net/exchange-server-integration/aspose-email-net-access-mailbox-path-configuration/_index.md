@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Accesso e configurazione dei percorsi delle cassette postali con Aspose.Email per .NET
 
 ## Introduzione
@@ -164,11 +159,3 @@ Ora hai imparato come accedere a un'altra casella di posta utilizzando EWS e con
 - **Forum di supporto:** [Comunità Aspose](https://forum.aspose.com/c/email/10)
 
 Esplora queste risorse per approfondire la tua comprensione e implementazione di Aspose.Email per .NET. Buona programmazione!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

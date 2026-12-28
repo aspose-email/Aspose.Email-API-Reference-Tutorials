@@ -7,17 +7,9 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Varsayılan Metin Kodlamasını Yönetme - C# Uygulaması
 
-
 Yazılım geliştirme alanında, metin kodlamasını yönetmek, veri bütünlüğünü ve çeşitli sistemler arasında uygun iletişimi sağlamak için önemli bir husustur. C# ve .NET için Aspose.Email ile çalışırken, varsayılan metin kodlamasını yönetmek temel bir görev haline gelir. Bu makale, Aspose.Email kitaplığını kullanarak bir C# uygulamasında varsayılan metin kodlamasını yönetme adım adım sürecinde size rehberlik edecektir.
-
 
 ## Yazılım Geliştirmede Metin Kodlamaya Giriş
 
@@ -144,11 +136,3 @@ UTF-8, çok çeşitli karakterleri destekleyen çok yönlü bir kodlamadır. Anc
 ### E-posta alırken metin kodlamasını nasıl halledebilirim?
 
 E-posta alırken, e-postanın başlıklarında kullanılan kodlamayı kontrol etmelisiniz. Daha sonra, uygun görüntülemeyi sağlamak için e-posta gövdesini karşılık gelen kodlamayı kullanarak çözün.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

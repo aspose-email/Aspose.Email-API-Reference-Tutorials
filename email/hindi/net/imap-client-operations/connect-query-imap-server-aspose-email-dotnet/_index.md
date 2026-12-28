@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ IMAP सर्वर को कनेक्ट करना और क्वेरी करना
 
 ## परिचय
@@ -238,11 +233,3 @@ Aspose.Email का उपयोग करते समय इष्टतम �
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/email/10)
 
 इस ट्यूटोरियल का अनुसरण करके, आप Aspose.Email का उपयोग करके अपने .NET अनुप्रयोगों में IMAP कार्यक्षमताओं को एकीकृत करने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

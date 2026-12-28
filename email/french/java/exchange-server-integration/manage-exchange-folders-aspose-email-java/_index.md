@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer et gérer des dossiers Exchange avec Aspose.Email pour Java
 
 ### Introduction
@@ -171,11 +166,3 @@ Tout au long de ce tutoriel, vous avez appris à utiliser Aspose.Email pour Java
 - **Soutien**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Ce guide complet vous fournit les outils et les connaissances nécessaires pour gérer efficacement vos dossiers Exchange avec Aspose.Email pour Java. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

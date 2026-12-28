@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verbinding maken met Exchange Server via Aspose.Email .NET: Uitgebreide ImapClient-handleiding
 
 ## Invoering
@@ -180,11 +175,3 @@ Overweeg deze mogelijkheden te integreren in grotere projecten voor een hogere p
 ## FAQ-sectie
 **1. Wat is Aspose.Email .NET en waarom zou ik het gebruiken?**
 - *Antwoord*:Aspose.Email .NET is een bibliotheek voor het programmatisch verwerken van e-mailtaken in .NET-toepassingen. Het ondersteunt diverse protocollen, waaronder IMAP, voor verbinding met Exchange-servers.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

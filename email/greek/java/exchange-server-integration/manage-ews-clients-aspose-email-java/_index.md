@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να διαχειριστείτε τους πελάτες EWS με το Aspose.Email για Java
 
 ## Εισαγωγή
@@ -164,11 +159,3 @@ ExchangeMailboxInfo mailboxInfo = client.getMailboxInfo("otherUser@domain.com");
 ## Πόροι
 - **Απόδειξη με έγγραφα**: [Τεκμηρίωση Java για το Aspose.Email](https://reference.aspose.com/email/java/)
 - **Λήψη**: [Τελευταίες εκδόσεις του Aspose.Email για Java](https://releases.aspose.com/email/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

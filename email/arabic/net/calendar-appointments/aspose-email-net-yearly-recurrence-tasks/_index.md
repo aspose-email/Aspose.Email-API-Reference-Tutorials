@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Email .NET: إنشاء مهام متكررة سنويًا
 
 أهلاً بكم في الدليل الشامل لإنشاء مهام متكررة سنوياً باستخدام Aspose.Email لـ .NET. صُمم هذا البرنامج التعليمي للمطورين المحترفين والمبتدئين على حد سواء، حيث يوفر تعليمات واضحة وأمثلة برمجية لمساعدتك على تنفيذ المهام المتكررة في تطبيقاتك.
@@ -168,11 +163,3 @@ private static uint GetOccurrenceCount(DateTime start, DateTime endBy, string rr
 - **رخصة مؤقتة**: اطلب هنا [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 
 استفد من قوة Aspose.Email لـ .NET لتبسيط عمليات إدارة المهام وتعزيز إنتاجية تطبيقاتك. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

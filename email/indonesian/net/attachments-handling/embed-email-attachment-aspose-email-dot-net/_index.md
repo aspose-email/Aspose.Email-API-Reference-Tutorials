@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyematkan Email sebagai Lampiran Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -167,11 +162,3 @@ Merasa terinspirasi? Cobalah terapkan solusi ini dalam proyek Anda hari ini!
 Jelajahi sumber daya ini untuk memperdalam pemahaman Anda dan memanfaatkannya sebaik-baiknya **Aspose.Email untuk .NET**Jika Anda memiliki pertanyaan lebih lanjut, kunjungi [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10) untuk bantuan.
 
 Dengan mengikuti panduan lengkap ini, Anda akan siap menerapkan fitur penyematan email secara efektif di aplikasi Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

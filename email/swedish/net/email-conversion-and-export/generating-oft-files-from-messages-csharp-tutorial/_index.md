@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Generera OFT-filer från meddelanden - C# handledning
-
 
 ## Introduktion till att generera OFT-filer
 
@@ -122,11 +115,3 @@ Absolut! Du kan definiera dina egna platshållare i mallen och ersätta dem med 
 ### Hur säkerställer jag att mina genererade e-postmeddelanden inte hamnar i mottagarens skräppostmapp?
 
 För att undvika att e-postmeddelanden flaggas som skräppost, se till att följa bästa praxis för e-postleverans. Använd legitima avsändningsrutiner, undvik överdrivet många länkar och inkludera korrekt avsändarinformation.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

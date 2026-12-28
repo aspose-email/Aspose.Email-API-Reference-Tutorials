@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 偵測附件或嵌入訊息 - C# 指南
-
 
 ## 偵測附件或嵌入訊息的簡介 - C# 指南
 
@@ -114,11 +107,3 @@ foreach (AlternateView alternateView in message.AlternateViews)
 ### 我可以自訂附件和嵌入訊息的處理嗎？
 
 當然，您可以根據您特定的應用程式需求定製附件和嵌入式訊息的處理方式。 Aspose.Email 為此提供了靈活的 API。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

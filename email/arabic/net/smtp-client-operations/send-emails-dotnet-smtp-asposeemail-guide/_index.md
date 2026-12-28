@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دليل شامل: إرسال رسائل البريد الإلكتروني برمجيًا في .NET باستخدام Aspose.Email
 
 ## مقدمة
@@ -163,11 +158,3 @@ A4: قم بتحسين أحجام الملفات قبل إرفاقها برسائ
 - **منتدى الدعم**: [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
 
 مع هذا الدليل، أنت على الطريق الصحيح لإتقان وظائف البريد الإلكتروني في تطبيقات .NET باستخدام Aspose.Email. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

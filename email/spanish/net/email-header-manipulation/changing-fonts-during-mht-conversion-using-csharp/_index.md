@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cambiar fuentes durante la conversión MHT usando C#
-
 
 En la era digital actual, el formato y la presentación de los documentos son cruciales para transmitir información eficazmente. En la comunicación por correo electrónico, es fundamental garantizar que sus correos electrónicos tengan una apariencia consistente y profesional. Este artículo le guiará en el proceso de cambio de fuentes durante la conversión a MHT (MIME HTML) usando C# con la biblioteca Aspose.Email para .NET.
 
@@ -114,11 +107,3 @@ Ahora que tienes los conocimientos y las herramientas para manipular fuentes en 
 ### 5. ¿Puedo automatizar el proceso de cambio de fuentes en mis aplicaciones?
 
    Sí, puedes automatizar los cambios de fuente en tus aplicaciones integrando Aspose.Email para .NET en tu código. Esto permite una personalización dinámica de fuentes según la lógica de tu aplicación.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

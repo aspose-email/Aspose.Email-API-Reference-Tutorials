@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 활용한 Exchange Server 관리 마스터하기
 
 ## 소개
@@ -151,11 +146,3 @@ Aspose.Email .NET과 EWS 클라이언트를 활용하여 Exchange Server에서 �
 - **지원 포럼**: [Aspose 이메일 포럼](https://forum.aspose.com/c/email/10)
 
 다음 리소스를 탐색하여 Exchange Server 배포 목록 관리에 Aspose.Email .NET을 적용하고 이해하는 데 도움을 받으세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

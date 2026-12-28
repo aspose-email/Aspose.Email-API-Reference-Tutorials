@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengekstrak Lampiran Sebaris dari File MSG Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -179,11 +174,3 @@ A: Pertimbangkan untuk menggunakan metode asinkron dan mengoptimalkan logika pen
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Dengan mengikuti tutorial ini, Anda telah membuka kunci alat yang hebat untuk mengelola data email dalam aplikasi .NET Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

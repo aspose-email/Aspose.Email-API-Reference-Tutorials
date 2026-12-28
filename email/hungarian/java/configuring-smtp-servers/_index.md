@@ -70,10 +70,6 @@ url: /hu/java/configuring-smtp-servers/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan küldjünk e‑mailt Java‑val az Aspose.Email SMTP kiszolgáló beállításával
 
 Az e‑mail küldése egy Java‑alkalmazásból korábban alacsony szintű socketkezelést, egyedi hitelesítési kódot és sok próbálgatást igényelt. **Aspose.Email for Java** eltávolítja ezt a súrlódást. Ebben az útmutatóban megtanulja, hogyan **küldjön e‑mailt Java‑val**, egy SMTP‑kiszolgáló konfigurálásával, a TLS/STARTTLS engedélyezésével, és a tömeges e‑mail legjobb gyakorlatait alkalmazva. Akár tranzakciós riasztásokat, hírlevél kampányokat vagy rendszer‑monitorozási értesítéseket épít, egy stabil SMTP‑konfiguráció a megbízható kézbesítés alapja.
@@ -180,17 +176,8 @@ A: A könyvtár nem szab meg saját méretkorlátot; be kell tartania az SMTP sz
 **Tesztelve:** Aspose.Email for Java 24.12  
 **Szerző:** Aspose  
 
-
 ## Kapcsolódó útmutatók
 
 - [E‑mail küldése Java‑val – A megfelelő SMTP kiszolgáló kiválasztása az Aspose.Email‑vel](/email/java/configuring-smtp-servers/choosing-the-right-smtp-server/)
 - [SMTP kliens beállítása Aspose.Email for Java‑val: Lépésről‑lépésre útmutató](/email/java/smtp-client-operations/aspose-email-java-smtp-client-setup/)
 - [Az Aspose.Email Java elsajátítása: Egyedi e‑mail fejlécek beállítása és e‑mailek küldése SMTP‑vel](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

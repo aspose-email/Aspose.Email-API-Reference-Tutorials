@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć i wysyłać wiadomości e-mail za pomocą Aspose.Email .NET: kompleksowy przewodnik po kliencie SMTP
 
 W dzisiejszym cyfrowym świecie automatyzacja komunikacji e-mailowej jest niezbędna dla firm i deweloperów. Efektywna obsługa poczty e-mail może zaoszczędzić czas i zwiększyć produktywność. Ten samouczek przeprowadzi Cię przez proces tworzenia i wysyłania wiadomości e-mail przy użyciu potężnych możliwości Aspose.Email .NET z konfiguracją klienta SMTP.
@@ -165,11 +160,3 @@ Zdecydowanie. Użyj `message.To.Add()` dla każdego adresu odbiorcy.
 - **Forum wsparcia**: [Wsparcie e-mailowe Aspose](https://forum.aspose.com/c/email/10)
 
 Zanurz się w Aspose.Email dla .NET już dziś i usprawnij procesy komunikacji e-mailowej. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

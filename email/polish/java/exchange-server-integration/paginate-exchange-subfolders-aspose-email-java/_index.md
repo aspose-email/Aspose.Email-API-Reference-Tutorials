@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Paginacja podfolderów Exchange za pomocą Aspose.Email Java
 
 Efektywne zarządzanie wiadomościami e-mail jest kluczowe w dzisiejszym dynamicznym środowisku biznesowym. Jeśli chcesz usprawnić przepływy pracy związane z wiadomościami e-mail i zwiększyć produktywność, płynnie poruszając się po podfolderach Exchange, ten samouczek **Paginacja podfolderów w Exchange przy użyciu Aspose.Email dla Java** będzie Twoim przewodnikiem.
@@ -169,11 +164,3 @@ Następne kroki? Rozważ integrację tych możliwości z większymi aplikacjami 
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Zacznij już dziś udoskonalać zarządzanie pocztą e-mail dzięki Aspose.Email for Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

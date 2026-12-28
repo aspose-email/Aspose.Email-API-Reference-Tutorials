@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Keamanan dan Autentikasi Email untuk Aspose.Email Java
 
 Tutorial keamanan dan autentikasi kami menunjukkan cara melindungi komunikasi email menggunakan Aspose.Email untuk Java. Panduan praktis ini mencakup penerapan enkripsi email, penambahan tanda tangan digital, konfigurasi penandatanganan DKIM, pengaturan autentikasi aman, dan pengelolaan koneksi SSL/TLS secara terprogram. Setiap tutorial mencakup contoh kode Java terperinci untuk skenario keamanan umum, membantu Anda membangun aplikasi yang menjaga kerahasiaan dan integritas email sekaligus memastikan autentikasi pengirim yang tepat.
@@ -33,11 +28,3 @@ Pelajari cara mengamankan file PST dengan Aspose.Email untuk Java, termasuk perl
 - [Forum Aspose.Email](https://forum.aspose.com/c/email)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

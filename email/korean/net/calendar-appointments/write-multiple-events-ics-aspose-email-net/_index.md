@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 ICS 파일에 여러 이벤트를 작성하는 방법
 
 ## 소개
@@ -151,11 +146,3 @@ Aspose.Email의 더욱 고급 기능을 살펴보거나 이벤트 업데이트�
 - **지원 포럼:** [Aspose 지원 커뮤니티](https://forum.aspose.com/c/email/10)
 
 이 포괄적인 가이드를 통해 프로젝트에서 Aspose.Email for .NET을 효과적으로 활용할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

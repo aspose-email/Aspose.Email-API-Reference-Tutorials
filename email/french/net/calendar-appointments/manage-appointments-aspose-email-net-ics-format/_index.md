@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer et gérer des rendez-vous au format ICS avec Aspose.Email pour .NET
 
 ## Introduction
@@ -196,11 +191,3 @@ A5 : Assurez-vous que le chemin du fichier est correct, que le format du fichie
 - **Soutien**: [Forum Aspose - Section e-mail](https://forum.aspose.com/c/email/10)
 
 Grâce à ce guide complet, vous serez parfaitement équipé pour implémenter et gérer les rendez-vous ICS avec Aspose.Email pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como implementar um cliente SMTP de ligação com IP específico usando Aspose.Email para .NET
 
 ## Introdução
@@ -160,11 +155,3 @@ Neste tutorial, você aprendeu a configurar um cliente SMTP com um endereço IP 
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
 
 Seguindo este guia, você poderá implementar com segurança um cliente SMTP de vinculação com um IP específico usando o Aspose.Email para .NET em seus aplicativos. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Převod úkolů ICS do formátu MSG pomocí Aspose.Email pro .NET: Podrobný návod
 
 ## Zavedení
@@ -153,11 +148,3 @@ A5: Implementujte bloky try-catch pro elegantní správu chyb a zajistěte tak r
 - **Fórum podpory**: [Podpora komunity Aspose](https://forum.aspose.com/c/email/10)
 
 Vydejte se na cestu k zvládnutí Aspose.Email pro .NET a zefektivnite své procesy správy úkolů ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

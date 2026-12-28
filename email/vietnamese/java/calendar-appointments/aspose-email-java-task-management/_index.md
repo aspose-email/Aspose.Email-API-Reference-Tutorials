@@ -88,10 +88,6 @@ url: /vi/java/calendar-appointments/aspose-email-java-task-management/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách liệt kê nhiệm vụ với Aspose.Email cho Java
 
 ## Giới thiệu
@@ -296,11 +292,3 @@ Hãy tận dụng sức mạnh của Aspose.Email cho Java và tối ưu hoá qu
 - [Tạo nhiệm vụ trong Microsoft Exchange bằng Aspose.Email cho Java: Hướng dẫn toàn diện](/email/java/exchange-server-integration/create-tasks-exchange-aspose-email-java/)
 - [Cách kết nối tới máy chủ Exchange bằng Aspose.Email trong Java: Hướng dẫn từng bước](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Quản lý cuộc hẹn Exchange với Aspose.Email cho Java: Hướng dẫn chi tiết](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

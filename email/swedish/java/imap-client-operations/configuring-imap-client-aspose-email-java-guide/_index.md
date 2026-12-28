@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Konfigurera IMAP-klient med Aspose.Email för Java: En omfattande guide
 
 ## Introduktion
@@ -146,11 +141,3 @@ Du har nu bemästrat hur du konfigurerar en IMAP-klient med Aspose.Email för Ja
 - [Stöd](https://forum.aspose.com/c/email/10)
 
 Den här guiden ger en omfattande genomgång av hur du konfigurerar en IMAP-klient med Aspose.Email i Java, vilket säkerställer att du är rustad att hantera e-postintegrationsuppgifter med tillförsikt och effektivitet.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

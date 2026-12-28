@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile bir MailMessage Oluşturma ve Yapılandırma
 
 Bir web sitesi oluşturma ve yapılandırma hakkında kapsamlı bir kılavuza hoş geldiniz. `MailMessage` Güçlü Aspose.Email for .NET kütüphanesini kullanarak. E-posta iletişimlerini programatik olarak yönetiyor veya e-posta işlevlerini uygulamalarınıza entegre ediyor olun, e-postaları verimli bir şekilde nasıl yapılandıracağınızı öğrenmek çok önemlidir. Bu eğitim, alıcılar, CC'ler ve BCC'lerle tamamlanmış bir e-posta mesajı ayarlama konusunda size yol gösterecek ve iletişim akışınızın sorunsuz ve düzenli olmasını sağlayacaktır.
@@ -182,11 +177,3 @@ Daha detaylı bilgi için:
 - **Destek Forumu**: [Aspose.E-posta Desteği](https://forum.aspose.com/c/email/10)
 
 Destek için bize ulaşmaktan çekinmeyin veya daha fazla sorunuz varsa Aspose topluluk tartışmalarına katılın. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#-guide - Kontrollera meddelanden för kryptering
-
 
 dagens digitala tidsålder är det av största vikt att säkerställa säkerheten för känslig information. Kryptering spelar en avgörande roll för att skydda data från nyfikna ögon. Om du är en .NET-utvecklare som arbetar med e-postkommunikation kommer du att bli glad att veta att Aspose.Email erbjuder kraftfulla verktyg för att underlätta meddelandekryptering. I den här guiden tar vi dig igenom steg-för-steg-processen för att kontrollera meddelanden för kryptering med Aspose.Email för .NET. Så, låt oss dyka in!
 
@@ -164,11 +157,3 @@ Ja, Aspose.Email låter dig selektivt kryptera vissa delar av ett e-postmeddelan
 ### Var kan jag hitta mer information om Aspose.Email för .NET?
 
 För mer detaljerad information, exempel och dokumentation, besök [Aspose.Email för .NET-dokumentation](https://reference.aspose.com/email/net) sida.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

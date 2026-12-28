@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างระบบอัตโนมัติสำหรับงานประจำประจำวันด้วย Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -205,11 +200,3 @@ task.Save(@"YOUR_OUTPUT_DIRECTORY\SetRecurrenceEveryDayInterval_out.msg", TaskSa
 
 4. **ฉันควรทำอย่างไรหากงานของฉันไม่ได้รับการบันทึกอย่างถูกต้องใน Outlook?**
    ตรวจสอบให้แน่ใจว่าไคลเอนต์ Outlook ของคุณรองรับงาน MAPI และตรวจสอบว่าเส้นทางไฟล์ถูกต้องเมื่อบันทึก
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

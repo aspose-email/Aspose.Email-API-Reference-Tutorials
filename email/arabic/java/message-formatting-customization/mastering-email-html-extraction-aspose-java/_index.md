@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # استخراج نص HTML من رسائل البريد الإلكتروني باستخدام Aspose.Email لـ Java
 
 في عصرنا الرقمي، يُعدّ استخراج المعلومات بكفاءة من رسائل البريد الإلكتروني أمرًا بالغ الأهمية للشركات التي تسعى إلى الاستفادة من البيانات القيّمة. سيرشدك هذا البرنامج التعليمي إلى كيفية استخدام Aspose.Email لـ Java، وهي مكتبة فعّالة، لاستخراج نص HTML من رسائل البريد الإلكتروني، سواءً كانت تحتوي على عناوين URL أم لا. سواءً كان ذلك لتنقية محتوى البريد الإلكتروني لتحليله أو لتصفية الروابط غير الضرورية، فإن هذه المهارة تُحسّن بشكل كبير سير عمل معالجة البريد الإلكتروني لديك.
@@ -163,11 +158,3 @@ import com.aspose.email.MailMessage;
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
 
 ابدأ رحلة معالجة البريد الإلكتروني الخاصة بك مع Aspose.Email لـ Java واكتشف إمكانيات جديدة في استخراج البيانات وتحليلها!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إزالة المرفقات من رسائل البريد الإلكتروني - تنفيذ C#
-
 
 ## مقدمة حول إزالة المرفقات من رسائل البريد الإلكتروني
 
@@ -105,11 +98,3 @@ message.Save("path/to/save/modified/email.eml");
 ### هل يمكنني اختبار مكتبة Aspose.Email قبل دمجها في مشروعي؟
 
 نعم، توفر Aspose إصدارات تجريبية من مكتباتها، يمكنك تنزيلها وتجربتها قبل اتخاذ قرار الشراء. تفضل بزيارة موقعهم الإلكتروني لمزيد من المعلومات.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

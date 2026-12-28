@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementieren von Terminerinnerungen in .NET mit Aspose.Email: Eine vollständige Anleitung
 
 **Einführung**
@@ -217,11 +212,3 @@ Bei der Arbeit mit Erinnerungen in .NET ist die Leistungsoptimierung von entsche
 ## Abschluss
 
 Mit Aspose.Email für .NET erweitern Sie Ihre Anwendungen um dynamische Erinnerungsfunktionen. Ob Audio-Alarme, E-Mail-Benachrichtigungen oder prozedurale Trigger – diese Funktionen sorgen dafür, dass kein Termin verpasst wird. Integrieren Sie die Funktionen in umfassendere Systeme, um die Effizienz und Zuverlässigkeit Ihrer Arbeitsabläufe zu verbessern.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

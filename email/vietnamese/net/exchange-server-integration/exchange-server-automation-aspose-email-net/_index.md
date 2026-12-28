@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tự động hóa Exchange Server với Aspose.Email cho .NET: Kết nối và truy xuất quy tắc
 
 ## Giới thiệu
@@ -174,11 +169,3 @@ Trong hướng dẫn này, bạn đã học cách kết nối với máy chủ E
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Hãy bắt đầu hành trình đơn giản hóa việc quản lý và tự động hóa email với Aspose.Email cho .NET ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

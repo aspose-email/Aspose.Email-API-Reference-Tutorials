@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorials zur E-Mail-Formatierung und -Anpassung für Aspose.Email Java
 
 Meistern Sie die Formatierung von E-Mail-Inhalten mit unseren ausführlichen Aspose.Email Java-Tutorials. Diese Schritt-für-Schritt-Anleitungen zeigen Ihnen, wie Sie reichhaltig formatierte HTML-E-Mails erstellen, alternative Textinhalte festlegen, E-Mail-Header bearbeiten und das Nachrichten-Erscheinungsbild anpassen. Jedes Tutorial enthält funktionierende Java-Codebeispiele, Implementierungshinweise und Best Practices, die Ihnen beim Erstellen von Anwendungen helfen, die professionell aussehende E-Mail-Nachrichten mit korrekter Formatierung und Anpassung generieren.
@@ -54,11 +49,3 @@ Erfahren Sie, wie Sie E-Mail-Vorlagen mit Aspose.Email für Java effizient speic
 - [Aspose.Email Forum](https://forum.aspose.com/c/email)
 - [Kostenloser Support](https://forum.aspose.com/)
 - [Temporäre Lizenz](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -58,10 +58,6 @@ url: /vi/java/exchange-server-integration/aspose-email-java-exchange-management/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kết nối máy chủ Exchange bằng Java với Aspose.Email
 
 ## Giới thiệu
@@ -147,14 +143,6 @@ A: Thư viện có thể làm việc với hộp thư vượt quá 10 GB, xử
 **Được kiểm tra với:** Aspose.Email for Java 25.4 (jdk16 classifier)  
 **Tác giả:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 // Import Aspose.Email classes
 import com.aspose.email.*;
@@ -175,11 +163,3 @@ public class ExchangeServerSetup {
 - [Kết nối và liệt kê tin nhắn Exchange một cách hiệu quả bằng Aspose.Email cho Java: Hướng dẫn toàn diện](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Cách tạo một thể hiện EWSClient bằng Aspose.Email cho Java: Hướng dẫn tích hợp Exchange Server](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Cách kết nối và liệt kê các thư mục Exchange Server bằng Aspose.Email cho Java](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

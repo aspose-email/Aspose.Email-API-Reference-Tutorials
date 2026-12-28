@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment télécharger des messages depuis des dossiers publics Exchange avec Aspose.Email pour .NET : guide complet
 
 ## Introduction
@@ -173,11 +168,3 @@ Dans les prochaines étapes, envisagez d’explorer d’autres fonctionnalités 
 - **Licence temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Soutien**: [Assistance du forum Aspose](https://forum.aspose.com/c/email/10)
 En suivant ce guide complet, vous serez parfaitement équipé pour implémenter et développer les fonctionnalités de téléchargement de messages depuis les dossiers publics Exchange avec Aspose.Email pour .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

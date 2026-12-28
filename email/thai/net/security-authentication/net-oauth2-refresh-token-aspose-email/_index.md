@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การนำ Refresh Token Access ไปใช้งานใน .NET ด้วย Aspose.Email
 
 ## การแนะนำ
@@ -210,11 +205,3 @@ public static string GetAccessToken(string clientId, string clientSecret, string
 
 ### Aspose.Email สามารถใช้สำหรับการส่งและรับอีเมล์ได้หรือไม่?
 ใช่! รองรับโปรโตคอลหลากหลาย เช่น SMTP, IMAP และ POP3
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

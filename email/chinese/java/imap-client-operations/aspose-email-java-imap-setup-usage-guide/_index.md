@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java IMAP 设置：开发人员安全配置和使用指南
 
 **介绍**
@@ -203,11 +198,3 @@ Aspose.Email for Java 可用于各种场景：
 **资源**
 - 文档： [Aspose.Email Java 参考](https://reference.aspose.com/email/java/)
 - 下载：
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

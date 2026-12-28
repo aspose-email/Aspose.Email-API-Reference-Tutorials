@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การเริ่มต้นและกำหนดค่าไคลเอนต์ IMAP ใน Java ด้วย Aspose.Email
 
 ## การแนะนำ
@@ -64,11 +59,3 @@ import com.aspose.email.SecurityOptions;
 // สร้างการเชื่อมต่อกับเซิร์ฟเวอร์ IMAP
 ImapClient client = new ImapClient("server.domain.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

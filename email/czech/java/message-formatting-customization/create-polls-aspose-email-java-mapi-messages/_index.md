@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet interaktivní ankety v e-mailech pomocí Aspose.Email Java a MAPI zpráv
 
 ## Zavedení
@@ -184,11 +179,3 @@ Jste připraveni vylepšit své e-maily? Začněte implementovat tyto výkonné 
 - **Fórum podpory a komunity**: [Podpora e-mailem od Aspose](https://forum.aspose.com/c/email/10)
 
 Využitím Aspose.Email pro Javu můžete vytvářet interaktivní a poutavou e-mailovou komunikaci, která přináší výsledky. Šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,11 +62,6 @@ url: /fr/java/email-message-operations/aspose-email-java-create-save-emails/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtrisez la gestion des e‑mails en Java avec Aspose.Email : créez et enregistrez des e‑mails sans effort
 
 ## Introduction
@@ -270,11 +265,3 @@ R : Aspose.Email pour Java prend en charge JDK 8 à JDK 21 ; JDK 16+ e
 - [Créer et configurer des messages e‑mail avec Aspose.Email pour Java : guide complet](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)
 - [Comment charger et enregistrer des fichiers EML en Java avec Aspose.Email : guide complet](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [Convertir EML en MSG avec Aspose.Email pour Java : guide complet](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

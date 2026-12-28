@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Kütüphanesini Kullanarak Java'da IMAP İşlemlerinde Ustalaşın
 
 ## giriiş
@@ -245,11 +240,3 @@ Aspose.Email kullanırken en iyi performansı elde etmek için:
 - "Java'da IMAP İşlemleri"
 - "Java için Aspose.Email"
 - "Java E-posta Yönetimi"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

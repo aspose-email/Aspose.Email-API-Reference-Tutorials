@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aszinkron e-mail küldés megvalósítása Aspose.Email .NET és SMTP konfigurációval
 
 ## Bevezetés
@@ -202,11 +197,3 @@ A: Az Aspose.Email több .NET keretrendszerrel, beleértve a .NET Core-t és a .
 - **Támogatási fórum**: [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
 
 Ezt az átfogó útmutatót követve hatékonyan implementálhatod az aszinkron e-mail küldést .NET alkalmazásaidban az Aspose.Email segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

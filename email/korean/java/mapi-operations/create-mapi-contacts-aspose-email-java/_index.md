@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email을 사용하여 Java에서 MAPI 연락처를 만드는 방법: 단계별 가이드
 
 ## 소개
@@ -178,11 +173,3 @@ public static void createPstAndAddContacts(MapiContact[] contacts) {
 1. **CRM 시스템:** 고객 관계 관리 소프트웨어에서 연락처 생성을 자동화합니다.
 2. **이메일 클라이언트:** 강력한 연락처 관리 기능을 통합하여 이메일 클라이언트를 향상시킵니다.
 3. **주소록 동기화:** 이 기능을 사용하면 다양한 플랫폼과 기기에서 연락처를 동기화할 수 있습니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

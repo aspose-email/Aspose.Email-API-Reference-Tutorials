@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la gestion PST : Déplacer les sous-dossiers et messages Outlook avec Aspose.Email pour .NET
 
 ## Introduction
@@ -217,11 +212,3 @@ Maîtriser le déplacement des sous-dossiers et des messages dans les fichiers P
 
 **Q1 : Quel est le principal avantage de l’utilisation d’Aspose.Email pour .NET ?**
 A1 : Il fournit des fonctionnalités robustes pour gérer les données de messagerie par programmation, offrant flexibilité et efficacité dans la gestion des fichiers Outlook PST.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용한 Exchange 일정 관리: 포괄적인 가이드
 
 비즈니스 환경에서 캘린더를 효율적으로 관리하는 것은 매우 중요하며, 특히 Microsoft Exchange Server와 같은 도구를 활용할 때 더욱 그렇습니다. 이 가이드에서는 Aspose.Email .NET 라이브러리를 사용하여 Exchange 서버에서 캘린더 약속을 원활하게 관리하는 방법을 안내합니다.
@@ -157,11 +152,3 @@ A: 네, Aspose.Email은 정기 약속 생성 및 관리를 지원합니다. 자�
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET으로 일정 관리의 세계에 뛰어들어 오늘부터 비즈니스 프로세스를 간소화하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

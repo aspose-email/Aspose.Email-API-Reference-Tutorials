@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用してメールの添付ファイルを読み込み、表示する方法
 
 ## 導入
@@ -136,11 +131,3 @@ Aspose.Email の機能をさらにご活用いただくには、添付ファイ�
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 これらのリソースを活用して、Aspose.Email for .NET に関する知識と能力をさらに深めましょう。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

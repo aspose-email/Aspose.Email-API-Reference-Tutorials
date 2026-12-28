@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email EWS'yi Kullanarak .NET'te E-postaları Yönetin: Exchange Server Entegrasyonu için Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -187,11 +182,3 @@ Bu eğitim, bir Exchange Server'a bağlanma, e-posta oluşturma ve ekleme ve EWS
 - [Ücretsiz Deneme Sürümü](https://releases.aspose.com/email/net/)
 - [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

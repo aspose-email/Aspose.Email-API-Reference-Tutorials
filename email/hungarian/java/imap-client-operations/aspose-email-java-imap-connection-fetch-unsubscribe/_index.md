@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan csatlakozhatunk egy IMAP-kiszolgálóhoz az Aspose.Email for Java használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -163,11 +158,3 @@ Tedd meg a következő lépést: alkalmazd ezt a megoldást egy valós helyzetbe
 - **Támogatás**: [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Emeld új szintre az e-mail automatizálási készségeidet az Aspose.Email for Java segítségével, és ne habozz kapcsolatba lépni velünk, ha kérdésed van!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

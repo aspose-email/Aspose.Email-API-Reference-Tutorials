@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ दैनिक पुनरावृत्ति पैटर्न कैसे लागू करें
 
 ## परिचय
@@ -54,11 +49,3 @@ Install-Package Aspose.Email
 
 **NuGet पैकेज मैनेजर UI:**
 - Visual Studio में NuGet पैकेज मैनेजर खोलें, "Aspose.Email\" खोजें
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

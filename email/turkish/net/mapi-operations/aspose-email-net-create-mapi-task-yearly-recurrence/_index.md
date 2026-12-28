@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Yıllık Tekrarlayan MAPI Görevleri Oluşturma
 
 ## giriiş
@@ -137,11 +132,3 @@ Artık Aspose.Email for .NET kullanarak yıllık tekrarlamayla MAPI görevlerini
    - İki kez kontrol edin `DayOfMonth` Ve `MonthOfYear` Planladığınız programa uygun olduğundan emin olmak için ayarlarınızı yapın.
 5. **MapiTasks hakkında daha fazla kaynağı nerede bulabilirim?**
    - Ziyaret edin [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/) kapsamlı kılavuzlar ve API referansları için.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

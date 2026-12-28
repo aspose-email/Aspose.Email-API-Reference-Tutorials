@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 PST 파일 만들기 및 관리: 포괄적인 가이드
 
 ## 소개
@@ -185,11 +180,3 @@ PST 파일을 프로그래밍 방식으로 관리하는 것이 유익한 실제 
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 이 가이드는 Aspose.Email for .NET을 사용하여 PST 파일을 관리하는 방법을 포괄적으로 소개합니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

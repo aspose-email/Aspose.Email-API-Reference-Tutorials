@@ -66,11 +66,6 @@ url: /ja/java/calendar-appointments/create-save-calendar-items-aspose-email-java
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用した Java カレンダー アイテムの作成方法
 
 モダンなエンタープライズ アプリケーションでは、会議招待やカレンダー エントリの自動化により膨大な時間を節約できます。このチュートリアルでは Aspose.Email を使用して **how to create calendar item java** を紹介し、オブジェクトの初期化から *.ics* ファイルとしての保存、視覚的および音声リマインダーの追加、MAPI メッセージから受信者のステータスを抽出するまでを網羅します。最後まで読むと、Java サービスにフル機能のカレンダー機能を直接組み込むことができます。
@@ -217,12 +212,3 @@ A: ストリーミング API により、パフォーマンス低下なしで **
 - [カレンダー共有の管理 - Aspose.Email for Java ガイド](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [Aspose.Email for Java を使用して Outlook カレンダー アイテムを ICS に抽出する方法](/email/java/calendar-appointments/extract-outlook-calendar-to-ics-aspose-email-java/)
 - [Aspose.Email for Java で ICS ファイルから複数のカレンダー イベントを読み取る方法](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Безопасное извлечение электронной почты с помощью клиента .NET IMAP с использованием Aspose.Email
 
 ## Введение
@@ -170,11 +165,3 @@ catch (Exception ex)
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Воспользуйтесь возможностями Aspose.Email для .NET и измените подход к обработке электронной почты в своих приложениях!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

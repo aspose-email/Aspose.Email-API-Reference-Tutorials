@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Обработка файлов EML — операции загрузки и сохранения в C#
-
 
 ## Введение в файлы EML
 
@@ -158,11 +151,3 @@ Aspose.Email для .NET упрощает обработку файлов EML в
 ### Подходит ли Aspose.Email для коммерческих проектов?
 
 Да, Aspose.Email — это универсальная библиотека, подходящая как для личных, так и для коммерческих проектов, предлагающая мощные функции для обработки электронной почты.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

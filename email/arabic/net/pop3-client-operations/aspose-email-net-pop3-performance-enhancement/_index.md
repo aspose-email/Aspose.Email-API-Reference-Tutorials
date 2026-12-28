@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تعزيز سرعة استرجاع البريد الإلكتروني: وضع الاتصال المتعدد POP3 في Aspose.Email .NET
 
 ## مقدمة
@@ -154,11 +149,3 @@ double performanceRelation = singleConnectionModeTimeSpan.TotalMilliseconds / mu
    
 2. **كيف أقوم بتثبيت Aspose.Email لـ .NET؟**
    - استخدم أوامر التثبيت المقدمة عبر .NET CLI أو Package Manager لإضافة Aspose.Email إلى مشروعك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

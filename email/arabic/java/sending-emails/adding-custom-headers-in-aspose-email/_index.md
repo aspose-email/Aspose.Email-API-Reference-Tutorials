@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إضافة رؤوس مخصصة في Aspose.Email
-
 
 ## مقدمة
 
@@ -123,7 +116,6 @@ public class AddCustomHeadersExample {
 
 في هذا الدليل، تعلمت كيفية إضافة عناوين مخصصة إلى رسائل البريد الإلكتروني باستخدام Aspose.Email لجافا. يمكنك تخصيص رسائل البريد الإلكتروني الخاصة بك بمجموعة متنوعة من العناوين لتلبية احتياجاتك الخاصة.
 
-
 ## الأسئلة الشائعة
 
 ### ما هي الرؤوس المخصصة في رسائل البريد الإلكتروني؟
@@ -140,11 +132,3 @@ public class AddCustomHeadersExample {
 
 ### كيف يمكنني استخراج رؤوس مخصصة من رسائل البريد الإلكتروني المستلمة؟
    يمكنك استخدام `getHeaders` الطريقة على رسائل البريد الإلكتروني المستلمة `MailMessage` كائن لاسترداد ومعالجة الرؤوس المخصصة.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

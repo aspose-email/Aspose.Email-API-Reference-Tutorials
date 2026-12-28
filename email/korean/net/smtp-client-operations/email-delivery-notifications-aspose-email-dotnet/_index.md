@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용하여 배송 알림 이메일을 보내는 방법
 
 ## 소개
@@ -192,11 +187,3 @@ A5: 라이브러리 자체에는 제한이 없지만 SMTP 서버의 전송 제�
 - **지원하다**: [Aspose 이메일 포럼](https://forum.aspose.com/c/email/10)
 
 이 튜토리얼이 유익했기를 바랍니다. 즐거운 코딩 되세요! Aspose.Email .NET이 제공하는 더 많은 기능들을 살펴보는 것도 좋습니다!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

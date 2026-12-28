@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # جلب رسائل البريد الإلكتروني من خوادم POP3 باستخدام Aspose.Email
 
 في هذا الدليل الشامل، سنشرح لك عملية جلب رسائل البريد الإلكتروني من خوادم POP3 باستخدام مكتبة Aspose.Email القوية لجافا. سواءً كنت تُنشئ برنامج بريد إلكتروني، أو تُؤتمت معالجة البريد الإلكتروني، أو تحتاج ببساطة إلى جلب رسائل البريد الإلكتروني من خادم POP3، سيوفر لك هذا الدليل خطوة بخطوة المعرفة اللازمة وشيفرة المصدر.
@@ -167,11 +161,3 @@ public class EmailFetcher {
 
 ### 4. هل يمكنني جدولة مهام جلب البريد الإلكتروني باستخدام Aspose.Email لـ Java؟
 نعم، يمكنك جدولة مهام جلب البريد الإلكتروني باستخدام مكتبات جدولة Java أو الأطر مثل Quartz Scheduler.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -56,10 +56,6 @@ url: /zh-hant/java/exchange-server-integration/aspose-email-java-exchange-manage
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 連接 Exchange 伺服器 Java 與 Aspose.Email
 
 ## 介紹
@@ -144,14 +140,6 @@ A: 此函式庫可處理超過 10 GB 的郵箱，逐頁處理訊息而不需�
 **測試環境：** Aspose.Email for Java 25.4 (jdk16 classifier)  
 **作者：** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 // Import Aspose.Email classes
 import com.aspose.email.*;
@@ -172,11 +160,3 @@ public class ExchangeServerSetup {
 - [使用 Aspose.Email for Java 高效連接與列出 Exchange 訊息：完整指南](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [如何使用 Aspose.Email for Java 建立 EWSClient 實例：Exchange 伺服器整合指南](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [如何使用 Aspose.Email for Java 連接並列出 Exchange 伺服器資料夾](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

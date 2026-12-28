@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Email का उपयोग करके Outlook PST में उपयोगकर्ता द्वारा बनाए गए फ़ोल्डरों को क्वेरी और प्रदर्शित कैसे करें
 
 ## परिचय
@@ -179,11 +174,3 @@ Aspose.Email की क्षमताओं को और अधिक जा�
 - मुफ्त परीक्षण: [परीक्षण डाउनलोड करें](https://releases.aspose.com/email/java/)
 
 इस गाइड का पालन करके, आप अपनी Outlook PST फ़ाइलों को अधिक प्रभावी ढंग से प्रबंधित करने के लिए Java के लिए Aspose.Email की शक्ति का लाभ उठा सकते हैं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

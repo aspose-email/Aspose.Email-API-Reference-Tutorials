@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear encuestas interactivas en correos electrónicos usando Aspose.Email Java y mensajes MAPI
 
 ## Introducción
@@ -184,11 +179,3 @@ Siguiendo este tutorial, aprendiste a crear encuestas interactivas en correos el
 - **Foro de soporte y comunidad**: [Soporte por correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
 
 Al aprovechar Aspose.Email para Java, puede crear comunicaciones por correo electrónico interactivas y atractivas que generen resultados. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

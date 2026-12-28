@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Bir Exchange Sunucusuna Nasıl Bağlanılır
 
 ## giriiş
@@ -184,11 +179,3 @@ Bu bağlantıyı bugün projenizde uygulamaya çalışın ve e-posta yönetim s�
 - **Destek:** [Aspose E-posta Forumu](https://forum.aspose.com/c/email/10)
 
 Bu eğitim, verimli bir şekilde başlamanız için tasarlanmıştır, ancak daha ayrıntılı rehberlik ve güncellemeler için her zaman resmi belgelere başvurun. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

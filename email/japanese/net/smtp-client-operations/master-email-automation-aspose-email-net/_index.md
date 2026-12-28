@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # メール自動化をマスターする: Aspose.Email for .NET を使用して Exchange リストに接続および管理する
 
 ## 導入
@@ -148,11 +143,3 @@ EWSへの接続はメールボックスデータへのアクセスに不可欠�
 - [サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET で電子メール自動化の世界に飛び込み、今すぐアプリケーションの機能を向上させましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

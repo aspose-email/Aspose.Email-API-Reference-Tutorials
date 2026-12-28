@@ -69,15 +69,6 @@ url: /de/java/email-parsing-analysis/check-email-bounce-status-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
-
-
 # Wie man den Bounce-Status mit Aspose.Email für Java prüft
 
 ## Einleitung
@@ -294,17 +285,8 @@ Bereit zur Implementierung? Beginnen Sie mit der Maven-Abhängigkeit, laden Sie 
 **Tested With:** Aspose.Email for Java 24.12  
 **Author:** Aspose  
 
-
-
 ## Verwandte Tutorials
 
 - [Wie man E-Mail-Nachrichten mit Aspose.Email für Java lädt: Schritt-für-Schritt-Anleitung](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [E-Mail-Parsing- und Analyse-Tutorials für Aspose.Email Java](/email/java/email-parsing-analysis/)
 - [Aspose.Email Java IMAP-Einrichtung: Sicherer Konfigurations- und Nutzungsguide für Entwickler](/email/java/imap-client-operations/aspose-email-java-imap-setup-usage-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

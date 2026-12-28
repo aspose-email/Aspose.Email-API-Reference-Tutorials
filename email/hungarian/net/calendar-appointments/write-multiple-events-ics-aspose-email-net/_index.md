@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Több esemény írása ICS fájlba az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -151,11 +146,3 @@ Fontolja meg az Aspose.Email fejlettebb funkcióinak felfedezését, vagy továb
 - **Támogatási fórum:** [Aspose támogató közösség](https://forum.aspose.com/c/email/10)
 
 Ezzel az átfogó útmutatóval minden szükséges eszközzel felkészülhetsz arra, hogy elkezdhesd használni az Aspose.Email for .NET-et a projektjeidben. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

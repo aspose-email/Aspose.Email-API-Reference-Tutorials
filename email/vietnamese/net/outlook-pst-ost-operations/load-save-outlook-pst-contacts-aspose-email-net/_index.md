@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải và lưu danh bạ Outlook PST bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -193,11 +188,3 @@ Sẵn sàng áp dụng các kỹ năng mới học được của bạn vào th�
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Hướng dẫn này đóng vai trò là cổng thông tin giúp bạn quản lý liên hệ email hiệu quả với Aspose.Email cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

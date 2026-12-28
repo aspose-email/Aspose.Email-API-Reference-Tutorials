@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manage Google Calendar Appointments Using Aspose.Email for .NET
 
 ## Introduction
@@ -178,11 +173,3 @@ For further exploration, consult these resources:
 - **Support**: [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 By following this tutorial, you're now equipped to manage Google Calendar appointments using Aspose.Email for .NET effectively. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

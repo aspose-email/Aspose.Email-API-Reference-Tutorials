@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kompleksowy przewodnik po zarządzaniu wiadomościami IMAP w Javie z Aspose.Email
 
 dzisiejszym cyfrowym środowisku efektywne zarządzanie wiadomościami e-mail za pomocą programowania jest niezbędne zarówno dla deweloperów, jak i firm. Automatyzacja przepływów pracy z wiadomościami e-mail lub integrowanie funkcji wiadomości e-mail z aplikacjami wymaga potężnych narzędzi. Ten przewodnik zawiera dokładny przewodnik po korzystaniu z Aspose.Email for Java w celu tworzenia, zarządzania i interakcji z folderami IMAP.
@@ -216,11 +211,3 @@ W tym przewodniku opisano, jak używać Aspose.Email for Java do efektywnego zar
    - Wdrożenie przetwarzania wsadowego i optymalizacja ponownego wykorzystania połączeń.
 5. **Czy Aspose.Email nadaje się do zastosowań korporacyjnych?**
    - Tak, jest zaprojektowany tak, aby dostosowywać się do potrzeb biznesowych i obsługuje wiele zaawansowanych funkcji.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

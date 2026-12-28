@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة خادم Exchange باستخدام Aspose.Email لـ Java
 ## مقدمة
 في بيئة الأعمال المتسارعة اليوم، تُعدّ إدارة البريد الإلكتروني بكفاءة أمرًا بالغ الأهمية. سواء كنتَ متخصصًا في تكنولوجيا المعلومات في المؤسسات أو مطورًا يسعى لأتمتة سير العمل، فإن الاتصال بخادم Exchange يُبسّط عملياتك بشكل كبير. سيُرشدك هذا الدليل الشامل إلى كيفية استخدام Aspose.Email لـ Java للاتصال بخادم Microsoft Exchange وإدارته.
@@ -180,11 +175,3 @@ public class EmailSetup {
    - من الضروري الحصول على شراء صالح أو ترخيص مؤقت للاستفادة من كافة الوظائف دون قيود.
 4. **هل يعتبر Java 16 متطلبًا صارمًا؟**
    - على الرغم من التوصية بذلك، تحقق من التوافق مع إصدار JDK الخاص بك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

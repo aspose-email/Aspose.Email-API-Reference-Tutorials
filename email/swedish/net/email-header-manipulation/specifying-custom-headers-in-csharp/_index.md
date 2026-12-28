@@ -7,15 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange anpassade rubriker i C#
-
-
 
 ## Introduktion
 
@@ -105,11 +97,3 @@ Absolut, Aspose.Email för .NET tillgodoser en mängd olika behov av e-posthante
 den dynamiska världen av e-postkommunikation kan anpassade rubriker vara banbrytande och möjliggöra skräddarsydda och effektiva interaktioner. Med Aspose.Email för .NET blir processen att ange anpassade rubriker i C# strömlinjeformad och effektiv. Genom att följa stegen som beskrivs i den här guiden kan du utnyttja kraften i anpassade rubriker för att förbättra kategorisering, personalisering och engagemang i din e-postkommunikation.
 
 Om du är redo att ta din e-postkommunikation till nästa nivå, dyk ner i världen av anpassade rubriker med hjälp av Aspose.Email för .NET. Genom att bemästra den här tekniken kan du leverera e-postmeddelanden som resonerar med mottagarna och ger en sömlös och engagerande upplevelse.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

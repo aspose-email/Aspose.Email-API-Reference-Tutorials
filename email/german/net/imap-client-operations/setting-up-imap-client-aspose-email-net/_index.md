@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So richten Sie einen IMAP-Client mit Aspose.Email für .NET ein: Eine Schritt-für-Schritt-Anleitung
 
 ## Einführung
@@ -170,11 +165,3 @@ In dieser Anleitung haben wir untersucht, wie Sie einen IMAP-Client einrichten u
 - **Unterstützung:** [Aspose E-Mail-Forum](https://forum.aspose.com/c/email/10)
 
 Implementieren Sie diese Strategien, um mit Aspose.Email leistungsstarke E-Mail-Funktionen in Ihren .NET-Anwendungen freizuschalten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

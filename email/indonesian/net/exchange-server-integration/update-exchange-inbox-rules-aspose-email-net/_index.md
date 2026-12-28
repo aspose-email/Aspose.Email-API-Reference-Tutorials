@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Memperbarui Aturan Kotak Masuk Exchange dengan Aspose.Email untuk .NET
 
 ## Cara Menghubungkan dan Mengotomatiskan Pembaruan Aturan Kotak Masuk Exchange Menggunakan Aspose.Email untuk .NET
@@ -175,11 +170,3 @@ Jelajahi lebih jauh dengan mengintegrasikan fungsi ini dengan sistem lain atau m
 - [Versi Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Permintaan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

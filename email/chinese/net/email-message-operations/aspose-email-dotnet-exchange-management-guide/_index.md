@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 掌握 Exchange 电子邮件管理
 
 ## 介绍
@@ -151,11 +146,3 @@ Aspose.Email可以集成到各种实际场景中：
 - [免费试用和临时许可证](https://releases.aspose.com/email/net/)
 
 有了这些资源，您就可以充分发挥 Aspose.Email for .NET 的潜力，管理 Exchange 服务器上的电子邮件。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

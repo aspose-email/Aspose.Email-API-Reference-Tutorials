@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # حذف قوائم توزيع Exchange باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -162,11 +157,3 @@ client.Dispose();
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 استكشف هذه الموارد للحصول على معلومات أكثر تفصيلاً ودعمًا بشأن الاستخدام **Aspose.Email .NET** بفعالية.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

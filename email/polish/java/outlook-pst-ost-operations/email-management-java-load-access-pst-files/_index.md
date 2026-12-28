@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ładowanie i dostęp do plików PST programu Outlook za pomocą języka Java z Aspose.Email
 
 ## Wstęp
@@ -147,11 +142,3 @@ W tym samouczku nauczyłeś się, jak ładować i uzyskiwać dostęp do plików 
    - Tak, zarządzaj wieloma plikami PST, tworząc oddzielne `PersonalStorage` instancji dla każdego pliku i przetwarzać je niezależnie.
 3. **Jak obsługiwać duże pliki PST, aby nie zabrakło mi pamięci?**
    - Wdrażaj strategie leniwego ładowania i optymalizuj kod tak, aby dane były przetwarzane w mniejszych porcjach, zamiast ładować je do pamięci od razu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके कैलेंडर आइटम को ICS फ़ाइलों के रूप में कैसे बनाएँ और सहेजें
 
 ## परिचय
@@ -161,11 +156,3 @@ calendar.Save(dataDir + "CalendarItem_out.ics", AppointmentSaveFormat.Ics);
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
 
 हमें उम्मीद है कि यह गाइड आपको .NET के लिए Aspose.Email के साथ अपने कैलेंडर प्रबंधन को बेहतर बनाने में सक्षम बनाएगी। इन चरणों को लागू करने का प्रयास करें और लाइब्रेरी की पूरी क्षमता का पता लगाएं!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

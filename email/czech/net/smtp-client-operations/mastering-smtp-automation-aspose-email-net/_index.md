@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí automatizace SMTP s Aspose.Email .NET: Komplexní průvodce
 
 ## Zavedení
@@ -183,11 +178,3 @@ Nyní jste zvládli nastavení SMTP klienta pomocí Aspose.Email .NET, příprav
 - **Podpora**: [E-mailové fórum Aspose](https://forum.aspose.com/c/email/10)
 
 S touto příručkou budete dobře vybaveni k implementaci efektivní automatizace e-mailů ve vašich .NET aplikacích pomocí Aspose.Email. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

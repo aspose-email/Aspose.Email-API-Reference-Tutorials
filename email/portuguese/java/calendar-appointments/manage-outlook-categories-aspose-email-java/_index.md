@@ -12,11 +12,6 @@ url: /pt/java/calendar-appointments/manage-outlook-categories-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gerenciando Categorias do Outlook com Aspose.Email para Java
 
 ## Introdução
@@ -214,11 +209,3 @@ A: Você pode recuperar a lista padrão de categorias via método `FollowUpManag
 **Última Atualização:** 2026-03-28  
 **Testado com:** Aspose.Email para Java 25.4 (classificador JDK 16)  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

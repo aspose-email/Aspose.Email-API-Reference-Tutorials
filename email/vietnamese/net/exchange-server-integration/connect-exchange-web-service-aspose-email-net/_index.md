@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kết nối với dịch vụ web Exchange bằng Aspose.Email cho .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -194,11 +189,3 @@ Sẵn sàng triển khai các khái niệm này? Hãy thử và xem Aspose.Email
    - Sử dụng xử lý hàng loạt và hoạt động không đồng bộ.
 3. **Tôi có thể kết nối với các phiên bản khác nhau của Exchange Server không?**
    - Có, Aspose.Email hỗ trợ nhiều phiên bản máy chủ Exchange thông qua EWS.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

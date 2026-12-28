@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να αλλάξετε την κλάση κοντέινερ ενός φακέλου PST του Outlook χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -156,11 +151,3 @@ using Aspose.Email.Storage.Pst;
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/email/10)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Email για .NET σήμερα και μεταμορφώστε τον τρόπο που χειρίζεστε τα αρχεία PST του Outlook!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

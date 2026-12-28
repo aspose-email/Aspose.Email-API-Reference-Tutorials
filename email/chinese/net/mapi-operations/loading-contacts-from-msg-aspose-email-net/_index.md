@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 从 MSG 文件加载联系人
 
 ## 介绍
@@ -141,11 +136,3 @@ MapiContact mapiContact = (MapiContact)msg.ToMapiMessageItem();
 - [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
 
 通过遵循这份全面的指南，您将能够将 Aspose.Email for .NET 集成到您的应用程序中，并充分利用其强大的功能。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

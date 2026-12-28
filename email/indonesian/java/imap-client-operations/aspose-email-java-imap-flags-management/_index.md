@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kuasai Bendera IMAP dengan Aspose.Email Java: Manajemen Bendera Email yang Efisien
 Di era digital saat ini, pengelolaan kotak masuk email yang efisien sangatlah penting. Baik menandai email sebagai sudah dibaca atau belum dibaca untuk melacak kebutuhan perhatian, menangani tugas-tugas ini secara manual—terutama untuk volume besar—bisa jadi menakutkan. **Aspose.Email untuk Java** menyederhanakan pengelolaan tanda pesan IMAP di aplikasi Anda. Dalam tutorial ini, Anda akan mempelajari cara menyetel dan menghapus tanda ini dengan mudah menggunakan Aspose.Email.
 
@@ -137,11 +132,3 @@ Dengan mengintegrasikan Aspose.Email untuk Java ke dalam proyek Anda, Anda dapat
 - **Forum Dukungan**: [Dukungan Email Aspose](https://forum.aspose.com/c/email/10)
 
 Mulailah menjelajahi kemampuan Aspose.Email untuk Java hari ini dan sederhanakan proses manajemen email Anda!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

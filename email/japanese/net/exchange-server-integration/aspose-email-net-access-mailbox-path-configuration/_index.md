@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用したメールボックス パスのアクセスと構成
 
 ## 導入
@@ -164,11 +159,3 @@ EWS を使用して別のメールボックスにアクセスし、Aspose.Email 
 - **サポートフォーラム:** [Aspose コミュニティ](https://forum.aspose.com/c/email/10)
 
 これらのリソースを活用して、Aspose.Email for .NET の理解と実装を深めましょう。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

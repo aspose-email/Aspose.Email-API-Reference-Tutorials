@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용하여 이메일 메시지 본문에서 링크된 리소스를 제거하는 방법
 
 ## 소개
@@ -34,7 +29,6 @@
 ### 필수 라이브러리 및 버전
 - **.NET용 Aspose.Email**: 버전 21.11 이상을 권장합니다.
   
-
 ### 환경 설정 요구 사항
 - .NET이 설치된 개발 환경(예: Visual Studio).
 - C# 프로그래밍에 대한 기본 지식.
@@ -146,11 +140,3 @@ foreach (var attachment in mailMessage.Attachments)
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 이 튜토리얼이 도움이 되었기를 바랍니다. Aspose.Email을 .NET에서 사용하는 방법에 대한 자세한 내용은 관련 자료와 문서를 참조하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

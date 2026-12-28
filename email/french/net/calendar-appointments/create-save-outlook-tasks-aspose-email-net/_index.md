@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer et enregistrer des tâches Outlook avec Aspose.Email pour .NET
 
 ## Introduction
@@ -172,11 +167,3 @@ Dans ce guide, nous avons découvert comment créer et enregistrer des tâches O
 - **Soutien:** [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Avec ces ressources, vous êtes prêt à exploiter la puissance d'Aspose.Email pour .NET dans vos flux de travail de gestion des tâches !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

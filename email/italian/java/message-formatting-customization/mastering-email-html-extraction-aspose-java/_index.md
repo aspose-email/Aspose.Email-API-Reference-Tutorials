@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Estrazione del testo HTML dalle e-mail utilizzando Aspose.Email per Java
 
 Nell'era digitale odierna, estrarre in modo efficiente informazioni dalle email è fondamentale per le aziende che desiderano sfruttare dati preziosi. Questo tutorial vi guiderà nell'utilizzo di Aspose.Email per Java, una potente libreria, per estrarre il testo HTML dalle email, con o senza URL. Che si tratti di ripulire il contenuto delle email per l'analisi o di filtrare i link non necessari, questa competenza può migliorare significativamente i flussi di lavoro di elaborazione delle email.
@@ -163,11 +158,3 @@ Pronti a implementare questa soluzione nei vostri progetti? Consultate le risors
 - [Forum di supporto Aspose](https://forum.aspose.com/c/email/10)
 
 Intraprendi il tuo viaggio nell'elaborazione delle email con Aspose.Email per Java e scopri nuove possibilità nell'estrazione e nell'analisi dei dati!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

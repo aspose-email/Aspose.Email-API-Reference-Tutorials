@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear y guardar una tarea recurrente usando Aspose.Email para .NET
 
 ## Introducción
@@ -197,11 +192,3 @@ Los próximos pasos podrían incluir la exploración de funciones más avanzadas
 - **Foro de soporte**: [Comunidad Aspose](https://forum.aspose.com/c/email/10)
 
 Experimenta con el código y personalízalo para que se ajuste a tus necesidades. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

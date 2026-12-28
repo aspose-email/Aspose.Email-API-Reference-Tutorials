@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा में ईमेल प्रबंधन: Aspose.Email के साथ PST फ़ाइलें बनाएँ और वितरण सूचियाँ प्रबंधित करें
 
 ईमेल को प्रोग्रामेटिक तरीके से प्रबंधित करना व्यवसायों और डेवलपर्स के लिए गेम-चेंजर साबित हो सकता है, खासकर जब बड़ी मात्रा में डेटा को संभालना हो या व्यक्तिगत स्टोरेज टेबल (PST) और वितरण सूची बनाने जैसे कार्यों को स्वचालित करना हो। **जावा के लिए Aspose.Email**, आप इन चुनौतियों से कुशलतापूर्वक निपटने के लिए सुसज्जित हैं। यह व्यापक ट्यूटोरियल आपको PST फ़ाइलें बनाने और उनके भीतर संपर्कों को प्रबंधित करने के लिए Aspose.Email for Java का उपयोग करने के बारे में मार्गदर्शन करता है।
@@ -75,11 +70,3 @@ Aspose.Email के साथ आरंभ करने के लिए, आप
            // यूनिकोड प्रारूप में एक नई PST फ़ाइल बनाएँ
            PersonalStorage personalStorage = PersonalStorage.create("YOUR_OUTPUT_DIRECTORY/testDL.pst\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

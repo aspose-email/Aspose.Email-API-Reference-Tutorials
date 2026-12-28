@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hämta leveransstatusmeddelanden med C#
-
 
 I den snabba världen av e-postkommunikation är det avgörande att se till att dina skickade e-postmeddelanden levereras korrekt. Ett sätt att hålla koll på dina e-postmeddelandens leveransstatus är att använda Aspose.Email för C#. I den här omfattande guiden guidar vi dig genom processen att hämta leveransstatusmeddelanden (DSN) med C# med hjälp av det kraftfulla Aspose.Email-biblioteket.
 
@@ -54,7 +47,6 @@ var message = new MailMessage("sender@example.com", "recipient@example.com", "Su
 message.DeliveryNotificationOptions = DeliveryNotificationOptions.OnSuccess | DeliveryNotificationOptions.OnFailure;
 ```
 
-
 ## 8. Anpassa DSN-hantering
 
 Med Aspose.Email kan du anpassa DSN-hanteringen efter din applikations behov. Du kan extrahera detaljerad information från DSN:er och vidta lämpliga åtgärder.
@@ -79,11 +71,3 @@ A5: Besök [Aspose.Email för C# API-dokumentation](https://reference.aspose.com
 ### 10. Slutsats
 
 I den här guiden har vi utforskat hur man hämtar leveransstatusmeddelanden med C# med hjälp av Aspose.Email för C#. Att hålla koll på dina e-postleveranser är viktigt för effektiv kommunikation, och Aspose.Email förenklar denna process.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

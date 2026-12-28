@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 프록시가 있는 POP3 클라이언트를 설정하는 방법
 
 ## 소개
@@ -157,11 +152,3 @@ A5: POP3 상호작용을 시뮬레이션하려면 hMailServer나 MailHog와 같�
 - [무료 체험판 및 임시 라이센스](https://releases.aspose.com/email/net/)
 
 지금 Aspose.Email로 여정을 시작하고 .NET 애플리케이션 내에서 이메일 커뮤니케이션의 모든 잠재력을 활용하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

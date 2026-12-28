@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak MSG Dosyalarından Kişiler Nasıl Yüklenir
 
 ## giriiş
@@ -141,11 +136,3 @@ Uygulamanızın yeteneklerini daha da ileriye taşımaya hazır mısınız? Bu �
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kapsamlı kılavuzu takip ederek, Aspose.Email for .NET'i uygulamalarınıza entegre etmek ve sağlam özelliklerinden yararlanmak için iyi bir donanıma sahip olursunuz. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

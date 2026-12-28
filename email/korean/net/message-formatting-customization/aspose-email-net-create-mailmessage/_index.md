@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 MailMessage 만들기 및 구성
 
 이 포괄적인 가이드에 오신 것을 환영합니다. `MailMessage` 강력한 Aspose.Email for .NET 라이브러리를 사용합니다. 이메일 커뮤니케이션을 프로그래밍 방식으로 관리하든, 애플리케이션에 이메일 기능을 통합하든, 이메일을 효율적으로 구성하는 방법을 숙지하는 것은 매우 중요합니다. 이 튜토리얼에서는 수신자, 참조, 숨은 참조를 포함한 메일 메시지를 설정하는 방법을 안내하여 커뮤니케이션 흐름을 원활하고 체계적으로 유지하는 방법을 안내합니다.
@@ -182,11 +177,3 @@ Aspose.Email을 사용할 때 최적의 성능을 보장하려면 다음 사항�
 - **지원 포럼**: [Aspose.Email 지원](https://forum.aspose.com/c/email/10)
 
 추가 질문이 있으시면 언제든지 문의해 주시거나 Aspose 커뮤니티 토론에 참여해 주세요. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

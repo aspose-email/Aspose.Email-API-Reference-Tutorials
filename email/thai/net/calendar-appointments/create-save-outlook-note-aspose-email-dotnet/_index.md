@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและบันทึกบันทึก Outlook โดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -152,11 +147,3 @@ note3.Save(outputDir + "MapiNote_out.msg");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 ตอนนี้ดำเนินการนำโซลูชั่นนี้ไปใช้ในโครงการของคุณได้เลย!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

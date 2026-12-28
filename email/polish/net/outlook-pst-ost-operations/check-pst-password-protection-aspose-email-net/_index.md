@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak sprawdzić ochronę hasłem PST za pomocą Aspose.Email .NET
 
 ## Wstęp
@@ -144,11 +139,3 @@ Aby jeszcze bardziej rozwinąć swoje umiejętności, poznaj więcej funkcji ofe
 - **Wsparcie:** [Aspose Forum - Wsparcie e-mailowe](https://forum.aspose.com/c/email/10)
 
 Ten kompleksowy przewodnik powinien umożliwić Ci skuteczne zarządzanie i zabezpieczanie plików PST przy użyciu Aspose.Email dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

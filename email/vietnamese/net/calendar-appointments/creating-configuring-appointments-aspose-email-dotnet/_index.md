@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo và cấu hình cuộc hẹn với Aspose.Email .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -154,11 +149,3 @@ Hướng dẫn này cung cấp cho bạn kiến thức để tạo và cấu hì
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
 
 Với hướng dẫn toàn diện này, giờ đây bạn đã sẵn sàng khai thác sức mạnh của Aspose.Email cho .NET trong các ứng dụng của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

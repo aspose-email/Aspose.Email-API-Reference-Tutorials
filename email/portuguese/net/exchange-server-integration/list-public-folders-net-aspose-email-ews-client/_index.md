@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como listar pastas públicas no .NET usando o cliente EWS do Aspose.Email
 
 ## Introdução
@@ -175,11 +170,3 @@ Pronto para implementar essas soluções? Teste o código em seu sistema e explo
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
 
 Comece a gerenciar suas pastas públicas com facilidade usando o Aspose.Email para .NET e aumente sua produtividade hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

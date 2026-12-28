@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การเข้าถึงและกำหนดค่าเส้นทางกล่องจดหมายด้วย Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -164,11 +159,3 @@ Console.WriteLine($"Output Directory: {outputDirectory}");
 - **ฟอรั่มการสนับสนุน:** [ชุมชนอาโพส](https://forum.aspose.com/c/email/10)
 
 สำรวจทรัพยากรเหล่านี้เพื่อทำความเข้าใจและนำ Aspose.Email สำหรับ .NET ไปใช้งานอย่างลึกซึ้งยิ่งขึ้น เขียนโค้ดให้สนุก!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

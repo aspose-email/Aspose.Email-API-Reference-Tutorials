@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo danh sách phân phối với Aspose.Email cho Java
 
 ## Giới thiệu
@@ -156,11 +151,3 @@ Bây giờ bạn đã hiểu cách tạo và lưu danh sách phân phối bằng
 - **Mua**: Hãy cân nhắc mua giấy phép đầy đủ để sử dụng thương mại tại [Trang mua hàng Aspose](https://purchase.aspose.com/buy).
 - **Dùng thử miễn phí & Giấy phép tạm thời**: Hãy dùng thử với giấy phép miễn phí hoặc tạm thời có sẵn tại liên kết tương ứng.
 - **Ủng hộ**:Tham gia cộng đồng và nhận được sự hỗ trợ trên [Diễn đàn Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

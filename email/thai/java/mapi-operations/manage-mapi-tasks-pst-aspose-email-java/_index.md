@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # จัดการงาน MAPI ใน PST ด้วย Aspose.Email สำหรับ Java
 
 การจัดการงาน MAPI ของ Microsoft Outlook อย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญสำหรับทั้งประสิทธิภาพส่วนบุคคลและความสำเร็จของโครงการขององค์กร คู่มือฉบับสมบูรณ์นี้จะแนะนำคุณเกี่ยวกับการสร้างและการจัดการงาน MAPI โดยใช้ไลบรารี Aspose.Email สำหรับ Java ที่มีประสิทธิภาพ
@@ -178,11 +173,3 @@ taskFolder.addMapiMessageItem(task);
 - [ทดลองใช้งานฟรี](https://releases.aspose.com/email/java/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

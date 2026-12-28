@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Email .NET per l'inoltro SMTP sicuro e l'automazione delle e-mail
 
 ## Introduzione
@@ -170,11 +165,3 @@ Ecco alcune domande e risposte comuni relative all'utilizzo di Aspose.Email per 
 - **Acquistare**: [Acquista Aspose.Email](https://purchase.aspose.com/buy)
 - **Prova gratuita**: [Ottieni una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto**: [Forum della comunità Aspose](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

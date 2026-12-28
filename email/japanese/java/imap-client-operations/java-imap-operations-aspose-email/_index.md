@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用して Java で IMAP 操作をマスターする
 
 ## 導入
@@ -205,11 +200,3 @@ Aspose.Email for Java のこれらの IMAP 機能を習得することで、ア�
 ## FAQセクション
 1. **Aspose.Email とは何ですか?**
    - IMAP 操作を含む包括的な電子メール操作および管理機能を提供するライブラリ。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -88,11 +88,6 @@ url: /cs/java/calendar-appointments/aspose-email-java-outlook-follow-up-flags/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Nastavení Outlook vlajky v Javě pomocí Aspose.Email pro Java
 
 ## Úvod
@@ -316,17 +311,8 @@ A: Projděte kolekci zpráv a pro každou `MapiMessage` zavolejte `FollowUpManag
 **Testováno s:** Aspose.Email for Java 25.4 (JDK 16)  
 **Autor:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Související tutoriály
 
 - [Správa kategorií Outlook s Aspose.Email pro Java – komplexní průvodce](/email/java/calendar-appointments/manage-outlook-categories-aspose-email-java/)
 - [Vytvoření Outlook poznámek v Javě s Aspose.Email – kompletní průvodce](/email/java/calendar-appointments/create-customize-outlook-notes-aspose-email-java/)
 - [Vytvoření úkolů v Microsoft Exchange pomocí Aspose.Email pro Java: kompletní průvodce](/email/java/exchange-server-integration/create-tasks-exchange-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

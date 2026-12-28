@@ -61,11 +61,6 @@ url: /th/java/calendar-appointments/create-draft-email-appointment-java-aspose/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # สร้างไฟล์ ics ด้วย Java และร่างการนัดหมายด้วย Aspose
 
 ## บทนำ
@@ -262,12 +257,3 @@ A: เยี่ยมชมเอกสารอย่างเป็นทา�
 - [วิธีอ่านหลายเหตุการณ์ปฏิทินจากไฟล์ ICS ด้วย Aspose.Email ใน Java](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [สร้างคำเชิญการแชร์ปฏิทินด้วย Aspose.Email สำหรับ Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [วิธีดึงรายการปฏิทิน Outlook ไปเป็นไฟล์ ICS ด้วย Aspose.Email สำหรับ Java](/email/java/calendar-appointments/extract-outlook-calendar-to-ics-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

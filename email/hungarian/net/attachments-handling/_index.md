@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail mellékletek kezelési útmutatók az Aspose.Email Java-hoz
 
 Mellékletek kezelésére vonatkozó oktatóanyagaink részletes útmutatást nyújtanak az e-mail mellékletekkel való Java-használathoz. Kövesse ezeket a gyakorlati útmutatókat, hogy megtudja, hogyan adhat hozzá, kinyerhet, távolíthat el és menthet mellékleteket különböző üzenetformátumokból, hogyan dolgozhat beágyazott és normál mellékletekkel, hogyan kezelheti a beágyazott objektumokat, és hogyan valósíthat meg speciális mellékletműveleteket. Ezek az oktatóanyagok teljes Java kódpéldákat tartalmaznak a gyakori mellékletkezelési forgatókönyvekhez, segítve az e-mail mellékletek hatékony kezelését lehetővé tevő alkalmazások létrehozásában.
@@ -93,11 +88,3 @@ Ismerje meg, hogyan őrizheti meg a TNEF mellékleteket, amikor e-maileket ment 
 - [Aspose.Email fórum](https://forum.aspose.com/c/email)
 - [Ingyenes támogatás](https://forum.aspose.com/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

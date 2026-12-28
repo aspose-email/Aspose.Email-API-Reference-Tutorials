@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan menthetünk Exchange üzeneteket EML/MSG formátumban az Aspose.Email for Java segítségével
 
 ## Bevezetés
@@ -234,11 +229,3 @@ A2: Használja a `saveMessage` módszer a `IEWSClient` osztály az üzenetek EML
 
 **3. kérdés: Használhatom az Aspose.Emailt nem Microsoft levelezőszerverekhez?**
 A3: Igen, az Aspose.Email több protokollt is támogat, beleértve az IMAP-ot, a POP3-at, az SMTP-t és egyebeket, így sokoldalúan használható különféle levelezőrendszerekhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Penyimpanan dan Pengambilan File Email yang Efisien
-
 
 ## Perkenalan
 
@@ -35,11 +28,3 @@ Pelajari cara membaca pesan penyimpanan Zimbra TGZ menggunakan C# dan Aspose.Ema
 Pelajari cara membaca pesan penyimpanan NSF menggunakan C# dan Aspose.Email untuk .NET. Panduan langkah demi langkah dengan contoh kode.
 ### [Menyimpan Pesan dari Penyimpanan Zimbra TGZ dengan C#](./saving-messages-from-zimbra-tgz-storage-with-csharp/)
 Pelajari cara mengekstrak email Zimbra TGZ menggunakan Aspose.Email untuk .NET. Panduan langkah demi langkah dengan kode sumber untuk manajemen email yang efisien.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

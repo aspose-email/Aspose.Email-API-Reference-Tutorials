@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Aspose.Email .NET: Menghubungkan dan Mengelola Percakapan Exchange Server
 
 ## Perkenalan
@@ -160,11 +155,3 @@ Dalam tutorial ini, Anda mempelajari cara menggunakan Aspose.Email for .NET untu
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan tutorial ini, Anda kini siap untuk menyempurnakan proses pengelolaan email Anda menggunakan Aspose.Email for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

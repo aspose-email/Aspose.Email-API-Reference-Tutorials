@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 掌握 C# 中的 IMAP 操作：綜合指南
 
 ## 介紹
@@ -163,11 +158,3 @@ A5：常見問題包括伺服器設定不正確以及異常處理不當。請務
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 現在您已經掌握了使用 Aspose.Email for .NET 掌握 IMAP 操作的知識，請繼續像專業人士一樣自動執行您的電子郵件管理任務！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

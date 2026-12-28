@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u door de gebruiker aangemaakte mappen in Outlook PST kunt opvragen en weergeven met Aspose.Email voor Java
 
 ## Invoering
@@ -179,11 +174,3 @@ Om de mogelijkheden van Aspose.Email verder te verkennen, kunt u de uitgebreide 
 - Gratis proefperiode: [Proefversie downloaden](https://releases.aspose.com/email/java/)
 
 Door deze handleiding te volgen, kunt u de kracht van Aspose.Email voor Java benutten om uw Outlook PST-bestanden effectiever te beheren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

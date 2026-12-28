@@ -51,11 +51,6 @@ url: /hu/java/email-message-operations/email-automation-java-aspose-email-replie
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MSG fájl Java elemzése – E-mail automatizálás az Aspose.Email segítségével
 
 ## Bevezetés
@@ -278,11 +273,3 @@ A: Csomagold be a load‑process‑save szekvenciát a `System.nanoTime()` vagy 
 - [Hogyan töltsünk be és parse‑eljünk Outlook MSG fájlokat az Aspose.Email for Java segítségével: Átfogó útmutató](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [Beágyazott mellékletek kinyerése Java‑ban – MSG fájlok az Aspose.Email‑lel](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Outlook MSG létrehozás automatizálása Java‑ban az Aspose.Email‑lel: Teljes útmutató](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

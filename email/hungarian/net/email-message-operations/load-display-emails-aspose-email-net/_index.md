@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail tartalom betöltése és megjelenítése az Aspose.Email for .NET használatával: Átfogó útmutató
 
 ## Bevezetés
@@ -154,11 +149,3 @@ Igen, kérhet segítséget a hivatalos Aspose fórumokon vagy a támogatási csa
 - **Támogatási fórum**: [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
 
 Ezt az útmutatót követve hatékonyan implementálhatod az e-mail betöltési és megjelenítési funkciókat .NET alkalmazásaidban az Aspose.Email használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,12 +51,6 @@ url: /hi/java/configuring-smtp-servers/integrating-multiple-smtp-servers/
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # कई SMTP सर्वरों को Aspose.Email for Java के साथ कॉन्फ़िगर करें
 
 ## Aspose.Email for Java के साथ कई SMTP सर्वरों को कॉन्फ़िगर करने का परिचय
@@ -189,12 +183,3 @@ Aspose.Email for Java **50+ ईमेल प्रोटोकॉल** का �
 - [Aspose.Email for Java में महारत: ईमेल ऑटोमेशन और SMTP क्लाइंट ऑपरेशन्स पर व्यापक गाइड](/email/java/smtp-client-operations/aspose-email-java-automation-guide/)
 - [Aspose.Email for Java के साथ ईमेल ऑटोमेशन में महारत: SMTP क्लाइंट ऑपरेशन्स पर व्यापक गाइड](/email/java/smtp-client-operations/aspose-email-java-automation-tutorial/)
 - [Java में Aspose.Email के साथ ईमेल फुटर जोड़ना और SMTP हेडर कस्टमाइज़ करना](/email/java/configuring-smtp-servers/customizing-smtp-headers-and-footers/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

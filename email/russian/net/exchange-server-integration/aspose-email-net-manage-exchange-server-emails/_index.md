@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Управление электронной почтой на сервере Exchange с помощью Aspose.Email .NET
 
 ## Введение
@@ -172,11 +167,3 @@ foreach (ExchangeMessagePageInfo pageCol in pages) {
 - **Лицензии на покупку:** Получите постоянную лицензию через [Страница покупки](https://purchase.aspose.com/buy).
 - **Бесплатная пробная версия:** Начните с бесплатной пробной версии, чтобы оценить возможности [Бесплатные пробные версии](https://releases.aspose.com/email/net/).
 - **Временная лицензия:** Запросите временную лицензию для полного доступа на время оценки.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تحميل جهات اتصال Outlook PST وحفظها باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -193,11 +188,3 @@ foreach (MessageInfo messageInfo in messageInfoCollection)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
 
 يُعد هذا البرنامج التعليمي بمثابة بوابتك لإدارة جهات اتصال البريد الإلكتروني بكفاءة باستخدام Aspose.Email لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

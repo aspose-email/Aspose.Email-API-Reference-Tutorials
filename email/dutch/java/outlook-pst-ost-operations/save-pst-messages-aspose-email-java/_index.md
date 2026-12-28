@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PST-berichten opslaan in streams en bestanden met Aspose.Email voor Java
 
 ## Invoering
@@ -209,11 +204,3 @@ Experimenteer met verschillende configuraties en ontdek de extra functies van As
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Begin vandaag nog met Aspose.Email voor Java en stroomlijn uw e-mailbeheerprocessen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

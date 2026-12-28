@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء رسائل MAPI تفاعلية مع استطلاعات الرأي باستخدام Aspose.Email لـ .NET
 
 إنشاء رسائل بريد إلكتروني احترافية مزودة بميزات تفاعلية، مثل استطلاعات الرأي، يُحسّن التواصل التنظيمي بشكل كبير. في هذا الدليل الشامل، سنستكشف كيفية إنشاء رسائل MAPI وحفظها مع خيارات استطلاع رأي مُضمنة باستخدام Aspose.Email لـ .NET. تُمكّن هذه الميزة المُستلمين من التصويت على مواضيع مُحددة مباشرةً داخل الرسالة.
@@ -170,11 +165,3 @@ A4: يقدم Aspose.Email نسخة تجريبية مجانية، ولكن للح
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/email/10)
 
 نأمل أن يكون هذا الدليل مفيدًا. إذا كانت لديك أي أسئلة أو كنت بحاجة إلى مزيد من المساعدة، فلا تتردد في التواصل معنا عبر منتديات مجتمع Aspose!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

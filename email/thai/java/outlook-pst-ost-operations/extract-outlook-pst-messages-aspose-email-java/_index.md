@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการแยกข้อความ PST ของ Outlook โดยใช้ Aspose.Email สำหรับ Java: คู่มือฉบับสมบูรณ์
 
 ## การแนะนำ
@@ -180,11 +175,3 @@ A: ตัวเลือกต่างๆ ได้แก่ ใบอนุญ
 - **เอกสารประกอบ**- [คู่มืออ้างอิง](https://reference.aspose.com/email/java/)
 - **ดาวน์โหลด**- [ข่าวล่าสุด](https://releases.aspose.com/email/java/)
 - **ซื้อ**- [ซื้อเลย](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

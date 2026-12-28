@@ -74,10 +74,6 @@ url: /fr/java/advanced-email-attachments/extracting-attachments-from-email-messa
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment enregistrer les pièces jointes d'email avec Aspose Email pour Java
 
 Lorsque vous devez **enregistrer des pièces jointes d'email** à partir de fichiers MSG ou EML, Aspose Email pour Java rend la tâche facile. Dans ce **tutoriel Aspose Email** nous vous guiderons à travers tout ce que vous devez savoir pour **extraire et enregistrer des pièces jointes d'email** à partir d'un fichier MSG ou EML, étape par étape. À la fin du guide, vous disposerez d'un programme Java prêt à l'emploi qui extrait chaque pièce jointe d'un message et l'enregistre sur le disque.
@@ -180,10 +176,3 @@ Enregistrer des pièces jointes d'email est une tâche courante dans les applica
 - [Extraire les pièces jointes d'email Java avec Aspose.Email – Guide complet](/email/java/attachments-handling/)
 - [Extraire les pièces jointes en ligne des fichiers Msg Java Aspose Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Aspose Email Java Maître Analyse des pièces jointes Msg](/email/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

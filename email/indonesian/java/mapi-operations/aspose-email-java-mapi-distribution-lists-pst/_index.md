@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kelola Daftar Distribusi MAPI dalam File PST dengan Aspose.Email Java
 Mengelola daftar distribusi email sangat penting bagi bisnis yang ingin menyederhanakan proses komunikasi, terutama saat menangani banyaknya kontak atau tim yang dinamis. Tutorial ini akan memandu Anda membuat dan menambahkan daftar distribusi MAPI (Messaging Application Programming Interface) ke file PST (Personal Storage Table) menggunakan pustaka Aspose.Email yang canggih di Java.
 
@@ -164,11 +159,3 @@ A: Manfaatkan teknik penanganan data yang efisien seperti pemrosesan batch untuk
 
 **T: Apakah mungkin untuk mengimpor kontak yang ada ke PST baru?**
 A: Tentu saja. Anda dapat membaca kontak dari berbagai sumber dan menambahkannya secara terprogram.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

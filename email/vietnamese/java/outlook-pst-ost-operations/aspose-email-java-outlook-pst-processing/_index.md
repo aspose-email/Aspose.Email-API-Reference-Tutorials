@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tải và xử lý hiệu quả các tệp Outlook PST bằng Aspose.Email cho Java
 
 ## Giới thiệu
@@ -230,11 +225,3 @@ A5: Có thể phát sinh các vấn đề như tệp bị hỏng hoặc định 
 - **Dùng thử miễn phí:** [Bản dùng thử miễn phí Email Aspose](https://releases.aspose.com/email/java/)
 - **Giấy phép tạm thời:** [Nhận giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Diễn đàn hỗ trợ:** [Hỗ trợ cộng đồng Aspose](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

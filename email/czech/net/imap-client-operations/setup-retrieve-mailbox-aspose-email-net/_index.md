@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nastavit a načíst informace o poštovní schránce pomocí Aspose.Email .NET pro klienty IMAP
 
 ## Zavedení
@@ -174,11 +169,3 @@ A5: Použijte dříve uvedené příkazy rozhraní .NET CLI nebo konzole Správc
 - **Bezplatná zkušební verze:** [Vyzkoušejte Aspose.Email](https://releases.aspose.com/email/net/)
 - **Dočasná licence:** [Žádost zde](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory:** [Podpora Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

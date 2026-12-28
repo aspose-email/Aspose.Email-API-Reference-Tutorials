@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να καταχωρίσετε μηνύματα Exchange χρησιμοποιώντας το Aspose.Email για Java: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -199,11 +194,3 @@ ExchangeMessageInfoCollection sentMessages = client.listMessages(sentItemsUri);
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη μέσω email από την Aspose](https://forum.aspose.com/c/email/10)
 
 Ξεκινήστε το ταξίδι σας με το Aspose.Email για Java για να βελτιστοποιήσετε τη διαχείριση email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

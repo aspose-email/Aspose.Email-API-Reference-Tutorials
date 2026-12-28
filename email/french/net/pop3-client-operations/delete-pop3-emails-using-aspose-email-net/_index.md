@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment supprimer les e-mails POP3 par indexation avec Aspose.Email pour .NET
 
 ## Introduction
@@ -145,11 +140,3 @@ A5 : Bien qu'Aspose.Email soit efficace, soyez attentif aux restrictions du ser
 - **Forum d'assistance**: [Assistance par e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Implémentez cette solution dans vos projets .NET pour gérer efficacement votre boîte de réception et explorer d'autres fonctionnalités offertes par Aspose.Email pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Efficiënte e-mailverwerking en -analyse met Aspose.Email voor .NET
-
 
 ## Invoering
 
@@ -51,11 +44,3 @@ Leer hoe u e-mailbezorgingsstatusmeldingen ophaalt met C# en Aspose.Email voor .
 Leer hoe u moeiteloos HTML-e-mailinhoud naar platte tekst kunt converteren met Aspose.Email voor .NET. Gedetailleerde handleiding en code. Ontdek het nu!
 ### [Oorspronkelijke grenzen behouden met C#-code](./preserving-original-boundaries-using-csharp-code/)
 Leer hoe u de originele grenzen van e-mailbijlagen kunt behouden met C# en Aspose.Email voor .NET. Stapsgewijze handleiding met broncode.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

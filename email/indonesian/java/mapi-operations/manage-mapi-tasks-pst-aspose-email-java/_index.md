@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kelola Tugas MAPI di PST dengan Aspose.Email untuk Java
 
 Mengelola tugas-tugas MAPI Microsoft Outlook secara efisien sangat penting bagi produktivitas pribadi dan keberhasilan proyek perusahaan. Panduan lengkap ini akan memandu Anda dalam membuat dan mengelola tugas-tugas MAPI menggunakan pustaka Aspose.Email for Java yang canggih.
@@ -178,11 +173,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara membuat dan mengelola 
 - [Uji Coba Gratis](https://releases.aspose.com/email/java/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementar un cliente IMAP y crear correos electrónicos con Aspose.Email para Java
 
 ## Introducción
@@ -175,11 +170,3 @@ Para obtener más información, consulte los siguientes recursos:
 - **Foro de soporte:** [Soporte por correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
 
 ¡Experimente con estas herramientas y técnicas para mejorar las funcionalidades de correo electrónico de sus aplicaciones Java hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

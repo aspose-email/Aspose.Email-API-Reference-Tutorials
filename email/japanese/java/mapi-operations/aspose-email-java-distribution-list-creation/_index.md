@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java で配布リストを作成する
 
 ## 導入
@@ -156,11 +151,3 @@ Aspose.Email for Javaを使用して配布リストを作成し、保存する�
 - **購入**商用利用の場合はフルライセンスの購入を検討してください。 [Aspose 購入ページ](https://purchase。aspose.com/buy).
 - **無料トライアルと一時ライセンス**それぞれのリンクから入手できる無料または一時ライセンスで試してみてください。
 - **サポート**コミュニティに参加してサポートを受ける [Asposeフォーラム](https://forum。aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

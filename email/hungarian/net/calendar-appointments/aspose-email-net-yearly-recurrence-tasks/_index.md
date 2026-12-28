@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET elsajátítása: Évente ismétlődő feladatok létrehozása
 
 Üdvözlünk az Aspose.Email for .NET használatával évente ismétlődő feladatok létrehozásáról szóló átfogó útmutatóban. Ez az oktatóanyag tapasztalt fejlesztők és kezdők számára egyaránt készült, világos utasításokat és kódpéldákat tartalmaz, amelyek segítenek az ismétlődő feladatok alkalmazásaiban történő megvalósításában.
@@ -168,11 +163,3 @@ Készen állsz a megoldás megvalósítására? Próbáld ki a következő proje
 - **Ideiglenes engedély**Kérelem itt [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 
 Használja ki az Aspose.Email for .NET erejét, hogy egyszerűsítse feladatkezelési folyamatait és növelje alkalmazásai termelékenységét. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

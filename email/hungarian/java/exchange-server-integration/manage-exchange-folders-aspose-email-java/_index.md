@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange mappák létrehozása és kezelése az Aspose.Email for Java segítségével
 
 ### Bevezetés
@@ -171,11 +166,3 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod az Aspose.Email for J
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/email/10)
 
 Ez az átfogó útmutató felvértezi Önt az Exchange mappák hatékony kezeléséhez szükséges eszközökkel és ismeretekkel az Aspose.Email for Java használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

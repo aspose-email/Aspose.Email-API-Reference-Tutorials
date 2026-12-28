@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Allegare file alle e-mail utilizzando Aspose.Email
 
 ## Introduzione
@@ -142,11 +136,3 @@ Se hai ulteriori domande o hai bisogno di assistenza, non esitare a contattarci.
 
 ### Esistono limiti di dimensione per gli allegati email?
    I server e i client di posta elettronica potrebbero avere limiti di dimensione per gli allegati. Assicurati che le dimensioni degli allegati siano accettabili per evitare problemi con l'invio o la ricezione di email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

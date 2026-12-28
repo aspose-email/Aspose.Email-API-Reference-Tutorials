@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Recupero email Java da file PST: ottimizzazione tramite Aspose.Email
 
 ## Introduzione
@@ -179,11 +174,3 @@ Ottimizzare le prestazioni quando si lavora con i file PST è fondamentale:
 - Utilizza i filtri in modo intelligente per ridurre il numero di email elaborate.
 - Gestire la memoria chiudendo flussi e oggetti dopo l'uso.
 - Aggiornare regolarmente Aspose.Email per Java per beneficiare di miglioramenti e correzioni di bug.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

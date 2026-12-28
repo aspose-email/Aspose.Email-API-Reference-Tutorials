@@ -74,10 +74,6 @@ url: /cs/java/advanced-email-attachments/extracting-attachments-from-email-messa
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak uložit přílohy e‑mailů pomocí Aspose Email pro Java
 
 Když potřebujete **uložit přílohy e‑mailů** ze souborů MSG nebo EML, Aspose Email pro Java usnadní úkol. V tomto **tutorialu Aspose Email** vás provedeme vším, co potřebujete vědět, abyste **extrahovali a uložili přílohy e‑mailů** z MSG nebo EML souboru, krok za krokem. Na konci průvodce budete mít připravený spustitelný Java program, který vytáhne každou přílohu ze zprávy a uloží ji na disk.
@@ -180,10 +176,3 @@ Ukládání příloh e‑mailů je běžný úkol v aplikacích pro zpracování
 - [Extrahování příloh e‑mailů v Javě s Aspose.Email – Kompletní průvodce](/email/java/attachments-handling/)
 - [Extrahování vložených příloh ze souborů Msg v Javě Aspose Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Aspose Email Java Master – Parsování příloh Msg](/email/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

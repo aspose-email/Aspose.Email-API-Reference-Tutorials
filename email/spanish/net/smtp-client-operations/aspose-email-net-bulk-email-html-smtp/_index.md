@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la creación de correos electrónicos masivos con Aspose.Email para .NET: Integración HTML y SMTP
 
 ## Introducción
@@ -182,11 +177,3 @@ Siguiendo esta guía, has aprendido a usar Aspose.Email para .NET de forma efici
 - **Prueba gratuita**: [Comience con una prueba gratuita](https://releases.aspose.com/email/net/)
 - **Licencia temporal**: [Solicitar una licencia temporal](https://purchase.aspose.com/temporary-license/)
 - **Apoyo**: [Foro de soporte por correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

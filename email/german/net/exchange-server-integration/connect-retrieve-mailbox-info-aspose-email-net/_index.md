@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So stellen Sie eine Verbindung her und rufen Postfachinformationen mit Aspose.Email .NET ab
 
 ## Einführung
@@ -156,11 +151,3 @@ Um die Erkundung weiter zu vertiefen, können Sie sich mit den zusätzlichen Fun
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
 
 Beginnen Sie noch heute mit der Implementierung Ihrer E-Mail-Verwaltungslösungen mit Aspose.Email .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

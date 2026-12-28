@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So senden Sie E-Mails mit Aspose.Email für .NET über einen Exchange-Server
 
 ## Einführung
@@ -155,11 +150,3 @@ In diesem Tutorial haben wir gezeigt, wie Sie mit Aspose.Email für .NET E-Mails
    - Stellen Sie sicher, dass Ihre Netzwerkeinstellungen Verbindungen zur Server-URL zulassen. Überprüfen Sie, ob die Authentifizierungsdaten korrekt sind.
 3. **Kann ich Aspose.Email für .NET in einer kommerziellen Anwendung verwenden?**
    - Ja, aber stellen Sie sicher, dass Sie über eine entsprechende Lizenz von Aspose verfügen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

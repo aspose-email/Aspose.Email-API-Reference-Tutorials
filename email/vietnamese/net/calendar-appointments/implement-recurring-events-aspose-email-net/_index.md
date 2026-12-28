@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách triển khai sự kiện định kỳ trong .NET với Aspose.Email: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -147,11 +142,3 @@ Bạn đã học cách tạo và quản lý các sự kiện định kỳ trong 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Với hướng dẫn này, bạn sẽ được trang bị đầy đủ để triển khai các sự kiện định kỳ bằng cách sử dụng thư viện Aspose.Email trong các dự án .NET của mình. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何实现 Aspose.Email .NET 邮件合并与签名指南
 
 在竞争激烈的数字环境中，大规模发送个性化电子邮件对于旨在提升客户参与度和简化沟通的企业至关重要。使用 Aspose.Email for .NET，您可以使用签名模板引擎自动化邮件合并操作。本教程将指导您创建高效的电子邮件自动化系统，轻松实现邮件的个性化。
@@ -182,11 +177,3 @@ static object GetSignature(object[] args)
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 使用 Aspose.Email 的邮件合并和签名功能，不仅节省时间，还能确保电子邮件通信的一致性和个性化。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

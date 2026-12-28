@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghapus Sumber Daya Terkait dari Isi Pesan Email Menggunakan Aspose.Email .NET
 
 ## Perkenalan
@@ -34,7 +29,6 @@ Sebelum kita mulai, pastikan Anda memiliki:
 ### Pustaka dan Versi yang Diperlukan
 - **Aspose.Email untuk .NET**: Versi 21.11 atau yang lebih baru direkomendasikan.
   
-
 ### Persyaratan Pengaturan Lingkungan
 - Lingkungan pengembangan dengan .NET terinstal (misalnya, Visual Studio).
 - Pengetahuan dasar pemrograman C#.
@@ -146,11 +140,3 @@ Untuk eksplorasi lebih lanjut, pertimbangkan untuk mengintegrasikan praktik ini 
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Kami harap tutorial ini bermanfaat. Jangan ragu untuk mempelajari sumber daya dan dokumentasi untuk panduan lebih rinci tentang penggunaan Aspose.Email dengan .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la automatización SMTP con Aspose.Email .NET: una guía completa
 
 ## Introducción
@@ -183,11 +178,3 @@ Ya domina la configuración de un cliente SMTP con Aspose.Email .NET, la prepara
 - **Apoyo**: [Foro de correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
 
 Con esta guía, estarás bien preparado para implementar una automatización de correo electrónico eficiente en tus aplicaciones .NET con Aspose.Email. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

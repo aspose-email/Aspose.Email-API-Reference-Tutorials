@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء جهات اتصال MAPI وإدارتها باستخدام Aspose.Email لـ .NET: دليل المطور
 
 ## مقدمة
@@ -227,11 +222,3 @@ contact.Save(dataDir + "/MapiContact_out.vcf", ContactSaveFormat.VCard);
 - **نسخة تجريبية مجانية وترخيص مؤقت**:جرب الميزات مجانًا أو اطلب ترخيصًا مؤقتًا على [تنزيلات Aspose](https://releases.aspose.com/email/net/). 
 
 اتخذ الخطوة الأولى اليوم
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

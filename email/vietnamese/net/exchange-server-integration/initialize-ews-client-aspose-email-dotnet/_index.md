@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách khởi tạo và truy xuất cấu hình nhắn tin hợp nhất bằng Aspose.Email .NET
 
 ## Giới thiệu
@@ -169,11 +164,3 @@ Xin chúc mừng! Bạn đã học cách khởi tạo máy khách EWS và truy x
 - **Ủng hộ**: [Diễn đàn Email Aspose](https://forum.aspose.com/c/email/10)
 
 Hãy bắt đầu triển khai các tính năng này ngay hôm nay và khai thác toàn bộ tiềm năng tích hợp email trong ứng dụng của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

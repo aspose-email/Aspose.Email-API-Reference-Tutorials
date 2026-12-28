@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αποστολή αιτημάτων σύσκεψης EWS χρησιμοποιώντας το Aspose.Email .NET: Οδηγός για προγραμματιστές
 
 ## Εισαγωγή
@@ -75,11 +70,3 @@ license.SetLicense("Aspose.Email.lic");
 ```csharp
 // Αρχικοποίηση του EWS client\IEWSClient client = EWSClient.GetEWSClient("https://outlook.office365.com/ews/exchange.asmx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

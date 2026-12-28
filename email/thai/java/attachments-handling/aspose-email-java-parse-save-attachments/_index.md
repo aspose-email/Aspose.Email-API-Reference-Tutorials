@@ -11,11 +11,6 @@ url: /th/java/attachments-handling/aspose-email-java-parse-save-attachments/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # แยกวิเคราะห์ไฟล์แนบอีเมลด้วย Java และ Aspose.Email
 
 ในยุคดิจิทัลปัจจุบัน การ **แยกวิเคราะห์ไฟล์แนบอีเมลด้วย Java** อย่างมีประสิทธิภาพเป็นสิ่งสำคัญสำหรับนักพัฒนาที่สร้างเวิร์กโฟลว์อัตโนมัติ, โซลูชันการจัดเก็บ, หรือเครื่องมือสนับสนุนลูกค้า ด้วย Aspose.Email for Java คุณสามารถโหลด, ตรวจสอบ, และจัดเก็บไฟล์แนบทุกไฟล์ได้อย่างรวดเร็ว พร้อมรักษาโค้ดให้สะอาดและดูแลรักษาได้ง่าย บทเรียนนี้จะพาคุณผ่านกระบวนการทั้งหมด—ตั้งแต่การตั้งค่าห้องสมุดจนถึงการจัดการข้อความที่ฝังอยู่—เพื่อให้คุณสามารถ **อัตโนมัติการบันทึกไฟล์แนบอีเมล** ในแอปพลิเคชันของคุณได้เช่นกัน
@@ -195,11 +190,3 @@ A: หลังจากดึงไบต์ของไฟล์แนบแ�
 **อัปเดตล่าสุด:** 2026-02-11  
 **ทดสอบกับ:** Aspose.Email for Java 25.4 (jdk16 classifier)  
 **ผู้เขียน:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

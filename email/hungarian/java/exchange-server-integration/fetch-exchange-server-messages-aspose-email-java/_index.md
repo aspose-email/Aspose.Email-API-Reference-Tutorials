@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Üzenetek lekérése és felsorolása Exchange szerverről az Aspose.Email for Java használatával
 
 ## Bevezetés
@@ -183,11 +178,3 @@ A következő lépések közé tartozik az Aspose.Email egyéb funkcióinak felt
 - **Ingyenes próbaverzió:** [Ingyenes próbaverzió](https://releases.aspose.com/email/java/)
 - **Ideiglenes engedély:** [Kérelem itt](https://purchase.aspose.com/temporary-license/)
 - **Támogatási fórum:** [Kérdezz és oszd meg a tudásodat](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

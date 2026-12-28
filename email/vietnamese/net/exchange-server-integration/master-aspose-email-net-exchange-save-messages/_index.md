@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lưu email Exchange dưới dạng MSG bằng Aspose.Email .NET: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -167,11 +162,3 @@ Sẵn sàng nâng cao kỹ năng tự động hóa email của bạn lên một 
 - **Mua**: Mua giấy phép trực tiếp qua [Trang mua hàng Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: Bắt đầu với bản dùng thử miễn phí tại [Dùng thử miễn phí Aspose](https://releases.aspose.com/email/net/)
 - **Ủng hộ**: Tìm kiếm sự giúp đỡ và chia sẻ hiểu biết về [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

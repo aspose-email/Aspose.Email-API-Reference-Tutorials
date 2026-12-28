@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hệ thống Email hiệu quả trong Java sử dụng Aspose.Email
 ## Hoạt động của máy khách SMTP
 **URL SEO hiện tại:** hệ thống email hiệu quả-java-aspose-email-smtp-setup
@@ -161,11 +156,3 @@ A: Bên cạnh TLS, bạn có thể cấu hình máy khách cho SSL hoặc cài 
 - **Ủng hộ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Bây giờ bạn đã được trang bị kiến thức và công cụ, hãy bắt đầu tối ưu hóa quy trình gửi email Java của mình ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

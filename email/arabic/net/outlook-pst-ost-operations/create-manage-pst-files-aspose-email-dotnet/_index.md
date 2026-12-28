@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء ملفات PST وإدارتها باستخدام Aspose.Email لـ .NET: دليل شامل
 
 ## مقدمة
@@ -185,11 +180,3 @@ personalStorage.RootFolder.AddSubFolder("SentItems");
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 يُفترض أن يكون هذا الدليل بمثابة مقدمة شاملة لإدارة ملفات PST باستخدام Aspose.Email لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

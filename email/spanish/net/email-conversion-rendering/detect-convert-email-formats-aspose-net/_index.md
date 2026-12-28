@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Detección y conversión de formatos de correo electrónico con Aspose.Email para .NET
 
 En el panorama digital actual, la comunicación eficaz por correo electrónico es crucial tanto para las interacciones personales como profesionales. Gestionar diferentes formatos de correo electrónico puede ser un desafío, especialmente cuando se trata de formatos propietarios como el Formato de Encapsulación Neutro para el Transporte (TNEF). Esta guía completa muestra cómo detectar si un mensaje de correo electrónico está en formato TNEF y convertirlo a otros formatos utilizando Aspose.Email para .NET.
@@ -172,11 +167,3 @@ La documentación oficial y los foros de la comunidad son excelentes lugares par
 - **Apoyo**: [Foro de la comunidad de Aspose](https://forum.aspose.com/c/email/10)
 
 ¡Feliz codificación y explora el mundo del procesamiento de correo electrónico con Aspose.Email para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

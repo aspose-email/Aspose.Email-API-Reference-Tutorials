@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment implémenter Aspose.Email pour Java : envoi d'e-mails avec options de vote
 
 Dans le monde numérique actuel, en constante évolution, une communication efficace est cruciale, surtout lorsque de multiples parties prenantes participent aux processus décisionnels. Le vote par e-mail peut simplifier la gestion de projet en recueillant rapidement les retours. Ce tutoriel vous guidera dans l'utilisation d'Aspose.Email pour Java pour envoyer des e-mails avec options de vote, améliorant ainsi considérablement votre stratégie de communication.
@@ -195,11 +190,3 @@ A5 : Oui, il peut être intégré à divers frameworks et applications Java pour
 - **Essai gratuit**: [Essai gratuit d'Aspose](https://releases.aspose.com/email/java/)
 - **Licence temporaire**: [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Assistance Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

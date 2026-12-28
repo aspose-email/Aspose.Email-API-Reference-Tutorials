@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να διαβάσετε αρχεία .msg του Outlook χρησιμοποιώντας το Aspose.Email για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -151,11 +146,3 @@ string votingButtons = options.VotingButtons; // Οι επιλογές ψηφο�
 - **Προσωρινή Άδεια**: Ζητήστε το [εδώ](https://purchase.aspose.com/temporary-license/)
 
 Μη διστάσετε να επικοινωνήσετε στο φόρουμ υποστήριξης εάν αντιμετωπίσετε οποιοδήποτε πρόβλημα. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

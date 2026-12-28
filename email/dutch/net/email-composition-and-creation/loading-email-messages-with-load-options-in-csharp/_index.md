@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-mailberichten laden met laadopties in C#
-
 
 ## Inleiding tot Aspose.Email voor .NET
 
@@ -165,11 +158,3 @@ Absoluut! Aspose.Email voor .NET ondersteunt het laden en verwerken van wachtwoo
 ### Wat moet ik doen als er fouten optreden tijdens het laden van e-mails?
 
 Als u fouten tegenkomt tijdens het laden van e-mails, zorg er dan voor dat u uw laadcode in een try-catch-blok verpakt om uitzonderingen af te handelen. Dit helpt u bij het identificeren en oplossen van eventuele problemen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

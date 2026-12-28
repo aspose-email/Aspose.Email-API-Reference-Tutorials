@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange szerverről érkező üzenetek csatlakoztatása és listázása az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -157,11 +152,3 @@ Próbáld meg ezeket a megoldásokat megvalósítani a következő projektedben!
 - **Ideiglenes engedély:** Szerezzen be ideiglenes engedélyt [Licencbeszerzés](https://purchase.aspose.com/temporary-license/)
 
 Ez az útmutató segít az Aspose.Email integrálásában a Java-alkalmazásokba, kihasználva annak hatékony funkcióit az e-mailek Exchange-szervereken történő kezeléséhez és feldolgozásához. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

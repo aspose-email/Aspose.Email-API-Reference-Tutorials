@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Pagination des sous-dossiers Exchange avec Aspose.Email Java
 
 Gérer efficacement ses e-mails est crucial dans le contexte économique actuel, en constante évolution. Si vous souhaitez optimiser vos flux de travail et améliorer votre productivité en naviguant facilement dans les sous-dossiers Exchange, ce tutoriel vous aidera à : **Pagination des sous-dossiers dans Exchange avec Aspose.Email pour Java** sera votre guide de référence.
@@ -169,11 +164,3 @@ Prochaines étapes ? Envisagez d'intégrer ces fonctionnalités à des applicat
 - [Forum d'assistance](https://forum.aspose.com/c/email/10)
 
 Lancez-vous dès aujourd'hui dans l'amélioration de votre gestion des e-mails avec Aspose.Email pour Java !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

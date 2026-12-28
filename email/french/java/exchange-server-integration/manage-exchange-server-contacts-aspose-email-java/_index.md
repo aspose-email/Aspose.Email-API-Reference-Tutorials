@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gérer les contacts Exchange Server avec Aspose.Email pour Java : guide complet
 
 Dans le monde interconnecté d'aujourd'hui, gérer efficacement ses contacts est essentiel, tant pour les entreprises que pour les particuliers. Une communication par e-mail nécessite une gestion fluide des contacts sur un serveur Exchange. Ce guide vous explique comment utiliser Aspose.Email pour Java pour vous connecter à un serveur Exchange, créer de nouveaux contacts et les renseigner avec des informations complètes telles que les numéros de téléphone, les personnes associées, les URL et les adresses e-mail.
@@ -262,11 +257,3 @@ Ensuite, envisagez d’explorer des fonctionnalités plus avancées d’Aspose.E
 - « Gérer les contacts du serveur Exchange »
 - Bibliothèque Java Aspose.Email
 - « Intégration d'Exchange Server »
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

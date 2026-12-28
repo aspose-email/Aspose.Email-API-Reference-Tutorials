@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java için E-posta Biçimlendirme ve Özelleştirme Eğitimleri
 
 Ayrıntılı Aspose.Email Java eğitimlerimizle e-posta içerik biçimlendirmesinde ustalaşın. Bu adım adım kılavuzlar, zengin biçimlendirilmiş HTML e-postaları oluşturmayı, alternatif metin içeriği ayarlamayı, e-posta başlıklarını düzenlemeyi ve mesaj görünümünü özelleştirmeyi gösterir. Her eğitim, profesyonel görünümlü e-posta mesajları üreten uygulamaları doğru biçimlendirme ve özelleştirmeyle oluşturmanıza yardımcı olmak için çalışan Java kod örnekleri, uygulama notları ve en iyi uygulamaları içerir.
@@ -54,11 +49,3 @@ Aspose.Email for Java kullanarak e-posta şablonlarını nasıl verimli bir şek
 - [Aspose.E-posta Forumu](https://forum.aspose.com/c/email)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengatur Opsi Pemungutan Suara dalam Pesan MAPI Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -169,11 +164,3 @@ Dengan mengikuti panduan ini, Anda telah mempelajari cara mengatur opsi pemungut
 - **Uji Coba Gratis**: [Memulai](https://releases.aspose.com/email/net/)
 - **Lisensi Sementara**: [Daftar di sini](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Komunitas](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

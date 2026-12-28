@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ quản lý thư mục Exchange Server với Aspose.Email cho .NET
 
 Quản lý hiệu quả các thư mục trong hộp thư Exchange Server là điều cần thiết để giao tiếp email có tổ chức và nâng cao năng suất. Hướng dẫn toàn diện này sẽ chỉ cho bạn cách sử dụng thư viện Aspose.Email cho .NET để tạo, quản lý và xóa các thư mục trên máy chủ Exchange của bạn, tận dụng các tính năng mạnh mẽ của nó.
@@ -246,11 +241,3 @@ public class CheckAndDeleteFolders
 - **Xử lý hàng loạt:** Xử lý các hoạt động của thư mục theo từng đợt để giảm tải cho máy chủ.
 - **Xử lý lỗi:** Triển khai xử lý lỗi mạnh mẽ cho các sự cố mạng và truy cập trái phép.
 - **Quản lý bộ nhớ:** Xử lý ngay những đồ vật không sử dụng để giải phóng tài nguyên.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

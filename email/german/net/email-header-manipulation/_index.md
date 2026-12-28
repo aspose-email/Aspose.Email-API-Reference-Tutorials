@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-Mail-Header-Manipulation
-
 
 ## Einführung
 
@@ -41,11 +34,3 @@ Erfahren Sie, wie Sie die MHTML-Reihenfolge mit C# und Aspose.Email für .NET an
 Erfahren Sie, wie Sie E-Mail-Header in C# mit Aspose.Email für .NET extrahieren. Schritt-für-Schritt-Anleitung mit Quellcode für eine effiziente E-Mail-Analyse. 
 ### [Angeben benutzerdefinierter Header in C#](./specifying-custom-headers-in-csharp/)
 Erfahren Sie, wie Sie mit Aspose.Email für .NET benutzerdefinierte Header in C# festlegen, um die E-Mail-Kommunikation zu verbessern. Diese Schritt-für-Schritt-Anleitung bietet Einblicke in die Erstellung personalisierter E-Mail-Header für mehr Engagement.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

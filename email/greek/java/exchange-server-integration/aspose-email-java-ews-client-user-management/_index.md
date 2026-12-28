@@ -69,11 +69,6 @@ url: /el/java/exchange-server-integration/aspose-email-java-ews-client-user-mana
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Κατάκτηση Διαχείρισης Email: Aspose.Email Java για Χρήστη και Εξαπομίευση Πελάτη EWS
 
 ## Εισαγωγή
@@ -251,12 +246,3 @@ ExchangeMessageInfoCollection messInfoColl3 = client1.listMessages(folder);
 - [Πώς να δημιουργήσετε ένα παράδειγμα EWSClient χρησιμοποιώντας το Aspose.Email για Java: Οδηγός Ενσωμάτωσης Exchange Server](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Πώς να συνδεθείτε στον Microsoft Exchange Server χρησιμοποιώντας το Aspose.Email για Java και EWS](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-ews-java/)
 - [Αυτοματοποιήστε τη Διαχείριση Email με το Aspose.Email και τον Java EWS Client: Ένας Πλήρης Οδηγός](/email/java/exchange-server-integration/aspose-email-java-ews-client-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

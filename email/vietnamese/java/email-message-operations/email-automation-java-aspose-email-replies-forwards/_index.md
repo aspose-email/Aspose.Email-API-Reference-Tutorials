@@ -51,11 +51,6 @@ url: /vi/java/email-message-operations/email-automation-java-aspose-email-replie
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Phân tích tệp MSG Java – Tự động email với Aspose.Email
 
 ## Giới thiệu
@@ -278,12 +273,3 @@ A: Bao quanh chuỗi tải‑xử lý‑lưu bằng `System.nanoTime()` hoặc m
 - [Cách tải và phân tích tệp Outlook MSG bằng Aspose.Email cho Java: Hướng dẫn toàn diện](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [Trích xuất tệp đính kèm nội tuyến Java – MSG Files với Aspose.Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Tự động tạo Outlook MSG trong Java với Aspose.Email: Hướng dẫn đầy đủ](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

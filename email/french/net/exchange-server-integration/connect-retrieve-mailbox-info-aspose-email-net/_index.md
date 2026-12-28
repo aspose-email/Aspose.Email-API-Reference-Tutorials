@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment se connecter et récupérer les informations de la boîte aux lettres avec Aspose.Email .NET
 
 ## Introduction
@@ -156,11 +151,3 @@ Pour une exploration plus approfondie, envisagez de vous plonger dans des foncti
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
 
 Commencez à implémenter vos solutions de gestion de messagerie avec Aspose.Email .NET dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

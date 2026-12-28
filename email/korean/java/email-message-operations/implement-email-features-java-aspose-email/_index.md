@@ -53,11 +53,6 @@ url: /ko/java/email-message-operations/implement-email-features-java-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java에서 Aspose.Email을 사용하여 이메일 보내기
 
 ## 소개
@@ -208,12 +203,3 @@ A: 네트워크 방화벽 규칙을 확인하고, SMTP 포트 접근성을 확�
 - [Mastering Aspose.Email for Java: Comprehensive Guide to Email Automation and SMTP Client Operations](/email/java/smtp-client-operations/aspose-email-java-automation-guide/)
 - [Send Emails via Exchange Server Using Aspose.Email for Java: A Comprehensive Guide](/email/java/exchange-server-integration/send-emails-exchange-server-aspose-java/)
 - [Send Emails with Voting Options using Aspose.Email for Java: A Comprehensive Guide](/email/java/smtp-client-operations/send-emails-voting-options-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

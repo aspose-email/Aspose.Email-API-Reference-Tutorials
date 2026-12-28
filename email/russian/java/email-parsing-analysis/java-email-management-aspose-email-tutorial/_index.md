@@ -52,11 +52,6 @@ url: /ru/java/email-parsing-analysis/java-email-management-aspose-email-tutorial
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose Email Maven: Загрузка и разбор электронных писем в Java
 
 **Категория**: Email Parsing & Analysis  
@@ -237,11 +232,3 @@ A: Да, используйте `MailMessage.save("output.pdf", SaveOptions.crea
 - [Как загрузить EML с Aspose.Email для Java: лучшие практики](/email/java/email-message-operations/aspose-email-java-load-emails/)
 - [Извлечение вложений из письма с помощью Aspose.Email для Java](/email/java/advanced-email-attachments/)
 - [Руководства по разбору и анализу электронной почты для Aspose.Email Java](/email/java/email-parsing-analysis/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

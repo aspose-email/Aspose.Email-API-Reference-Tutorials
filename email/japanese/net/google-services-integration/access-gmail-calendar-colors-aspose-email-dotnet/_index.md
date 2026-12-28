@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で Gmail カレンダーの色にアクセスする: 総合ガイド
 
 Aspose.Email for .NET を使用して、ユーザーの Gmail アカウントからカレンダーの色データをシームレスに統合および管理します。
@@ -175,11 +170,3 @@ A5: ライブラリの機能は、特に試用環境では、Google によって
 - **サポートフォーラム:** [Aspose コミュニティ サポート](https://forum.aspose.com/c/email/10)
 
 今すぐ、Gmail のカレンダーの色をアプリケーションに統合する旅に出ましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

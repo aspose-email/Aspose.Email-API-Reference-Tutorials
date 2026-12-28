@@ -7,15 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ange mottagaradresser i C#
-
-
 
 Den här guiden guidar dig genom processen att ange mottagaradresser i C# med hjälp av biblioteket Aspose.Email för .NET. Aspose.Email är ett kraftfullt .NET API som låter dig arbeta med e-postmeddelanden och olika e-postrelaterade uppgifter. I den här handledningen går vi igenom hur du lägger till mottagaradresser i ett e-postmeddelande med hjälp av biblioteket.
 
@@ -127,11 +119,3 @@ catch (Exception ex)
 För mer information och avancerade funktioner i Aspose.Email för .NET, se [Aspose API-referenser](https://reference.aspose.com/email/net/).
 
 Detta avslutar guiden om hur man anger mottagaradresser i C# med hjälp av Aspose.Email för .NET. Du har lärt dig hur man skapar ett e-postmeddelande, lägger till mottagaradresser och skickar e-postmeddelandet med hjälp av bibliotekets funktioner.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

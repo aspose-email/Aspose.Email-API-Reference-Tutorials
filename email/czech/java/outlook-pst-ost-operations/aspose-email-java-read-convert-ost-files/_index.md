@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí Aspose.Email v Javě: Jak číst a převádět soubory OST
 
 ## Zavedení
@@ -210,11 +205,3 @@ A2: Ujistěte se, že je nainstalován JDK 16 nebo vyšší spolu s kompatibiln�
 
 **Q3: Jak efektivně zpracuji velké soubory OST?**
 A3: Zpracovávejte dávkově, pečlivě spravujte využití paměti a v případě potřeby zvažte asynchronní operace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

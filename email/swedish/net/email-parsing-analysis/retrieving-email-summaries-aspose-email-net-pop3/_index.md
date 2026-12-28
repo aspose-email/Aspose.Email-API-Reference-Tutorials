@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Effektiv hämtning av e-postsammanfattningar med Aspose.Email för .NET och POP3
 
 ## Introduktion
@@ -155,11 +150,3 @@ Du har lärt dig hur du hämtar e-postsammanfattningar med Aspose.Emails POP3-kl
 - [Få en gratis provperiod](https://releases.aspose.com/email/net/)
 - [Ansök om en tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Aspose e-postsupportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

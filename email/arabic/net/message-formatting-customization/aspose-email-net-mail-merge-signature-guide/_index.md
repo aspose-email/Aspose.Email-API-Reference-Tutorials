@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تنفيذ دليل دمج البريد Aspose.Email .NET مع التوقيع
 
 في ظلّ التنافس الرقمي، يُعدّ إرسال رسائل بريد إلكتروني مُخصّصة على نطاق واسع أمرًا بالغ الأهمية للشركات التي تسعى إلى تعزيز تفاعل العملاء وتبسيط التواصل. مع Aspose.Email لـ .NET، يمكنك أتمتة عمليات دمج البريد باستخدام محرّك قوالب التوقيع. سيرشدك هذا البرنامج التعليمي إلى إنشاء نظام أتمتة بريد إلكتروني فعّال يُخصّص الرسائل بسهولة.
@@ -182,11 +177,3 @@ static object GetSignature(object[] args)
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 تطبيق دمج البريد مع خاصية التوقيع في Aspose.Email لا يوفر الوقت فحسب، بل يضمن أيضًا الاتساق والتخصيص في مراسلاتك عبر البريد الإلكتروني. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

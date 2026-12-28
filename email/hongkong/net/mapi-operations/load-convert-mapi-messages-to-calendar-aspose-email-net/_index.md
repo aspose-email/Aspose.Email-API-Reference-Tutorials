@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 將 MAPI 訊息轉換為日曆事件
 
 ## 介紹
@@ -165,11 +160,3 @@ calendar.EndDateTimeZone = timeZone;
 - **免費試用**：從下載試用版 [Aspose 免費試用](https://releases。aspose.com/email/net/).
 - **臨時執照**：透過以下方式申請 [臨時許可證頁面](https://purchase。aspose.com/temporary-license/).
 - **支援論壇**與社區互動 [Aspose 論壇](https://forum。aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

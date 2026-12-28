@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verbinding maken met Microsoft Exchange Server met Aspose.Email voor .NET
 
 ## Invoering
@@ -178,11 +173,3 @@ A5: Ja, Aspose.Email ondersteunt meerdere protocollen, zoals IMAP, POP3 en SMTP,
 - **Gratis proefperiode**: [Aspose E-mail Gratis Proefversies](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum - E-mailsectie](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

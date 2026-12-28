@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용하여 Outlook MSG 생성 자동화
 ## Aspose.Email for Java를 사용하여 Outlook 메시지 파일을 만들고 관리하는 방법에 대한 포괄적인 가이드
 ### 소개
@@ -157,11 +152,3 @@ Aspose.Email을 사용하는 동안 최적의 성능을 보장하려면:
 - **Aspose.Email을 다운로드하세요:** [Aspose 릴리스](https://releases.aspose.com/email/java/)
 - **라이센스 구매:** [지금 구매하세요](https://purchase.aspose.com/buy)
 - **무료 체험:** [무료 체험판을 시작하세요](https://startaspose.com/free-email-trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

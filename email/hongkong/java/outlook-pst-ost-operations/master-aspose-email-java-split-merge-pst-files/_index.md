@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email Java：分割和合併 PST 檔案以實現高效的電子郵件管理
 
 ## 介紹
@@ -225,11 +220,3 @@ destFolder.mergeWith(sourceFolder);
 ## 常見問題部分
 **問題 1：如何確保合併的 PST 沒有損壞？**
 A1：合併前務必驗證來源 PST 檔案。請使用 Aspose.Email 的驗證工具檢查是否有錯誤或損壞。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

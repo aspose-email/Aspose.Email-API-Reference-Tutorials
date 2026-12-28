@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tworzenie niestandardowej klasy TestUser w .NET przy użyciu Aspose.Email do operacji MAPI
 
 ## Wstęp
@@ -211,11 +206,3 @@ Dzięki temu samouczkowi nauczyłeś się, jak zaprojektować niestandardowy `Te
 - **Wsparcie**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Wdrażając te kroki, możesz skutecznie tworzyć i zarządzać niestandardowymi klasami użytkowników w środowisku .NET, wykorzystując jednocześnie zaawansowane funkcje pakietu Aspose.Email do usprawnienia obsługi poczty e-mail.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

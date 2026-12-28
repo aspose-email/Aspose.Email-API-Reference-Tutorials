@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új TNEF mellékletek hozzáadása C#-ban
-
 
 ## Bevezetés a TNEF mellékletekbe és az Aspose.Email .NET-hez használatába
 
@@ -96,11 +89,3 @@ Igen, az Aspose.Email for .NET használható mind személyes, mind kereskedelmi 
 ### Hol találok további dokumentációt és példákat?
 
 Részletesebb dokumentációért és kódpéldákért látogassa meg a következőt: [Aspose.Email .NET dokumentációhoz](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

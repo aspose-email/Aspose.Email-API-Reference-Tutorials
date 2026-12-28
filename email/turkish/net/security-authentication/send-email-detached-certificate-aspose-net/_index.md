@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Ayrık Sertifikalarla E-postalar Nasıl Gönderilir
 
 ## giriiş
@@ -167,11 +162,3 @@ Sonraki adımlar Aspose.Email'in ek özelliklerini keşfetmeyi veya bu e-posta y
 - **Ücretsiz Deneme:** https://releases.aspose.com/e-posta/net/
 - **Geçici Lisans:** https://purchase.aspose.com/geçici-lisans/
 - **Destek Forumu:** https://forum.aspose.com/c/e-posta/10
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

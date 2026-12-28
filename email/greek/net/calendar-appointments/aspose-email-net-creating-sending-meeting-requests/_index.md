@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε και να στείλετε αιτήματα για συσκέψεις χρησιμοποιώντας το Aspose.Email για .NET: Οδηγός βήμα προς βήμα
 
 ## Εισαγωγή
@@ -206,11 +201,3 @@ catch (Exception ex)
 - **Υποστήριξη**: [Φόρουμ Aspose](https://forum.aspose.com/c/email/10) 
 
 Ξεκινήστε να εξερευνάτε το Aspose.Email σήμερα για να μεταμορφώσετε τον τρόπο που διαχειρίζεστε τις συσκέψεις και τις επικοινωνίες στις εφαρμογές σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

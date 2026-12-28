@@ -51,11 +51,6 @@ url: /cs/java/email-message-operations/email-automation-java-aspose-email-replie
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zpracování souboru MSG v Javě – Automatizace e‑mailů s Aspose.Email
 
 ## Úvod
@@ -278,12 +273,3 @@ A: Obalte sekvenci načtení‑zpracování‑uložení pomocí `System.nanoTime
 - [Jak načíst a zpracovat Outlook MSG soubory pomocí Aspose.Email pro Javu: Kompletní průvodce](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [Extrahování vložených příloh v Javě – MSG soubory s Aspose.Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Automatizace vytváření Outlook MSG v Javě s Aspose.Email: Kompletní průvodce](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

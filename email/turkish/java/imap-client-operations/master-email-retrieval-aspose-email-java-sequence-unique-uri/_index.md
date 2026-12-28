@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java ile E-posta Alımında Ustalaşın: Sıra Numaraları ve Benzersiz URI'leri Kullanma
 
 ## giriiş
@@ -172,11 +167,3 @@ Aspose.Email Java'yı kullanarak e-posta alma işlemini gerçekleştirmenin birk
 2. **Veri Göçü**E-postaları yapılarını ve meta verilerini koruyarak sunucular veya platformlar arasında aktarın.
 3. **Spam Filtreleme Sistemleri**: İstenmeyen mesajları kullanıcılara ulaşmadan önce belirlemek ve filtrelemek için e-postaları önceden işleyin.
 4. **Müşteri Destek Otomasyonu**: Müşteri destek süreçlerinin daha etkin yürütülmesi için e-postalardan gerekli verileri çıkarın.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

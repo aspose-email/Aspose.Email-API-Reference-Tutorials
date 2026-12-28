@@ -13,12 +13,6 @@ url: /zh/java/customizing-email-headers/enriching-email-metadata-through-headers
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Email 通过标题丰富电子邮件元数据
 
 ## 使用 Aspose.Email 通过标题丰富电子邮件元数据简介
@@ -122,11 +116,3 @@ message.save("path/to/modified/email.eml");
 **最后更新：** 2026-04-02  
 **测试环境：** Aspose.Email for Java 24.12  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

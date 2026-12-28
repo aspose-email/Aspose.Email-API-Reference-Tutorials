@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Inisialisasi dan Konfigurasi Klien IMAP di Java dengan Aspose.Email
 
 ## Perkenalan
@@ -64,11 +59,3 @@ Membuat sebuah `ImapClient` objek, yang menentukan detail dan kredensial server 
 // Membuat koneksi ke server IMAP
 ImapClient client = new ImapClient("server.domain.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

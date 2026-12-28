@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Massutskick av e-post med Aspose.Email
-
 
 ## Introduktion
 
@@ -123,7 +116,6 @@ public class BulkEmailSender {
 
 I den här guiden har du lärt dig hur du skickar massutskick av e-postmeddelanden med Aspose.Email för Java. Du kan anpassa dina e-postmeddelanden, lägga till mottagare och skicka dem effektivt till flera mottagare, vilket gör det till ett värdefullt verktyg för e-postmarknadsföring och kommunikation.
 
-
 ## Vanliga frågor (FAQs)
 
 ### Kan jag skicka e-postmeddelanden till ett stort antal mottagare med Aspose.Email för Java?
@@ -140,11 +132,3 @@ I den här guiden har du lärt dig hur du skickar massutskick av e-postmeddeland
 
 ### Hur kan jag hantera studsade eller misslyckade e-postmeddelanden vid massutskick?
    Aspose.Email erbjuder funktioner för att hantera leveransstatusmeddelanden (DSN) och spåra e-postleveransstatus. Du kan implementera logik för att bearbeta avvisade eller misslyckade e-postmeddelanden efter behov.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

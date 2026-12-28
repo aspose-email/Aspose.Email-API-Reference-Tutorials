@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποτελεσματική αποθήκευση και ανάκτηση αρχείων email
-
 
 ## Εισαγωγή
 
@@ -35,11 +28,3 @@
 Μάθετε πώς να διαβάζετε μηνύματα αποθήκευσης NSF χρησιμοποιώντας C# και Aspose.Email για .NET. Ένας οδηγός βήμα προς βήμα με παραδείγματα κώδικα.
 ### [Αποθήκευση μηνυμάτων από την αποθήκευση Zimbra TGZ με C#](./saving-messages-from-zimbra-tgz-storage-with-csharp/)
 Μάθετε πώς να εξάγετε email Zimbra TGZ χρησιμοποιώντας το Aspose.Email για .NET. Οδηγός βήμα προς βήμα με πηγαίο κώδικα για αποτελεσματική διαχείριση email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

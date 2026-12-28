@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# を使用して NSF ストレージからメッセージを読み取る
-
 
 ## C# を使用して NSF ストレージからメッセージを読み取る方法の紹介
 
@@ -26,7 +19,6 @@
 
 1. Visual Studio または任意の C# 開発環境。
 2. Aspose.Email for .NETライブラリ。こちらからダウンロードできます。 [ここ](https://releases。aspose.com/email/net).
-
 
 ## 必要なライブラリをインポートする
 - C# プロジェクトで、Aspose.Email および Aspose.Email.Storage.Nsf 名前空間をインポートします。
@@ -81,11 +73,3 @@ Aspose.Email の API メソッドを使用して、電子メールの添付フ�
 
 ### 5. Aspose.Email for .NET を使用して Zimbra TGZ ストレージを操作する場合、何か制限はありますか?
 Aspose.Email for .NET は、Zimbra TGZ ストレージを操作するための強力な機能を提供しますが、ドキュメントに記載されている特定の制限に注意してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

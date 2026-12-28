@@ -46,10 +46,6 @@ url: /vi/java/calendar-appointments/create-mapi-calendar-daily-recurrence-aspose
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tạo outlook calendar java với chu kỳ hàng ngày và các ngoại lệ
 
 Quản lý các sự kiện lặp lại một cách hiệu quả có thể là thách thức, đặc biệt khi bạn cần một **outlook calendar java** hỗ trợ các mẫu chu kỳ hàng ngày và các ngoại lệ thỉnh thoảng. Trong hướng dẫn này, bạn sẽ học cách tạo các đối tượng Outlook calendar Java, cấu hình chu kỳ hàng ngày, thêm các trường hợp ngoại lệ, và cuối cùng **save calendar to PST** bằng Aspose.Email for Java. Khi kết thúc, bạn sẽ có một đoạn mã có thể tái sử dụng mà bạn có thể đưa vào bất kỳ dịch vụ lập lịch dựa trên Java nào.
@@ -264,11 +260,3 @@ A: Chắc chắn – các bước được trình bày ở đây là phần cố
 - [Xuất Outlook calendar PST với Aspose.Email – Java](/email/java/calendar-appointments/create-save-mapi-calendar-aspose-email-java/)
 - [Cách tạo Calendar Item Java bằng Aspose.Email](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [Tạo lời mời chia sẻ lịch với Aspose.Email cho Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

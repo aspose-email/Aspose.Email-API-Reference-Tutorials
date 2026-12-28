@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här tar du bort POP3-e-postmeddelanden via index med Aspose.Email för .NET
 
 ## Introduktion
@@ -145,11 +140,3 @@ A5: Även om Aspose.Email är effektivt, var uppmärksam på serverbegränsninga
 - **Supportforum**: [Aspose e-postsupport](https://forum.aspose.com/c/email/10)
 
 Implementera den här lösningen i dina .NET-projekt för att effektivt hantera din e-postinkorg och utforska ytterligare funktioner som Aspose.Email erbjuder för .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

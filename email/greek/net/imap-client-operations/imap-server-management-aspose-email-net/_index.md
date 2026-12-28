@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πλήρης οδηγός για τη διαχείριση ενός διακομιστή IMAP με το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -71,11 +66,3 @@ using Aspose.Email.Clients.Imap;
 // Δημιουργήστε ένα ImapClient με τα στοιχεία του διακομιστή σας.
 ImapClient client = new ImapClient("your.imapserver.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

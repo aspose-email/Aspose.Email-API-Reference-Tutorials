@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Effektiv e-posthantering: Räkna upp meddelanden med personsökning i EWS med Aspose.Email för .NET
 
 ## Introduktion
@@ -147,11 +142,3 @@ Uppdatera din `IEWSClient` instans med den nya URL:en för att upprätthålla an
 - **Stöd**Besök [Aspose Forum för e-post](https://forum.aspose.com/c/email/10)
 
 Ge dig ut på din resa mot att bemästra e-posthantering med Aspose.Email för .NET och förändra hur du hanterar stora datamängder i dina applikationer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

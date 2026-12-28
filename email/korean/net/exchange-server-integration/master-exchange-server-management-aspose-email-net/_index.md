@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용한 Exchange Server 연결 및 폴더 관리 마스터하기
 
 ## 소개
@@ -211,11 +206,3 @@ foreach (ExchangeFolderInfo folderInfo in folderInfoCol)
 - **다운로드**: [Aspose.Email 릴리스](https://releases.aspose.com/email/net/)
 - **구입**: [Aspose.Email 구매](https://purchase.aspose.com/buy)
 - **무료 체험**: [Aspose.Email 무료 체험판](https://www.aspose.com/purchase/pricing.aspx?id=119)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ url: /id/java/advanced-email-attachments/managing-large-attachments/
 weight: 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manajemen batas ukuran lampiran email dengan Aspose.Email
 
 Mengelola **batas ukuran lampiran email** dapat menjadi rumit, terutama ketika Anda perlu mengirim atau menerima file besar dalam aplikasi Java. Dalam tutorial ini kami akan membahas cara membuat, mengirim, dan mengunduh lampiran email besar dengan Aspose.Email untuk Java, sambil menjaga ukuran lampiran tetap terkendali. Pada akhir tutorial Anda akan tahu cara **membuat objek lampiran email java**, melakukan streaming file besar secara efisien, dan **mengunduh file lampiran email java** tanpa menghabiskan memori.
@@ -238,10 +234,3 @@ public class DownloadAttachmentFromEmail {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

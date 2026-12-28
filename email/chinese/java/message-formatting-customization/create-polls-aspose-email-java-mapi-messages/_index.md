@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email Java 和 MAPI 消息在电子邮件中创建交互式投票
 
 ## 介绍
@@ -184,11 +179,3 @@ private static MapiMessage createTestMessage(boolean draft) {
 - **支持和社区论坛**： [Aspose 电子邮件支持](https://forum.aspose.com/c/email/10)
 
 利用 Aspose.Email for Java，您可以创建互动性强、引人入胜的电子邮件通信，从而提升效率。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

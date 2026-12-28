@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een IMAP-client met HTTP-proxy configureren met Aspose.Email voor .NET: een complete handleiding
 
 ## Invoering
@@ -153,11 +148,3 @@ Klaar om deze kennis toe te passen? Implementeer deze oplossingen in uw projecte
 - **Ondersteuningsforum**: [Aspose E-mailondersteuning](https://forum.aspose.com/c/email/10)
 
 Duik vol vertrouwen in uw e-mailprojecten en maak gebruik van Aspose.Email voor .NET om workflows te stroomlijnen en de beveiliging te verbeteren. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

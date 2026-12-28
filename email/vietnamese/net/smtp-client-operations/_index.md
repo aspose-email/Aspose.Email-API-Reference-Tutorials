@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn gửi email SMTP với Aspose.Email Java
 
 Hướng dẫn về máy khách SMTP của chúng tôi sẽ chỉ cho bạn cách gửi email theo chương trình bằng Aspose.Email trong Java. Các hướng dẫn từng bước này bao gồm cách gửi tin nhắn đơn giản và phức tạp, cấu hình máy chủ SMTP, triển khai kết nối an toàn, xử lý thông báo gửi và tạo hoạt động gửi email hàng loạt. Mỗi hướng dẫn đều bao gồm các ví dụ mã Java thực tế cho các tình huống gửi email phổ biến, giúp bạn xây dựng các ứng dụng có thể gửi tin nhắn email một cách đáng tin cậy với các tính năng chuyên nghiệp và cấu hình máy chủ phù hợp.
@@ -165,11 +160,3 @@ Tìm hiểu cách thiết lập và cấu hình máy khách SMTP .NET bằng Asp
 - [Diễn đàn Aspose.Email](https://forum.aspose.com/c/email)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

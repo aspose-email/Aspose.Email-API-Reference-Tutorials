@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Herstellen einer Verbindung zum Exchange-Webdienst mit Aspose.Email für .NET: Ein umfassender Leitfaden
 
 ## Einführung
@@ -194,11 +189,3 @@ Bereit, diese Konzepte umzusetzen? Probieren Sie es aus und sehen Sie, wie Aspos
    - Nutzen Sie Stapelverarbeitung und asynchrone Vorgänge.
 3. **Kann ich eine Verbindung zu verschiedenen Versionen von Exchange Server herstellen?**
    - Ja, Aspose.Email unterstützt verschiedene Exchange-Serverversionen über EWS.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

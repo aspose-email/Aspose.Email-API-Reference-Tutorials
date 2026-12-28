@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak dekódovat hodnoty záhlaví e-mailu pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -190,11 +185,3 @@ Zkontrolujte `null` vrací se z `GetDecodedValue` a podle potřeby implementujte
 - **Fórum podpory**: [Podpora e-mailem od Aspose](https://forum.aspose.com/c/email/10)
 
 S touto příručkou jste nyní vybaveni k řešení problémů s dekódováním záhlaví e-mailů ve vašich .NET aplikacích pomocí Aspose.Email. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

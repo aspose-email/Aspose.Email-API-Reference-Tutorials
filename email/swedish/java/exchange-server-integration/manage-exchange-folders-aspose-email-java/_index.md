@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och hanterar Exchange-mappar med Aspose.Email för Java
 
 ### Introduktion
@@ -171,11 +166,3 @@ I den här handledningen har du lärt dig hur du använder Aspose.Email för Jav
 - **Stöd**: [Aspose-forumet](https://forum.aspose.com/c/email/10)
 
 Den här omfattande guiden syftar till att ge dig de verktyg och den kunskap som behövs för att hantera Exchange-mappar effektivt med Aspose.Email för Java. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

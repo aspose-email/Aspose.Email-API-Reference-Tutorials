@@ -61,11 +61,6 @@ url: /ar/java/calendar-appointments/create-draft-email-appointment-java-aspose/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء ملف ics java ومسودات المواعيد باستخدام Aspose
 
 ## مقدمة
@@ -258,12 +253,3 @@ CODE_BLOCK_PLACEHOLDER_6_END
 - [كيفية قراءة أحداث تقويم متعددة من ملف ICS باستخدام Aspose.Email في Java](/email/java/calendar-appointments/read-multiple-ics-events-aspose-email-java/)
 - [إنشاء دعوة مشاركة تقويم باستخدام Aspose.Email لـ Java](/email/java/calendar-appointments/create-send-calendar-invitations-aspose-email-java/)
 - [كيفية استخراج عناصر تقويم Outlook إلى ICS باستخدام Aspose.Email لـ Java](/email/java/calendar-appointments/extract-outlook-calendar-to-ics-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

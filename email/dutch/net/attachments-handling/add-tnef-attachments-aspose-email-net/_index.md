@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # TNEF-bijlagen toevoegen aan e-mails met Aspose.Email voor .NET
 
 ## Invoering
@@ -144,11 +139,3 @@ Voor verdere verkenning kunt u de volgende bronnen raadplegen:
 - [Gratis proefversie en tijdelijke licenties](https://releases.aspose.com/email/net/)
 
 Neem contact op met de gemeenschap of zoek ondersteuning op de [Aspose Forum](https://forum.aspose.com/c/email/10) Voor vragen. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 2
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอนการใช้งานข้อความอีเมลด้วย Aspose.Email สำหรับ Java
 
 บทช่วยสอนการใช้งานข้อความอีเมลของเรามีคำแนะนำที่ครอบคลุมสำหรับการจัดการไฟล์อีเมลด้วยโปรแกรมใน Java ปฏิบัติตามคำแนะนำทีละขั้นตอนเหล่านี้เพื่อเรียนรู้วิธีสร้างข้อความอีเมลใหม่ เปิดไฟล์ที่มีอยู่จากแหล่งต่างๆ บันทึกในรูปแบบต่างๆ และแปลงระหว่างรูปแบบอีเมลยอดนิยม บทช่วยสอนเชิงปฏิบัติเหล่านี้ประกอบด้วยตัวอย่างโค้ดที่สมบูรณ์สำหรับการแปลงข้อความ การจัดการคุณสมบัติอีเมล และเทคนิคการปรับให้เหมาะสมเพื่อสร้างแอปพลิเคชันการประมวลผลอีเมลที่มีประสิทธิภาพใน Java
@@ -126,11 +121,3 @@
 - [ฟอรั่ม Aspose.Email](https://forum.aspose.com/c/email)
 - [การสนับสนุนฟรี](https://forum.aspose.com/)
 - [ใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

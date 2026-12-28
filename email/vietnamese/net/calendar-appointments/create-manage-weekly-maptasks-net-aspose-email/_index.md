@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo MapiTasks định kỳ hàng tuần trong .NET bằng Aspose.Email
 
 ## Giới thiệu
@@ -190,11 +185,3 @@ A: MapiTask biểu thị một tác vụ Outlook có các thuộc tính như ch�
 
 **H: Tôi có thể tùy chỉnh thêm các mẫu lặp lại không?**
 A: Có, bạn có thể sử dụng các loại định kỳ khác nhau như hàng ngày hoặc hàng tháng bằng cách điều chỉnh `PatternType` tài sản của `MapiCalendarRecurrencePattern`.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

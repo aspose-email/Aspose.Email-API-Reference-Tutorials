@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как читать списки рассылки Outlook с помощью Aspose.Email для .NET: полное руководство
 
 В динамичном ландшафте управления электронной почтой и автоматизации эффективная обработка списков рассылки в Microsoft Outlook, особенно из файлов PST, может быть сложной. Независимо от того, являетесь ли вы корпоративным разработчиком или новичком в разработке .NET, овладение этой задачей имеет важное значение для бесперебойных рабочих процессов коммуникации. Это всеобъемлющее руководство проведет вас через эффективное чтение списков рассылки из файлов PST с помощью Aspose.Email для .NET.
@@ -58,11 +53,3 @@
    - Определите входные и выходные каталоги, убедившись, что они существуют:
      ```csharp
      string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

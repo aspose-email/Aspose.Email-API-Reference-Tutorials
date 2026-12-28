@@ -74,10 +74,6 @@ url: /ko/java/advanced-email-attachments/
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email for Java를 사용하여 msg 첨부 파일 추출하는 방법
 
 현대 비즈니스 워크플로에서는 Outlook *.msg* 이메일에서 파일을 자동으로 추출해야 할 경우가 많습니다. Aspose.Email for Java를 사용한 **msg 첨부 파일 추출**은 사용자 정의 MIME 파서를 작성하지 않고도 로컬 디스크, Exchange 서버 또는 PST 아카이브에 있는 메시지에서 파일을 추출할 수 있게 해줍니다. 이 가이드는 전체 프로세스를 단계별로 안내하고, 라이브러리가 적합한 이유를 설명하며, EML 및 PST와 같은 관련 형식을 처리하는 방법을 보여줍니다.
@@ -160,12 +156,3 @@ A: 라이선스 조항을 준수하는 한, 하나의 라이선스로 모든 환
 - [Aspose.Email를 사용한 Java 이메일 첨부 파일 추출 – 완전 가이드](/email/java/attachments-handling/)
 - [PST에서 이메일 첨부 파일 추출 – Aspose Java](/email/java/attachments-handling/extract-email-attachments-pst-aspose-java/)
 - [Aspose Email Java TNEF 첨부 파일 가이드](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

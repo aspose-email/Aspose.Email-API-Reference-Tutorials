@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guide de connexion et de récupération des conseils de messagerie dans Aspose.Email .NET pour l'intégration d'Exchange Server
 
 Gérer efficacement les e-mails d'entreprise est crucial pour les entreprises. Utiliser Aspose.Email .NET pour se connecter à un serveur Exchange et récupérer les notifications par e-mail peut améliorer considérablement l'efficacité de votre système de messagerie. Ce tutoriel vous guidera tout au long du processus et vous permettra d'optimiser la gestion des notifications par e-mail.
@@ -191,11 +186,3 @@ Se connecter à un serveur Exchange et récupérer des informations par e-mail a
 4. **Comment puis-je mettre à jour mon package Aspose.Email pour .NET ?**
    - Utilisez le gestionnaire de packages NuGet ou les commandes CLI pour récupérer la dernière version de la bibliothèque.
 5. **Existe-t-il un moyen d'utiliser les astuces de courrier électronique dans n
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

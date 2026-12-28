@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manajemen Email Efisien dengan Aspose.Email .NET: Memuat dan Menampilkan Lampiran EML
 
 ## Perkenalan
@@ -158,11 +153,3 @@ Dalam tutorial ini, Anda telah mempelajari cara memuat dan mengelola lampiran EM
 - **Uji Coba Gratis**: Mulailah dengan uji coba gratis di [Halaman Uji Coba Gratis Aspose](https://releases.aspose.com/email/net/).
 - **Lisensi Sementara**: Dapatkan akses sementara untuk fitur lengkap melalui [Halaman Lisensi Sementara Aspose](https://purchase.aspose.com/temporary-license/).
 - **Forum Dukungan**: Bergabunglah dengan komunitas di [Forum Dukungan Email Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

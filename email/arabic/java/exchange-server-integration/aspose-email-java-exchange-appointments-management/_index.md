@@ -63,10 +63,6 @@ url: /ar/java/exchange-server-integration/aspose-email-java-exchange-appointment
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إدارة مواعيد Exchange باستخدام Java مع Aspose.Email
 
 ## مقدمة
@@ -284,10 +280,3 @@ client.cancelAppointment(fetchedAppointment);
 - [دليل ربط تقويم Exchange باستخدام Aspose.Email للـ Java | تكامل خادم Exchange](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [تصفية مواعيد Exchange حسب التاريخ باستخدام Aspose Email Java](/email/java/calendar-appointments/aspose-email-java-filter-exchange-appointments-by-date/)
 - [كيفية إنشاء مثيل EWSClient باستخدام Aspose.Email للـ Java: دليل تكامل خادم Exchange](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

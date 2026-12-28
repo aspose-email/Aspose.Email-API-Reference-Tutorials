@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 掌握 Java 中的 IMAP 操作
 
 ## 介紹
@@ -205,11 +200,3 @@ Aspose.Email for Java可以整合到各種應用程式中：
 ## 常見問題部分
 1. **什麼是 Aspose.Email？**
    - 一個提供全面的電子郵件操作和管理功能（包括 IMAP 操作）的庫。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

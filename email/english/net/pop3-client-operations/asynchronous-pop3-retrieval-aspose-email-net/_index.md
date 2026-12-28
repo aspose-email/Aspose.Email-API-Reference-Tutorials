@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Implement Asynchronous POP3 Message Retrieval with Aspose.Email .NET
 ## Introduction
 Are you looking to efficiently manage email retrieval from a POP3 server using C#? This tutorial addresses the problem of synchronously waiting for message downloads, which can slow down your application. By utilizing the powerful Aspose.Email library, you'll learn how to perform asynchronous message retrieval from a POP3 server—a crucial feature for developing responsive and scalable applications.
@@ -153,11 +148,3 @@ Visit the [Aspose Documentation](https://reference.aspose.com/email/net/) and ex
 - **Documentation:** Explore detailed guides at [Aspose Email Documentation](https://reference.aspose.com/email/net/).
 - **Download:** Get the latest version from [Releases Page](https://releases.aspose.com/email/net/).
 - **Purchase:** To buy a license, visit [Aspose Purchase Page](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

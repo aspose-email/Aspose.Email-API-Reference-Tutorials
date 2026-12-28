@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wysyłanie powiadomień e-mail za pomocą Aspose.Email
-
 
 ## Wstęp
 
@@ -117,11 +110,3 @@ public class EmailNotification {
 
 ### W jaki sposób mogę zarządzać statusem i śledzeniem dostarczania powiadomień e-mail?
    - Możesz wdrożyć logikę obsługującą powiadomienia o statusie dostarczenia wiadomości e-mail (DSN) oraz śledzić otwarcia i kliknięcia wiadomości e-mail przy użyciu dodatkowych narzędzi lub usług.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

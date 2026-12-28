@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εξαγάγετε συνημμένα ηλεκτρονικού ταχυδρομείου σε ένθετα αρχεία χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -188,11 +183,3 @@ mailMessage.Save(outputDir + "NestedMailMessageAttachments_out.eml");
 
 5. **Υπάρχει όριο στο μέγεθος των email που μπορώ να επεξεργαστώ με αυτήν τη μέθοδο;**
    - Ενώ το Aspose.Email είναι ισχυρό, τα πολύ μεγάλα email ενδέχεται να απαιτούν πρόσθετες στρατηγικές διαχείρισης μνήμης.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

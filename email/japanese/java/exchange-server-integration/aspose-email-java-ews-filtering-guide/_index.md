@@ -44,11 +44,6 @@ url: /ja/java/exchange-server-integration/aspose-email-java-ews-filtering-guide/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java と EWS を使用したメールフィルタリングの完全ガイド
 
 ## はじめに
@@ -222,15 +217,6 @@ A: はい、`FindItems` 呼び出し時に `SortDirection` とソート対象プ
 - [Aspose.Email for Java を使用した EWSClient インスタンスの作成方法：Exchange Server 統合ガイド](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Aspose.Email Java を使用して Exchange Server からメールをダウンロードする方法](/email/java/exchange-server-integration/aspose-email-java-exchange-server-download/)
 - [Aspose.Email for Java で EWS メールボックス情報を管理する包括的ガイド](/email/java/exchange-server-integration/manage-ews-mailbox-info-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```java
 import com.aspose.email.MailQueryBuilder;

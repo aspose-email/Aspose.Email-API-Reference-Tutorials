@@ -67,10 +67,6 @@ url: /zh/java/calendar-appointments/create-save-mapi-calendar-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 导出 Outlook 日历 PST 使用 Aspose.Email – Java
 
 ## 介绍
@@ -290,10 +286,3 @@ license.setLicense("path_to_your_license.lic");
 - [如何使用 Aspose.Email for Java 创建和管理 Outlook PST 文件](/email/java/outlook-pst-ost-operations/aspose-email-java-manage-pst-files/)  
 - [如何使用 Aspose.Email for Java 创建 PST 文件](/email/java/email-parsing-analysis/aspose-email-java-create-pst-guide/)  
 - [如何使用 Aspose.Email 在 Java 中创建日历项](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

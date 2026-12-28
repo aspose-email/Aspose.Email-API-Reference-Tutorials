@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# コードを使用してさまざまなファイル形式を検出する
-
 
 開発者にとって、ファイルの形式を識別することは、処理や操作を行う上で非常に重要です。Aspose.Email for .NET を使えば、ファイル形式を正確に検出できます。このガイドでは、C# と Aspose.Email for .NET を使用して様々なファイル形式を検出する方法を、ソースコード付きのステップバイステップのチュートリアルで解説します。
 
@@ -127,11 +120,3 @@ namespace FileFormatDetectionDemo
 ### Aspose.Email for .NET の詳細なドキュメントはどこで入手できますか?
 
 包括的なドキュメント、コードサンプル、リソースについては、 [Aspose.Email for .NET API リファレンス](https://reference.aspose.com/email/net) ページ。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

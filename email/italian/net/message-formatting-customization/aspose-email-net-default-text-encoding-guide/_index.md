@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Imposta la codifica di testo predefinita con Aspose.Email in .NET: la tua guida completa
 
 ## Introduzione
@@ -180,11 +175,3 @@ Assicurati che la codifica selezionata supporti tutti i caratteri del tuo conten
 - **Licenza temporanea:** [Acquisire una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 
 Seguendo questa guida, sarai pronto a implementare e ottimizzare la codifica del testo nelle tue applicazioni di posta elettronica utilizzando Aspose.Email per .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET का उपयोग करके Exchange सर्वर पर ईमेल कैसे कनेक्ट और प्रबंधित करें
 
 आज के तेज़-तर्रार कारोबारी माहौल में, Exchange सर्वर के ज़रिए ईमेल को प्रभावी ढंग से प्रबंधित करना सुव्यवस्थित संचार और उत्पादकता के लिए महत्वपूर्ण है। यह ट्यूटोरियल आपको Aspose.Email .NET लाइब्रेरी का उपयोग करके Exchange सर्वर से कनेक्ट करने के तरीके के बारे में चरण-दर-चरण मार्गदर्शन करेगा। हम विशेष रूप से विशिष्ट मानदंडों के आधार पर आपके इनबॉक्स में ईमेल को स्थानांतरित करने पर ध्यान केंद्रित करेंगे।
@@ -194,11 +189,3 @@ client.MoveItems(msgInfo.UniqueUri, processedFolderUri);
 - **सहयता मंच**: [Aspose समर्थन समुदाय](https://forum.aspose.com/c/email/10)
 
 इन अवधारणाओं को लें और उन्हें अपने अद्वितीय वातावरण के अनुकूल बनाएँ। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatiseer het maken van Outlook MSG met Aspose.Email voor Java
 ## Uitgebreide handleiding voor het maken en beheren van Outlook-berichtbestanden met Aspose.Email voor Java
 ### Invoering
@@ -157,11 +152,3 @@ Klaar om actie te ondernemen? Begin vandaag nog met het implementeren van wat je
 - **Download Aspose.E-mail:** [Aspose-releases](https://releases.aspose.com/email/java/)
 - **Licentie kopen:** [Nu kopen](https://purchase.aspose.com/buy)
 - **Gratis proefperiode:** [Start uw gratis proefperiode](https://startaspose.com/free-email-trial)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

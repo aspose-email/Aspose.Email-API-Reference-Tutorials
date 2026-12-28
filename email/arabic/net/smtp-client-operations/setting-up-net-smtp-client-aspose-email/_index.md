@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إعداد عميل .NET SMTP باستخدام Aspose.Email: دليل شامل
 
 ## مقدمة
@@ -167,11 +162,3 @@ SmtpClient client = new SmtpClient("smtp.domain.com", 25);
 - **يدعم**: [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
 
 الآن بعد أن أصبحت مجهزًا بالمعرفة والأدوات، ابدأ في تنفيذ Aspose.Email في مشاريع .NET الخاصة بك لتحقيق التكامل السلس للبريد الإلكتروني.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

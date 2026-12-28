@@ -5,11 +5,6 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java için Thunderbird ve MBOX Dosya İşlemleri Eğitimleri
 
 Thunderbird ve MBOX eğitimlerimiz, Java'da Aspose.Email ile açık kaynaklı e-posta formatlarını işlemek için kapsamlı rehberlik sağlar. Bu ayrıntılı kılavuzlar, Thunderbird posta depolarına nasıl erişileceğini, MBOX dosyalarının nasıl işleneceğini, arşivlerden mesajların nasıl çıkarılacağını ve açık kaynaklı e-posta formatlarıyla programatik olarak nasıl çalışılacağını gösterir. Her eğitim, Thunderbird ile sorunsuz bir şekilde entegre olabilen ve e-posta içeriği bütünlüğünü korurken standart MBOX dosya koleksiyonlarını işleyebilen uygulamalar oluşturmanıza yardımcı olan yaygın işlemler için çalışan Java kod örnekleri içerir.
@@ -33,11 +28,3 @@ Java için Aspose.Email kullanarak MBOX dosyalarından verimli bir şekilde okum
 - [Aspose.E-posta Forumu](https://forum.aspose.com/c/email)
 - [Ücretsiz Destek](https://forum.aspose.com/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

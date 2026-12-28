@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java によるメール自動化の習得: メッセージの送信と同期
 
 ## 導入
@@ -163,11 +158,3 @@ Javaメール自動化スキルを次のレベルに引き上げる準備はで�
 - [無料トライアルと一時ライセンス](https://releases.aspose.com/email/java/)
 
 このガイドに従うことで、Aspose.Email Java の潜在能力を最大限に活用し、メール処理を効率的に自動化できます。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

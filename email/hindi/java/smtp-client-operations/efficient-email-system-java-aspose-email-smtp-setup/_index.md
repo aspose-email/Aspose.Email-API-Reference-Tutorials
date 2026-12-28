@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email का उपयोग करके जावा में कुशल ईमेल प्रणाली
 ## एसएमटीपी क्लाइंट संचालन
 **वर्तमान एसईओ यूआरएल:** कुशल-ईमेल-प्रणाली-जावा-aspose-ईमेल-smtp-सेटअप
@@ -161,11 +156,3 @@ smtpClient.send(messages); // ईमेल का बैच भेजें
 - **सहायता:** [Aspose समर्थन मंच](https://forum.aspose.com/c/email/10)
 
 अब जब आप ज्ञान और उपकरणों से लैस हैं, तो आज ही अपनी जावा ईमेल भेजने की प्रक्रिया को अनुकूलित करना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

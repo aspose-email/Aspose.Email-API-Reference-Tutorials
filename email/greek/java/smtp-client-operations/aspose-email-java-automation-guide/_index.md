@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Aspose.Email για Java: Πλήρης οδηγός για αυτοματοποίηση email και λειτουργίες SMTP client
 
 ## Εισαγωγή
@@ -180,11 +175,3 @@ class FeatureCreateAndConfigureMailMessage {
 - **Υποστήριξη:** Γίνετε μέλος της κοινότητας και ζητήστε βοήθεια [Φόρουμ Aspose](https://forum.aspose.com/c/email/10).
 
 Είστε έτοιμοι να ξεκινήσετε να στέλνετε email με Java; Δοκιμάστε το Aspose.Email σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

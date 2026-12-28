@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn toàn diện về thiết lập và tối ưu hóa Aspose.Email .NET IMAP Client
 
 ## Giới thiệu
@@ -151,11 +146,3 @@ Tiếp tục khám phá các chức năng bổ sung trong Aspose.Email cho .NET 
    - Kiểm tra cài đặt mạng của bạn và đảm bảo thông tin chi tiết về máy chủ là chính xác. Xem lại nhật ký để biết thông báo lỗi cụ thể.
 ## Tài nguyên
 - **Tài liệu**: [Tài liệu Aspose.Email .NET](https://reference.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

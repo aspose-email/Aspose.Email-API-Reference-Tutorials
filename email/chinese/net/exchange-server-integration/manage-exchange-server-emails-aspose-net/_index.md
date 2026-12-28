@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 轻松管理 Exchange Server 电子邮件
 
 在当今快节奏的数字世界中，企业高度依赖高效的电子邮件管理系统。许多组织将 Microsoft Exchange Server 作为其首选解决方案，因为它具有强大的功能和无缝集成能力。然而，以编程方式连接到 Exchange 服务器可能颇具挑战性，尤其是在处理共享邮箱或自动化电子邮件检索流程时。本教程将指导您使用 Aspose.Email for .NET 轻松连接到 Exchange 服务器，列出共享邮箱中的项目并获取电子邮件主题。
@@ -163,11 +158,3 @@ client.Dispose();
 - **免费试用**：从试用开始 [Aspose 免费试用](https://releases。aspose.com/email/net/).
 - **临时执照**：在此申请： [Aspose临时许可证](https://purchase。aspose.com/temporary-license/).
 - **支持**加入讨论 [Aspose 论坛](https://forum。aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

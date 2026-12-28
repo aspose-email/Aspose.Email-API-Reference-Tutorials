@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้ Aspose.Email สำหรับ .NET: กำหนดค่าคุณสมบัติอีเมลได้อย่างง่ายดาย
 
 ## การแนะนำ
@@ -213,11 +208,3 @@ Aspose.Email สำหรับ .NET เป็นไลบรารีที่�
 
 ### ฉันสามารถกำหนดค่าการแจ้งเตือนการจัดส่งสำหรับอีเมล์ได้หรือไม่
 ใช่ คุณสามารถเปิดใช้งานตัวเลือกการแจ้งเตือนการจัดส่งได้ เช่น `OnSuccess` และ `OnError` การใช้ `DeliveryNotificationOptions` คุณสมบัติ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

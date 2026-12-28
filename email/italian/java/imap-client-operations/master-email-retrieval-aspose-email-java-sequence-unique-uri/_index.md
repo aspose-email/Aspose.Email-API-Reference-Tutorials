@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggia il recupero delle email con Aspose.Email Java: utilizzo di numeri di sequenza e URI univoci
 
 ## Introduzione
@@ -172,11 +167,3 @@ L'implementazione del recupero delle email tramite Aspose.Email Java ha diverse 
 2. **Migrazione dei dati**Trasferisci email tra server o piattaforme, preservandone la struttura e i metadati.
 3. **Sistemi di filtraggio dello spam**: Preelabora le email per identificare e filtrare i messaggi indesiderati prima che raggiungano gli utenti.
 4. **Automazione del supporto clienti**: Estrai i dati necessari dalle e-mail per semplificare i processi di assistenza clienti.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

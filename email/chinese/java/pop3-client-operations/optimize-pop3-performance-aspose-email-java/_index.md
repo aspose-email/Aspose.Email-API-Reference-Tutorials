@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 优化 Java 中的 POP3 性能：多连接与单连接指南
 
 ## 介绍
@@ -164,11 +159,3 @@ pop3客户端.设置使用多连接（多连接模式.启用）；
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 立即尝试实施这些策略来优化您的电子邮件检索流程并提高性能！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

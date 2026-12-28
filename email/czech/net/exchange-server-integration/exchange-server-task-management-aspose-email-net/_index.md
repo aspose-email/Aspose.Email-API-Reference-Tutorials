@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Správa hlavních úloh na Exchange Serveru pomocí Aspose.Email pro .NET
 
 Efektivní správa úkolů je nezbytná v každém obchodním prostředí, zejména při práci s rozsáhlou e-mailovou komunikací a plánováním. Tato komplexní příručka vám ukáže, jak používat Aspose.Email pro .NET k zefektivnění správy úkolů na serveru Exchange.
@@ -176,11 +171,3 @@ Jste připraveni implementovat tato řešení? Přejděte na [Dokumentace Aspose
 - **Bezplatná zkušební verze**Začněte s bezplatnou zkušební verzí a otestujte funkce na [tento odkaz](https://releases.aspose.com/email/net/).
 - **Dočasná licence**Získejte dočasnou licenci pro prodloužené testování od [zde](https://purchase.aspose.com/temporary-license/).
 - **Podpora**Potřebujete pomoc? Připojte se k fórům komunity Aspose nebo kontaktujte přímo podporu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

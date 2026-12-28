@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#을 사용하여 로드하는 동안 내장된 MSG 형식 유지
-
 
 오늘날 디지털 세상에서 이메일 커뮤니케이션은 개인적, 업무적 영역 모두에서 중추적인 역할을 합니다. 이메일 파일을 프로그래밍 방식으로 처리해야 하는 경우가 많기 때문에 EML(이메일) 파일의 원래 경계를 유지하는 것이 매우 중요합니다. 이 단계별 가이드에서는 Aspose.Email for .NET을 사용하여 C# 코드를 사용하여 이를 구현하는 방법을 살펴보겠습니다.
 
@@ -82,11 +75,3 @@ API Aspose.Email for .NET 문서에서 다양한 튜토리얼과 예제를 살�
 Aspose.Email for .NET의 최신 업데이트와 릴리스에 액세스하려면 릴리스 페이지를 방문하세요. [.NET 릴리스용 Aspose.Email](https://releases.aspose.com/email/net/).
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

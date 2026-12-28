@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ Mail Merge trong Java: Tạo Email được Cá nhân hóa với Aspose.Email
 
 ## Giới thiệu
@@ -225,11 +220,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách thiết lập
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Hãy thực hiện bước tiếp theo và bắt đầu triển khai các giải pháp email được cá nhân hóa với Aspose.Email for Java ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

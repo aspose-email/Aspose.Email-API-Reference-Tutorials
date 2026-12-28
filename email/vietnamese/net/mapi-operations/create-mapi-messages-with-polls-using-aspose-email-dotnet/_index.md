@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo tin nhắn MAPI tương tác với các cuộc thăm dò bằng cách sử dụng Aspose.Email cho .NET
 
 Tạo email chuyên nghiệp với các tính năng tương tác như thăm dò ý kiến có thể cải thiện đáng kể giao tiếp trong tổ chức. Trong hướng dẫn toàn diện này, chúng ta sẽ khám phá cách tạo và lưu tin nhắn MAPI với các tùy chọn thăm dò ý kiến được nhúng bằng Aspose.Email cho .NET. Tính năng này thu hút người nhận bằng cách cho phép họ bỏ phiếu cho các chủ đề cụ thể trực tiếp trong email.
@@ -170,11 +165,3 @@ A5: Có, tin nhắn MAPI có thể được tích hợp vào nhiều hệ thốn
 - **Ủng hộ**: [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
 
 Chúng tôi hy vọng hướng dẫn này hữu ích. Nếu bạn có bất kỳ câu hỏi nào hoặc cần hỗ trợ thêm, hãy liên hệ với diễn đàn cộng đồng Aspose!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

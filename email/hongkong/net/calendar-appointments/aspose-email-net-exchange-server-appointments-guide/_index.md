@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email .NET 來管理 Exchange Server 約會
 
 在 Exchange 伺服器中管理約會通常頗具挑戰性，尤其是在處理大量資料時。本指南將引導您使用 **Aspose.Email for .NET** 無縫連接到 Exchange 伺服器，建立多個約會，使用分頁支援列出它們，並優化效能。
@@ -195,11 +190,3 @@ Install-Package Aspose.Email
 
 **Q：部署應用程式時如何管理許可證？**
 答：安全儲存許可證文件並在運行時加載，以避免洩露敏感資訊。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghubungkan ke Server IMAP Menggunakan Aspose.Email untuk .NET: Panduan Lengkap
 ## Perkenalan
 Mengelola email secara terprogram dapat menjadi tugas yang berat, terutama saat berhadapan dengan koneksi server. Namun, dengan alat yang tepat, Anda dapat menyederhanakan tugas pengelolaan email secara efisien dan aman. Tutorial ini memandu Anda untuk terhubung ke server IMAP menggunakan pustaka Aspose.Email yang canggih di .NET.
@@ -120,11 +115,3 @@ Langkah selanjutnya mungkin termasuk mendalami pemrosesan email atau mengintegra
 - **Lisensi Sementara**: [Dapatkan Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - **Mendukung**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 Dengan panduan lengkap ini, Anda kini siap menerapkan koneksi server IMAP di proyek .NET Anda menggunakan Aspose.Email. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

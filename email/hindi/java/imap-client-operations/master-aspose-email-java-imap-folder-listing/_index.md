@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Email में महारत हासिल करना: IMAP कनेक्शन और फ़ोल्डर लिस्टिंग
 
 **Java के लिए Aspose.Email के साथ ईमेल प्रबंधन की पूरी क्षमता अनलॉक करें**
@@ -180,11 +175,3 @@ IMAP सर्वर से कनेक्ट होने से आप रि
 - [मुफ्त परीक्षण](https://releases.aspose.com/email/java/)
 - [अस्थायी लाइसेंस](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

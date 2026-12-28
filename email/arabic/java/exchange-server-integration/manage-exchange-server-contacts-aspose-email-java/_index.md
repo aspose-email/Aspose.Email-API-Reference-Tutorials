@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة جهات اتصال Exchange Server باستخدام Aspose.Email لـ Java: دليل شامل
 
 في عالمنا المترابط اليوم، تُعدّ إدارة جهات الاتصال بكفاءة أمرًا بالغ الأهمية للشركات والأفراد على حد سواء. يتطلب التواصل عبر البريد الإلكتروني إدارة جهات اتصال سلسة على خادم Exchange. سيرشدك هذا الدليل إلى كيفية استخدام Aspose.Email لـ Java للاتصال بخادم Exchange، وإنشاء جهات اتصال جديدة، وتزويدها بتفاصيل شاملة مثل أرقام الهواتف، والأشخاص المرتبطين، وعناوين URL، ورسائل البريد الإلكتروني.
@@ -262,11 +257,3 @@ try {
 - "إدارة جهات اتصال Exchange Server"
 - "مكتبة Aspose.Email Java"
 - "تكامل خادم Exchange"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

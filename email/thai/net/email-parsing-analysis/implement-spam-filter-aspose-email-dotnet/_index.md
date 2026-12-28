@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การนำตัวกรองสแปมแบบเบย์เซียนมาใช้งานโดยใช้ Aspose.Email .NET: คำแนะนำทีละขั้นตอน
 
 ## การแนะนำ
@@ -221,11 +216,3 @@ Aspose.Email สำหรับ .NET เป็นไลบรารีอัน�
 
 **คำถามที่ 5: ฉันควรอัปเดตฐานข้อมูลตัวกรองสแปมบ่อยเพียงใด**
 การอัปเดตเป็นประจำช่วยให้มั่นใจได้ว่าตัวกรองปรับตัวเข้ากับสแปมประเภทใหม่ๆ และยังคงมีประสิทธิภาพตลอดเวลา
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

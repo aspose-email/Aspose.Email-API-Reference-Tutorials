@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý Email chuyên nghiệp với Aspose.Email .NET: Tạo, Thêm và Quản lý Cờ tùy chỉnh trong Hộp thư IMAP
 
 Trong thế giới kỹ thuật số phát triển nhanh như hiện nay, việc quản lý email hiệu quả thông qua máy chủ IMAP là rất quan trọng đối với cả cá nhân và doanh nghiệp. Hướng dẫn này hướng dẫn bạn cách tận dụng sức mạnh của Aspose.Email cho .NET để tạo, thêm và quản lý các cờ tùy chỉnh trong tin nhắn email trong hộp thư IMAP. Cho dù là tự động hóa quy trình làm việc email của bạn hay đảm bảo giao tiếp liền mạch, hướng dẫn này cung cấp các bước toàn diện với các ví dụ thực tế.
@@ -206,11 +201,3 @@ A5: Ghé thăm [Tài liệu Aspose.Email .NET](https://reference.aspose.com/emai
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
 
 Bắt đầu hành trình làm chủ quản lý email với Aspose.Email cho .NET và thay đổi cách bạn xử lý email trong tổ chức của mình.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

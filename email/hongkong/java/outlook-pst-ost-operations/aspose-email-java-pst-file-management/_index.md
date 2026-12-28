@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email Java 的 Outlook PST 和 OST 操作
 
 在當今的數位時代，有效的電子郵件管理對於個人和專業任務都至關重要。如果您在 Java 應用程式中處理 Outlook PST 文件，本指南將指導您如何使用強大的 Aspose.Email 程式庫存取、瀏覽和提取這些檔案中的資料。無論您是經驗豐富的開發人員還是新手，都可以按照每個步驟有效地處理 PST 檔案。
@@ -118,11 +113,3 @@ MessageInfoCollection messages = contactsFolder.getContents(1, 5);
 - **免費試用**： [開始使用免費版本](https://releases.aspose.com/email/java/)
 
 按照本指南操作，您將能夠順利掌握使用 Aspose.Email 在 Java 應用程式中管理電子郵件的技巧。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

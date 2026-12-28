@@ -67,10 +67,6 @@ url: /id/java/attachments-handling/extract-email-attachments-pst-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cara mengekstrak lampiran dari Outlook PST dengan Java
 
 ## Pendahuluan
@@ -254,12 +250,3 @@ Manfaatkan kekuatan Aspose.Email untuk Java dan revolusi cara Anda menangani lam
 - [Memuat dan Memproses File Outlook PST Secara Efisien Menggunakan Aspose.Email untuk Java](/email/java/outlook-pst-ost-operations/aspose-email-java-outlook-pst-processing/)
 - [Cara Mengekstrak Pesan Outlook PST Menggunakan Aspose.Email untuk Java: Panduan Lengkap](/email/java/outlook-pst-ost-operations/extract-outlook-pst-messages-aspose-email-java/)
 - [Memanipulasi File PST Menggunakan Aspose.Email untuk Java: Panduan Komprehensif](/email/java/outlook-pst-ost-operations/manipulate-pst-files-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

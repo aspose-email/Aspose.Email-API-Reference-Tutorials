@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握使用 Aspose.Email for Java 创建和管理 Outlook 联系人：综合指南
 
 ## 介绍
@@ -165,11 +160,3 @@ contact.save(dataDir + "V30.vcf", opt);
    - 确保您的许可证文件路径正确且在创建任何对象之前已应用该路径。
 4. **保存联系人时如何处理异常？**
    - 将保存操作包装在 try-catch 块中以管理 `IOException` 或其他相关例外情况。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

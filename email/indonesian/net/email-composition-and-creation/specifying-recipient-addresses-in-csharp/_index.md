@@ -7,15 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menentukan Alamat Penerima di C#
-
-
 
 Panduan ini akan memandu Anda melalui proses penentuan alamat penerima dalam C# menggunakan pustaka Aspose.Email untuk .NET. Aspose.Email adalah API .NET yang canggih yang memungkinkan Anda bekerja dengan pesan email dan berbagai tugas terkait email. Dalam tutorial ini, kami akan membahas cara menambahkan alamat penerima ke pesan email menggunakan pustaka tersebut.
 
@@ -127,11 +119,3 @@ catch (Exception ex)
 Untuk informasi lebih lanjut dan fitur lanjutan Aspose.Email untuk .NET, lihat [Referensi API Aspose](https://reference.aspose.com/email/net/).
 
 Ini menyimpulkan panduan tentang menentukan alamat penerima dalam C# menggunakan Aspose.Email untuk .NET. Anda telah mempelajari cara membuat pesan email, menambahkan alamat penerima, dan mengirim email menggunakan fitur-fitur pustaka.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

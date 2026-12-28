@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat Kontak dari File MSG Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -141,11 +136,3 @@ Siap untuk meningkatkan kemampuan aplikasi Anda lebih jauh? Cobalah menerapkan s
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan mengikuti panduan lengkap ini, Anda akan siap mengintegrasikan Aspose.Email for .NET ke dalam aplikasi Anda dan memanfaatkan fitur-fiturnya yang tangguh. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

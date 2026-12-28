@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment se connecter en toute sécurité à un serveur POP3 en Java avec Aspose.Email
 ## Introduction
 Vous avez des difficultés à vous connecter à un serveur POP3 avec Java ? Ce guide vous aidera à vous connecter en toute sécurité à des serveurs POP3 avec Aspose.Email pour Java, qu'ils nécessitent un protocole SSL ou un accès via un proxy HTTP. À la fin de ce tutoriel, vous serez en mesure de configurer facilement des connexions de messagerie sécurisées.
@@ -120,11 +115,3 @@ Vous savez désormais comment vous connecter à des serveurs POP3 selon différe
 - **Licence temporaire :** [Obtenir un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance :** [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
 Ce guide vous fournit les connaissances nécessaires pour implémenter et gérer en toute confiance les connexions au serveur POP3 à l'aide d'Aspose.Email pour Java, améliorant ainsi vos capacités de gestion des e-mails.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

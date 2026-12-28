@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إدارة عملاء EWS باستخدام Aspose.Email لـ Java
 
 ## مقدمة
@@ -164,11 +159,3 @@ ExchangeMailboxInfo mailboxInfo = client.getMailboxInfo("otherUser@domain.com");
 ## موارد
 - **التوثيق**: [توثيق Aspose.Email بلغة Java](https://reference.aspose.com/email/java/)
 - **تحميل**: [أحدث إصدارات Aspose.Email لـ Java](https://releases.aspose.com/email/java)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

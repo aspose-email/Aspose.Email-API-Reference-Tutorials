@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Đọc tin nhắn từ NSF Storage bằng C#
-
 
 ## Giới thiệu về Đọc tin nhắn từ NSF Storage bằng C#
 
@@ -26,7 +19,6 @@ Trước khi bắt đầu quá trình mã hóa, hãy đảm bảo rằng bạn �
 
 1. Visual Studio hoặc bất kỳ môi trường phát triển C# nào bạn thích.
 2. Aspose.Email cho thư viện .NET. Bạn có thể tải xuống từ [đây](https://releases.aspose.com/email/net).
-
 
 ## Nhập thư viện cần thiết
 - Trong dự án C# của bạn, hãy nhập không gian tên Aspose.Email và Aspose.Email.Storage.Nsf:
@@ -81,11 +73,3 @@ Có, Aspose.Email for .NET tương thích với cả Windows và .NET Core.
 
 ### 5. Có bất kỳ hạn chế nào khi làm việc với bộ lưu trữ Zimbra TGZ bằng Aspose.Email cho .NET không?
 Aspose.Email for .NET cung cấp khả năng mạnh mẽ để làm việc với bộ lưu trữ Zimbra TGZ, nhưng hãy lưu ý đến những hạn chế cụ thể được đề cập trong tài liệu.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tải xuống email từ Exchange Server bằng Aspose.Email Java
 
 ## Giới thiệu
@@ -177,11 +172,3 @@ Bây giờ bạn đã thành thạo cách tải xuống tin nhắn từ các th�
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Triển khai giải pháp này ngay hôm nay và đơn giản hóa quy trình quản lý email của bạn!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

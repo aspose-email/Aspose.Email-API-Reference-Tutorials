@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email для .NET: подключение и мониторинг сервера IMAP — подробное руководство
 
 ## Введение
@@ -213,11 +208,3 @@ manualResetEvent.WaitOne(5000); // Обеспечить обработку вс�
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Сделайте следующий шаг и начните создавать эффективные решения для электронной почты с помощью Aspose.Email для .NET уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

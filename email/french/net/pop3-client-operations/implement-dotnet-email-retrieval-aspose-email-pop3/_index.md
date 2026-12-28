@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment implémenter la récupération d'e-mails .NET à l'aide d'Aspose.Email et du protocole POP3
 
 ## Introduction
@@ -152,11 +147,3 @@ A5 : Utilisez des mots de passe sécurisés, des connexions SSL et maintenez vo
 - **Forum d'assistance**: [Assistance Aspose](https://forum.aspose.com/c/email/10)
 
 Commencez à implémenter votre solution de récupération d'e-mails dès aujourd'hui et exploitez toute la puissance d'Aspose.Email dans vos projets .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

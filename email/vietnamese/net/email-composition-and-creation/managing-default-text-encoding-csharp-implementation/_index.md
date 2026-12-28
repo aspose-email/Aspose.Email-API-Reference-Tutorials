@@ -7,17 +7,9 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Quản lý mã hóa văn bản mặc định - Triển khai C#
 
-
 Trong lĩnh vực phát triển phần mềm, quản lý mã hóa văn bản là một khía cạnh quan trọng để đảm bảo tính toàn vẹn của dữ liệu và giao tiếp phù hợp giữa các hệ thống khác nhau. Khi làm việc với C# và Aspose.Email cho .NET, xử lý mã hóa văn bản mặc định trở thành một nhiệm vụ cơ bản. Bài viết này sẽ hướng dẫn bạn từng bước trong quy trình quản lý mã hóa văn bản mặc định trong triển khai C# bằng thư viện Aspose.Email.
-
 
 ## Giới thiệu về Mã hóa văn bản trong Phát triển phần mềm
 
@@ -144,11 +136,3 @@ UTF-8 là một mã hóa đa năng hỗ trợ nhiều loại ký tự. Tuy nhiê
 ### Tôi có thể xử lý mã hóa văn bản như thế nào khi nhận email?
 
 Khi nhận email, bạn nên kiểm tra mã hóa được sử dụng trong tiêu đề email. Sau đó, giải mã nội dung email bằng mã hóa tương ứng để đảm bảo hiển thị đúng.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

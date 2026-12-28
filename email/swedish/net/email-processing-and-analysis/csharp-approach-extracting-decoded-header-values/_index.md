@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#-metod - Extrahera avkodade rubrikvärden
-
 
 den här handledningen guidar vi dig genom processen att använda Aspose.Email för .NET för att extrahera avkodade rubrikvärden från e-postmeddelanden. Aspose.Email för .NET är ett robust bibliotek som ger utvecklare möjlighet att arbeta med olika aspekter av e-postmeddelanden, inklusive att läsa och manipulera e-postrubriker.
 
@@ -85,11 +78,3 @@ Aspose.Email för .NET är ett kommersiellt bibliotek. Du kan utforska dess funk
 ## Slutsats
 
 den här handledningen har du lärt dig hur du använder Aspose.Email för .NET för att extrahera avkodade rubrikvärden från e-postmeddelanden. Aspose.Email för .NET tillhandahåller en omfattande uppsättning verktyg som gör det möjligt för utvecklare att effektivt arbeta med e-postmeddelanden, inklusive hantering av rubriker.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

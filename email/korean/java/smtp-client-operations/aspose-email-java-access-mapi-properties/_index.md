@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 마스터 이메일 자동화: Aspose.Email Java를 사용하여 Outlook MAPI 속성에 액세스하고 조작
 
 ## 소개
@@ -204,11 +199,3 @@ Aspose.Email을 사용할 때 다음 팁을 고려하세요.
    - Aspose.Email은 주로 Microsoft Outlook MSG 파일에 중점을 둡니다.
 5. **이것을 기존 시스템에 어떻게 통합할 수 있나요?**
    - API를 사용하여 CRM이나 다른 플랫폼에 연결하고 Java의 통합 기능을 활용합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

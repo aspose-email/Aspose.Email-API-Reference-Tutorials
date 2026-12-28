@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando la automatización del correo electrónico con Aspose.Email para .NET
 
 ## Introducción
@@ -188,11 +183,3 @@ Explore más posibilidades de integración con sistemas CRM o herramientas de ge
 - [Foro de soporte de Aspose](https://forum.aspose.com/c/email/10)
 
 Con esta guía, estarás bien preparado para optimizar tus procesos de automatización de correo electrónico con Aspose.Email para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

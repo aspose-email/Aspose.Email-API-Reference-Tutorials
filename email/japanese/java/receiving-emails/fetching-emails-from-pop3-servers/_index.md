@@ -7,12 +7,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email で POP3 サーバーからメールを取得する
 
 この包括的なガイドでは、強力なAspose.Email for Javaライブラリを使用して、POP3サーバーからメールを取得するプロセスを詳しく説明します。メールクライアントの構築、メール処理の自動化、あるいは単にPOP3サーバーからメールを取得するだけの場合でも、このステップバイステップのチュートリアルは必要な知識とソースコードを提供します。
@@ -167,11 +161,3 @@ public class EmailFetcher {
 
 ### 4. Aspose.Email for Java を使用して電子メール取得タスクをスケジュールできますか?
 はい、Java のスケジューリング ライブラリまたは Quartz Scheduler などのフレームワークを使用して、電子メール取得タスクをスケジュールできます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

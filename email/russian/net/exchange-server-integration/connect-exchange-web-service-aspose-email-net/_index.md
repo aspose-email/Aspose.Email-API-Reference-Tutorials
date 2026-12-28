@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Подключение к веб-службе Exchange с помощью Aspose.Email для .NET: подробное руководство
 
 ## Введение
@@ -194,11 +189,3 @@ Aspose.Email для .NET универсален. Вот несколько ре�
    - Используйте пакетную обработку и асинхронные операции.
 3. **Могу ли я подключиться к разным версиям Exchange Server?**
    - Да, Aspose.Email поддерживает различные версии сервера Exchange через EWS.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

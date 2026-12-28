@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การจัดการ Exchange Server ด้วย Aspose.Email สำหรับ Java
 ## การแนะนำ
 ในสภาพแวดล้อมทางธุรกิจที่เปลี่ยนแปลงอย่างรวดเร็วในปัจจุบัน การจัดการอีเมลที่มีประสิทธิภาพถือเป็นสิ่งสำคัญ ไม่ว่าคุณจะเป็นผู้เชี่ยวชาญด้านไอทีขององค์กรหรือผู้พัฒนาที่ต้องการทำให้เวิร์กโฟลว์เป็นแบบอัตโนมัติ การเชื่อมต่อกับเซิร์ฟเวอร์ Exchange จะช่วยเพิ่มประสิทธิภาพการทำงานของคุณได้อย่างมาก คู่มือฉบับสมบูรณ์นี้จะแนะนำคุณเกี่ยวกับการใช้ Aspose.Email for Java เพื่อเชื่อมต่อและจัดการ Microsoft Exchange Server ของคุณ
@@ -180,11 +175,3 @@ public class EmailSetup {
    - จำเป็นต้องมีการซื้อที่ถูกต้องหรือใบอนุญาตชั่วคราวเพื่อให้ใช้งานได้เต็มรูปแบบโดยไม่มีข้อจำกัด
 4. **Java 16 เป็นข้อกำหนดที่เข้มงวดหรือไม่?**
    - แม้ว่าจะแนะนำ แต่ควรตรวจสอบความเข้ากันได้กับเวอร์ชัน JDK ของคุณ
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

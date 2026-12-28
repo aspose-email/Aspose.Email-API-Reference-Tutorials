@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een IMAP-client configureren met Aspose.Email voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -168,11 +163,3 @@ In deze handleiding hebt u geleerd hoe u een IMAP-client configureert met Aspose
 - **Gratis proefperiode**: [Probeer Aspose.Email](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie**: [Solliciteer hier](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

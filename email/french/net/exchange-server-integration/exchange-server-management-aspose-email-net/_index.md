@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la connexion et la gestion des conversations Exchange Server avec Aspose.Email pour .NET
 
 ## Introduction
@@ -173,11 +168,3 @@ Prêt à passer à l'action ? Mettez en œuvre ces techniques dans votre procha
 - **Soutien**: https://forum.aspose.com/c/email/10
 
 Mettez en œuvre ces techniques et améliorez votre gestion des e-mails avec Aspose.Email pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

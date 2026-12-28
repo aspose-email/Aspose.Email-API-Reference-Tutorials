@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách triển khai Aspose.Email cho Java để xóa email khỏi tệp PST của Outlook
 
 ## Giới thiệu
@@ -156,11 +151,3 @@ A: Truy cập trang web Aspose để mua giấy phép hoặc yêu cầu cấp gi
 - **Dùng thử miễn phí:** [Bản dùng thử miễn phí Email Aspose](https://releases.aspose.com/email/java/)
 - **Giấy phép tạm thời:** [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

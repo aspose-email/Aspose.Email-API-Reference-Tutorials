@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengamankan File PST Menggunakan Aspose.Email untuk Java: Panduan Pengembang
 
 ## Perkenalan
@@ -214,11 +209,3 @@ Berikut adalah beberapa skenario dunia nyata di mana fitur-fitur ini dapat diter
 3. **Privasi Pengguna**: Memungkinkan pengguna untuk menetapkan kata sandi pada file PST pribadi mereka meningkatkan privasi dan keamanan terhadap akses tidak sah.
 
 Panduan ini membekali Anda dengan alat yang diperlukan untuk mengelola keamanan file PST menggunakan Aspose.Email untuk Java secara efektif.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen Sie eine Verteilerliste mit Aspose.Email für Java
 
 ## Einführung
@@ -156,11 +151,3 @@ Sie sollten nun wissen, wie Sie mit Aspose.Email für Java eine Verteilerliste e
 - **Kaufen**: Erwägen Sie den Erwerb einer Volllizenz für die kommerzielle Nutzung unter [Aspose-Kaufseite](https://purchase.aspose.com/buy).
 - **Kostenlose Testversion und temporäre Lizenz**: Probieren Sie es mit einer kostenlosen oder temporären Lizenz aus, die über die jeweiligen Links verfügbar ist.
 - **Unterstützung**: Treten Sie der Community bei und erhalten Sie Unterstützung auf der [Aspose Forum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

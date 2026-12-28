@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إعداد عميل IMAP آمن باستخدام Aspose.Email لـ Java
 
 ## مقدمة
@@ -185,11 +180,3 @@ for (int i = 0; i < 20; i++) {
 ## موارد
 لمزيد من المساعدة ومعلومات أكثر تفصيلا:
 - **التوثيق**: [توثيق Aspose.Email بلغة Java](https://reference.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

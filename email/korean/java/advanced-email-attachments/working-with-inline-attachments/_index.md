@@ -50,10 +50,6 @@ url: /ko/java/advanced-email-attachments/working-with-inline-attachments/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML 이메일에 이미지를 삽입하는 방법 (Aspose.Email for Java)
 
 Embedding an image directly inside an email makes your messages look polished and guarantees the recipient sees the graphics without needing to download separate files. **How to embed image** in an HTML email is a common requirement for branding, marketing, and transactional communications. In this tutorial you’ll learn how to embed image in html email using Aspose.Email for Java, covering everything from library setup to creating an HTML email, adding inline resources, and finally sending the message through SMTP.
@@ -141,14 +137,6 @@ You now have a complete, production‑ready recipe for **how to embed image** in
 **테스트 환경:** Aspose.Email for Java 24.12 (latest at time of writing)  
 **작성자:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 // Import necessary classes
 import com.aspose.email.MailAddress;
@@ -202,11 +190,3 @@ LinkedResourceCollection inlineAttachments = receivedMessage.getLinkedResources(
 - [Java Aspose Email에서 인라인 첨부 파일(Msg 파일) 추출](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Aspose.Email를 사용하여 Java에서 첨부 파일과 함께 이메일 보내는 방법](/email/java/advanced-email-attachments/using-aspose-email-for-document-attachments/)
 - [Java에서 Aspose.Email를 사용하여 이메일 보내기: SMTP 클라이언트 작업에 대한 종합 가이드](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

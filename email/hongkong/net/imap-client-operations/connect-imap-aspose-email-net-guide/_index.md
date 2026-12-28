@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 連線到 IMAP 伺服器：開發人員指南
 
 ## 介紹
@@ -163,11 +158,3 @@ client.Password = "password"; // 您的電子郵件密碼
 - **支援論壇：** [在 Aspose 論壇上提問](https://forum.aspose.com/c/email/10)
 
 有了這份全面的指南，您就能在應用程式中充分發揮 Aspose.Email for .NET 的強大功能了。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ việc tạo và quản lý danh bạ Outlook bằng Aspose.Email cho Java: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -165,11 +160,3 @@ Sẵn sàng bắt đầu chưa? Hãy thử triển khai các giải pháp này v
    - Đảm bảo đường dẫn tệp giấy phép của bạn là chính xác và đã được áp dụng trước khi tạo bất kỳ đối tượng nào.
 4. **Tôi phải xử lý những trường hợp ngoại lệ khi lưu danh bạ như thế nào?**
    - Gói hoạt động lưu của bạn trong một khối try-catch để quản lý `IOException` hoặc các trường hợp ngoại lệ liên quan khác.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

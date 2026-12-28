@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o gerenciamento do Exchange Server com Aspose.Email .NET
 
 ## Introdução
@@ -151,11 +146,3 @@ Para leitura adicional e ferramentas, consulte estes links:
 - **Fórum de Suporte**: [Fórum de e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Explore estes recursos para aprimorar sua compreensão e aplicação do Aspose.Email .NET no gerenciamento de listas de distribuição do Exchange Server.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

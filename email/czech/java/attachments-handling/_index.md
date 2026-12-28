@@ -84,10 +84,6 @@ title: Jak extrahovat přílohy e‑mailů v jazyce Java pomocí Aspose.Email �
   průvodce
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahování příloh e‑mailů v Javě s Aspose.Email – kompletní průvodce
 
 V tomto tutoriálu se naučíte **extract email attachments java** end‑to‑end pomocí Aspose.Email pro Javu. Ať už budujete službu pro zpracování pošty, archivujete data Outlooku, nebo potřebujete vytáhnout soubory z MSG, EML nebo PST zpráv, níže uvedené kroky vám ukážou, jak to provést rychle, spolehlivě a s minimální zátěží paměti.
@@ -172,46 +168,39 @@ A: Při použití `Attachment.save()` knihovna automaticky spravuje uvolnění s
 
 ## Další zdroje
 
-- [Dokumentace Aspose.Email pro Javu]({{< relref "/java/" >}})
-- [Reference API Aspose.Email pro Javu]({{< relref "/java/" >}})
-- [Stáhnout Aspose.Email pro Javu]({{< relref "/java/" >}})
+- [Dokumentace Aspose.Email pro Javu](../)
+- [Reference API Aspose.Email pro Javu](../)
+- [Stáhnout Aspose.Email pro Javu](../)
 - [Fórum Aspose.Email](https://forum.aspose.com/c/email)
 - [Bezplatná podpora](https://forum.aspose.com/)
 - [Dočasná licence](https://purchase.aspose.com/temporary-license/)
 
 ### Dostupné tutoriály
 
-- [Aspose.Email pro Javu: Efektivní analýza a správa MSG příloh]({{< relref "/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/" >}})
-- [Aspose.Email pro Javu: Jak efektivně parsovat a ukládat e‑mailové přílohy]({{< relref "/java/attachments-handling/aspose-email-java-parse-save-attachments/" >}})
-- [Extrahování e‑mailových příloh ze souborů PST pomocí Aspose.Email pro Javu: Průvodce krok za krokem]({{< relref "/java/attachments-handling/extract-email-attachments-pst-aspose-java/" >}})
-- [Extrahování vložených příloh ze souborů MSG pomocí Aspose.Email v Javě]({{< relref "/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/" >}})
-- [Jak vytvořit a odeslat e‑mail s přílohami pomocí Aspose.Email pro Javu]({{< relref "/java/attachments-handling/build-send-emails-attachments-aspose-email-java/" >}})
-- [Jak načíst a zkontrolovat e‑mailové přílohy pomocí Aspose.Email pro Javu: Průvodce vývojáře]({{< relref "/java/attachments-handling/aspose-email-java-load-inspect-attachments/" >}})
-- [Jak spravovat EML přílohy pomocí Aspose.Email pro Javu: Kompletní průvodce]({{< relref "/java/attachments-handling/manage-eml-attachments-aspose-email-java/" >}})
-- [Jak získat popisy obsahu e‑mailových příloh pomocí Aspose.Email pro Javu]({{< relref "/java/attachments-handling/retrieve-email-attachment-content-descriptions-aspose-email-java/" >}})
-- [Vkládání a nahrazování MSG příloh pomocí Aspose.Email Java: Komplexní průvodce]({{< relref "/java/attachments-handling/mastering-attachment-manipulation-aspose-email-java/" >}})
-- [Mistrovství Aspose.Email Java: Zpracování TNEF příloh a techniky konverze]({{< relref "/java/attachments-handling/aspose-email-java-tnef-attachments-guide/" >}})
-- [Mistrovství zpracování EML souborů s TNEF přílohami pomocí Aspose.Email pro Javu]({{< relref "/java/attachments-handling/aspose-email-java-eml-tnef-handling/" >}})
-- [Zachování TNEF příloh v EML souborech pomocí Aspose.Email pro Javu: Komplexní průvodce]({{< relref "/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/" >}})
+- [Aspose.Email pro Javu: Efektivní analýza a správa MSG příloh](aspose-email-java-master-msg-attachments-parsing/)
+- [Aspose.Email pro Javu: Jak efektivně parsovat a ukládat e‑mailové přílohy](aspose-email-java-parse-save-attachments/)
+- [Extrahování e‑mailových příloh ze souborů PST pomocí Aspose.Email pro Javu: Průvodce krok za krokem](extract-email-attachments-pst-aspose-java/)
+- [Extrahování vložených příloh ze souborů MSG pomocí Aspose.Email v Javě](extract-inline-attachments-msg-files-java-aspose-email/)
+- [Jak vytvořit a odeslat e‑mail s přílohami pomocí Aspose.Email pro Javu](build-send-emails-attachments-aspose-email-java/)
+- [Jak načíst a zkontrolovat e‑mailové přílohy pomocí Aspose.Email pro Javu: Průvodce vývojáře](aspose-email-java-load-inspect-attachments/)
+- [Jak spravovat EML přílohy pomocí Aspose.Email pro Javu: Kompletní průvodce](manage-eml-attachments-aspose-email-java/)
+- [Jak získat popisy obsahu e‑mailových příloh pomocí Aspose.Email pro Javu](retrieve-email-attachment-content-descriptions-aspose-email-java/)
+- [Vkládání a nahrazování MSG příloh pomocí Aspose.Email Java: Komplexní průvodce](mastering-attachment-manipulation-aspose-email-java/)
+- [Mistrovství Aspose.Email Java: Zpracování TNEF příloh a techniky konverze](aspose-email-java-tnef-attachments-guide/)
+- [Mistrovství zpracování EML souborů s TNEF přílohami pomocí Aspose.Email pro Javu](aspose-email-java-eml-tnef-handling/)
+- [Zachování TNEF příloh v EML souborech pomocí Aspose.Email pro Javu: Komplexní průvodce](preserve-tnef-attachments-eml-aspose-email-java/)
 
 ### Související tutoriály
 
-- [Jak načíst a uložit EML soubory v Javě s Aspose.Email: Kompletní průvodce]({{< relref "/java/email-message-operations/load-save-eml-aspose-email-java/" >}})
-- [Jak extrahovat e‑mailové přílohy z EML souborů pomocí Aspose.Email pro Javu – Kompletní průvodce]({{< relref "/java/attachments-handling/manage-eml-attachments-aspose-email-java/" >}})
-- [Extrahování e‑mailových příloh v Javě – Použití Aspose.Email pro PST soubory – Průvodce krok za krokem]({{< relref "/java/attachments-handling/extract-email-attachments-pst-aspose-java/" >}})
+- [Jak načíst a uložit EML soubory v Javě s Aspose.Email: Kompletní průvodce](../email-message-operations/load-save-eml-aspose-email-java/)
+- [Jak extrahovat e‑mailové přílohy z EML souborů pomocí Aspose.Email pro Javu – Kompletní průvodce](manage-eml-attachments-aspose-email-java/)
+- [Extrahování e‑mailových příloh v Javě – Použití Aspose.Email pro PST soubory – Průvodce krok za krokem](extract-email-attachments-pst-aspose-java/)
 
 ---
 
 **Poslední aktualizace:** 2026-12-17  
 **Testováno s:** Aspose.Email for Java 24.9  
 **Autor:** Aspose
-
-
-
-
-
-
-
 
 ```java
 // Example: Extract attachments from a PST file
@@ -224,10 +213,3 @@ for (MessageInfo msgInfo : inbox.getContents()) {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

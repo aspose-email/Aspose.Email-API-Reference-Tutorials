@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Theo dõi tiến trình chuyển đổi tài liệu email bằng mã C#
-
 
 Trong thời đại kỹ thuật số ngày nay, giao tiếp qua email đóng vai trò quan trọng trong cả lĩnh vực cá nhân và chuyên nghiệp. Là một lập trình viên, bạn có thể đã gặp phải nhu cầu xử lý và thao tác các tin nhắn email theo chương trình. Một nhiệm vụ phổ biến là theo dõi tiến trình chuyển đổi tài liệu email và trong bài viết này, chúng tôi sẽ hướng dẫn bạn từng bước thực hiện quy trình bằng C# và Aspose.Email cho .NET.
 
@@ -90,7 +83,6 @@ Xin chúc mừng! Bạn đã triển khai thành công tính năng theo dõi ti�
 
 Để biết thêm thông tin và tài liệu chi tiết, hãy truy cập [Tài liệu tham khảo API Aspose.Email cho .NET](https://reference.aspose.com/email/net/).
 
-
 ## Câu hỏi thường gặp
 
 ### Aspose.Email cho .NET là gì?
@@ -109,11 +101,3 @@ Có, còn có những thư viện khác, nhưng Aspose.Email cho .NET được b
 Bạn có thể khám phá [Tài liệu tham khảo API Aspose.Email cho .NET](https://reference.aspose.com/email/net/) để biết hướng dẫn, ví dụ và tài liệu chi tiết.
 
 Bây giờ, bạn đã được trang bị đầy đủ để xử lý tiến trình chuyển đổi tài liệu email trong các ứng dụng C# của mình một cách tự tin. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

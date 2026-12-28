@@ -84,10 +84,6 @@ title: Comment extraire les pièces jointes d'e-mails en Java avec Aspose.Email 
   complet
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extraire les pièces jointes d'e-mails java avec Aspose.Email – guide complet
 
 Dans ce tutoriel, vous apprendrez **extract email attachments java** de bout en bout en utilisant Aspose.Email pour Java. Que vous construisiez un service de traitement du courrier, archiviez des données Outlook, ou ayez besoin d'extraire des fichiers de messages MSG, EML ou PST, les étapes ci‑dessous vous montrent comment le faire rapidement, de manière fiable et avec une surcharge mémoire minimale.
@@ -171,46 +167,39 @@ R : Lorsque vous utilisez `Attachment.save()`, la bibliothèque gère automati
 
 ## Ressources supplémentaires
 
-- [Documentation Aspose.Email pour Java]({{< relref "/java/" >}})
-- [Référence API Aspose.Email pour Java]({{< relref "/java/" >}})
-- [Télécharger Aspose.Email pour Java]({{< relref "/java/" >}})
+- [Documentation Aspose.Email pour Java](../)
+- [Référence API Aspose.Email pour Java](../)
+- [Télécharger Aspose.Email pour Java](../)
 - [Forum Aspose.Email](https://forum.aspose.com/c/email)
 - [Support gratuit](https://forum.aspose.com/)
 - [Licence temporaire](https://purchase.aspose.com/temporary-license/)
 
 ### Tutoriels disponibles
 
-- [Aspose.Email pour Java : analyser et gérer efficacement les pièces jointes MSG]({{< relref "/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/" >}})
-- [Aspose.Email pour Java : comment analyser et enregistrer efficacement les pièces jointes d'e‑mail]({{< relref "/java/attachments-handling/aspose-email-java-parse-save-attachments/" >}})
-- [Extraire les pièces jointes d'e‑mail des fichiers PST avec Aspose.Email pour Java : guide étape par étape]({{< relref "/java/attachments-handling/extract-email-attachments-pst-aspose-java/" >}})
-- [Extraire les pièces jointes en ligne des fichiers MSG avec Aspose.Email en Java]({{< relref "/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/" >}})
-- [Comment créer et envoyer des e‑mails avec pièces jointes en utilisant Aspose.Email pour Java]({{< relref "/java/attachments-handling/build-send-emails-attachments-aspose-email-java/" >}})
-- [Comment charger et inspecter les pièces jointes d'e‑mail avec Aspose.Email pour Java : guide du développeur]({{< relref "/java/attachments-handling/aspose-email-java-load-inspect-attachments/" >}})
-- [Comment gérer les pièces jointes EML avec Aspose.Email pour Java : guide complet]({{< relref "/java/attachments-handling/manage-eml-attachments-aspose-email-java/" >}})
-- [Comment récupérer les descriptions de contenu des pièces jointes d'e‑mail avec Aspose.Email pour Java]({{< relref "/java/attachments-handling/retrieve-email-attachment-content-descriptions-aspose-email-java/" >}})
-- [Insérer et remplacer les pièces jointes MSG avec Aspose.Email Java : guide complet]({{< relref "/java/attachments-handling/mastering-attachment-manipulation-aspose-email-java/" >}})
-- [Maîtriser Aspose.Email Java : gestion des pièces jointes TNEF et techniques de conversion]({{< relref "/java/attachments-handling/aspose-email-java-tnef-attachments-guide/" >}})
-- [Maîtriser la gestion des fichiers EML avec pièces jointes TNEF en utilisant Aspose.Email pour Java]({{< relref "/java/attachments-handling/aspose-email-java-eml-tnef-handling/" >}})
-- [Conserver les pièces jointes TNEF dans les fichiers EML avec Aspose.Email pour Java : guide complet]({{< relref "/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/" >}})
+- [Aspose.Email pour Java : analyser et gérer efficacement les pièces jointes MSG](aspose-email-java-master-msg-attachments-parsing/)
+- [Aspose.Email pour Java : comment analyser et enregistrer efficacement les pièces jointes d'e‑mail](aspose-email-java-parse-save-attachments/)
+- [Extraire les pièces jointes d'e‑mail des fichiers PST avec Aspose.Email pour Java : guide étape par étape](extract-email-attachments-pst-aspose-java/)
+- [Extraire les pièces jointes en ligne des fichiers MSG avec Aspose.Email en Java](extract-inline-attachments-msg-files-java-aspose-email/)
+- [Comment créer et envoyer des e‑mails avec pièces jointes en utilisant Aspose.Email pour Java](build-send-emails-attachments-aspose-email-java/)
+- [Comment charger et inspecter les pièces jointes d'e‑mail avec Aspose.Email pour Java : guide du développeur](aspose-email-java-load-inspect-attachments/)
+- [Comment gérer les pièces jointes EML avec Aspose.Email pour Java : guide complet](manage-eml-attachments-aspose-email-java/)
+- [Comment récupérer les descriptions de contenu des pièces jointes d'e‑mail avec Aspose.Email pour Java](retrieve-email-attachment-content-descriptions-aspose-email-java/)
+- [Insérer et remplacer les pièces jointes MSG avec Aspose.Email Java : guide complet](mastering-attachment-manipulation-aspose-email-java/)
+- [Maîtriser Aspose.Email Java : gestion des pièces jointes TNEF et techniques de conversion](aspose-email-java-tnef-attachments-guide/)
+- [Maîtriser la gestion des fichiers EML avec pièces jointes TNEF en utilisant Aspose.Email pour Java](aspose-email-java-eml-tnef-handling/)
+- [Conserver les pièces jointes TNEF dans les fichiers EML avec Aspose.Email pour Java : guide complet](preserve-tnef-attachments-eml-aspose-email-java/)
 
 ### Tutoriels associés
 
-- [Comment charger et enregistrer des fichiers EML en Java avec Aspose.Email : guide complet]({{< relref "/java/email-message-operations/load-save-eml-aspose-email-java/" >}})
-- [Comment extraire les pièces jointes d'e‑mail des fichiers EML avec Aspose.Email pour Java – guide complet]({{< relref "/java/attachments-handling/manage-eml-attachments-aspose-email-java/" >}})
-- [Extraire les pièces jointes d'e‑mail Java – utilisation d'Aspose.Email pour les fichiers PST – guide étape par étape]({{< relref "/java/attachments-handling/extract-email-attachments-pst-aspose-java/" >}})
+- [Comment charger et enregistrer des fichiers EML en Java avec Aspose.Email : guide complet](../email-message-operations/load-save-eml-aspose-email-java/)
+- [Comment extraire les pièces jointes d'e‑mail des fichiers EML avec Aspose.Email pour Java – guide complet](manage-eml-attachments-aspose-email-java/)
+- [Extraire les pièces jointes d'e‑mail Java – utilisation d'Aspose.Email pour les fichiers PST – guide étape par étape](extract-email-attachments-pst-aspose-java/)
 
 ---
 
 **Dernière mise à jour:** 2026-12-17  
 **Testé avec:** Aspose.Email for Java 24.9  
 **Auteur:** Aspose
-
-
-
-
-
-
-
 
 ```java
 // Example: Extract attachments from a PST file
@@ -223,10 +212,3 @@ for (MessageInfo msgInfo : inbox.getContents()) {
     }
 }
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

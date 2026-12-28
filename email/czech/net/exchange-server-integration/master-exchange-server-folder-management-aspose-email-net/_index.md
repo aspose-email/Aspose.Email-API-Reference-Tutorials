@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí správy složek Exchange Serveru pomocí Aspose.Email pro .NET
 
 Efektivní správa složek v poštovní schránce Exchange Serveru je nezbytná pro organizovanou e-mailovou komunikaci a zvýšení produktivity. Tato komplexní příručka vám ukáže, jak používat knihovnu Aspose.Email pro .NET k vytváření, správě a mazání složek na vašem Exchange serveru s využitím jejích výkonných funkcí.
@@ -246,11 +241,3 @@ Optimalizace výkonu při používání Aspose.Email pro .NET:
 - **Dávkové zpracování:** Zpracovávejte operace se složkami dávkově, abyste snížili zatížení serveru.
 - **Ošetření chyb:** Implementujte robustní ošetření chyb pro síťové problémy a neoprávněný přístup.
 - **Správa paměti:** Nepoužívané předměty neprodleně zlikvidujte, abyste uvolnili zdroje.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

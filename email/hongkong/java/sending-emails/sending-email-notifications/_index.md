@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Email 發送電子郵件通知
-
 
 ## 介紹
 
@@ -117,11 +110,3 @@ public class EmailNotification {
 
 ### 我該如何處理電子郵件通知傳遞狀態和追蹤？
    - 您可以實現邏輯來處理電子郵件傳遞狀態通知（DSN）並使用其他工具或服務追蹤電子郵件的開啟和點擊。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

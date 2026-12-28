@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET에서 마스터 이메일 관리: Aspose.Email을 사용하여 EML 파일 가져오기 및 SMTP 구성
 
 ## 소개
@@ -161,11 +156,3 @@ A5: 물론입니다. `MailMessage` 클래스는 제목줄, 수신자, 본문 내
 - **지원하다**: [Aspose 이메일 포럼](https://forum.aspose.com/c/email/10)
 
 이 가이드는 Aspose.Email for .NET을 사용하여 이메일 파일을 관리하고 SMTP 클라이언트를 구성하는 데 필요한 모든 도구와 정보를 제공합니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

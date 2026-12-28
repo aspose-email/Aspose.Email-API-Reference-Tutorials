@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Реализация Aspose.Email с EWSClient и олицетворением в .NET для интеграции с Exchange Server
 
 ## Введение
@@ -197,11 +192,3 @@ catch (Exception ex)
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 С этим руководством вы хорошо подготовлены к использованию Aspose.Email для .NET в своих проектах. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

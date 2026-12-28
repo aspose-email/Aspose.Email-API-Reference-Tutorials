@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Système de messagerie efficace en Java avec Aspose.Email
 ## Opérations du client SMTP
 **URL SEO actuelle :** système de messagerie efficace, Java, configuration SMTP d'Aspose
@@ -161,11 +156,3 @@ A : Surveillez attentivement l'utilisation de la mémoire. Utilisez les options
 - **Soutien:** [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
 
 Maintenant que vous êtes équipé de connaissances et d'outils, commencez dès aujourd'hui à optimiser vos processus d'envoi d'e-mails Java !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

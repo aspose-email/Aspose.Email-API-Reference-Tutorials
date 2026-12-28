@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Týdenní plánovač úloh s Aspose.Email .NET: Zvládnutí kalendáře a schůzek
 
 ## Zavedení
@@ -144,11 +139,3 @@ A: Nesprávná konfigurace časových pásem nebo použití nesprávné syntaxe 
 - **Podpora:** Zapojte se do diskusí nebo vyhledejte pomoc [Fórum Aspose](https://forum.aspose.com/c/email/10).
 
 Využitím Aspose.Email pro .NET můžete vytvářet výkonné plánovací aplikace, které zvyšují produktivitu a zefektivňují správu úkolů. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

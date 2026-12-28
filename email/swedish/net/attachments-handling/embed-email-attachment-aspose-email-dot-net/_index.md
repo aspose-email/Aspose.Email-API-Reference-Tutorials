@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man bäddar in ett e-postmeddelande som en bilaga med hjälp av Aspose.Email för .NET
 
 ## Introduktion
@@ -167,11 +162,3 @@ Känner du dig inspirerad? Försök att implementera dessa lösningar i dina pro
 Utforska dessa resurser för att fördjupa din förståelse och få ut det mesta av dem **Aspose.Email för .NET**Om du har ytterligare frågor, besök [Aspose Supportforum](https://forum.aspose.com/c/email/10) för hjälp.
 
 Genom att följa den här omfattande guiden är du väl rustad för att effektivt implementera funktioner för e-postinbäddning i dina applikationer. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

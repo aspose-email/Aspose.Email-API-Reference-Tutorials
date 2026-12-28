@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tải và Hiển thị Nội dung Email Sử dụng Aspose.Email cho .NET: Hướng dẫn Toàn diện
 
 ## Giới thiệu
@@ -154,11 +149,3 @@ Có, bạn có thể tìm kiếm trợ giúp trên diễn đàn Aspose chính th
 - **Diễn đàn hỗ trợ**: [Hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
 
 Bằng cách làm theo hướng dẫn này, bạn có thể triển khai hiệu quả các tính năng tải và hiển thị email trong các ứng dụng .NET của mình bằng Aspose.Email. Chúc bạn viết code vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrahera inbäddade objekt från e-post med C#
-
 
 ## Introduktion till inbäddade objekt i e-postmeddelanden
 
@@ -121,11 +114,3 @@ Ja, du kan manipulera de extraherade inbäddade objekten innan du sparar dem. As
 ### Var kan jag hitta fler exempel på hur man använder Aspose.Email för .NET?
 
 Du hittar fler kodexempel och handledningar i [API-referens](https://reference.aspose.com/email/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

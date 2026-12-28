@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение автоматизации электронной почты: подключение и управление сообщениями с помощью Aspose.Email .NET
 
 ## Введение
@@ -163,11 +158,3 @@ client.Dispose();
 - **Форум поддержки**: [Форум электронной почты Aspose](https://forum.aspose.com/c/email/10)
 
 Воспользуйтесь этими ресурсами, чтобы углубить свои знания и навыки работы с Aspose.Email для .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail mellékletek automatizálása az Aspose.Email for .NET segítségével
 ## Több melléklet hozzáadása egy e-mailhez az Aspose.Email for .NET használatával
 ### Bevezetés
@@ -147,11 +142,3 @@ V: A gyakorlati korlát a környezettől függ, de a teljesítmény szempontjáb
 - **Ingyenes próbaverzió**: [Ingyenes verzió letöltése](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély**: [Szerezzen be egy ideiglenes jogosítványt](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

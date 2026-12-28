@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment charger des contacts à partir de fichiers MSG avec Aspose.Email pour .NET
 
 ## Introduction
@@ -141,11 +136,3 @@ Prêt à optimiser les fonctionnalités de votre application ? Essayez cette so
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
 
 En suivant ce guide complet, vous serez parfaitement équipé pour intégrer Aspose.Email pour .NET à vos applications et exploiter pleinement ses fonctionnalités. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

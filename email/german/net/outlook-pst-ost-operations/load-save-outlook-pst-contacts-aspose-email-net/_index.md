@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So laden und speichern Sie Outlook-PST-Kontakte mit Aspose.Email für .NET
 
 ## Einführung
@@ -193,11 +188,3 @@ Sind Sie bereit, Ihre neu erworbenen Fähigkeiten in die Praxis umzusetzen? Expe
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
 
 Dieses Tutorial dient Ihnen als Einstieg in die effiziente E-Mail-Kontaktverwaltung mit Aspose.Email für .NET. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

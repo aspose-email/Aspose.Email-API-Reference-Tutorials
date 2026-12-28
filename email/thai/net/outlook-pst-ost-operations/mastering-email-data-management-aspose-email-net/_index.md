@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การจัดการข้อมูลอีเมลอย่างมีประสิทธิภาพ: การโหลดและแยกไฟล์ OLM ด้วย Aspose.Email .NET
 
 ## การแนะนำ
@@ -177,11 +172,3 @@ foreach (OlmFolder folder in storage.FolderHierarchy)
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 การใช้ประโยชน์จาก Aspose.Email สำหรับ .NET ช่วยให้คุณปรับปรุงเวิร์กโฟลว์การจัดการข้อมูลอีเมลได้อย่างง่ายดาย ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

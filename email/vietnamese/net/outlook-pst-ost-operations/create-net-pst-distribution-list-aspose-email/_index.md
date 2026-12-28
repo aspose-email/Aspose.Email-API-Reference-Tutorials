@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo danh sách phân phối .NET PST bằng Aspose.Email: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -150,11 +145,3 @@ A: Đảm bảo hệ thống của bạn đáp ứng các yêu cầu về phiên
 - **Ủng hộ**: Ghé thăm [Diễn đàn Aspose](https://forum.aspose.com/c/email/10) để được trợ giúp thêm.
 
 Với hướng dẫn này, bạn sẽ được trang bị đầy đủ để triển khai danh sách phân phối PST bằng Aspose.Email cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

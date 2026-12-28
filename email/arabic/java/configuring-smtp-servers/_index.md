@@ -67,10 +67,6 @@ url: /ar/java/configuring-smtp-servers/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # كيفية إرسال بريد إلكتروني java مع إعداد خادم SMTP لـ Aspose.Email
 
 إرسال البريد الإلكتروني من تطبيق Java كان يتطلب التعامل مع المقابس منخفضة المستوى، كتابة كود مصادقة مخصص، والكثير من التجربة والخطأ. **Aspose.Email for Java** يزيل هذه العوائق. في هذا الدرس ستتعلم **how to send email java** عن طريق تكوين خادم SMTP، تمكين TLS/STARTTLS، وتطبيق أفضل ممارسات البريد الجماعي. سواءً كنت تبني تنبيهات معاملاتية، حملات نشرات إخبارية، أو إشعارات مراقبة النظام، فإن تكوين SMTP المتين هو أساس التسليم الموثوق.
@@ -174,17 +170,8 @@ A: لا تفرض المكتبة حدًا داخليًا للحجم؛ يجب عل
 **Tested With:** Aspose.Email for Java 24.12  
 **Author:** Aspose  
 
-
 ## دروس ذات صلة
 
 - [إرسال بريد Java - اختيار خادم SMTP المناسب مع Aspose.Email](/email/java/configuring-smtp-servers/choosing-the-right-smtp-server/)
 - [كيفية إعداد عميل SMTP مع Aspose.Email for Java: دليل خطوة بخطوة](/email/java/smtp-client-operations/aspose-email-java-smtp-client-setup/)
 - [إتقان Aspose.Email Java: تعيين رؤوس بريد مخصصة وإرسال رسائل باستخدام SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

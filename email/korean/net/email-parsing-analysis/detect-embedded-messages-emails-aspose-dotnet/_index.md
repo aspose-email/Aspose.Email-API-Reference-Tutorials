@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 이메일에 포함된 메시지를 감지하는 방법
 
 ## 소개
@@ -166,11 +161,3 @@ foreach (var attachment in mailMsg.Attachments)
 - **무료 체험**: [무료 체험판으로 시작하세요](https://releases.aspose.com/email/net/)
 - **임시 면허**: [여기서 요청하세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다**: [포럼을 방문하세요](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

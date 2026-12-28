@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างรายการบันทึก MAPI พร้อมไฟล์แนบใน C# โดยใช้ Aspose.Email .NET
 
 ## การแนะนำ
@@ -145,11 +140,3 @@ journal.Save(outputDirectory + "\\AddAttachmentsToMapiJournal_out.msg");
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 การเรียนรู้ Aspose.Email .NET จะช่วยให้คุณจัดการเวิร์กโฟลว์ที่เกี่ยวข้องกับอีเมลได้อย่างมีประสิทธิภาพด้วยระบบอัตโนมัติและการจัดระเบียบขั้นสูง ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

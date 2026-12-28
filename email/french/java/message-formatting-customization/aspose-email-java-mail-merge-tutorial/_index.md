@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser le publipostage en Java : créer des e-mails personnalisés avec Aspose.Email
 
 ## Introduction
@@ -225,11 +220,3 @@ En suivant ce tutoriel, vous avez appris à configurer Aspose.Email pour Java et
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
 
 Passez à l’étape suivante et commencez à mettre en œuvre des solutions de messagerie personnalisées avec Aspose.Email pour Java dès aujourd’hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 连接 Exchange Web 服务：综合指南
 
 ## 介绍
@@ -194,11 +189,3 @@ Aspose.Email for .NET 功能多样。以下是一些实际用例：
    - 利用批处理和异步操作。
 3. **我可以连接到不同版本的 Exchange Server 吗？**
    - 是的，Aspose.Email 通过 EWS 支持各种 Exchange 服务器版本。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

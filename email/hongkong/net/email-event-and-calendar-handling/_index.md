@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 高效率的電子郵件事件和日曆處理
-
 
 ## 介紹
 
@@ -40,11 +33,3 @@ Aspose.Email for .NET 教學課程「電子郵件事件與行事曆處理」為�
 學習如何使用 Aspose.Email for .NET 在 C# 中建立預約請求電子郵件草稿。增強業務溝通，提升效率。
 ### [使用 C# 修改 ICS 檔案中的 ProdID](./altering-prodid-in-ics-files-with-csharp/)
 學習如何使用 C# 和 Aspose.Email for .NET 修改 ICS 檔案中的 ProdID。逐步指南和代碼。確保資料完整性和相容性。 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

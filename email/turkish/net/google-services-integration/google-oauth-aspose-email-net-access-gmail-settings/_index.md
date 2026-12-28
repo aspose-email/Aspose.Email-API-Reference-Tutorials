@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET'te Google OAuth'u Uygulama: Aspose.Email'i Kullanarak Gmail Ayarlarına Güvenli Şekilde Erişim
 
 ## giriiş
@@ -180,11 +175,3 @@ Daha derinlere dalmak için ziyaret edin [Aspose Belgeleri](https://reference.as
    - Evet, ancak diğer e-posta sağlayıcıları için OAuth kimlik bilgilerini uygun şekilde yapılandırarak uyumluluğu sağlamanız gerekir.
 4. **.NET'te Google OAuth ile ilgili yaygın sorunlar nelerdir?**
    - Yaygın sorunlar arasında yanlış istemci yapılandırması ve belirteç son kullanma tarihi yönetimi yer alır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

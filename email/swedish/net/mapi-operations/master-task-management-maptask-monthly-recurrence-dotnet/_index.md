@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra uppgiftshantering i .NET: Skapa MapiTask med månatlig återkommande användning av Aspose.Email
 
 ## Introduktion
@@ -187,11 +182,3 @@ Genom att följa den här handledningen har du lärt dig hur du använder Aspose
 - [Aspose Supportforum](https://forum.aspose.com/c/email/10)
 
 Genom att integrera Aspose.Email för .NET i ditt projekt kan du effektivisera uppgiftshanteringsprocesser. Testa att implementera dessa funktioner idag för att se fördelarna på nära håll!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

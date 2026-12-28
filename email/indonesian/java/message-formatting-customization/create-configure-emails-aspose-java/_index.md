@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat dan Mengonfigurasi Pesan Email Menggunakan Aspose.Email untuk Java
 
 ## Perkenalan
@@ -174,11 +169,3 @@ Jelajahi lebih lanjut dengan tautan berikut:
 - **Mendukung**: [Forum Email Aspose](https://forum.aspose.com/c/email/10)
 
 Kami harap tutorial ini bermanfaat. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

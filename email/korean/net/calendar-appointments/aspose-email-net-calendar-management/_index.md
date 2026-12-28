@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용한 마스터 캘린더 관리: EWS를 사용하여 캘린더 연결, 위임 및 공유
 
 ## 소개
@@ -197,11 +192,3 @@ A: EML, MSG, PST 등 다양한 형식을 지원합니다. 캘린더 초대장에
 - **지원 포럼**: [Aspose 포럼](https://forum.aspose.com/c/email/10)
 
 지금 Aspose.Email .NET으로 캘린더 관리를 간소화하는 여정을 시작하세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

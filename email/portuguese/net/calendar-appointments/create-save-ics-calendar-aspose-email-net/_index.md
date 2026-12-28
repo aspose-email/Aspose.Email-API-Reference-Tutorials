@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como criar e salvar itens de calendário como arquivos ICS usando Aspose.Email para .NET
 
 ## Introdução
@@ -161,11 +156,3 @@ Neste tutorial, você aprendeu a criar e salvar compromissos de calendário usan
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Esperamos que este guia ajude você a aprimorar seu gerenciamento de calendário com o Aspose.Email para .NET. Experimente implementar estas etapas e explore todo o potencial da biblioteca!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

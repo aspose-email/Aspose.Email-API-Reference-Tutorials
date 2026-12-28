@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail létrehozás és konvertálás elsajátítása az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -124,11 +119,3 @@ Az Aspose.Email képességeinek további felfedezéséhez érdemes áttanulmány
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Reméljük, hogy ez az útmutató hasznosnak bizonyult, és hogy az Aspose.Email for .NET nélkülözhetetlen eszköz lesz a fejlesztői eszköztáradban. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

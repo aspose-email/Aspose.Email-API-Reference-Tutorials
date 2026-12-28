@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile MAPI Görev Hatırlatıcılarında Ustalaşma: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -139,11 +134,3 @@ Daha fazla bilgi ve kaynak için şu adresi ziyaret edin:
 - **Destek**: [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET ile görev yönetiminizi geliştirme yolculuğunuza bugün başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

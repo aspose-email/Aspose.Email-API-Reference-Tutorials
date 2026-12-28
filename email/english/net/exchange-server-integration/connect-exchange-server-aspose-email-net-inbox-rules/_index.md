@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automate Email Management: Connect to Exchange Server with Aspose.Email for .NET
 
 **Automate email tasks seamlessly on your Exchange server using Aspose.Email for .NET and create inbox rules to enhance productivity.**
@@ -176,11 +171,3 @@ Explore further by customizing rules based on more complex conditions or integra
 - [Support Forum](https://forum.aspose.com/c/email/10)
 
 Leveraging Aspose.Email for .NET can transform how you manage your Exchange server, making it a powerful tool in your development arsenal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET for Exchange Server Entegrasyonu'nda Posta Bağlantısı ve Alma İpuçları Kılavuzu
 
 Kurumsal e-postaları etkin bir şekilde yönetmek işletmeler için hayati önem taşır. Bir Exchange sunucusuna bağlanmak ve e-posta ipuçlarını almak için Aspose.Email .NET kullanmak e-posta sisteminizin verimliliğini önemli ölçüde artırabilir. Bu eğitim, e-posta bildirimlerini nasıl ele aldığınızı geliştirerek sizi süreçte yönlendirecektir.
@@ -191,11 +186,3 @@ Bir Exchange Server'a bağlanmak ve Aspose.Email .NET kullanarak posta ipuçlar�
 4. **Aspose.Email for .NET paketimi nasıl güncelleyebilirim?**
    - Kütüphanenin en son sürümünü almak için NuGet Paket Yöneticisi'ni veya CLI komutlarını kullanın.
 5. **N'de posta ipuçlarını kullanmanın bir yolu var mı?
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

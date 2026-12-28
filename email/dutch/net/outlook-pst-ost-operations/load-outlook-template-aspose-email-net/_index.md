@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial: Een Outlook-sjabloonbestand laden in .NET met behulp van Aspose.Email
 
 ## Invoering
@@ -148,11 +143,3 @@ Ontdek de verdere functies van Aspose.Email voor .NET om de mogelijkheden van uw
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Met deze kennis bent u nu in staat om Outlook-sjablonen efficiënt te laden en beheren in uw .NET-toepassingen met Aspose.Email. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Aspose.Email för .NET: Konfigurera e-postegenskaper enkelt
 
 ## Introduktion
@@ -213,11 +208,3 @@ Du kan ställa in e-postmeddelandets prioritet genom att tilldela `MailPriority.
 
 ### Kan jag konfigurera leveransmeddelanden för e-postmeddelanden?
 Ja, du kan aktivera alternativ för leveransaviseringar som `OnSuccess` och `OnError` med hjälp av `DeliveryNotificationOptions` egendom.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

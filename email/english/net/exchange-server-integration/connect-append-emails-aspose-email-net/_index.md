@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Connect and Append Emails with Aspose.Email for .NET
 
 ## Introduction
@@ -194,11 +189,3 @@ To continue exploring Aspose.Email's features, consider delving into additional 
 - [Support Forum](https://forum.aspose.com/c/email/10)
 
 Explore these resources to deepen your understanding and maximize the potential of Aspose.Email in your .NET applications.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

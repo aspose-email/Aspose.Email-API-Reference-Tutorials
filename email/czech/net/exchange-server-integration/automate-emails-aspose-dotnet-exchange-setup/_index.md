@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizace správy e-mailů v .NET: Průvodce integrací Aspose.Email pro Exchange Server
 
 ## Zavedení
@@ -167,11 +162,3 @@ A5: Bezplatná verze může mít omezení použití; podrobné informace nalezne
 - **Fórum podpory:** [Podpora e-mailem od Aspose](https://forum.aspose.com/c/email/10)
 
 S těmito zdroji a nově nabytými dovednostmi jste dobře vybaveni k využití síly Aspose.Email pro .NET. Přeji vám šťastné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

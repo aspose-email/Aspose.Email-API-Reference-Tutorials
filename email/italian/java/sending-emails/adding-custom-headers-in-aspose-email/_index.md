@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aggiunta di intestazioni personalizzate in Aspose.Email
-
 
 ## Introduzione
 
@@ -123,7 +116,6 @@ public class AddCustomHeadersExample {
 
 In questa guida, hai imparato come aggiungere intestazioni personalizzate a un'email utilizzando Aspose.Email per Java. Puoi personalizzare i tuoi messaggi email con diverse intestazioni per soddisfare le tue esigenze specifiche.
 
-
 ## FAQ (Domande frequenti)
 
 ### Cosa sono le intestazioni personalizzate nei messaggi di posta elettronica?
@@ -140,11 +132,3 @@ In questa guida, hai imparato come aggiungere intestazioni personalizzate a un'e
 
 ### Come posso estrarre le intestazioni personalizzate dalle email ricevute?
    Puoi usare il `getHeaders` metodo sull'email ricevuta `MailMessage` oggetto per recuperare ed elaborare intestazioni personalizzate.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

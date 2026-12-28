@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email の EWS クライアントを使用して .NET でパブリック フォルダーを一覧表示する方法
 
 ## 導入
@@ -175,11 +170,3 @@ Aspose.Email の EWS クライアントを使用して .NET 環境内のすべ�
 - [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET を使用してパブリック フォルダーを簡単に管理し、今すぐ生産性を向上しましょう。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyiapkan Proxy HTTP untuk SMTP di .NET menggunakan Aspose.Email
 ## Perkenalan
 Mengirim email secara terprogram sangat penting bagi bisnis dan pengembang, terutama saat pembatasan jaringan mengharuskan penggunaan proxy. Panduan ini akan memandu Anda menyiapkan proxy HTTP dengan pustaka Aspose.Email di aplikasi .NET Anda, memastikan komunikasi email lancar bahkan di balik jaringan yang terbatas.
@@ -148,11 +143,3 @@ Untuk lebih meningkatkan keterampilan Anda, pertimbangkan untuk menjelajahi fitu
 - [Uji Coba Gratis](https://releases.aspose.com/email/net/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Dukungan Komunitas](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

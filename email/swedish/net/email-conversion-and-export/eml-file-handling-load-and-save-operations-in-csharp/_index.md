@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # EML-filhantering - Ladda och spara operationer i C#
-
 
 ## Introduktion till EML-filer
 
@@ -158,11 +151,3 @@ Ja, Aspose.Email låter dig ladda flera EML-filer i omgångar, vilket gör det e
 ### Är Aspose.Email lämpligt för kommersiella projekt?
 
 Ja, Aspose.Email är ett mångsidigt bibliotek som passar både personliga och kommersiella projekt och erbjuder kraftfulla funktioner för e-posthantering.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

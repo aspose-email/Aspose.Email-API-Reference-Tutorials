@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # .NET के लिए Aspose.Email के साथ मास्टर ईमेल अनुलग्नक हैंडलिंग
 
 ## परिचय
@@ -54,12 +48,3 @@ C# और Aspose.Email for .NET का उपयोग करके MSG फ़�
 .NET के लिए Aspose.Email का उपयोग करके एम्बेडेड MSG प्रारूप को संरक्षित करने का तरीका जानें। स्रोत कोड के साथ चरण-दर-चरण मार्गदर्शिका।
 ### [संदेश पढ़ते समय TNEF अनुलग्नकों को संरक्षित करना - C# दृष्टिकोण](./preserving-tnef-attachments-when-reading-messages-csharp-approach/)
 स्रोत कोड के साथ इस चरण-दर-चरण मार्गदर्शिका में .NET के लिए Aspose.Email का उपयोग करके TNEF अनुलग्नकों को संरक्षित करने का तरीका जानें।
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

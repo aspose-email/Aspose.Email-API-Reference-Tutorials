@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποιήστε τη διαχείριση επαφών Exchange με το Aspose.Email για .NET
 
 ## Πώς να διαγράψετε και να διαχειριστείτε επαφές Exchange χρησιμοποιώντας το Aspose.Email για .NET
@@ -190,11 +185,3 @@ A5: Χρησιμοποιήστε τα API του Aspose.Email για την εξ
 - **Αγορά**: [Αγοράστε το Aspose Email](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή**: [Δωρεάν δοκιμές ηλεκτρονικού ταχυδρομείου Aspose](https://releases.aspose.com/email/net/)
 - **Προσωρινή Άδεια**: [Αποκτήστε Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

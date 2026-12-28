@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة قوائم التوزيع الخاصة بـ Exchange بكفاءة باستخدام Aspose.Email لـ Java
 
 في عالم الأعمال سريع الخطى اليوم، تُعدّ إدارة الاتصالات بكفاءة أمرًا أساسيًا لتعزيز الإنتاجية والتعاون. غالبًا ما تواجه المؤسسات تحديات في التعامل مع قوائم توزيع البريد الإلكتروني على خوادم Microsoft Exchange. مع Aspose.Email لـ Java، يمكنك تبسيط عملية إنشاء قوائم التوزيع الخاصة، وجلبها، وتعديلها، وحذفها، مما يُحسّن سير عمل مؤسستك.
@@ -181,11 +176,3 @@ client.deleteDistributionList(distributionLists[0], true);
 - **تنزيل المكتبة**:ابدأ باستخدام Aspose.Email لـ Java من [هنا](https://releases.aspose.com/email/java/)
 - **شراء الترخيص**:فكر في شراء ترخيص للميزات الكاملة [هنا](https://purchase.aspose.com/buy)
 - **منتدى الدعم**:انضم إلى المجتمع واطرح الأسئلة على [منتدى أسبوزي](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

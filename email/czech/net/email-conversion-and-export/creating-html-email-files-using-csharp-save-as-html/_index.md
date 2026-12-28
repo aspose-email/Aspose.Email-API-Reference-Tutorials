@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vytváření HTML souborů e-mailů pomocí C# - Uložení jako HTML
-
 
 ## Úvod do vytváření HTML souborů e-mailů
 
@@ -121,11 +114,3 @@ Ano, Aspose.Email podporuje .NET Core, což vám umožňuje vytvářet multiplat
 ### Kde najdu další příklady a dokumentaci?
 
 Můžete si prohlédnout komplexní příklady a podrobnou dokumentaci k tématu [Dokumentace k Aspose.Email](https://reference.aspose.com/email/net) strana.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

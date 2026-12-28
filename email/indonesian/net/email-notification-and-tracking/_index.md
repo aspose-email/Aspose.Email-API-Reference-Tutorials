@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Tingkatkan Komunikasi dengan Notifikasi dan Pelacakan Email
-
 
 ## Perkenalan
 
@@ -35,11 +28,3 @@ Pelajari cara menerima pemberitahuan email dalam C# menggunakan Aspose.Email unt
 Pelajari cara menggunakan kode C# untuk meminta tanda terima email telah dibaca menggunakan Aspose.Email untuk .NET, yang meningkatkan pelacakan komunikasi.
 ### [Melacak Kemajuan Konversi Dokumen Email dengan Kode C#](./tracking-email-document-conversion-progress-with-csharp-code/)
 Pelajari cara menerapkan pemberitahuan dan pelacakan email menggunakan Aspose.Email untuk .NET. Panduan langkah demi langkah dengan contoh kode. Tingkatkan komunikasi email Anda hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

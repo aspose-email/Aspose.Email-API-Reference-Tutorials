@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan dan Mengelola Tugas MAPI Berulang di .NET dengan Aspose.Email
 
 ## Perkenalan
@@ -223,11 +218,3 @@ Anda kini telah menguasai pembuatan tugas MAPI dengan berbagai pola pengulangan 
 ### Langkah Berikutnya
 - Bereksperimenlah dengan konfigurasi pengulangan yang berbeda.
 - Jelajahi dokumentasi Aspose.Email yang luas untuk fitur yang lebih canggih.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

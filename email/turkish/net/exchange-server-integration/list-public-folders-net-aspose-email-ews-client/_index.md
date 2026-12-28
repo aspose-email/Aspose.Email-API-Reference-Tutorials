@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email'in EWS İstemcisini Kullanarak .NET'te Ortak Klasörler Nasıl Listelenir
 
 ## giriiş
@@ -175,11 +170,3 @@ Bu çözümleri uygulamaya hazır mısınız? Kodu sisteminizde deneyin ve Aspos
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET'i kullanarak ortak klasörlerinizi kolaylıkla yönetmeye başlayın ve üretkenliğinizi bugünden artırın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

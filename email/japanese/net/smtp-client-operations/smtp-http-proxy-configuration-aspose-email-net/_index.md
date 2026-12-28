@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用して .NET で SMTP 用の HTTP プロキシを設定する方法
 ## 導入
 プログラムによるメール送信は、企業や開発者にとって不可欠です。特にネットワーク制限によりプロキシの使用が必要な場合、その重要性は増します。このガイドでは、.NETアプリケーションでAspose.Emailライブラリを使用してHTTPプロキシを設定する方法を解説し、制限の厳しいネットワーク環境でもシームレスなメール通信を実現します。
@@ -148,11 +143,3 @@ mailMessage.Dispose();
 - [無料トライアル](https://releases.aspose.com/email/net/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
 - [コミュニティサポート](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

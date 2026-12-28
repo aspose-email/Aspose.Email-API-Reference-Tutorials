@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile PST Dosya Yönetiminde Ustalaşın
 ## Aspose.Email for .NET ile PST Dosyaları Nasıl Yüklenir ve İşlenir
 ### giriiş
@@ -164,11 +159,3 @@ Uzmanlığınızı daha da ileriye taşımak için Aspose.Email'in daha gelişmi
    - Yakalamak için istisna işlemeyi kullanın `FolderNotFoundException` ve bunu uygulamanız içerisinde zarif bir şekilde yönetin.
 4. **Aspose.Email'i kullanmak ücretsiz mi?**
    - Ücretsiz deneme imkânı sunuyor ancak uzun süreli veya ticari kullanım için lisans satın alınması gerekiyor.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

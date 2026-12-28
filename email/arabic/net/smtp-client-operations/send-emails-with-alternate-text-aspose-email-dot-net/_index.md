@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إرسال رسائل البريد الإلكتروني بنص بديل باستخدام Aspose.Email لـ .NET: دليل شامل
 
 ## مقدمة
@@ -201,11 +196,3 @@ class EmailClientConfigurationFeature
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
 
 الآن وقد أصبحتَ مُلِمًّا بالمعرفة، ابدأ بتجربة Aspose.Email لـ .NET لتحسين وظائف بريدك الإلكتروني. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

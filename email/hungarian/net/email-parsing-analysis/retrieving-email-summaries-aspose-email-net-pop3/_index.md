@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hatékony e-mail-összefoglaló lekérése az Aspose.Email használatával .NET és POP3 protokollokhoz
 
 ## Bevezetés
@@ -155,11 +150,3 @@ Megtanultad, hogyan kérhetsz le e-mail összefoglalókat az Aspose.Email POP3 k
 - [Ingyenes próbaverzió igénylése](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - [Aspose e-mail támogatási fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

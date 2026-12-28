@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan törölhetünk POP3 e-maileket index alapján az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -145,11 +140,3 @@ V5: Bár az Aspose.Email hatékony, vegye figyelembe a szerverkorlátozásokat, 
 - **Támogatási fórum**: [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
 
 Implementálja ezt a megoldást .NET projektjeiben, hogy hatékonyan kezelhesse e-mail fiókját, és felfedezhesse az Aspose.Email for .NET által kínált további lehetőségeket!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

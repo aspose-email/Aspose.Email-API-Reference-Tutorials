@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen von EWS-Abfragen mit UND/ODER-Logik mit Aspose.Email für .NET
 
 ## Einführung
@@ -177,11 +172,3 @@ Sie beherrschen nun die Verbindung zu EWS und die Erstellung komplexer Abfragen 
 - **Unterstützung**: [Aspose E-Mail-Forum](https://forum.aspose.com/c/email/10)
 
 Mit dieser Anleitung sind Sie bestens gerüstet, um die Leistungsfähigkeit von Aspose.Email für .NET in Ihren Projekten zu nutzen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

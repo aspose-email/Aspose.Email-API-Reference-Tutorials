@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用した Java での POP3 接続の習得: 総合ガイド
 
 ## 導入
@@ -166,11 +161,3 @@ Java 経由で POP3 サーバーに接続すると非常に便利になる実際
 - **無料トライアルと一時ライセンス:** [無料トライアルをお試しください](https://releases.aspose.com/email/java/) | [臨時免許申請](https://purchase.aspose.com/temporary-license/)
 
 このガイドは、Aspose.Email を使用して Java でメールサーバーを操作するための強固な基礎を提供することを目的としています。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

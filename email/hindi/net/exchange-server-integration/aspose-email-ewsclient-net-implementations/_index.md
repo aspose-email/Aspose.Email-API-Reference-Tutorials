@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange सर्वर एकीकरण के लिए .NET में EWSClient और प्रतिरूपण के साथ Aspose.Email को क्रियान्वित करना
 
 ## परिचय
@@ -197,11 +192,3 @@ catch (Exception ex)
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
 
 इस गाइड के साथ, आप अपनी परियोजनाओं में .NET के लिए Aspose.Email का लाभ उठाने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

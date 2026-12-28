@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak se připojit k serveru IMAP pomocí Aspose.Email pro .NET: Kompletní průvodce
 ## Zavedení
 Programová správa e-mailů může být náročný úkol, zejména při práci s připojením k serveru. Se správnými nástroji však můžete úlohy správy e-mailů zefektivnit a bezpečně zefektivnit. Tento tutoriál vás provede připojením k serveru IMAP pomocí výkonné knihovny Aspose.Email v .NET.
@@ -120,11 +115,3 @@ Další kroky by mohly zahrnovat hlubší ponoření se do zpracování e-mailů
 - **Dočasná licence**: [Získat dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [Fórum Aspose](https://forum.aspose.com/c/email/10)
 tímto komplexním průvodcem jste nyní vybaveni k implementaci připojení k serveru IMAP ve vašich .NET projektech pomocí Aspose.Email. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

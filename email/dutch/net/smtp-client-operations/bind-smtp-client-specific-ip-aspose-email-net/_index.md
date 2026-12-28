@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een Bind SMTP-client implementeren met een specifiek IP-adres met behulp van Aspose.Email voor .NET
 
 ## Invoering
@@ -160,11 +155,3 @@ In deze tutorial hebt u geleerd hoe u een SMTP-client met een specifiek IP-adres
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Door deze handleiding te volgen, kunt u met vertrouwen een bind SMTP-client met een specifiek IP-adres implementeren met Aspose.Email voor .NET in uw applicaties. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

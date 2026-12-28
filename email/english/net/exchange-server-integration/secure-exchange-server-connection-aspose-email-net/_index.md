@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Securely Connect to Exchange Server Using Aspose.Email for .NET
 
 In today's digital age, securing email communications is crucial, especially when connecting to an Exchange server. This tutorial guides you through using the Aspose.Email library in a .NET environment to establish a secure connection via SSL encryption. By the end, you'll be able to access and manage emails securely.
@@ -65,11 +60,3 @@ using Aspose.Email.Clients.Imap;
 // Initialize ImapClient with server credentials
 ImapClient imapClient = new ImapClient("server\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

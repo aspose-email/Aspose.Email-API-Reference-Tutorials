@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hinzufügen benutzerdefinierter Header in Aspose.Email
-
 
 ## Einführung
 
@@ -123,7 +116,6 @@ public class AddCustomHeadersExample {
 
 In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Email für Java benutzerdefinierte Header zu einer E-Mail hinzufügen. Sie können Ihre E-Mail-Nachrichten mit verschiedenen Headern an Ihre spezifischen Anforderungen anpassen.
 
-
 ## FAQs (Häufig gestellte Fragen)
 
 ### Was sind benutzerdefinierte Kopfzeilen in E-Mail-Nachrichten?
@@ -140,11 +132,3 @@ In dieser Anleitung haben Sie gelernt, wie Sie mit Aspose.Email für Java benutz
 
 ### Wie kann ich benutzerdefinierte Header aus empfangenen E-Mails extrahieren?
    Sie können die `getHeaders` Methode auf den empfangenen E-Mails `MailMessage` Objekt zum Abrufen und Verarbeiten benutzerdefinierter Header.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

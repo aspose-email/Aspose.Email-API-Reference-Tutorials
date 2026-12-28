@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SMTP-e-mail doorsturen met Aspose.Email voor Java: een uitgebreide handleiding
 
 In het digitale tijdperk is programmatisch e-mailbeheer essentieel voor ontwikkelaars die werken aan bedrijfs- of klantcommunicatiesystemen. Deze handleiding biedt een gedetailleerde handleiding voor het instellen van een SMTP-client met Aspose.Email voor Java om e-mails efficiënt door te sturen zonder `MailMessage`Laten we eens kijken hoe deze krachtige tool aan uw behoeften op het gebied van e-mailautomatisering kan voldoen.
@@ -128,11 +123,3 @@ try {
     // Stuur de e-mail door met behulp van het SmtpClient-exemplaar en de ontvangersverzameling.
     client.forward("Sender@domain.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

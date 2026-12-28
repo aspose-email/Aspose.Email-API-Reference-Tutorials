@@ -15,12 +15,6 @@ url: /cs/java/customizing-email-headers/enriching-email-metadata-through-headers
 weight: 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Obohacení metadat e‑mailu pomocí hlaviček s Aspose.Email
 
 ## Úvod do obohacení metadat e‑mailu pomocí hlaviček s Aspose.Email
@@ -122,11 +116,3 @@ Naučením **jak přidat hlavičku** pomocí Aspose.Email pro Java odemknete vý
 **Poslední aktualizace:** 2026-04-02  
 **Testováno s:** Aspose.Email for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

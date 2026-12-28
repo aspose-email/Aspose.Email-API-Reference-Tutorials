@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách lấy tin nhắn từ dịch vụ web Exchange bằng Aspose.Email .NET
 
 ## Giới thiệu
@@ -201,11 +196,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách kết nối h
 - **Diễn đàn hỗ trợ:** [Hỗ trợ Email Aspose](https://forum.aspose.com/c/email/10)
 
 Bằng cách làm theo hướng dẫn này, giờ đây bạn sẽ được trang bị để triển khai giải pháp mạnh mẽ để lấy tin nhắn từ máy chủ Exchange bằng Aspose.Email trong .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

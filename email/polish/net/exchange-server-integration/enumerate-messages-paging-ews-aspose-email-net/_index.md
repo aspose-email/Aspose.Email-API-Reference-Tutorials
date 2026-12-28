@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektywne zarządzanie pocztą e-mail: enumeracja wiadomości z funkcją stronicowania w systemie EWS przy użyciu Aspose.Email dla platformy .NET
 
 ## Wstęp
@@ -147,11 +142,3 @@ Zaktualizuj swój `IEWSClient` wystąpienie z nowym adresem URL w celu utrzymani
 - **Wsparcie**:Odwiedź [Forum Aspose dla poczty e-mail](https://forum.aspose.com/c/email/10)
 
 Rozpocznij przygodę z zarządzaniem pocztą e-mail dzięki Aspose.Email for .NET i zmień sposób obsługi dużych zestawów danych w swoich aplikacjach.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

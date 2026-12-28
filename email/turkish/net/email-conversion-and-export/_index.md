@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-posta Dönüşümünü ve İhracatını Keşfetme
-
 
 ## giriiş
 
@@ -47,11 +40,3 @@ Aspose.Email for .NET kullanarak C# dilinde taslak e-posta işlemeyi nasıl uygu
 C# ve Aspose.Email for .NET kullanarak HTML e-posta dosyalarının nasıl oluşturulacağını öğrenin. Sorunsuz e-posta özelleştirmesi için kaynak kodlu adım adım kılavuz.
 ### [Mesajlardan OFT Dosyaları Oluşturma - C# Eğitimi](./generating-oft-files-from-messages-csharp-tutorial/)
 Aspose.Email for .NET kullanarak mesajlardan OFT dosyalarının nasıl oluşturulacağını öğrenin. Verimli e-posta şablonu oluşturma için kaynak kodlu adım adım kılavuz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

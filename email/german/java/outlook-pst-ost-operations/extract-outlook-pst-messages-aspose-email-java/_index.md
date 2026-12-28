@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So extrahieren Sie Outlook-PST-Nachrichten mit Aspose.Email für Java: Eine vollständige Anleitung
 
 ## Einführung
@@ -180,11 +175,3 @@ A: Sie haben die Wahl zwischen einer kostenlosen Testlizenz, einer temporären L
 - **Dokumentation**: [Referenzhandbuch](https://reference.aspose.com/email/java/)
 - **Herunterladen**: [Neuerscheinungen](https://releases.aspose.com/email/java/)
 - **Kaufen**: [Jetzt kaufen](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

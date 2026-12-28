@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và quản lý danh bạ MAPI bằng Aspose.Email cho .NET: Hướng dẫn từng bước
 
 ## Giới thiệu
@@ -167,11 +162,3 @@ Hãy thoải mái khám phá thêm và triển khai các giải pháp này vào 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Tận dụng các nguồn tài nguyên này để hiểu sâu hơn và nâng cao việc triển khai Aspose.Email cho .NET trong việc quản lý danh bạ MAPI. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

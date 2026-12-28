@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET'te Aspose.Email Kullanarak Programatik Olarak E-posta Gönderme: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -99,11 +94,3 @@ private static SmtpClient GetSmtpClient()
     // Gmail'in SMTP sunucusunun ayrıntılarıyla başlatın
     SmtpClient client = new SmtpClient("smtp.gmail.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

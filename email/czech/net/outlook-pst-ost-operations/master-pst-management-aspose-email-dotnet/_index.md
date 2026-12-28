@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí správy PST souborů: Přesouvání podsložek a zpráv v Outlooku pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -217,11 +212,3 @@ Zvládnutí přesunu podsložek a zpráv v rámci souborů PST aplikace Outlook 
 
 **Q1: Jaká je hlavní výhoda používání Aspose.Email pro .NET?**
 A1: Poskytuje robustní funkce pro programovou správu e-mailových dat a nabízí flexibilitu a efektivitu při práci se soubory PST aplikace Outlook.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 设置 SMTP 客户端：分步指南
 
 在当今的数字环境中，以编程方式发送电子邮件的能力对于客户通知和自动报告系统等各种应用至关重要。本指南将指导您如何使用 Aspose.Email for Java 简化可靠且安全的电子邮件客户端的设置。
@@ -196,11 +191,3 @@ client.noop();
 - **免费试用**：从这里开始您的免费试用： [Aspose 免费试用](https://releases.aspose.com/email/java/)
 - **临时执照**：申请临时许可证 [Aspose临时许可证](https://purchase.aspose.com/temporary-license/)
 - **支持论坛**：参与讨论 [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

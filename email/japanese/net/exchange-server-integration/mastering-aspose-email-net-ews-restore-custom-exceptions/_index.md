@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET をマスター: カスタム例外を使用した EWS 復元の実装
 
 ## 導入
@@ -198,11 +193,3 @@ Aspose.Email for .NET を使用する場合:
    - NuGet パッケージ マネージャーまたは .NET CLI を使用して、パッケージをプロジェクトに追加します。
 3. **Aspose.Email を古いバージョンの .NET Framework で使用できますか?**
    - はい。ただし、ライブラリのドキュメントをチェックして互換性を確認してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verbinding maken met en query's uitvoeren op een Exchange-server met Aspose.Email voor .NET
 
 Welkom bij onze uitgebreide handleiding over het verbinden met de Exchange Web Service (EWS) met Aspose.Email voor .NET. Deze tutorial is perfect voor ontwikkelaars die e-mailtaken willen automatiseren of systeembeheerders die de servermogelijkheden willen verbeteren.
@@ -184,11 +179,3 @@ Om uw reis met Aspose.Email voort te zetten, kunt u andere functies verkennen, z
 - [Tijdelijke licentie](https://purchase.aspose.com/temporary-license/)
 
 We hopen dat deze gids nuttig is geweest. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

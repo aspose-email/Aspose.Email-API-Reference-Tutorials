@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hinzufügen von E-Mail-Anhängen mit C#
-
 
 ## Einführung in E-Mail-Anhänge und Aspose.Email für .NET
 
@@ -100,11 +93,3 @@ Absolut! Sie können verschiedene Eigenschaften der MailMessage-Klasse wie Text,
 ### Gibt es eine kostenlose Testversion von Aspose.Email für .NET?
 
 Ja, Sie können eine kostenlose Testversion von Aspose.Email für .NET herunterladen, um die Funktionen zu erkunden, bevor Sie einen Kauf tätigen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail fájlformátumok észlelése az Aspose.Email for .NET segítségével
 
 ## Bevezetés
@@ -178,11 +173,3 @@ V5: Igen, támogatja a .NET Core-t és más kompatibilis környezeteket, így so
 - **Ingyenes próbaverzió**: [Próbálja ki az Aspose.Emailt ingyen](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Látogassa meg az Aspose fórumot](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

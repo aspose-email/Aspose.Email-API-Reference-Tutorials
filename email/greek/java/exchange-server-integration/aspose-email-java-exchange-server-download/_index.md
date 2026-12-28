@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να κατεβάσετε email από τον Exchange Server χρησιμοποιώντας το Aspose.Email Java
 
 ## Εισαγωγή
@@ -177,11 +172,3 @@ void createDirectory(String directoryName) {
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
 
 Εφαρμόστε αυτήν τη λύση σήμερα και βελτιστοποιήστε εύκολα τη ροή εργασίας διαχείρισης email σας!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

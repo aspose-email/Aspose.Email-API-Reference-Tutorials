@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo implementar una copia de seguridad IMAP con Aspose.Email para .NET: Guía para desarrolladores
 
 ## Introducción
@@ -218,11 +213,3 @@ Siguiendo esta guía, ha aprendido a conectarse a un servidor IMAP y a realizar 
 - **Foro de soporte:** [Soporte por correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
 
 ¡Comience hoy mismo a implementar estas potentes capacidades de gestión de correo electrónico en sus aplicaciones .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

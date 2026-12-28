@@ -85,10 +85,6 @@ url: /ko/java/attachments-handling/aspose-email-java-eml-tnef-handling/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email을 사용하여 EML에서 TNEF가 포함된 Outlook 이메일 보관
 
 ## 소개
@@ -367,10 +363,3 @@ A: 예, `PreserveTnefAttachments`로 저장하면 Outlook은 TNEF 부분을 읽�
 - [Aspose.Email for Java를 사용한 EML 파일에서 TNEF 첨부 파일 보존 – 종합 가이드](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
 - [msg를 eml로 변환 java – Aspose.Email TNEF 첨부 파일 가이드](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
 - [eml 파일 java 읽기 및 Aspose.Email으로 첨부 파일 검사](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

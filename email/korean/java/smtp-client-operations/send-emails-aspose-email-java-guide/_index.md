@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java를 사용한 이메일 전송에 대한 포괄적인 가이드
 
 오늘날의 디지털 세상에서 이메일 커뮤니케이션 자동화는 사용자 알림이나 뉴스레터와 같은 프로세스를 간소화하려는 기업에게 필수적입니다. Java 기반 Aspose.Email 라이브러리는 이러한 기능을 애플리케이션에 간편하게 통합할 수 있도록 지원합니다. 이 종합 가이드에서는 SMTP를 사용하여 이메일을 전송하기 위해 Java용 Aspose.Email을 설정하고 구성하는 방법을 안내합니다.
@@ -159,11 +154,3 @@ try {
 - [무료 체험판](https://releases.aspose.com/email/java/)
 - [임시 면허 취득](https://purchase.aspose.com/temporary-license/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

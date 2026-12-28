@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man implementerar och hanterar återkommande MAPI-uppgifter i .NET med Aspose.Email
 
 ## Introduktion
@@ -223,11 +218,3 @@ Du har nu bemästrat skapandet av MAPI-uppgifter med olika återkommande mönste
 ### Nästa steg
 - Experimentera med olika återkommande konfigurationer.
 - Utforska Aspose.Emails omfattande dokumentation för mer avancerade funktioner.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

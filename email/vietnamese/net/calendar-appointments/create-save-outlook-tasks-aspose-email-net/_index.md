@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách tạo và lưu tác vụ Outlook bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -172,11 +167,3 @@ Trong hướng dẫn này, chúng tôi đã khám phá cách tạo và lưu các
 - **Ủng hộ:** [Diễn đàn Aspose](https://forum.aspose.com/c/email/10)
 
 Với những tài nguyên này, bạn đã sẵn sàng khai thác sức mạnh của Aspose.Email cho .NET trong quy trình quản lý tác vụ của mình!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

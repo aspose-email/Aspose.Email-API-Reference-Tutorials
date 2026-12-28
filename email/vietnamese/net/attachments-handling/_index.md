@@ -5,11 +5,6 @@
 "weight": 4
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hướng dẫn xử lý tệp đính kèm email cho Aspose.Email Java
 
 Hướng dẫn xử lý tệp đính kèm của chúng tôi cung cấp hướng dẫn chi tiết để làm việc với tệp đính kèm email trong Java. Thực hiện theo các hướng dẫn thực tế này để tìm hiểu cách thêm, trích xuất, xóa và lưu tệp đính kèm từ nhiều định dạng tin nhắn khác nhau, làm việc với tệp đính kèm nội tuyến và thông thường, xử lý các đối tượng nhúng và triển khai các hoạt động đính kèm nâng cao. Các hướng dẫn này bao gồm các ví dụ mã Java hoàn chỉnh cho các tình huống đính kèm phổ biến, giúp bạn xây dựng các ứng dụng có thể quản lý tệp đính kèm email hiệu quả.
@@ -93,11 +88,3 @@ Tìm hiểu cách bảo quản tệp đính kèm TNEF khi lưu email dưới d�
 - [Diễn đàn Aspose.Email](https://forum.aspose.com/c/email)
 - [Hỗ trợ miễn phí](https://forum.aspose.com/)
 - [Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

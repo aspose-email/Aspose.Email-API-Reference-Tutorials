@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email ile Java E-posta Biçimlendirmesinde Ustalaşma: Özel Metin ve HTML Seçenekleri
 
 ## giriiş
@@ -170,11 +165,3 @@ Daha ileri gitmeye hazır mısınız? Daha fazla bilgi ve destek için aşağıd
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kapsamlı kılavuzla, e-posta randevularınızı bir profesyonel gibi biçimlendirmek için Aspose.Email for Java'nın gücünden yararlanmaya hazırsınız!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

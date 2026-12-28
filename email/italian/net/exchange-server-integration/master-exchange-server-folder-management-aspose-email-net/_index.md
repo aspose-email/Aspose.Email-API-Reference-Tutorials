@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la gestione delle cartelle di Exchange Server con Aspose.Email per .NET
 
 Gestire efficacemente le cartelle in una casella di posta di Exchange Server è essenziale per una comunicazione email organizzata e una maggiore produttività. Questa guida completa vi mostrerà come utilizzare la libreria Aspose.Email per .NET per creare, gestire ed eliminare cartelle sul vostro server Exchange, sfruttandone le potenti funzionalità.
@@ -246,11 +241,3 @@ Per ottimizzare le prestazioni quando si utilizza Aspose.Email per .NET:
 - **Elaborazione batch:** Gestire le operazioni sulle cartelle in batch per ridurre il carico del server.
 - **Gestione degli errori:** Implementare una gestione efficace degli errori per problemi di rete e accessi non autorizzati.
 - **Gestione della memoria:** Smaltire tempestivamente gli oggetti inutilizzati per liberare risorse.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

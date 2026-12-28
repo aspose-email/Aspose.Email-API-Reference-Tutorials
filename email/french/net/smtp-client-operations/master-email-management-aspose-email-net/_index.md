@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtrisez la gestion des e-mails avec Aspose.Email .NET : guide complet d'utilisation d'ExchangeClient
 
 Dans le monde numérique actuel, en constante évolution, une gestion efficace des e-mails est essentielle à la productivité personnelle et à la réussite professionnelle. Ce guide vous explique comment filtrer efficacement vos e-mails grâce à la puissante fonctionnalité ExchangeClient d'Aspose.Email pour .NET.
@@ -196,11 +191,3 @@ En maîtrisant le client Exchange d'Aspose.Email, vous pouvez améliorer consid�
    - Oui, en utilisant des générateurs de requêtes comme `ExchangeQueryBuilder`, vous pouvez spécifier des types de contenu, y compris des notifications de livraison.
 5. **Que se passe-t-il si mon application plante lors de l’accès à des boîtes aux lettres volumineuses ?**
    - Assurez une gestion efficace de la mémoire et de la connexion comme indiqué dans la section Considérations sur les performances.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailautomatisering onder de knie krijgen met Aspose.Email voor Java: een uitgebreide tutorial over het verzenden van e-mails
 
 ## Invoering
@@ -187,11 +182,3 @@ Door u aan de best practices te houden, blijft uw applicatie responsief en effic
 
 ## Conclusie
 Je beheerst nu de basisprincipes van het versturen van e-mails met Aspose.Email voor Java. Met deze kennis kun je diverse taken automatiseren die te maken hebben met e-mailcommunicatie in je applicaties. Experimenteer verder door geavanceerde functies zoals bijlagen of integratie met andere services te verkennen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

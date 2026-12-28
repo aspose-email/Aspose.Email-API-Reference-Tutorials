@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Utwórz listę dystrybucyjną z Aspose.Email dla Java
 
 ## Wstęp
@@ -156,11 +151,3 @@ Powinieneś teraz wiedzieć, jak tworzyć i zapisywać listę dystrybucyjną za 
 - **Zakup**:Rozważ zakup pełnej licencji do użytku komercyjnego na [Strona zakupu Aspose](https://purchase.aspose.com/buy).
 - **Bezpłatna wersja próbna i licencja tymczasowa**:Wypróbuj bezpłatnie lub tymczasowo, korzystając z odpowiednich linków.
 - **Wsparcie**:Dołącz do społeczności i uzyskaj wsparcie w zakresie [Forum Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

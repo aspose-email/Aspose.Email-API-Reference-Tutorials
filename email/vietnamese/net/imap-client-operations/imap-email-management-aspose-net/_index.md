@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ quản lý email IMAP với Aspose.Email .NET: Kết nối và truy xuất thông tin hộp thư
 
 ## Giới thiệu
@@ -166,11 +161,3 @@ Sẵn sàng để tiến xa hơn? Hãy thử triển khai các giải pháp này
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Bằng cách khám phá các tài nguyên này, bạn có thể tìm hiểu sâu hơn về khả năng của Aspose.Email và tận dụng toàn bộ tiềm năng của nó trong các giải pháp quản lý email của bạn.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как получить возможности SMTP-сервера с помощью Aspose.Email для .NET: пошаговое руководство
 
 ## Введение
@@ -187,11 +182,3 @@ catch (Exception ex)
 - **Документация**: Изучите подробные руководства и справочники API на сайте [Документация Aspose.Email](https://reference.aspose.com/email/net/).
 - **Загрузить Aspose.Email для .NET**: Доступ к последней версии с [Страница релизов](https://releases.aspose.com/email/net/).
 - **Купить лицензию**: Получите лицензию через [Портал покупок Aspose](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

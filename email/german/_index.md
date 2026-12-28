@@ -54,10 +54,6 @@ url: /de/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Kalendertermin erstellen Aspose.Email für .NET & Java
 
 In diesem Tutorial werden Sie **Kalendertermin erstellen Aspose.Email**‑Objekte sowohl mit dem .NET‑ als auch dem Java‑SDK erstellen. Egal, ob Sie Besprechungseinladungen zu einem Unternehmens‑Workflow hinzufügen, Outlook‑ und Exchange‑Kalender synchronisieren oder einfach iCalendar‑(ICS‑)Dateien für nachgelagerte Systeme erzeugen müssen, dieser Leitfaden zeigt Ihnen jeden Schritt – vom Erstellen des Termin‑Objekts bis zum Senden per SMTP oder dem Speichern als Datei.
@@ -117,9 +113,8 @@ Die `Save`‑Methode von `MailMessage` schreibt die Nachricht in eine Datei im a
 
 ### Aspose.Email für .NET: umfassende API‑Tutorials zur E‑Mail‑Verarbeitung
 
-{{% alert color="primary" %}}
-Entdecken Sie die Leistungsfähigkeit von **Aspose.Email für .NET** mit unseren ausführlichen Tutorials. Diese Anleitungen bieten Schritt‑für‑Schritt‑Anweisungen und praktische C#‑Codebeispiele zur Entwicklung robuster E‑Mail‑Verwaltungslösungen. Lernen Sie, E‑Mails zu erstellen, zu senden, zu empfangen, zu konvertieren, zu analysieren und zu sichern, mit Exchange Server zu integrieren und verschiedene E‑Mail‑Formate wie PST, MSG und EML zu verarbeiten, wodurch Ihre .NET‑Anwendungen verbessert und e‑mail‑zentrierte Aufgaben optimiert werden.
-{{% /alert %}}
+> [!NOTE]
+> Entdecken Sie die Leistungsfähigkeit von **Aspose.Email für .NET** mit unseren ausführlichen Tutorials. Diese Anleitungen bieten Schritt‑für‑Schritt‑Anweisungen und praktische C#‑Codebeispiele zur Entwicklung robuster E‑Mail‑Verwaltungslösungen. Lernen Sie, E‑Mails zu erstellen, zu senden, zu empfangen, zu konvertieren, zu analysieren und zu sichern, mit Exchange Server zu integrieren und verschiedene E‑Mail‑Formate wie PST, MSG und EML zu verarbeiten, wodurch Ihre .NET‑Anwendungen verbessert und e‑mail‑zentrierte Aufgaben optimiert werden.
 
 - [Erste Schritte mit Aspose.Email für .NET](./net/getting-started/)
 - [Grundlegende E‑Mail‑Nachrichtenoperationen in .NET](./net/email-message-operations/)
@@ -145,9 +140,8 @@ Entdecken Sie die Leistungsfähigkeit von **Aspose.Email für .NET** mit unseren
 
 ### Aspose.Email für Java: leistungsstarke API‑Tutorials zur E‑Mail‑Verwaltung
 
-{{% alert color="primary" %}}
-Entfesseln Sie das volle Potenzial von **Aspose.Email für Java** mit unserer umfassenden Tutorial‑Bibliothek. Diese Anleitungen bieten praktische Java‑Codebeispiele und klare Erklärungen zum Aufbau leistungsstarker E‑Mail‑Verwaltungsanwendungen. Erkunden Sie Themen wie das Senden und Empfangen von E‑Mails, die Konfiguration von SMTP‑Servern, das Verarbeiten von Anhängen, das Sichern von Kommunikation und die Integration mit E‑Mail‑Diensten, wodurch Ihre Java‑Entwicklungsprojekte mit robuster E‑Mail‑Funktionalität ausgestattet werden.
-{{% /alert %}}
+> [!NOTE]
+> Entfesseln Sie das volle Potenzial von **Aspose.Email für Java** mit unserer umfassenden Tutorial‑Bibliothek. Diese Anleitungen bieten praktische Java‑Codebeispiele und klare Erklärungen zum Aufbau leistungsstarker E‑Mail‑Verwaltungsanwendungen. Erkunden Sie Themen wie das Senden und Empfangen von E‑Mails, die Konfiguration von SMTP‑Servern, das Verarbeiten von Anhängen, das Sichern von Kommunikation und die Integration mit E‑Mail‑Diensten, wodurch Ihre Java‑Entwicklungsprojekte mit robuster E‑Mail‑Funktionalität ausgestattet werden.
 
 - [Erste Schritte mit Aspose.Email für Java](./java/getting-started/)
 - [Grundlegende E‑Mail‑Nachrichtenoperationen in Java](./java/email-message-operations/)
@@ -202,10 +196,3 @@ A: Absolut. Verwenden Sie `MailMessage.Save("output.pdf", SaveOptions.CreateSave
 **Zuletzt aktualisiert:** 2026-12-12  
 **Getestet mit:** Aspose.Email 24.11 für .NET & Java  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

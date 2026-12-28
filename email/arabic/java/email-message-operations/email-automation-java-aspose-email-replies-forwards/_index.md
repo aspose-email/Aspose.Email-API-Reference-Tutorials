@@ -50,11 +50,6 @@ url: /ar/java/email-message-operations/email-automation-java-aspose-email-replie
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحليل ملف MSG Java – أتمتة البريد الإلكتروني باستخدام Aspose.Email
 
 ## المقدمة
@@ -277,12 +272,3 @@ forwardMsg.save(outputDir + "forward_out.msg");
 - [كيفية تحميل وتحليل ملفات Outlook MSG باستخدام Aspose.Email for Java: دليل شامل](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [استخراج المرفقات المضمنة Java – ملفات MSG مع Aspose.Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [أتمتة إنشاء Outlook MSG في Java باستخدام Aspose.Email: دليل كامل](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

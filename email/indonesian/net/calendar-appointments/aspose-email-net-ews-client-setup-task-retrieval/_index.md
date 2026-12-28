@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kuasai Manajemen Tugas dengan Aspose.Email untuk .NET
 ## Perkenalan
 Manajemen tugas yang efisien sangat penting dalam lingkungan kerja yang serba cepat saat ini, terutama saat berinteraksi dengan Microsoft Exchange Server. Tutorial ini menunjukkan cara mengotomatiskan pengambilan tugas menggunakan Aspose.Email untuk .NET dengan menyiapkan klien EWS dan mengambil tugas berdasarkan kriteria tertentu.
@@ -195,11 +190,3 @@ Cobalah menerapkan solusi ini dalam proyek Anda hari ini, dan lihat bagaimana me
 - [Unduh](https://releases.aspose.com/email/net/)
 - [Pembelian](https://purchase.aspose.com/buy)
 - [Uji Coba Gratis](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

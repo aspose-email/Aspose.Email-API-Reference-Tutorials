@@ -50,11 +50,6 @@ url: /zh/java/email-message-operations/email-automation-java-aspose-email-replie
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 解析 MSG 文件 Java – 使用 Aspose.Email 实现邮件自动化
 
 ## 介绍
@@ -283,12 +278,3 @@ A: 使用 `System.nanoTime()` 或类似 SLF4J 的日志框架将加载‑处理�
 - [如何使用 Aspose.Email for Java 加载和解析 Outlook MSG 文件：综合指南](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [使用 Aspose.Email 提取 Java – MSG 文件中的内联附件](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [使用 Aspose.Email 在 Java 中自动化 Outlook MSG 创建：完整指南](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phương pháp C# - Trích xuất các giá trị tiêu đề đã giải mã
-
 
 Trong hướng dẫn này, chúng tôi sẽ hướng dẫn bạn quy trình sử dụng Aspose.Email cho .NET để trích xuất các giá trị tiêu đề đã giải mã từ các tin nhắn email. Aspose.Email cho .NET là một thư viện mạnh mẽ giúp các nhà phát triển làm việc với nhiều khía cạnh khác nhau của tin nhắn email, bao gồm đọc và thao tác tiêu đề email.
 
@@ -85,11 +78,3 @@ Aspose.Email cho .NET là một thư viện thương mại. Bạn có thể khá
 ## Phần kết luận
 
 Trong hướng dẫn này, bạn đã học cách sử dụng Aspose.Email cho .NET để trích xuất các giá trị tiêu đề đã giải mã từ các tin nhắn email. Aspose.Email cho .NET cung cấp một bộ công cụ toàn diện giúp các nhà phát triển làm việc hiệu quả với các tin nhắn email, bao gồm cả việc xử lý tiêu đề.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

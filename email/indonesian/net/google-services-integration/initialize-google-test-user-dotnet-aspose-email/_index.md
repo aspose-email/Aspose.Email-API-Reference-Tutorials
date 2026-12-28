@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menginisialisasi Pengguna Uji Google di .NET Menggunakan Aspose.Email untuk Integrasi Email yang Lancar
 
 ## Perkenalan
@@ -200,11 +195,3 @@ Untuk penjelajahan lebih jauh, pertimbangkan untuk mempelajari lebih dalam fitur
 - Mendukung: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Mulailah perjalanan Anda dengan Aspose.Email untuk .NET hari ini dan buka kemungkinan baru dalam integrasi email!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

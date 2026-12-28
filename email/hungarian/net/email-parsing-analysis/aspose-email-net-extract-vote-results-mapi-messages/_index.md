@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Szavazati eredmények kinyerése MAPI üzenetekből az Aspose.Email for .NET használatával
 
 Szeretné leegyszerűsíteni a szavazási eredmények e-mail üzenetekből történő közvetlen beolvasásának folyamatát? A mai digitális kommunikációs környezetben a válaszok hatékony kezelése és elemzése forradalmi változást hozhat. Ez az átfogó útmutató végigvezeti Önt az Aspose.Email for .NET használatán, amellyel könnyedén kinyerheti a szavazási információkat a MAPI üzenetekből.
@@ -140,11 +135,3 @@ Következő lépésként érdemes lehet az Aspose.Email egyéb funkcióit is meg
 - **Ingyenes próbaverzió**: [Aspose Email ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - **Ideiglenes engedély**: [Ideiglenes engedély igénylése](https://purchase.aspose.com/temporary-license/)
 - **Támogatás**: [Aspose Közösségi Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách bảo toàn định dạng tin nhắn nhúng khi tải email trong .NET bằng Aspose.Email
 
 ## Giới thiệu
@@ -145,11 +140,3 @@ Sẵn sàng để tìm hiểu sâu hơn? Triển khai giải pháp này vào cá
 - **Dùng thử miễn phí**: Kiểm tra Aspose.Email với bản dùng thử miễn phí bằng cách tải xuống [đây](https://releases.aspose.com/email/net/).
 - **Giấy phép tạm thời**: Yêu cầu giấy phép tạm thời để khám phá tất cả các tính năng [đây](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**Đối với bất kỳ câu hỏi hoặc vấn đề nào, hãy truy cập [diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

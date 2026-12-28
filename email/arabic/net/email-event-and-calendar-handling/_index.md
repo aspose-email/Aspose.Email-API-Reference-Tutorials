@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # التعامل بكفاءة مع أحداث البريد الإلكتروني والتقويم
-
 
 ## مقدمة
 
@@ -40,11 +33,3 @@
 تعرّف على كيفية استخدام Aspose.Email لـ .NET لإنشاء مسودات رسائل طلب المواعيد باستخدام C#. حسّن تواصل الأعمال وكفاءتها.
 ### [تغيير ProdID في ملفات ICS باستخدام C#](./altering-prodid-in-ics-files-with-csharp/)
 تعلم كيفية تعديل معرف المنتج في ملفات ICS باستخدام C# وAspose.Email لـ .NET. دليل خطوة بخطوة مع الكود. تأكد من سلامة البيانات وتوافقها. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

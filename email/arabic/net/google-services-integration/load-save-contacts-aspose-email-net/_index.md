@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحميل جهات الاتصال وحفظها بكفاءة باستخدام Aspose.Email .NET
 
 ## مقدمة
@@ -159,11 +154,3 @@ contact.Save(outputDir + "/SavedContact.msg", ContactSaveFormat.Msg);
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 ابدأ باستكشاف الميزات القوية لـ Aspose.Email لـ .NET وشاهد كيف يمكنه تحويل عمليات إدارة جهات الاتصال الخاصة بك!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

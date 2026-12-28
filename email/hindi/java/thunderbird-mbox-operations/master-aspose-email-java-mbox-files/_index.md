@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MBOX फ़ाइलों के लिए Aspose.Email Java में महारत हासिल करें: अपने अनुप्रयोगों में कुशलतापूर्वक पढ़ें और लिखें
 
 ## परिचय
@@ -201,11 +196,3 @@ MBOX फ़ाइलों के साथ काम करते समय इ
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
 
 अपनी समझ को गहरा करने और Aspose.Email के साथ अपनी जावा ईमेल हैंडलिंग क्षमताओं को बढ़ाने के लिए इन संसाधनों का अन्वेषण करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

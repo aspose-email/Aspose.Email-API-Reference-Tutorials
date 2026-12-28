@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Σελιδοποίηση υποφακέλων Exchange με το Aspose.Email Java
 
 Η αποτελεσματική διαχείριση των email είναι ζωτικής σημασίας στο σημερινό γρήγορο επιχειρηματικό περιβάλλον. Αν θέλετε να βελτιστοποιήσετε τις ροές εργασίας του email σας και να βελτιώσετε την παραγωγικότητα πλοηγούμενοι απρόσκοπτα στους υποφακέλους του Exchange, αυτό το σεμινάριο... **Σελιδοποίηση υποφακέλων στο Exchange χρησιμοποιώντας το Aspose.Email για Java** θα είναι ο οδηγός σας.
@@ -169,11 +164,3 @@ public class PaginateSubFolders {
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
 
 Ξεκινήστε σήμερα κιόλας τη βελτίωση της διαχείρισης email σας με το Aspose.Email για Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # TNEF mellékletek megőrzése az Aspose.Email használatával .NET-hez: Teljes körű útmutató
 
 Kihívásokkal néz szembe a TNEF formátumú mellékletek integritásának megőrzése az e-mail konvertálás során? Sok fejlesztő küzd sérült vagy hiányos fájlokkal az elveszett eredeti határok miatt. Ez az útmutató bemutatja, hogyan használhatja az Aspose.Email for .NET-et ezen kulcsfontosságú melléklethatárok zökkenőmentes megőrzéséhez.
@@ -147,11 +142,3 @@ Készen állsz a gyakorlatba ültetni? Próbáld ki ezeket a megoldásokat, és 
 - **Támogatás**: [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
 
 Reméljük, hogy ez az útmutató segít hatékonyan kezelni a TNEF mellékleteket a .NET projektjeidben az Aspose.Email használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

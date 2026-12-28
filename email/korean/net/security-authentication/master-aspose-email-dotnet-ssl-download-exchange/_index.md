@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET 마스터링: SSL 인증서 유효성 검사 구현 및 Exchange Server에서 재귀적으로 메시지 다운로드
 
 ## 소개
@@ -209,11 +204,3 @@ Aspose.Email을 사용할 때 성능을 최적화하려면 다음 팁을 고려�
 
 ## 결론
 SSL 인증서 유효성 검사 처리를 구현하고 Exchange Server에서 메시지를 재귀적으로 다운로드함으로써 .NET 애플리케이션에서 안전한 연결과 효율적인 이메일 관리를 보장할 수 있습니다. 이러한 기술은 Microsoft Exchange 서버를 활용하는 조직의 운영을 간소화하고 데이터 보안을 강화합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como salvar e-mails de arquivos PST no MemoryStream no .NET usando Aspose.Email
 ## Introdução
 Extrair e-mails de arquivos PST sem salvá-los em disco pode agilizar significativamente o arquivamento e o processamento de dados. Este tutorial demonstra como usar o Aspose.Email para .NET para salvar mensagens diretamente em um arquivo PST. `MemoryStream`, aumentando a eficiência e a flexibilidade.
@@ -135,11 +130,3 @@ Você aprendeu como salvar e-mails de arquivos PST em `MemoryStream` usando Aspo
 - [Teste grátis](https://releases.aspose.com/email/net/)
 - [Solicitação de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

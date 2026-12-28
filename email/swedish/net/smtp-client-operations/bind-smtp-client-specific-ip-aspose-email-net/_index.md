@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man implementerar en bindande SMTP-klient med specifik IP-adress med Aspose.Email för .NET
 
 ## Introduktion
@@ -160,11 +155,3 @@ den här handledningen lärde du dig hur du konfigurerar en SMTP-klient med en s
 - [Aspose Supportforum](https://forum.aspose.com/c/email/10)
 
 Genom att följa den här guiden kan du tryggt implementera en bindande SMTP-klient med specifik IP-adress med hjälp av Aspose.Email för .NET i dina applikationer. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

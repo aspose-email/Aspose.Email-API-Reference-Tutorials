@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Email لـ Java: ربط طلبات EWS وتخصيصها
 
 في عالمنا الرقمي المتسارع، تُعدّ إدارة اتصالات البريد الإلكتروني بكفاءة أمرًا بالغ الأهمية للشركات والمطورين على حد سواء. يُقدّم Aspose.Email لـ Java حلاً فعّالاً لتبسيط التفاعلات مع خدمات Microsoft Exchange Web Services (EWS). سيرشدك هذا البرنامج التعليمي خلال عملية الاتصال بخدمات EWS باستخدام Aspose.Email لـ Java، وإضافة عناوين مخصصة لطلباتك، وسرد رسائل البريد الوارد - وهي مهارات أساسية لأي شخص يتطلع إلى تحسين قدراته في إدارة البريد الإلكتروني.
@@ -151,11 +146,3 @@ public class ListInboxMessages {
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 ابدأ رحلتك مع Aspose.Email لـ Java اليوم وأحدث ثورة في طريقة تعاملك مع عمليات البريد الإلكتروني!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

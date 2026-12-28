@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kiểm tra bảo vệ mật khẩu PST bằng Aspose.Email .NET
 
 ## Giới thiệu
@@ -144,11 +139,3 @@ Bạn đã học cách triển khai tính năng kiểm tra bảo vệ bằng m�
 - **Ủng hộ:** [Diễn đàn Aspose - Hỗ trợ qua email](https://forum.aspose.com/c/email/10)
 
 Hướng dẫn toàn diện này sẽ giúp bạn quản lý và bảo mật tệp PST hiệu quả bằng Aspose.Email cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

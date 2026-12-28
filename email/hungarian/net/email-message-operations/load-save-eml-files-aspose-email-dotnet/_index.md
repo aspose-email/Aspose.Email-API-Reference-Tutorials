@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # EML fájlok betöltésének és mentésének elsajátítása az Aspose.Email for .NET segítségével
 
 ## Bevezetés
@@ -32,7 +27,6 @@ Mielőtt elkezdenénk, győződjünk meg arról, hogy a következőkkel rendelke
 ### Szükséges könyvtárak, verziók és függőségek
 - **Aspose.Email .NET-hez**: Alapvető az e-mail műveletek kezeléséhez. Győződjön meg a projekt beállításainak való kompatibilitásról.
   
-
 ### Környezeti beállítási követelmények
 - .NET-tel (lehetőleg .NET Core vagy .NET Framework) beállított fejlesztői környezet.
 - C# alapismeretek és a fájl I/O műveletek ismerete.
@@ -130,11 +124,3 @@ Használat `MailMessage.Save` -vel `SaveOptions.DefaultEml` EML formátumba viss
 // A betöltött MailMessage visszamentése EML fájlba az alapértelmezett formátumban
 mailMessage.Save(outputDir + "/LoadAndSaveFileAsEML_out.eml\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET용 Aspose.Email 마스터하기: 이메일 속성을 손쉽게 구성하세요
 
 ## 소개
@@ -213,11 +208,3 @@ message.Save(outputDir + "/EmailMessageDeliveryNotification_out.eml", SaveOption
 
 ### 이메일 배달 알림을 설정할 수 있나요?
 예, 다음과 같은 배달 알림 옵션을 활성화할 수 있습니다. `OnSuccess` 그리고 `OnError` 사용하여 `DeliveryNotificationOptions` 재산.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

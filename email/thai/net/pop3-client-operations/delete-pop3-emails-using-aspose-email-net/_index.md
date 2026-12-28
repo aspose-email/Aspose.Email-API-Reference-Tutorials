@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการลบอีเมล POP3 โดยใช้ดัชนีโดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -145,11 +140,3 @@ A5: แม้ว่า Aspose.Email จะมีประสิทธิภา�
 - **ฟอรั่มสนับสนุน**- [การสนับสนุนอีเมล Aspose](https://forum.aspose.com/c/email/10)
 
 นำโซลูชันนี้ไปใช้ในโครงการ .NET ของคุณเพื่อจัดการกล่องจดหมายอีเมลอย่างมีประสิทธิภาพและสำรวจความสามารถเพิ่มเติมที่ Aspose.Email สำหรับ .NET เสนอ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

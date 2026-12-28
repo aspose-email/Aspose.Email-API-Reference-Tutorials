@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java IMAP beállítás: Biztonságos konfigurációs és használati útmutató fejlesztőknek
 
 **Bevezetés**
@@ -203,11 +198,3 @@ További felfedezéshez érdemes lehet további funkciókkal kísérletezni, pé
 **Erőforrás**
 - Dokumentáció: [Aspose.Email Java referencia](https://reference.aspose.com/email/java/)
 - Letöltés:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

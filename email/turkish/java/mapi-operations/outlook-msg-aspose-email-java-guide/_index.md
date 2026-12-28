@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java Kullanarak Outlook MSG Dosyaları Nasıl Yüklenir ve Ayrıştırılır
 
 ## giriiş
@@ -179,11 +174,3 @@ Başlamaya hazır mısınız? Bu çözümü bir sonraki projenizde uygulamaya ç
 - **Ücretsiz Deneme**: [Aspose.Email'i deneyin](https://releases.aspose.com/email/java/)
 - **Geçici Lisans**: [Burada Talep Edin](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Tartışmaya Katılın](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

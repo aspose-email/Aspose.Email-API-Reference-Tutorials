@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET Kullanarak Posta Kutusu Bilgilerine Nasıl Bağlanılır ve Alınır
 
 ## giriiş
@@ -156,11 +151,3 @@ Daha fazla keşif için Aspose.Email tarafından sunulan e-posta gönderme veya 
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
 
 E-posta yönetim çözümlerinizi Aspose.Email .NET ile uygulamaya hemen başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

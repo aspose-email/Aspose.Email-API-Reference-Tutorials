@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come estrarre le proprietà MAPI denominate dagli allegati e-mail utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -178,11 +173,3 @@ R: Vengono spesso utilizzati per metadati personalizzati negli allegati, facilit
 - **Forum di supporto**: [Supporto Aspose.Email](https://forum.aspose.com/c/email/10)
 
 Esplora queste risorse per approfondire la tua conoscenza e sfruttare al meglio Aspose.Email per .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

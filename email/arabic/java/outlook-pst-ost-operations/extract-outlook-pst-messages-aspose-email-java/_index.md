@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية استخراج رسائل Outlook PST باستخدام Aspose.Email لـ Java: دليل شامل
 
 ## مقدمة
@@ -180,11 +175,3 @@ private static String getRidOfIllegalFileNameCharacters(String strName) {
 - **التوثيق**: [دليل مرجعي](https://reference.aspose.com/email/java/)
 - **تحميل**: [أحدث الإصدارات](https://releases.aspose.com/email/java/)
 - **شراء**: [اشتري الآن](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

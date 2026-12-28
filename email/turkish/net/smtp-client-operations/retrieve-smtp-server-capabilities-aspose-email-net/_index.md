@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanılarak SMTP Sunucusu Yetenekleri Nasıl Alınır: Adım Adım Kılavuz
 
 ## giriiş
@@ -187,11 +182,3 @@ Uygulamanızı geliştirmeye hazır mısınız? Bu çözümü bugün uygulamaya 
 - **Belgeleme**: Kapsamlı kılavuzları ve API referanslarını şu adreste keşfedin: [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/).
 - **.NET için Aspose.Email'i indirin**: En son sürüme şu adresten erişin: [Bültenler Sayfası](https://releases.aspose.com/email/net/).
 - **Lisans Satın Alın**: Lisansınızı şu şekilde alın: [Aspose Satın Alma Portalı](https://purchase.aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

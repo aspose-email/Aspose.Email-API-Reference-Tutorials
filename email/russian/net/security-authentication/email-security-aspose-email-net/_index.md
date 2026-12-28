@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Безопасность электронной почты: шифрование и дешифрование писем с помощью Aspose.Email .NET
 
 ## Освоение безопасности электронной почты: подробное руководство по шифрованию и дешифрованию электронных писем с использованием Aspose.Email для .NET
@@ -177,11 +172,3 @@ bool isEncryptedAfterDecryption = decryptedMailMessage.IsEncrypted;
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Следуя этому руководству, вы можете быть уверены, что ваши электронные сообщения останутся безопасными и будут соответствовать самым высоким стандартам защиты данных. Начните шифровать и расшифровывать прямо сейчас, чтобы защитить свою цифровую переписку!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

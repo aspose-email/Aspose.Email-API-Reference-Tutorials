@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용한 IMAP 연결 및 쿼리 마스터하기
 
 ## 소개
@@ -233,11 +228,3 @@ A: 네, 메시지를 가져온 후 다음을 사용하세요. `DownloadAttachmen
 - **라이브러리 다운로드**: [Aspose 이메일 릴리스](https://releases.aspose.com/email/net/)
 - **라이센스 구매**: [Aspose.Email 구매](https://purchase.aspose.com/buy)
 - **무료 평가판 및 임시 라이선스**: [임시 면허](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

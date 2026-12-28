@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PST-Verwaltung meistern: Outlook-Unterordner und -Nachrichten mit Aspose.Email für .NET verschieben
 
 ## Einführung
@@ -217,11 +212,3 @@ Das Verschieben von Unterordnern und Nachrichten in Outlook-PST-Dateien mit Aspo
 
 **F1: Was ist der Hauptvorteil der Verwendung von Aspose.Email für .NET?**
 A1: Es bietet robuste Funktionen zur programmgesteuerten Verwaltung von E-Mail-Daten und bietet Flexibilität und Effizienz bei der Handhabung von Outlook-PST-Dateien.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

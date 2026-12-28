@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # HTML e-mail fájlok létrehozása C#-ban - Mentés HTML-ként
-
 
 ## Bevezetés a HTML e-mail fájlok létrehozásába
 
@@ -121,11 +114,3 @@ Igen, az Aspose.Email támogatja a .NET Core-t, lehetővé téve platformfügget
 ### Hol találok további példákat és dokumentációt?
 
 Átfogó példákat és részletes dokumentációt találhat a következő címen: [Aspose.Email dokumentáció](https://reference.aspose.com/email/net) oldal.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

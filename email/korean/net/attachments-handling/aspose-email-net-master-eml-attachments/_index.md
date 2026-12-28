@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용한 효율적인 이메일 관리: EML 첨부 파일 로드 및 표시
 
 ## 소개
@@ -158,11 +153,3 @@ foreach (Attachment attachment in mailMsg.Attachments)
 - **무료 체험**: 무료 체험판으로 시작하세요 [Aspose의 무료 체험 페이지](https://releases.aspose.com/email/net/).
 - **임시 면허**: 다음을 통해 전체 기능에 대한 임시 액세스 권한을 얻습니다. [Aspose 임시 라이센스 페이지](https://purchase.aspose.com/temporary-license/).
 - **지원 포럼**: 커뮤니티에 가입하세요 [Aspose 이메일 지원 포럼](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

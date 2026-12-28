@@ -50,12 +50,6 @@ url: /vi/java/advanced-email-attachments/using-aspose-email-for-document-attachm
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách gửi Email Java với Tệp đính kèm bằng Aspose.Email
 
 Trong hướng dẫn này, bạn sẽ học **how to send email java** với một hoặc nhiều tệp đính kèm tài liệu bằng cách sử dụng thư viện mạnh mẽ Aspose.Email for Java. Cho dù bạn đang xây dựng hệ thống thông báo tự động, công cụ gửi thư hàng loạt, hoặc dịch vụ báo cáo, việc xử lý tệp đính kèm là một yêu cầu thường xuyên, và Aspose.Email làm cho nó trở nên đơn giản và đáng tin cậy.
@@ -178,11 +172,3 @@ public class ExtractAttachments {
 - [Cách gửi Email với Tệp đính kèm bằng Aspose.Email cho Java](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
 - [Trích xuất tệp đính kèm từ email bằng Aspose.Email cho Java](/email/java/advanced-email-attachments/)
 - [Quản lý Email trong Java với Aspose.Email: Tạo và Lưu Email Dễ Dàng](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

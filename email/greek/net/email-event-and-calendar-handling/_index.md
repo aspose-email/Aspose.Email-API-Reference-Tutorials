@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποτελεσματική διαχείριση συμβάντων email και ημερολογίου
-
 
 ## Εισαγωγή
 
@@ -40,11 +33,3 @@
 Μάθετε πώς να χρησιμοποιείτε το Aspose.Email για .NET για να δημιουργείτε πρόχειρα email αιτημάτων ραντεβού σε C#. Βελτιώστε την επικοινωνία και την αποτελεσματικότητα της επιχείρησης.
 ### [Τροποποίηση ProdID σε αρχεία ICS με C#](./altering-prodid-in-ics-files-with-csharp/)
 Μάθετε να τροποποιείτε το ProdID σε αρχεία ICS χρησιμοποιώντας C# & Aspose.Email για .NET. Οδηγός και κώδικας βήμα προς βήμα. Διασφάλιση της ακεραιότητας και της συμβατότητας των δεδομένων. 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

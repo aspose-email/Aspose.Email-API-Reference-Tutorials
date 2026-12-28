@@ -55,10 +55,6 @@ url: /tr/java/advanced-email-attachments/embedding-images-as-attachments/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email for Java ile e-posta içinde resim nasıl gömülür
 
 Resimleri doğrudan bir HTML e-postasına gömmek, mesajın daha şık görünmesini sağlamakla kalmaz, aynı zamanda **e-posta ek boyutunu azaltır** çünkü resim ayrı bir dosya yerine MIME gövdesinin bir parçası olur. Bu öğreticide **resimli e-posta oluşturmayı**, resmi bir CID referansı ile gömmeyi ve **e-posta için resmi optimize etme** en iyi uygulama ipuçlarını öğrenecek ve son yükün tipik posta kutusu limitlerinin çok altında kalmasını sağlayacaksınız.
@@ -189,10 +185,3 @@ C: Katı bir SMTP limiti olmasa da, çoğu posta sağlayıcısı toplam e-posta 
 - [Aspose.Email ile E-posta Ek Boyutu Sınırı Yönetimi](/email/java/advanced-email-attachments/managing-large-attachments/)
 - [Aspose Email Java ile E-posta Ekleri Gönderme Oluşturma](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
 - [Aspose.Email for Java kullanarak msg dosyalarından ekleri nasıl çıkarılır](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

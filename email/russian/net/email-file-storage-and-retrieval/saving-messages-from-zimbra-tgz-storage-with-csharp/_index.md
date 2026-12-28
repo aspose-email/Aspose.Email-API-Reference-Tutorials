@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Сохранение сообщений из хранилища Zimbra TGZ с помощью C#
-
 
 В мире современных технологий сохранение и управление данными имеют первостепенное значение. Предприятия в значительной степени полагаются на электронную почту для различных целей, и как разработчик вы можете столкнуться с необходимостью извлечения сообщений из хранилища Zimbra TGZ. В этой статье представлено пошаговое руководство о том, как добиться этого с помощью API Aspose.Email для .NET. Мы с легкостью рассмотрим процесс сохранения сообщений из хранилища Zimbra TGZ.
 
@@ -86,11 +79,3 @@ Aspose.Email для .NET специально разработан для при
 ### 5. Где я могу найти дополнительные ресурсы и поддержку для Aspose.Email для .NET?
 
 Вы можете изучить подробную документацию и получить поддержку на [Справочник API Aspose.Email для .NET](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

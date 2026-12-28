@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Конвертируйте EML в HTML с помощью Aspose.Email для .NET
 
 Добро пожаловать в этот всеобъемлющий учебник по конвертации файлов EML в формат HTML с использованием мощной библиотеки Aspose.Email в .NET. Это руководство поможет вам преобразовать содержимое электронной почты в удобные для веб-сайтов форматы, сохраняя структуру и форматирование, делая ваши данные доступными и хорошо организованными.
@@ -194,11 +189,3 @@ license.SetLicense("Path to your license file");
 
 **1. Что такое Aspose.Email для .NET?**
 - Это библиотека, которая позволяет разработчикам работать с форматами электронной почты в приложениях .NET, предлагая такие функции, как чтение, создание и преобразование электронных писем.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

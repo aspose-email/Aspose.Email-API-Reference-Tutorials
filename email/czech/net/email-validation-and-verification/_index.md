@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ověření a ověření e-mailu
-
 
 ## Zavedení
 
@@ -31,11 +24,3 @@ Výukové programy pro ověřování e-mailů se zaměřují na to, aby vývojá
 ## Návody na ověření a ověřování e-mailů
 ### [Techniky ověřování e-mailů v kódu C#](./email-validation-techniques-in-csharp-code/)
 Naučte se, jak efektivně ověřovat e-mailové adresy v C# pomocí Aspose.Email pro .NET. Podrobný návod se zdrojovým kódem. Zlepšete přesnost dat a uživatelskou zkušenost.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

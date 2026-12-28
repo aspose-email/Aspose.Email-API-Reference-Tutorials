@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment récupérer des messages depuis le service Web Exchange à l'aide d'Aspose.Email .NET
 
 ## Introduction
@@ -201,11 +196,3 @@ En suivant ce tutoriel, vous avez appris à vous connecter efficacement à un se
 - **Forum d'assistance :** [Assistance par e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 En suivant ce guide, vous serez désormais en mesure de mettre en œuvre une solution robuste pour récupérer les messages d'un serveur Exchange avec Aspose.Email dans .NET. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

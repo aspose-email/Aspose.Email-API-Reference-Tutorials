@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email Kullanarak Exchange Kişilerini Bağlama ve Yönetme
 
 ## giriiş
@@ -163,11 +158,3 @@ Tebrikler! Bir Exchange Server'a nasıl bağlanacağınızı, Contacts dizininde
 - **Destek:** [Aspose Forumları](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for Java ile ilgili anlayışınızı ve yeteneklerinizi genişletmek için bu kaynakları keşfedin. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

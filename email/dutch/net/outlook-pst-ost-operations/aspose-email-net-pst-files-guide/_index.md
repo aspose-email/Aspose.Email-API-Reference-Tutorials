@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PST-bestanden onder de knie krijgen met Aspose.Email voor .NET: een uitgebreide handleiding voor het laden en openen van Outlook-gegevens
 
 ## Invoering
@@ -134,11 +129,3 @@ beheerst nu de basisprincipes van het laden en openen van PST-bestanden met Aspo
 - **Aankoop**: [Koop Aspose.Email](https://purchase.aspose.com/buy)
 - **Gratis proefperiode**: [Aspose E-mail Gratis Proefperiode](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie**: [Vraag een tijdelijke vergunning aan](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer et gérer des contacts MAPI avec Aspose.Email pour .NET : Guide du développeur
 
 ## Introduction
@@ -227,11 +222,3 @@ Pour une exploration plus approfondie, envisagez de vous plonger dans des foncti
 - **Essai gratuit et licence temporaire**: Essayez les fonctionnalités gratuitement ou demandez une licence temporaire à [Téléchargements d'Aspose](https://releases.aspose.com/email/net/). 
 
 Faites le premier pas aujourd'hui,
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

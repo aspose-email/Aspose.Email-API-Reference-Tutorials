@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PST 관리 마스터하기: Aspose.Email for .NET을 사용하여 Outlook 하위 폴더 및 메시지 이동
 
 ## 소개
@@ -217,11 +212,3 @@ Aspose.Email for .NET을 사용하여 Outlook PST 파일 내 하위 폴더와 �
 
 **질문 1: Aspose.Email for .NET을 사용하는 주요 장점은 무엇입니까?**
 A1: 이메일 데이터를 프로그래밍 방식으로 관리하는 강력한 기능을 제공하여 Outlook PST 파일을 처리하는 데 있어 유연성과 효율성을 제공합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

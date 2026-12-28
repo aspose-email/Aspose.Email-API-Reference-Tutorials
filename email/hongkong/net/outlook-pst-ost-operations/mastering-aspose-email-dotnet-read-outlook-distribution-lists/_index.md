@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 讀取 Outlook 通訊群組清單：完整指南
 
 在電子郵件管理和自動化的動態環境中，有效地在 Microsoft Outlook 中處理分發清單（尤其是來自 PST 檔案的分發清單）可能頗具挑戰性。無論您是企業開發人員還是 .NET 開發新手，掌握這項技能對於實現無縫的通訊工作流程都至關重要。本指南將指導您使用 Aspose.Email for .NET 有效地從 PST 檔案中讀取分發清單。
@@ -58,11 +53,3 @@
    - 定義輸入和輸出目錄，確保它們存在：
      ```csharp
      string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come caricare e salvare file EML con Aspose.Email per .NET: una guida completa
 
 ## Introduzione
@@ -189,11 +184,3 @@ Per ulteriori approfondimenti:
 - **Documentazione:** [Riferimento Aspose Email .NET](https://reference.aspose.com/email/net/)
 - **Scaricamento:** [Ultime uscite](https://releases.aspose.com/email/net/)
 - **Acquistare:** [Acquista Aspose.Email per .NET]
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

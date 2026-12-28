@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zachování původních hranic pomocí kódu C#
-
 
 ## Úvod do zachování původních hranic
 
@@ -115,11 +108,3 @@ Knihovnu Aspose.Email můžete použít k načítání a manipulaci s obrazovým
 ### Kde najdu více informací o Aspose.Email pro .NET?
 
 Komplexní dokumentaci a příklady naleznete na [Dokumentace k Aspose.Email](https://reference.aspose.com/email/net/) strana.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

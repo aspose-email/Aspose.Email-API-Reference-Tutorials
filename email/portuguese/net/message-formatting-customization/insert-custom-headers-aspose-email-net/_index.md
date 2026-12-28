@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como inserir cabeçalhos personalizados em e-mails usando Aspose.Email para .NET: um tutorial abrangente
 
 ## Introdução
@@ -176,11 +171,3 @@ Pronto para implementar esta solução? Experimente hoje mesmo!
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Este guia fornecerá todas as ferramentas e o conhecimento necessários para gerenciar com eficácia cabeçalhos personalizados em seus e-mails usando o Aspose.Email para .NET. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

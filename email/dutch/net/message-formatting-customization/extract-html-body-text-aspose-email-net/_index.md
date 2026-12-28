@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # HTML-hoofdtekst als platte tekst extraheren met Aspose.Email .NET voor e-mailgegevensverwerking
 
 ## Invoering
@@ -149,11 +144,3 @@ Klaar om je project verder te brengen? Ontdek meer functies in de [Aspose.Email-
 - **Steun:** [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Begin vandaag nog met Aspose.Email .NET en stroomlijn uw e-mailverwerkingstaken!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

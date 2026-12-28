@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 连接和查询 Exchange Server
 
 欢迎阅读我们关于使用 Aspose.Email for .NET 连接 Exchange Web 服务 (EWS) 的全面指南。本教程非常适合希望自动化电子邮件任务的开发人员或希望增强服务器功能的系统管理员。
@@ -184,11 +179,3 @@ MailQuery query = builder.GetQuery();
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 
 希望本指南对您有所帮助。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

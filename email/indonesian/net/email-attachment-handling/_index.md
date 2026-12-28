@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Menguasai Penanganan Lampiran Email dengan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -54,12 +48,3 @@ Pelajari cara mengekstrak lampiran yang disematkan dari file MSG menggunakan C# 
 Pelajari cara mempertahankan format MSG yang disematkan menggunakan Aspose.Email untuk .NET. Panduan langkah demi langkah dengan kode sumber.
 ### [Mempertahankan Lampiran TNEF saat Membaca Pesan - Pendekatan C#](./preserving-tnef-attachments-when-reading-messages-csharp-approach/)
 Pelajari cara menyimpan lampiran TNEF menggunakan Aspose.Email untuk .NET dalam panduan langkah demi langkah ini dengan kode sumber.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

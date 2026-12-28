@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان إدارة البريد الإلكتروني Exchange باستخدام Aspose.Email لـ .NET: دليل تكامل EWS
 
 قد تُشكّل إدارة رسائل البريد الإلكتروني في بيئة Exchange تحديًا، خاصةً عند الحاجة إلى التكامل السلس والأتمتة. سواء كنت مطورًا يسعى لتبسيط معالجة البريد الإلكتروني أو متخصصًا في تكنولوجيا المعلومات يُدير حلولًا مؤسسية، فإن الاتصال الفعال بخادم Exchange أمر بالغ الأهمية. سيُرشدك هذا الدليل إلى كيفية استخدام Aspose.Email لـ .NET لإدارة رسائل البريد الإلكتروني عبر بروتوكول خدمات الويب Exchange (EWS).
@@ -171,11 +166,3 @@ foreach (ExchangeMessageInfo msgInfo in msgCollection)
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 بفضل هذا الدليل الشامل، ستتمكن من بدء ربط رسائل البريد الإلكتروني وإدارتها في بيئة Exchange باستخدام Aspose.Email لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Memuat dan Menyimpan Pesan MAPI sebagai MHTML Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -172,11 +167,3 @@ Dalam tutorial ini, Anda telah mempelajari cara memuat pesan MAPI dari file dan 
    - Gunakan teknik hemat memori seperti streaming untuk membaca/menulis file besar.
 4. **Dapatkah saya mengintegrasikan fitur ini ke dalam aplikasi web?**
    - Tentu saja! Fungsionalitas ini ideal untuk aplikasi web yang memerlukan fitur manajemen email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

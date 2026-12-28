@@ -10,12 +10,6 @@ url: /hu/java/customizing-email-headers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Hogyan adjunk hozzá fejléceket Java e‑mailhez az Aspose.Email segítségével
 
 Az e‑mail fejlécek a bármely üzenet láthatatlan gerince, amely tájékoztatja a levélkiszolgálókat és klienseket *ki küldte, hogyan kell útvonalba állítani, és hogyan kell kezelni*. Ha **fejlécek hozzáadására** van szükséged egy Java e‑mailhez – legyen szó a kézbesíthetőség javításáról, nyomkövetési adatok beillesztéséről vagy vállalati szabványok teljesítéséről – az Aspose.Email for Java tiszta, programozható módot biztosít. Ebben az útmutatóban végigvezetünk a leggyakoribb helyzeteken, a `Priority`-hez hasonló szabványos mezők beállításától az egyedi `X‑` fejlécek beillesztéséig, sőt a DKIM aláírások alkalmazásáig.
@@ -113,11 +107,3 @@ A: Technikai​l​ag nincs, de tartsd a teljes méretet ésszerűen (8 KB ala
 **Utoljára frissítve:** 2026-03-31  
 **Tesztelve ezzel:** Aspose.Email for Java 24.12  
 **Szerző:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Thu thập Email chính xác với Aspose.Email cho .NET: Hướng dẫn toàn diện về tích hợp POP3
 
 ## Giới thiệu
@@ -166,11 +161,3 @@ A5: Aspose.Email cũng hỗ trợ tích hợp IMAP; tham khảo tài liệu củ
 - **Tải về**: Nhận phiên bản mới nhất của Aspose.Email cho .NET từ [Trang phát hành](https://releases.aspose.com/email/net/)
 - **Mua**: Mua giấy phép hoặc dùng thử miễn phí tại [Mua Aspose](https://purchase.aspose.com/buy)
 - **Dùng thử miễn phí**: Tải xuống và thử nghiệm Aspose.Email cho .NET bằng liên kết này: [Dùng thử miễn phí](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

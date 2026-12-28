@@ -75,10 +75,6 @@ url: /el/java/email-message-operations/load-save-eml-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να αποθηκεύσετε αρχεία eml σε Java χρησιμοποιώντας Aspose.Email
 
 ## Εισαγωγή
@@ -272,10 +268,3 @@ A: Ναι, αλλά βεβαιωθείτε ότι κάθε νήμα εργάζε
 - [Πώς να φορτώσετε EML με Aspose.Email για Java: Καλύτερες πρακτικές](/email/java/email-message-operations/aspose-email-java-load-emails/)
 - [Μετατροπή EML σε MSG με Aspose.Email για Java – Οδηγός βήμα‑βήμα](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
 - [Πώς να διατηρήσετε ενσωματωμένα μηνύματα σε αρχεία EML χρησιμοποιώντας Aspose.Email για Java](/email/java/email-message-operations/aspose-email-java-eml-embedded-messages-preservation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

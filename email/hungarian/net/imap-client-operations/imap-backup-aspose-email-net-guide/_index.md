@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP biztonsági mentés megvalósítása az Aspose.Email for .NET segítségével: Fejlesztői útmutató
 
 ## Bevezetés
@@ -218,11 +213,3 @@ Az útmutató követésével megtanultad, hogyan csatlakozhatsz egy IMAP-kiszolg
 - **Támogatási fórum:** [Aspose e-mail támogatás](https://forum.aspose.com/c/email/10)
 
 Kezdje el bevezetni ezeket a hatékony e-mail-kezelési funkciókat .NET alkalmazásaiban még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

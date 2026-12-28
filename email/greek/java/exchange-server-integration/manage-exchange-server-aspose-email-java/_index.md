@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τη διαχείριση του Exchange Server με το Aspose.Email για Java
 ## Εισαγωγή
 Στο σημερινό ταχέως εξελισσόμενο επιχειρηματικό περιβάλλον, η αποτελεσματική διαχείριση email είναι ζωτικής σημασίας. Είτε είστε επαγγελματίας πληροφορικής για επιχειρήσεις είτε προγραμματιστής που θέλει να αυτοματοποιήσει τις ροές εργασίας, η σύνδεση σε έναν διακομιστή Exchange μπορεί να βελτιστοποιήσει σημαντικά τις λειτουργίες σας. Αυτός ο ολοκληρωμένος οδηγός θα σας καθοδηγήσει στη χρήση του Aspose.Email για Java για τη σύνδεση και τη διαχείριση του Microsoft Exchange Server σας.
@@ -180,11 +175,3 @@ public class EmailSetup {
    - Απαιτείται έγκυρη αγορά ή προσωρινή άδεια χρήσης για πλήρη λειτουργικότητα χωρίς περιορισμούς.
 4. **Είναι η Java 16 αυστηρή απαίτηση;**
    - Ενώ συνιστάται, ελέγξτε τη συμβατότητα με την έκδοση JDK που διαθέτετε.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

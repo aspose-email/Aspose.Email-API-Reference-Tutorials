@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ Exchange वितरण सूचियाँ हटाएँ
 
 ## परिचय
@@ -162,11 +157,3 @@ client.Dispose();
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
 
 अधिक विस्तृत जानकारी और उपयोग के बारे में सहायता के लिए इन संसाधनों का अन्वेषण करें **Aspose.ईमेल .NET** प्रभावी रूप से।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

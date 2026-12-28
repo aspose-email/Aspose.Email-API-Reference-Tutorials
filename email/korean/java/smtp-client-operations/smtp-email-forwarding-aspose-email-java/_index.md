@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email을 사용한 SMTP 이메일 전달: 포괄적인 가이드
 
 디지털 시대에 기업 또는 고객 커뮤니케이션 시스템을 개발하는 개발자에게 이메일을 프로그래밍 방식으로 관리하는 것은 필수적입니다. 이 가이드에서는 Aspose.Email for Java를 사용하여 SMTP 클라이언트를 설정하고, 이를 통해 이메일을 효율적으로 전달하는 방법을 자세히 설명합니다. `MailMessage`이 강력한 도구가 어떻게 이메일 자동화 요구 사항을 충족할 수 있는지 살펴보겠습니다.
@@ -128,11 +123,3 @@ try {
     // SmtpClient 인스턴스와 수신자 컬렉션을 사용하여 이메일을 전달합니다.
     client.forward("Sender@domain.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

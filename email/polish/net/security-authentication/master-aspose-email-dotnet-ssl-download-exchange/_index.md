@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Email .NET: Wdrażanie walidacji certyfikatu SSL i rekurencyjne pobieranie wiadomości z serwera Exchange
 
 ## Wstęp
@@ -209,11 +204,3 @@ Aby zoptymalizować wydajność podczas korzystania z Aspose.Email, należy wzi�
 
 ## Wniosek
 Dzięki wdrożeniu obsługi walidacji certyfikatu SSL i rekurencyjnemu pobieraniu wiadomości z serwera Exchange Server możesz zapewnić bezpieczne połączenia i wydajne zarządzanie pocztą e-mail w swoich aplikacjach .NET. Te techniki usprawniają operacje i zwiększają bezpieczeństwo danych w organizacjach wykorzystujących serwery Microsoft Exchange.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

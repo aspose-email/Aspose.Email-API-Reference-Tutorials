@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να εφαρμόσετε το Aspose.Email Java: Δημιουργία και διαχείριση αρχείων PST
 
 ## Εισαγωγή
@@ -208,11 +203,3 @@ pst.dispose();
 - **Απόδειξη με έγγραφα**: [Αναφορά Java για το Aspose.Email](https://reference.aspose.com/email/java/)
 - **Λήψη Aspose.Email για Java**: [Σελίδα κυκλοφοριών](https://releases.aspose.com/email/java/)
 - **Αγορά ή Δοκιμαστική Άδεια Χρήσης**: [Αγορά Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

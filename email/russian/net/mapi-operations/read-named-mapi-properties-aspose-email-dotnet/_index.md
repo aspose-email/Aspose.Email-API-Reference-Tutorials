@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как читать именованные свойства MAPI с помощью Aspose.Email для .NET
 
 ## Введение
@@ -158,11 +153,3 @@ emailLicense.SetLicense("Aspose.Total.lic");
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Освоив технику чтения именованных свойств MAPI, вы теперь готовы эффективно справляться со сложными задачами обработки электронной почты. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

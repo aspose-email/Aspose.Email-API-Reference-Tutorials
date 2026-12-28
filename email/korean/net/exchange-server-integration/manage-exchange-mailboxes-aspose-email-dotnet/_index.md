@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 Exchange 사서함을 연결하고 관리하는 방법
 
 ## 소개
@@ -195,11 +190,3 @@ A5: 무료 체험판에서는 제한된 기능만 사용할 수 있습니다. �
 - **다운로드**: [GitHub의 최신 버전](https://releases.aspose.com/email/net/)
 - **구입**: [라이센스 구매](https://purchase.aspose.com/buy)
 - **무료 체험**: [Aspose.Email을 사용해 보세요](https://downloads.aspose.com/email-net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

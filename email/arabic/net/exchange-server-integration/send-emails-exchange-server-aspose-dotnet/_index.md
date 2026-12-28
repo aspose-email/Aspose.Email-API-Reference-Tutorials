@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إرسال رسائل البريد الإلكتروني باستخدام Aspose.Email لـ .NET عبر خادم Exchange
 
 ## مقدمة
@@ -155,11 +150,3 @@ msg.HtmlBody = "<h1>This is an HTML body.</h1>";  // بدلاً من ذلك، ق
    - تأكد من أن إعدادات شبكتك تسمح بالاتصالات بعنوان URL الخاص بالخادم. تأكد من صحة بيانات اعتماد المصادقة.
 3. **هل يمكنني استخدام Aspose.Email لـ .NET في تطبيق تجاري؟**
    - نعم، ولكن تأكد من حصولك على الترخيص المناسب من Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

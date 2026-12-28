@@ -53,11 +53,6 @@ url: /pl/java/email-parsing-analysis/retrieve-email-summaries-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose Email Java Tutorial: Pobieranie podsumowań wiadomości e‑mail
 
 ## Wprowadzenie
@@ -208,12 +203,3 @@ A: Monitor performance metrics, enable connection pooling, and keep the library 
 - [Mistrzowskie pobieranie e‑maili z Aspose.Email Java: użycie numerów sekwencyjnych i unikalnych URI](/email/java/imap-client-operations/master-email-retrieval-aspose-email-java-sequence-unique-uri/)
 - [Jak skonfigurować klienta POP3 w Javie przy użyciu biblioteki Aspose.Email](/email/java/pop3-client-operations/setup-pop3-client-aspose-email-java/)
 - [Samouczki operacji wiadomości e‑mail z Aspose.Email dla Javy](/email/java/email-message-operations/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

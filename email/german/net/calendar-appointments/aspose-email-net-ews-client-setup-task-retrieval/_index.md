@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Meistern Sie das Aufgabenmanagement mit Aspose.Email für .NET
 ## Einführung
 Effizientes Aufgabenmanagement ist in der heutigen schnelllebigen Arbeitswelt entscheidend, insbesondere in der Zusammenarbeit mit Microsoft Exchange Server. Dieses Tutorial zeigt, wie Sie den Aufgabenabruf mit Aspose.Email für .NET automatisieren, indem Sie einen EWS-Client einrichten und Aufgaben anhand bestimmter Kriterien abrufen.
@@ -195,11 +190,3 @@ Versuchen Sie noch heute, diese Lösungen in Ihren Projekten zu implementieren, 
 - [Herunterladen](https://releases.aspose.com/email/net/)
 - [Kaufen](https://purchase.aspose.com/buy)
 - [Kostenlose Testversion](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

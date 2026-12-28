@@ -9,12 +9,6 @@ url: /ko/java/configuring-smtp-servers/handling-smtp-errors-and-troubleshooting/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # SMTP 오류 처리 및 Aspose.Email 문제 해결
 
 ## SMTP 오류 소개
@@ -148,11 +142,3 @@ A: `message.getMimeContent();`를 호출하여 원시 MIME 문자열을 가져�
 **마지막 업데이트:** 2026-03-31  
 **테스트 환경:** Aspose.Email for Java 23.12  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

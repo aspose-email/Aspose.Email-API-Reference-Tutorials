@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo implementar un cliente POP3 en .NET usando Aspose.Email
 
 ## Introducción
@@ -178,11 +173,3 @@ A continuación se muestran algunas aplicaciones reales para esta configuración
    - Sí, solo actualiza el `host` variable para que coincida con la dirección del servidor POP3 de su proveedor.
 4. **¿Qué medidas de seguridad debo tener en cuenta al utilizar Aspose.Email para obtener correos electrónicos?**
    - Asegúrese siempre de tener conexiones seguras y maneje datos confidenciales como contraseñas de manera responsable.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

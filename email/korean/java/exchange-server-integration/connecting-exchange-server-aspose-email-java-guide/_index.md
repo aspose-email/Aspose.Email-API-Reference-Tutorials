@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email을 사용하여 Exchange Server에 연결하는 방법: 단계별 가이드
 
 ## 소개
@@ -174,11 +169,3 @@ Aspose.Email을 사용할 때 다음 최적화 팁을 고려하세요.
 - **무료 체험:** [무료 체험판을 시작하세요](https://releases.aspose.com/email/java/)
 - **임시 면허:** [여기에서 신청하세요](https://purchase.aspose.com/temporary-license/)
 - **지원하다:** [Aspose 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

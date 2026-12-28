@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # أتمتة اكتشاف عناوين URL الخاصة بـ EWS باستخدام Aspose.Email لـ .NET: دليل شامل
 
 في بيئة الأعمال سريعة التطور اليوم، تُعدّ إدارة اتصالات البريد الإلكتروني بكفاءة أمرًا بالغ الأهمية. ومن التحديات الشائعة التي يواجهها متخصصو تكنولوجيا المعلومات تحديد عنوان URL الصحيح لخدمات Exchange Web Services (EWS) لربط تطبيقاتهم بسلاسة مع خوادم Microsoft Exchange. يرشدك هذا البرنامج التعليمي خلال استخدام **Aspose.Email لـ .NET** لاكتشاف عنوان URL الخارجي لـ EWS تلقائيًا - وهي ميزة قوية توفر الوقت وتقلل من الأخطاء في مشاريع تكامل البريد الإلكتروني.
@@ -168,11 +163,3 @@ string ewsUrl = (string)userSettings[UserSettingName.ExternalEwsUrl];
 - [تنزيل النسخة التجريبية المجانية](https://releases.aspose.com/email/net/)
 - [طلب ترخيص مؤقت](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

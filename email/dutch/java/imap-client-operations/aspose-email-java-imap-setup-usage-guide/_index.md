@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java IMAP-installatie: veilige configuratie en gebruikshandleiding voor ontwikkelaars
 
 **Invoering**
@@ -203,11 +198,3 @@ Overweeg voor verdere verkenning om te experimenteren met extra functies zoals b
 **Bronnen**
 - Documentatie: [Aspose.Email Java-referentie](https://reference.aspose.com/email/java/)
 - Downloaden:
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

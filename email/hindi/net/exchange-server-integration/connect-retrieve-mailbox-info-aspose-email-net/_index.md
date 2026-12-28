@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET का उपयोग करके मेलबॉक्स जानकारी कैसे कनेक्ट करें और प्राप्त करें
 
 ## परिचय
@@ -156,11 +151,3 @@ Aspose.Email का उपयोग करते समय प्रदर्श
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/email/10)
 
 आज ही Aspose.Email .NET के साथ अपने ईमेल प्रबंधन समाधान को लागू करना शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

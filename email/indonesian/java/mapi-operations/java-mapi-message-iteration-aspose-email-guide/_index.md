@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Iterasi Pesan MAPI Java dengan Aspose.Email: Panduan Lengkap
 
 ## Perkenalan
@@ -226,11 +221,3 @@ class PatternFileFilter implements FilenameFilter {
 ### Kesimpulan
 
 Panduan ini menyediakan panduan lengkap tentang cara menyiapkan Aspose.Email untuk Java dan menerapkan kumpulan pesan MAPI yang dapat diulang. Dengan mengikuti langkah-langkah ini, Anda dapat meningkatkan proses otomatisasi email secara efektif.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

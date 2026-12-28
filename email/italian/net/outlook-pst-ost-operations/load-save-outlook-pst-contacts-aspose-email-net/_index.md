@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come caricare e salvare i contatti PST di Outlook utilizzando Aspose.Email per .NET
 
 ## Introduzione
@@ -193,11 +188,3 @@ Pronti a mettere in pratica le vostre nuove competenze? Sperimentate con diversi
 - [Forum di supporto Aspose](https://forum.aspose.com/c/email/10)
 
 Questo tutorial è la tua guida per una gestione efficiente dei contatti email con Aspose.Email per .NET. Buon lavoro!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان التعامل مع البريد الإلكتروني POP3 باستخدام Aspose.Email لـ .NET: دليل شامل
 
 ## مقدمة
@@ -192,11 +187,3 @@ IList<MailMessage> fetchedMessagesByUidMC = pop3Client.FetchMessages(uniqueIdAr)
 - [تنزيل Aspose.Email لـ .NET](https://releases.aspose.com/email/net/)
 - [شراء ترخيص](https://purchase.aspose.com/buy)
 - [خيارات الإصدار التجريبي المجاني والترخيص المؤقت](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email Kullanarak Exchange Server Kişilerini Yönetin: Eksiksiz Bir Kılavuz
 
 Günümüzün birbirine bağlı dünyasında, kişileri etkin bir şekilde yönetmek hem işletmeler hem de bireyler için olmazsa olmazdır. E-posta merkezli iletişim, bir Exchange sunucusunda sorunsuz kişi yönetimini gerektirir. Bu kılavuz, bir Exchange Sunucusuna bağlanmak, yeni kişiler oluşturmak ve bunları telefon numaraları, ilişkili kişiler, URL'ler ve e-postalar gibi kapsamlı ayrıntılarla doldurmak için Aspose.Email for Java'yı kullanma konusunda size yol gösterecektir.
@@ -262,11 +257,3 @@ Daha sonra, Aspose.Email'in daha gelişmiş özelliklerini keşfetmeyi veya işl
 - "Exchange Server Kişilerini Yönet"
 - "Aspose.Email Java Kütüphanesi"
 - "Exchange Server Entegrasyonu"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

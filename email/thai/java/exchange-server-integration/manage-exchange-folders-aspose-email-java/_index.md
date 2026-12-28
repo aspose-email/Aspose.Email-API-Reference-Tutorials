@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสร้างและจัดการโฟลเดอร์ Exchange ด้วย Aspose.Email สำหรับ Java
 
 ### การแนะนำ
@@ -171,11 +166,3 @@ Aspose.Email สำหรับ Java นำเสนอแอปพลิเค�
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/email/10)
 
 คู่มือฉบับสมบูรณ์นี้มุ่งหวังที่จะมอบเครื่องมือและความรู้ที่จำเป็นในการจัดการโฟลเดอร์ Exchange อย่างมีประสิทธิภาพโดยใช้ Aspose.Email สำหรับ Java ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء قائمة توزيع .NET PST باستخدام Aspose.Email: دليل خطوة بخطوة
 
 ## مقدمة
@@ -150,11 +145,3 @@ using (PersonalStorage pst = PersonalStorage.Create(path, FileFormatVersion.Unic
 - **يدعم**: قم بزيارة [منتدى أسبوزي](https://forum.aspose.com/c/email/10) لمزيد من المساعدة.
 
 مع هذا الدليل، ستكون جاهزًا تمامًا لتنفيذ قوائم توزيع PST باستخدام Aspose.Email لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

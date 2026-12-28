@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية الاتصال وتحديث تكوين Exchange Server باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -73,11 +68,3 @@ using Aspose.Email.Clients.Exchange.WebService;
 
 // تهيئة بيانات اعتماد الشبكة\NetworkCredential credentials = new NetworkCredential("username@domain.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

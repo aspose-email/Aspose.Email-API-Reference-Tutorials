@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Αυτοματοποιήστε τις ετήσιες επαναλαμβανόμενες εργασίες χρησιμοποιώντας το Aspose.Email για .NET
 
 Η αυτοματοποίηση των ετήσιων εργασιών μπορεί να εξοικονομήσει χρόνο και να αποτρέψει την παραβίαση των προθεσμιών. Σε αυτό το σεμινάριο, θα μάθετε πώς να ρυθμίσετε μια ετήσια επαναλαμβανόμενη εργασία χρησιμοποιώντας το Aspose.Email για .NET.
@@ -169,11 +164,3 @@ task.Save("YOUR_OUTPUT_DIRECTORY\SetYearlyNeverEndRecurrence_out.msg", TaskSaveF
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
 
 Αυτός ο ολοκληρωμένος οδηγός θα σας βοηθήσει να ρυθμίσετε αποτελεσματικά μια ετήσια επαναλαμβανόμενη εργασία με το Aspose.Email για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

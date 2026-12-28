@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gestión de correo electrónico avanzada en .NET: Importación de archivos EML y configuración de SMTP con Aspose.Email
 
 ## Introducción
@@ -161,11 +156,3 @@ A5: Por supuesto. El `MailMessage` La clase proporciona métodos para editar lí
 - **Apoyo**: [Foro de correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
 
 Esta guía proporciona todas las herramientas e información necesarias para empezar a administrar archivos de correo electrónico y configurar clientes SMTP con Aspose.Email para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

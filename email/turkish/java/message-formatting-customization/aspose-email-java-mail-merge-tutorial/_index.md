@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da Posta Birleştirmede Ustalaşma: Aspose.Email ile Kişiselleştirilmiş E-postalar Oluşturun
 
 ## giriiş
@@ -225,11 +220,3 @@ Bu öğreticiyi takip ederek, Aspose.Email for Java'yı nasıl kuracağınızı 
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bir sonraki adımı atın ve bugün Aspose.Email for Java ile kişiselleştirilmiş e-posta çözümlerini uygulamaya başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

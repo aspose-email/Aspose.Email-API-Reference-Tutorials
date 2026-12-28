@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ tin nhắn MAPI với Aspose.Email cho .NET
 
 Trong thời đại kỹ thuật số ngày nay, quản lý email hiệu quả là rất quan trọng để giao tiếp liền mạch trong các doanh nghiệp và các nhiệm vụ cá nhân. Bạn đã bao giờ cần tạo email theo chương trình bao gồm các tùy chọn theo dõi cụ thể hoặc nút bỏ phiếu chưa? Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng công cụ mạnh mẽ **Aspose.Email** thư viện trong .NET để đạt được mục đích đó.
@@ -192,11 +187,3 @@ Hãy thực hiện bước tiếp theo bằng cách tích hợp các giải phá
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Nâng cao khả năng xử lý email của bạn với Aspose.Email cho .NET ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

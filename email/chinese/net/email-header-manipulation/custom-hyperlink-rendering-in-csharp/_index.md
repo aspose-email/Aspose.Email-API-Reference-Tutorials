@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 中的自定义超链接渲染
-
 
 在电子邮件通信领域，让超链接脱颖而出、看起来更具吸引力对于吸引读者的注意力至关重要。作为一名精通 SEO 的作者，我将指导您使用 Aspose.Email for .NET 在 C# 中自定义渲染超链接。我们将探讨如何增强电子邮件中超链接的外观，使其更吸引收件人。
 
@@ -126,11 +119,3 @@ private static string RenderHyperlinkWithoutHref(string source)
 ---
 
 在本指南中，我们探索了如何使用 Aspose.Email for .NET 在 C# 中自定义超链接渲染，让您能够创建带有精美超链接样式的电子邮件。不要错过提升电子邮件沟通效果、让您的邮件脱颖而出的机会。访问提供的链接，开启您的电子邮件之旅，打造更具吸引力的电子邮件。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

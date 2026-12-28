@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการโหลดและแยกไฟล์ Outlook MSG โดยใช้ Aspose.Email สำหรับ Java
 
 ## การแนะนำ
@@ -179,11 +174,3 @@ system.out.println("Recipient Type : " + recipientType);
 - **ทดลองใช้งานฟรี**- [ลองใช้ Aspose.Email](https://releases.aspose.com/email/java/)
 - **ใบอนุญาตชั่วคราว**- [ขอคำร้องได้ที่นี่](https://purchase.aspose.com/temporary-license/)
 - **ฟอรั่มสนับสนุน**- [เข้าร่วมการสนทนา](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้การใช้ Aspose.Email Java: วิธีการอ่านและแปลงไฟล์ OST
 
 ## การแนะนำ
@@ -210,11 +205,3 @@ A2: ตรวจสอบให้แน่ใจว่าได้ติดต�
 
 **คำถามที่ 3: ฉันจะจัดการไฟล์ OST ขนาดใหญ่ได้อย่างมีประสิทธิภาพได้อย่างไร**
 A3: ประมวลผลเป็นชุด จัดการการใช้หน่วยความจำอย่างระมัดระวัง และพิจารณาการดำเนินการแบบอะซิงโครนัสหากทำได้
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

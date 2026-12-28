@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して Exchange パブリック フォルダーからメッセージをダウンロードする方法: 包括的なガイド
 
 ## 導入
@@ -173,11 +168,3 @@ Aspose.Email for .NET を使用して Exchange パブリックフォルダーか
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Aspose フォーラム サポート](https://forum.aspose.com/c/email/10)
 この包括的なガイドに従うことで、Aspose.Email for .NET を使用して Exchange パブリックフォルダーからメッセージをダウンロードする機能を実装および拡張できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

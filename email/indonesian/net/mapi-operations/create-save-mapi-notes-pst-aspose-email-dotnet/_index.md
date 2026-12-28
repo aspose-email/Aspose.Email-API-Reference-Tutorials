@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Membuat dan Menyimpan Catatan MAPI ke File PST Menggunakan Aspose.Email untuk .NET: Panduan Lengkap
 
 ## Perkenalan
@@ -172,11 +167,3 @@ Siap untuk mengembangkan keterampilan Anda lebih jauh? Terapkan solusi ini dalam
 - **Forum Dukungan**: [Bergabunglah dalam Diskusi](https://forum.aspose.com/c/email/10)
 
 Sekarang, Anda telah dibekali dengan pengetahuan untuk memanfaatkan Aspose.Email for .NET guna mengelola catatan MAPI dalam file PST. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

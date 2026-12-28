@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Aspose.Email Java: Gerenciamento eficiente de e-mail com EWS
 
 ## Introdução
@@ -184,11 +179,3 @@ Neste tutorial, você aprendeu a se conectar aos Serviços Web do Microsoft Exch
 - Teste gratuito: [Licença Temporária e Testes](https://releases.aspose.com/email/java/)
 - Licença temporária: [Solicitar uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - Apoiar: [Fórum Aspose](https://forum.aspose.com/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

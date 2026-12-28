@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengekstrak Lampiran Tertanam dari File MSG menggunakan C#
-
 
 ## Pengantar Lampiran Tertanam
 
@@ -111,11 +104,3 @@ Ya, Aspose.Email adalah pustaka komersial. Anda dapat menemukan informasi lisens
 ### Di mana saya dapat menemukan lebih banyak contoh dan dokumentasi?
 
 Anda dapat menemukan contoh dan dokumentasi terperinci tentang penggunaan Aspose.Email untuk .NET di [dokumentasi](https://reference.aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -12,11 +12,6 @@ url: /vi/java/attachments-handling/aspose-email-java-parse-save-attachments/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Phân tích Đính kèm Email Java với Aspose.Email
 
 Trong thời đại kỹ thuật số ngày nay, **parse email attachments java** hiệu quả là điều cần thiết cho các nhà phát triển xây dựng quy trình tự động, giải pháp lưu trữ, hoặc công cụ hỗ trợ khách hàng. Với Aspose.Email for Java, bạn có thể nhanh chóng tải, kiểm tra và lưu trữ mọi tệp đính kèm trong khi giữ cho mã nguồn của bạn sạch sẽ và dễ bảo trì. Hướng dẫn này sẽ dẫn bạn qua toàn bộ quy trình — từ việc thiết lập thư viện đến xử lý các tin nhắn nhúng — để bạn cũng có thể **automate email attachment saving** trong các ứng dụng của mình.
@@ -198,11 +193,3 @@ A: Sau khi trích xuất byte của đính kèm, sử dụng JDBC hoặc ORM đ�
 **Cập nhật lần cuối:** 2026-02-11  
 **Đã kiểm tra với:** Aspose.Email for Java 25.4 (jdk16 classifier)  
 **Tác giả:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

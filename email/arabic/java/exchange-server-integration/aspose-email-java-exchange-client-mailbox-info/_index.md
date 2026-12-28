@@ -60,10 +60,6 @@ url: /ar/java/exchange-server-integration/aspose-email-java-exchange-client-mail
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تهيئة ExchangeClient Java واسترجاع معلومات صندوق البريد
 
 ## مقدمة
@@ -282,10 +278,3 @@ System.out.println("Inbox URI: " + inboxUri);
 - [كيفية الاتصال بخادم Microsoft Exchange باستخدام Aspose.Email for Java وEWS](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-ews-java/)
 - [الاتصال الفعال وقائمة رسائل Exchange باستخدام Aspose.Email for Java: دليل شامل](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [كيفية الاتصال وقائمة مجلدات خادم Exchange باستخدام Aspose.Email for Java](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

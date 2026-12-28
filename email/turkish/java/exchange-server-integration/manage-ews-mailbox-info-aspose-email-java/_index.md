@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java ile EWS Posta Kutusu Bilgilerini Yönetin
 
 ## giriiş
@@ -151,11 +146,3 @@ Aspose.Email'in yeteneklerini daha fazla keşfetmek için ek özelliklere göz a
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kılavuzu takip ederek, e-posta iş akışlarınızı verimli bir şekilde yönetme ve otomatikleştirme konusunda Aspose.Email for Java'nın gücünden yararlanmak için iyi bir donanıma sahip olacaksınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

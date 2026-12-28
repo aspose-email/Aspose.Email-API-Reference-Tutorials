@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách nhúng hình ảnh vào email bằng Aspose.Email cho .NET: Hướng dẫn từng bước toàn diện
 
 Tiếp thị qua email là một phần thiết yếu của giao tiếp kinh doanh hiện đại và việc làm cho email của bạn hấp dẫn về mặt hình ảnh có thể tăng đáng kể tỷ lệ tương tác. Một cách để đạt được điều này là nhúng hình ảnh trực tiếp vào nội dung email của bạn. Hướng dẫn này sẽ hướng dẫn bạn quy trình nhúng hình ảnh vào email bằng Aspose.Email cho .NET.
@@ -193,11 +188,3 @@ Một số máy khách chặn hình ảnh theo mặc định. Đảm bảo ngư�
 - **Dùng thử miễn phí:** [Nhận bản dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - **Giấy phép tạm thời:** [Yêu cầu Giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - **Ủng hộ:** [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

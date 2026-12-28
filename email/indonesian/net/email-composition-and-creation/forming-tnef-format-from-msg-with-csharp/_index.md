@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Membentuk Format TNEF dari MSG dengan C#
-
 
 ##  Pengenalan Format TNEF dan File MSG
 
@@ -110,11 +103,3 @@ Ya, pengujian dan validasi merupakan langkah penting untuk memastikan bahwa berk
 ### Di mana saya dapat mempelajari lebih lanjut tentang Aspose.Email untuk .NET?
 
 Anda dapat menemukan dokumentasi dan sumber daya terperinci untuk Aspose.Email untuk .NET di [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/)Dokumentasi ini akan membantu Anda menjelajahi fitur dan kemampuan pustaka.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Az EWS kliens megvalósítása és konfigurálása az Aspose.Email .NET segítségével az Exchange Server integrációjához
 
 ## Bevezetés
@@ -66,11 +61,3 @@ using Aspose.Email.Clients.Exchange.WebService;
 // EWS kliens inicializálása hitelesítő adatokkal.\IEWSClient client = EWSClient.GetEWSClient(
     "https://outlook.office365.com/ews/exchange.asmx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ta bort bilagor från e-postmeddelanden - C#-implementering
-
 
 ## Introduktion till att ta bort bilagor från e-postmeddelanden
 
@@ -105,11 +98,3 @@ För mer detaljerad information och dokumentation om Aspose.Email för .NET, bes
 ### Kan jag testa Aspose.Email-biblioteket innan jag integrerar det i mitt projekt?
 
 Ja, Aspose erbjuder testversioner av sina bibliotek som du kan ladda ner och testa innan du fattar ett köpbeslut. Besök deras webbplats för mer information.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

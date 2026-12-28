@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 이메일에 사용자 지정 헤더를 삽입하는 방법: 포괄적인 튜토리얼
 
 ## 소개
@@ -176,11 +171,3 @@ Aspose.Email을 사용할 때 다음과 같은 성능 팁을 고려하세요.
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 이 가이드는 Aspose.Email for .NET을 사용하여 이메일의 사용자 지정 헤더를 효과적으로 관리하는 데 필요한 모든 도구와 지식을 제공합니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ईमेल स्वचालन में निपुणता: Aspose.Email .NET के साथ संदेशों को जोड़ना और प्रबंधित करना
 
 ## परिचय
@@ -163,11 +158,3 @@ Aspose.Email का उपयोग करते समय इष्टतम �
 - **सहयता मंच**: [Aspose ईमेल फोरम](https://forum.aspose.com/c/email/10)
 
 .NET के लिए Aspose.Email के साथ अपनी समझ और कौशल को गहरा करने के लिए इन संसाधनों का लाभ उठाएं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

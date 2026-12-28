@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o acesso a mensagens NSF com Aspose.Email para .NET
 
 Você está enfrentando dificuldades para acessar ou gerenciar arquivos do Novell GroupWise (NSF)? Seja para migração de dados, backups ou integração de sistemas, acessar esses arquivos pode ser uma tarefa desafiadora sem as ferramentas certas. Este guia abrangente apresenta uma solução eficaz usando **Aspose.Email para .NET**—uma biblioteca poderosa que simplifica o trabalho com vários formatos de e-mail, incluindo arquivos NSF.
@@ -156,11 +151,3 @@ Agora você tem uma base sólida para acessar e gerenciar mensagens armazenadas 
 - [Acesso de teste gratuito](https://releases.aspose.com/email/net/)
 - [Solicitação de Licença Temporária](https://purchase.aspose.com/temporary-license/)
 - [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

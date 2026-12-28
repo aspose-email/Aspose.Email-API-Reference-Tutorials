@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bảo quản tệp đính kèm TNEF bằng Aspose.Email cho .NET: Hướng dẫn đầy đủ
 
 Bạn có đang gặp khó khăn trong việc duy trì tính toàn vẹn của tệp đính kèm TNEF trong quá trình chuyển đổi email không? Nhiều nhà phát triển gặp khó khăn với các tệp bị hỏng hoặc không đầy đủ do mất ranh giới gốc. Hướng dẫn này sẽ chỉ cho bạn cách sử dụng Aspose.Email cho .NET để bảo toàn liền mạch các ranh giới tệp đính kèm quan trọng này.
@@ -147,11 +142,3 @@ Sẵn sàng áp dụng vào thực tế? Hãy thử triển khai các giải ph�
 - **Ủng hộ**: [Diễn đàn Email Aspose](https://forum.aspose.com/c/email/10)
 
 Chúng tôi hy vọng hướng dẫn này giúp bạn quản lý hiệu quả các tệp đính kèm TNEF trong các dự án .NET của mình bằng Aspose.Email. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

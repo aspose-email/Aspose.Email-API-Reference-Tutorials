@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 查询和显示 Outlook PST 中的用户创建文件夹
 
 ## 介绍
@@ -179,11 +174,3 @@ finally {
 - 免费试用： [下载试用版](https://releases.aspose.com/email/java/)
 
 通过遵循本指南，您可以利用 Aspose.Email for Java 的强大功能更有效地管理您的 Outlook PST 文件！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET AMP 建立互動式電子郵件：綜合指南
 
 ## 介紹
@@ -301,11 +296,3 @@ msgWithTimer.Save(dataDir + "AmpEmailWithTimer.eml");
 - 嘗試不同的 AMP 元件來找到最適合您的廣告活動的元件。
 - 在各種裝置和電子郵件用戶端上測試您的電子郵件以確保相容性。
 - 監控參與度指標來衡量互動式電子郵件的影響。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

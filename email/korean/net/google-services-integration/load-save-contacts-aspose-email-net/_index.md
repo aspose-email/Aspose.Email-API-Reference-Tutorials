@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용하여 연락처를 효율적으로 로드하고 저장하세요
 
 ## 소개
@@ -159,11 +154,3 @@ Aspose.Email을 사용할 때 성능을 최적화하려면:
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET의 강력한 기능을 살펴보고 이 기능이 연락처 관리 프로세스를 어떻게 변화시킬 수 있는지 확인해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

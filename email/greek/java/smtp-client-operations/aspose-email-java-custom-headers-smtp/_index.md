@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με το Aspose.Email Java: Ορισμός προσαρμοσμένων κεφαλίδων email και αποστολή email μέσω SMTP
 
 ## Εισαγωγή
@@ -102,11 +97,3 @@ message.setSubject("test mail");
 // Προσθήκη προσαρμοσμένης κεφαλίδας
 message.getHeaders().add("secret-header\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

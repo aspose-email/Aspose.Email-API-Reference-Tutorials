@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Como preservar formatos de mensagens incorporados ao carregar e-mails no .NET com Aspose.Email
 
 ## Introdução
@@ -145,11 +140,3 @@ Pronto para se aprofundar? Implemente esta solução em seus projetos e explore 
 - **Teste grátis**: Teste o Aspose.Email com uma avaliação gratuita baixando-o [aqui](https://releases.aspose.com/email/net/).
 - **Licença Temporária**: Solicite uma licença temporária para explorar todos os recursos [aqui](https://purchase.aspose.com/temporary-license/).
 - **Apoiar**:Para quaisquer dúvidas ou problemas, visite o [fórum de suporte](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

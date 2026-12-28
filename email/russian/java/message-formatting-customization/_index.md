@@ -5,11 +5,6 @@
 "weight": 3
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по форматированию и настройке электронной почты для Aspose.Email Java
 
 Освойте форматирование содержимого электронной почты с помощью наших подробных учебных пособий по Java Aspose.Email. Эти пошаговые руководства показывают, как создавать HTML-письма с богатым форматированием, устанавливать альтернативное текстовое содержимое, управлять заголовками электронной почты и настраивать внешний вид сообщений. Каждое руководство включает рабочие примеры кода Java, заметки по реализации и передовые методы, которые помогут вам создавать приложения, генерирующие профессионально выглядящие сообщения электронной почты с надлежащим форматированием и настройкой.
@@ -54,11 +49,3 @@
 - [Форум Aspose.Email](https://forum.aspose.com/c/email)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -38,12 +38,6 @@ url: /el/java/customizing-email-headers/setting-priority-and-importance-headers/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Πώς να ορίσετε τις κεφαλίδες Προτεραιότητας και Σημαντικότητας με Aspose.Email
 
 Σε αυτό το ολοκληρωμένο tutorial, **θα μάθετε πώς να ορίζετε την προτεραιότητα** και τις κεφαλίδες σημαντικότητας στα μηνύματα ηλεκτρονικού ταχυδρομείου Java χρησιμοποιώντας το Aspose.Email. Είτε χρειάζεστε **να στείλετε email υψηλής προτεραιότητας** για προτάσεις επιχειρήσεων κρίσιμες χρονικά, είτε απλώς θέλετε να επισημάνετε ένα μήνυμα ως σημαντικό, τα παρακάτω βήματα σας καθοδηγούν σε όλη τη διαδικασία — από τη ρύθμιση του έργου έως την αποστολή του τελικού μηνύματος.
@@ -159,12 +153,3 @@ client.send(message);
 - [Οδηγός Προσαρμογής Κεφαλίδων Email σε Java με Aspose.Email: Πλήρης Εγχειρίδιο](/email/java/message-formatting-customization/customize-email-headers-java-aspose-email/)
 - [Κατακτώντας το Aspose.Email Java: Ορίστε Προσαρμοσμένες Κεφαλίδες Email και Στείλτε Emails Χρησιμοποιώντας SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [Aspose.Email για Java: Πλήρης Οδηγός Δημιουργίας και Αποστολής Emails μέσω SMTP](/email/java/smtp-client-operations/aspose-email-java-create-send-emails/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

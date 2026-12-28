@@ -5,11 +5,6 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java のメール解析と分析チュートリアル
 
 メール解析・分析チュートリアルでは、JavaでAspose.Emailを使用してメールメッセージから貴重な情報を抽出する方法をご紹介します。これらのステップバイステップガイドでは、メールヘッダーの解析、受信者情報の抽出、メッセージ内容の分析、バウンス通知の処理、そして高度なメールインテリジェンスをプログラムで実装する方法を解説します。各チュートリアルには、一般的なメール分析シナリオに対応した実用的なJavaコード例が含まれており、メールデータを効果的に抽出、処理、活用できるアプリケーションの構築に役立ちます。
@@ -69,11 +64,3 @@ Aspose.Email for .NET を使用して NSF メッセージを効率的に読み�
 - [Aspose.Email フォーラム](https://forum.aspose.com/c/email)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

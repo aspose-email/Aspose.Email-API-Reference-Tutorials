@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ανίχνευση και μετατροπή κύριας μορφής email με το Aspose.Email για .NET
 
 Στο σημερινό ψηφιακό τοπίο, η αποτελεσματική επικοινωνία μέσω email είναι ζωτικής σημασίας τόσο για τις προσωπικές όσο και για τις επαγγελματικές αλληλεπιδράσεις. Η διαχείριση διαφορετικών μορφών email μπορεί να είναι δύσκολη, ειδικά όταν πρόκειται για ιδιόκτητες μορφές όπως το Transport Neutral Encapsulation Format (TNEF). Αυτός ο περιεκτικός οδηγός δείχνει πώς να εντοπίσετε εάν ένα μήνυμα email είναι σε μορφή TNEF και να το μετατρέψετε σε άλλες μορφές χρησιμοποιώντας το Aspose.Email για .NET.
@@ -172,11 +167,3 @@ mapiMsg.Save(outputDir);
 - **Υποστήριξη**: [Φόρουμ Κοινότητας Aspose](https://forum.aspose.com/c/email/10)
 
 Καλή κωδικοποίηση και εξερευνήστε τον κόσμο της επεξεργασίας email με το Aspose.Email για .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

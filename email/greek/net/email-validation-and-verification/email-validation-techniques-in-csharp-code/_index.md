@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Τεχνικές επικύρωσης email σε κώδικα C#
 
-
 Η επικύρωση email είναι μια κρίσιμη πτυχή της ανάπτυξης λογισμικού, διασφαλίζοντας ότι οι διευθύνσεις email που εισάγονται από τους χρήστες είναι ακριβείς και σωστά μορφοποιημένες. Το Aspose.Email για .NET παρέχει ισχυρά εργαλεία για την εφαρμογή αποτελεσματικών τεχνικών επικύρωσης email σε κώδικα C#. Σε αυτό το άρθρο, θα σας καθοδηγήσουμε στη διαδικασία βήμα προς βήμα, χρησιμοποιώντας αποσπάσματα κώδικα και παραδείγματα.
-
 
 ## Εισαγωγή στην Επικύρωση Ηλεκτρονικού Ταχυδρομείου
 
@@ -230,11 +222,3 @@ protected void ValidateButton_Click(object sender, EventArgs e)
 ### Πώς μπορώ να αποτρέψω την κακή χρήση της λειτουργίας επικύρωσης email;
 
 Εφαρμόστε μηχανισμούς περιορισμού ρυθμού και CAPTCHA για να αποτρέψετε την κατάχρηση της υπηρεσίας επικύρωσης email σας και να διασφαλίσετε τη νόμιμη χρήση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

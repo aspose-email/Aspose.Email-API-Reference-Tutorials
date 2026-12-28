@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear y guardar tareas de Outlook con Aspose.Email para .NET
 
 ## Introducción
@@ -172,11 +167,3 @@ En esta guía, hemos explorado cómo crear y guardar tareas de Outlook con Aspos
 - **Apoyo:** [Foro de Aspose](https://forum.aspose.com/c/email/10)
 
 ¡Con estos recursos ya está todo listo para aprovechar el poder de Aspose.Email para .NET en sus flujos de trabajo de gestión de tareas!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

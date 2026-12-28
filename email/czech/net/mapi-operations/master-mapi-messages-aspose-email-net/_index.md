@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí zpráv MAPI s Aspose.Email pro .NET
 
 V dnešní digitální době je efektivní správa e-mailů klíčová pro bezproblémovou komunikaci v rámci firem i osobních úkolů. Potřebovali jste někdy programově vytvářet e-maily, které obsahují konkrétní možnosti následné komunikace nebo hlasovací tlačítka? Tento tutoriál vás provede používáním výkonných funkcí... **Aspose.Email** knihovna v .NET k dosažení právě toho.
@@ -192,11 +187,3 @@ Udělejte další krok integrací těchto řešení do vašich projektů nebo pr
 - [Fórum podpory Aspose](https://forum.aspose.com/c/email/10)
 
 Posilte své schopnosti práce s e-maily s Aspose.Email pro .NET ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

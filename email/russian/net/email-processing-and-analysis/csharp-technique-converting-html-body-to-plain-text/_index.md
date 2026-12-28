@@ -7,14 +7,7 @@
 "weight": 19
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Метод C# — преобразование HTML-тела в обычный текст
-
 
 В сегодняшнюю цифровую эпоху общение по электронной почте играет решающую роль в нашей личной и профессиональной жизни. Часто электронные письма содержат HTML-форматированный контент для лучшего представления. Однако бывают ситуации, когда вам может потребоваться извлечь простой текст из HTML-тела электронного письма. Эта статья проведет вас через процесс эффективного выполнения этой задачи с использованием C#, Aspose.Email и Aspose.Words для .NET.
 
@@ -83,11 +76,3 @@ A4: Да, Aspose.Email предоставляет обширные возмож�
 A5: Вы можете изучить документацию и ресурсы API на веб-сайте Aspose по адресу [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/) и [https://reference.aspose.com/words/net/](https://reference.aspose.com/words/net/).
 
 Теперь, когда вы освоили искусство преобразования HTML-контента электронной почты в обычный текст, вы можете расширить свои возможности обработки электронной почты в C#. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

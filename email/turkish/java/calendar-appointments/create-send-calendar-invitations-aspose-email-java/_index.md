@@ -75,10 +75,6 @@ url: /tr/java/calendar-appointments/create-send-calendar-invitations-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Takvim paylaşımını yönetme: Aspose.Email for Java kılavuzu
 
 ## Takvim paylaşımını yönetmeye giriş
@@ -277,11 +273,3 @@ Artık Aspose.Email for Java ile **create calendar sharing invitation** için ta
 - [Aspose.Email Kullanarak Java'da Takvim Öğesi Oluşturma](/email/java/calendar-appointments/create-save-calendar-items-aspose-email-java/)
 - [Aspose Email Java ile Exchange Randevularını Tarihe Göre Filtreleme](/email/java/calendar-appointments/aspose-email-java-filter-exchange-appointments-by-date/)
 - [Aspose.Email ile Java'da Exchange Takvimi Oluşturma – Tam Kılavuz](/email/java/calendar-appointments/mastering-exchange-calendar-management-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

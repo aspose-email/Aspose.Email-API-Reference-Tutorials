@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tạo Email Tương tác với Aspose.Email .NET AMP: Hướng dẫn Toàn diện
 
 ## Giới thiệu
@@ -301,11 +296,3 @@ Bằng cách làm theo hướng dẫn này, bạn có thể tạo email AMP tư�
 - Thử nghiệm với nhiều thành phần AMP khác nhau để tìm ra thành phần phù hợp nhất cho chiến dịch của bạn.
 - Kiểm tra email của bạn trên nhiều thiết bị và ứng dụng email khác nhau để đảm bảo khả năng tương thích.
 - Theo dõi số liệu về mức độ tương tác để đo lường tác động của email tương tác.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

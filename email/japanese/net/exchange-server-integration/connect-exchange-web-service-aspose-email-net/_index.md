@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用した Exchange Web サービスへの接続: 包括的なガイド
 
 ## 導入
@@ -194,11 +189,3 @@ Aspose.Email for .NET を使用して Exchange Web サービスに接続し、�
    - バッチ処理と非同期操作を活用します。
 3. **異なるバージョンの Exchange Server に接続できますか?**
    - はい、Aspose.Email は EWS を通じてさまざまな Exchange サーバー バージョンをサポートしています。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

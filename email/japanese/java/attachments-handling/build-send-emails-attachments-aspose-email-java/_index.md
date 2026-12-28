@@ -72,11 +72,6 @@ url: /ja/java/attachments-handling/build-send-emails-attachments-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用した添付ファイル付き HTML メール（Java）の送信
 
 ## はじめに
@@ -285,11 +280,3 @@ Aspose.Email for Java を使用して **send HTML email java** を実現し、�
 - [Java で Aspose.Email を使用してメールを送信する方法：SMTP クライアント操作の包括的ガイド](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [Aspose.Email Java のマスタリング：カスタムメールヘッダーの設定と SMTP を使用したメール送信](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [Aspose.Email for Java を使用してメールメッセージから添付ファイルを抽出する方法](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

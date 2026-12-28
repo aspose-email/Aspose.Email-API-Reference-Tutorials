@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Mengekstrak Teks dan Tautan dari Tag Jangkar HTML Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -182,11 +177,3 @@ Bereksperimenlah dengan struktur HTML yang berbeda atau perluas fungsionalitas d
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Dengan mengikuti panduan ini, Anda telah membekali diri dengan pengetahuan untuk mengekstrak dan mengelola data hyperlink secara efisien dalam aplikasi .NET menggunakan Aspose.Email for .NET. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

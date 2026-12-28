@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 從 Outlook MSG 檔案中擷取附件：綜合指南
 
 ## 介紹
@@ -146,11 +141,3 @@ MapiMessage message = MapiMessage.FromFile(dataDir + "/" + fileName);
 - **支援論壇**： [Aspose 電子郵件社區](https://forum.aspose.com/c/email/10)
 
 採取下一步行動並實施您今天學到的知識！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

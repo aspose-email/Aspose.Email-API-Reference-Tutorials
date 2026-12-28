@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatización del correo electrónico: conectar y administrar listas de Exchange con Aspose.Email para .NET
 
 ## Introducción
@@ -148,11 +143,3 @@ Siguiendo esta guía, ha aprendido a conectarse a EWS y a ampliar las listas de 
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
 
 ¡Sumérjase en el mundo de la automatización del correo electrónico con Aspose.Email para .NET y mejore las capacidades de su aplicación hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

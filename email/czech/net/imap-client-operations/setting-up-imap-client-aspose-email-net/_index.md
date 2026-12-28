@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak nastavit klienta IMAP pomocí Aspose.Email pro .NET: Podrobný návod
 
 ## Zavedení
@@ -170,11 +165,3 @@ této příručce jsme se popsali s nastavením klienta IMAP a načítáním hla
 - **Podpora:** [E-mailové fórum Aspose](https://forum.aspose.com/c/email/10)
 
 Implementujte tyto strategie a odemkněte si výkonné e-mailové funkce ve svých .NET aplikacích s Aspose.Email. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

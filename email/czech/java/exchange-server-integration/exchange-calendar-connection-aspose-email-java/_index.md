@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak připojit kalendář Exchange pomocí Aspose.Email pro Javu
 
 ## Zavedení
@@ -213,11 +208,3 @@ Pro zajištění efektivního výkonu při práci s velkými objemy dat kalendá
 
 ## Závěr
 V tomto tutoriálu jsme prozkoumali, jak se připojit k serveru Exchange a spravovat položky kalendáře pomocí Aspose.Email pro Javu. Dodržením těchto kroků můžete efektivně integrovat funkce kalendáře Exchange do svých aplikací v Javě, čímž zvýšíte produktivitu a možnosti automatizace.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

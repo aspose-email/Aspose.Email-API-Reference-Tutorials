@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo crear y enviar solicitudes de reunión con Aspose.Email para .NET: guía paso a paso
 
 ## Introducción
@@ -206,11 +201,3 @@ Ya aprendió a crear y enviar solicitudes de reunión con Aspose.Email para .NET
 - **Apoyo**: [Foro de Aspose](https://forum.aspose.com/c/email/10) 
 
 ¡Comience a explorar Aspose.Email hoy mismo para transformar la forma en que gestiona reuniones y comunicaciones en sus aplicaciones!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

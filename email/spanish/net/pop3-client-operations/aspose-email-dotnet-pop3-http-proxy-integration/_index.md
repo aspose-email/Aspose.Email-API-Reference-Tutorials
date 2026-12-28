@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo acceder a buzones POP3 mediante un proxy HTTP con Aspose.Email para .NET: guía paso a paso
 
 ## Introducción
@@ -164,11 +159,3 @@ Para explorar más a fondo, considere profundizar en la documentación de Aspose
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
 
 Al integrar la información y los fragmentos de código de esta guía, podrá implementar eficazmente el acceso POP3 mediante proxy HTTP en sus aplicaciones .NET. ¡Que disfrute programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

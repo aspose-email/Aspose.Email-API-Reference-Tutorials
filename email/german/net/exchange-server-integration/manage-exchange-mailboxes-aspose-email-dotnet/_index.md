@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So verbinden und verwalten Sie Exchange-Postfächer mit Aspose.Email für .NET
 
 ## Einführung
@@ -195,11 +190,3 @@ A5: Die kostenlose Testversion bietet eingeschränkte Funktionalität. Um alle F
 - **Herunterladen**: [Neueste Version auf GitHub](https://releases.aspose.com/email/net/)
 - **Kaufen**: [Lizenz kaufen](https://purchase.aspose.com/buy)
 - **Kostenlose Testversion**: [Versuchen Sie Aspose.Email](https://downloads.aspose.com/email-net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

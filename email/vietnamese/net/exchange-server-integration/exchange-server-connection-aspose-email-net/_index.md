@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kết nối máy chủ Exchange bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -184,11 +179,3 @@ Hãy thử triển khai kết nối này vào dự án của bạn ngay hôm nay
 - **Ủng hộ:** [Diễn đàn Email Aspose](https://forum.aspose.com/c/email/10)
 
 Hướng dẫn này được thiết kế để giúp bạn bắt đầu hiệu quả, nhưng hãy luôn tham khảo tài liệu chính thức để biết hướng dẫn và cập nhật chi tiết hơn. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java용 Aspose.Email을 사용하여 Exchange 메시지를 EML 및 MSG로 저장하는 방법
 
 ## 소개
@@ -182,12 +177,3 @@ A: 메시지 URI와 디렉터리가 존재하고 올바르게 지정되었는지
 - **다운로드**: [최신 릴리스](https://releases.aspose.com/email/java/)
 - **구입**: [Aspose.Email 구매](https://purchase.aspose.com/buy)
 - **무료 체험**: [무료 체험판을 받아보세요](https://releases.aspose.com/email/java/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

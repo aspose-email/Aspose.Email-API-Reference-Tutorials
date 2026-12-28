@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak stahovat e-maily z Exchange Serveru pomocí Aspose.Email v Javě
 
 ## Zavedení
@@ -177,11 +172,3 @@ Podrobnější informace a podporu naleznete v níže uvedených zdrojích.
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
 
 Implementujte toto řešení ještě dnes a snadno zefektivnite svůj pracovní postup správy e-mailů!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

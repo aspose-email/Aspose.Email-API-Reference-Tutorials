@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET का उपयोग करके Outlook ईमेल में वोटिंग बटन जोड़ें
 
 ## परिचय
@@ -165,11 +160,3 @@ mapi.Save(dataDir + "/UpdatedMessage_out.msg");
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
 
 इन संसाधनों और अपने नए कौशल के साथ, आप .NET के लिए Aspose.Email का उपयोग करके अपने ईमेल संचार को बेहतर बनाने के लिए अच्छी तरह से सुसज्जित हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

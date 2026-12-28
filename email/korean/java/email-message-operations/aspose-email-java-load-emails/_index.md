@@ -43,11 +43,6 @@ url: /ko/java/email-message-operations/aspose-email-java-load-emails/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용한 EML 로드로 이메일 헤더 추출
 
 ## 소개
@@ -262,17 +257,8 @@ MailMessage htmlMailMessage = MailMessage.load("YOUR_DOCUMENT_DIRECTORY/test.htm
 **Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
 **Author:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## 관련 튜토리얼
 
 - [Aspose.Email for Java로 EML 이메일을 효율적으로 로드 및 표시](/email/java/email-message-operations/load-display-eml-emails-aspose-java/)
 - [Java에서 이메일 처리 마스터: Aspose.Email으로 EML 파일 로드](/email/java/email-message-operations/master-email-processing-java-aspose-email/)
 - [Aspose.Email for Java를 사용해 EML을 MSG로 변환 – 종합 가이드](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

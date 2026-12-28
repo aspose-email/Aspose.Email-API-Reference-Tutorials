@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ xác thực Google OAuth và quản lý lịch Gmail với Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -176,11 +171,3 @@ Tiếp theo là gì? Khám phá thêm các tính năng trong [Tài liệu Aspose
 - **Ủng hộ**: [Diễn đàn Email Aspose](https://forum.aspose.com/c/email/10)
 
 Với kiến thức này, giờ đây bạn đã có thể tận dụng tối đa Aspose.Email for .NET trong các dự án của mình. Chúc bạn viết code vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

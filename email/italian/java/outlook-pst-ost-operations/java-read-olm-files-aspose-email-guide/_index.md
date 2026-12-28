@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Java: leggere file OLM con Aspose.Email - Una guida completa
 
 ## Introduzione
@@ -190,11 +185,3 @@ Esplora ulteriori funzionalità della libreria Aspose.Email visitando il loro [d
    - Garantire la corretta gestione e utilizzo delle eccezioni `try-finally` blocchi per gestire efficacemente le risorse.
 5. **Come posso aggiornare la versione della libreria in Maven?**
    - Modificare il `<version>` tagga nel tuo `pom.xml` file con l'ultimo numero di versione disponibile da Aspose [Repository Maven](https://repository.aspose.com/webapp/#/artifacts/browse/tree/General/repo/com/aspose).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

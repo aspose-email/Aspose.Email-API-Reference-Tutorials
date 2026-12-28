@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mails verzenden met losgekoppelde certificaten met Aspose.Email voor .NET
 
 ## Invoering
@@ -167,11 +162,3 @@ Volgende stappen kunnen zijn het verkennen van aanvullende functies van Aspose.E
 - **Gratis proefperiode:** https://releases.aspose.com/email/net/
 - **Tijdelijke licentie:** https://purchase.aspose.com/tijdelijke-licentie/
 - **Ondersteuningsforum:** https://forum.aspose.com/c/email/10
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

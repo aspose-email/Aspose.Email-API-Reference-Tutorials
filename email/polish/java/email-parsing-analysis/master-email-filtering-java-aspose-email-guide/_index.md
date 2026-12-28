@@ -59,11 +59,6 @@ url: /pl/java/email-parsing-analysis/master-email-filtering-java-aspose-email-gu
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak filtrować e-maile w Javie przy użyciu Aspere.Email – Przewodnik dla programistów
 
 ## Wprowadzenie
@@ -353,12 +348,3 @@ A: Licencja tymczasowa usuwa znak wodny i ograniczenia wersji próbnej; pełna l
 - [Pobierz e-maile z serwera IMAP przy użyciu Aspose.Email for Java: Przewodnik krok po kroku](/email/java/imap-client-operations/fetch-emails-imap-aspose-java/)
 - [Opanuj inicjalizację klienta IMAP w Javie z Aspose.Email: Kompletny przewodnik](/email/java/imap-client-operations/imap-client-initialization-java-aspose-email/)
 - [Jak wykonać kopię zapasową e-maili IMAP przy użyciu Aspose.Email for Java: Przewodnik krok po kroku](/email/java/imap-client-operations/imap-backup-aspose-email-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

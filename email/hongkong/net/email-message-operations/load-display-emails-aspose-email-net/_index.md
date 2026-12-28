@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 載入和顯示電子郵件內容：綜合指南
 
 ## 介紹
@@ -154,11 +149,3 @@ Aspose.Email for .NET 可以處理多種格式，包括 PST、MSG 等。
 - **支援論壇**： [Aspose 電子郵件支持](https://forum.aspose.com/c/email/10)
 
 按照本指南，您可以使用 Aspose.Email 在 .NET 應用程式中有效地實現電子郵件載入和顯示功能。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

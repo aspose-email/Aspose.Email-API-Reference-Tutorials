@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile E-postadan Gömülü Nesneleri Çıkarma
-
 
 ## E-postalardaki Gömülü Nesnelere Giriş
 
@@ -121,11 +114,3 @@ Evet, çıkarılan gömülü nesneleri kaydetmeden önce düzenleyebilirsiniz. A
 ### Aspose.Email for .NET kullanımına ilişkin daha fazla örneği nerede bulabilirim?
 
 Daha fazla kod örneği ve öğreticiyi şu adreste bulabilirsiniz: [API Referansı](https://reference.aspose.com/email/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email と EWS の統合による .NET での効率的なタスク管理
 
 今日のめまぐるしく変化するビジネス環境において、複数のプロジェクトをこなしたり、チームを円滑に連携させたりするためには、効率的なタスク管理が不可欠です。このチュートリアルでは、Aspose.Email .NET を用いて Exchange Web Services (EWS) を統合し、シームレスなタスク管理を実現する方法を説明します。
@@ -168,11 +163,3 @@ A5: 訪問 [Asposeフォーラム](https://forum.aspose.com/c/email/10) コミ�
 - **購入**必要な場合はライセンスを購入してください [Aspose 購入ページ](https://purchase.aspose.com/buy)
 - **無料トライアル**Aspose.Emailを無料トライアルでお試しください [Aspose 無料トライアル](https://releases.aspose.com/email/net/)
 - **一時ライセンス**一時ライセンスを申請する [Aspose 一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

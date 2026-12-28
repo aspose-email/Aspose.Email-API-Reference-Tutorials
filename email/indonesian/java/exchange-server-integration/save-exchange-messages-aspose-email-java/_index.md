@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menyimpan Pesan Exchange sebagai EML dan MSG Menggunakan Aspose.Email untuk Java
 
 ## Perkenalan
@@ -182,12 +177,3 @@ A: Verifikasi bahwa URI dan direktori pesan ada dan ditentukan dengan benar. Pas
 - **Unduh**: [Rilis Terbaru](https://releases.aspose.com/email/java/)
 - **Pembelian**: [Beli Aspose.Email](https://purchase.aspose.com/buy)
 - **Uji Coba Gratis**: [Dapatkan Uji Coba Gratis](https://releases.aspose.com/email/java/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

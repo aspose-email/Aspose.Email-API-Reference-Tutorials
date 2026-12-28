@@ -11,11 +11,6 @@ url: /zh-hant/java/calendar-appointments/extract-outlook-calendar-to-ics-aspose-
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 將 PST 轉換為 ICS
 
 ## 簡介：將 PST 轉換為 ICS
@@ -195,11 +190,3 @@ A: 將項目分批處理，考慮使用平行串流，並確保及時釋放 `Per
 **最後更新：** 2026-03-23  
 **測試環境：** Aspose.Email for Java 25.4 (jdk16)  
 **作者：** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Interaktív e-mailek létrehozása az Aspose.Email .NET AMP segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -301,11 +296,3 @@ Ezt az útmutatót követve interaktív és lebilincselő AMP e-maileket hozhats
 - Kísérletezz különböző AMP-összetevőkkel, hogy megtaláld a kampányaidhoz leginkább illőt.
 - Teszteld az e-mailjeidet különböző eszközökön és levelezőprogramokon a kompatibilitás biztosítása érdekében.
 - Figyelje az elköteleződési mutatókat az interaktív e-mailek hatásának mérésére.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

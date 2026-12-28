@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak načíst a uložit kontakty z Outlooku PST pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -193,11 +188,3 @@ Jste připraveni uvést své nově nabyté dovednosti do praxe? Experimentujte s
 - [Fórum podpory Aspose](https://forum.aspose.com/c/email/10)
 
 Tento tutoriál slouží jako vaše brána k efektivní správě e-mailových kontaktů s Aspose.Email pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

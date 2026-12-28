@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan hozhatunk létre MAPI naplóbejegyzéseket mellékletekkel C#-ban az Aspose.Email .NET használatával
 
 ## Bevezetés
@@ -145,11 +140,3 @@ Ezzel az oktatóanyaggal megtanultad, hogyan hozhatsz létre MAPI naplót az Asp
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Az Aspose.Email .NET elsajátításával hatékonyabbá teheted az e-mailekkel kapcsolatos munkafolyamataidat a fokozott automatizálás és szervezettség révén. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

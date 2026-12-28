@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Microsoft Exchange Server ile Java için Aspose.Email Nasıl Kurulur ve Kullanılır
 
 ## giriiş
@@ -199,11 +194,3 @@ Java için Aspose.Email'i başarıyla kurdunuz, bir Exchange Server'a bağlandı
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for Java ile e-posta otomasyonunda ustalaşma yolculuğunuza bugün başlayın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

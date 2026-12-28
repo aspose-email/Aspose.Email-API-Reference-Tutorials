@@ -67,11 +67,6 @@ url: /ko/java/email-message-operations/aspose-email-java-load-email-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용하여 이메일 메시지 로드 방법 – 이메일 로드
 
 ## 소개
@@ -236,12 +231,3 @@ A: 공식 문서와 샘플 프로젝트는 아래 링크에서 확인할 수 있
 - [Aspose.Email를 사용한 Java에서 EML 파일 로드 및 저장 방법: 완전 가이드](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [Aspose.Email로 Java에서 eml 파일을 읽고 첨부 파일을 검사하기](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
 - [Aspose.Email for Java를 사용해 EML을 MSG로 변환하기: 종합 가이드](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

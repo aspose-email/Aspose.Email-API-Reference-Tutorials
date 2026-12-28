@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zarządzanie zadaniami głównymi na serwerze Exchange przy użyciu Aspose.Email dla .NET
 
 Skuteczne zarządzanie zadaniami jest niezbędne w każdym środowisku biznesowym, szczególnie podczas obsługi rozbudowanej komunikacji e-mailowej i planowania. Ten kompleksowy przewodnik pokaże, jak używać Aspose.Email dla .NET, aby usprawnić zarządzanie zadaniami na serwerze Exchange.
@@ -176,11 +171,3 @@ Gotowy do wdrożenia tych rozwiązań? Przejdź do [Dokumentacja Aspose'a](https
 - **Bezpłatna wersja próbna**:Rozpocznij od bezpłatnego okresu próbnego, aby ocenić funkcje w [ten link](https://releases.aspose.com/email/net/).
 - **Licencja tymczasowa**:Uzyskaj tymczasową licencję na rozszerzone testy od [Tutaj](https://purchase.aspose.com/temporary-license/).
 - **Wsparcie**: Potrzebujesz pomocy? Dołącz do forów społeczności Aspose lub skontaktuj się bezpośrednio z pomocą techniczną.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

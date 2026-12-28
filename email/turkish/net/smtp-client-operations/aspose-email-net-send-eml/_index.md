@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak EML ile E-posta Gönderme: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -180,11 +175,3 @@ Bu çözümü projenizde uygulamaya hazır mısınız? Bugün Aspose.Email ile d
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for .NET'ten en iyi şekilde yararlanmak ve uygulamanızın e-posta yeteneklerini geliştirmek için bu kaynakları inceleyin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

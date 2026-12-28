@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanılarak MAPI Mesajlarında Oylama Seçenekleri Nasıl Ayarlanır
 
 ## giriiş
@@ -169,11 +164,3 @@ Bu kılavuzu takip ederek, Aspose.Email for .NET kullanarak MAPI mesajlarında o
 - **Ücretsiz Deneme**: [Başlayın](https://releases.aspose.com/email/net/)
 - **Geçici Lisans**: [Buraya Başvurun](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Topluluk Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

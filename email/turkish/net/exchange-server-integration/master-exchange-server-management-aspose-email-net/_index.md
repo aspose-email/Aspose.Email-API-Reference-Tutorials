@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET ile Exchange Server Bağlantıları ve Klasör Yönetiminde Ustalaşma
 
 ## giriiş
@@ -211,11 +206,3 @@ Bir sonraki adımı atmaya hazır mısınız? Bu çözümü ortamınıza uygulam
 - **İndirmek**: [Aspose.E-posta Bültenleri](https://releases.aspose.com/email/net/)
 - **Satın almak**: [Aspose.E-posta satın al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: [Aspose.Email Ücretsiz Deneme](https://www.aspose.com/purchase/pricing.aspx?id=119)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

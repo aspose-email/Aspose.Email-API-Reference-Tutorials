@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # เรียนรู้ไฟล์ PST ของ Outlook ด้วย Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -204,11 +199,3 @@ A5: Aspose.Email รองรับไฟล์ PST ทั้ง ANSI และ 
 - **ทดลองใช้งานฟรี:** [ทดลองใช้ Aspose Email ฟรี](https://releases.aspose.com/email/net/)
 - **ใบอนุญาตชั่วคราว:** [ขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - **สนับสนุน:** [ฟอรัม Aspose - การสนับสนุนและการสนทนาของชุมชน](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

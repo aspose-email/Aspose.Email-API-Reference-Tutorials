@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # E-Mail-Validierung und -Verifizierung
-
 
 ## Einführung
 
@@ -31,11 +24,3 @@ Die Tutorials zur E-Mail-Verifizierung ermöglichen Entwicklern, die Existenz un
 ## Tutorials zur E-Mail-Validierung und -Verifizierung
 ### [E-Mail-Validierungstechniken in C#-Code](./email-validation-techniques-in-csharp-code/)
 Erfahren Sie, wie Sie E-Mail-Adressen in C# mit Aspose.Email für .NET effektiv validieren. Schritt-für-Schritt-Anleitung mit Quellcode. Verbessern Sie die Datengenauigkeit und das Benutzererlebnis.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

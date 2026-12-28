@@ -87,10 +87,6 @@ url: /th/java/attachments-handling/aspose-email-java-eml-tnef-handling/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # เก็บถาวรอีเมล Outlook ด้วย TNEF ใน EML โดยใช้ Aspose.Email
 
 ## บทนำ
@@ -371,10 +367,3 @@ A: ได้—เมื่อบันทึกด้วย `PreserveTnefAttach
 - [รักษาไฟล์แนบ TNEF ในไฟล์ EML ด้วย Aspose.Email for Java – คู่มือฉบับสมบูรณ์](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
 - [แปลง msg เป็น eml java – คู่มือไฟล์แนบ TNEF ของ Aspose.Email](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
 - [อ่านไฟล์ eml ด้วย java และตรวจสอบไฟล์แนบด้วย Aspose.Email](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

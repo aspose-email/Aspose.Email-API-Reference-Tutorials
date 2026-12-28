@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So laden Sie E-Mails vom Exchange Server mit Aspose.Email Java herunter
 
 ## Einführung
@@ -177,11 +172,3 @@ Ausführlichere Informationen und Unterstützung erhalten Sie in den unten aufge
 - [Support-Forum](https://forum.aspose.com/c/email/10)
 
 Implementieren Sie diese Lösung noch heute und optimieren Sie mühelos Ihren E-Mail-Verwaltungs-Workflow!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

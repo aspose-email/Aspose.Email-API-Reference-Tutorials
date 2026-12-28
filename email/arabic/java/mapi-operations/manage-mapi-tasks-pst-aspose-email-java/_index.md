@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة مهام MAPI في PST باستخدام Aspose.Email لـ Java
 
 إدارة مهام Microsoft Outlook MAPI بكفاءة أمرٌ بالغ الأهمية للإنتاجية الشخصية ونجاح مشاريع الشركات. سيرشدك هذا الدليل الشامل إلى كيفية إنشاء مهام MAPI وإدارتها باستخدام مكتبة Aspose.Email القوية لـ Java.
@@ -178,11 +173,3 @@ taskFolder.addMapiMessageItem(task);
 - [نسخة تجريبية مجانية](https://releases.aspose.com/email/java/)
 - [رخصة مؤقتة](https://purchase.aspose.com/temporary-license/)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

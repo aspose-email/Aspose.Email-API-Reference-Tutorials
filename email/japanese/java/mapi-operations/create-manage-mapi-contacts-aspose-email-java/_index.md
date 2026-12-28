@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java で MAPI 連絡先をマスターする
 
 ## 導入
@@ -223,11 +218,3 @@ Aspose.Email for Java を使用する際のパフォーマンスを最適化す�
 
 ## リソース
 - **ドキュメント**Aspose の公式ドキュメント サイトで包括的なガイドをご覧ください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

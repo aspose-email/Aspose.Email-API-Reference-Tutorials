@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email .NET：通过 IMAP 高效获取未读邮件
 
 ## 介绍
@@ -205,11 +200,3 @@ ImapQueryBuilder 用于过滤未读电子邮件，确保您只处理尚未阅读
 
 4. **可以使用 Aspose.Email .NET 下载附件吗？**
    - 当然！您可以使用 Aspose.Email 的 API 获取并保存电子邮件附件。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

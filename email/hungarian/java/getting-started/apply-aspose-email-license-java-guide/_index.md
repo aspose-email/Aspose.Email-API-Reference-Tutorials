@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan kell Aspose.Email licencet alkalmazni Java-ban
 
 ## Bevezetés
@@ -171,11 +166,3 @@ A5: Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/email/
 - **Ingyenes próbaverzió**: Próbálja ki a funkciókat a [ingyenes próbaverzió](https://releases.aspose.com/email/java/).
 - **Ideiglenes engedély**: Ideiglenes engedély igénylése [Aspose weboldala](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**Problémák esetén kérjen segítséget az Aspose támogatási fórumairól vagy a dokumentációból.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

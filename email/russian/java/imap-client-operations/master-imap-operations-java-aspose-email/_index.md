@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освойте операции IMAP в Java с помощью библиотеки Aspose.Email
 
 ## Введение
@@ -245,11 +240,3 @@ public class DeleteFolder {
 - «Операции IMAP в Java»
 - «Aspose.Email для Java»
 - «Управление электронной почтой Java»
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

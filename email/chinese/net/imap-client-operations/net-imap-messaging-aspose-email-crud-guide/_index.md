@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 进行 .NET IMAP 消息传递：全面的 CRUD 操作指南
 
 ## 介绍
@@ -217,11 +212,3 @@ try {
 ## 结论
 
 遵循本指南，您可以在基于 IMAP 的应用程序中有效地使用 Aspose.Email for .NET 实现 CRUD 操作。这不仅增强了功能，还确保了高效的电子邮件管理。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 코드를 사용하여 원래 경계 유지
-
 
 ## 원래 경계 보존 소개
 
@@ -115,11 +108,3 @@ Aspose.Email 라이브러리를 사용하면 원래 경계를 유지하면서 �
 ### Aspose.Email for .NET에 대한 자세한 정보는 어디에서 찾을 수 있나요?
 
 포괄적인 문서와 예제는 다음에서 찾을 수 있습니다. [Aspose.Email 문서](https://reference.aspose.com/email/net/) 페이지.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

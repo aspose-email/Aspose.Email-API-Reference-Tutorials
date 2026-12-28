@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用して .NET で POP3 クライアントを実装する方法
 
 ## 導入
@@ -178,11 +173,3 @@ finally
    - はい、更新するだけです `host` プロバイダーの POP3 サーバー アドレスと一致する変数。
 4. **Aspose.Email を使用して電子メールを取得する場合、どのようなセキュリティ対策を考慮する必要がありますか?**
    - 常に安全な接続を確保し、パスワードなどの機密データを責任を持って扱ってください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

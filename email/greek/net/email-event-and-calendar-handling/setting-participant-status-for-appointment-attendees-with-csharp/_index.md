@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ορισμός κατάστασης συμμετέχοντα για συμμετέχοντες σε ραντεβού με C#
-
 
 ## Εισαγωγή στο Aspose.Email για .NET
 
@@ -117,11 +110,3 @@ appointment.Attendees[1].ParticipantStatus = AppointmentParticipantStatus.Declin
 ### Πού μπορώ να βρω περισσότερη τεκμηρίωση και πόρους;
 
 Για πιο λεπτομερή τεκμηρίωση και πόρους, ανατρέξτε στην τεκμηρίωση Aspose.Email για .NET: [Aspose.Email για την τεκμηρίωση .NET](https://reference.aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

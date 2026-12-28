@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение автоматизации SMTP с помощью Aspose.Email .NET: подробное руководство
 
 ## Введение
@@ -183,11 +178,3 @@ smtpClient.SecurityOptions = SecurityOptions.SSLExplicit;
 - **Поддерживать**: [Форум электронной почты Aspose](https://forum.aspose.com/c/email/10)
 
 С этим руководством вы будете хорошо подготовлены к внедрению эффективной автоматизации электронной почты в ваши .NET-приложения с использованием Aspose.Email. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

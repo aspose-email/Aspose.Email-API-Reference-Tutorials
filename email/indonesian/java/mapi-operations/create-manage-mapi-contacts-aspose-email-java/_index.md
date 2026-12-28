@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Kontak MAPI dengan Aspose.Email untuk Java
 
 ## Perkenalan
@@ -223,11 +218,3 @@ Ambil tindakan sekarang dengan mencoba contoh-contoh yang diberikan dan lihat ba
 
 ## Sumber daya
 - **Dokumentasi**: Jelajahi panduan lengkap di situs dokumentasi resmi Aspose.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

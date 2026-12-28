@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI-notities maken en opslaan in PST-bestanden met Aspose.Email voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -172,11 +167,3 @@ Klaar om je vaardigheden verder te ontwikkelen? Implementeer deze oplossing in e
 - **Ondersteuningsforum**: [Doe mee aan de discussie](https://forum.aspose.com/c/email/10)
 
 Nu beschikt u over de kennis om Aspose.Email voor .NET te gebruiken voor het beheren van MAPI-notities in PST-bestanden. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

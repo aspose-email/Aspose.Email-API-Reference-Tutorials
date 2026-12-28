@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hoe u verbinding kunt maken met en mailboxinformatie kunt ophalen met Aspose.Email .NET
 
 ## Invoering
@@ -156,11 +151,3 @@ Voor meer informatie kunt u de aanvullende functies van Aspose.Email bekijken, z
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Begin vandaag nog met de implementatie van uw e-mailbeheeroplossingen met Aspose.Email .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET ile Görev Yönetiminde Ustalaşın
 ## giriiş
 Günümüzün hızlı tempolu çalışma ortamlarında, özellikle Microsoft Exchange Server ile arayüz oluştururken, verimli görev yönetimi hayati önem taşır. Bu eğitim, bir EWS istemcisi ayarlayarak ve görevleri belirli ölçütlere göre getirerek Aspose.Email for .NET kullanarak görev alma işleminin nasıl otomatikleştirileceğini gösterir.
@@ -195,11 +190,3 @@ Bu çözümleri bugün projelerinize uygulamaya çalışın ve görev yönetimi 
 - [İndirmek](https://releases.aspose.com/email/net/)
 - [Satın almak](https://purchase.aspose.com/buy)
 - [Ücretsiz Deneme](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

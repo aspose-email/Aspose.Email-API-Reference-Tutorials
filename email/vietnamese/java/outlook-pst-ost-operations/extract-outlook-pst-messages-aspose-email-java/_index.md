@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách trích xuất tin nhắn Outlook PST bằng Aspose.Email cho Java: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -180,11 +175,3 @@ A: Các tùy chọn bao gồm giấy phép dùng thử miễn phí, giấy phép
 - **Tài liệu**: [Hướng dẫn tham khảo](https://reference.aspose.com/email/java/)
 - **Tải về**: [Bản phát hành mới nhất](https://releases.aspose.com/email/java/)
 - **Mua**: [Mua ngay](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

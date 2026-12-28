@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して IMAP サーバーに接続する方法: 完全ガイド
 ## 導入
 プログラムによるメール管理は、特にサーバー接続を扱う場合は困難な作業になりがちです。しかし、適切なツールを使用すれば、メール管理タスクを効率的かつ安全に合理化できます。このチュートリアルでは、.NETの強力なAspose.Emailライブラリを使用してIMAPサーバーに接続する方法について説明します。
@@ -120,11 +115,3 @@ Aspose.Email を使用する際の最適なパフォーマンス:
 - **一時ライセンス**： [一時ライセンスを取得する](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [Asposeフォーラム](https://forum.aspose.com/c/email/10)
 この包括的なガイドを読めば、Aspose.Email を使って .NET プロジェクトに IMAP サーバー接続を実装できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

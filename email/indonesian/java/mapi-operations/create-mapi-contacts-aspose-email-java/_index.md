@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Kontak MAPI di Java Menggunakan Aspose.Email: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -178,11 +173,3 @@ public static void createPstAndAddContacts(MapiContact[] contacts) {
 1. **Sistem CRM:** Otomatisasi pembuatan kontak dalam perangkat lunak manajemen hubungan pelanggan.
 2. **Klien Email:** Tingkatkan klien email dengan mengintegrasikan fitur manajemen kontak yang tangguh.
 3. **Sinkronisasi Buku Alamat:** Gunakan fungsi ini untuk menyinkronkan kontak di berbagai platform dan perangkat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

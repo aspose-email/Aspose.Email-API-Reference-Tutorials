@@ -66,11 +66,6 @@ url: /el/java/exchange-server-integration/aspose-email-java-ews-client-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Δημιουργία Πελάτη EWS Java – Αυτοματοποιήστε το Email με Aspose.Email
 
 ## Εισαγωγή
@@ -277,14 +272,8 @@ A: Ναι. Η βιβλιοθήκη επεξεργάζεται γραμματοκ
    );
    ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Σχετικά Μαθήματα
 
 - [Αρχικοποίηση Aspose.Email Java για Exchange Server: Ανάκτηση Πληροφοριών Γραμματοκιβωτίου](/email/java/exchange-server-integration/aspose-email-java-exchange-client-mailbox-info/)
 - [Αποτελεσματική Σύνδεση και Καταγραφή Μηνυμάτων Exchange Χρησιμοποιώντας Aspose.Email for Java: Ένας Πλήρης Οδηγός](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Πώς να Συνδεθείτε σε Διακομιστή Exchange Χρησιμοποιώντας EWS με Aspose.Email for Java: Ένας Πλήρης Οδηγός](/email/java/exchange-server-integration/exchange-server-ews-aspose-email-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

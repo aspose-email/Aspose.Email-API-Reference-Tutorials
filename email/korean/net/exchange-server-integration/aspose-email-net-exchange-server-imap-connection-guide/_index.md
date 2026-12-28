@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET을 사용하여 Exchange Server에 연결: 포괄적인 ImapClient 가이드
 
 ## 소개
@@ -180,11 +175,3 @@ imapClient.Dispose(); // 리소스를 해제합니다.
 ## FAQ 섹션
 **1. Aspose.Email .NET이란 무엇이고, 왜 사용해야 합니까?**
 - *답변*: Aspose.Email .NET은 .NET 애플리케이션에서 이메일 작업을 프로그래밍 방식으로 처리하는 라이브러리입니다. Exchange 서버 연결을 위한 IMAP을 포함한 다양한 프로토콜을 지원합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

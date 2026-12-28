@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser la gestion des dossiers Exchange Server avec Aspose.Email pour .NET
 
 Une gestion efficace des dossiers d'une boîte aux lettres Exchange Server est essentielle pour organiser vos échanges par e-mail et améliorer votre productivité. Ce guide complet vous explique comment utiliser la bibliothèque Aspose.Email pour .NET pour créer, gérer et supprimer des dossiers sur votre serveur Exchange, en tirant parti de ses puissantes fonctionnalités.
@@ -246,11 +241,3 @@ Pour optimiser les performances lors de l'utilisation d'Aspose.Email pour .NET 
 - **Traitement par lots :** Gérez les opérations de dossier par lots pour réduire la charge du serveur.
 - **Gestion des erreurs :** Implémentez une gestion des erreurs robuste pour les problèmes de réseau et les accès non autorisés.
 - **Gestion de la mémoire :** Jetez rapidement les objets inutilisés pour libérer des ressources.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

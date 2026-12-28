@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Weekly Task Scheduler với Aspose.Email .NET: Làm chủ Lịch & Cuộc hẹn
 
 ## Giới thiệu
@@ -144,11 +139,3 @@ A: Cấu hình sai múi giờ hoặc sử dụng cú pháp RRULE không đúng c
 - **Ủng hộ:** Tham gia thảo luận hoặc tìm kiếm sự hỗ trợ trong [Diễn đàn Aspose](https://forum.aspose.com/c/email/10).
 
 Bằng cách tận dụng Aspose.Email cho .NET, bạn có thể tạo các ứng dụng lập lịch mạnh mẽ giúp tăng năng suất và hợp lý hóa việc quản lý tác vụ. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

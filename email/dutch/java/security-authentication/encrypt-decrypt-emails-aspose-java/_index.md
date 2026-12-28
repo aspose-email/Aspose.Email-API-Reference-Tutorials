@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mails versleutelen en ontsleutelen met Aspose.Email voor Java
 
 ## Invoering
@@ -228,11 +223,3 @@ Door deze aanbevolen procedures te volgen, behoudt u optimale prestaties bij het
 In deze tutorial heb je geleerd hoe je e-mailberichten kunt versleutelen en ontsleutelen met Aspose.Email voor Java. Je hebt het installatieproces, gedetailleerde implementatiestappen, praktische toepassingen en prestatieoverwegingen besproken. 
 
 Om uw vaardigheden verder te verbeteren, kunt u deze functionaliteiten integreren in een echte toepassing of de extra functies verkennen die Aspose.Email voor Java biedt.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 EML을 통해 이메일을 보내는 방법: 포괄적인 가이드
 
 ## 소개
@@ -180,11 +175,3 @@ Aspose.Email for .NET을 사용하여 EML을 통해 이메일을 효과적으로
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 이러한 리소스를 탐색하여 Aspose.Email for .NET을 최대한 활용하고 애플리케이션의 이메일 기능을 향상시켜 보세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية جلب الرسائل من خدمة Exchange Web Service باستخدام Aspose.Email .NET
 
 ## مقدمة
@@ -201,11 +196,3 @@ public static class DirectoryPaths
 - **منتدى الدعم:** [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
 
 باتباع هذا الدليل، ستكون الآن جاهزًا لتطبيق حلٍّ فعّال لجلب الرسائل من خادم Exchange باستخدام Aspose.Email في .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

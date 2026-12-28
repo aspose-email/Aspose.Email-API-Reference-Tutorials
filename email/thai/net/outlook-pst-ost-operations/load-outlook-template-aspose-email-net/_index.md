@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # บทช่วยสอน: วิธีโหลดไฟล์เทมเพลต Outlook ใน .NET โดยใช้ Aspose.Email
 
 ## การแนะนำ
@@ -148,11 +143,3 @@ MailMessage message = MailMessage.Load(dataDir + "sample.oft");
 - **สนับสนุน**- [ฟอรั่ม Aspose](https://forum.aspose.com/c/email/10)
 
 ด้วยความรู้ดังกล่าว คุณก็พร้อมที่จะโหลดและจัดการเทมเพลต Outlook ในแอปพลิเคชัน .NET ของคุณอย่างมีประสิทธิภาพโดยใช้ Aspose.Email แล้ว ขอให้สนุกกับการเขียนโค้ด!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Útmutató a PST fájlok dátum szerinti felosztásához az Aspose.Email for .NET használatával
 
 ## Bevezetés
@@ -192,11 +187,3 @@ További kutatás céljából érdemes lehet további lekérdezési feltételekk
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Kezdje el a hatékony e-mail-kezelés útját még ma az Aspose.Email for .NET segítségével!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

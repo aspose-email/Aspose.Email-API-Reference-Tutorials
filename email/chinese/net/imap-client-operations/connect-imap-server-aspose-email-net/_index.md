@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 连接 IMAP 服务器：综合指南
 
 ## 介绍
@@ -162,11 +157,3 @@ client.SecurityOptions = SecurityOptions.Auto;
 - **支持：** [Aspose 电子邮件论坛](https://forum.aspose.com/c/email/10)
 
 通过利用这些资源，您可以进一步增强对 Aspose.Email for .NET 的理解和能力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

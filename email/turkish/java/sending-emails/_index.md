@@ -7,15 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Java için Aspose.Email ile E-posta Gönderme
-
-
 
 ## Java için Aspose.Email'e Başlarken
 
@@ -46,11 +38,3 @@ Java için Aspose.Email kullanarak toplu e-postaları etkili bir şekilde nasıl
 Aspose.Email for Java kullanarak özel başlıklar ekleyerek e-posta mesajlarınızı nasıl geliştireceğinizi öğrenin. E-posta meta verilerini ve organizasyonunu iyileştirin.
 ### [Aspose.Email ile E-posta Bildirimleri Gönderme](./sending-email-notifications/)
 Aspose.Email for Java ile e-posta bildirimlerini etkili bir şekilde göndermeyi öğrenin. Sorunsuz iletişim için kod örnekleri ve SSS içeren kapsamlı bir kılavuz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET で Outlook のメール カテゴリをマスターする: 包括的なガイド
 
 ## 導入
@@ -167,11 +162,3 @@ FollowUpManager.ClearCategories(msg);
 - **ライセンスを購入:** [Aspose.Email を購入](https://purchase.aspose.com/buy)
 - **無料トライアル:** [Aspose.Email を無料でお試しください](https://releases.aspose.com/email/net/)
 - **サポートフォーラム:** [Aspose メールサポート](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

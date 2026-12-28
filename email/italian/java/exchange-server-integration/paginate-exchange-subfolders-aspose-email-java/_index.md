@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Impaginazione delle sottocartelle di Exchange con Aspose.Email Java
 
 Gestire le email in modo efficiente è fondamentale nell'attuale contesto aziendale dinamico. Se desideri semplificare i flussi di lavoro e migliorare la produttività navigando senza problemi tra le sottocartelle di Exchange, questo tutorial su **Impaginazione delle sottocartelle in Exchange utilizzando Aspose.Email per Java** sarà la tua guida di riferimento.
@@ -169,11 +164,3 @@ Prossimi passi? Valuta l'integrazione di queste funzionalità in applicazioni pi
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
 
 Inizia subito a migliorare la tua gestione della posta elettronica con Aspose.Email per Java!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

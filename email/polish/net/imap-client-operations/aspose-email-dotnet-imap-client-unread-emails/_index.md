@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Email .NET: Efektywne pobieranie nieprzeczytanych wiadomości e-mail za pośrednictwem protokołu IMAP
 
 ## Wstęp
@@ -205,11 +200,3 @@ Aby jeszcze bardziej rozwinąć swoje umiejętności, rozważ zbadanie dodatkowy
 
 4. **Czy można pobierać załączniki za pomocą Aspose.Email .NET?**
    - Oczywiście! Możesz pobierać i zapisywać załączniki e-mail za pomocą API Aspose.Email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

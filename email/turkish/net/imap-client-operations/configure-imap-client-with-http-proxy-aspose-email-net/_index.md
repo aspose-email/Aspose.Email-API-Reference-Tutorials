@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak HTTP Proxy'li Bir IMAP İstemcisini Yapılandırma: Eksiksiz Bir Kılavuz
 
 ## giriiş
@@ -153,11 +148,3 @@ Bu bilgiyi uygulamaya hazır mısınız? Bu çözümleri projelerinize uygulayı
 - **Destek Forumu**: [Aspose E-posta Desteği](https://forum.aspose.com/c/email/10)
 
 E-posta projelerinize güvenle dalın, iş akışlarını kolaylaştırmak ve güvenliği artırmak için Aspose.Email for .NET'i kullanın. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

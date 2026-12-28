@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definiera anpassad informationsordning i MHTML med C#
-
 
 Inom e-posthantering är möjligheten att anpassa informationsordningen i MHTML-e-postmeddelanden en värdefull funktion. Aspose.Email för .NET erbjuder en robust lösning för att uppnå detta. I den här artikeln guidar vi dig genom processen steg för steg.
 
@@ -88,12 +81,3 @@ För omfattande dokumentation och mer information kan du besöka [Aspose.Email f
 ### 5. Var kan jag hitta ytterligare resurser och support för Aspose.Email för .NET?
 
 - Du kan få tillgång till omfattande dokumentation, kodexempel och support på [Aspose.Email för .NET API-dokumentation](https://reference.aspose.com/email/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

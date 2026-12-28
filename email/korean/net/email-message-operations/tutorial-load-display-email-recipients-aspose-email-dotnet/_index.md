@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 이메일 수신자 로드 및 표시
 ## 소개
 오늘날의 디지털 세상에서 기업과 개발자 모두에게 이메일 데이터를 효과적으로 관리하는 것은 필수적입니다. 내부 도구를 개발하든 이메일 워크플로를 자동화하든, 이메일에서 수신자 정보를 추출하고 표시하면 생산성을 높일 수 있습니다. 이 종합 가이드에서는 Aspose.Email for .NET을 사용하여 이메일 메시지를 로드하고 수신자 정보를 표시하는 방법을 안내합니다.
@@ -131,11 +126,3 @@ foreach (MapiRecipient recip in message.Recipients)
 - **임시 면허**: [임시 면허 신청](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼**: [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
 이 가이드가 Aspose.Email for .NET을 사용하여 이메일 수신자 정보를 관리하는 방법을 보여주는 데 도움이 되었기를 바랍니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Trích xuất Thuộc tính MAPI từ Tệp MSG Sử dụng Aspose.Email cho .NET: Hướng dẫn đầy đủ
 
 ## Giới thiệu
@@ -138,11 +133,3 @@ Bây giờ, bạn đã hiểu rõ cách lấy các thuộc tính MAPI từ các 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Bạn đã sẵn sàng triển khai giải pháp này vào dự án của mình chưa? Hãy tìm hiểu tài liệu và bắt đầu viết mã ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

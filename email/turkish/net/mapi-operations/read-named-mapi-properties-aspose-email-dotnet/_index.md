@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanılarak Adlandırılmış MAPI Özellikleri Nasıl Okunur
 
 ## giriiş
@@ -158,11 +153,3 @@ Bu becerileri uygulamaya koymaya hazır mısınız? Bu çözümü bir sonraki pr
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Adlandırılmış MAPI özelliklerini okuma tekniğinde ustalaşarak, artık karmaşık e-posta işleme görevlerini verimli bir şekilde halletmek için donanımlısınız. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

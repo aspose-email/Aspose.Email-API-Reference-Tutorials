@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Přidání vlastních záhlaví v Aspose.Email
-
 
 ## Zavedení
 
@@ -123,7 +116,6 @@ public class AddCustomHeadersExample {
 
 V této příručce jste se naučili, jak přidat vlastní záhlaví do e-mailu pomocí Aspose.Email pro Javu. Své e-mailové zprávy si můžete přizpůsobit pomocí různých záhlaví tak, aby splňovaly vaše specifické požadavky.
 
-
 ## Často kladené otázky (FAQ)
 
 ### Co jsou vlastní záhlaví v e-mailových zprávách?
@@ -140,11 +132,3 @@ V této příručce jste se naučili, jak přidat vlastní záhlaví do e-mailu 
 
 ### Jak mohu extrahovat vlastní záhlaví z přijatých e-mailů?
    Můžete použít `getHeaders` metoda na přijatých e-mailech `MailMessage` objekt pro načtení a zpracování vlastních záhlaví.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用してメールを添付ファイルとして埋め込む方法
 
 ## 導入
@@ -167,11 +162,3 @@ Aspose.Email for .NET を使用する際のパフォーマンスを最適化す�
 これらのリソースを活用して理解を深め、最大限に活用しましょう **Aspose.Email for .NET**さらにご質問がある場合は、 [Aspose サポートフォーラム](https://forum.aspose.com/c/email/10) 援助をお願いします。
 
 この包括的なガイドに従うことで、アプリケーションにメール埋め込み機能を効果的に実装できるようになります。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

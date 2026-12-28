@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI-feladatok kezelése PST-ben az Aspose.Email for Java segítségével
 
 A Microsoft Outlook MAPI-feladatok hatékony kezelése elengedhetetlen mind a személyes termelékenység, mind a vállalati projektek sikere szempontjából. Ez az átfogó útmutató végigvezeti Önt a MAPI-feladatok létrehozásán és kezelésén a hatékony Aspose.Email for Java könyvtár használatával.
@@ -178,11 +173,3 @@ Az útmutató követésével megtanultad, hogyan hozhatsz létre és kezelhetsz 
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/java/)
 - [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

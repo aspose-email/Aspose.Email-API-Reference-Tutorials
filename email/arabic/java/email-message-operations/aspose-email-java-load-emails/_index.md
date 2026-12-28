@@ -46,11 +46,6 @@ url: /ar/java/email-message-operations/aspose-email-java-load-emails/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # استخراج رؤوس البريد الإلكتروني بتحميل EML باستخدام Aspose.Email for Java
 
 ## مقدمة
@@ -263,17 +258,8 @@ MailMessage htmlMailMessage = MailMessage.load("YOUR_DOCUMENT_DIRECTORY/test.htm
 **تم الاختبار مع:** Aspose.Email for Java 25.4 (JDK 16)  
 **المؤلف:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## دروس ذات صلة
 
 - [تحميل وعرض رسائل EML بكفاءة باستخدام Aspose.Email for Java](/email/java/email-message-operations/load-display-eml-emails-aspose-java/)
 - [إتقان معالجة البريد الإلكتروني في Java: تحميل ملفات EML باستخدام Aspose.Email](/email/java/email-message-operations/master-email-processing-java-aspose-email/)
 - [تحويل EML إلى MSG باستخدام Aspose.Email for Java – دليل شامل](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

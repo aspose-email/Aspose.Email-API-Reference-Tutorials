@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email ile MAPI Günlük Girişleri Nasıl Oluşturulur ve Yönetilir
 
 E-postayla ilgili görevleri programatik olarak yönetmek, özellikle bir PST dosyası içinde günlük girişleri oluşturma ve yönetme gibi karmaşık özelliklerle uğraşırken zor olabilir. Bu eğitim, MAPI Günlük girişlerini ve eklerini verimli bir şekilde oluşturmak ve yönetmek için Java'da Aspose.Email kitaplığını kullanma konusunda size rehberlik edecektir. Java için Aspose.Email'i kullanarak e-posta yönetimi süreçlerinizi kolaylaştıracaksınız.
@@ -195,11 +190,3 @@ Aspose.Email'in takvim etkinliklerini düzenleme veya Outlook hizmetleriyle ente
 - **Lisans Satın Al**: [Aspose.E-posta satın al](https://purchase.aspose.com/buy)
 - **Ücretsiz Deneme**: [Değerlendirme için Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - **Destek Forumu**: [Aspose E-posta Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

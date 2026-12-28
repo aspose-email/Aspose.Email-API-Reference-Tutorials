@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Status van afspraakdeelnemer instellen met Aspose.Email voor .NET
 ## De deelnemersstatus in afspraken beheren met Aspose.Email voor .NET
 In de huidige, snelle zakelijke omgeving is het efficiënt organiseren en beheren van vergaderingen cruciaal. Het instellen van deelnemersstatussen zoals 'Geaccepteerd' of 'Geweigerd' kan het proces voor het inplannen van afspraken aanzienlijk stroomlijnen. Deze handleiding begeleidt u bij de implementatie van deze functie met Aspose.Email voor .NET.
@@ -160,11 +155,3 @@ A: Ja, Aspose.Email ondersteunt meerdere platforms, waaronder Java en Python. Ra
 - **Ondersteuningsforum**: [Aspose E-mailondersteuning](https://forum.aspose.com/c/email/10)
 
 Probeer deze oplossingen in uw projecten te implementeren en ervaar de gestroomlijnde kracht van Aspose.Email voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

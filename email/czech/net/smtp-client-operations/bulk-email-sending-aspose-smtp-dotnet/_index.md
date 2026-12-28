@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak odesílat hromadné e-maily pomocí Aspose.Email a SMTP v C#
 
 Efektivní odesílání hromadných e-mailů může být zlomovým bodem pro firmy, marketéry i vývojáře. Ať už oslovujete zákazníky, rozesíláte newslettery nebo spravujete komunikaci ve velkém měřítku, správný nástroj může znamenat velký rozdíl. Tento tutoriál vás provede používáním Aspose.Email pro .NET k hromadnému odesílání více e-mailů pomocí SMTP klienta.
@@ -199,11 +194,3 @@ Rozhodně. Aspose.Email je kompatibilní s různými prostředími .NET, včetn�
 - **Fórum podpory**: [Podpora e-mailem od Aspose](https://forum.aspose.com/c/email/10)
 
 Díky tomuto tutoriálu jste nyní vybaveni k implementaci robustních řešení pro hromadné e-maily pomocí Aspose.Email pro .NET. Přejeme vám příjemné e-mailování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

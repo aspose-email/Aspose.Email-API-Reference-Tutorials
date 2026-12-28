@@ -5,11 +5,6 @@
 "weight": 7
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java 的 IMAP 电子邮件客户端教程
 
 我们的 IMAP 客户端教程演示了如何使用 Aspose.Email for Java 中的 IMAP 协议与电子邮件服务器交互。这些实用指南将逐步讲解如何连接 IMAP 服务器、浏览文件夹、获取邮件、管理邮箱项目以及实现高级搜索和过滤操作。每个教程都包含常见 IMAP 场景的详细 Java 代码示例，帮助您构建具有强大电子邮件客户端功能的应用程序，并高效地与 IMAP 电子邮件服务器交互。
@@ -96,11 +91,3 @@
 - [Aspose.Email论坛](https://forum.aspose.com/c/email)
 - [免费支持](https://forum.aspose.com/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

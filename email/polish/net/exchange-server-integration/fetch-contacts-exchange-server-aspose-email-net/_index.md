@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak pobrać kontakty z serwera Exchange przy użyciu Aspose.Email dla .NET: kompleksowy przewodnik
 
 ## Wstęp
@@ -162,11 +157,3 @@ Gotowy, aby pójść dalej? Przeglądaj oficjalną dokumentację, aby zagłębi�
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Zrób kolejny krok w swojej podróży z Aspose.Email for .NET i odkryj nowe możliwości w zarządzaniu pocztą e-mail już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man kopplar och lägger till e-postmeddelanden med Aspose.Email för .NET
 
 ## Introduktion
@@ -189,11 +184,3 @@ För att fortsätta utforska Aspose.Emails funktioner, överväg att fördjupa d
 - [Supportforum](https://forum.aspose.com/c/email/10)
 
 Utforska dessa resurser för att fördjupa din förståelse och maximera potentialen hos Aspose.Email i dina .NET-applikationer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bijlagen toevoegen aan Outlook-agenda-evenementen met Aspose.Email voor .NET
 
 ## Invoering
@@ -168,11 +163,3 @@ Aspose.Email ondersteunt verschillende e-mailclients, maar de specifieke functio
 - **Steun**: [Aspose E-mail Forum](https://forum.aspose.com/c/email/10)
 
 Ontdek deze bronnen voor extra ondersteuning en informatie terwijl u deze oplossing in uw toepassingen implementeert!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

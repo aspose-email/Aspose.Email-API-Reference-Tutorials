@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#을 사용하여 간편하게 이메일을 EML로 내보내기
-
 
 이 튜토리얼에서는 C#과 Aspose.Email for .NET을 사용하여 이메일 메시지를 EML 형식으로 내보내는 방법을 살펴보겠습니다. EML 파일은 이메일 메시지를 저장하고 보관하는 데 널리 사용되므로 다양한 애플리케이션에서 이 프로세스가 필수적입니다.
 
@@ -99,11 +92,3 @@ C#과 Aspose.Email for .NET을 사용하여 이메일 메시지를 EML 형식으
 
 ### 5. Aspose.Email에 대한 지원은 어디에서 받을 수 있나요?
    지원 및 커뮤니티 도움을 받으려면 다음을 방문하세요. [Aspose.Email 포럼](https://forum.aspose.com/c/email/12).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

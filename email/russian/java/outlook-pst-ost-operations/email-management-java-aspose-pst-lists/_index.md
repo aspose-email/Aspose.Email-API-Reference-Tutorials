@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Управление электронной почтой в Java: создание PST-файлов и управление списками рассылки с помощью Aspose.Email
 
 Программное управление электронной почтой может кардинально изменить ситуацию для компаний и разработчиков, особенно при обработке больших объемов данных или автоматизации таких задач, как создание таблиц персонального хранилища (PST) и списков рассылки. **Aspose.Email для Java**, вы готовы эффективно решать эти проблемы. Это всеобъемлющее руководство проведет вас через использование Aspose.Email для Java для создания PST-файлов и управления контактами в них.
@@ -75,11 +70,3 @@
            // Создать новый PST-файл в формате Unicode
            PersonalStorage personalStorage = PersonalStorage.create("YOUR_OUTPUT_DIRECTORY/testDL.pst\
    ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

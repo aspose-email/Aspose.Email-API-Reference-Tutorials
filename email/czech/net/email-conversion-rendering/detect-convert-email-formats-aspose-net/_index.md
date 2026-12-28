@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Detekce a konverze formátu hlavního e-mailu pomocí Aspose.Email pro .NET
 
 V dnešní digitální krajině je efektivní e-mailová komunikace klíčová jak pro osobní, tak pro profesní interakce. Správa různých formátů e-mailů může být náročná, zejména při práci s proprietárními formáty, jako je Transport Neutral Encapsulation Format (TNEF). Tato komplexní příručka ukazuje, jak zjistit, zda je e-mailová zpráva ve formátu TNEF, a převést ji do jiných formátů pomocí Aspose.Email pro .NET.
@@ -172,11 +167,3 @@ Oficiální dokumentace a komunitní fóra jsou skvělými místy k prozkoumán�
 - **Podpora**: [Fórum komunity Aspose](https://forum.aspose.com/c/email/10)
 
 Přeji vám šťastné programování a objevte svět zpracování e-mailů s Aspose.Email pro .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

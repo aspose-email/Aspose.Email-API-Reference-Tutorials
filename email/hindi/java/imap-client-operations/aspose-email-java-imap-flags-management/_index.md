@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java के साथ IMAP फ्लैग को मास्टर करें: कुशल ईमेल फ्लैग प्रबंधन
 आज के डिजिटल युग में, कुशल ईमेल इनबॉक्स प्रबंधन महत्वपूर्ण है। चाहे ईमेल को पढ़ा हुआ या न पढ़ा हुआ चिह्नित करना हो या ध्यान देने की ज़रूरतों को ट्रैक करना हो, इन कार्यों को मैन्युअल रूप से संभालना—खासकर बड़ी मात्रा के लिए—मुश्किल हो सकता है। **जावा के लिए Aspose.Email** आपके अनुप्रयोगों में IMAP संदेश फ़्लैग प्रबंधित करना सरल बनाता है। इस ट्यूटोरियल में, आप सीखेंगे कि Aspose.Email का उपयोग करके इन फ़्लैग को सहजता से कैसे सेट और हटाया जाए।
 
@@ -137,11 +132,3 @@ Aspose.Email for Java को अपने प्रोजेक्ट में 
 - **सहयता मंच**: [Aspose ईमेल समर्थन](https://forum.aspose.com/c/email/10)
 
 आज ही Java के लिए Aspose.Email की क्षमताओं का अन्वेषण शुरू करें और अपनी ईमेल प्रबंधन प्रक्रिया को सुव्यवस्थित करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

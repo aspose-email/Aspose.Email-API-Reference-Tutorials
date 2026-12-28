@@ -9,12 +9,6 @@ url: /zh-hant/java/configuring-smtp-servers/choosing-the-right-smtp-server/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 以 Java 發送電子郵件：使用 Aspose.Email 選擇合適的 SMTP 伺服器
 
 ## 介紹
@@ -154,11 +148,3 @@ A: 可以，但需留意供應商的速率限制，並考慮實作節流或批�
 **最後更新：** 2026-03-31  
 **測試環境：** Aspose.Email for Java 24.11（最新）  
 **作者：** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

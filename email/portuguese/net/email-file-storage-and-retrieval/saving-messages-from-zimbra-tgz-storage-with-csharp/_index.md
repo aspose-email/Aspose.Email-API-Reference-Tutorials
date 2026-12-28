@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Salvando mensagens do armazenamento Zimbra TGZ com C#
-
 
 No mundo da tecnologia moderna, a preservação e o gerenciamento de dados são primordiais. As empresas dependem muito da comunicação por e-mail para diversos fins e, como desenvolvedor, você pode precisar extrair mensagens do armazenamento Zimbra TGZ. Este artigo fornece um guia passo a passo sobre como fazer isso usando a API Aspose.Email para .NET. Explicaremos o processo de salvar mensagens do armazenamento Zimbra TGZ com facilidade.
 
@@ -86,11 +79,3 @@ Sim, o Aspose.Email para .NET é adequado para projetos de todos os tamanhos. El
 ### 5. Onde posso encontrar recursos adicionais e suporte para o Aspose.Email para .NET?
 
 Você pode explorar documentação abrangente e acessar suporte no [Referência da API Aspose.Email para .NET](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

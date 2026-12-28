@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ładować i wyświetlać załączniki do wiadomości e-mail przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -136,11 +131,3 @@ Aby kontynuować eksplorację możliwości Aspose.Email, rozważ zanurzenie się
 - [Forum wsparcia](https://forum.aspose.com/c/email/10)
 
 Przeglądaj te zasoby, aby jeszcze bardziej poszerzyć swoją wiedzę i możliwości Aspose.Email dla .NET. Miłego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@ weight: 4
 url: "/net/attachments-handling/"
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Email Attachments Handling Tutorials for Aspose.Email Java
 
 Our attachments handling tutorials provide detailed guidance for working with email attachments in Java. Follow these practical guides to learn how to add, extract, remove, and save attachments from various message formats, work with inline and regular attachments, handle embedded objects, and implement advanced attachment operations. These tutorials include complete Java code examples for common attachment scenarios, helping you build applications that can effectively manage email attachments.
@@ -93,11 +88,3 @@ Learn how to preserve TNEF attachments when saving emails as EML with Aspose.Ema
 - [Aspose.Email Forum](https://forum.aspose.com/c/email)
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

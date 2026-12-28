@@ -66,11 +66,6 @@ url: /fr/java/exchange-server-integration/aspose-email-java-ews-client-tutorial/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Créer un client EWS Java – Automatiser les e‑mails avec Aspose.Email
 
 ## Introduction
@@ -276,15 +271,8 @@ R : Oui. La bibliothèque traite les boîtes contenant **plus de 200 000 m
    );
    ```
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Tutoriels associés
 
 - [Initialiser Aspose.Email Java pour Exchange Server : récupérer les informations de boîte aux lettres](/email/java/exchange-server-integration/aspose-email-java-exchange-client-mailbox-info/)
 - [Connecter efficacement et lister les messages Exchange avec Aspose.Email pour Java : guide complet](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [Comment se connecter à Exchange Server en utilisant EWS avec Aspose.Email pour Java : guide complet](/email/java/exchange-server-integration/exchange-server-ews-aspose-email-java-guide/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}

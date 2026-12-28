@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email 将电子邮件从 PST 文件保存到 .NET 中的 MemoryStream
 ## 介绍
 从 PST 文件中提取电子邮件而不将其保存到磁盘可以显著简化数据归档和处理。本教程演示如何使用 Aspose.Email for .NET 将邮件直接保存到 `MemoryStream`，提高效率和灵活性。
@@ -135,11 +130,3 @@ foreach (MessageInfo messageInfo in inbox.EnumerateMessages())
 - [免费试用](https://releases.aspose.com/email/net/)
 - [临时许可证申请](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

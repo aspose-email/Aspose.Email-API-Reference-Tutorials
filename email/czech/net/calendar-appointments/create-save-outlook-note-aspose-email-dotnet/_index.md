@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet a ukládat poznámky v Outlooku pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -152,11 +147,3 @@ Neváhejte prozkoumat další funkce knihovny Aspose.Email, jako je například 
 - [Fórum podpory](https://forum.aspose.com/c/email/10)
 
 A teď se pusťte do implementace tohoto řešení ve vašem projektu!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

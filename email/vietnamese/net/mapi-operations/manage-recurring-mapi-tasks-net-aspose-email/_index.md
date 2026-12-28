@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách triển khai và quản lý các tác vụ MAPI định kỳ trong .NET với Aspose.Email
 
 ## Giới thiệu
@@ -223,11 +218,3 @@ Bây giờ bạn đã thành thạo việc tạo các tác vụ MAPI với nhi�
 ### Các bước tiếp theo
 - Thử nghiệm với các cấu hình lặp lại khác nhau.
 - Khám phá tài liệu mở rộng của Aspose.Email để biết thêm nhiều tính năng nâng cao.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

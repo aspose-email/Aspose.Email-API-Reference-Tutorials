@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как получить расширенные атрибуты в элементах календаря с помощью Aspose.Email для .NET | Руководство по интеграции EWS
 
 ## Введение
@@ -154,11 +149,3 @@ foreach (MapiCalendar cal in mapiCalendarList)
 - **Форум поддержки:** https://forum.aspose.com/c/email/10
 
 Изучите эти ресурсы, чтобы углубить свое понимание Aspose.Email и его возможностей. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

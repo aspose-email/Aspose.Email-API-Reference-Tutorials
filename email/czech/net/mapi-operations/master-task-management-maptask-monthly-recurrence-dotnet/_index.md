@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Správa hlavních úloh v .NET: Vytvoření MapiTasku s měsíčním opakováním pomocí Aspose.Email
 
 ## Zavedení
@@ -187,11 +182,3 @@ Díky tomuto tutoriálu jste se naučili, jak využít Aspose.Email pro .NET k v
 - [Fórum podpory Aspose](https://forum.aspose.com/c/email/10)
 
 Integrací Aspose.Email pro .NET do vašeho projektu můžete efektivně zefektivnit procesy správy úkolů. Vyzkoušejte si implementaci těchto funkcí ještě dnes a přesvědčte se o jejich výhodách na vlastní oči!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

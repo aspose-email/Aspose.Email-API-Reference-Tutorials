@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra IMAP-anslutningar och frågor med Aspose.Email för .NET
 
 ## Introduktion
@@ -233,11 +228,3 @@ A: Ja, efter att ha hämtat meddelanden, använd `DownloadAttachment()` metod so
 - **Ladda ner biblioteket**: [Aspose e-postmeddelanden](https://releases.aspose.com/email/net/)
 - **Köplicens**: [Köp Aspose.Email](https://purchase.aspose.com/buy)
 - **Gratis provperiod och tillfällig licens**: [Tillfällig licens](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

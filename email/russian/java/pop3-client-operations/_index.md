@@ -5,11 +5,6 @@
 "weight": 8
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебные пособия по почтовому клиенту POP3 для Aspose.Email Java
 
 Освойте реализацию почтового клиента POP3 с помощью наших подробных учебных пособий Aspose.Email для разработчиков Java. Эти пошаговые руководства показывают, как подключаться к серверам POP3, загружать сообщения, получать почтовую информацию и обрабатывать электронные письма программным способом. Каждое учебное пособие содержит практические примеры кода Java для распространенных сценариев клиента POP3, помогая вам создавать приложения, которые могут эффективно загружать и управлять электронными письмами с почтовых серверов POP3 с надежной производительностью и безопасной аутентификацией.
@@ -42,11 +37,3 @@
 - [Форум Aspose.Email](https://forum.aspose.com/c/email)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

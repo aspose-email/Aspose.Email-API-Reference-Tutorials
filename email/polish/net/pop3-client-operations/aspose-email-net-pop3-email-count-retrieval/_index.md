@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Pobierz liczbę adresów e-mail za pomocą Aspose.Email .NET przy użyciu protokołu POP3: kompleksowy przewodnik
 
 ## Wstęp
@@ -78,11 +73,3 @@ Utwórz instancję `Pop3Client` ze szczegółami serwera POP3:
 ```csharp
 Pop3Client client = new Pop3Client("pop3.server.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # How to Embed an Email as an Attachment Using Aspose.Email for .NET
 
 ## Introduction
@@ -172,11 +167,3 @@ Feel inspired? Try implementing these solutions in your projects today!
 Explore these resources to deepen your understanding and make the most out of **Aspose.Email for .NET**. If you have further questions, visit the [Aspose Support Forum](https://forum.aspose.com/c/email/10) for assistance.
 
 By following this comprehensive guide, you're well-equipped to implement email embedding features effectively in your applications. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

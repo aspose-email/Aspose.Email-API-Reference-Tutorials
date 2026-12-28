@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # الحفاظ على تنسيق MSG المضمن أثناء التحميل باستخدام C#
-
 
 في عالمنا الرقمي اليوم، يلعب التواصل عبر البريد الإلكتروني دورًا محوريًا في المجالين الشخصي والمهني. في كثير من الأحيان، نحتاج إلى العمل مع ملفات البريد الإلكتروني برمجيًا، ويُعدّ الحفاظ على الحدود الأصلية لملف EML (البريد الإلكتروني) أمرًا بالغ الأهمية. في هذا الدليل المُفصّل، سنستكشف كيفية تحقيق ذلك باستخدام لغة C# مع Aspose.Email لـ .NET.
 
@@ -82,11 +75,3 @@ mailMessage.Save(dataDir + "PreserveOriginalBoundaries_out.eml", emlSaveOptions)
 للوصول إلى أحدث التحديثات والإصدارات الخاصة بـ Aspose.Email لـ .NET، تفضل بزيارة صفحة الإصدار: [Aspose.Email لإصدارات .NET](https://releases.aspose.com/email/net/).
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

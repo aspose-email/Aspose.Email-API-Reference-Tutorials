@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser Aspose.Email .NET : création de tâches récurrentes annuelles
 
 Bienvenue dans ce guide complet sur la création de tâches récurrentes annuelles avec Aspose.Email pour .NET. Ce tutoriel s'adresse aussi bien aux développeurs expérimentés qu'aux débutants. Il fournit des instructions claires et des exemples de code pour vous aider à implémenter des tâches récurrentes dans vos applications.
@@ -168,11 +163,3 @@ Prêt à mettre en œuvre cette solution ? Essayez-la dans votre prochain proje
 - **Licence temporaire**: Demandez ici [Licence temporaire](https://purchase.aspose.com/temporary-license/)
 
 Profitez de la puissance d'Aspose.Email pour .NET pour optimiser la gestion de vos tâches et améliorer la productivité de vos applications. Bon codage !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

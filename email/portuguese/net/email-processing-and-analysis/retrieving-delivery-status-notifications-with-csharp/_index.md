@@ -7,14 +7,7 @@
 "weight": 18
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Recuperando notificações de status de entrega com C#
-
 
 No mundo acelerado da comunicação por e-mail, garantir que seus e-mails enviados sejam entregues com sucesso é crucial. Uma maneira de acompanhar o status de entrega dos seus e-mails é usar o Aspose.Email para C#. Neste guia completo, mostraremos o processo de recuperação de notificações de status de entrega (DSNs) em C# usando a poderosa biblioteca Aspose.Email.
 
@@ -54,7 +47,6 @@ var message = new MailMessage("sender@example.com", "recipient@example.com", "Su
 message.DeliveryNotificationOptions = DeliveryNotificationOptions.OnSuccess | DeliveryNotificationOptions.OnFailure;
 ```
 
-
 ## 8. Personalizando o tratamento de DSN
 
 O Aspose.Email permite personalizar o tratamento de DSNs para atender às necessidades do seu aplicativo. Você pode extrair informações detalhadas dos DSNs e tomar as medidas adequadas.
@@ -79,11 +71,3 @@ A5: Visite o [Documentação da API Aspose.Email para C#](https://reference.aspo
 ### 10. Conclusão
 
 Neste guia, exploramos como recuperar notificações de status de entrega em C# usando o Aspose.Email para C#. Acompanhar suas entregas de e-mail é essencial para uma comunicação eficaz, e o Aspose.Email simplifica esse processo.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

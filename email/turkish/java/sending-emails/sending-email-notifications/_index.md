@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email ile E-posta Bildirimleri Gönderme
-
 
 ## giriiş
 
@@ -117,11 +110,3 @@ public class EmailNotification {
 
 ### E-posta bildirimlerinin teslim durumunu ve takibini nasıl yapabilirim?
    - Ek araçlar veya hizmetler kullanarak e-posta teslim durumu bildirimlerini (DSN'ler) işlemek ve e-postaların açılıp tıklanma sayılarını izlemek için mantığı uygulayabilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

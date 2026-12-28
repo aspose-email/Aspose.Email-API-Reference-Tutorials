@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý Email Exchange Server dễ dàng bằng Aspose.Email cho .NET
 
 Trong thế giới kỹ thuật số phát triển nhanh như hiện nay, các doanh nghiệp phụ thuộc rất nhiều vào các hệ thống quản lý email hiệu quả. Nhiều tổ chức sử dụng Microsoft Exchange Server làm giải pháp phù hợp do các tính năng mạnh mẽ và khả năng tích hợp liền mạch của nó. Tuy nhiên, kết nối với máy chủ Exchange theo chương trình có thể là một thách thức, đặc biệt là khi xử lý các hộp thư dùng chung hoặc tự động hóa các quy trình truy xuất email. Hướng dẫn này sẽ hướng dẫn bạn cách sử dụng Aspose.Email cho .NET để dễ dàng kết nối với Exchange Server, liệt kê các mục từ hộp thư dùng chung và lấy chủ đề email.
@@ -163,11 +158,3 @@ A: Truy cập hộp thư dùng chung được hỗ trợ, nhưng hãy đảm b�
 - **Dùng thử miễn phí**: Bắt đầu bằng một thử nghiệm tại [Dùng thử miễn phí Aspose](https://releases.aspose.com/email/net/).
 - **Giấy phép tạm thời**: Yêu cầu một ở đây: [Giấy phép tạm thời Aspose](https://purchase.aspose.com/temporary-license/).
 - **Ủng hộ**:Tham gia thảo luận trên [Diễn đàn Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

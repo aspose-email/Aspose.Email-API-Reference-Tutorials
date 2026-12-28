@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zvládnutí správy souborů PST s Aspose.Email pro .NET: Zabezpečení dat v Outlooku
 
 dnešní digitální době je bezpečná správa e-mailových dat klíčová jak pro osobní, tak pro profesionální použití. Práce se soubory PST aplikace Outlook – ať už jde o jejich vytváření, nastavování hesel pro zabezpečení nebo jejich odstraňování – může být náročná. Tento tutoriál vás provede používáním Aspose.Email pro .NET pro efektivní a snadnou správu souborů PST.
@@ -167,11 +162,3 @@ Pro další čtení a zdroje si prohlédněte:
 - [Získejte podporu](https://forum.aspose.com/c/email/10)
 
 Začněte experimentovat s Aspose.Email pro .NET ještě dnes a vylepšete si možnosti správy e-mailových dat!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

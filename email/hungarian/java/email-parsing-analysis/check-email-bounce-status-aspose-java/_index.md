@@ -70,15 +70,6 @@ url: /hu/java/email-parsing-analysis/check-email-bounce-status-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
-
-
-
-
-
 # Hogyan ellenőrizhetjük a visszapattanási állapotot az Aspose.Email for Java használatával
 
 ## Bevezetés
@@ -293,17 +284,8 @@ Készen áll a megvalósításra? Kezdje a Maven függőséggel, töltse be egy 
 **Tested With:** Aspose.Email for Java 24.12  
 **Author:** Aspose  
 
-
-
 ## Kapcsolódó oktatóanyagok
 
 - [How to Load Email Messages with Aspose.Email for Java: Step-by-Step Guide](/email/java/email-message-operations/aspose-email-java-load-email-tutorial/)
 - [Email Parsing and Analysis Tutorials for Aspose.Email Java](/email/java/email-parsing-analysis/)
 - [Aspose.Email Java IMAP Setup: Secure Configuration and Usage Guide for Developers](/email/java/imap-client-operations/aspose-email-java-imap-setup-usage-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 讀取 MBOX 郵件大小：完整指南
 
 ## 介紹
@@ -163,11 +158,3 @@ A5：透過其廣泛的 API，允許跨平台無縫資料交換和電子郵件�
 - **支援論壇：** [Aspose 支援](https://forum.aspose.com/c/email/10)
 
 使用 Aspose.Email for .NET 將您的 .NET 應用程式提升到新的水平，並立即開始有效地處理電子郵件！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

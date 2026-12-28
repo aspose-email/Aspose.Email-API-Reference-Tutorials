@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # จัดการงานอย่างมืออาชีพใน .NET: สร้าง MapiTask พร้อมการเกิดขึ้นซ้ำรายเดือนโดยใช้ Aspose.Email
 
 ## การแนะนำ
@@ -187,11 +182,3 @@ public class Feature2
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/email/10)
 
 คุณสามารถปรับกระบวนการจัดการงานให้มีประสิทธิภาพยิ่งขึ้นได้ด้วยการผสานรวม Aspose.Email สำหรับ .NET เข้ากับโปรเจ็กต์ของคุณ ลองใช้ฟีเจอร์เหล่านี้วันนี้เพื่อดูประโยชน์ด้วยตัวคุณเอง!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

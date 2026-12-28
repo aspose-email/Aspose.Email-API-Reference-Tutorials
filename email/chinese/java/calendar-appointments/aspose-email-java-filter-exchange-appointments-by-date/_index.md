@@ -63,11 +63,6 @@ url: /zh/java/calendar-appointments/aspose-email-java-filter-exchange-appointmen
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 构建 Exchange Query Java – 按日期筛选约会
 
 有效的约会管理在当今的商业环境中至关重要，高效的日程安排能够提升组织的生产力。通过 **添加 Aspose.Email Maven 依赖** 并 **构建 exchange query java** 来根据特定日期范围过滤来自 Exchange 服务器的约会，您可以简化操作并改善时间管理。本教程将带您完整了解整个过程，从环境设置到执行查询，并展示如何 **可靠地检索 exchange calendar events**。
@@ -263,11 +258,3 @@ Appointment[] appointments = client.listAppointments(query);
 - [使用 Aspose.Email for Java 连接 Exchange 日历指南 | Exchange 服务器集成](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Java 分页最佳实践 – 使用 Aspose.Email 为 Exchange 服务器实现分页约会](/email/java/calendar-appointments/java-aspose-email-paginated-appointments/)
 - [使用 Aspose.Email for Java 管理 Exchange 约会：全面指南](/email/java/exchange-server-integration/aspose-email-java-exchange-appointments-management/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

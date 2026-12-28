@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # JavaでAspose.Emailライセンスを適用する方法
 
 ## 導入
@@ -171,11 +166,3 @@ A5: 訪問 [Aspose ドキュメント](https://reference.aspose.com/email/java/)
 - **無料トライアル**機能を試す [無料試用版](https://releases。aspose.com/email/java/).
 - **一時ライセンス**臨時免許証を申請する [Asposeのウェブサイト](https://purchase。aspose.com/temporary-license/).
 - **サポート**問題が発生した場合は、Aspose サポート フォーラムまたはドキュメントから支援を受けてください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar och hanterar MAPI-journalposter med Aspose.Email för Java
 
 Att hantera e-postrelaterade uppgifter programmatiskt kan vara utmanande, särskilt när man hanterar komplexa funktioner som att skapa och hantera journalposter i en PST-fil. Den här handledningen guidar dig genom att använda Aspose.Email-biblioteket i Java för att effektivt skapa och hantera MAPI-journalposter och bilagor. Genom att använda Aspose.Email för Java effektiviserar du dina e-posthanteringsprocesser.
@@ -195,11 +190,3 @@ Du har nu lärt dig hur du använder Aspose.Email för Java för att skapa MAPI-
 - **Köplicens**: [Köp Aspose.Email](https://purchase.aspose.com/buy)
 - **Gratis provperiod**: [Tillfällig licens för utvärdering](https://purchase.aspose.com/temporary-license/)
 - **Supportforum**: [Aspose e-postforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

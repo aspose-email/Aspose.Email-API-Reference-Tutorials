@@ -15,12 +15,6 @@ url: /ko/java/customizing-email-headers/extracting-and-analyzing-email-headers/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email – Java 튜토리얼로 이메일 헤더 추출
 
 ## Aspose.Email를 사용한 이메일 헤더 추출 및 분석 소개
@@ -143,11 +137,3 @@ A: 물론입니다. 라이브러리 API는 완전 프로그래밍 방식으로 �
 **마지막 업데이트:** 2026-04-05  
 **테스트 환경:** Aspose.Email for Java 23.12 (작성 시 최신 버전)  
 **작성자:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

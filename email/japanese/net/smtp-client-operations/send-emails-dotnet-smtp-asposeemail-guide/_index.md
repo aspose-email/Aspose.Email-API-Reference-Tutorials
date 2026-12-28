@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 総合ガイド: Aspose.Email を使用して .NET でプログラム的にメールを送信する
 
 ## 導入
@@ -163,11 +158,3 @@ A5: もちろんです! Aspose.Email は、さまざまな種類のアプリケ�
 - **サポートフォーラム**： [Aspose メールサポート](https://forum.aspose.com/c/email/10)
 
 このガイドを読めば、Aspose.Email を使った .NET アプリケーションのメール機能をマスターする準備が整います。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

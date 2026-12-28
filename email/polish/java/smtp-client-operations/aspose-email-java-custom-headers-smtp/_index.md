@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Email Java: Ustawianie niestandardowych nagłówków wiadomości e-mail i wysyłanie wiadomości e-mail za pomocą SMTP
 
 ## Wstęp
@@ -102,11 +97,3 @@ message.setSubject("test mail");
 // Dodaj niestandardowy nagłówek
 message.getHeaders().add("secret-header\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

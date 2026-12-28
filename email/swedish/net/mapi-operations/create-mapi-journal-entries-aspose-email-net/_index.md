@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar MAPI-journalposter med bilagor i C# med hjälp av Aspose.Email .NET
 
 ## Introduktion
@@ -145,11 +140,3 @@ Genom att följa den här handledningen har du lärt dig hur du skapar en MAPI-j
 - [Supportforum](https://forum.aspose.com/c/email/10)
 
 Genom att bemästra Aspose.Email .NET är du redo att effektivisera dina e-postrelaterade arbetsflöden med förbättrad automatisering och organisation. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

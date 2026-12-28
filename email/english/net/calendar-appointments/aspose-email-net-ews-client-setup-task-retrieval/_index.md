@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Task Management with Aspose.Email for .NET
 ## Introduction
 Efficient task management is crucial in today's fast-paced work environments, particularly when interfacing with Microsoft Exchange Server. This tutorial demonstrates how to automate task retrieval using Aspose.Email for .NET by setting up an EWS client and fetching tasks based on specific criteria.
@@ -200,11 +195,3 @@ Try implementing these solutions in your projects today, and see how they stream
 - [Download](https://releases.aspose.com/email/net/)
 - [Purchase](https://purchase.aspose.com/buy)
 - [Free Trial](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

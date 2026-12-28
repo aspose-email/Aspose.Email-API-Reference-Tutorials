@@ -11,11 +11,6 @@ url: /ar/java/calendar-appointments/manage-outlook-categories-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة فئات Outlook باستخدام Aspose.Email for Java
 
 ## مقدمة
@@ -212,11 +207,3 @@ A: يمكنك استرجاع قائمة الفئات الافتراضية عبر
 **آخر تحديث:** 2026-03-28  
 **تم الاختبار مع:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
 **المؤلف:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

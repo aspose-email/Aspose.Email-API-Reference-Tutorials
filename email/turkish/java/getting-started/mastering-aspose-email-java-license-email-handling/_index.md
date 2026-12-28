@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java'da Aspose.Email'i Ustalaştırma: Ölçülü Lisanslar ve E-posta İşlemeye İlişkin Kapsamlı Bir Kılavuz
 
 Java için Aspose.Email'i kullanma konusunda kesin kılavuza hoş geldiniz. Günümüzün dijital ortamında, iletişim süreçlerini geliştirmeyi hedefleyen işletmeler için verimli e-posta yönetimi çok önemlidir. Bu eğitim, Aspose.Email for Java kullanarak ölçülü bir lisansın nasıl uygulanacağını ve çeşitli e-posta işlemlerinin nasıl yönetileceğini gösterecektir.
@@ -158,11 +153,3 @@ Becerilerinizi daha da ileriye taşımaya hazır mısınız? Bugün öğrendikle
 - **Destek**: [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Aspose.Email for Java ile e-posta yönetimi dünyasına dalın ve uygulamalarınızda yeni olasılıkların kilidini bugün açın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

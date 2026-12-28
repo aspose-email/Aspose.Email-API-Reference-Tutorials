@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ các hoạt động IMAP trong Java bằng cách sử dụng Aspose.Email
 
 ## Giới thiệu
@@ -205,11 +200,3 @@ Hãy thử triển khai các giải pháp này ngay hôm nay để nâng cao kh�
 ## Phần Câu hỏi thường gặp
 1. **Aspose.Email là gì?**
    - Một thư viện cung cấp các tính năng quản lý và thao tác email toàn diện, bao gồm cả hoạt động IMAP.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

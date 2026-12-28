@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Havi ismétlődési minták beállítása az Outlook Feladatokban az Aspose.Email .NET használatával
 
 ## Bevezetés
@@ -193,11 +188,3 @@ Fedezze fel az Aspose.Email további funkcióit, vagy kísérletezzen különbö
 - **Támogatási fórum:** [Csatlakozz a közösséghez segítségért és tippekért](https://forum.aspose.com/c/email/10)
 
 Ez az oktatóanyag szilárd alapot nyújt a havi ismétlődési minták Outlook-feladatokban való megvalósításához az Aspose.Email .NET használatával. Merüljön el mélyebben a dokumentációban, hogy további funkciókat fedezzen fel, és fejlessze alkalmazása ütemezési képességeit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

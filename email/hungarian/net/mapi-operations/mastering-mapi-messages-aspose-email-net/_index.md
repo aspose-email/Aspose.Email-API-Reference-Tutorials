@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI üzenetek elsajátítása az Aspose.Email for .NET segítségével: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -208,11 +203,3 @@ A következő lépések közé tartozik az Aspose.Email különböző funkcióin
 
 - **Dokumentáció:** [Aspose.Email .NET dokumentációhoz](https://reference.aspose.com/email/net/)
 - **Letöltés:** [Aspose.Email kiadások](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

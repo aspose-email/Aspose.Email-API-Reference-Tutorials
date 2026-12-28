@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ingesloten MSG-bijlagen vervangen met Aspose.Email voor .NET
 
 ## Invoering
@@ -168,11 +163,3 @@ Klaar om deze oplossing te implementeren? Ga naar onze bronnensectie en begin me
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Ga aan de slag om e-mailverwerking in .NET onder de knie te krijgen met Aspose.Email en til uw vaardigheden in applicatieontwikkeling naar een hoger niveau!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

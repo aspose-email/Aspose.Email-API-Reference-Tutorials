@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Establecer el estado de participante de una cita con Aspose.Email para .NET
 ## Cómo gestionar el estado de los participantes en las citas con Aspose.Email para .NET
 En el dinámico entorno empresarial actual, organizar y gestionar reuniones de forma eficiente es crucial. Configurar estados de participantes como "Aceptado" o "Rechazado" puede agilizar significativamente el proceso de programación de citas. Esta guía le guiará en la implementación de esta función con Aspose.Email para .NET.
@@ -160,11 +155,3 @@ R: Sí, Aspose.Email es compatible con varias plataformas, incluyendo Java y Pyt
 - **Foro de soporte**: [Soporte por correo electrónico de Aspose](https://forum.aspose.com/c/email/10)
 
 ¡Pruebe implementar estas soluciones en sus proyectos y experimente el poder optimizado de Aspose.Email para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -66,10 +66,6 @@ url: /hi/java/email-message-operations/master-email-file-detection-aspose-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email for Java के साथ ईमेल फ़ाइल पहचान में महारत हासिल करना
 
 आधुनिक एंटरप्राइज़ वातावरण में, **Java में EML फ़ाइल पढ़ना** और यह सुनिश्चित करना कि फ़ाइल आपके प्रोसेसिंग पाइपलाइन के साथ संगत है, विश्वसनीय ईमेल आर्काइविंग, माइग्रेशन और एनालिटिक्स के लिए एक पूर्वापेक्षा है। यह गाइड दिखाता है कि Aspose.Email for Java का उपयोग करके **read eml file java** कैसे किया जाए, अंतर्निहित फ़ॉर्मेट को स्वचालित रूप से पहचाना जाए, और पहचान चरण को स्वचालित कार्यप्रवाह में एकीकृत किया जाए।
@@ -214,11 +210,3 @@ System.out.println("The message format is: " + info.getFileFormatType());
 - [Read EML file and display with Aspose.Email for Java](/email/java/email-message-operations/load-display-eml-emails-aspose-java/)
 - [Parse EML File Java – Extract Attachments with Aspose.Email](/email/java/attachments-handling/manage-eml-attachments-aspose-email-java/)
 - [Convert EML to MSG with Aspose.Email for Java – Step‑by‑Step Guide](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java ile PST Dosyalarındaki MAPI Dağıtım Listelerini Yönetin
 E-posta dağıtım listelerini yönetmek, özellikle yoğun iletişim hacimleri veya dinamik ekiplerle uğraşırken iletişim süreçlerini kolaylaştırmayı hedefleyen işletmeler için hayati önem taşır. Bu eğitim, Java'daki güçlü Aspose.Email kitaplığını kullanarak MAPI (Mesajlaşma Uygulama Programlama Arayüzü) dağıtım listelerini oluşturma ve bir PST (Kişisel Depolama Tablosu) dosyasına ekleme konusunda size rehberlik edecektir.
 
@@ -164,11 +159,3 @@ A: Büyük veri kümelerini sorunsuz bir şekilde yönetmek için toplu işleme 
 
 **S: Mevcut kişileri yeni bir PST'ye aktarmak mümkün mü?**
 A: Kesinlikle. Çeşitli kaynaklardan kişileri okuyabilir ve bunları programatik olarak ekleyebilirsiniz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

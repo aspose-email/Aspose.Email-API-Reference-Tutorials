@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Manage EWS Mailbox Information with Aspose.Email for Java
 
 ## Introduction
@@ -156,11 +151,3 @@ To further explore the capabilities of Aspose.Email, consider diving into additi
 - [Support Forum](https://forum.aspose.com/c/email/10)
 
 By following this guide, you'll be well-equipped to harness the power of Aspose.Email for Java in managing and automating your email workflows efficiently. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

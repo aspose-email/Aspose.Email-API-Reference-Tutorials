@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية عمل نسخة احتياطية لمجلدات Exchange باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -170,11 +165,3 @@ A1: إنها مكتبة شاملة مصممة لعمليات البريد الإ
 - **شراء الترخيص**: [شراء Aspose.Email](https://purchase.aspose.com/buy)
 - **نسخة تجريبية مجانية**: [ابدأ تجربة مجانية](https://releases.aspose.com/email/net/)
 - **رخصة مؤقتة**: [احصل على رخصة مؤقتة](https://purchaselicense.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

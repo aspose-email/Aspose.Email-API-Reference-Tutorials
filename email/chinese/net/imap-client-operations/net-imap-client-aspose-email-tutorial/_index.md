@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 通过 .NET IMAP 客户端安全地检索电子邮件
 
 ## 介绍
@@ -170,11 +165,3 @@ catch (Exception ex)
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 拥抱 Aspose.Email for .NET 的强大功能并彻底改变您在应用程序中处理电子邮件通信的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการโหลดและบันทึกข้อความอีเมลเป็น MHTML ด้วย Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -181,11 +176,3 @@ eml.Save(Path.Combine(outputDirectory, "CustomOrderOfInformationInMHTML_3.mhtml"
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 สำรวจทรัพยากรเหล่านี้เพื่อเพิ่มความเข้าใจและปรับปรุงการใช้งาน Aspose.Email สำหรับ .NET ของคุณ เขียนโค้ดอย่างมีความสุข!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

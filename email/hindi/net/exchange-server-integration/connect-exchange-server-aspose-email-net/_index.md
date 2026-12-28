@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange सर्वर से कनेक्ट करना और Aspose.Email .NET के साथ वार्तालाप ढूँढना: एक चरण-दर-चरण मार्गदर्शिका
 
 ## परिचय
@@ -173,11 +168,3 @@ foreach (ExchangeConversation conversation in conversations)
 - [निःशुल्क परीक्षण डाउनलोड](https://releases.aspose.com/email/net/)
 - [अस्थायी लाइसेंस अधिग्रहण](https://purchase.aspose.com/temporary-license/)
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

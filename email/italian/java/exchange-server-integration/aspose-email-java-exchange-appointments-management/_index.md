@@ -64,10 +64,6 @@ url: /it/java/exchange-server-integration/aspose-email-java-exchange-appointment
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Gestire gli appuntamenti Exchange java con Aspose.Email
 
 ## Introduzione
@@ -280,11 +276,3 @@ This guide demonstrated how to **manage exchange appointments java** using Aspos
 - [Guida alla connessione del calendario Exchange con Aspose.Email per Java | Integrazione Server Exchange](/email/java/exchange-server-integration/exchange-calendar-connection-aspose-email-java/)
 - [Aspose Email Java Filtra gli appuntamenti Exchange per data](/email/java/calendar-appointments/aspose-email-java-filter-exchange-appointments-by-date/)
 - [Come creare un'istanza EWSClient usando Aspose.Email per Java: Guida all'integrazione del server Exchange](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

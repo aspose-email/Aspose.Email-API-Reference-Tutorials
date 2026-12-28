@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách chuyển đổi MSG sang TNEF Multipart Email bằng Aspose.Email .NET
 
 ## Giới thiệu
@@ -163,11 +158,3 @@ Sẵn sàng để bắt đầu thực hiện? Hãy tìm hiểu sâu hơn [Tài l
 - **Giấy phép tạm thời**: [Xin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 
 Hãy bắt đầu hành trình làm chủ việc chuyển đổi email và nâng cao khả năng tương tác của hệ thống ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

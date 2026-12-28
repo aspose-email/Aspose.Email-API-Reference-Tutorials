@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extraer el texto del cuerpo HTML como texto sin formato con Aspose.Email .NET para el procesamiento de datos de correo electrónico
 
 ## Introducción
@@ -149,11 +144,3 @@ Siguiendo esta guía, ha aprendido a extraer texto sin formato del contenido HTM
 - **Apoyo:** [Foro de Aspose](https://forum.aspose.com/c/email/10)
 
 ¡Embárquese hoy mismo en su viaje con Aspose.Email .NET y agilice sus tareas de procesamiento de correo electrónico!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

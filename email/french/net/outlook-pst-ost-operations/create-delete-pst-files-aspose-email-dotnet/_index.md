@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer et supprimer des fichiers PST avec Aspose.Email pour .NET : guide complet
 
 ## Introduction
@@ -193,11 +188,3 @@ R : Oui, Aspose.Email prend en charge différents formats et peut fonctionner av
 - **Essai gratuit**: Essayez Aspose.Email gratuitement avec un essai à partir de [ici](https://releases.aspose.com/email/net/).
 - **Licence temporaire**:Demandez un permis temporaire à [ce lien](https://purchase.aspose.com/temporary-license/).
 - **Forum d'assistance**: Pour toute question ou problème, visitez le [Forum d'assistance par e-mail Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

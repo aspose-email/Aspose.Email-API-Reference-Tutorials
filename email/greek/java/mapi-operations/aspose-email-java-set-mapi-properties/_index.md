@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ορισμός πολλαπλών ιδιοτήτων MAPI σε Java με το Aspose.Email: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -294,11 +289,3 @@
 ## Σύναψη
 
 Αυτός ο οδηγός παρείχε μια ολοκληρωμένη προσέγγιση για τη διαχείριση πολλαπλών ιδιοτήτων σε μηνύματα MAPI χρησιμοποιώντας το Aspose.Email για Java. Ακολουθώντας αυτά τα βήματα, μπορείτε να αποθηκεύετε και να διαχειρίζεστε αποτελεσματικά διάφορους τύπους δεδομένων στις εφαρμογές σας.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

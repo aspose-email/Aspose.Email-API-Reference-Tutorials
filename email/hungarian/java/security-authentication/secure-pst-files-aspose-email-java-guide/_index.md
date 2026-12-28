@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PST fájlok biztonságossá tétele az Aspose.Email használatával Java-ban: Fejlesztői útmutató
 
 ## Bevezetés
@@ -214,11 +209,3 @@ public class SetPSTPassword {
 3. **Felhasználói adatvédelem**A felhasználók személyes PST-fájljaikhoz tartozó jelszavak beállításának engedélyezése fokozza az adatvédelmet és a jogosulatlan hozzáférés elleni védelmet.
 
 Ez az útmutató felvértezi Önt a szükséges eszközökkel a PST fájlok biztonságának hatékony kezeléséhez az Aspose.Email for Java használatával.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

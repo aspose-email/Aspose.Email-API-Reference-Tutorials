@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for Java 创建 DKIM 签名电子邮件：综合指南
 
 在当今的数字时代，确保电子邮件的真实性对于个人和专业沟通都至关重要。验证电子邮件合法性的一种有效方法是实施域名密钥识别邮件 (DKIM)。本指南将向您展示如何使用 Aspose.Email for Java 创建和发送 DKIM 签名的电子邮件。
@@ -85,11 +80,3 @@ RSACryptoServiceProvider rsa = PemReader.getPrivateKey(privateKeyFile);
 ```java
 DKIMSignatureInfo signInfo = new DKIMSignatureInfo("test\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

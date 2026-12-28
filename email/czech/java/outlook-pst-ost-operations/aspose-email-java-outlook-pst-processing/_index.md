@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektivní načítání a zpracování souborů PST aplikace Outlook pomocí Aspose.Email pro Javu
 
 ## Zavedení
@@ -230,11 +225,3 @@ A5: Mohou nastat problémy, jako jsou poškozené soubory nebo nepodporované fo
 - **Bezplatná zkušební verze:** [Bezplatné zkušební verze e-mailů Aspose](https://releases.aspose.com/email/java/)
 - **Dočasná licence:** [Získat dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Fórum podpory:** [Podpora komunity Aspose](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

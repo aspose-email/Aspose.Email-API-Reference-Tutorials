@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailek írása a Thunderbirdnek az Aspose.Email for .NET használatával: Lépésről lépésre útmutató
 
 ## Bevezetés
@@ -172,11 +167,3 @@ További olvasmányokért és forrásokért:
 - **Támogatás:** [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
 
 Fedezd fel ezeket az anyagokat, hogy elmélyítsd a tudásodat és fejleszd a projektjeidet az Aspose.Email for .NET segítségével. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

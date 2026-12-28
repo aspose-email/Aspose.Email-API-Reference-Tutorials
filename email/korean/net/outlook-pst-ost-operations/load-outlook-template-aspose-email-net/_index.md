@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 튜토리얼: Aspose.Email을 사용하여 .NET에서 Outlook 템플릿 파일을 로드하는 방법
 
 ## 소개
@@ -148,11 +143,3 @@ Aspose.Email for .NET의 추가 기능을 살펴보고 애플리케이션의 기
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/email/10)
 
 이러한 지식을 바탕으로 이제 Aspose.Email을 사용하여 .NET 애플리케이션에서 Outlook 템플릿을 효율적으로 로드하고 관리할 수 있게 되었습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

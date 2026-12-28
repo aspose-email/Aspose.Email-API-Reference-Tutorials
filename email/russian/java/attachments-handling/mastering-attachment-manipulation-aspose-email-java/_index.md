@@ -50,10 +50,6 @@ url: /ru/java/attachments-handling/mastering-attachment-manipulation-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Вставка и замена вложений MSG с помощью Aspose.Email Java: подробное руководство
 
 Электронные рабочие процессы, использующие файлы Outlook *.MSG*, часто требуют программного управления вложенными вложениями. Независимо от того, создаёте ли вы автоматизированный сервис архивирования или генератор сообщений, ориентированный на соответствие требованиям, **how to insert attachment** и **how to replace attachment** являются необходимыми навыками. В этом руководстве шаг за шагом показано, как добавить новое вложение и заменить существующее с помощью Aspose.Email for Java, с акцентом на реальные сценарии, советы по производительности и типичные подводные камни.
@@ -273,10 +269,3 @@ A: Посетите [Aspose Support Forum](https://forum.aspose.com/c/email/10) 
 - [Как извлечь вложения из файлов msg с помощью Aspose.Email for Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
 - [Автоматизация создания Outlook MSG в Java с Aspose.Email: Полное руководство](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
 - [Как загрузить и разобрать файлы Outlook MSG с помощью Aspose.Email for Java: Подробное руководство](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

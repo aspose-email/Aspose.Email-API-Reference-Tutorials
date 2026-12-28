@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان Aspose.Email .NET لإدارة Google OAuth والتقويم
 
 ## مقدمة
@@ -193,11 +188,3 @@ Appointment fetchedAppointment = client.FetchAppointment(calendarId, insertedApp
 ## موارد
 - **التوثيق:** [توثيق البريد الإلكتروني لـ Aspose](https://reference.aspose.com/email/net/)
 - **تحميل:** [ملاحظات إصدار البريد الإلكتروني Aspose](https://downloads.aspose.com/email/net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение Aspose.Email .NET для извлечения сообщений PST: руководство разработчика
 
 ## Введение
@@ -212,11 +207,3 @@ A5: Да, Aspose.Email поддерживает открытие зашифро�
 - **Поддерживать:** Для получения дополнительной помощи посетите [Форум поддержки Aspose](https://forum.aspose.com/c/email/10)
 
 Начните изучать и внедрять эти функции, чтобы оптимизировать процессы управления электронной почтой уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

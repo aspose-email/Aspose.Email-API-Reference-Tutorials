@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πλήρης οδηγός για τη διαμόρφωση ενός προγράμματος-πελάτη SMTP και την προώθηση μηνυμάτων ηλεκτρονικού ταχυδρομείου με το Aspose.Email για Java
 
 ## Εισαγωγή
@@ -165,11 +160,3 @@ client.forward("Recipient1@domain.com", "Recipient2@domain.com", msg);
 - **Δωρεάν δοκιμή**: [Δωρεάν δοκιμή 30 ημερών](https://releases.aspose.com/email/java/)
 - **Προσωρινή Άδεια**: [Αίτημα Προσωρινής Άδειας](https://purchase.aspose.com/temporary-license/)
 - **Φόρουμ Υποστήριξης**: [Υποστήριξη μέσω email από την Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

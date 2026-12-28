@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ค้นหา URL ของ EWS โดยอัตโนมัติด้วย Aspose.Email สำหรับ .NET: คู่มือฉบับสมบูรณ์
 
 ในสภาพแวดล้อมทางธุรกิจที่เปลี่ยนแปลงอย่างรวดเร็วในปัจจุบัน การจัดการการสื่อสารทางอีเมลอย่างมีประสิทธิภาพถือเป็นสิ่งสำคัญ ความท้าทายทั่วไปอย่างหนึ่งที่ผู้เชี่ยวชาญด้านไอทีต้องเผชิญคือการกำหนด URL Exchange Web Services (EWS) ที่ถูกต้องเพื่อเชื่อมต่อแอปพลิเคชันของตนกับเซิร์ฟเวอร์ Microsoft Exchange ได้อย่างราบรื่น บทช่วยสอนนี้จะแนะนำคุณเกี่ยวกับการใช้ **Aspose.Email สำหรับ .NET** เพื่อค้นหา URL EWS ภายนอกโดยอัตโนมัติ ซึ่งเป็นฟีเจอร์อันทรงพลังที่ช่วยประหยัดเวลาและลดข้อผิดพลาดในโครงการรวมอีเมล
@@ -168,11 +163,3 @@ string ewsUrl = (string)userSettings[UserSettingName.ExternalEwsUrl];
 - [ดาวน์โหลดทดลองใช้งานฟรี](https://releases.aspose.com/email/net/)
 - [การขอใบอนุญาตชั่วคราว](https://purchase.aspose.com/temporary-license/)
 - [ฟอรั่มสนับสนุน Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

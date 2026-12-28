@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So richten Sie einen POP3-Client in Java mit der Aspose.Email-Bibliothek ein
 
 ## Einführung
@@ -160,11 +155,3 @@ Versuchen Sie noch heute, die Lösung in Ihren Projekten zu implementieren, und 
 - **Temporäre Lizenz**: [Fordern Sie eine temporäre Lizenz an](https://purchase.aspose.com/temporary-license/)
 
 Mit diesen Ressourcen sind Sie bestens gerüstet, um die E-Mail-Verarbeitung in Ihren Java-Anwendungen mit Aspose.Email zu integrieren und zu optimieren. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

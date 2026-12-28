@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách triển khai .NET IMAP Client với Aspose.Email để liệt kê ID tin nhắn MIME
 
 ## Giới thiệu
@@ -184,11 +179,3 @@ Hãy thử triển khai giải pháp này ngay hôm nay để hợp lý hóa quy
 - [Truy cập dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Thông tin giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

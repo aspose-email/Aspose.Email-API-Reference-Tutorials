@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Implementación de Google OAuth en .NET: acceso seguro a la configuración de Gmail mediante Aspose.Email
 
 ## Introducción
@@ -180,11 +175,3 @@ Profundice visitando el [Documentación de Aspose](https://reference.aspose.com/
    - Sí, aunque debes garantizar la compatibilidad configurando las credenciales de OAuth adecuadamente para otros proveedores de correo electrónico.
 4. **¿Cuáles son los problemas comunes con Google OAuth en .NET?**
    - Los desafíos comunes incluyen la configuración incorrecta del cliente y el manejo de la expiración del token.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Manejo avanzado de archivos adjuntos de correo electrónico con Aspose.Email para .NET
 
 ## Introducción
@@ -54,12 +48,3 @@ Aprenda a extraer archivos adjuntos incrustados de archivos MSG con C# y Aspose.
 Aprenda a conservar el formato MSG incrustado con Aspose.Email para .NET. Guía paso a paso con código fuente.
 ### [Conservación de archivos adjuntos TNEF al leer mensajes: enfoque en C#](./preserving-tnef-attachments-when-reading-messages-csharp-approach/)
 Aprenda a conservar archivos adjuntos TNEF usando Aspose.Email para .NET en esta guía paso a paso con código fuente.
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

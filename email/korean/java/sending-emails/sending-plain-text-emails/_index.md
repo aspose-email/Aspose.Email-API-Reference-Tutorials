@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email을 사용하여 일반 텍스트 이메일 보내기
-
 
 ## 소개
 
@@ -117,11 +110,3 @@ public class PlainTextEmail {
 
 ### 6. Aspose.Email for Java를 사용하여 일반 텍스트 이메일을 보낼 때 제한 사항이 있나요?
    - 제한 사항은 이메일 서비스 제공업체 및 SMTP 서버에 따라 다를 수 있습니다. 모든 전송 제한 및 이메일 전송 정책을 준수해야 합니다.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

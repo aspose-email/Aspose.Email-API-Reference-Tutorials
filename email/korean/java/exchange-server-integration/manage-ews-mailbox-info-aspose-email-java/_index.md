@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java를 사용하여 EWS 사서함 정보 관리
 
 ## 소개
@@ -151,11 +146,3 @@ Aspose.Email의 기능을 더욱 자세히 알아보려면 추가 기능을 살�
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 이 가이드를 따라 하면 Aspose.Email for Java의 강력한 기능을 활용하여 이메일 워크플로를 효율적으로 관리하고 자동화할 수 있습니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

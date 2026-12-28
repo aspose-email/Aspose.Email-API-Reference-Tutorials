@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java Kullanarak Exchange Server'dan E-postalar Nasıl İndirilir
 
 ## giriiş
@@ -177,11 +172,3 @@ Daha detaylı bilgi ve destek için aşağıdaki kaynaklara bakabilirsiniz.
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu çözümü bugün uygulayın ve e-posta yönetimi iş akışınızı kolaylıkla kolaylaştırın!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

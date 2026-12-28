@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Email .NET do ekstrakcji wiadomości PST: przewodnik dla programistów
 
 ## Wstęp
@@ -212,11 +207,3 @@ A5: Tak, Aspose.Email obsługuje otwieranie zaszyfrowanych plików PST, jeśli m
 - **Wsparcie:** Aby uzyskać dalszą pomoc, odwiedź stronę [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
 
 Zacznij już dziś odkrywać i wdrażać te funkcjonalności, aby usprawnić procesy zarządzania pocztą e-mail!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

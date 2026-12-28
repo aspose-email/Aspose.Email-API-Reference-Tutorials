@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 從 Exchange Server 有效地擷取資料夾
 ## 介紹
 您是否希望使用 .NET 有效率地管理和檢索 Exchange Server 中的資料夾資訊？無論您是維護企業級電子郵件解決方案的開發人員，還是僅僅希望優化系統效能，支援分頁檢索資料夾都能簡化您的工作流程。在本指南中，我們將深入探討 Aspose.Email for .NET 如何實現與 Microsoft Exchange Server 的無縫交互，重點在於如何有效地擷取資料夾資訊。
@@ -126,11 +121,3 @@ foreach (ExchangeFolderPageInfo pageCol in pages)
 - [免費試用](https://releases.aspose.com/email/net/)
 - [臨時執照](https://purchase.aspose.com/temporary-license/)
 - [支援論壇](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

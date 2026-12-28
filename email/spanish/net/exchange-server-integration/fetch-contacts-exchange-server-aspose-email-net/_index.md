@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo obtener contactos de Exchange Server con Aspose.Email para .NET: una guía completa
 
 ## Introducción
@@ -162,11 +157,3 @@ estas alturas, ya debería comprender bien cómo configurar y usar Aspose.Email 
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
 
 ¡Da el siguiente paso en tu viaje con Aspose.Email para .NET y descubre nuevas posibilidades en la gestión del correo electrónico hoy mismo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

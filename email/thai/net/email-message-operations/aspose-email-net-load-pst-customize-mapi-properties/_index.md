@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # การจัดการอีเมลอย่างเชี่ยวชาญ: โหลดไฟล์ PST และปรับแต่งคุณสมบัติ MAPI ด้วย Aspose.Email .NET
 
 ## การแนะนำ
@@ -133,11 +128,3 @@ class Program
         // สร้างและเพิ่มคุณสมบัติที่มีชื่อกำหนดเอง
         MapiProperty namedProperty1 = new MapiNamedProperty(GenerateNamedPropertyTag(0, MapiPropertyType.PT_LONG), "ITEM_ID\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

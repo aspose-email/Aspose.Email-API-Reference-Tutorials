@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 Aspose.Email 進行 TLS 加密
-
 
 在本指南中，我們將引導您使用功能強大的 Aspose.Email for Java API 實作 TLS（傳輸層安全性）加密。 TLS 加密可確保電子郵件通訊的安全性和私密性，從而保護您的敏感資訊。
 
@@ -87,11 +80,3 @@ TLS（傳輸層安全性）加密對於電子郵件通訊至關重要，因為�
 ---
 
 本指南包含原始碼片段和常見問題解答，可協助您輕鬆使用 Aspose.Email for Java 實現 TLS 加密。 TLS 加密提供的強大安全性，為您的電子郵件通訊保駕護航。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

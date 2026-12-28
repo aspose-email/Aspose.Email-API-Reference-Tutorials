@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automate Exchange Contacts Management with Aspose.Email for .NET
 
 ## How to Delete and Manage Exchange Contacts Using Aspose.Email for .NET
@@ -195,11 +190,3 @@ A5: Use Aspose.Email's APIs to export contact data in formats compatible with ot
 - **Purchase**: [Buy Aspose Email](https://purchase.aspose.com/buy)
 - **Free Trial**: [Aspose Email Free Trials](https://releases.aspose.com/email/net/)
 - **Temporary License**: [Get a Temporary License](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

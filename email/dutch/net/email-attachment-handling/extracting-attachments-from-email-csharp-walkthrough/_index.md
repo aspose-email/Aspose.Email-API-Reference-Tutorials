@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bijlagen uit e-mails extraheren - C# Walkthrough
-
 
 ## Inleiding tot het extraheren van bijlagen uit e-mail - C# Walkthrough met Aspose.Email voor .NET
 
@@ -122,11 +115,3 @@ Aspose.Email ondersteunt .NET Framework en .NET Core.
 ### Waar kan ik meer informatie vinden over Aspose.Email?
 
 Voor gedetailleerde documentatie en voorbeelden, zie de [Aspose.Email-documentatie](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

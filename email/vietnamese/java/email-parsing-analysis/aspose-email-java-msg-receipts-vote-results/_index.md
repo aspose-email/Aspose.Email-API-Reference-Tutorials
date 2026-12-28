@@ -66,11 +66,6 @@ url: /vi/java/email-parsing-analysis/aspose-email-java-msg-receipts-vote-results
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách Đọc Tệp MSG với Aspose.Email cho Java
 
 ## Giới thiệu
@@ -256,11 +251,3 @@ A: Liên hệ qua Aspose Email Forum chính thức để nhận trợ giúp cộ
 - [Cách tải và phân tích tệp Outlook MSG bằng Aspose.Email cho Java: Hướng dẫn toàn diện](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [Chuyển đổi MSG sang EML và quản lý tệp đính kèm với Aspose.Email cho Java](/email/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/)
 - [Trích xuất tệp đính kèm nội tuyến Java – Tệp MSG với Aspose.Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

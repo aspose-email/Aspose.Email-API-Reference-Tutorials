@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการใช้รูปแบบการเกิดซ้ำรายวันกับ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -54,11 +49,3 @@ Install-Package Aspose.Email
 
 **UI ตัวจัดการแพ็กเกจ NuGet:**
 - เปิดตัวจัดการแพ็คเกจ NuGet ใน Visual Studio ค้นหา "Aspose.Email\
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

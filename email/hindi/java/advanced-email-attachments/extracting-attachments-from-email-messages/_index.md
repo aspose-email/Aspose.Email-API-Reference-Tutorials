@@ -74,10 +74,6 @@ url: /hi/java/advanced-email-attachments/extracting-attachments-from-email-messa
 weight: 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose Email for Java के साथ ईमेल अटैचमेंट कैसे सहेजें
 
 जब आपको MSG या EML फ़ाइलों से **ईमेल अटैचमेंट सहेजने** की आवश्यकता होती है, तो Aspose Email for Java इस कार्य को आसान बना देता है। इस **Aspose ईमेल ट्यूटोरियल** में हम आपको चरण‑दर‑चरण वह सब बताएँगे जो आपको MSG या EML फ़ाइल से **अटैचमेंट निकालने और सहेजने** के लिए चाहिए। गाइड के अंत तक आपके पास एक तैयार‑चलाने‑योग्य Java प्रोग्राम होगा जो संदेश से सभी अटैचमेंट निकाल कर डिस्क पर सहेज देगा।
@@ -177,10 +173,3 @@ public class ExtractAttachments {
 - [Aspose.Email के साथ Java में ईमेल अटैचमेंट निकालें – पूर्ण गाइड](/email/java/attachments-handling/)
 - [Java Aspose Email में Msg फ़ाइलों के इनलाइन अटैचमेंट निकालें](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Aspose Email Java मास्टर Msg अटैचमेंट पार्सिंग](/email/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

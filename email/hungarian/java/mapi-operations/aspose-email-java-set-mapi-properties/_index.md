@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Több MAPI tulajdonság beállítása Java-ban az Aspose.Email segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -294,11 +289,3 @@ Ez a szakasz a MAPI-üzenetekben található több tulajdonság beállítását 
 ## Következtetés
 
 Ez az útmutató átfogó megközelítést kínál a MAPI üzenetek több tulajdonságának kezelésére az Aspose.Email for Java használatával. A lépéseket követve hatékonyan tárolhat és kezelhet különféle adattípusokat az alkalmazásain belül.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

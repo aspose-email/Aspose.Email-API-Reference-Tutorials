@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengatur Beberapa Properti MAPI di Java dengan Aspose.Email: Panduan Lengkap
 
 ## Perkenalan
@@ -294,11 +289,3 @@ Bagian ini mencakup pengaturan dan validasi beberapa properti dalam pesan MAPI.
 ## Kesimpulan
 
 Panduan ini menyediakan pendekatan komprehensif untuk mengelola beberapa properti dalam pesan MAPI menggunakan Aspose.Email untuk Java. Dengan mengikuti langkah-langkah ini, Anda dapat menyimpan dan mengelola berbagai tipe data dalam aplikasi Anda secara efisien.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

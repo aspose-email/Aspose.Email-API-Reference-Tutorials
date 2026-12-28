@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET AMP でインタラクティブなメールを作成する: 総合ガイド
 
 ## 導入
@@ -301,11 +296,3 @@ msgWithTimer.Save(dataDir + "AmpEmailWithTimer.eml");
 - さまざまな AMP コンポーネントを試して、キャンペーンに最適なものを見つけてください。
 - さまざまなデバイスやメール クライアントでメールをテストし、互換性を確認します。
 - エンゲージメント メトリックを監視して、インタラクティブな電子メールの影響を測定します。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -51,11 +51,6 @@ url: /ru/java/email-message-operations/email-automation-java-aspose-email-replie
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Разбор MSG File Java – Автоматизация электронной почты с Aspose.Email
 
 ## Введение
@@ -279,12 +274,3 @@ A: Wrap the load‑process‑save sequence with `System.nanoTime()` or a logging
 - [Как загрузить и разобрать Outlook MSG файлы с помощью Aspose.Email for Java: Полное руководство](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
 - [Извлечение встроенных вложений Java – MSG файлы с Aspose.Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [Автоматизация создания Outlook MSG в Java с Aspose.Email: Полное руководство](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

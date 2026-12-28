@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý Email chuyên nghiệp trong .NET: Nhập tệp EML và cấu hình SMTP bằng Aspose.Email
 
 ## Giới thiệu
@@ -161,11 +156,3 @@ A5: Chắc chắn rồi. `MailMessage` Lớp này cung cấp các phương pháp
 - **Ủng hộ**: [Diễn đàn Email Aspose](https://forum.aspose.com/c/email/10)
 
 Hướng dẫn này cung cấp tất cả các công cụ và thông tin cần thiết để bắt đầu quản lý các tệp email và cấu hình máy khách SMTP bằng Aspose.Email cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

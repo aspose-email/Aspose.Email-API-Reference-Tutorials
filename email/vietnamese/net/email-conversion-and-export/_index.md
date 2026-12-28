@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Khám phá chuyển đổi và xuất email
-
 
 ## Giới thiệu
 
@@ -47,11 +40,3 @@ Tìm hiểu cách triển khai xử lý email nháp trong C# bằng Aspose.Email
 Tìm hiểu cách tạo tệp email HTML bằng C# và Aspose.Email cho .NET. Hướng dẫn từng bước với mã nguồn để tùy chỉnh email liền mạch.
 ### [Tạo tập tin OFT từ tin nhắn - Hướng dẫn C#](./generating-oft-files-from-messages-csharp-tutorial/)
 Tìm hiểu cách tạo tệp OFT từ tin nhắn bằng Aspose.Email cho .NET. Hướng dẫn từng bước với mã nguồn để tạo mẫu email hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

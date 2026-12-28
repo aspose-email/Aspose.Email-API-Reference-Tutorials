@@ -7,12 +7,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # إرفاق الملفات برسائل البريد الإلكتروني باستخدام Aspose.Email
 
 ## مقدمة
@@ -142,11 +136,3 @@ public class EmailWithAttachments {
 
 ### هل هناك حدود لحجم مرفقات البريد الإلكتروني؟
    قد تكون لخوادم البريد الإلكتروني وبرامجه قيود على حجم المرفقات. تأكد من أن حجم مرفقاتك ضمن الحدود المقبولة لتجنب مشاكل إرسال أو استقبال رسائل البريد الإلكتروني.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

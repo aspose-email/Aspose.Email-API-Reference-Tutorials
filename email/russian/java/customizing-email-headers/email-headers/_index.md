@@ -17,12 +17,6 @@ url: /ru/java/customizing-email-headers/email-headers/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как читать заголовки и создавать пользовательские заголовки электронной почты с Aspose.Email
 
 ## Введение в заголовки электронной почты
@@ -114,11 +108,3 @@ String sender = message.getHeaders().get("From");
 **Last Updated:** 2026-04-02  
 **Tested With:** Aspose.Email for Java 24.11 (2024‑2026)  
 **Author:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

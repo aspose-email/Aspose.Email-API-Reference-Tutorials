@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Bemästra PST-hantering: Flytta undermappar och meddelanden i Outlook med Aspose.Email för .NET
 
 ## Introduktion
@@ -217,11 +212,3 @@ Att bemästra förflyttningen av undermappar och meddelanden i Outlook PST-filer
 
 **F1: Vilken är den största fördelen med att använda Aspose.Email för .NET?**
 A1: Den tillhandahåller robust funktionalitet för att hantera e-postdata programmatiskt, vilket ger flexibilitet och effektivitet vid hantering av Outlook PST-filer.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -5,11 +5,6 @@
 "weight": 9
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Учебники по отправке электронной почты SMTP с помощью Aspose.Email Java
 
 Наши руководства по SMTP-клиенту покажут вам, как отправлять электронные письма программным способом с помощью Aspose.Email в Java. Эти пошаговые руководства охватывают отправку простых и сложных сообщений, настройку SMTP-серверов, реализацию защищенных соединений, обработку уведомлений о доставке и создание массовых операций по электронной почте. Каждое руководство включает практические примеры кода Java для распространенных сценариев отправки электронной почты, помогая вам создавать приложения, которые могут надежно доставлять электронные письма с профессиональными функциями и правильной конфигурацией сервера.
@@ -165,11 +160,3 @@
 - [Форум Aspose.Email](https://forum.aspose.com/c/email)
 - [Бесплатная поддержка](https://forum.aspose.com/)
 - [Временная лицензия](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

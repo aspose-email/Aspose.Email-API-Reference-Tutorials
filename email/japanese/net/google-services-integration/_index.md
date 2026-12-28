@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java 向け Google メール サービス統合チュートリアル
 
 Java版Aspose.Emailチュートリアルを使って、Googleメールサービスとの統合方法を学びましょう。これらの包括的なガイドでは、Gmail、Googleカレンダー、GoogleコンタクトなどのGoogleサービスへの接続、OAuth認証の実装、特殊なAPI機能へのアクセス、サービス固有の要件のプログラムによる処理について解説します。各チュートリアルには、サービス統合シナリオに対応した実用的なJavaコードサンプルが含まれており、適切な認証とAPIコンプライアンスを維持しながら、Googleプラットフォームとシームレスに接続するアプリケーションを構築できます。
@@ -72,11 +67,3 @@ Aspose.Email for .NET を使用して Gmail の連絡先を効率的に管理す
 - [Aspose.Email フォーラム](https://forum.aspose.com/c/email)
 - [無料サポート](https://forum.aspose.com/)
 - [一時ライセンス](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

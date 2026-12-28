@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý danh bạ Gmail với Aspose.Email cho .NET: Xác thực OAuth & Tích hợp IGmailClient
 
 ## Giới thiệu
@@ -189,11 +184,3 @@ Sẵn sàng đưa điều này tiến xa hơn nữa? Hãy thử triển khai cá
 - [Truy cập dùng thử miễn phí](https://releases.aspose.com/email/net/)
 - [Đơn xin cấp giấy phép tạm thời](https://purchase.aspose.com/temporary-license/)
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

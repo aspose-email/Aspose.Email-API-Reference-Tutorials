@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して Gmail の連絡先にアクセスする: 包括的なガイド
 
 ## 導入
@@ -168,11 +163,3 @@ Aspose.Email for .NET を使用して Gmail の連絡先にアクセスするた
 - **サポートとコミュニティフォーラム:** [Aspose メールサポート](https://forum.aspose.com/c/email/10)
 
 このガイドは、Aspose.Email を使用して .NET アプリケーション内で Gmail の連絡先を効果的に管理するための包括的なリソースとなることを目指しています。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

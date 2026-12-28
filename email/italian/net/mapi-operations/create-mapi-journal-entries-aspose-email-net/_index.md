@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare voci di diario MAPI con allegati in C# utilizzando Aspose.Email .NET
 
 ## Introduzione
@@ -145,11 +140,3 @@ Seguendo questo tutorial, hai imparato a creare un diario MAPI utilizzando Aspos
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
 
 Padroneggiando Aspose.Email .NET, sarai pronto a semplificare i tuoi flussi di lavoro relativi alle email con maggiore automazione e organizzazione. Buon divertimento!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

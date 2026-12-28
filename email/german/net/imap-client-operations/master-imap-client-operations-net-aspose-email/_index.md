@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beherrschen von IMAP-Clientvorgängen in .NET mit Aspose.Email
 
 ## Einführung
@@ -207,11 +202,3 @@ Sie haben nun gelernt, wie Sie Ordner mit der Aspose.Email .NET-Bibliothek verbi
 - [Support-Forum](https://forum.aspose.com/c/email/10)
 
 Mit dieser Anleitung sind Sie nun in der Lage, IMAP-Client-Vorgänge mit Aspose.Email für .NET sicher durchzuführen. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

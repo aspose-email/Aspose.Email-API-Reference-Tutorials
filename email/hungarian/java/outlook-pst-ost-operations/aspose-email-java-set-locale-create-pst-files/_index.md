@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan állítsuk be a területi beállításokat és hozzunk létre egy PST fájlt az Aspose.Email for Java használatával?
 
 ## Bevezetés
@@ -153,11 +148,3 @@ Készen állsz a megoldások megvalósítására? Próbáld ki a fent vázolt l�
 - **Ingyenes próbaverzió**: Kezdje egy ingyenes próbaverzióval innen: [Az Aspose ingyenes próbaverziós oldala](https://releases.aspose.com/email/java/).
 - **Ideiglenes engedély**: Ideiglenes jogosítvány beszerzése [itt](https://purchase.aspose.com/temporary-license/).
 - **Támogatás**: Csatlakozz a közösséghez, vagy tegyél fel kérdéseket a [Aspose Fórum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

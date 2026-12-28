@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Извлечение встроенных вложений из файлов MSG с помощью C#
-
 
 ## Введение во встроенные вложения
 
@@ -111,11 +104,3 @@ foreach (var attachment in embeddedMsg.Attachments)
 ### Где я могу найти больше примеров и документации?
 
 Подробные примеры и документацию по использованию Aspose.Email для .NET вы можете найти в [документация](https://reference.aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

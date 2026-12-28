@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email के साथ .NET में ईमेल लोड करते समय एम्बेडेड संदेश प्रारूपों को कैसे संरक्षित करें
 
 ## परिचय
@@ -145,11 +140,3 @@ MailMessage mail = MailMessage.Load(dataDir + "/tnefWithMsgInside.eml");
 - **मुफ्त परीक्षण**: Aspose.Email को डाउनलोड करके निःशुल्क परीक्षण करें [यहाँ](https://releases.aspose.com/email/net/).
 - **अस्थायी लाइसेंस**: सभी सुविधाओं का पता लगाने के लिए एक अस्थायी लाइसेंस का अनुरोध करें [यहाँ](https://purchase.aspose.com/temporary-license/).
 - **सहायता**किसी भी प्रश्न या समस्या के लिए, यहां जाएं [सहयता मंच](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -14,11 +14,6 @@ url: /ar/java/email-conversion-rendering/
 weight: 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دروس تحويل البريد الإلكتروني وعرضه لـ Aspose.Email Java
 
 إذا كنت بحاجة إلى **convert EML to MSG** بسرعة والاحتفاظ بكل مرفق وتفاصيل التنسيق والبيانات الوصفية، فأنت في المكان الصحيح. في هذا الدليل سنستعرض أكثر السيناريوهات شيوعًا لـ **Aspose.Email conversion**، نشرح لماذا يختار المطورون هذه المكتبة، ونظهر لك كيفية عرض رسائل البريد الإلكتروني إلى HTML أو MHTML عند الحاجة. في النهاية ستكون قادرًا على دمج تحويل البريد الإلكتروني الموثوق به في أي تطبيق Java.
@@ -104,11 +99,3 @@ A: تقوم API بنسخ كل تدفق مرفق إلى مجموعة المرفق
 **آخر تحديث:** 2026-04-11  
 **تم الاختبار مع:** Aspose.Email for Java 24.12  
 **المؤلف:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

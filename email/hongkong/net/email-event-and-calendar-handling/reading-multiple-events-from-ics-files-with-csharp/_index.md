@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 從 ICS 檔案讀取多個事件
-
 
 在當今的數位時代，有效率地管理事件和約會對企業和個人都至關重要。如果您在 C# 應用程式中處理日曆數據，您經常會遇到 ICS (iCalendar) 檔案。這些文件以標準化格式包含事件訊息，使其易於共享和處理。在本逐步指南中，我們將探索如何使用 C# 和強大的 Aspose.Email for .NET 程式庫從 ICS 檔案中讀取多個事件。
 
@@ -81,11 +74,3 @@ iCalendar（通常簡稱為 ICS）是一種用於儲存日曆和事件資料的�
 
 5. ### 在哪裡可以找到更多 Aspose.Email for .NET 的範例和資源？
 您可以在以下位置瀏覽 API 文件和程式碼範例 [https://reference.aspose.com/email/net/](https://reference。aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как реализовать шаблоны ежедневного повторения с помощью Aspose.Email для .NET
 
 ## Введение
@@ -54,11 +49,3 @@ Install-Package Aspose.Email
 
 **Пользовательский интерфейс менеджера пакетов NuGet:**
 - Откройте диспетчер пакетов NuGet в Visual Studio, найдите «Aspose.Email\»
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

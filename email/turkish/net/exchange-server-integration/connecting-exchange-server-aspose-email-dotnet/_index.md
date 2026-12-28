@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Microsoft Exchange Server'a Bağlanma
 
 ## giriiş
@@ -178,11 +173,3 @@ C5: Evet, Aspose.Email daha geniş e-posta hizmeti uyumluluğu için IMAP, POP3 
 - **Ücretsiz Deneme**: [Aspose E-posta Ücretsiz Denemeleri](https://releases.aspose.com/email/net/)
 - **Geçici Lisans**: [Geçici Lisans Talebi](https://purchase.aspose.com/temporary-license/)
 - **Destek**: [Aspose Forum - E-posta Bölümü](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

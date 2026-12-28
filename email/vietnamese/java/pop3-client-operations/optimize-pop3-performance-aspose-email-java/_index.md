@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tối ưu hóa hiệu suất POP3 trong Java với Aspose.Email: Hướng dẫn kết nối nhiều kết nối so với kết nối đơn
 
 ## Giới thiệu
@@ -164,11 +159,3 @@ Các bước tiếp theo có thể bao gồm tích hợp những tối ưu hóa 
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Hãy thử thực hiện các chiến lược này ngay hôm nay để tối ưu hóa quy trình truy xuất email và tăng hiệu suất!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

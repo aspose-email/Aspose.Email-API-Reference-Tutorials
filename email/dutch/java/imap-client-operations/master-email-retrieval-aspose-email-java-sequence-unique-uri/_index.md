@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mail ophalen met Aspose.Email Java: gebruik van volgnummers en unieke URI's
 
 ## Invoering
@@ -172,11 +167,3 @@ Het implementeren van e-mail ophalen met Aspose.Email Java kent verschillende pr
 2. **Gegevensmigratie**E-mails overbrengen tussen servers of platforms, waarbij de structuur en metagegevens behouden blijven.
 3. **Spamfiltersystemen**: Verwerk e-mails vooraf om ongewenste berichten te identificeren en filteren voordat ze gebruikers bereiken.
 4. **Automatisering van klantenondersteuning**: Haal de benodigde gegevens uit e-mails voor gestroomlijnde klantondersteuningsprocessen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

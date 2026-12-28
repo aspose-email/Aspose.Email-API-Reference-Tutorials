@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guia completo para gerenciar tarefas do Exchange com Aspose.Email para .NET
 
 ## Introdução
@@ -165,11 +160,3 @@ Considere explorar recursos mais avançados oferecidos pelo Aspose.Email ou inte
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Embarque hoje mesmo em sua jornada para dominar o gerenciamento de tarefas do Exchange com o Aspose.Email para .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

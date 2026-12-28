@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用した .NET の MAPI プロパティへのアクセス: 包括的なガイド
 
 ## 導入
@@ -195,11 +190,3 @@ NuGetパッケージマネージャーを使用してインストールします
 ## リソース
 - **ドキュメント**： [Aspose.Email for .NET ドキュメント](https://reference.aspose.com/email/net/)
 - **ダウンロード**： [Aspose.Email リリース](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

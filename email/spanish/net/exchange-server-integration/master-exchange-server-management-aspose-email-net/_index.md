@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominar las conexiones de Exchange Server y la administración de carpetas con Aspose.Email .NET
 
 ## Introducción
@@ -211,11 +206,3 @@ Ya domina la conexión a un servidor Exchange mediante EWS y el listado de subca
 - **Descargar**: [Comunicados de Aspose.Email](https://releases.aspose.com/email/net/)
 - **Compra**: [Comprar Aspose.Email](https://purchase.aspose.com/buy)
 - **Prueba gratuita**: [Prueba gratuita de Aspose.Email](https://www.aspose.com/purchase/pricing.aspx?id=119)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

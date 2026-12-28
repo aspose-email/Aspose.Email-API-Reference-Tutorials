@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 从电子邮件中提取附件 - C# 演练
-
 
 ## 从电子邮件中提取附件的简介 - 使用 Aspose.Email for .NET 的 C# 演练
 
@@ -122,11 +115,3 @@ Aspose.Email 支持 .NET Framework 和 .NET Core。
 ### 在哪里可以找到有关 Aspose.Email 的更多信息？
 
 有关详细文档和示例，请参阅 [Aspose.Email文档](https://reference。aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

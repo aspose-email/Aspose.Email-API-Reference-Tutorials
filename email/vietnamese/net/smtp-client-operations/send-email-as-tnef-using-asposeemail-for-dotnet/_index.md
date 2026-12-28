@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách gửi email dưới dạng TNEF bằng Aspose.Email cho .NET: Hướng dẫn dành cho nhà phát triển
 
 ## Giới thiệu
@@ -184,11 +179,3 @@ Bây giờ bạn đã thành thạo việc gửi email dưới dạng TNEF với
 - **Giấy phép tạm thời**: Xin giấy phép tạm thời qua [Trang giấy phép tạm thời của Aspose](https://purchase.aspose.com/temporary-license/)
 
 Sẵn sàng dùng thử chưa? Việc triển khai giải pháp này vào các dự án của bạn sẽ nâng cao cách bạn xử lý thông tin liên lạc qua email, đảm bảo nội dung phong phú được truyền tải chính xác và hiệu quả.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Gérer les contacts Exchange Server avec Aspose.Email pour Java
 
 Vous souhaitez améliorer la gestion de vos e-mails en vous connectant et en gérant vos contacts sur un serveur Exchange de manière fluide grâce à Java ? Ce guide complet vous explique comment exploiter la puissante bibliothèque Aspose.Email pour accomplir ces tâches efficacement.
@@ -29,7 +24,6 @@ Avant de vous lancer dans la mise en œuvre, assurez-vous d'avoir :
 ### Bibliothèques et versions requises
 - **Aspose.Email pour Java** version de la bibliothèque 25.4 (ou ultérieure).
   
-
 ### Configuration de l'environnement
 - Assurez-vous qu'un kit de développement Java (JDK) est installé, de préférence JDK16 pour correspondre à notre configuration de dépendances.
 - Configurez un projet Maven dans votre IDE préféré.
@@ -65,11 +59,3 @@ public class Main {
         IEWSClient client = EWSClient.getEWSClient(
             "https://exchange.domain.com/exchangeews/Exchange.asmx\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用して Java で複数の MAPI プロパティを設定する: 包括的なガイド
 
 ## 導入
@@ -294,11 +289,3 @@ Long プロパティは大きな整数に最適です。
 ## 結論
 
 このガイドでは、Aspose.Email for Java を使用して MAPI メッセージ内の複数のプロパティを管理するための包括的なアプローチを紹介しました。これらの手順に従うことで、アプリケーション内でさまざまなデータ型を効率的に保存および管理できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

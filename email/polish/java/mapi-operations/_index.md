@@ -5,11 +5,6 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Samouczki dotyczące wiadomości i właściwości MAPI dla Aspose.Email Java
 
 Opanuj manipulację wiadomościami MAPI dzięki naszym szczegółowym samouczkom Aspose.Email dla programistów Java. Te przewodniki krok po kroku pokazują, jak pracować z właściwościami MAPI, tworzyć i modyfikować elementy zgodne z Outlookiem, takie jak kontakty, zadania i notatki, oraz wdrażać zaawansowaną personalizację wiadomości przy użyciu atrybutów MAPI. Każdy samouczek zawiera praktyczne przykłady kodu Java do pracy z podstawowym formatem wiadomości elementów Outlook, pomagając Ci tworzyć specjalistyczne aplikacje e-mail, które wymagają bezpośredniego dostępu do właściwości wiadomości.
@@ -69,11 +64,3 @@ Dowiedz się, jak efektywnie zarządzać wieloma właściwościami w wiadomości
 - [Forum e-mailowe Aspose](https://forum.aspose.com/c/email)
 - [Bezpłatne wsparcie](https://forum.aspose.com/)
 - [Licencja tymczasowa](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

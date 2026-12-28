@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إرسال رسائل البريد الإلكتروني باستخدام Aspose.Email لـ Java عبر خادم Exchange
 
 ## مقدمة
@@ -190,11 +185,3 @@ public class SendEmail {
 
 ## خاتمة
 من خلال اتباع هذا الدليل، ستتعلم كيفية تهيئة `ExchangeClient`، إنشاء `MailMessage`، وإرسال رسائل البريد الإلكتروني عبر خادم Microsoft Exchange باستخدام Aspose.Email لـ Java. تُمكّن هذه المعرفة من أتمتة البريد الإلكتروني بشكل موثوق ضمن تطبيقات Java، مما يُحسّن كفاءة الاتصال في مختلف حالات الاستخدام.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

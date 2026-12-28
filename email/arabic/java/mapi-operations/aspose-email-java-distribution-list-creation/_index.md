@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء قائمة توزيع باستخدام Aspose.Email لـ Java
 
 ## مقدمة
@@ -156,11 +151,3 @@ dlist.save(outputDir + "/distlist_out.msg");
 - **شراء**:فكر في شراء ترخيص كامل للاستخدام التجاري في [صفحة شراء Aspose](https://purchase.aspose.com/buy).
 - **نسخة تجريبية مجانية وترخيص مؤقت**:جربه باستخدام ترخيص مجاني أو مؤقت متوفر من الروابط الخاصة به.
 - **يدعم**:انضم إلى المجتمع واحصل على الدعم على [منتدى أسبوزي](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

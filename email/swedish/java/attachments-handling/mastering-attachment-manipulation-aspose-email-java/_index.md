@@ -49,10 +49,6 @@ url: /sv/java/attachments-handling/mastering-attachment-manipulation-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Infoga och ersätta MSG‑bilagor med Aspose.Email Java: en omfattande guide
 
 E‑postarbetsflöden som bygger på Outlook *.MSG*-filer kräver ofta programmatisk kontroll över inbäddade bilagor. Oavsett om du bygger en automatiserad arkiveringstjänst eller en efterlevnads‑driven meddelandegenerator, är **how to insert attachment** och **how to replace attachment** väsentliga färdigheter. Denna handledning visar dig, steg för steg, hur du lägger till en ny bilaga och byter ut en befintlig med Aspose.Email för Java, samtidigt som den belyser verkliga scenarier, prestandatips och vanliga fallgropar.
@@ -287,10 +283,3 @@ För att fördjupa din förståelse, prova att bifoga olika e‑postformat och g
 - [Hur man extraherar bilagor från msg‑filer med Aspose.Email för Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
 - [Automatisera Outlook MSG‑skapande i Java med Aspose.Email: En komplett guide](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)
 - [Hur man laddar och analyserar Outlook MSG‑filer med Aspose.Email för Java: En omfattande guide](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

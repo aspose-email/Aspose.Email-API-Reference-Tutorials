@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mailbeveiliging: e-mails versleutelen en ontsleutelen met Aspose.Email .NET
 
 ## E-mailbeveiliging onder de knie krijgen: een uitgebreide handleiding voor het versleutelen en ontsleutelen van e-mails met Aspose.Email voor .NET
@@ -177,11 +172,3 @@ U zou nu een gedegen begrip moeten hebben van hoe u e-mails kunt laden, versleut
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Door deze handleiding te volgen, zorgt u ervoor dat uw e-mailcommunicatie veilig blijft en voldoet aan de hoogste normen voor gegevensbescherming. Begin nu met versleutelen en ontsleutelen om uw digitale correspondentie te beschermen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

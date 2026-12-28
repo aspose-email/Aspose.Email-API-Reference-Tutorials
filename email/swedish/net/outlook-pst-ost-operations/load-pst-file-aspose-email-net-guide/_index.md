@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Så här laddar du en PST-fil i .NET med Aspose.Email: En omfattande utvecklarguide
 
 ## Introduktion
@@ -145,11 +140,3 @@ Redo att testa det? Börja implementera dessa lösningar i dina projekt idag!
 - **Ladda ner**Hämta den senaste versionen av Aspose.Email från [Aspose-utgåvor](https://releases.aspose.com/email/net/).
 - **Köp och licensiering**Skaffa en licens eller provperiod genom [Aspose-köp](https://purchase.aspose.com/buy) och [Tillfällig licens](https://purchase.aspose.com/temporary-license/).
 - **Stöd**För frågor, besök [Aspose Supportforum](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

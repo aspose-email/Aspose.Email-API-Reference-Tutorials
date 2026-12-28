@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 일정 항목을 ICS 파일로 만들고 저장하는 방법
 
 ## 소개
@@ -161,11 +156,3 @@ Aspose.Email을 사용하여 일정 항목을 관리하는 것은 실제로 다�
 - [지원 포럼](https://forum.aspose.com/c/email/10)
 
 이 가이드가 Aspose.Email for .NET을 사용하여 캘린더 관리를 더욱 효율적으로 개선하는 데 도움이 되기를 바랍니다. 이 가이드의 단계를 직접 구현하고 라이브러리의 잠재력을 최대한 활용해 보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mempertahankan Batasan Asli menggunakan Kode C#
-
 
 ## Pengantar untuk Melestarikan Batas-batas Asli
 
@@ -115,11 +108,3 @@ Anda dapat menggunakan pustaka Aspose.Email untuk memuat dan memanipulasi lampir
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Email untuk .NET?
 
 Anda dapat menemukan dokumentasi dan contoh yang lengkap di [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/) halaman.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

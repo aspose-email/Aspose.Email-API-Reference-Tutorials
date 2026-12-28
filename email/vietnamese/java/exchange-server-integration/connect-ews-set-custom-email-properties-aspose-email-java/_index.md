@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách kết nối với EWS và thiết lập thuộc tính email tùy chỉnh bằng Aspose.Email cho Java
 
 ## Giới thiệu
@@ -186,11 +181,3 @@ Bây giờ, bạn đã có hiểu biết vững chắc về kết nối với EW
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/java/)
 - [Tải xuống Aspose.Email cho Java](https://releases.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

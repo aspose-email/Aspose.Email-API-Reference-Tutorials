@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare la formattazione delle email Java con Aspose.Email: opzioni di testo e HTML personalizzate
 
 ## Introduzione
@@ -170,11 +165,3 @@ Pronti ad andare oltre? Esplorate le risorse qui sotto per maggiori informazioni
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
 
 Grazie a questa guida completa, sarai pronto a sfruttare la potenza di Aspose.Email per Java per formattare i tuoi appuntamenti via e-mail come un professionista!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

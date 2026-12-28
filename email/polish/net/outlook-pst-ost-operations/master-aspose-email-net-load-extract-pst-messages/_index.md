@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Opanowanie Aspose.Email .NET: ładowanie i wyodrębnianie wiadomości e-mail z plików PST
 
 ## Wstęp
@@ -152,11 +147,3 @@ A: Aspose.Email obsługuje wiele formatów, w tym MSG, EML i inne.
 - **Wsparcie:** [Wsparcie forum Aspose](https://forum.aspose.com/c/email/10)
 
 Rozpocznij przygodę z zarządzaniem pocztą e-mail dzięki Aspose.Email for .NET już dziś!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET onder de knie krijgen: verbinding maken met en gesprekken beheren via Exchange Server
 
 ## Invoering
@@ -160,11 +155,3 @@ In deze tutorial heb je geleerd hoe je Aspose.Email voor .NET gebruikt om verbin
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Met deze tutorial bent u nu in staat om uw e-mailbeheerproces te verbeteren met Aspose.Email voor .NET. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

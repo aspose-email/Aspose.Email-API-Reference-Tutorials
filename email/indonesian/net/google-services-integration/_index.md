@@ -5,11 +5,6 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tutorial Integrasi Layanan Email Google untuk Aspose.Email Java
 
 Pelajari cara mengintegrasikan dengan layanan email Google menggunakan tutorial Aspose.Email kami untuk Java. Panduan komprehensif ini memandu Anda untuk menghubungkan ke Gmail, Google Calendar, Google Contacts, dan layanan Google lainnya, menerapkan autentikasi OAuth, mengakses fitur API khusus, dan menangani persyaratan khusus layanan secara terprogram. Setiap tutorial menyertakan contoh kode Java yang berfungsi untuk skenario integrasi layanan, membantu Anda membangun aplikasi yang terhubung dengan lancar dengan platform Google sambil mempertahankan autentikasi dan kepatuhan API yang tepat.
@@ -72,11 +67,3 @@ Pelajari cara mengelola kontak Gmail secara efisien menggunakan Aspose.Email unt
 - [Forum Aspose.Email](https://forum.aspose.com/c/email)
 - [Dukungan Gratis](https://forum.aspose.com/)
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

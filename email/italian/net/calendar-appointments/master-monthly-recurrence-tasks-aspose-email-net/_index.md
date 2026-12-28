@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare Aspose.Email .NET: implementare attività ricorrenti mensili
 
 ## Introduzione
@@ -160,11 +155,3 @@ A5: Controllare i log e assicurarsi che i calcoli delle date siano accurati. Uti
 - **Supporto**: [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Questa guida completa potenzia le tue applicazioni con funzionalità di pianificazione avanzate utilizzando Aspose.Email per .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

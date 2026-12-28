@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java ile PST'de MAPI Görevlerini Yönetin
 
 Microsoft Outlook MAPI görevlerini etkin bir şekilde yönetmek hem kişisel üretkenlik hem de kurumsal proje başarısı için çok önemlidir. Bu kapsamlı kılavuz, güçlü Aspose.Email for Java kütüphanesini kullanarak MAPI görevlerini oluşturma ve yönetme konusunda size yol gösterecektir.
@@ -178,11 +173,3 @@ Bu kılavuzu takip ederek, Aspose.Email for Java kullanarak bir PST dosyasında 
 - [Ücretsiz Deneme](https://releases.aspose.com/email/java/)
 - [Geçici Lisans](https://purchase.aspose.com/temporary-license/)
 - [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

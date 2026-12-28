@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggiare le proprietà dei messaggi MAPI in .NET con Aspose.Email: una guida passo passo
 
 ## Introduzione
@@ -191,11 +186,3 @@ Ora hai imparato a creare e impostare proprietà su MapiMessages utilizzando Asp
 - **Prova gratuita:** [Inizia con una prova gratuita](https://releases.aspose.com/email/net/)
 - **Licenza temporanea:** [Acquisire una licenza temporanea](https://purchase.aspose.com/temporary-license/)
 - **Supporto:** [Forum di supporto Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

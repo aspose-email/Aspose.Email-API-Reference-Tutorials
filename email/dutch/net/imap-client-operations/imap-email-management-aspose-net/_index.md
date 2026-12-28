@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP-e-mailbeheer onder de knie krijgen met Aspose.Email .NET: mailboxgegevens verbinden en ophalen
 
 ## Invoering
@@ -166,11 +161,3 @@ Klaar om verder te gaan? Implementeer deze oplossingen in uw projecten en zie ho
 - [Aspose Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Door deze bronnen te verkennen, kunt u dieper ingaan op de mogelijkheden van Aspose.Email en het volledige potentieel ervan benutten in uw e-mailbeheeroplossingen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

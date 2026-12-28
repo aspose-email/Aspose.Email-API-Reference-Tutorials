@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με την αυτοματοποίηση email με το Aspose.Email για Java: Ένα ολοκληρωμένο σεμινάριο αποστολής email
 
 ## Εισαγωγή
@@ -187,11 +182,3 @@ try {
 
 ## Σύναψη
 Έχετε πλέον κατακτήσει τα βασικά της αποστολής email χρησιμοποιώντας το Aspose.Email για Java. Με αυτές τις γνώσεις, μπορείτε να αυτοματοποιήσετε διάφορες εργασίες που περιλαμβάνουν επικοινωνία μέσω email στις εφαρμογές σας. Πειραματιστείτε περαιτέρω εξερευνώντας προηγμένες λειτουργίες όπως συνημμένα ή ενσωματώνοντας με άλλες υπηρεσίες.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

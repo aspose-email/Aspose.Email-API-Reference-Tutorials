@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email ile EWS Kullanarak Exchange Server'a Nasıl Bağlanılır
 
 ## giriiş
@@ -177,11 +172,3 @@ A5: Aspose.Email, takvim yönetimi ve kişi senkronizasyonu dahil olmak üzere �
 - [Destek için Topluluk Forumuna katılın](https://forum.aspose.com/c/email/10)
 
 Exchange sunucu bağlantınızı güvenle uygulamaya dalın ve daha fazla sorunuz varsa Aspose'un topluluk forumuna katılmayı düşünün. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

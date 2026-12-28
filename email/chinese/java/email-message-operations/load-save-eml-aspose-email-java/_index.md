@@ -73,10 +73,6 @@ url: /zh/java/email-message-operations/load-save-eml-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 如何在 Java 中使用 Aspose.Email 保存 eml 文件
 
 ## 介绍
@@ -270,10 +266,3 @@ A: 可以，但请确保每个线程使用各自的 `MailMessage` 实例，并�
 - [如何使用 Aspose.Email for Java 加载 EML：最佳实践](/email/java/email-message-operations/aspose-email-java-load-emails/)
 - [使用 Aspose.Email for Java 将 EML 转换为 MSG – 步骤指南](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
 - [如何使用 Aspose.Email for Java 保留 EML 文件中的嵌入式消息](/email/java/email-message-operations/aspose-email-java-eml-embedded-messages-preservation/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

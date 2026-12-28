@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # الاتصال بخادم IMAP والاستعلام عنه باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -238,11 +233,3 @@ catch (Exception ex)
 - [منتدى دعم Aspose](https://forum.aspose.com/c/email/10)
 
 باتباع هذا البرنامج التعليمي، ستكون جاهزًا لبدء دمج وظائف IMAP في تطبيقات .NET الخاصة بك باستخدام Aspose.Email. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

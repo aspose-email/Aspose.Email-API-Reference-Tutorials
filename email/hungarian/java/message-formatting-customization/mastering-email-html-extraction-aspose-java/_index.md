@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # HTML szövegtörzs kinyerése e-mailekből az Aspose.Email for Java használatával
 
 A mai digitális korban az e-mailekből származó információk hatékony kinyerése kulcsfontosságú azoknak a vállalkozásoknak, amelyek értékes adatokat szeretnének hasznosítani. Ez az oktatóanyag végigvezeti Önt az Aspose.Email for Java – egy hatékony könyvtár – használatán, amellyel HTML-törzsszöveget kinyerhet URL-címmel vagy anélküli e-mailekből. Akár az e-mailek tartalmának elemzés céljából történő megtisztításáról, akár a felesleges linkek kiszűréséről van szó, ez a készség jelentősen javíthatja az e-mail-feldolgozási munkafolyamatokat.
@@ -163,11 +158,3 @@ Készen áll arra, hogy ezt a megoldást megvalósítsa projektjeiben? További 
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
 
 Indulj el az e-mail-feldolgozási folyamatba az Aspose.Email for Java segítségével, és tárd fel az adatkinyerés és -elemzés új lehetőségeit!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

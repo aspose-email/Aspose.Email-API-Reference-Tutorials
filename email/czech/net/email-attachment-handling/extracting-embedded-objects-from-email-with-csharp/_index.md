@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Extrakce vložených objektů z e-mailu pomocí C#
-
 
 ## Úvod do vložených objektů v e-mailech
 
@@ -121,11 +114,3 @@ Ano, s extrahovanými vloženými objekty můžete před uložením manipulovat.
 ### Kde najdu další příklady použití Aspose.Email pro .NET?
 
 Další příklady kódu a tutoriály najdete v [Referenční informace k API](https://reference.aspose.com/email/net/). 
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

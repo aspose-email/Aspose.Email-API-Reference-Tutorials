@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # تحويل EML إلى تنسيق MSG باستخدام C#
-
 
 ## مقدمة
 
@@ -92,11 +85,3 @@ class Program
 ### هل يمكنني تخصيص تنسيق إخراج MSG باستخدام Aspose.Email؟
 
 بالتأكيد، يوفر Aspose.Email لـ .NET خيارات مختلفة لتخصيص تنسيق MSG الناتج استنادًا إلى متطلباتك.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

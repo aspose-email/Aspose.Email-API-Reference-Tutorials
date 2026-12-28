@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Operasi IMAP di Java Menggunakan Pustaka Aspose.Email
 
 ## Perkenalan
@@ -245,11 +240,3 @@ Untuk kinerja optimal saat menggunakan Aspose.Email:
 - “Operasi IMAP di Java”
 - "Aspose.Email untuk Java"
 - "Manajemen Email Java"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

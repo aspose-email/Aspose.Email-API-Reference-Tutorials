@@ -37,12 +37,6 @@ url: /vi/java/customizing-email-headers/setting-priority-and-importance-headers/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cách Đặt Tiêu Đề Ưu Tiên và Quan Trọng với Aspose.Email
 
 Trong hướng dẫn toàn diện này, **bạn sẽ học cách đặt tiêu đề** ưu tiên và quan trọng trong các tin nhắn email Java của mình bằng Aspose.Email. Cho dù bạn cần **gửi email ưu tiên cao** cho các đề xuất kinh doanh quan trọng về thời gian hoặc chỉ muốn đánh dấu một tin nhắn là quan trọng, các bước dưới đây sẽ hướng dẫn bạn qua toàn bộ quy trình — từ thiết lập dự án đến gửi tin nhắn cuối cùng.
@@ -158,12 +152,3 @@ A: Sử dụng `mailMessage.getAttachments().add(new Attachment("filePath"))`. T
 - [Tùy chỉnh tiêu đề email trong Java với Aspose.Email: Hướng dẫn toàn diện](/email/java/message-formatting-customization/customize-email-headers-java-aspose-email/)
 - [Làm chủ Aspose.Email Java: Đặt tiêu đề email tùy chỉnh và gửi email bằng SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
 - [Aspose.Email cho Java: Hướng dẫn toàn diện về tạo và gửi email qua SMTP](/email/java/smtp-client-operations/aspose-email-java-create-send-emails/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

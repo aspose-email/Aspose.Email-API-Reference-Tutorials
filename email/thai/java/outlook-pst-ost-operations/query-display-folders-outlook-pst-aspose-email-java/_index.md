@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการสอบถามและแสดงโฟลเดอร์ที่ผู้ใช้สร้างใน Outlook PST โดยใช้ Aspose.Email สำหรับ Java
 
 ## การแนะนำ
@@ -179,11 +174,3 @@ finally {
 - ทดลองใช้งานฟรี: [ดาวน์โหลดรุ่นทดลองใช้](https://releases.aspose.com/email/java/)
 
 หากทำตามคู่มือนี้ คุณจะสามารถใช้พลังของ Aspose.Email สำหรับ Java เพื่อจัดการไฟล์ Outlook PST ของคุณได้อย่างมีประสิทธิภาพมากยิ่งขึ้น!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email में कस्टम हेडर जोड़ना
-
 
 ## परिचय
 
@@ -123,7 +116,6 @@ public class AddCustomHeadersExample {
 
 इस गाइड में, आपने सीखा है कि Java के लिए Aspose.Email का उपयोग करके ईमेल में कस्टम हेडर कैसे जोड़ें। आप अपनी विशिष्ट आवश्यकताओं को पूरा करने के लिए अपने ईमेल संदेशों को विभिन्न हेडर के साथ कस्टमाइज़ कर सकते हैं।
 
-
 ## अक्सर पूछे जाने वाले प्रश्न (FAQs)
 
 ### ईमेल संदेशों में कस्टम हेडर क्या हैं?
@@ -140,11 +132,3 @@ public class AddCustomHeadersExample {
 
 ### मैं प्राप्त ईमेल से कस्टम हेडर कैसे निकाल सकता हूँ?
    आप इसका उपयोग कर सकते हैं `getHeaders` प्राप्त ईमेल पर विधि `MailMessage` कस्टम हेडर को पुनः प्राप्त करने और संसाधित करने के लिए ऑब्जेक्ट।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

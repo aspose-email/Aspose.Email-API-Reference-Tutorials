@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # POP3 kapcsolatok elsajátítása Java nyelven az Aspose.Email segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -166,11 +161,3 @@ Ha tetszett ez az útmutató, nyugodtan oszd meg azokkal, akiknek hasznos lehet!
 - **Ingyenes próbaverzió és ideiglenes licencek:** [Ingyenes próbaverzió](https://releases.aspose.com/email/java/) | [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 
 Ez az útmutató szilárd alapot kíván nyújtani az e-mail szerverekkel való munkához Java nyelven, az Aspose.Email használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # تحويل رسائل MAPI إلى أحداث التقويم باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -165,11 +160,3 @@ calendar.EndDateTimeZone = timeZone;
 - **نسخة تجريبية مجانية**: قم بتنزيل النسخة التجريبية من [تجارب مجانية لـ Aspose](https://releases.aspose.com/email/net/).
 - **رخصة مؤقتة**:اطلب واحدة عبر [صفحة الترخيص المؤقت](https://purchase.aspose.com/temporary-license/).
 - **منتدى الدعم**:التفاعل مع المجتمع على [منتديات أسبوزي](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

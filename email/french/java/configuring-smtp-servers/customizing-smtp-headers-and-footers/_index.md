@@ -77,10 +77,6 @@ url: /fr/java/configuring-smtp-servers/customizing-smtp-headers-and-footers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Comment ajouter un pied de page et personnaliser les en‑têtes SMTP en Java
 
 ## Introduction
@@ -218,11 +214,3 @@ R : Utilisez les paramètres SMTP fournis par votre fournisseur de service de 
 - [Comment ajouter des en‑têtes dans un e‑mail Java avec Aspose.Email](/email/java/customizing-email-headers/)
 - [Comment envoyer des e‑mails avec Aspose.Email en Java : guide complet pour les opérations du client SMTP](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
 - [Créer et configurer un message mail Aspose Email Java](/email/java/email-message-operations/create-configure-mail-message-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

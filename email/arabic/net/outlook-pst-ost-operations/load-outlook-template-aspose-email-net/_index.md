@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # برنامج تعليمي: كيفية تحميل ملف قالب Outlook في .NET باستخدام Aspose.Email
 
 ## مقدمة
@@ -148,11 +143,3 @@ MailMessage message = MailMessage.Load(dataDir + "sample.oft");
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/email/10)
 
 بفضل هذه المعرفة، أصبحتَ الآن جاهزًا لتحميل قوالب Outlook وإدارتها بكفاءة في تطبيقات .NET باستخدام Aspose.Email. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

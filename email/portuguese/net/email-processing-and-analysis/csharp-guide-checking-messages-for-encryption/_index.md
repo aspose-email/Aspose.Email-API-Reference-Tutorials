@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Guia C# - Verificando mensagens para criptografia
-
 
 Na era digital atual, garantir a segurança de informações confidenciais é fundamental. A criptografia desempenha um papel fundamental na proteção de dados contra olhares indiscretos. Se você é um desenvolvedor .NET que trabalha com comunicação por e-mail, ficará satisfeito em saber que o Aspose.Email oferece ferramentas poderosas para facilitar a criptografia de mensagens. Neste guia, mostraremos passo a passo o processo de verificação de criptografia de mensagens usando o Aspose.Email para .NET. Então, vamos lá!
 
@@ -164,11 +157,3 @@ Sim, o Aspose.Email permite que você criptografe seletivamente certas partes de
 ### Onde posso encontrar mais informações sobre o Aspose.Email para .NET?
 
 Para obter informações mais detalhadas, exemplos e documentação, visite o [Documentação do Aspose.Email para .NET](https://reference.aspose.com/email/net) página.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

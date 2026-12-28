@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # SMTP automatizálás elsajátítása az Aspose.Email .NET segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -183,11 +178,3 @@ Most már elsajátítottad egy SMTP kliens beállítását az Aspose.Email .NET 
 - **Támogatás**: [Aspose e-mail fórum](https://forum.aspose.com/c/email/10)
 
 Ezzel az útmutatóval felkészülhetsz arra, hogy hatékony e-mail-automatizálást valósíts meg .NET alkalmazásaidban az Aspose.Email használatával. Jó kódolást!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

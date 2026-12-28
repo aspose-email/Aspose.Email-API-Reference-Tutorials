@@ -7,14 +7,7 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Zachowywanie osadzonego formatu MSG podczas ładowania za pomocą C#
-
 
 dzisiejszym cyfrowym świecie komunikacja e-mailowa odgrywa kluczową rolę zarówno w sferze osobistej, jak i zawodowej. Często musimy pracować z plikami e-mail programowo, a zachowanie oryginalnych granic pliku EML (e-mail) może mieć kluczowe znaczenie. W tym przewodniku krok po kroku zbadamy, jak to osiągnąć, używając kodu C# z Aspose.Email dla .NET.
 
@@ -82,11 +75,3 @@ W dokumentacji API Aspose.Email dla platformy .NET można znaleźć wiele samouc
 Aby uzyskać dostęp do najnowszych aktualizacji i wydań Aspose.Email dla platformy .NET, odwiedź stronę wydania: [Wydania Aspose.Email dla .NET](https://releases.aspose.com/email/net/).
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

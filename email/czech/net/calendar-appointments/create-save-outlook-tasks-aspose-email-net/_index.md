@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak vytvářet a ukládat úkoly Outlooku pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -172,11 +167,3 @@ V této příručce jsme prozkoumali, jak vytvářet a ukládat úkoly Outlooku 
 - **Podpora:** [Fórum Aspose](https://forum.aspose.com/c/email/10)
 
 S těmito zdroji jste připraveni využít sílu Aspose.Email pro .NET ve svých pracovních postupech správy úkolů!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

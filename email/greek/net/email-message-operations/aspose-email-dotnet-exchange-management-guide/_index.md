@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξοικείωση με τη διαχείριση email Exchange με το Aspose.Email .NET
 
 ## Εισαγωγή
@@ -151,11 +146,3 @@ public static void SendEmailMessage(IEWSClient client, MailMessage email)
 - [Δωρεάν δοκιμή και προσωρινή άδεια χρήσης](https://releases.aspose.com/email/net/)
 
 Με αυτούς τους πόρους στη διάθεσή σας, είστε άρτια εξοπλισμένοι για να αξιοποιήσετε πλήρως τις δυνατότητες του Aspose.Email για .NET στη διαχείριση email σε διακομιστές Exchange. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

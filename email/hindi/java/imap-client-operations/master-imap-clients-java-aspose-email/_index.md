@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email के साथ जावा में IMAP क्लाइंट्स पर महारत हासिल करना
 
 ## परिचय
@@ -206,11 +201,3 @@ Java में Aspose.Email का उपयोग करते समय इष
 
 3. **क्या मैं इस सेटअप का उपयोग जीमेल खातों के लिए कर सकता हूँ?**
    हां, लेकिन सुनिश्चित करें कि आपने अपने Google खाता सेटिंग में 'कम सुरक्षित ऐप्स को अनुमति दें' सक्षम किया है या OAuth 2.0 प्रमाणीकरण का उपयोग किया है।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

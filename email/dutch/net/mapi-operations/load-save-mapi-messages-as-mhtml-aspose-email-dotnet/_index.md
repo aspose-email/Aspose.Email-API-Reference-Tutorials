@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI-berichten laden en opslaan als MHTML met Aspose.Email voor .NET
 
 ## Invoering
@@ -172,11 +167,3 @@ In deze tutorial heb je geleerd hoe je MAPI-berichten uit bestanden laadt en ops
    - Gebruik geheugenefficiënte technieken zoals streaming voor het lezen/schrijven van grote bestanden.
 4. **Kan ik deze functionaliteit in een webapplicatie integreren?**
    - Absoluut! Deze functionaliteit is ideaal voor webapplicaties die e-mailbeheer nodig hebben.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

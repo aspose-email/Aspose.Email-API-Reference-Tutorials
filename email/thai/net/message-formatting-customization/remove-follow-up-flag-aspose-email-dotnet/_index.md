@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีการลบแฟล็กติดตามผลในอีเมล Outlook โดยใช้ Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -172,11 +167,3 @@ mapi.Save(outputDir + "RemoveFollowUpflag_out.msg");
 - **ทดลองใช้งานฟรี**:เริ่มต้นด้วยการทดลองได้ที่ [ทดลองใช้ Aspose ฟรี](https://releases-aspose.com/email/net/).
 - **ใบอนุญาตชั่วคราว**: ขอรับคำร้องได้ที่นี่: [ใบอนุญาตชั่วคราว Aspose](https://purchase-aspose.com/temporary-license/).
 - **สนับสนุน**:เข้าร่วมการสนทนาบน [ฟอรั่ม Aspose](https://forum-aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

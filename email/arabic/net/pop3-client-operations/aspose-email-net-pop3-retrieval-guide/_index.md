@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # استرجاع بريد إلكتروني POP3 بكفاءة باستخدام Aspose.Email .NET: دليل شامل
 
 في عالمنا الرقمي اليوم، تُعدّ إدارة البريد الإلكتروني بكفاءة أمرًا بالغ الأهمية للإنتاجية الشخصية وتواصل الأعمال. سواء كنت متخصصًا في تكنولوجيا المعلومات، أو مطوّرًا، أو شخصًا يحتاج إلى أتمتة مهام البريد الإلكتروني، فإن إتقان مكتبة Aspose.Email في .NET يُمكن أن يُحدث نقلة نوعية. يُرشدك هذا الدليل إلى كيفية الاتصال بخادم POP3 واسترجاع رسائل البريد الإلكتروني حسب معايير مثل التاريخ، والمُرسِل، والنطاق، والمستلم باستخدام Aspose.Email لـ .NET.
@@ -186,11 +181,3 @@ Pop3Client client = new Pop3Client(host, port, username, password);
    - استخدم معايير استعلام فعّالة وعالج الرسائل دفعةً واحدة. تخلص من العناصر بشكل مناسب لإدارة الموارد بفعالية.
 4. **كيف أتعامل مع كميات كبيرة من استرجاع البريد الإلكتروني؟**
    - تنفيذ المعالجة غير المتزامنة وتقسيم النتائج إلى صفحات حيثما أمكن للحفاظ على استجابة التطبيق.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

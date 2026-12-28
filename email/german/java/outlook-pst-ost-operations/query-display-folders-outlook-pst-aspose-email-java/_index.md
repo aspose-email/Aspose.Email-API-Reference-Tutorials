@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # So fragen Sie benutzererstellte Ordner in Outlook PST mit Aspose.Email für Java ab und zeigen sie an
 
 ## Einführung
@@ -179,11 +174,3 @@ Um die Möglichkeiten von Aspose.Email weiter zu erkunden, sollten Sie die umfan
 - Kostenlose Testversion: [Testversion herunterladen](https://releases.aspose.com/email/java/)
 
 Wenn Sie dieser Anleitung folgen, können Sie die Leistungsfähigkeit von Aspose.Email für Java nutzen, um Ihre Outlook-PST-Dateien effektiver zu verwalten!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

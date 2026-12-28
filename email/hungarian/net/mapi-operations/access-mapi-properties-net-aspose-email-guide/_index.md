@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI tulajdonságok elérése .NET-ben az Aspose.Email segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -195,11 +190,3 @@ Igen, hatékonyan kezelje a fájlműveleteket, és használjon megfelelő memór
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Email .NET dokumentációhoz](https://reference.aspose.com/email/net/)
 - **Letöltés**: [Aspose.Email kiadások](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

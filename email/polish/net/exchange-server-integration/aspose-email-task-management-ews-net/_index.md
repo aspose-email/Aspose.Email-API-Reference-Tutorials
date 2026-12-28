@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Efektywne zarządzanie zadaniami w .NET z integracją Aspose.Email i EWS
 
 W dzisiejszym dynamicznym środowisku biznesowym efektywne zarządzanie zadaniami jest niezbędne do obsługi wielu projektów lub koordynowania zespołu. Ten samouczek przeprowadzi Cię przez proces integracji Exchange Web Services (EWS) w celu płynnego zarządzania zadaniami przy użyciu Aspose.Email .NET.
@@ -168,11 +163,3 @@ A5: Odwiedź [Forum Aspose](https://forum.aspose.com/c/email/10) Jeśli potrzebu
 - **Zakup**:Kup licencję, jeśli jest potrzebna, za pośrednictwem [Strona zakupu Aspose](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**:Wypróbuj Aspose.Email za darmo na stronie [Bezpłatna wersja próbna Aspose](https://releases.aspose.com/email/net/)
 - **Licencja tymczasowa**:Złóż wniosek o tymczasową licencję w [Licencja tymczasowa Aspose](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

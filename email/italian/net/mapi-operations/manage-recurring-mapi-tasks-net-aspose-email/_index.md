@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come implementare e gestire attività MAPI ricorrenti in .NET con Aspose.Email
 
 ## Introduzione
@@ -223,11 +218,3 @@ Ora hai imparato a creare attività MAPI con diversi schemi di ricorrenza utiliz
 ### Prossimi passi
 - Sperimentare diverse configurazioni di ricorrenza.
 - Per funzionalità più avanzate, consulta l'ampia documentazione di Aspose.Email.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

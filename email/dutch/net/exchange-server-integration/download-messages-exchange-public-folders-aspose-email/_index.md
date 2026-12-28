@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Berichten downloaden uit openbare Exchange-mappen met Aspose.Email voor .NET: een uitgebreide handleiding
 
 ## Invoering
@@ -173,11 +168,3 @@ Overweeg als volgende stap om andere functies van Aspose.Email te verkennen of d
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum Ondersteuning](https://forum.aspose.com/c/email/10)
 Door deze uitgebreide handleiding te volgen, bent u goed toegerust om de functionaliteit van het downloaden van berichten uit openbare Exchange-mappen met Aspose.Email voor .NET te implementeren en uit te breiden. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

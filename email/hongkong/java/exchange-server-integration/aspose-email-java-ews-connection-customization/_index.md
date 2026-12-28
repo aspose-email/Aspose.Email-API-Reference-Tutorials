@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email for Java：連線和自訂 EWS 請求
 
 在當今快節奏的數位世界中，高效管理電子郵件通訊對於企業和開發人員都至關重要。 Aspose.Email for Java 提供了一個強大的解決方案，可以簡化與 Microsoft Exchange Web 服務 (EWS) 的互動。本教學將指導您如何使用 Aspose.Email for Java 連接到 EWS，在請求中添加自訂標頭，以及列出收件匣訊息——這些技能對於任何希望增強電子郵件管理能力的人來說都是必不可少的。
@@ -151,11 +146,3 @@ Aspose.Email for Java可以整合到各種系統中，例如：
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 立即踏上 Aspose.Email for Java 之旅，徹底改變您處理電子郵件操作的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Maîtriser les messages MAPI avec Aspose.Email pour .NET
 
 À l'ère du numérique, une gestion efficace des e-mails est essentielle pour une communication fluide, tant au sein des entreprises que dans le cadre de vos activités personnelles. Avez-vous déjà eu besoin de créer des e-mails programmatiques incluant des options de suivi spécifiques ou des boutons de vote ? Ce tutoriel vous guidera dans l'utilisation de cette puissante solution. **Aspose.Email** bibliothèque dans .NET pour y parvenir.
@@ -192,11 +187,3 @@ Passez à l’étape suivante en intégrant ces solutions dans vos projets ou en
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
 
 Améliorez vos capacités de gestion des e-mails avec Aspose.Email pour .NET dès aujourd'hui !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

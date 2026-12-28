@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να συνδέσετε και να διαχειριστείτε γραμματοκιβώτια Exchange χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -195,11 +190,3 @@ A5: Η δωρεάν δοκιμαστική έκδοση επιτρέπει πε�
 - **Λήψη**: [Τελευταία έκδοση στο GitHub](https://releases.aspose.com/email/net/)
 - **Αγορά**: [Αγορά Άδειας Χρήσης](https://purchase.aspose.com/buy)
 - **Δωρεάν δοκιμή**: [Δοκιμάστε το Aspose.Email](https://downloads.aspose.com/email-net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

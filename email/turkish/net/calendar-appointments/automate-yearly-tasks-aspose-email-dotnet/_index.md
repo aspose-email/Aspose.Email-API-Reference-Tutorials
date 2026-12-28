@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak Yıllık Tekrarlayan Görevleri Otomatikleştirin
 
 Yıllık görevleri otomatikleştirmek zamandan tasarruf sağlayabilir ve teslim tarihlerinin kaçırılmasını önleyebilir. Bu eğitimde, Aspose.Email for .NET kullanarak yıllık tekrar eden bir görevin nasıl ayarlanacağını öğreneceksiniz.
@@ -169,11 +164,3 @@ Aspose.Email'in diğer işlevlerini keşfedin veya üretkenliği artırmak için
 - [Destek Forumu](https://forum.aspose.com/c/email/10)
 
 Bu kapsamlı kılavuz, Aspose.Email for .NET ile yıllık tekrarlayan bir görevi verimli bir şekilde ayarlamanıza yardımcı olacaktır. İyi kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Domine a recuperação de e-mails com Aspose.Email Java: usando números de sequência e URIs exclusivos
 
 ## Introdução
@@ -172,11 +167,3 @@ A implementação da recuperação de e-mail usando Aspose.Email Java tem vária
 2. **Migração de dados**Transfira e-mails entre servidores ou plataformas, preservando sua estrutura e metadados.
 3. **Sistemas de filtragem de spam**: Pré-processe e-mails para identificar e filtrar mensagens indesejadas antes que elas cheguem aos usuários.
 4. **Automação de Suporte ao Cliente**: Extraia dados necessários de e-mails para otimizar processos de suporte ao cliente.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

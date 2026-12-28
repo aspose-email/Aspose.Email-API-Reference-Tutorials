@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء استطلاعات رأي تفاعلية في رسائل البريد الإلكتروني باستخدام Aspose.Email Java ورسائل MAPI
 
 ## مقدمة
@@ -184,11 +179,3 @@ private static MapiMessage createTestMessage(boolean draft) {
 - **منتدى الدعم والمجتمع**: [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
 
 باستخدام Aspose.Email لجافا، يمكنك إنشاء رسائل بريد إلكتروني تفاعلية وجذابة تُحقق نتائج ملموسة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

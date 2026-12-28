@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Master Email Retrieval dengan Aspose.Email Java: Menggunakan Nomor Urut dan URI Unik
 
 ## Perkenalan
@@ -172,11 +167,3 @@ Menerapkan pengambilan email menggunakan Aspose.Email Java memiliki beberapa apl
 2. **Migrasi Data**Mentransfer email antar server atau platform, menjaga struktur dan metadatanya.
 3. **Sistem Penyaringan Spam**: Memproses email terlebih dahulu untuk mengidentifikasi dan menyaring pesan yang tidak diinginkan sebelum sampai ke pengguna.
 4. **Otomatisasi Dukungan Pelanggan**: Ekstrak data yang diperlukan dari email untuk menyederhanakan proses dukungan pelanggan.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # TNEF üzenetek azonosítása C# kóddal
-
 
 Az Aspose.Email for .NET egy hatékony függvénytár, amely átfogó támogatást nyújt a különféle e-mail formátumok és protokollok használatához C#-ban. Ebben a lépésről lépésre bemutatott útmutatóban bemutatjuk, hogyan azonosíthatók a TNEF (Transport Neutral Encapsulation Format) üzenetek C# kód és az Aspose.Email függvénytár segítségével. A TNEF egy saját e-mail formátum, amelyet a Microsoft Outlook használ a szöveges üzenetek és mellékletek beágyazására az e-mail üzenetekbe.
 
@@ -56,7 +49,6 @@ else
 }
 ```
 
-
 ## Mellékletek kezelése TNEF üzenetekben
 
 A TNEF üzenetek gyakran tartalmaznak mellékleteket. Ezen mellékletek kibontásához és mentéséhez a következő kódot használhatja:
@@ -94,7 +86,6 @@ if (message.IsTnef)
 
 Ebben az útmutatóban azt vizsgáltuk meg, hogyan azonosíthatók a TNEF üzenetek C# kód és az Aspose.Email for .NET könyvtár segítségével. Megtanultuk, hogyan tölthetünk be e-mail üzeneteket, hogyan állapíthatjuk meg, hogy TNEF üzenetek-e, hogyan kinyerhetjük a szöveget és a mellékleteket, sőt, hogyan konvertálhatjuk a TNEF fájlokat szabványos formátumba. A következő lépéseket követve hatékonyan dolgozhat a TNEF üzenetekkel, és biztosíthatja a kompatibilitást a különböző e-mail kliensek között.
 
-
 ## GYIK
 
 ### Hogyan telepíthetem az Aspose.Email for .NET könyvtárat?
@@ -112,11 +103,3 @@ Igen, részletes dokumentációt és kódmintákat találhat az Aspose.Email kü
 ### Az Aspose.Email képes kezelni az e-mailek feldolgozását különböző platformokon?
 
 Abszolút, az Aspose.Email egy platformfüggetlen könyvtár, amely alkalmazások fejlesztésére használható különböző platformokon, beleértve a Windows, macOS és Linux rendszereket.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

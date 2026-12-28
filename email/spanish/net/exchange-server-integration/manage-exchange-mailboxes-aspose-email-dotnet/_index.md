@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo conectar y administrar buzones de Exchange mediante Aspose.Email para .NET
 
 ## Introducción
@@ -195,11 +190,3 @@ A5: La prueba gratuita ofrece funciones limitadas. Para acceder a todas las func
 - **Descargar**: [Última versión en GitHub](https://releases.aspose.com/email/net/)
 - **Compra**: [Comprar licencia](https://purchase.aspose.com/buy)
 - **Prueba gratuita**: [Pruebe Aspose.Email](https://downloads.aspose.com/email-net)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

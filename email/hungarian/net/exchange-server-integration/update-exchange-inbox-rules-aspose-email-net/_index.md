@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Exchange Beérkezett üzenetek szabályainak frissítése az Aspose.Email for .NET segítségével
 
 ## Az Exchange beérkezett üzenetek szabályainak frissítéseinek csatlakoztatása és automatizálása az Aspose.Email for .NET használatával
@@ -175,11 +170,3 @@ Fedezze fel a további lehetőségeket a funkció más rendszerekkel való integ
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/net/)
 - [Ideiglenes engedélykérelem](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

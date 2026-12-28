@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách đọc tệp OST bằng Aspose.Email cho .NET: Hướng dẫn toàn diện dành cho nhà phát triển
 
 ## Giới thiệu
@@ -164,11 +159,3 @@ Trong hướng dẫn này, chúng tôi đã đề cập đến việc thiết l�
 - **Ủng hộ:** [Diễn đàn Email Aspose](https://forum.aspose.com/c/email/10)
 
 Hướng dẫn này sẽ trang bị cho bạn kiến thức cần thiết để bắt đầu làm việc với các tệp OST bằng Aspose.Email cho .NET. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

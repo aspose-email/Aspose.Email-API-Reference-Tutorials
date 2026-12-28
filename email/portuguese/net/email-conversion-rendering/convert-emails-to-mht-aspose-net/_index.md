@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Converta e-mails em arquivos MHT usando Aspose.Email .NET: um guia completo
 
 CATEGORIA DO TUTORIAL: Conversão e renderização de e-mail
@@ -205,11 +200,3 @@ A: Ajustar `MhtFormatOptions` para excluir cabeçalhos conforme necessário.
 - **Apoiar**: [Fórum de e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Experimente esses recursos e veja como eles podem otimizar seus processos de gerenciamento de e-mails. Boa programação!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

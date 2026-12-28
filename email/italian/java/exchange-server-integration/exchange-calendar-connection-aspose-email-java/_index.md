@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come collegare un calendario di Exchange utilizzando Aspose.Email per Java
 
 ## Introduzione
@@ -213,11 +208,3 @@ Per garantire prestazioni efficienti quando si lavora con grandi volumi di dati 
 
 ## Conclusione
 In questo tutorial, abbiamo illustrato come connettersi a un server Exchange e gestire gli elementi del calendario utilizzando Aspose.Email per Java. Seguendo questi passaggi, è possibile integrare efficacemente le funzionalità del calendario di Exchange nelle applicazioni Java, migliorando la produttività e le capacità di automazione.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

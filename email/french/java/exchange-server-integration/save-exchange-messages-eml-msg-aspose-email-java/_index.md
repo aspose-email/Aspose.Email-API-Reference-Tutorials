@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment enregistrer des messages Exchange au format EML/MSG avec Aspose.Email pour Java
 
 ## Introduction
@@ -234,11 +229,3 @@ A2 : Utilisez le `saveMessage` méthode de la `IEWSClient` classe pour enregistr
 
 **Q3 : Puis-je utiliser Aspose.Email pour des serveurs de messagerie non Microsoft ?**
 A3 : Oui, Aspose.Email prend en charge plusieurs protocoles, notamment IMAP, POP3, SMTP, etc., ce qui le rend polyvalent pour divers systèmes de messagerie.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

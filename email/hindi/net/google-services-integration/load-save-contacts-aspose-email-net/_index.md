@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET के साथ संपर्कों को कुशलतापूर्वक लोड और सहेजें
 
 ## परिचय
@@ -159,11 +154,3 @@ Aspose.Email का उपयोग करते समय प्रदर्श
 - [सहयता मंच](https://forum.aspose.com/c/email/10)
 
 .NET के लिए Aspose.Email की मजबूत सुविधाओं का अन्वेषण करना शुरू करें और देखें कि यह आपकी संपर्क प्रबंधन प्रक्रियाओं को कैसे बदल सकता है!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

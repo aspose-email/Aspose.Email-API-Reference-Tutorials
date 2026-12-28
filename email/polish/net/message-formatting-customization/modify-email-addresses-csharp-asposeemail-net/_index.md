@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak modyfikować adresy e-mail w C# przy użyciu Aspose.Email dla .NET
 
 ## Wstęp
@@ -166,11 +161,3 @@ Aby rozwinąć tę wiedzę, zapoznaj się z dodatkowymi funkcjami Aspose.Email, 
 - **Wsparcie**:W przypadku pytań odwiedź stronę [Forum Aspose](https://forum.aspose.com/c/email/10)
 
 Mamy nadzieję, że ten samouczek pomógł Ci rozpocząć pracę z Aspose.Email dla .NET. Udanego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

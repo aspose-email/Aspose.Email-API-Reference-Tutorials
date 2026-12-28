@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用して .NET でメールを読み込む際に埋め込みメッセージ形式を保持する方法
 
 ## 導入
@@ -145,11 +140,3 @@ Aspose.Email for .NET を使用してメールを読み込む際に、埋め込�
 - **無料トライアル**Aspose.Email を無料トライアルでダウンロードして試してみましょう [ここ](https://releases。aspose.com/email/net/).
 - **一時ライセンス**すべての機能を試すには一時ライセンスをリクエストしてください [ここ](https://purchase。aspose.com/temporary-license/).
 - **サポート**ご質問や問題がある場合は、 [サポートフォーラム](https://forum。aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET Kullanarak IMAP Yeteneklerini Alın: Adım Adım Kılavuz
 
 ## giriiş
@@ -139,11 +134,3 @@ Başlamaya hazır mısınız? Bu adımları bir sonraki projenizde uygulamaya ç
 - [Ücretsiz Deneme ve Geçici Lisans](https://releases.aspose.com/email/net/)
 
 Daha fazla yardım için Aspose destek forumuna ulaşın: [Aspose Forum](https://forum.aspose.com/c/email/10). Keyifli kodlamalar!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

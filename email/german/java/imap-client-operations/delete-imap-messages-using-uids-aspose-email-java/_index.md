@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Effizientes Löschen von IMAP-Nachrichten mithilfe von UIDs mit Aspose.Email für Java
 
 ## Einführung
@@ -211,11 +206,3 @@ Sie verfügen nun über ein solides Verständnis für die Verwendung von Aspose.
 - [Kostenlose Testversion und temporäre Lizenz](https://releases.aspose.com/email/java/)
 
 Weitere Hilfe erhalten Sie auf der [Aspose Forum](https://forum.aspose.com/c/email/10) um mit anderen Benutzern und Experten in Kontakt zu treten. Viel Spaß beim Programmieren!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

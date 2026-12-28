@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Как проверить защиту пароля PST с помощью Aspose.Email .NET
 
 ## Введение
@@ -144,11 +139,3 @@ private static bool IsPasswordProtected(PersonalStorage pst)
 - **Поддерживать:** [Форум Aspose - Поддержка по электронной почте](https://forum.aspose.com/c/email/10)
 
 Это всеобъемлющее руководство должно помочь вам эффективно управлять и защищать ваши PST-файлы с помощью Aspose.Email для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

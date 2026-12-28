@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menghubungkan dan Menanyakan Exchange Server Menggunakan Aspose.Email untuk .NET
 
 Selamat datang di panduan lengkap kami tentang cara menghubungkan ke Exchange Web Service (EWS) menggunakan Aspose.Email untuk .NET. Tutorial ini sangat cocok untuk pengembang yang ingin mengotomatiskan tugas email atau administrator sistem yang ingin meningkatkan kemampuan server.
@@ -184,11 +179,3 @@ Untuk melanjutkan perjalanan Anda dengan Aspose.Email, jelajahi fitur-fitur lain
 - [Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 
 Kami harap panduan ini bermanfaat. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

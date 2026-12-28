@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Skapa och spara MAPI-anteckningar till PST-filer med Aspose.Email för .NET: En omfattande guide
 
 ## Introduktion
@@ -172,11 +167,3 @@ Redo att utveckla dina kunskaper ytterligare? Implementera den här lösningen i
 - **Supportforum**: [Delta i diskussionen](https://forum.aspose.com/c/email/10)
 
 Nu har du kunskapen att använda Aspose.Email för .NET för att hantera MAPI-anteckningar i PST-filer. Lycka till med kodningen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

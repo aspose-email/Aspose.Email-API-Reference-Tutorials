@@ -7,15 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Отправка писем с помощью Aspose.Email для Java
-
-
 
 ## Начало работы с Aspose.Email для Java
 
@@ -46,11 +38,3 @@
 Узнайте, как улучшить ваши сообщения электронной почты, добавив пользовательские заголовки с помощью Aspose.Email для Java. Улучшите метаданные и организацию электронной почты.
 ### [Отправка уведомлений по электронной почте с помощью Aspose.Email](./sending-email-notifications/)
 Научитесь эффективно отправлять уведомления по электронной почте с помощью Aspose.Email для Java. Подробное руководство с примерами кода и часто задаваемыми вопросами для бесперебойной коммуникации.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

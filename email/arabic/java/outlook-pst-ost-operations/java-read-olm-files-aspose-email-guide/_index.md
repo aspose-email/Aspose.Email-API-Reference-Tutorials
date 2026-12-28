@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إتقان جافا: قراءة ملفات OLM باستخدام Aspose.Email - دليل شامل
 
 ## مقدمة
@@ -190,11 +185,3 @@ public static void processSubFolders(OlmFolder folder) {
    - تأكد من معالجة الاستثناءات واستخدامها بشكل صحيح `try-finally` كتل لإدارة الموارد بشكل فعال.
 5. **كيف أقوم بتحديث إصدار المكتبة في Maven؟**
    - تعديل `<version>` العلامة في الخاص بك `pom.xml` ملف يحتوي على أحدث رقم إصدار متاح من Aspose's [مستودع مافن](https://repository.aspose.com/webapp/#/artifacts/browse/tree/General/repo/com/aspose).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

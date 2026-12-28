@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 创建分发列表
 
 ## 介绍
@@ -156,11 +151,3 @@ dlist.save(outputDir + "/distlist_out.msg");
 - **购买**：考虑购买商业用途的完整许可证 [Aspose 购买页面](https://purchase。aspose.com/buy).
 - **免费试用和临时许可证**：从各自的链接中试用免费或临时许可证。
 - **支持**：加入社区并获得支持 [Aspose 论坛](https://forum。aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

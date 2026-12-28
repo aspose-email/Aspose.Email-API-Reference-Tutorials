@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email के साथ Gmail कैलेंडर रंगों तक पहुँचें: एक व्यापक गाइड
 
 .NET के लिए Aspose.Email का उपयोग करके उपयोगकर्ता के Gmail खाते से कैलेंडर रंग डेटा को एकीकृत और प्रबंधित करें।
@@ -175,11 +170,3 @@ A5: लाइब्रेरी की कार्यक्षमता Google 
 - **सहयता मंच:** [Aspose समुदाय समर्थन](https://forum.aspose.com/c/email/10)
 
 आज ही अपने अनुप्रयोगों में जीमेल के कैलेंडर रंगों को एकीकृत करने की यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

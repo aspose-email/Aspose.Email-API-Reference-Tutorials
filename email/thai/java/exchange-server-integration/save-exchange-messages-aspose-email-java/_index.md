@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีบันทึกข้อความ Exchange เป็น EML และ MSG โดยใช้ Aspose.Email สำหรับ Java
 
 ## การแนะนำ
@@ -182,12 +177,3 @@ for (ExchangeMessageInfo msgInfo : msgCollection) {
 - **ดาวน์โหลด**- [การเปิดตัวล่าสุด](https://releases.aspose.com/email/java/)
 - **ซื้อ**- [ซื้อ Aspose.อีเมล](https://purchase.aspose.com/buy)
 - **ทดลองใช้งานฟรี**- [รับทดลองใช้งานฟรี](https://releases.aspose.com/email/java/) 
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

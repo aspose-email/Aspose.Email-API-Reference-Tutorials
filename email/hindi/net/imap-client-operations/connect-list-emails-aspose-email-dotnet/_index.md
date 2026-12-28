@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # .NET के लिए Aspose.Email का उपयोग करके ईमेल कनेक्ट करें और सूचीबद्ध करें: एक व्यापक गाइड
 
 ## परिचय
@@ -153,11 +148,3 @@ Aspose.Email का उपयोग करते समय इष्टतम �
 - [Aspose समर्थन मंच](https://forum.aspose.com/c/email/10)
 
 शक्तिशाली Aspose.Email लाइब्रेरी का लाभ उठाकर आज ही .NET अनुप्रयोगों में ईमेल प्रबंधन को स्वचालित करने की अपनी यात्रा शुरू करें!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come creare un journal MAPI in .NET utilizzando Aspose.Email: una guida passo passo
 
 ## Introduzione
@@ -170,11 +165,3 @@ In questo tutorial, hai imparato come creare e aggiungere journal MAPI a un file
 - **Forum di supporto:** [Fai domande](https://forum.aspose.com/c/email/10)
 
 Seguendo questa guida, sarai ora in grado di gestire efficacemente i journal MAPI nelle applicazioni .NET. Immergiti nelle risorse fornite per ulteriori approfondimenti e approfondimenti!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

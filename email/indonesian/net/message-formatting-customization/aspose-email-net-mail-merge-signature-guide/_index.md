@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menerapkan Aspose.Email .NET Mail Merge dengan Panduan Tanda Tangan
 
 Dalam lanskap digital yang kompetitif, pengiriman email yang dipersonalisasi dalam skala besar sangat penting bagi bisnis yang ingin meningkatkan keterlibatan pelanggan dan menyederhanakan komunikasi. Dengan Aspose.Email untuk .NET, Anda dapat mengotomatiskan operasi gabungan surat menggunakan mesin templat tanda tangan. Tutorial ini akan memandu Anda dalam membuat sistem otomasi email yang efisien yang mempersonalisasi pesan dengan mudah.
@@ -182,11 +177,3 @@ Siap untuk membawa otomatisasi email Anda ke tingkat berikutnya? Jelajahi [Dokum
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Menerapkan fungsi gabungan surat dengan tanda tangan Aspose.Email tidak hanya menghemat waktu tetapi juga memastikan konsistensi dan personalisasi dalam komunikasi email Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

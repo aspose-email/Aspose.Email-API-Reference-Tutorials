@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET beherrschen: ImapClient einrichten und E-Mails aus PST-Dateien wiederherstellen
 
 ## Einführung
@@ -163,11 +158,3 @@ Sind Sie bereit, Ihre Fähigkeiten zur E-Mail-Automatisierung auf die nächste S
 - **Kostenlose Testversion**: [Kostenlose Testversion starten](https://releases.aspose.com/email/net/)
 - **Temporäre Lizenz**: [Jetzt anfordern](https://purchase.aspose.com/temporary-license/)
 - **Support-Forum**: [Aspose E-Mail-Support](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

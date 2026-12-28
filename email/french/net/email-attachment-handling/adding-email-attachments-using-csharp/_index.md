@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Ajout de pièces jointes à un e-mail à l'aide de C#
-
 
 ## Introduction aux pièces jointes et à Aspose.Email pour .NET
 
@@ -100,11 +93,3 @@ Absolument ! Vous pouvez définir diverses propriétés de la classe MailMessag
 ### Existe-t-il une version d'essai gratuite d'Aspose.Email pour .NET disponible ?
 
 Oui, vous pouvez télécharger une version d’essai gratuite d’Aspose.Email pour .NET pour explorer ses fonctionnalités avant de procéder à un achat.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

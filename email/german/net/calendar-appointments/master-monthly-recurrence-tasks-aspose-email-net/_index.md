@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET meistern: Monatlich wiederkehrende Aufgaben implementieren
 
 ## Einführung
@@ -160,11 +155,3 @@ A5: Überprüfen Sie die Protokolle und stellen Sie sicher, dass die Datumsberec
 - **Unterstützung**: [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Dieser umfassende Leitfaden stattet Ihre Anwendungen mit erweiterten Planungsfunktionen mithilfe von Aspose.Email für .NET aus.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -62,10 +62,6 @@ url: /java/exchange-server-integration/aspose-email-java-exchange-client-mailbox
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Initialize ExchangeClient Java and retrieve mailbox information
 
 ## Introduction
@@ -284,11 +280,3 @@ A: Visit the [temporary license](https://purchase.aspose.com/temporary-license/)
 - [How to Connect to Microsoft Exchange Server Using Aspose.Email for Java and EWS](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-ews-java/)
 - [Efficiently Connect and List Exchange Messages Using Aspose.Email for Java: A Comprehensive Guide](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
 - [How to Connect and List Exchange Server Folders Using Aspose.Email for Java](/email/java/exchange-server-integration/connect-list-exchange-server-folders-aspose-email-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

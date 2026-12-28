@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Egyéni TestUser osztály létrehozása .NET-ben Aspose.Email használatával MAPI műveletekhez
 
 ## Bevezetés
@@ -211,11 +206,3 @@ Ennek az oktatóanyagnak a követésével megtanultad, hogyan tervezhetsz egyedi
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/email/10)
 
 Ezen lépések végrehajtásával hatékonyan hozhat létre és kezelhet egyéni felhasználói osztályokat a .NET-ben, miközben kihasználhatja az Aspose.Email hatékony funkcióit a továbbfejlesztett e-mail műveletekhez.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Átfogó útmutató az e-mailek küldéséhez az Aspose.Email Java segítségével
 
 A mai digitális világban az e-mail kommunikáció automatizálása elengedhetetlen azoknak a vállalkozásoknak, amelyek olyan folyamatokat szeretnének egyszerűsíteni, mint a felhasználói értesítések vagy a hírlevelek. A Java nyelven elérhető Aspose.Email könyvtár leegyszerűsíti ennek a funkciónak az integrálását az alkalmazásaiba. Ez az átfogó útmutató végigvezeti Önt az Aspose.Email Java-alapú beállításán és konfigurálásán, hogy e-maileket küldhessen SMTP-n keresztül.
@@ -159,11 +154,3 @@ A következő lépések magukban foglalhatják az Aspose.Email könyvtár továb
 - [Ingyenes próbaverzió](https://releases.aspose.com/email/java/)
 - [Ideiglenes engedély beszerzése](https://purchase.aspose.com/temporary-license/)
 - [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

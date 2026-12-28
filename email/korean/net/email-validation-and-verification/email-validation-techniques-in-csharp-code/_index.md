@@ -7,17 +7,9 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# 코드로 이메일 검증 기법
 
-
 이메일 유효성 검사는 소프트웨어 개발에 있어 매우 중요한 부분으로, 사용자가 입력한 이메일 주소가 정확하고 올바른 형식으로 입력되었는지 확인합니다. Aspose.Email for .NET은 C# 코드로 효과적인 이메일 유효성 검사 기법을 구현할 수 있는 강력한 도구를 제공합니다. 이 글에서는 코드 조각과 예제를 통해 이 과정을 단계별로 안내합니다.
-
 
 ## 이메일 검증 소개
 
@@ -230,11 +222,3 @@ Aspose.Email은 일회용 이메일 감지 기능을 직접 제공하지 않습�
 ### 이메일 검증 기능의 오용을 방지하려면 어떻게 해야 하나요?
 
 이메일 검증 서비스의 남용을 방지하고 합법적인 사용을 보장하기 위해 속도 제한 및 CAPTCHA 메커니즘을 구현하세요.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

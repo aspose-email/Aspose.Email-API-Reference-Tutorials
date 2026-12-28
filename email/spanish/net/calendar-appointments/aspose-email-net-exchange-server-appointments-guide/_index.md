@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominio de Aspose.Email .NET para la gestión de citas en Exchange Server
 
 Administrar citas en un servidor Exchange puede ser a menudo un desafío, especialmente al manejar grandes volúmenes de datos. Esta guía completa le guiará en el uso de... **Aspose.Email para .NET** para conectarse sin problemas a un servidor Exchange, crear múltiples citas, enumerarlas con soporte de paginación y optimizar el rendimiento.
@@ -195,11 +190,3 @@ R: La paginación se utiliza principalmente para listar citas. Es posible que ot
 
 **P: ¿Cómo administro las licencias al implementar mi aplicación?**
 A: Almacene el archivo de licencia de forma segura y cárguelo en tiempo de ejecución para evitar exponer información confidencial.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

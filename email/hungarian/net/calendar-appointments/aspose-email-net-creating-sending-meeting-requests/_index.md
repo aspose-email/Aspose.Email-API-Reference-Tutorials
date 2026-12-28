@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hogyan hozhat létre és küldhet értekezlet-összehívásokat az Aspose.Email for .NET használatával: lépésről lépésre útmutató
 
 ## Bevezetés
@@ -206,11 +201,3 @@ Készen állsz arra, hogy ezt a megoldást bevezesd a projektjeidbe? Próbáld k
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/email/10) 
 
 Ismerkedjen meg az Aspose.Emaillel még ma, hogy átalakítsa az alkalmazásaiban a megbeszélések és a kommunikáció kezelését!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Comment créer et enregistrer une liste de diffusion par e-mail avec Aspose.Email pour .NET
 
 ## Introduction
@@ -156,11 +151,3 @@ Pour améliorer davantage vos compétences, explorez les fonctionnalités suppl�
 - **Essai gratuit**: [Commencez par un essai gratuit](https://releases.aspose.com/email/net/)
 - **Licence temporaire**: [Demander un permis temporaire](https://purchase.aspose.com/temporary-license/)
 - **Forum d'assistance**: [Discutez des problèmes et des solutions ici](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

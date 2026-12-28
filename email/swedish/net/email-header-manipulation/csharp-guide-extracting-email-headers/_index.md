@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C#-guide - Extrahera e-postrubriker
-
 
 Har du någonsin undrat hur man extraherar e-postrubriker med hjälp av C#? E-postrubriker innehåller värdefull information om avsändare, mottagare, ämne och diverse andra detaljer. I den här guiden guidar vi dig steg för steg genom processen för att extrahera e-postrubriker med hjälp av det kraftfulla Aspose.Email för .NET-biblioteket. Detta bibliotek erbjuder en omfattande uppsättning funktioner för att arbeta med e-postmeddelanden i dina .NET-applikationer.
 
@@ -171,11 +164,3 @@ if (subject.Contains("urgent"))
 ### Var kan jag komma åt Aspose.Email-dokumentationen och ladda ner biblioteket?
 
 Du hittar dokumentationen på [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/)För att ladda ner biblioteket, besök [https://releases.aspose.com/email/net/](https://releases.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

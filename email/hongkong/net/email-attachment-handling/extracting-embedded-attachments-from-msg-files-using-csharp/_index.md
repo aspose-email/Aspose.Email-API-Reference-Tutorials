@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # 使用 C# 從 MSG 檔案中提取嵌入附件
-
 
 ## 嵌入式附件簡介
 
@@ -111,11 +104,3 @@ foreach (var attachment in embeddedMsg.Attachments)
 ### 在哪裡可以找到更多範例和文件？
 
 您可以在以下位置找到有關使用 Aspose.Email for .NET 的詳細範例和文檔 [文件](https://reference。aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

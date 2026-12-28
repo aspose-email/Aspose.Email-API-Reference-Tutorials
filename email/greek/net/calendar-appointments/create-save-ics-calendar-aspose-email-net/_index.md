@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε και να αποθηκεύσετε στοιχεία ημερολογίου ως αρχεία ICS χρησιμοποιώντας το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -161,11 +156,3 @@ calendar.Save(dataDir + "CalendarItem_out.ics", AppointmentSaveFormat.Ics);
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
 
 Ελπίζουμε ότι αυτός ο οδηγός θα σας δώσει τη δυνατότητα να βελτιώσετε τη διαχείριση του ημερολογίου σας με το Aspose.Email για .NET. Δοκιμάστε να εφαρμόσετε αυτά τα βήματα και να εξερευνήσετε πλήρως τις δυνατότητες της βιβλιοθήκης!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

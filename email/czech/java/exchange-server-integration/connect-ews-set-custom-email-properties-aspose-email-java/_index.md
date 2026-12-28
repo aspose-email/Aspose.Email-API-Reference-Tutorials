@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak se připojit k EWS a nastavit vlastní vlastnosti e-mailu pomocí Aspose.Email pro Javu
 
 ## Zavedení
@@ -186,11 +181,3 @@ Nyní byste měli mít solidní znalosti o připojení k EWS a správě vlastní
 ## Zdroje
 - [Dokumentace](https://reference.aspose.com/email/java/)
 - [Stáhněte si Aspose.Email pro Javu](https://releases.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

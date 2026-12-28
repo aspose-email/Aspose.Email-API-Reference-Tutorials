@@ -50,10 +50,6 @@ url: /th/java/advanced-email-attachments/working-with-inline-attachments/
 weight: 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # วิธีฝังรูปภาพในอีเมล HTML ด้วย Aspose.Email สำหรับ Java
 
 การฝังรูปภาพโดยตรงในอีเมลทำให้ข้อความของคุณดูเป็นมืออาชีพและรับประกันว่าผู้รับจะเห็นกราฟิกโดยไม่ต้องดาวน์โหลดไฟล์แยกต่างหาก **วิธีฝังรูปภาพ** ในอีเมล HTML เป็นความต้องการทั่วไปสำหรับการสร้างแบรนด์ การตลาด และการสื่อสารเชิงธุรกรรม ในบทแนะนำนี้คุณจะได้เรียนรู้วิธีฝังรูปภาพในอีเมล HTML ด้วย Aspose.Email สำหรับ Java ตั้งแต่การตั้งค่าห้องสมุด การสร้างอีเมล HTML การเพิ่มทรัพยากรแบบอินไลน์ จนถึงการส่งข้อความผ่าน SMTP
@@ -142,14 +138,6 @@ A: ได้, ทำงานกับเซิร์ฟเวอร์ SMTP, IM
 **Tested With:** Aspose.Email for Java 24.12 (latest at time of writing)  
 **Author:** Aspose  
 
-
-
-
-
-
-
-
-
 ```java
 // Import necessary classes
 import com.aspose.email.MailAddress;
@@ -203,11 +191,3 @@ LinkedResourceCollection inlineAttachments = receivedMessage.getLinkedResources(
 - [สกัดไฟล์แนบแบบอินไลน์ Msg Files Java Aspose Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
 - [วิธีส่งอีเมล Java พร้อมไฟล์แนบโดยใช้ Aspose.Email](/email/java/advanced-email-attachments/using-aspose-email-for-document-attachments/)
 - [วิธีส่งอีเมลโดยใช้ Aspose.Email ใน Java: คู่มือฉบับสมบูรณ์สำหรับการทำงานของ SMTP Client Operations](/email/java/smtp-client-operations/send-emails-aspose-email-java-tutorial/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

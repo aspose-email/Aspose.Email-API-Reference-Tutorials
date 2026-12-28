@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen von PST-Dateien mit verschachtelten Ordnerhierarchien mit Aspose.Email für Java
 
 ## Einführung
@@ -152,11 +147,3 @@ Erwägen Sie für weitere Erkundungen die Integration zusätzlicher Aspose.Email
 - [Kostenloser Testzugang](https://releases.aspose.com/email/java/)
 - [Erwerb einer temporären Lizenz](https://purchase.aspose.com/temporary-license/)
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

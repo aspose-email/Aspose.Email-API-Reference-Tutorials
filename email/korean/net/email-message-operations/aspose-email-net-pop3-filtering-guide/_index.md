@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 이메일 관리 마스터하기: Aspose.Email for .NET을 사용하여 이메일 연결 및 필터링
 ## 소개
 오늘날처럼 빠르게 변화하는 디지털 세상에서 효율적인 이메일 관리는 개인 생산성과 비즈니스 운영 모두에 매우 중요합니다. 끊임없이 쏟아지는 뉴스레터를 처리하든, 중요한 고객 커뮤니케이션을 정리하든, 받은 편지함을 수동으로 필터링하는 데는 많은 시간이 소요될 수 있습니다. 이 가이드에서는 Aspose.Email for .NET을 사용하여 이 프로세스를 자동화하는 방법을 보여줍니다. POP3 서버와의 원활한 연결과 정교한 이메일 필터링 기술을 지원합니다.
@@ -123,11 +118,3 @@ Aspose.Email의 기능을 더 자세히 알아보려면 이메일 구문 분석�
 - [라이센스 구매](https://purchase.aspose.com/buy)
 - [무료 체험판 및 임시 라이센스](https://releases.aspose.com/email/net/)
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

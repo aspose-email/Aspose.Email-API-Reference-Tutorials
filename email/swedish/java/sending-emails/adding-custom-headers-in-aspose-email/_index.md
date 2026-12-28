@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Lägga till anpassade rubriker i Aspose.Email
-
 
 ## Introduktion
 
@@ -123,7 +116,6 @@ public class AddCustomHeadersExample {
 
 I den här guiden har du lärt dig hur du lägger till anpassade rubriker i ett e-postmeddelande med hjälp av Aspose.Email för Java. Du kan anpassa dina e-postmeddelanden med olika rubriker för att uppfylla dina specifika behov.
 
-
 ## Vanliga frågor (FAQs)
 
 ### Vad är anpassade rubriker i e-postmeddelanden?
@@ -140,11 +132,3 @@ I den här guiden har du lärt dig hur du lägger till anpassade rubriker i ett 
 
 ### Hur kan jag extrahera anpassade rubriker från mottagna e-postmeddelanden?
    Du kan använda `getHeaders` metod på det mottagna e-postmeddelandet `MailMessage` objekt för att hämta och bearbeta anpassade rubriker.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

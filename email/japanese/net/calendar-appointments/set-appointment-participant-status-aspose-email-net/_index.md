@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET で予定参加者のステータスを設定する
 ## Aspose.Email for .NET を使用して予定の参加者ステータスを管理する方法
 今日のめまぐるしく変化するビジネス環境において、会議を効率的に企画・管理することは極めて重要です。「承諾」や「辞退」といった参加者のステータスを設定することで、予定管理プロセスを大幅に効率化できます。このガイドでは、Aspose.Email for .NET を使用してこの機能を実装する方法を説明します。
@@ -160,11 +155,3 @@ A: はい、Aspose.Email は Java や Python を含む複数のプラットフ�
 - **サポートフォーラム**： [Aspose メールサポート](https://forum.aspose.com/c/email/10)
 
 これらのソリューションをプロジェクトに実装して、Aspose.Email for .NET の効率的なパワーを体験してください。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

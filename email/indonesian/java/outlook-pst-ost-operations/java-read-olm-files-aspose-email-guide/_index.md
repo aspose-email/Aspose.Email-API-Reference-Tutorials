@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Java: Membaca File OLM dengan Aspose.Email - Panduan Lengkap
 
 ## Perkenalan
@@ -190,11 +185,3 @@ Jelajahi lebih jauh fungsi perpustakaan Aspose.Email dengan mengunjungi [dokumen
    - Pastikan penanganan dan penggunaan pengecualian yang tepat `try-finally` blok untuk mengelola sumber daya secara efektif.
 5. **Bagaimana cara memperbarui versi pustaka di Maven?**
    - Ubah `<version>` tag di kamu `pom.xml` file dengan nomor versi terbaru yang tersedia dari Aspose [repositori Maven](https://repository.aspose.com/webapp/#/artifacts/browse/tree/General/repo/com/aspose).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

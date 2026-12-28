@@ -55,10 +55,6 @@ url: /hi/java/advanced-email-attachments/embedding-images-as-attachments/
 weight: 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ईमेल में Aspose.Email for Java के साथ छवियों को एम्बेड कैसे करें
 
 HTML ईमेल में सीधे छवियों को एम्बेड करने से न केवल संदेश अधिक परिष्कृत दिखता है, बल्कि यह **ईमेल अटैचमेंट आकार को कम** भी करता है क्योंकि छवि एक अलग फ़ाइल के बजाय MIME बॉडी का हिस्सा बन जाती है। इस ट्यूटोरियल में आप सीखेंगे कि **छवि के साथ ईमेल कैसे बनाएं**, CID रेफ़रेंस का उपयोग करके छवि को एम्बेड करें, और **ईमेल के लिए छवि को अनुकूलित** करने के लिए सर्वश्रेष्ठ‑प्रैक्टिस टिप्स लागू करें ताकि अंतिम पेलोड सामान्य मेलबॉक्स सीमाओं से बहुत नीचे रहे।
@@ -189,10 +185,3 @@ A: जबकि कोई सख्त SMTP सीमा नहीं है, �
 - [Aspose.Email के साथ ईमेल अटैचमेंट आकार सीमा प्रबंधन](/email/java/advanced-email-attachments/managing-large-attachments/)
 - [Aspose Email Java के साथ ईमेल अटैचमेंट बनाना और भेजना](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
 - [Aspose.Email for Java का उपयोग करके msg फ़ाइलों से अटैचमेंट निकालना](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة البريد الإلكتروني بكفاءة مع Aspose.Email .NET: تحميل وعرض مرفقات EML
 
 ## مقدمة
@@ -158,11 +153,3 @@ foreach (Attachment attachment in mailMsg.Attachments)
 - **نسخة تجريبية مجانية**:ابدأ بفترة تجريبية مجانية في [صفحة التجربة المجانية لـ Aspose](https://releases.aspose.com/email/net/).
 - **رخصة مؤقتة**:الحصول على وصول مؤقت للميزات الكاملة عبر [صفحة ترخيص Aspose المؤقت](https://purchase.aspose.com/temporary-license/).
 - **منتدى الدعم**:انضم إلى المجتمع على [منتدى دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

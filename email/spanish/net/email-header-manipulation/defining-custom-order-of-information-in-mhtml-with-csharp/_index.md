@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Definición de un orden personalizado de información en MHTML con C#
-
 
 En el ámbito de la gestión de correo electrónico, la posibilidad de personalizar el orden de la información en los correos MHTML es una función muy valiosa. Aspose.Email para .NET ofrece una solución robusta para lograrlo. En este artículo, le guiaremos paso a paso en el proceso.
 
@@ -88,12 +81,3 @@ Para obtener documentación completa y más detalles, puede visitar el sitio web
 ### 5. ¿Dónde puedo encontrar recursos adicionales y soporte para Aspose.Email para .NET?
 
 - Puede acceder a una amplia documentación, ejemplos de código y soporte en [Documentación de la API de Aspose.Email para .NET](https://reference.aspose.com/email/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

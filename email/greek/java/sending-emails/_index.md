@@ -7,15 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Αποστολή email με το Aspose.Email για Java
-
-
 
 ## Ξεκινώντας με το Aspose.Email για Java
 
@@ -46,11 +38,3 @@
 Μάθετε πώς να βελτιώσετε τα μηνύματα email σας προσθέτοντας προσαρμοσμένες κεφαλίδες χρησιμοποιώντας το Aspose.Email για Java. Βελτιώστε τα μεταδεδομένα και την οργάνωση των email.
 ### [Αποστολή ειδοποιήσεων μέσω email με το Aspose.Email](./sending-email-notifications/)
 Μάθετε να στέλνετε ειδοποιήσεις μέσω email αποτελεσματικά με το Aspose.Email για Java. Ένας ολοκληρωμένος οδηγός με παραδείγματα κώδικα και συχνές ερωτήσεις για απρόσκοπτη επικοινωνία.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

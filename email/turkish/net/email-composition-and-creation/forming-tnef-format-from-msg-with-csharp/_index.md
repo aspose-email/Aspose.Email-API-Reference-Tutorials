@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# ile MSG'den TNEF Formatı Oluşturma
-
 
 ##  TNEF Formatı ve MSG Dosyalarına Giriş
 
@@ -110,11 +103,3 @@ Evet, test etme ve doğrulama, dönüştürülen TNEF dosyalarının bütünlü�
 ### Aspose.Email for .NET hakkında daha fazla bilgiyi nereden edinebilirim?
 
 Aspose.Email for .NET için ayrıntılı dokümanları ve kaynakları şu adreste bulabilirsiniz: [https://reference.aspose.com/e-posta/net/](https://reference.aspose.com/email/net/)Bu dokümantasyon, kütüphanenin özelliklerini ve yeteneklerini keşfetmenize yardımcı olacaktır.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

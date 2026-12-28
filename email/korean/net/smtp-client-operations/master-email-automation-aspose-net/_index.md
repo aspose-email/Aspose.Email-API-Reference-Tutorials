@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 활용한 이메일 자동화 마스터링
 
 ## 소개
@@ -188,11 +183,3 @@ CRM 시스템이나 프로젝트 관리 도구와의 추가 통합 가능성을 
 - [Aspose 지원 포럼](https://forum.aspose.com/c/email/10)
 
 이 가이드를 통해 Aspose.Email for .NET을 사용하여 이메일 자동화 프로세스를 개선하는 데 필요한 모든 것을 갖추게 됩니다. 즐거운 코딩 되세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

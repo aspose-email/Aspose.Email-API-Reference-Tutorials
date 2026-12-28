@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 建立和儲存重複 MAPI 任務的指南
 
 ## 介紹
@@ -182,11 +177,3 @@ A5：是的，請造訪 Aspose 的論壇尋求協助或查看其綜合文件以�
 - **購買**： [立即購買](https://purchase.aspose.com/buy)
 - **免費試用**： [嘗試 Aspose.Email](https://releases.aspose.com/email/net/)
 - **臨時執照**： [獲得臨時許可證](https://purchase.aspose.com/temporary-license)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

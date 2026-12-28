@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Πώς να δημιουργήσετε email με υπογραφή DKIM χρησιμοποιώντας το Aspose.Email για Java: Ένας ολοκληρωμένος οδηγός
 
 Στη σημερινή ψηφιακή εποχή, η διασφάλιση της αυθεντικότητας των email είναι ζωτικής σημασίας τόσο για την προσωπική όσο και για την επαγγελματική επικοινωνία. Μια αποτελεσματική μέθοδος επαλήθευσης της νομιμότητας ενός email είναι η εφαρμογή του DomainKeys Identified Mail (DKIM). Αυτός ο ολοκληρωμένος οδηγός θα σας δείξει πώς να δημιουργείτε και να στέλνετε email με υπογραφή DKIM χρησιμοποιώντας το Aspose.Email για Java.
@@ -85,11 +80,3 @@ RSACryptoServiceProvider rsa = PemReader.getPrivateKey(privateKeyFile);
 ```java
 DKIMSignatureInfo signInfo = new DKIMSignatureInfo("test\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

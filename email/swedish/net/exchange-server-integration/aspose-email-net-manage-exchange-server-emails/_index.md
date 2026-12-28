@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hantera e-postmeddelanden på Exchange Server med Aspose.Email .NET
 
 ## Introduktion
@@ -172,11 +167,3 @@ Utforska ytterligare funktioner i Aspose.Email, såsom kalenderintegration eller
 - **Köp licenser:** Få en permanent licens genom [Köpsida](https://purchase.aspose.com/buy).
 - **Gratis provperiod:** Börja med en gratis provperiod för att utvärdera funktioner på [Gratis provperioder](https://releases.aspose.com/email/net/).
 - **Tillfällig licens:** Begär en tillfällig licens för fullständig åtkomst under utvärderingen.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

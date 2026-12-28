@@ -39,11 +39,6 @@ url: /hi/java/exchange-server-integration/
 weight: 6
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email के लिए Exchange Web Services Java एकीकरण ट्यूटोरियल
 
 अपने अनुप्रयोगों में **exchange web services java** को एकीकृत करने से आप Microsoft Exchange Server के साथ सीधे संवाद कर सकते हैं, जिससे आपको मेलबॉक्स, फ़ोल्डर, अपॉइंटमेंट और संपर्कों पर प्रोग्रामेटिक नियंत्रण मिलता है। इस हब में आपको चरण‑दर‑चरण ट्यूटोरियल्स का चयनित संग्रह मिलेगा जो दिखाते हैं कि Aspose.Email for Java का उपयोग करके मजबूत, एंटरप्राइज़‑ग्रेड ईमेल समाधान कैसे बनाएं। चाहे आपको ईमेल स्थानांतरित करने हों, फ़ोल्डर बैकअप करना हो, या कैलेंडर इवेंट्स को स्वचालित करना हो, ये गाइड्स हर सामान्य परिदृश्य को तैयार‑चलाने योग्य Java कोड के साथ कवर करती हैं।
@@ -269,11 +264,3 @@ A: Java 8 या बाद का; लाइब्रेरी Java 11, 17, 
 - [Aspose.Email for Java का उपयोग करके Exchange Server से कनेक्ट करें: एक व्यापक गाइड](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-java/)
 - [Aspose.Email का उपयोग करके Java में Exchange मेलबॉक्स तक पहुँच: एक व्यापक गाइड](/email/java/exchange-server-integration/aspose-email-exchange-mailbox-java/)
 - [Aspose.Email for Java के साथ Exchange फ़ोल्डर को आसानी से बैकअप करें: एक व्यापक गाइड](/email/java/exchange-server-integration/backup-exchange-folds-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

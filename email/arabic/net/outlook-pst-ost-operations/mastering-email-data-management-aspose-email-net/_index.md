@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إدارة بيانات البريد الإلكتروني بكفاءة: تحميل واستخراج ملفات OLM باستخدام Aspose.Email .NET
 
 ## مقدمة
@@ -177,11 +172,3 @@ foreach (OlmFolder folder in storage.FolderHierarchy)
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 باستخدام Aspose.Email لـ .NET، يمكنك تحسين سير عمل إدارة بيانات بريدك الإلكتروني بسهولة. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

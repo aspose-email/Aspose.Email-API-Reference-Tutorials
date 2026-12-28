@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # E-mails opslaan als MHTML met geavanceerde weergaveopties met Aspose.Email voor .NET
 
 ## Invoering
@@ -167,11 +162,3 @@ hebt geleerd hoe u e-mailberichten kunt laden en opslaan als MHT-bestanden met A
 - [Gratis proefperiode](https://releases.aspose.com/email/net/)
 - [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

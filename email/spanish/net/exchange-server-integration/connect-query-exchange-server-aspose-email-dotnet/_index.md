@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo conectarse y consultar Exchange Server mediante Aspose.Email para .NET
 
 Bienvenido a nuestra guía completa sobre cómo conectarse al Servicio Web de Exchange (EWS) mediante Aspose.Email para .NET. Este tutorial es ideal para desarrolladores que buscan automatizar tareas de correo electrónico o administradores de sistemas que buscan optimizar las capacidades del servidor.
@@ -184,11 +179,3 @@ Para continuar su experiencia con Aspose.Email, explore otras funciones como la 
 - [Licencia temporal](https://purchase.aspose.com/temporary-license/)
 
 Esperamos que esta guía te haya sido útil. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

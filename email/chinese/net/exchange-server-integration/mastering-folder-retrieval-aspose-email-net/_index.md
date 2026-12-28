@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for .NET 从 Exchange Server 高效检索文件夹
 ## 介绍
 您是否希望使用 .NET 高效地管理和检索 Exchange Server 中的文件夹信息？无论您是维护企业级电子邮件解决方案的开发人员，还是仅仅希望优化系统性能，支持分页检索文件夹都能简化您的工作流程。在本指南中，我们将深入探讨 Aspose.Email for .NET 如何实现与 Microsoft Exchange Server 的无缝交互，重点是如何高效地检索文件夹信息。
@@ -126,11 +121,3 @@ foreach (ExchangeFolderPageInfo pageCol in pages)
 - [免费试用](https://releases.aspose.com/email/net/)
 - [临时执照](https://purchase.aspose.com/temporary-license/)
 - [支持论坛](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

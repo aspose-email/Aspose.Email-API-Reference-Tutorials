@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握电子邮件处理：使用 Aspose.Email .NET 加载和保存电子邮件
 
 ## 介绍
@@ -180,11 +175,3 @@ A5：验证包版本，确保项目引用正确，并咨询 Aspose 的支持论�
 - **支持：** [Aspose 支持论坛](https://forum.aspose.com/c/email/10)
 
 希望本指南能帮助您掌握使用 Aspose.Email for .NET 处理电子邮件的技巧。祝您编码愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

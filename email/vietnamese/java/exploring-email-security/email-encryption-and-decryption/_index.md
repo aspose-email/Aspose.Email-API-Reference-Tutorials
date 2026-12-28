@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mã hóa và giải mã email với Aspose.Email
-
 
 ## Giới thiệu
 
@@ -103,11 +96,3 @@ Có, nó được thiết kế để có khả năng mở rộng, phù hợp cho
 Truy cập tài liệu API [đây](https://reference.aspose.com/email/java/) để biết thông tin chi tiết và ví dụ.
 
 Bây giờ bạn đã hiểu toàn diện về Mã hóa và Giải mã Email bằng Aspose.Email for Java. Hãy bắt đầu bảo mật email của bạn ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Zarządzanie pocztą elektroniczną: ładowanie i zapisywanie wiadomości e-mail za pomocą Aspose.Email .NET
 
 ## Wstęp
@@ -180,11 +175,3 @@ A5: Sprawdź wersje pakietów, upewnij się, że odwołania do projektu są praw
 - **Wsparcie:** [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
 
 Mamy nadzieję, że ten przewodnik pomoże Ci opanować obsługę poczty e-mail za pomocą Aspose.Email dla .NET. Udanego kodowania!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 存取 .NET 中的 MAPI 屬性：綜合指南
 
 ## 介紹
@@ -195,11 +190,3 @@ Aspose.Email for .NET 簡化了電子郵件處理任務，例如閱讀、撰寫�
 ## 資源
 - **文件**： [Aspose.Email for .NET 文檔](https://reference.aspose.com/email/net/)
 - **下載**： [Aspose.Email 發布](https://releases.aspose.com/email/net/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

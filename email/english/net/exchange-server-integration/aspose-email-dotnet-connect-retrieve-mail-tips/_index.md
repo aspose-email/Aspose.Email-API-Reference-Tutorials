@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guide to Connecting and Retrieving Mail Tips in Aspose.Email .NET for Exchange Server Integration
 
 Efficiently managing corporate emails is crucial for businesses. Using Aspose.Email .NET to connect to an Exchange server and retrieve mail tips can significantly improve your email system's efficiency. This tutorial will guide you through the process, enhancing how you handle email notifications.
@@ -196,11 +191,3 @@ Connecting to an Exchange Server and retrieving mail tips using Aspose.Email .NE
 4. **How can I update my Aspose.Email for .NET package?**
    - Use NuGet Package Manager or CLI commands to fetch the latest version of the library.
 5. **Is there a way to use mail tips in n
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

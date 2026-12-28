@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mengelola Kontak Exchange Server Menggunakan Aspose.Email untuk Java: Panduan Lengkap
 
 Dalam dunia yang saling terhubung saat ini, mengelola kontak secara efisien sangat penting bagi bisnis dan individu. Komunikasi yang berpusat pada email memerlukan manajemen kontak yang lancar di server Exchange. Panduan ini akan memandu Anda menggunakan Aspose.Email untuk Java untuk terhubung ke Server Exchange, membuat kontak baru, dan mengisinya dengan detail lengkap seperti nomor telepon, orang terkait, URL, dan email.
@@ -262,11 +257,3 @@ Selanjutnya, pertimbangkan untuk menjelajahi fitur Aspose.Email yang lebih cangg
 - "Kelola Kontak Exchange Server"
 - "Perpustakaan Java Aspose.Email"
 - "Integrasi Server Exchange"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

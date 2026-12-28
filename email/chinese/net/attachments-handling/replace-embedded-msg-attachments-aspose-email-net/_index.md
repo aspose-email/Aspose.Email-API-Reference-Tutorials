@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 替换嵌入式 MSG 附件
 
 ## 介绍
@@ -168,11 +163,3 @@ message.Attachments.Replace(1, "new 1");
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 使用 Aspose.Email 踏上掌握 .NET 中电子邮件处理的旅程，并将您的应用程序开发技能提升到新的水平！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

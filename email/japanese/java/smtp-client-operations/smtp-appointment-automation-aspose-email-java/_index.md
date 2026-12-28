@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email を使用して Java で SMTP と予約の自動化を実装する方法
 
 ## 導入
@@ -234,11 +229,3 @@ public class SendMeetingRequest {
 3. **HRソフトウェアソリューション**面接や業績評価の予約設定を自動化して HR ツールを強化します。
 
 Aspose.Email for Java を活用することで、アプリケーション内の電子メール通信と予定管理を合理化し、ワークフローの効率化と生産性の向上を実現できます。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -48,10 +48,6 @@ url: /ru/java/email-message-operations/create-configure-mail-message-aspose-emai
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Как отправить электронное письмо с помощью Java и библиотеки Aspose.Email
 
 ## Введение
@@ -238,12 +234,3 @@ try {
 - [Настройка SMTP‑сервера Java с Aspose.Email для Java](/email/java/configuring-smtp-servers/)
 - [Как настроить несколько SMTP‑серверов с Aspose.Email для Java](/email/java/configuring-smtp-servers/integrating-multiple-smtp-servers/)
 - [Мастерство Aspose.Email Java: установка пользовательских заголовков письма и отправка через SMTP](/email/java/smtp-client-operations/aspose-email-java-custom-headers-smtp/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Ο απόλυτος οδηγός: Ρύθμιση ενός προγράμματος-πελάτη IMAP με το Aspose.Email για .NET
 
 ## Εισαγωγή
@@ -198,11 +193,3 @@ A5: Ναι, υποστηρίζει διάφορα πρωτόκολλα που μ
 - **Φόρουμ Υποστήριξης**: [Κάντε ερωτήσεις](https://forum.aspose.com/c/email/10)
 
 Ελπίζουμε ότι αυτός ο οδηγός θα σας βοηθήσει να εφαρμόσετε και να διαχειριστείτε αποτελεσματικά τα email χρησιμοποιώντας το Aspose.Email για .NET. Καλή κωδικοποίηση!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

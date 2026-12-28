@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat Entri Jurnal MAPI dengan Lampiran di C# Menggunakan Aspose.Email .NET
 
 ## Perkenalan
@@ -145,11 +140,3 @@ Dengan mengikuti tutorial ini, Anda telah mempelajari cara membuat Jurnal MAPI m
 - [Forum Dukungan](https://forum.aspose.com/c/email/10)
 
 Dengan menguasai Aspose.Email .NET, Anda siap menyederhanakan alur kerja terkait email dengan otomatisasi dan pengaturan yang lebih baik. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

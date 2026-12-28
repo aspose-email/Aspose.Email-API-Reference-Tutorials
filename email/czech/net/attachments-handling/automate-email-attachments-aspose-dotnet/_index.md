@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Automatizujte e-mailové přílohy s Aspose.Email pro .NET
 ## Jak přidat více příloh k e-mailu pomocí Aspose.Email pro .NET
 ### Zavedení
@@ -147,11 +142,3 @@ A: Praktický limit závisí na vašem prostředí, ale z důvodu výkonu se obe
 - **Bezplatná zkušební verze**: [Stáhnout bezplatnou verzi](https://releases.aspose.com/email/net/)
 - **Dočasná licence**: [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora**: [E-mailové fórum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

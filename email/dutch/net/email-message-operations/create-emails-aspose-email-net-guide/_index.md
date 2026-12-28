@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een e-mail maken met Aspose.Email voor .NET: een stapsgewijze handleiding
 
 ## Invoering
@@ -174,11 +169,3 @@ Voor verdere hulp en diepgaande informatie kunt u de volgende bronnen bezoeken:
 - [Ondersteuningsforum](https://forum.aspose.com/c/email/10)
 
 Begin vandaag nog met het bouwen van uw e-mailbeheeroplossingen met Aspose.Email voor .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

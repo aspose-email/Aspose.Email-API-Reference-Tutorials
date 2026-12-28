@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा में Aspose.Email लाइसेंस कैसे लागू करें
 
 ## परिचय
@@ -171,11 +166,3 @@ A5: पर जाएँ [Aspose दस्तावेज़ीकरण](https:/
 - **मुफ्त परीक्षण**: सुविधाओं का उपयोग करके देखें [निःशुल्क परीक्षण संस्करण](https://releases.aspose.com/email/java/).
 - **अस्थायी लाइसेंस**: अस्थायी लाइसेंस के लिए आवेदन करें [Aspose की वेबसाइट](https://purchase.aspose.com/temporary-license/).
 - **सहायता**यदि आपको कोई समस्या आती है तो Aspose सहायता फ़ोरम या दस्तावेज़ से सहायता प्राप्त करें।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

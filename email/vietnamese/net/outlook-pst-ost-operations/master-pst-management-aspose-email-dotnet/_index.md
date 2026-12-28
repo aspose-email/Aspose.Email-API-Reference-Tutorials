@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ quản lý PST: Di chuyển thư mục con và tin nhắn Outlook bằng Aspose.Email cho .NET
 
 ## Giới thiệu
@@ -217,11 +212,3 @@ Làm chủ việc di chuyển các thư mục con và tin nhắn trong các tệ
 
 **Câu hỏi 1: Lợi ích chính của việc sử dụng Aspose.Email cho .NET là gì?**
 A1: Cung cấp chức năng mạnh mẽ để quản lý dữ liệu email theo chương trình, mang lại sự linh hoạt và hiệu quả trong việc xử lý các tệp Outlook PST.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

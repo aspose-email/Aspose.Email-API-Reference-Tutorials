@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý Email chuyên nghiệp với Aspose.Email .NET: Hướng dẫn toàn diện về cách sử dụng ExchangeClient
 
 Trong thế giới kỹ thuật số phát triển nhanh như hiện nay, quản lý email hiệu quả là điều cần thiết cho cả năng suất cá nhân và thành công trong công việc. Hướng dẫn này sẽ chỉ cho bạn cách lọc email hiệu quả bằng tính năng ExchangeClient mạnh mẽ của Aspose.Email cho .NET.
@@ -196,11 +191,3 @@ Bằng cách thành thạo ExchangeClient của Aspose.Email, bạn có thể c�
    - Có, sử dụng trình xây dựng truy vấn như `ExchangeQueryBuilder`, bạn có thể chỉ định các loại nội dung bao gồm thông báo giao hàng.
 5. **Phải làm sao nếu ứng dụng của tôi bị sập khi truy cập vào các hộp thư lớn?**
    - Đảm bảo quản lý bộ nhớ và xử lý kết nối hiệu quả như đã nêu trong phần cân nhắc về hiệu suất.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

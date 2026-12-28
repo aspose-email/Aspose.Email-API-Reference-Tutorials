@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # जावा के लिए Aspose.Email का उपयोग करके Outlook PST संदेशों को कैसे निकालें: एक संपूर्ण गाइड
 
 ## परिचय
@@ -180,11 +175,3 @@ PST फ़ाइलों के साथ काम करते समय प�
 - **प्रलेखन**: [संदर्भ गाइड](https://reference.aspose.com/email/java/)
 - **डाउनलोड करना**: [नवीनतम रिलीज़](https://releases.aspose.com/email/java/)
 - **खरीदना**: [अभी खरीदें](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

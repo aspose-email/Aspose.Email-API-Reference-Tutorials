@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 회의 요청을 만들고 보내는 방법: 단계별 가이드
 
 ## 소개
@@ -206,11 +201,3 @@ catch (Exception ex)
 - **지원하다**: [Aspose 포럼](https://forum.aspose.com/c/email/10) 
 
 지금 당장 Aspose.Email을 탐색하여 애플리케이션에서 회의와 커뮤니케이션을 관리하는 방식을 혁신해보세요!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

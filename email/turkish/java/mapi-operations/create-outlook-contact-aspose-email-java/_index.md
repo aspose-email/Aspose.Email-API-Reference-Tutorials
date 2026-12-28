@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java Kullanarak Outlook Kişisi Nasıl Oluşturulur: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -160,11 +155,3 @@ A5: Projenize Aspose.Email'i dahil etmek için Maven veya Gradle bağımlılıkl
 - **Satın almak**: Lisans satın almak için şu adresi ziyaret edin: [Aspose Satın Alma Sayfası](https://purchase.aspose.com/buy).
 - **Ücretsiz Deneme ve Geçici Lisans**: Sınırlı işlevselliğe sahip özellikleri şu şekilde deneyin: [Ücretsiz Deneme](https://releases.aspose.com/email/java/) veya geçici bir lisans alın [Geçici Lisans](https://purchase.aspose.com/temporary-license/).
 - **Destek**: Herhangi bir sorunuz varsa, şu adresi ziyaret edin: [Aspose Destek Forumu](https://forum.aspose.com/c/email)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

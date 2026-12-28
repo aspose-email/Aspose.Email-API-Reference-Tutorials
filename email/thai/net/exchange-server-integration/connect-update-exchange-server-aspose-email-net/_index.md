@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # วิธีเชื่อมต่อและอัปเดตการกำหนดค่าเซิร์ฟเวอร์ Exchange ด้วย Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -73,11 +68,3 @@ using Aspose.Email.Clients.Exchange.WebService;
 
 // เริ่มต้นข้อมูลรับรองเครือข่าย\NetworkCredential credentials = new NetworkCredential("username@domain.com\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

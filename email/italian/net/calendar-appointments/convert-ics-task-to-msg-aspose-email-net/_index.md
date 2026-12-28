@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Convertire le attività ICS in formato MSG utilizzando Aspose.Email per .NET: una guida passo passo
 
 ## Introduzione
@@ -153,11 +148,3 @@ A5: Implementa blocchi try-catch per gestire gli errori in modo efficiente, assi
 - **Forum di supporto**: [Supporto alla comunità Aspose](https://forum.aspose.com/c/email/10)
 
 Intraprendi il tuo percorso per padroneggiare Aspose.Email per .NET e semplifica i tuoi processi di gestione delle attività oggi stesso!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak tworzyć i zarządzać wpisami dziennika MAPI za pomocą Aspose.Email dla Java
 
 Zarządzanie zadaniami związanymi z pocztą e-mail programowo może być trudne, szczególnie w przypadku złożonych funkcji, takich jak tworzenie i zarządzanie wpisami dziennika w pliku PST. Ten samouczek przeprowadzi Cię przez korzystanie z biblioteki Aspose.Email w Javie w celu wydajnego tworzenia i zarządzania wpisami dziennika MAPI i załącznikami. Wykorzystując Aspose.Email dla Javy, usprawnisz procesy zarządzania pocztą e-mail.
@@ -195,11 +190,3 @@ Rozważ zapoznanie się z innymi funkcjami Aspose.Email, takimi jak zarządzanie
 - **Kup licencję**: [Kup Aspose.Email](https://purchase.aspose.com/buy)
 - **Bezpłatna wersja próbna**: [Tymczasowa licencja na potrzeby oceny](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia**: [Forum e-mailowe Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

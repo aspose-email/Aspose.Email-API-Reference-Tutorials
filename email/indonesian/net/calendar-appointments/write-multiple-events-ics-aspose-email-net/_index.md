@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Menulis Beberapa Peristiwa ke File ICS Menggunakan Aspose.Email untuk .NET
 
 ## Perkenalan
@@ -151,11 +146,3 @@ Pertimbangkan untuk menjelajahi fitur Aspose.Email yang lebih canggih atau mengi
 - **Forum Dukungan:** [Komunitas Dukungan Aspose](https://forum.aspose.com/c/email/10)
 
 Dengan panduan lengkap ini, Anda akan siap untuk mulai memanfaatkan Aspose.Email untuk .NET dalam proyek Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

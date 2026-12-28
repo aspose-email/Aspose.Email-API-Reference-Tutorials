@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email 掌握 Java 中的 POP3 连接：综合指南
 
 ## 介绍
@@ -166,11 +161,3 @@ long nOccupiedSize = mailBoxInfo.getOccupiedSize();
 - **免费试用和临时许可证：** [获取免费试用版](https://releases.aspose.com/email/java/) | [临时执照申请](https://purchase.aspose.com/temporary-license/)
 
 本指南旨在为使用 Aspose.Email 在 Java 中操作电子邮件服务器奠定坚实的基础。祝您编程愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

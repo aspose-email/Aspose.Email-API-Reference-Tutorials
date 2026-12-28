@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # التعامل مع ملفات PST باستخدام Aspose.Email لـ Java
 
 ## مقدمة
@@ -177,11 +172,3 @@ String dataDir = Utils.getSharedDataDir(ChangeAFoldersContainerClass.class) + "o
 - **يدعم**: [منتدى أسبوزي](https://forum.aspose.com/c/email/10)
 
 باستخدام مكتبة Aspose.Email، يمكنك إدارة ملفات PST بكفاءة باستخدام Java. ابدأ بتجربة هذه الميزات الفعّالة ودمجها في تطبيقاتك اليوم!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

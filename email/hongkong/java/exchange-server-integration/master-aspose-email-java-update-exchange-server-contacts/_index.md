@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email for Java：高效率更新 Exchange Server 聯絡人
 
 您是否希望更有效率地管理組織的 Exchange 伺服器聯絡人？探索 Aspose.Email for Java 如何簡化與 Microsoft Exchange Web 服務 (EWS) 的互動。本指南將引導您無縫連接 Exchange 伺服器、檢索和更新聯絡人詳細資訊。學完本教學後，您將能夠熟練使用 Aspose.Email 在 Java 應用程式中管理 Exchange 聯絡人。
@@ -151,11 +146,3 @@ A5：注意 Exchange 伺服器施加的速率限制，並在程式碼中妥善�
 - **支援論壇**： [Aspose 電子郵件支持](https://forum.aspose.com/c/email/10)
 
 立即踏上使用 Aspose.Email for Java 掌握聯絡人管理的旅程，徹底改變您的組織處理 Exchange 伺服器互動的方式！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# コードを使用してメールの開封確認を要求する
-
 
 今日のデジタル時代において、電子メールによるコミュニケーションは、私たちのプライベートと仕事の両方において不可欠な要素となっています。重要なメールを送信する際には、受信者がメッセージを読んで確認したことを確認したいことがよくあります。そこで、メールの開封確認機能が役立ちます。このステップバイステップのチュートリアルでは、Aspose.Email for .NET と C# を使用して、メールの開封確認を要求する手順を説明します。
 
@@ -141,11 +134,3 @@ catch (Exception ex)
 
 5. ### 電子メールの開封確認メッセージを使用する場合、プライバシーに関する考慮事項はありますか?
    はい、メールの追跡にはプライバシーに関する懸念があります。受信者によっては、これを侵害的だと感じる場合もあるため、この機能は責任を持って使用し、プライバシー設定を尊重することが重要です。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

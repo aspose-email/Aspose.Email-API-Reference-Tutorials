@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email .NET 掌握 IMAP 電子郵件擷取：逐步指南
 
 ## 介紹
@@ -171,11 +166,3 @@ A5：僅取得必要的數據，使用篩選器縮小結果範圍，並考慮非
 - **支援論壇**： [Aspose 電子郵件支持](https://forum.aspose.com/c/email/10) 
 
 有了這些資源，您就可以開始在 .NET 專案中使用 Aspose.Email 了。祝您程式愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

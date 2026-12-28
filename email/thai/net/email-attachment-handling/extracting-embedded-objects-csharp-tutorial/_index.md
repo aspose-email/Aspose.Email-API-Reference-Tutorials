@@ -7,14 +7,7 @@
 "weight": 15
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # การแยกวัตถุที่ฝังไว้ - บทช่วยสอน C#
-
 
 ## บทนำสู่การแยกวัตถุที่ฝังไว้ - บทช่วยสอน C#
 
@@ -113,11 +106,3 @@ foreach (var attachment in message.Attachments)
 ### ฉันสามารถหาเอกสารเพิ่มเติมเกี่ยวกับ Aspose.Email ได้จากที่ใด
 
 คุณสามารถค้นหาเอกสารรายละเอียดและตัวอย่างโค้ดสำหรับ Aspose.Email ได้ที่ [เอกสารอ้างอิง API ของ Aspose.Email สำหรับ .NET](https://reference.aspose.com/email/net/) หน้าหนังสือ.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

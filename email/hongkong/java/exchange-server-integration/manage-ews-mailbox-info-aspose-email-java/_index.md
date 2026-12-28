@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 使用 Aspose.Email for Java 管理 EWS 郵箱信息
 
 ## 介紹
@@ -151,11 +146,3 @@ System.out.println("Drafts URI: " + draftsUri);
 - [支援論壇](https://forum.aspose.com/c/email/10)
 
 透過遵循本指南，您將能夠充分利用 Aspose.Email for Java 的強大功能，有效地管理和自動化您的電子郵件工作流程。祝您編碼愉快！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

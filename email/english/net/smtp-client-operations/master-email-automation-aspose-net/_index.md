@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Email Automation with Aspose.Email for .NET
 
 ## Introduction
@@ -193,11 +188,3 @@ Ready to take your email automation skills to the next level? Try implementing t
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
 
 With this guide, you’re well-equipped to enhance your email automation processes using Aspose.Email for .NET. Happy coding!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -81,10 +81,6 @@ url: /th/java/attachments-handling/aspose-email-java-master-msg-attachments-pars
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # ฝังอีเมลในอีเมล – แปลง MSG เป็น EML ด้วย Aspose.Email for Java
 
 ## บทนำ
@@ -316,8 +312,6 @@ A: ตรวจสอบว่าคุณอ้างอิงดัชนี�
 **ทดสอบด้วย:** Aspose.Email 25.4 for Java (JDK 16)  
 **ผู้เขียน:** Aspose
 
-
-
 ## บทแนะนำที่เกี่ยวข้อง
 
 - [วิธีโหลดและแยกวิเคราะห์ไฟล์ Outlook MSG ด้วย Aspose.Email for Java: คู่มือฉบับสมบูรณ์](/email/java/mapi-operations/outlook-msg-aspose-email-java-guide/)
@@ -334,10 +328,3 @@ msg.save("output.eml", SaveOptions.getDefaultEml());
 License license = new License();
 license.setLicense("path/to/your/license/file");
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Simpan Lampiran TNEF Menggunakan Aspose.Email untuk .NET: Panduan Lengkap
 
 Apakah Anda menghadapi tantangan dalam menjaga integritas lampiran TNEF selama konversi email? Banyak pengembang berjuang dengan file yang rusak atau tidak lengkap karena batas asli yang hilang. Panduan ini akan menunjukkan kepada Anda cara menggunakan Aspose.Email untuk .NET untuk menjaga batas lampiran penting ini dengan lancar.
@@ -147,11 +142,3 @@ Siap untuk menerapkannya? Cobalah terapkan solusi ini dan lihat bagaimana solusi
 - **Mendukung**: [Forum Email Aspose](https://forum.aspose.com/c/email/10)
 
 Kami harap panduan ini membantu Anda mengelola lampiran TNEF secara efektif dalam proyek .NET Anda menggunakan Aspose.Email. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

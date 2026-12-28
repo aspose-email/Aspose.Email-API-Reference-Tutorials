@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java के लिए Aspose.Email के साथ ईमेल स्वचालन में महारत हासिल करना: संदेश भेजना और सिंक्रनाइज़ करना
 
 ## परिचय
@@ -163,11 +158,3 @@ Aspose.Email Java बहुमुखी अनुप्रयोग प्रद
 - [निःशुल्क परीक्षण और अस्थायी लाइसेंस](https://releases.aspose.com/email/java/)
 
 इस गाइड का पालन करके, आप अपनी ईमेल प्रक्रियाओं को कुशलतापूर्वक स्वचालित करने के लिए Aspose.Email Java की पूरी क्षमता का उपयोग कर सकते हैं। हैप्पी कोडिंग!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

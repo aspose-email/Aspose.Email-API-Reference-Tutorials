@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java için Aspose.Email Kullanarak E-posta Oluşturma ve Gönderme Hakkında Kapsamlı Kılavuz
 ## giriiş
 Pazarlama kampanyalarını yönetmek veya müşteri iletişimlerini otomatikleştirmek gibi çeşitli görevler için Java uygulamasından programatik olarak e-posta göndermek çok önemlidir. Bu eğitim, şunların kullanımını kapsar: **Java için Aspose.E-posta** SMTP üzerinden e-posta mesajları oluşturmanıza ve göndermenize olanak tanır, ortamınızı ayarlamanıza, mesaj özelliklerini yapılandırmanıza ve gönderme işlemlerini verimli bir şekilde yapmanıza olanak tanır.
@@ -170,11 +165,3 @@ Bu kılavuz boyunca, Java için Aspose.Email kullanarak e-posta oluşturmayı ve
 - **Ücretsiz Deneme:** [Ücretsiz Denemeler](https://releases.aspose.com/email/java/)
 - **Geçici Lisans:** [Geçici Lisans Alın](https://purchase.aspose.com/temporary-license/)
 - **Destek:** [Aspose Destek Forumu](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Erstellen Sie wöchentlich wiederkehrende Aufgaben mit Aspose.Email .NET für Kalender und Termine
 
 ## Einführung
@@ -196,11 +191,3 @@ In dieser Anleitung erfahren Sie, wie Sie wöchentlich wiederkehrende Aufgaben m
 - Experimentieren Sie mit verschiedenen Wiederholungsmustern.
 - Entdecken Sie weitere Funktionen von Aspose.Email.
 - Geben Sie diese Lösung innerhalb Ihres Teams oder Ihrer Organisation weiter, um ihre Wirkung zu verstärken.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

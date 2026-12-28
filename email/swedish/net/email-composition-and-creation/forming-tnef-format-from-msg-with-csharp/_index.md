@@ -7,14 +7,7 @@
 "weight": 13
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Skapa TNEF-format från MSG med C#
-
 
 ##  Introduktion till TNEF-format och MSG-filer
 
@@ -110,11 +103,3 @@ Ja, testning och validering är avgörande steg för att säkerställa att de ko
 ### Var kan jag lära mig mer om Aspose.Email för .NET?
 
 Du hittar detaljerad dokumentation och resurser för Aspose.Email för .NET på [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/)Den här dokumentationen hjälper dig att utforska bibliotekets funktioner och möjligheter.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

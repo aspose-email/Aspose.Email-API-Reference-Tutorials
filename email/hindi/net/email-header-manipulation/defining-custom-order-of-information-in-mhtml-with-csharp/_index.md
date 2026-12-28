@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # C# के साथ MHTML में सूचना का कस्टम क्रम परिभाषित करना
-
 
 ईमेल प्रबंधन के क्षेत्र में, MHTML ईमेल में जानकारी के क्रम को अनुकूलित करने की क्षमता एक मूल्यवान विशेषता है। Aspose.Email for .NET इसे प्राप्त करने के लिए एक मजबूत समाधान प्रदान करता है। इस लेख में, हम आपको चरण दर चरण प्रक्रिया के माध्यम से मार्गदर्शन करेंगे।
 
@@ -88,12 +81,3 @@ eml.Save(dataDir + "CustomOrderOfInformationInMHTML_3.mhtml", opt);
 ### 5. मुझे .NET के लिए Aspose.Email हेतु अतिरिक्त संसाधन और समर्थन कहां मिल सकता है?
 
 - आप विस्तृत दस्तावेज़, कोड उदाहरण और समर्थन तक पहुँच सकते हैं [.NET API दस्तावेज़ीकरण के लिए Aspose.Email](https://reference.aspose.com/email/net/).
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

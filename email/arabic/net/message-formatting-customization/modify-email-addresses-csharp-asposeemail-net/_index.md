@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية تعديل عناوين البريد الإلكتروني في C# باستخدام Aspose.Email لـ .NET
 
 ## مقدمة
@@ -166,11 +161,3 @@ message.Save("path/to/MessageWithFriendlyName_out.eml", SaveOptions.DefaultEml);
 - **يدعم**:للاستفسارات، قم بزيارة [منتدى أسبوزي](https://forum.aspose.com/c/email/10)
 
 نأمل أن يكون هذا البرنامج التعليمي قد ساعدك في البدء باستخدام Aspose.Email لـ .NET. برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

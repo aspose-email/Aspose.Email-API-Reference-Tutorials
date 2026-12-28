@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Connectez-vous et répertoriez vos e-mails avec Aspose.Email pour .NET : guide complet
 
 ## Introduction
@@ -153,11 +148,3 @@ Ce guide aborde la connexion à Microsoft Exchange Server et l'affichage des mes
 - [Forum d'assistance Aspose](https://forum.aspose.com/c/email/10)
 
 Lancez-vous dès aujourd'hui dans votre voyage vers l'automatisation de la gestion des e-mails dans les applications .NET en exploitant la puissante bibliothèque Aspose.Email !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

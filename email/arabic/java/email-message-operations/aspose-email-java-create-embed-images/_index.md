@@ -78,11 +78,6 @@ url: /ar/java/email-message-operations/aspose-email-java-create-embed-images/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # دمج الصور في البريد الإلكتروني باستخدام Aspose.Email for Java – دليل كامل
 
 ## مقدمة
@@ -260,11 +255,3 @@ public class SaveEmailInDifferentFormats {
 - [كيفية تحميل وحفظ ملفات EML في Java باستخدام Aspose.Email: دليل كامل](/email/java/email-message-operations/load-save-eml-aspose-email-java/)
 - [تحويل EML إلى MSG باستخدام Aspose.Email for Java: دليل شامل](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
 - [استخراج المرفقات المضمنة في Java – ملفات MSG باستخدام Aspose.Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

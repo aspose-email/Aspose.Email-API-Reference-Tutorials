@@ -16,12 +16,6 @@ url: /it/java/customizing-email-headers/extracting-and-analyzing-email-headers/
 weight: 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Estrai intestazioni email con Aspose.Email – Tutorial Java
 
 ## Introduzione all'estrazione e all'analisi delle intestazioni email con Aspose.Email
@@ -147,11 +141,3 @@ Questo **tutorial di analisi delle intestazioni email** ti ha mostrato come **ca
 **Ultimo aggiornamento:** 2026-04-05  
 **Testato con:** Aspose.Email for Java 23.12 (latest at time of writing)  
 **Autore:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

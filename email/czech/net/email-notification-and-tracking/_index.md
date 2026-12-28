@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Vylepšete komunikaci pomocí e-mailových oznámení a sledování
-
 
 ## Zavedení
 
@@ -35,11 +28,3 @@ Naučte se přijímat e-mailová oznámení v C# pomocí Aspose.Email pro .NET. 
 Naučte se, jak pomocí kódu C# vyžádat potvrzení o přečtení e-mailů pomocí Aspose.Email pro .NET a vylepšit tak sledování komunikace.
 ### [Sledování průběhu konverze e-mailových dokumentů pomocí kódu C#](./tracking-email-document-conversion-progress-with-csharp-code/)
 Naučte se, jak implementovat e-mailová upozornění a sledování pomocí Aspose.Email pro .NET. Podrobný návod s příklady kódu. Vylepšete svou e-mailovou komunikaci ještě dnes!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

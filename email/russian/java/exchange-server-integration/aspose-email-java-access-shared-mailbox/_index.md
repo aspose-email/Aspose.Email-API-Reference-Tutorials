@@ -75,11 +75,6 @@ url: /ru/java/exchange-server-integration/aspose-email-java-access-shared-mailbo
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Доступ к общей почтовой коробке Java с помощью Aspose.Email – Руководство
 
 ## Введение
@@ -247,15 +242,6 @@ for (String item : items) {
 - [Как подключиться к серверу Exchange с помощью Aspose.Email в Java: пошаговое руководство](/email/java/exchange-server-integration/aspose-email-java-exchange-server-connection/)
 - [Как создать экземпляр EWSClient с помощью Aspose.Email for Java: руководство по интеграции с сервером Exchange](/email/java/exchange-server-integration/ewsclient-instance-aspose-email-java/)
 - [Эффективное подключение и вывод сообщений Exchange с помощью Aspose.Email for Java: всестороннее руководство](/email/java/exchange-server-integration/aspose-email-java-exchange-messages-listing/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< blocks/products/products-backtop-button >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
 
 ```xml
 <dependency>

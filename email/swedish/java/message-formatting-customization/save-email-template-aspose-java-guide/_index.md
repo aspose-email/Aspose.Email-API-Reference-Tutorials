@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Spara e-post som en mall i Java med Aspose.Email
 
 ## Introduktion
@@ -154,11 +149,3 @@ Aspose.Email erbjuder omfattande funktioner, inklusive att läsa, skriva och kon
 - **Gratis provperiod:** [Aspose.Email Gratis Nedladdningar](https://releases.aspose.com/email/java/)
 - **Tillfällig licens:** [Begär tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - **Supportforum:** [Aspose e-postsupport](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

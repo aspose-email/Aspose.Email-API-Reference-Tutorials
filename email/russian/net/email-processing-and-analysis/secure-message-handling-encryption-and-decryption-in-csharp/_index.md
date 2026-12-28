@@ -7,14 +7,7 @@
 "weight": 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Безопасная обработка сообщений — шифрование и дешифрование в C#
-
 
 В сегодняшнюю цифровую эпоху обеспечение безопасности конфиденциальной информации во время общения имеет первостепенное значение. Киберугрозы постоянно развиваются, что делает критически важным внедрение надежных механизмов шифрования и дешифрования для защиты наших данных. Эта статья проведет вас через процесс безопасной обработки сообщений с использованием шифрования и дешифрования в C# с помощью Aspose.Email для .NET.
 
@@ -106,11 +99,3 @@ Aspose.Email для .NET в первую очередь предназначен
 ### Где я могу найти более подробную информацию об использовании Aspose.Email для .NET?
 
 Подробную документацию и примеры использования Aspose.Email для .NET можно найти по адресу [https://reference.aspose.com/email/net/](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

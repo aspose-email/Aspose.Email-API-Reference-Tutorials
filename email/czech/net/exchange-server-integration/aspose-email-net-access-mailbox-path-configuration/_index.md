@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Přístup a konfigurace cest k poštovním schránkám pomocí Aspose.Email pro .NET
 
 ## Zavedení
@@ -164,11 +159,3 @@ Nyní jste se naučili, jak přistupovat k jiné poštovní schránce pomocí EW
 - **Fórum podpory:** [Aspose Community](https://forum.aspose.com/c/email/10)
 
 Prozkoumejte tyto zdroje a prohloubete si znalosti a implementaci Aspose.Email pro .NET. Přejeme vám příjemné programování!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

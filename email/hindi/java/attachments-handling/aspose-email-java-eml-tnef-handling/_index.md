@@ -88,10 +88,6 @@ url: /hi/java/attachments-handling/aspose-email-java-eml-tnef-handling/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email का उपयोग करके EML में TNEF के साथ Outlook ईमेल को आर्काइव करना
 
 ## परिचय
@@ -374,10 +370,3 @@ TNEF (Transport Neutral Encapsulation Format) Microsoft Outlook का प्र
 - [Aspose.Email for Java के साथ EML फ़ाइलों में TNEF अटैचमेंट्स को संरक्षित रखें – एक व्यापक गाइड](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)  
 - [msg को eml में बदलें java – Aspose.Email TNEF अटैचमेंट्स गाइड](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)  
 - [java में eml फ़ाइल पढ़ें और अटैचमेंट्स का निरीक्षण करें Aspose.Email के साथ](/email/java/attachments-handling/aspose-email-java-load-inspect-attachments/)  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

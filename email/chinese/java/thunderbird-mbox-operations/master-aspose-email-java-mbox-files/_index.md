@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 掌握 Aspose.Email Java 的 MBOX 文件：在应用程序中高效读写
 
 ## 介绍
@@ -201,11 +196,3 @@ Aspose.Email for Java 适用于多种场景，例如：
 - [支持论坛](https://forum.aspose.com/c/email/10)
 
 探索这些资源以加深您的理解并使用 Aspose.Email 增强您的 Java 电子邮件处理能力。
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

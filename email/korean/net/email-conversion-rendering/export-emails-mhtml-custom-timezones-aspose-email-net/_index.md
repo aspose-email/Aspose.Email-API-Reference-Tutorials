@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET을 사용하여 사용자 지정 시간대를 사용하여 이메일을 MHTML로 내보내는 방법
 
 ## 소개
@@ -163,11 +158,3 @@ A5: 파일 경로를 확인하고, 유효한 EML 형식을 확인하고, 오류 
 - **무료 체험:** [시작하기](https://releases.aspose.com/email/net/)
 - **임시 면허:** [여기에서 신청하세요](https://purchase.aspose.com/temporary-license/)
 - **지원 포럼:** [Aspose 이메일 지원](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

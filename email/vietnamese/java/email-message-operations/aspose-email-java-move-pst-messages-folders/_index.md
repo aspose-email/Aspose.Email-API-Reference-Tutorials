@@ -61,11 +61,6 @@ url: /vi/java/email-message-operations/aspose-email-java-move-pst-messages-folde
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cách di chuyển thư mục và tin nhắn pst với Aspose.Email Java
 
 Quản lý email hiệu quả là rất quan trọng khi bạn cần tổ chức lại các tệp Outlook PST lớn. Trong hướng dẫn này, bạn sẽ học **cách di chuyển pst** các thư mục và tin nhắn một cách lập trình với Aspose.Email cho Java, cho phép tự động dọn dẹp, di chuyển và lưu trữ mà không cần khởi chạy Outlook. Để biết chi tiết API đầy đủ, xem [Aspose Email Java Reference](https://reference.aspose.com/email/java/).
@@ -264,17 +259,8 @@ A: Sau khi gọi `moveItem` hoặc `moveSubfolders`, truy vấn thư mục đíc
 **Được kiểm tra với:** Aspose.Email for Java 25.4 (JDK 16)  
 **Tác giả:** Aspose  
 
-{{< blocks/products/products-backtop-button >}}
-
 ## Hướng dẫn liên quan
 
 - [Cập nhật hàng loạt tin nhắn PST với Aspose.Email cho Java: Hướng dẫn toàn diện](/email/java/outlook-pst-ost-operations/aspose-email-java-bulk-update-pst-messages/)
 - [Cách trích xuất tin nhắn Outlook PST bằng Aspose.Email cho Java: Hướng dẫn đầy đủ](/email/java/outlook-pst-ost-operations/extract-outlook-pst-messages-aspose-email-java/)
 - [Chuyển tin nhắn giữa các tệp PST bằng Aspose.Email cho Java: Hướng dẫn toàn diện](/email/java/outlook-pst-ost-operations/transfer-messages-between-pst-files-using-aspose-email-for-java/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}

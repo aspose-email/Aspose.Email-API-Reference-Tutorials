@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MSG'yi Aspose.Email for .NET Kullanarak TNEF'e Dönüştürme: Kapsamlı Bir Kılavuz
 
 ## giriiş
@@ -151,11 +146,3 @@ Bu kılavuz, MSG dosyalarını Aspose.Email for .NET kullanarak TNEF'e dönüşt
 - **Belgeler:** Ayrıntılı kılavuzları keşfedin [Aspose.E-posta Belgeleri](https://reference.aspose.com/email/net/).
 - **İndirmek:** En son sürümü şu adresten edinin: [Aspose Sürümleri](https://releases.aspose.com/email/net/).
 - **Satın Alma ve Deneme:** Lisanslama seçenekleri hakkında daha fazla bilgi edinin [Aspose Satın Alma](https://purchase.aspose.com/buy) Ve [Ücretsiz Denemeler](https://releases.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

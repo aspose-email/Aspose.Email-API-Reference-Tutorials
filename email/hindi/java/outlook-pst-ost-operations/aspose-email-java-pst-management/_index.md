@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email Java को कैसे लागू करें: PST फ़ाइलें बनाएँ और प्रबंधित करें
 
 ## परिचय
@@ -208,11 +203,3 @@ pst.dispose();
 - **प्रलेखन**: [Aspose.Email जावा संदर्भ](https://reference.aspose.com/email/java/)
 - **Java के लिए Aspose.Email डाउनलोड करें**: [विज्ञप्ति पृष्ठ](https://releases.aspose.com/email/java/)
 - **खरीद या परीक्षण लाइसेंस**: [Aspose खरीद](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

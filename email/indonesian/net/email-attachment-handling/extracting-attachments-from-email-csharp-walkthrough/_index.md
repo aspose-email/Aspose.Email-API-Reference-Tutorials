@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Mengekstrak Lampiran dari Email - Panduan C#
-
 
 ## Pengantar Ekstraksi Lampiran dari Email - Panduan C# menggunakan Aspose.Email untuk .NET
 
@@ -122,11 +115,3 @@ Aspose.Email mendukung .NET Framework dan .NET Core.
 ### Di mana saya dapat menemukan informasi lebih lanjut tentang Aspose.Email?
 
 Untuk dokumentasi dan contoh terperinci, lihat [Dokumentasi Aspose.Email](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

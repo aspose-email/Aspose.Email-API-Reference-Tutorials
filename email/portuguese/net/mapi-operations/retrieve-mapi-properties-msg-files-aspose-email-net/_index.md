@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Extrair propriedades MAPI de arquivos MSG usando Aspose.Email para .NET: um guia completo
 
 ## Introdução
@@ -138,11 +133,3 @@ Agora, você já deve ter um conhecimento sólido sobre como recuperar proprieda
 - [Fórum de Suporte](https://forum.aspose.com/c/email/10)
 
 Pronto para implementar esta solução em seus projetos? Explore a documentação e comece a programar hoje mesmo!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

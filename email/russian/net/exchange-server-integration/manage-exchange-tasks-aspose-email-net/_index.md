@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Полное руководство по управлению задачами Exchange с помощью Aspose.Email для .NET
 
 ## Введение
@@ -165,11 +160,3 @@ Aspose.Email для .NET можно использовать в различны
 - [Форум поддержки](https://forum.aspose.com/c/email/10)
 
 Начните свой путь к освоению управления задачами Exchange с помощью Aspose.Email для .NET уже сегодня!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

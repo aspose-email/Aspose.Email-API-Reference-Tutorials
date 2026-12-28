@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # MAPI feladat-emlékeztetők elsajátítása az Aspose.Email for .NET segítségével: Átfogó útmutató
 
 ## Bevezetés
@@ -139,11 +134,3 @@ További információkért és forrásokért látogasson el ide:
 - **Támogatás**: [Aspose Fórum](https://forum.aspose.com/c/email/10)
 
 Kezdje el a feladatkezelés fejlesztését az Aspose.Email for .NET segítségével még ma!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

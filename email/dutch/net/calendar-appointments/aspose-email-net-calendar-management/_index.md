@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Beheer uw agenda optimaal met Aspose.Email .NET: agenda's verbinden, delegeren en delen met behulp van EWS
 
 ## Invoering
@@ -197,11 +192,3 @@ Voor meer informatie en ondersteuning:
 - **Ondersteuningsforum**: [Aspose Forum](https://forum.aspose.com/c/email/10)
 
 Begin vandaag nog met het stroomlijnen van uw agendabeheer met Aspose.Email .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Мастер управления электронной почтой в .NET: импорт файлов EML и настройка SMTP с помощью Aspose.Email
 
 ## Введение
@@ -161,11 +156,3 @@ A5: Конечно. `MailMessage` класс предоставляет мето
 - **Поддерживать**: [Форум электронной почты Aspose](https://forum.aspose.com/c/email/10)
 
 Это руководство предоставляет все инструменты и информацию, необходимые для начала управления файлами электронной почты и настройки клиентов SMTP с помощью Aspose.Email для .NET. Удачного кодирования!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

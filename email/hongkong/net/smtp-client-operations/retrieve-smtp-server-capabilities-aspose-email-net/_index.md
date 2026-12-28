@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # 如何使用 Aspose.Email for .NET 擷取 SMTP 伺服器功能：逐步指南
 
 ## 介紹
@@ -187,11 +182,3 @@ catch (Exception ex)
 - **文件**：探索綜合指南和 API 參考 [Aspose.Email文檔](https://reference。aspose.com/email/net/).
 - **下載 Aspose.Email for .NET**：從造訪最新版本 [發布頁面](https://releases。aspose.com/email/net/).
 - **購買許可證**：透過 [Aspose 購買門戶](https://purchase。aspose.com/buy).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # التعامل مع مرفقات TNEF في .NET: دليل شامل باستخدام Aspose.Email
 
 ## مقدمة
@@ -188,11 +183,3 @@ A3: يتعامل Aspose.Email مع عدد كبير من المرفقات، ول�
 - **التوثيق**: [Aspose Email لـ .NET](https://reference.aspose.com/email/net/)
 - **تنزيل المكتبة**: [إصدارات Aspose](https://releases.aspose.com/email/net/)
 - **شراء الترخيص**: [شراء Aspose](https://purchase.aspose.com/buy)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

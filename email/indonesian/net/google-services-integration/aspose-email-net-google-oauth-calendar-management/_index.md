@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Panduan Lengkap untuk Menerapkan Aspose.Email untuk .NET: Mengelola Kalender Google dengan OAuth
 
 ## Perkenalan
@@ -185,11 +180,3 @@ Berikutnya, pertimbangkan untuk menjelajahi fitur tambahan Aspose.Email atau men
 - **Uji Coba Gratis**: Mulailah dengan uji coba gratis [Di Sini](https://releases.aspose.com/email/net/).
 - **Lisensi Sementara**: Dapatkan lisensi sementara [Di Sini](https://purchase.aspose.com/temporary-license/).
 - **Mendukung**:Kunjungi forum Aspose untuk dukungan di [tautan ini](https://forum.aspose.com/c/email/10).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

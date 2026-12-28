@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email 라이브러리를 활용한 Java 이메일 관리 마스터하기
 
 ## 소개
@@ -226,11 +221,3 @@ public class SaveAsMHTM {
 이 가이드에서는 Aspose.Email for Java를 사용하여 EML 및 MSG와 같은 이메일 형식을 효율적으로 관리하는 방법을 살펴보았습니다. 첨부 파일 및 원본 경계와 같은 중요한 기능을 유지하면서 이메일을 로드하고 저장하는 방법, 형식 간 변환, 웹에서 볼 수 있도록 MHTML 형식으로 메시지를 렌더링하는 방법까지 다루었습니다. 이러한 단계를 따라 하면 고급 이메일 관리 기능을 Java 애플리케이션에 원활하게 통합할 수 있습니다.
 
 **키워드 추천**: "Java용 Aspose.Email", "EML을 MSG로 변환", "Java에서 이메일 파일 관리"
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

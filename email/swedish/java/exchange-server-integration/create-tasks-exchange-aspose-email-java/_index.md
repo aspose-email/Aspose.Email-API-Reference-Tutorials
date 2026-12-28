@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man skapar en ny uppgift i Microsoft Exchange med hjälp av Aspose.Email för Java
 
 ## Introduktion
@@ -162,11 +157,3 @@ Redo att ta ditt projekt vidare? Implementera dessa koncept idag och se effektiv
 - [Gratis provversion](https://releases.aspose.com/email/java/)
 - [Information om tillfällig licens](https://purchase.aspose.com/temporary-license/)
 - [Supportforum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

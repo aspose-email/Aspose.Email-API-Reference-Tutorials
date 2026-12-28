@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Εξαγωγή ιδιοτήτων MAPI από αρχεία MSG χρησιμοποιώντας το Aspose.Email για .NET: Ένας πλήρης οδηγός
 
 ## Εισαγωγή
@@ -138,11 +133,3 @@ if (prop == null)
 - [Φόρουμ Υποστήριξης](https://forum.aspose.com/c/email/10)
 
 Είστε έτοιμοι να εφαρμόσετε αυτήν τη λύση στα έργα σας; Βυθιστείτε στην τεκμηρίωση και ξεκινήστε τον προγραμματισμό σήμερα!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

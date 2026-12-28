@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # استخراج المرفقات المضمنة من ملفات MSG باستخدام C#
-
 
 ## مقدمة عن المرفقات المضمنة
 
@@ -111,11 +104,3 @@ foreach (var attachment in embeddedMsg.Attachments)
 ### أين يمكنني العثور على المزيد من الأمثلة والوثائق؟
 
 يمكنك العثور على أمثلة ووثائق مفصلة حول استخدام Aspose.Email لـ .NET في [التوثيق](https://reference.aspose.com/email/net).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

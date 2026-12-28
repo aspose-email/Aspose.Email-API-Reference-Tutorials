@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Hur man implementerar IMAP-säkerhetskopiering med Aspose.Email för .NET: En utvecklarguide
 
 ## Introduktion
@@ -218,11 +213,3 @@ Genom att följa den här guiden har du lärt dig hur du ansluter till en IMAP-s
 - **Supportforum:** [Aspose e-postsupport](https://forum.aspose.com/c/email/10)
 
 Börja implementera dessa kraftfulla e-posthanteringsfunktioner i dina .NET-applikationer idag!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

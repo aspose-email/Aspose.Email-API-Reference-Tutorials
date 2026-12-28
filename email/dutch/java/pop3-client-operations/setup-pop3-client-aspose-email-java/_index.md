@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Een POP3-client instellen in Java met behulp van Aspose.E-mailbibliotheek
 
 ## Invoering
@@ -160,11 +155,3 @@ Implementeer de oplossing vandaag nog in uw projecten en ontdek het volledige po
 - **Tijdelijke licentie**: [Vraag een tijdelijke licentie aan](https://purchase.aspose.com/temporary-license/)
 
 Met deze hulpmiddelen bent u goed toegerust om e-mailverwerking in uw Java-applicaties te integreren en optimaliseren met Aspose.Email. Veel plezier met coderen!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

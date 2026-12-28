@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ tự động hóa SMTP với Aspose.Email .NET: Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -183,11 +178,3 @@ Bây giờ bạn đã thành thạo việc thiết lập máy khách SMTP bằng
 - **Ủng hộ**: [Diễn đàn Email Aspose](https://forum.aspose.com/c/email/10)
 
 Với hướng dẫn này, bạn sẽ được trang bị đầy đủ để triển khai tự động hóa email hiệu quả trong các ứng dụng .NET của mình bằng Aspose.Email. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

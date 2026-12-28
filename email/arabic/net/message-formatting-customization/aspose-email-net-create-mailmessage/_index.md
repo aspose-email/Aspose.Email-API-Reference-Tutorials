@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # إنشاء رسالة بريد إلكتروني وتكوينها باستخدام Aspose.Email لـ .NET
 
 مرحبًا بكم في هذا الدليل الشامل حول إنشاء وتكوين `MailMessage` باستخدام مكتبة Aspose.Email القوية لـ .NET. سواءً كنت تُدير اتصالات البريد الإلكتروني برمجيًا أو تُدمج وظائف البريد الإلكتروني في تطبيقاتك، فإن إتقان كيفية تهيئة رسائل البريد الإلكتروني بكفاءة أمرٌ بالغ الأهمية. سيُرشدك هذا البرنامج التعليمي خلال إعداد رسالة بريد إلكتروني كاملةً تتضمن المستلمين، ونسخًا كربونية، ونسخًا كربونية مخفية، مما يضمن سلاسةً وتنظيمًا في سير اتصالاتك.
@@ -182,11 +177,3 @@ Aspose.Email لـ .NET متعدد الاستخدامات ويمكن دمجه ف�
 - **منتدى الدعم**: [دعم البريد الإلكتروني لـ Aspose](https://forum.aspose.com/c/email/10)
 
 لا تتردد في التواصل معنا للحصول على الدعم أو الانضمام إلى نقاشات مجتمع Aspose إذا كانت لديك أي أسئلة أخرى. نتمنى لك برمجة ممتعة!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

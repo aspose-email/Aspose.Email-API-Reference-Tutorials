@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # PST üzenetek mentése streamekbe és fájlokba az Aspose.Email for Java használatával
 
 ## Bevezetés
@@ -209,11 +204,3 @@ Kísérletezz különböző konfigurációkkal, és fedezd fel az Aspose.Email t
 - [Támogatási fórum](https://forum.aspose.com/c/email/10)
 
 Kezdje útját még ma az Aspose.Email for Java segítségével, és egyszerűsítse e-mail-kezelési folyamatait!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

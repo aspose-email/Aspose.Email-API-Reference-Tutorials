@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Làm chủ quản lý email Exchange với Aspose.Email .NET
 
 ## Giới thiệu
@@ -151,11 +146,3 @@ Sẵn sàng thực hiện bước tiếp theo? Hãy triển khai các chiến l�
 - [Dùng thử miễn phí và Giấy phép tạm thời](https://releases.aspose.com/email/net/)
 
 Với những tài nguyên này trong tầm tay, bạn đã được trang bị đầy đủ để khai thác toàn bộ tiềm năng của Aspose.Email cho .NET trong việc quản lý email trên máy chủ Exchange. Chúc bạn viết mã vui vẻ!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

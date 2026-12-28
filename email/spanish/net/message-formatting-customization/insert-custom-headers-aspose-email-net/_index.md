@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cómo insertar encabezados personalizados en correos electrónicos con Aspose.Email para .NET: un tutorial completo
 
 ## Introducción
@@ -176,11 +171,3 @@ Ya domina la inserción de encabezados personalizados en correos electrónicos c
 - [Foro de soporte](https://forum.aspose.com/c/email/10)
 
 Esta guía te proporcionará todas las herramientas y conocimientos necesarios para gestionar eficazmente los encabezados personalizados en tus correos electrónicos con Aspose.Email para .NET. ¡Que disfrutes programando!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

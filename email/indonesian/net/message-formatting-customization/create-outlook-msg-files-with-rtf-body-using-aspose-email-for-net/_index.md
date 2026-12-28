@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Cara Membuat File MSG Outlook dengan Isi RTF Menggunakan Aspose.Email untuk .NET
 ## Perkenalan
 Membuat file pesan Outlook (MSG) dari email HTML dapat menjadi tugas yang rumit tanpa alat yang tepat. Dengan Aspose.Email untuk .NET, proses ini menjadi lancar, memungkinkan Anda mengonversi email berbasis HTML ke format MSG yang kompatibel dengan Outlook secara efisien.
@@ -132,11 +127,3 @@ Cobalah menerapkan solusi ini dalam proyek Anda untuk menyederhanakan proses pen
 - [Aplikasi Lisensi Sementara](https://purchase.aspose.com/temporary-license/)
 - [Forum Dukungan Aspose](https://forum.aspose.com/c/email/10)
 Jelajahi sumber daya ini untuk memperdalam pemahaman Anda tentang kemampuan Aspose.Email dan mulailah membangun solusi email yang hebat hari ini!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

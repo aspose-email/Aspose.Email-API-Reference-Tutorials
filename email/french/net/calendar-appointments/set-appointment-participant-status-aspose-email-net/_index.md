@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Définir le statut de participant au rendez-vous avec Aspose.Email pour .NET
 ## Comment gérer le statut des participants aux rendez-vous avec Aspose.Email pour .NET
 Dans le contexte économique actuel, où tout va très vite, organiser et gérer efficacement les réunions est crucial. Définir des statuts pour les participants, tels que « Accepté » ou « Refusé », peut considérablement simplifier la prise de rendez-vous. Ce guide vous guidera dans la mise en œuvre de cette fonctionnalité avec Aspose.Email pour .NET.
@@ -160,11 +155,3 @@ R : Oui, Aspose.Email prend en charge plusieurs plateformes, dont Java et Pytho
 - **Forum d'assistance**: [Assistance par e-mail Aspose](https://forum.aspose.com/c/email/10)
 
 Essayez d’implémenter ces solutions dans vos projets et découvrez la puissance simplifiée d’Aspose.Email pour .NET !
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

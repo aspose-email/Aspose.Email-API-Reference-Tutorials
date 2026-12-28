@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Menguasai Pengambilan Email IMAP dengan Aspose.Email .NET: Panduan Langkah demi Langkah
 
 ## Perkenalan
@@ -171,11 +166,3 @@ A5: Ambil hanya data yang diperlukan, gunakan filter untuk mempersempit hasil, d
 - **Forum Dukungan**: [Dukungan Email Aspose](https://forum.aspose.com/c/email/10) 
 
 Dengan sumber daya ini, Anda siap untuk mulai menggunakan Aspose.Email untuk proyek .NET Anda. Selamat membuat kode!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

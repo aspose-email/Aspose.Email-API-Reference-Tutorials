@@ -64,10 +64,6 @@ url: /vi/java/attachments-handling/manage-eml-attachments-aspose-email-java/
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Phân tích tệp EML Java – trích xuất tệp đính kèm email với Aspose.Email
 
 ## Giới thiệu
@@ -273,10 +269,3 @@ A: Truy cập [Trang mua Aspose](https://purchase.aspose.com/buy) để mua gi�
 - [Đọc tệp EML và hiển thị với Aspose.Email cho Java](/email/java/email-message-operations/load-display-eml-emails-aspose-java/)
 - [Chuyển đổi EML sang MSG với Aspose.Email cho Java – Hướng dẫn từng bước](/email/java/email-conversion-rendering/convert-eml-to-msg-aspose-email-java/)
 - [Maven Aspose Email: Bảo tồn tệp đính kèm TNEF trong EML (Java)](/email/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # IMAP-clientinitialisatie en -configuratie onder de knie krijgen met Aspose.Email .NET
 
 ## Invoering
@@ -35,7 +30,6 @@ Om deze tutorial effectief te kunnen volgen, moet u ervoor zorgen dat een aantal
 - Een actieve instantie van een IMAP-server (bijv. Gmail, Outlook).
 - De juiste toegangsgegevens voor het e-mailaccount dat u met Aspose.Email gaat gebruiken.
   
-
 ### Kennisvereisten
 - Basiskennis van C#- en .NET-programmering.
 - Kennis van e-mailprotocollen, met name IMAP.
@@ -158,11 +152,3 @@ A5: Veelvoorkomende toepassingen zijn onder meer e-mailfiltering, automatische a
 - **Gratis proefperiode**: [Start een gratis proefperiode](https://releases.aspose.com/email/net/)
 - **Tijdelijke licentie**: [Tijdelijke licentie aanvragen](https://purchase.aspose.com/temporary-license/)
 - **Steun**: [Aspose Forum](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Guia completo para criar e enviar e-mails usando Aspose.Email para Java
 ## Introdução
 Enviar e-mails programaticamente a partir de um aplicativo Java é crucial para diversas tarefas, como gerenciar campanhas de marketing ou automatizar a comunicação com clientes. Este tutorial aborda o uso **Aspose.Email para Java** para criar e enviar mensagens de e-mail via SMTP, permitindo que você configure seu ambiente, configure as propriedades da mensagem e gerencie as operações de envio com eficiência.
@@ -170,11 +165,3 @@ Ao longo deste guia, você aprendeu a criar e enviar e-mails usando o Aspose.Ema
 - **Teste gratuito:** [Testes gratuitos](https://releases.aspose.com/email/java/)
 - **Licença temporária:** [Obtenha uma licença temporária](https://purchase.aspose.com/temporary-license/)
 - **Apoiar:** [Fórum de Suporte Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

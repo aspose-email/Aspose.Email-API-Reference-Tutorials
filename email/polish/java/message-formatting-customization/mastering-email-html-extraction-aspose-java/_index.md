@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Wyodrębnianie tekstu HTML z wiadomości e-mail przy użyciu Aspose.Email dla języka Java
 
 W dzisiejszej erze cyfrowej skuteczne wyodrębnianie informacji z wiadomości e-mail jest kluczowe dla firm, które chcą wykorzystać cenne dane. Ten samouczek przeprowadzi Cię przez korzystanie z Aspose.Email for Java — potężnej biblioteki — w celu wyodrębniania tekstu HTML z wiadomości e-mail z adresami URL lub bez nich. Niezależnie od tego, czy chodzi o oczyszczenie treści wiadomości e-mail w celu analizy, czy odfiltrowanie niepotrzebnych linków, ta umiejętność może znacznie usprawnić przepływy pracy związane z przetwarzaniem wiadomości e-mail.
@@ -163,11 +158,3 @@ Gotowy do wdrożenia tego rozwiązania w swoich projektach? Przejdź do zasobów
 - [Forum wsparcia Aspose](https://forum.aspose.com/c/email/10)
 
 Rozpocznij przygodę z przetwarzaniem poczty e-mail z Aspose.Email for Java i odkryj nowe możliwości w zakresie ekstrakcji i analizy danych!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

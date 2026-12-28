@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email cho .NET: Kết nối & Giám sát Máy chủ IMAP - Hướng dẫn toàn diện
 
 ## Giới thiệu
@@ -213,11 +208,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách kết nối v
 - [Diễn đàn hỗ trợ](https://forum.aspose.com/c/email/10)
 
 Hãy thực hiện bước tiếp theo và bắt đầu xây dựng các giải pháp email mạnh mẽ với Aspose.Email cho .NET ngay hôm nay!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

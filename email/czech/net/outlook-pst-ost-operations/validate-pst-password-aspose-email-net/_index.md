@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak ověřit hesla PST pomocí Aspose.Email pro .NET: Komplexní průvodce
 
 ## Zavedení
@@ -160,11 +155,3 @@ Pro další zkoumání zvažte hlubší ponoření se do dokumentace k Aspose.Em
 - **Bezplatná zkušební verze:** [Vyzkoušejte Aspose.Email zdarma](https://releases.aspose.com/email/net/)
 - **Dočasná licence:** [Získejte dočasnou licenci](https://purchase.aspose.com/temporary-license/)
 - **Podpora:** [E-mailové fórum Aspose](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

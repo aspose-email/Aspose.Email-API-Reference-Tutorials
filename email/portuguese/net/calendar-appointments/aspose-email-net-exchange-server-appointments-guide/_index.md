@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando o Aspose.Email .NET para gerenciar compromissos do Exchange Server
 
 Gerenciar compromissos em um servidor Exchange pode ser desafiador, especialmente ao lidar com grandes volumes de dados. Este guia completo o orientará no uso **Aspose.Email para .NET** para conectar-se perfeitamente a um Exchange Server, criar vários compromissos, listá-los com suporte de paginação e otimizar o desempenho.
@@ -195,11 +190,3 @@ R: A paginação é usada principalmente para listar compromissos. Outras opera�
 
 **P: Como gerencio licenças ao implantar meu aplicativo?**
 R: Armazene o arquivo de licença com segurança e carregue-o em tempo de execução para evitar expor informações confidenciais.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

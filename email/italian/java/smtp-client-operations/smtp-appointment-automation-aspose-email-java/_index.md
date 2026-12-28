@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come implementare l'automazione SMTP e degli appuntamenti in Java utilizzando Aspose.Email
 
 ## Introduzione
@@ -234,11 +229,3 @@ Ecco alcuni casi d'uso concreti in cui è possibile applicare queste funzionalit
 3. **Soluzioni software per le risorse umane**: Migliora gli strumenti delle risorse umane con l'impostazione automatica degli appuntamenti per colloqui o valutazioni delle prestazioni.
 
 Sfruttando Aspose.Email per Java, puoi semplificare la comunicazione via e-mail e la gestione degli appuntamenti nelle tue applicazioni, ottenendo flussi di lavoro più efficienti e una maggiore produttività.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

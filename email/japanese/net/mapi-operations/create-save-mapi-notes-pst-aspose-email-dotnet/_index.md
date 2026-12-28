@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用して MAPI ノートを PST ファイルに保存する: 包括的なガイド
 
 ## 導入
@@ -172,11 +167,3 @@ Aspose.Email for .NETを使用してMAPIノートを作成し、PSTファイル�
 - **サポートフォーラム**： [ディスカッションに参加する](https://forum.aspose.com/c/email/10)
 
 これで、Aspose.Email for .NET を活用して PST ファイル内の MAPI ノートを管理するための知識が身につきました。コーディングを楽しみましょう！
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

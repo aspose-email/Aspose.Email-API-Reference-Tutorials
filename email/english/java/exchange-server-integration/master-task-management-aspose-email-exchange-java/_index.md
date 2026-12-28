@@ -11,11 +11,6 @@ keywords:
 
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Mastering Task Management in Exchange Servers with Aspose.Email for Java
 
 In today’s fast-paced business environment, efficient task management is crucial for maintaining productivity and achieving goals. Leveraging the ability to programmatically interact with email servers like Microsoft Exchange can significantly enhance your task management capabilities. This tutorial will guide you through using the powerful Aspose.Email Java library to create an Exchange client instance, set time zones for tasks, retrieve tasks based on specific statuses, and more. By leveraging these functionalities, you'll be able to automate your workflow seamlessly.
@@ -204,11 +199,3 @@ To further enhance your skills, explore additional functionalities offered by As
 
 2. **How do I set up Aspose.Email in my project?**  
    Add the Maven dependency to your `pom.xml` and configure your environment as described above.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak wdrożyć kopię zapasową IMAP za pomocą Aspose.Email dla .NET: przewodnik dla programistów
 
 ## Wstęp
@@ -218,11 +213,3 @@ Postępując zgodnie z tym przewodnikiem, nauczyłeś się, jak połączyć się
 - **Forum wsparcia:** [Wsparcie e-mailowe Aspose](https://forum.aspose.com/c/email/10)
 
 Zacznij już dziś wdrażać te zaawansowane funkcje zarządzania pocztą e-mail w swoich aplikacjach .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

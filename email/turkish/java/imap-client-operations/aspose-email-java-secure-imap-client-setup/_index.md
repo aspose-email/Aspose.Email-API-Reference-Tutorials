@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for Java ile Güvenli Bir IMAP İstemcisi Nasıl Kurulur
 
 ## giriiş
@@ -185,11 +180,3 @@ Sonraki adımlar olarak, Aspose.Email kütüphanesinin diğer özelliklerini ke�
 ## Kaynaklar
 Daha fazla yardım ve daha detaylı bilgi için:
 - **Belgeleme**: [Aspose.Email Java Belgeleri](https://reference.aspose.com/email/java/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

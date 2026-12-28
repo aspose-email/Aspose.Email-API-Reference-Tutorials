@@ -7,14 +7,7 @@
 "weight": 11
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Új levél létrehozása C#-ban
-
 
 Szeretnéd C# alkalmazásodat programozott e-mail küldési lehetőséggel fejleszteni? Az Aspose.Email for .NET erejével zökkenőmentesen integrálhatod az e-mail funkciókat az alkalmazásodba. Ebben a lépésről lépésre bemutatjuk, hogyan hozhatsz létre egy új e-mailt az Aspose.Email for .NET segítségével, forráskód példákkal kiegészítve.
 
@@ -131,11 +124,3 @@ Gratulálunk! Sikeresen megtanultad, hogyan kell új e-mailt létrehozni az Aspo
    Átfogó dokumentációt és kódpéldákat talál a következő címen: [Aspose.Email API referencia](https://reference.aspose.com/email/net/).
 
 ---
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

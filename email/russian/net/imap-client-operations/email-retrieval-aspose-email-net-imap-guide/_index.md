@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Освоение извлечения электронной почты с помощью Aspose.Email для .NET: ваше лучшее руководство по клиенту IMAP и запросам
 
 ## Введение
@@ -218,11 +213,3 @@ Console.WriteLine($"Number of messages found: {messages.Count}");
    - Используйте пакетную обработку и эффективные структуры запросов для эффективного управления ресурсами.
 4. **Какие существуют альтернативы Aspose.Email для извлечения электронной почты в .NET?**
    - Рассмотрите такие библиотеки, как MailKit или System.Net.Mail, но Aspose.Email предлагает более широкую функциональность.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

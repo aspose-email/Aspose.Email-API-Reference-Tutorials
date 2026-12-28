@@ -50,12 +50,6 @@ url: /cs/java/advanced-email-attachments/using-aspose-email-for-document-attachm
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Jak odeslat e‑mail v Javě s přílohami pomocí Aspose.Email
 
 V tomto tutoriálu se naučíte **jak odeslat e‑mail v Javě** s jednou nebo více dokumentovými přílohami pomocí výkonné knihovny Aspose.Email pro Javu. Ať už vytváříte automatizovaný notifikační systém, nástroj pro hromadné rozesílání nebo reportingovou službu, práce s přílohami je častým požadavkem a Aspose.Email to dělá jednoduchým a spolehlivým.
@@ -189,11 +183,3 @@ public class ExtractAttachments {
 - [Jak odeslat e‑mail s přílohami pomocí Aspose.Email pro Java](/email/java/attachments-handling/build-send-emails-attachments-aspose-email-java/)
 - [Extrahování příloh z e‑mailu pomocí Aspose.Email pro Java](/email/java/advanced-email-attachments/)
 - [Mistrovství v správě e‑mailů v Javě s Aspose.Email: Vytváření a ukládání e‑mailů bez námahy](/email/java/email-message-operations/aspose-email-java-create-save-emails/)
-
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

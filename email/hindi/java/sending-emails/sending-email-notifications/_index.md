@@ -7,14 +7,7 @@
 "weight": 17
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Aspose.Email के साथ ईमेल सूचनाएं भेजना
-
 
 ## परिचय
 
@@ -117,11 +110,3 @@ public class EmailNotification {
 
 ### मैं ईमेल अधिसूचना वितरण स्थिति और ट्रैकिंग कैसे संभाल सकता हूं?
    - आप अतिरिक्त उपकरणों या सेवाओं का उपयोग करके ईमेल वितरण स्थिति अधिसूचनाओं (DSN) को संभालने और ईमेल खुलने और क्लिक को ट्रैक करने के लिए तर्क लागू कर सकते हैं।
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

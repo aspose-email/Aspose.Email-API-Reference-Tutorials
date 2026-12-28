@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Dominando a conectividade do Exchange Server com Aspose.Email para .NET: um guia completo
 
 ## Introdução
@@ -78,11 +73,3 @@ public static void ConnectToExchangeServer()
     // Crie uma instância do ExchangeClient com credenciais e URI
     ExchangeClient client = new ExchangeClient("http://ex07sp1/exchange/Administrador\
 ```
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

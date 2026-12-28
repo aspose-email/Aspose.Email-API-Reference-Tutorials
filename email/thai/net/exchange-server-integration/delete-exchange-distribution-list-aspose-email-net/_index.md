@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # ลบรายชื่อการแจกจ่าย Exchange ด้วย Aspose.Email สำหรับ .NET
 
 ## การแนะนำ
@@ -162,11 +157,3 @@ client.Dispose();
 - [ฟอรั่มสนับสนุน](https://forum.aspose.com/c/email/10)
 
 สำรวจทรัพยากรเหล่านี้เพื่อดูข้อมูลโดยละเอียดเพิ่มเติมและการสนับสนุนในการใช้งาน **Aspose.อีเมล .NET** ได้อย่างมีประสิทธิผล
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

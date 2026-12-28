@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Come collegare e aggiungere email con Aspose.Email per .NET
 
 ## Introduzione
@@ -189,11 +184,3 @@ Per continuare a esplorare le funzionalità di Aspose.Email, potresti provare ad
 - [Forum di supporto](https://forum.aspose.com/c/email/10)
 
 Esplora queste risorse per approfondire la tua conoscenza e sfruttare al massimo il potenziale di Aspose.Email nelle tue applicazioni .NET.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

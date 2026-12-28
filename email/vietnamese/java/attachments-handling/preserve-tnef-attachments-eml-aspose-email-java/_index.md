@@ -67,10 +67,6 @@ url: /vi/java/attachments-handling/preserve-tnef-attachments-eml-aspose-email-ja
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-{{< blocks/products/pf/main-container >}}
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Bảo tồn các tệp đính kèm TNEF trong EML với Maven Aspose Email
 
 ## Giới thiệu
@@ -244,10 +240,3 @@ A: Chắc chắn. Khi đã có đối tượng `MailMessage`, bạn có thể s�
 - [Hướng dẫn Tệp đính kèm TNEF trong Aspose Email Java](/email/java/attachments-handling/aspose-email-java-tnef-attachments-guide/)
 - [Lưu EML với TNEF bằng Aspose.Email cho Java – Hướng dẫn đầy đủ](/email/java/attachments-handling/aspose-email-java-eml-tnef-handling/)
 - [Trích xuất tệp đính kèm Email Java với Aspose.Email – Hướng dẫn toàn diện](/email/java/attachments-handling/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

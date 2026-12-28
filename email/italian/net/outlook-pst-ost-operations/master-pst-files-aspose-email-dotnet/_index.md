@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Padroneggia la gestione dei file PST con Aspose.Email per .NET
 ## Come caricare ed elaborare file PST con Aspose.Email per .NET
 ### Introduzione
@@ -164,11 +159,3 @@ Per ampliare le tue competenze, valuta la possibilità di esplorare le funzional
    - Utilizzare la gestione delle eccezioni per catturare `FolderNotFoundException` e gestirlo con eleganza all'interno della tua applicazione.
 4. **Aspose.Email è gratuito?**
    - Offre una prova gratuita, ma per un utilizzo commerciale o a lungo termine è necessario acquistare una licenza.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

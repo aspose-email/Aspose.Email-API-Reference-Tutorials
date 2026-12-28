@@ -13,12 +13,6 @@ url: /es/java/email-message-operations/master-email-file-handling-java-aspose-em
 weight: 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Dominar el manejo de archivos de correo electrónico en Java con Aspose.Email
 
 ## Introducción
@@ -188,11 +182,3 @@ Ahora tienes una receta completa y lista para producción para **automatizar el 
 **Última actualización:** 2026-03-07  
 **Probado con:** Aspose.Email 25.4 (JDK 16)  
 **Autor:** Aspose
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

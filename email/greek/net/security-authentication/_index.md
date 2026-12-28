@@ -5,11 +5,6 @@
 "weight": 12
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Οδηγοί για την ασφάλεια και τον έλεγχο ταυτότητας ηλεκτρονικού ταχυδρομείου για το Aspose.Email Java
 
 Τα σεμινάριά μας για την ασφάλεια και τον έλεγχο ταυτότητας δείχνουν πώς να προστατεύετε τις επικοινωνίες email χρησιμοποιώντας το Aspose.Email για Java. Αυτοί οι πρακτικοί οδηγοί καλύπτουν την εφαρμογή κρυπτογράφησης email, την προσθήκη ψηφιακών υπογραφών, τη διαμόρφωση της υπογραφής DKIM, τη ρύθμιση ασφαλούς ελέγχου ταυτότητας και τη διαχείριση συνδέσεων SSL/TLS μέσω προγραμματισμού. Κάθε σεμινάριο περιλαμβάνει λεπτομερή παραδείγματα κώδικα Java για συνηθισμένα σενάρια ασφαλείας, βοηθώντας σας να δημιουργήσετε εφαρμογές που διατηρούν την εμπιστευτικότητα και την ακεραιότητα των email, διασφαλίζοντας παράλληλα τον σωστό έλεγχο ταυτότητας αποστολέα.
@@ -51,11 +46,3 @@
 - [Φόρουμ Aspose.Email](https://forum.aspose.com/c/email)
 - [Δωρεάν Υποστήριξη](https://forum.aspose.com/)
 - [Προσωρινή Άδεια](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

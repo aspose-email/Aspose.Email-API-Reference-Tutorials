@@ -7,14 +7,7 @@
 "weight": 10
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Incluindo anexos em e-mail - Exemplo em C#
-
 
 ## Introdução à inclusão de anexos em e-mail
 
@@ -119,11 +112,3 @@ Sim, você pode configurar o Aspose.Email para enviar e-mails por conexões segu
 ### Onde posso encontrar mais informações sobre os recursos do Aspose.Email?
 
 Para obter informações mais detalhadas sobre os recursos, classes e métodos do Aspose.Email, consulte o [Referência da API Aspose.Email](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

@@ -10,12 +10,6 @@ url: /es/java/customizing-email-headers/
 weight: 16
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Cómo agregar encabezados en correos Java con Aspose.Email
 
 Los encabezados de correo electrónico son la columna vertebral invisible de cualquier mensaje, indicando a los servidores y clientes de correo *quién lo envió, cómo debe ser enrutado y cómo debe ser tratado*. Si necesitas **agregar encabezados** a un correo Java—ya sea para mejorar la entregabilidad, insertar datos de seguimiento o cumplir con los estándares corporativos—Aspose.Email for Java te brinda una forma limpia y programática de hacerlo. En este tutorial recorreremos los escenarios más comunes, desde establecer campos estándar como `Priority` hasta insertar encabezados personalizados `X‑` e incluso aplicar firmas DKIM.
@@ -112,11 +106,3 @@ R: Técnicamente no, pero mantén el tamaño total razonable (menos de 8 KB) p
 **Última actualización:** 2026-03-31  
 **Probado con:** Aspose.Email for Java 24.12  
 **Autor:** Aspose  
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

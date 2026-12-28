@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Quản lý tác vụ chính trong .NET: Tạo MapiTask với tính năng lặp lại hàng tháng bằng Aspose.Email
 
 ## Giới thiệu
@@ -187,11 +182,3 @@ Bằng cách làm theo hướng dẫn này, bạn đã học cách tận dụng 
 - [Diễn đàn hỗ trợ Aspose](https://forum.aspose.com/c/email/10)
 
 Bằng cách tích hợp Aspose.Email cho .NET vào dự án của bạn, bạn có thể hợp lý hóa quy trình quản lý tác vụ một cách hiệu quả. Hãy thử triển khai các tính năng này ngay hôm nay để tận mắt chứng kiến những lợi ích!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

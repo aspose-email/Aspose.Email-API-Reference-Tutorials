@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Kapcsolódás az Exchange Serverhez az Aspose.Email .NET használatával: Átfogó ImapClient útmutató
 
 ## Bevezetés
@@ -180,11 +175,3 @@ Fontolja meg ezen funkciók integrálását nagyobb projektekbe a nagyobb termel
 ## GYIK szekció
 **1. Mi az Aspose.Email .NET, és miért érdemes használnom?**
 - *Válasz*Az Aspose.Email .NET egy könyvtár, amely .NET alkalmazásokban programozottan kezeli az e-mail feladatokat. Különböző protokollt támogat, beleértve az IMAP-ot is az Exchange szerverekhez való csatlakozáshoz.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

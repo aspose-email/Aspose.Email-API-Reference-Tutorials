@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Χειρισμός κεφαλίδας email
-
 
 ## Εισαγωγή
 
@@ -41,11 +34,3 @@
 Μάθετε πώς να εξάγετε κεφαλίδες email σε C# χρησιμοποιώντας το Aspose.Email για .NET. Οδηγός βήμα προς βήμα με πηγαίο κώδικα για αποτελεσματική ανάλυση email. 
 ### [Καθορισμός προσαρμοσμένων κεφαλίδων σε C#](./specifying-custom-headers-in-csharp/)
 Μάθετε πώς να καθορίζετε προσαρμοσμένες κεφαλίδες σε C# χρησιμοποιώντας το Aspose.Email για .NET για να βελτιώσετε την επικοινωνία μέσω email. Αυτός ο οδηγός βήμα προς βήμα παρέχει πληροφορίες σχετικά με τη δημιουργία εξατομικευμένων κεφαλίδων email για βελτιωμένη αλληλεπίδραση.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

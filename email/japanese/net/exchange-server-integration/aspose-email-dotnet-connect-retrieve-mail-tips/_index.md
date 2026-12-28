@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email .NET で Exchange Server と連携してメール接続とメール取得を行うためのガイド
 
 企業にとって、社内メールの効率的な管理は不可欠です。Aspose.Email .NET を使用して Exchange サーバーに接続し、メール通知を取得することで、メールシステムの効率を大幅に向上させることができます。このチュートリアルでは、その手順を解説し、メール通知の処理方法を改善します。
@@ -191,11 +186,3 @@ Aspose.Email .NET を使用して Exchange Server に接続し、メールのヒ
 4. **Aspose.Email for .NET パッケージを更新するにはどうすればよいですか?**
    - NuGet パッケージ マネージャーまたは CLI コマンドを使用して、ライブラリの最新バージョンを取得します。
 5. **nでメールのヒントを使用する方法はありますか？
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

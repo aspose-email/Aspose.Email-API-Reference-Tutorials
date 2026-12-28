@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Tetapkan Status Peserta Janji Temu dengan Aspose.Email untuk .NET
 ## Cara Mengelola Status Peserta dalam Janji Temu Menggunakan Aspose.Email untuk .NET
 Dalam lingkungan bisnis yang serba cepat saat ini, pengorganisasian dan pengelolaan rapat secara efisien sangatlah penting. Menetapkan status peserta seperti "Diterima" atau "Ditolak" dapat secara signifikan memperlancar proses penjadwalan janji temu. Panduan ini akan memandu Anda dalam mengimplementasikan fitur ini menggunakan Aspose.Email untuk .NET.
@@ -160,11 +155,3 @@ A: Ya, Aspose.Email mendukung banyak platform termasuk Java dan Python. Periksa 
 - **Forum Dukungan**: [Dukungan Email Aspose](https://forum.aspose.com/c/email/10)
 
 Cobalah menerapkan solusi ini dalam proyek Anda dan rasakan kekuatan Aspose.Email untuk .NET yang canggih!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

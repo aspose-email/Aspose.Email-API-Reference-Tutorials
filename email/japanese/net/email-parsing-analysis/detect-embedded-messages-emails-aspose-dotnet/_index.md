@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Aspose.Email for .NET を使用してメールに埋め込まれたメッセージを検出する方法
 
 ## 導入
@@ -166,11 +161,3 @@ foreach (var attachment in mailMsg.Attachments)
 - **無料トライアル**： [無料トライアルから始めましょう](https://releases.aspose.com/email/net/)
 - **一時ライセンス**： [こちらからリクエスト](https://purchase.aspose.com/temporary-license/)
 - **サポート**： [フォーラムを訪問する](https://forum.aspose.com/c/email/10)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

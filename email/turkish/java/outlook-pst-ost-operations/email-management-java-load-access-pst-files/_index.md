@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Java ile Aspose.Email kullanarak Outlook PST Dosyalarını Yükleme ve Erişim
 
 ## giriiş
@@ -147,11 +142,3 @@ Bu eğitimde, Aspose.Email for Java kullanarak Outlook PST dosyalarını nasıl 
    - Evet, ayrı PST dosyaları oluşturarak birden fazla PST dosyasını yönetin `PersonalStorage` Her dosya için örnekler ve bunların bağımsız olarak işlenmesi.
 3. **Bellek tükenmeden büyük PST dosyalarını nasıl işleyebilirim?**
    - Her şeyi aynı anda belleğe yüklemek yerine, tembel yükleme stratejileri uygulayın ve kodunuzu verileri daha küçük parçalar halinde işleyecek şekilde optimize edin.
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

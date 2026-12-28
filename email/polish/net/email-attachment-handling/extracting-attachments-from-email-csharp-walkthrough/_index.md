@@ -7,14 +7,7 @@
 "weight": 14
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
-
 # Wyodrębnianie załączników z wiadomości e-mail — przewodnik po języku C#
-
 
 ## Wprowadzenie do wyodrębniania załączników z wiadomości e-mail — przewodnik po języku C# z użyciem Aspose.Email dla platformy .NET
 
@@ -122,11 +115,3 @@ Aspose.Email obsługuje .NET Framework i .NET Core.
 ### Gdzie mogę znaleźć więcej informacji na temat Aspose.Email?
 
 Aby uzyskać szczegółową dokumentację i przykłady, zapoznaj się z [Dokumentacja Aspose.Email](https://reference.aspose.com/email/net/).
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

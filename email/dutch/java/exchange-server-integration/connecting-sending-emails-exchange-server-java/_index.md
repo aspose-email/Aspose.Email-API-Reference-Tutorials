@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Verbinding maken en e-mails verzenden via Exchange Server met behulp van Java met Aspose.Email
 
 In de huidige, onderling verbonden wereld is het efficiënt beheren van e-mailworkflows cruciaal voor bedrijven van elke omvang. Of het nu gaat om het versturen van nieuwsbrieven, het verwerken van klantvragen of interne communicatie, e-mails spelen een cruciale rol in de communicatie binnen de organisatie. Het opzetten van een geautomatiseerd e-mailsysteem dat naadloos integreert met uw bestaande infrastructuur kan echter een uitdaging zijn. Deze tutorial begeleidt u bij het verbinden met en verzenden van e-mails via Exchange Server met Aspose.Email voor Java.
@@ -184,11 +179,3 @@ Ontdek de verdere functionaliteiten van Aspose.Email, zoals het ontvangen van e-
 - [Documentatie](https://reference.aspose.com/email/java/)
 - [Download Aspose.E-mail](https://releases.aspose.com/email/java/)
 - [Koop een licentie](https://purchase.aspose.com/temporary-license/)
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

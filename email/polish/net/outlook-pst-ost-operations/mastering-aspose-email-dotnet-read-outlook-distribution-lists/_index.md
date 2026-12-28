@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak czytać listy dystrybucyjne programu Outlook za pomocą Aspose.Email dla .NET: kompletny przewodnik
 
 dynamicznym krajobrazie zarządzania pocztą e-mail i automatyzacji skuteczne zarządzanie listami dystrybucyjnymi w programie Microsoft Outlook, szczególnie z plików PST, może być trudne. Niezależnie od tego, czy jesteś programistą korporacyjnym, czy początkującym w rozwoju .NET, opanowanie tego zadania jest niezbędne do płynnych przepływów pracy w komunikacji. Ten kompleksowy przewodnik przeprowadzi Cię przez czytanie list dystrybucyjnych z plików PST przy użyciu Aspose.Email dla .NET w sposób efektywny.
@@ -58,11 +53,3 @@ Po zainstalowaniu Aspose.Email zainicjowanie go w projekcie jest proste. Zacznij
    - Zdefiniuj katalogi wejściowe i wyjściowe, upewniając się, że istnieją:
      ```csharp
      string dataDir = Path.Combine("YOUR_DOCUMENT_DIRECTORY
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

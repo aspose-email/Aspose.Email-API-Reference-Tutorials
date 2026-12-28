@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # كيفية إنشاء بريد إلكتروني باستخدام Aspose.Email لـ .NET: دليل خطوة بخطوة
 
 ## مقدمة
@@ -174,11 +169,3 @@ message.Save(outputDir + "/CreateNewEmail_out.mhtml", Aspose.Email.SaveOptions.D
 - [منتدى الدعم](https://forum.aspose.com/c/email/10)
 
 ابدأ في إنشاء حلول إدارة البريد الإلكتروني الخاصة بك اليوم مع Aspose.Email لـ .NET!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}

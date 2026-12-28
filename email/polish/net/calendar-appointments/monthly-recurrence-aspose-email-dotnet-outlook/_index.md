@@ -6,11 +6,6 @@
 "weight": 1
 ---
 
-{{< blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/pf/main-container >}}
-
-{{< blocks/products/pf/tutorial-page-section >}}
 # Jak skonfigurować miesięczne wzorce powtarzania zadań w programie Outlook przy użyciu Aspose.Email .NET
 
 ## Wstęp
@@ -193,11 +188,3 @@ Poznaj dodatkowe funkcje Aspose.Email lub poeksperymentuj z różnymi regułami 
 - **Forum wsparcia:** [Dołącz do społeczności, aby uzyskać pomoc i wskazówki](https://forum.aspose.com/c/email/10)
 
 Ten samouczek zapewnia solidne podstawy do implementacji miesięcznych wzorców powtarzania w zadaniach programu Outlook przy użyciu Aspose.Email .NET. Zanurz się głębiej w dokumentację, aby odkryć więcej funkcji i ulepszyć możliwości planowania swojej aplikacji!
-
-{{< /blocks/products/pf/tutorial-page-section >}}
-
-{{< /blocks/products/pf/main-container >}}
-
-{{< /blocks/products/pf/main-wrap-class >}}
-
-{{< blocks/products/products-backtop-button >}}
