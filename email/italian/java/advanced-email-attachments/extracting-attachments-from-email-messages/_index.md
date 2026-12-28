@@ -1,33 +1,33 @@
 ---
-date: 2026-10-23
-description: Scopri come salvare gli allegati email utilizzando Aspose Email for Java.
-  Questa guida passo passo mostra come estrarre i file da messaggi MSG o EML e salvarli
-  in una cartella.
+date: 2026-12-28
+description: Scopri come salvare gli allegati utilizzando Aspose Email for Java. Questa
+  guida passo‑passo mostra come estrarre file da messaggi MSG o EML e salvarli in
+  una cartella.
+images:
+- /java/advanced-email-attachments/extracting-attachments-from-email-messages/og-image.png
 keywords:
-- save email attachments
+- how to save attachments
 - how to extract attachments
+- save attachments to folder
 - extract attachments to folder
-- extract msg attachments
 - read msg file java
-lastmod: 2026-10-23
-linktitle: Estrazione degli allegati dai messaggi email in Aspose.Email
-og_description: Scopri come salvare gli allegati email con Aspose Email for Java.
-  Questa guida ti accompagna nell'estrazione dei file da messaggi MSG o EML e nel
-  salvataggio in una cartella.
+lastmod: 2026-12-28
+linktitle: Estrazione di allegati dai messaggi email in Aspose.Email
+og_description: Scopri come salvare gli allegati con Aspose Email for Java. Questa
+  guida ti accompagna nell'estrazione di file da messaggi MSG o EML e nel salvataggio
+  in una cartella con poche righe di codice.
 og_image_alt: 'Developer guide: save email attachments with Aspose Email for Java'
-og_title: Come salvare gli allegati email con Aspose Email for Java
+og_title: Come salvare gli allegati con Aspose Email for Java
 schemas:
 - author: Aspose
-  dateModified: '2026-10-23'
-  description: Learn how to save email attachments using Aspose Email for Java. This
-    step‑by‑step guide shows extracting files from MSG or EML messages and storing
-    them to a folder.
-  headline: How to save email attachments with Aspose Email for Java
+  dateModified: '2026-12-28'
+  description: Learn how to save attachments using Aspose Email for Java. This step‑by‑step
+    guide shows extracting files from MSG or EML messages and storing them to a folder.
+  headline: How to save attachments with Aspose Email for Java
   type: TechArticle
-- description: Learn how to save email attachments using Aspose Email for Java. This
-    step‑by‑step guide shows extracting files from MSG or EML messages and storing
-    them to a folder.
-  name: How to save email attachments with Aspose Email for Java
+- description: Learn how to save attachments using Aspose Email for Java. This step‑by‑step
+    guide shows extracting files from MSG or EML messages and storing them to a folder.
+  name: How to save attachments with Aspose Email for Java
   steps:
   - name: create a Java project
     text: Start a new Maven, Gradle, or plain IDE project. No special configuration
@@ -69,7 +69,7 @@ tags:
 - Java email processing
 - msg extraction
 - save attachments
-title: Come salvare gli allegati email con Aspose Email for Java
+title: Come salvare gli allegati con Aspose Email for Java
 url: /it/java/advanced-email-attachments/extracting-attachments-from-email-messages/
 weight: 13
 ---
@@ -78,45 +78,89 @@ weight: 13
 {{< blocks/products/pf/main-container >}}
 {{< blocks/products/pf/tutorial-page-section >}}
 
-# Come salvare gli allegati email con Aspose Email per Java
+# Come salvare gli allegati con Aspose Email per Java
 
-Quando hai bisogno di **salvare gli allegati email** da file MSG o EML, Aspose Email per Java rende il compito indolore. In questo **tutorial di Aspose Email** ti guideremo attraverso tutto ciò che devi sapere per **estrarre e salvare gli allegati email** da un file MSG o EML, passo dopo passo. Alla fine della guida avrai un programma Java pronto all'uso che estrae ogni allegato da un messaggio e lo salva su disco.
+Quando hai bisogno di **salvare gli allegati email** da file MSG o EML, questa guida mostra **come salvare gli allegati** usando Aspose Email per Java, rendendo il compito indolore. Alla fine del tutorial avrai un programma Java pronto‑da‑eseguire che estrae ogni allegato da un messaggio e lo salva in una cartella a tua scelta.
 
 ## Risposte rapide
-- **Quale libreria mi serve?** Aspose Email per Java (download dal sito ufficiale).  
-- **Quali formati di file sono supportati?** MSG, EML, MIME e oltre 30 formati aggiuntivi.  
-- **È necessaria una licenza per lo sviluppo?** Una versione di prova gratuita è sufficiente per i test; è richiesta una licenza commerciale per la produzione.  
-- **Quante righe di codice?** Meno di 20 righe per salvare tutti gli allegati.  
-- **Posso eseguirlo su qualsiasi OS?** Sì – Java è cross‑platform, quindi il codice funziona su Windows, Linux e macOS.
+- **Quale libreria mi serve?** Aspose Email for Java (download from the official site).  
+- **Quali formati di file sono supportati?** MSG, EML, MIME, and more than 30 additional formats.  
+- **Ho bisogno di una licenza per lo sviluppo?** A free trial works for testing; a commercial license is required for production.  
+- **Quante righe di codice?** Less than 20 lines to save all attachments.  
+- **Posso eseguirlo su qualsiasi OS?** Yes – Java is cross‑platform, so the code works on Windows, Linux, and macOS.
 
 ## Cos'è “estrarre gli allegati email”?
-Estrarre gli allegati email significa leggere un file email, individuare ogni file allegato (PDF, immagine, documento, ecc.) e scrivere quei file in una cartella sul tuo computer o server. Questo è utile per l'archiviazione, l'analisi dei dati o per alimentare gli allegati in flussi di lavoro successivi.
+Estrarre gli allegati email significa leggere un file di posta elettronica, individuare ogni file allegato (PDF, immagine, documento, ecc.) e scrivere quei file in una cartella sul tuo computer o server. Questo è utile per l'archiviazione, l'analisi dei dati o per inserire gli allegati in flussi di lavoro successivi.
 
-## Perché usare Aspose Email per Java per salvare gli allegati email?
-Aspose Email supporta **oltre 50 formati di input e output** — inclusi MSG, EML e MIME grezzo — e può elaborare messaggi di centinaia di pagine senza caricare l'intero file in memoria. La libreria è pure Java, non richiede **dipendenze native esterne**, e carica messaggi di grandi dimensioni fino a 500 MB in meno di due secondi su hardware standard, rendendola una scelta ad alte prestazioni per l'estrazione su scala aziendale.
+## Come salvare gli allegati dai messaggi email?
+La classe `MailMessage` rappresenta un messaggio email caricato in memoria. Carica l'email con `MailMessage.load`, ottieni i suoi allegati tramite `message.getAttachments()` e chiama il metodo `save` di ciascun allegato passando la cartella di destinazione. Questo schema a tre passaggi funziona per file MSG, EML e MIME grezzi e garantisce che tutti i file vengano scritti correttamente.
 
 ## Come estrarre gli allegati da file msg
-Di seguito troverai una guida concisa, passo passo, che copre tutto, dall'impostazione del progetto al salvataggio di ogni allegato su disco.
+La classe `MailMessage` è la classe principale di Aspose.Email che rappresenta un singolo messaggio email in memoria.  
+La classe `Attachment` è l'oggetto di livello superiore di Aspose Email che modella ogni file allegato. Dopo aver caricato il messaggio, basta iterare sulla collezione di allegati e salvare ogni file.
 
-### Risposta diretta
-La classe `MailMessage` è la classe principale in Aspose.Email che modella un'email e consente il caricamento da formati MSG, EML o MIME.  
-La classe `Attachment` rappresenta un file allegato all'email e fornisce metodi per accedere al suo contenuto e salvarlo su disco.  
+> **Suggerimento professionale:** Usa `message.getAttachments().size()` per verificare che il messaggio contenga effettivamente allegati prima di entrare nel ciclo.
 
-Per estrarre gli allegati da file MSG, carica il messaggio con `MailMessage.load`, recupera la collezione di allegati tramite `message.getAttachments()` e itera su ogni oggetto `Attachment`, chiamando il suo metodo `save` con la cartella di destinazione desiderata. Questo approccio semplice in tre passaggi gestisce efficacemente qualsiasi numero di allegati.
+## Come salvare gli allegati in una cartella?
+Specifica un percorso di directory scrivibile e passalo al metodo `save` di ogni oggetto `Attachment`. La libreria crea il file con il nome originale, preservando estensioni e tipi di contenuto, quindi non sono necessari passaggi di conversione aggiuntivi. Questo approccio funziona per qualsiasi numero di allegati e mantiene i loro metadati originali.
 
-### Prerequisiti
+## Prerequisiti
 1. **Ambiente di sviluppo Java** – JDK 8 o superiore installato.  
-2. **Aspose Email per Java** – Scarica la libreria da [download Aspose Email for Java](https://releases.aspose.com/email/java/) e aggiungila al tuo progetto.  
+2. **Aspose Email for Java** – Scarica la libreria da [download Aspose Email for Java](https://releases.aspose.com/email/java/) e aggiungila al tuo progetto.  
 3. **Messaggio email** – Un file MSG o EML che contiene uno o più allegati.
 
-### Passo 1: creare un progetto Java
+## Passo 1: crea un progetto Java
 Avvia un nuovo progetto Maven, Gradle o un semplice progetto IDE. Non è necessaria alcuna configurazione speciale oltre a una struttura di progetto Java standard.
 
-### Passo 2: aggiungere la libreria Aspose Email
+## Passo 2: aggiungi la libreria Aspose Email
 Posiziona il JAR scaricato nel classpath del tuo progetto. Se usi Maven, aggiungi la dipendenza come mostrato nella documentazione ufficiale (lo stesso JAR è referenziato dal link sopra).
 
-### Passo 3: scrivere il codice di estrazione
-La classe `MailMessage` è l'oggetto di livello superiore di Aspose Email che rappresenta un singolo file email in memoria. La classe `Attachment` modella ogni file allegato. Dopo aver caricato il messaggio, basta iterare sulla collezione di allegati e salvare ogni file.
+## Passo 3: scrivi il codice di estrazione
+`MailMessage` è la classe principale di Aspose.Email che rappresenta un singolo messaggio email in memoria.  
+`Attachment` modella ogni file allegato e fornisce un metodo `save` per scrivere il contenuto su disco. Dopo aver caricato il messaggio, itera su `message.getAttachments()` e chiama `attachment.save(outputFolder)` per ogni elemento.
+
+## Passo 4: compila ed esegui
+Esegui il programma dal tuo IDE o dalla riga di comando. Se tutto è configurato correttamente, gli allegati appariranno nella cartella specificata.
+
+## Problemi comuni e risoluzione
+
+| Issue | Reason | Solution |
+|-------|--------|----------|
+| **Nessun allegato è stato salvato** | Percorso file errato o il messaggio non contiene allegati | Verifica il percorso del messaggio e controlla `message.getAttachments().size()` prima del ciclo. |
+| **Accesso negato durante il salvataggio** | Permessi della cartella di destinazione | Scegli una cartella in cui il processo Java abbia permessi di scrittura, oppure esegui il programma con privilegi elevati. |
+| **Formato file non supportato** | Utilizzo di una versione più vecchia di Aspose Email | Aggiorna all'ultima versione di Aspose Email per Java. |
+
+## Domande frequenti
+
+**Q: Come posso scaricare Aspose Email per Java?**  
+A: Puoi scaricare Aspose Email per Java dal sito web all'indirizzo [download Aspose Email for Java](https://releases.aspose.com/email/java/).
+
+**Q: Posso usare Aspose Email per Java nei miei progetti commerciali?**  
+A: Sì, Aspose Email per Java può essere usato sia in progetti personali che commerciali. Controlla i dettagli della licenza sul sito web per maggiori informazioni.
+
+**Q: È disponibile della documentazione per Aspose Email per Java?**  
+A: Certamente! Puoi trovare la documentazione per Aspose Email per Java su [Aspose Email for Java documentation](https://reference.aspose.com/email/java/).
+
+**Q: Quali formati email supporta Aspose Email per Java?**  
+A: Aspose Email per Java supporta vari formati email, inclusi MSG, EML e altri. Consulta la documentazione per un elenco completo dei formati supportati.
+
+**Q: Dove posso ottenere supporto per Aspose Email per Java?**  
+A: Per qualsiasi assistenza tecnica o richiesta, puoi contattare il team di supporto di Aspose attraverso i loro canali di supporto.
+
+## Conclusione
+Salvare gli allegati email è un compito comune nelle applicazioni di elaborazione della posta, e con Aspose Email per Java puoi farlo con poche righe di codice. Che tu abbia bisogno di **salvare gli allegati da file MSG** o di automatizzare l'estrazione di massa su migliaia di messaggi, la libreria offre una soluzione affidabile e multipiattaforma. Integra questo snippet nei tuoi progetti Java esistenti e inizia a gestire gli allegati oggi.
+
+---
+
+**Ultimo aggiornamento:** 2026-12-28  
+**Testato con:** Aspose.Email for Java 24.11 (ultima versione al momento della scrittura)  
+**Autore:** Aspose
+
+## Tutorial correlati
+
+- [Estrarre gli allegati email Java con Aspose.Email – Guida completa](/email/java/attachments-handling/)
+- [Estrarre gli allegati inline da file Msg Java Aspose Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
+- [Parsing avanzato degli allegati Msg con Aspose Email Java](/email/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/)
 
 ```java
 import com.aspose.email.MailMessage;
@@ -135,51 +179,6 @@ public class ExtractAttachments {
     }
 }
 ```
-
-> **Consiglio:** Usa `message.getAttachments().size()` per verificare che il messaggio contenga effettivamente allegati prima di entrare nel ciclo.
-
-### Passo 4: compilare ed eseguire
-Esegui il programma dal tuo IDE o dalla riga di comando. Se tutto è configurato correttamente, gli allegati appariranno nella cartella specificata.
-
-## Problemi comuni e risoluzione
-
-| Problema | Motivo | Soluzione |
-|----------|--------|-----------|
-| **Nessun allegato salvato** | Percorso file errato o il messaggio non contiene allegati | Verifica il percorso del messaggio e controlla `message.getAttachments().size()` prima del ciclo. |
-| **Accesso negato durante il salvataggio** | Permessi della cartella di destinazione | Scegli una cartella in cui il processo Java abbia permessi di scrittura, oppure esegui il programma con privilegi elevati. |
-| **Formato file non supportato** | Uso di una versione più vecchia di Aspose Email | Aggiorna all'ultima versione di Aspose Email per Java. |
-
-## Domande frequenti
-
-**D: Come posso scaricare Aspose Email per Java?**  
-**R:** Puoi scaricare Aspose Email per Java dal sito web all'indirizzo [download Aspose Email for Java](https://releases.aspose.com/email/java/).
-
-**D: Posso usare Aspose Email per Java nei miei progetti commerciali?**  
-**R:** Sì, Aspose Email per Java può essere usato sia in progetti personali che commerciali. Controlla i dettagli della licenza sul sito web per maggiori informazioni.
-
-**D: È disponibile della documentazione per Aspose Email per Java?**  
-**R:** Certamente! Puoi trovare la documentazione per Aspose Email per Java su [Aspose Email for Java documentation](https://reference.aspose.com/email/java/).
-
-**D: Quali formati email supporta Aspose Email per Java?**  
-**R:** Aspose Email per Java supporta vari formati email, inclusi MSG, EML e altri. Consulta la documentazione per un elenco completo dei formati supportati.
-
-**D: Dove posso ottenere supporto per Aspose Email per Java?**  
-**R:** Per qualsiasi assistenza tecnica o richieste, puoi contattare il team di supporto di Aspose attraverso i loro canali di supporto.
-
-## Conclusione
-Salvare gli allegati email è un compito comune nelle applicazioni di elaborazione delle email, e con Aspose Email per Java puoi farlo in poche righe di codice. Che tu abbia bisogno di **salvare gli allegati email da file MSG** o di automatizzare l'estrazione di massa su migliaia di messaggi, la libreria fornisce una soluzione affidabile e cross‑platform. Integra questo snippet nei tuoi progetti Java esistenti e inizia a gestire gli allegati oggi.
-
----
-
-**Ultimo aggiornamento:** 2026-10-23  
-**Testato con:** Aspose.Email for Java 24.11 (latest at time of writing)  
-**Autore:** Aspose
-
-## Tutorial correlati
-
-- [Estrarre gli allegati email Java con Aspose.Email – Guida completa](/email/java/attachments-handling/)
-- [Estrarre gli allegati inline da file Msg Java Aspose Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
-- [Aspose Email Java Master Analisi degli allegati Msg](/email/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/)
 
 {{< /blocks/products/pf/tutorial-page-section >}}
 
