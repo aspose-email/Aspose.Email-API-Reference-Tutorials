@@ -182,7 +182,7 @@ Aspose.Email for .NET 提供多种应用程序：
 ## 常见问题解答部分
 
 **如何安装 Aspose.Email for .NET？**  
-使用 Visual Studio 中的 NuGet 包管理器或 .NET CLI 命令 `dotnet add package Aspose。Email`.
+使用 Visual Studio 中的 NuGet 包管理器或 .NET CLI 命令 `dotnet add package Aspose.Email`.
 
 **我可以将电子邮件保存为 EML 以外的格式吗？**  
 是的，Aspose.Email 支持 MSG 和 MHTML 等。

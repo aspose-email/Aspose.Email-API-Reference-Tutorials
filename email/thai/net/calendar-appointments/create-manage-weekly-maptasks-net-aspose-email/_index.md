@@ -178,7 +178,7 @@ task.Save(dataDir + "/SetWeeklyEndAfterDateMultipleDaysRecurrence_out.msg", Task
 ## คำถามที่พบบ่อย
 
 **ถาม: ฉันจะติดตั้ง Aspose.Email สำหรับ .NET ได้อย่างไร**
-A: คุณสามารถติดตั้งได้ผ่าน NuGet Package Manager โดยใช้คำสั่ง `Install-Package Aspose-Email`.
+A: คุณสามารถติดตั้งได้ผ่าน NuGet Package Manager โดยใช้คำสั่ง `Install-Package Aspose.Email`.
 
 **ถาม: MapiTask คืออะไร?**
 A: MapiTask แสดงงาน Outlook ที่มีคุณสมบัติเช่น เรื่อง วันครบกำหนด และรูปแบบการเกิดซ้ำ

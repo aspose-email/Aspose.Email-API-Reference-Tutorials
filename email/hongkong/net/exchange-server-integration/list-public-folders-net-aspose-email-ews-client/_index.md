@@ -43,8 +43,8 @@
 
 ### 安裝說明
 透過以下方式將 Aspose.Email 加入您的專案：
-- **.NET CLI**： `dotnet add package Aspose。Email`.
-- **套件管理器控制台** 在 Visual Studio 中： `Install-Package Aspose。Email`.
+- **.NET CLI**： `dotnet add package Aspose.Email`.
+- **套件管理器控制台** 在 Visual Studio 中： `Install-Package Aspose.Email`.
 - **NuGet 套件管理器 UI**：搜尋“Aspose.Email”並安裝。
 
 ### 許可證獲取

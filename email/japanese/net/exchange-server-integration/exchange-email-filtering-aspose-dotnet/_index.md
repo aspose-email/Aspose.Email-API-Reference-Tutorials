@@ -146,7 +146,7 @@ Aspose.Email for .NET は、さまざまなシナリオで電子メールを管�
 ## FAQセクション
 
 **1. Aspose.Email for .NET をインストールするにはどうすればよいですか?**  
-.NET CLIコマンドを使用する `dotnet add package Aspose.Email`、またはパッケージマネージャーから `Install-Package Aspose。Email`.
+.NET CLIコマンドを使用する `dotnet add package Aspose.Email`、またはパッケージマネージャーから `Install-Package Aspose.Email`.
 
 **2. 大文字と小文字を区別する電子メール フィルタリングとは何ですか?**  
 件名または本文の大文字/小文字が検索条件と完全に一致するメールを検索することを意味します。

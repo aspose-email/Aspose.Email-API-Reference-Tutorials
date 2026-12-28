@@ -182,7 +182,7 @@ Aspose.Email สำหรับ .NET นำเสนอแอปพลิเค�
 ## ส่วนคำถามที่พบบ่อย
 
 1. **ฉันจะติดตั้ง Aspose.Email สำหรับ .NET ได้อย่างไร?**
-   - ใช้ตัวจัดการแพ็คเกจ NuGet ใน Visual Studio หรือคำสั่ง .NET CLI `dotnet add package Aspose-Email`.
+   - ใช้ตัวจัดการแพ็คเกจ NuGet ใน Visual Studio หรือคำสั่ง .NET CLI `dotnet add package Aspose.Email`.
 
 2. **ฉันสามารถบันทึกอีเมล์ในรูปแบบอื่นนอกจาก EML ได้หรือไม่**
    - ใช่ Aspose.Email รองรับ MSG และ MHTML เป็นต้น

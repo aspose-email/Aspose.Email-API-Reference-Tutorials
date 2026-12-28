@@ -176,7 +176,7 @@ Aspose.Email for .NET を使用する場合に最適なパフォーマンスを�
 Aspose.Email for .NET は、電子メールの読み取り、書き込み、送信などの電子メール処理タスクを簡素化します。
 
 **2. プロジェクトに Aspose.Email for .NET をインストールするにはどうすればよいですか?**
-NuGetパッケージマネージャーを使用してインストールします。 `Install-Package Aspose。Email`.
+NuGetパッケージマネージャーを使用してインストールします。 `Install-Package Aspose.Email`.
 
 **3. ANSI プロパティと Unicode プロパティの両方にアクセスできますか?**
 はい、互換性を確保するためにプロパティの両方のバージョンを取得します。

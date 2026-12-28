@@ -91,7 +91,7 @@ foreach (Attachment attachment in attachments)
 
 ### 如何安裝 Aspose.Email for .NET 函式庫？
 
-您可以使用 NuGet 套件管理器安裝 Aspose.Email for .NET 程式庫。只需在套件管理器控制台中執行以下命令： `Install-Package Aspose。Email`.
+您可以使用 NuGet 套件管理器安裝 Aspose.Email for .NET 程式庫。只需在套件管理器控制台中執行以下命令： `Install-Package Aspose.Email`.
 
 ### 我可以透過程式區分內嵌附件和常規附件嗎？
 

@@ -182,7 +182,7 @@ Aspose.Email を使用する場合は、パフォーマンスを最適化する�
 ## FAQセクション
 
 **Aspose.Email for .NET をインストールするにはどうすればよいですか?**  
-Visual StudioのNuGetパッケージマネージャー、または.NET CLIコマンドを使用する `dotnet add package Aspose。Email`.
+Visual StudioのNuGetパッケージマネージャー、または.NET CLIコマンドを使用する `dotnet add package Aspose.Email`.
 
 **EML以外の形式でメールを保存できますか?**  
 はい、Aspose.Email は MSG や MHTML などをサポートしています。

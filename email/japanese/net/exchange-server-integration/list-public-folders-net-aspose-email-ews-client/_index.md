@@ -43,8 +43,8 @@ Exchange メールボックス管理を最適化する準備はできていま�
 
 ### インストール手順
 次の方法で Aspose.Email をプロジェクトに追加します。
-- **.NET CLI**： `dotnet add package Aspose。Email`.
-- **パッケージマネージャーコンソール** Visual Studioの場合: `Install-Package Aspose。Email`.
+- **.NET CLI**： `dotnet add package Aspose.Email`.
+- **パッケージマネージャーコンソール** Visual Studioの場合: `Install-Package Aspose.Email`.
 - **NuGet パッケージ マネージャー UI**：「Aspose.Email」を検索してインストールします。
 
 ### ライセンス取得

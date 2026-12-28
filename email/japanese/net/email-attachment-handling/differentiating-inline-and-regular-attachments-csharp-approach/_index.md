@@ -91,7 +91,7 @@ foreach (Attachment attachment in attachments)
 
 ### Aspose.Email for .NET ライブラリをインストールするにはどうすればよいですか?
 
-Aspose.Email for .NETライブラリは、NuGetパッケージマネージャーを使用してインストールできます。パッケージマネージャーコンソールで以下のコマンドを実行するだけです。 `Install-Package Aspose。Email`.
+Aspose.Email for .NETライブラリは、NuGetパッケージマネージャーを使用してインストールできます。パッケージマネージャーコンソールで以下のコマンドを実行するだけです。 `Install-Package Aspose.Email`.
 
 ### インライン添付ファイルと通常の添付ファイルをプログラムで区別できますか?
 

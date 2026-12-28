@@ -176,7 +176,7 @@ namespace EmailFeatures
 Aspose.Email for .NET 簡化了電子郵件處理任務，例如閱讀、撰寫和發送電子郵件。
 
 **2. 如何在我的專案中安裝 Aspose.Email for .NET？**
-使用 NuGet 套件管理器安裝 `Install-Package Aspose。Email`.
+使用 NuGet 套件管理器安裝 `Install-Package Aspose.Email`.
 
 **3.我可以同時存取 ANSI 和 Unicode 屬性嗎？**
 是的，檢索屬性的兩個版本以確保相容性。

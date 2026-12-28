@@ -146,7 +146,7 @@ Aspose.Email สำหรับ .NET นำเสนอโซลูชันท�
 ## ส่วนคำถามที่พบบ่อย
 
 **1. ฉันจะติดตั้ง Aspose.Email สำหรับ .NET ได้อย่างไร**
-- ใช้คำสั่ง .NET CLI `dotnet add package Aspose.Email`หรือผ่าน Package Manager ด้วย `Install-Package Aspose-Email`.
+- ใช้คำสั่ง .NET CLI `dotnet add package Aspose.Email`หรือผ่าน Package Manager ด้วย `Install-Package Aspose.Email`.
 
 **2. การกรองอีเมล์แบบแยกแยะตัวพิมพ์ใหญ่-เล็กคืออะไร**
 - หมายถึงการค้นหาอีเมลที่มีการใช้ตัวพิมพ์ใหญ่ในหัวเรื่องหรือเนื้อหาที่ตรงกับเกณฑ์การค้นหา

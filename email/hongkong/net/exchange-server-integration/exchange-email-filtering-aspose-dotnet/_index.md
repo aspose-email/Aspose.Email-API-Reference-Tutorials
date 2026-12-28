@@ -146,7 +146,7 @@ Aspose.Email for .NET 為各種場景下的電子郵件管理提供了強大的�
 ## 常見問題部分
 
 **1.如何安裝 Aspose.Email for .NET？**  
-使用 .NET CLI 指令 `dotnet add package Aspose.Email`或透過套件管理器 `Install-Package Aspose。Email`.
+使用 .NET CLI 指令 `dotnet add package Aspose.Email`或透過套件管理器 `Install-Package Aspose.Email`.
 
 **2. 什麼是區分大小寫的電子郵件過濾？**  
 指搜尋主題或內容中大小寫完全符合搜尋條件的電子郵件。

@@ -178,7 +178,7 @@ Aspose.Email の機能をさらに詳しく調べたり、より複雑なシナ�
 ## よくある質問
 
 **Q: Aspose.Email for .NET をインストールするにはどうすればよいですか?**
-A: NuGetパッケージマネージャーから次のコマンドを使ってインストールできます。 `Install-Package Aspose。Email`.
+A: NuGetパッケージマネージャーから次のコマンドを使ってインストールできます。 `Install-Package Aspose.Email`.
 
 **Q: MapiTask とは何ですか?**
 A: MapiTask は、件名、期日、定期的なパターンなどのプロパティを持つ Outlook タスクを表します。
