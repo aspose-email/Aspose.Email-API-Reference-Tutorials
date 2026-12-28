@@ -141,7 +141,7 @@ R : Oui, vous pouvez commencer par un essai gratuit. Pour un accès illimité sa
 R : Assurez-vous que les informations d’identification et l’URI du serveur sont correctes. Vérifiez la connectivité réseau et les paramètres d’Exchange Server.
 
 **Q : Aspose.Email peut-il fonctionner avec d’autres serveurs de messagerie ?**
-: Oui, il prend en charge divers protocoles tels que IMAP, POP3, ainsi que Microsoft Exchange Web Services (EWS).
+Oui, il prend en charge divers protocoles tels que IMAP, POP3, ainsi que Microsoft Exchange Web Services (EWS).
 
 **Q : Que faire si je rencontre des problèmes de performances ?**
 A : Optimisez en traitant les e-mails par lots et en gérant efficacement les ressources. Consultez les pratiques de gestion de la mémoire .NET.

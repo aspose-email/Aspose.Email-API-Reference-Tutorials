@@ -180,7 +180,7 @@ Les prochaines étapes incluent l’expérimentation d’autres fonctionnalités
 A : Vérifiez les chemins d'accès aux fichiers, vérifiez que la licence est correcte et validez que le `MhtSaveOptions` les paramètres répondent à vos besoins.
 
 **Q : Puis-je utiliser Aspose.Email sans licence ?**
-: Oui, vous pouvez l'utiliser avec une licence d'essai gratuite, qui permet d'accéder temporairement à toutes les fonctionnalités.
+Oui, vous pouvez l'utiliser avec une licence d'essai gratuite, qui permet d'accéder temporairement à toutes les fonctionnalités.
 
 **Q : Que se passe-t-il si ma conversion par e-mail échoue ?**
 A : Vérifiez les erreurs dans les chemins d’accès aux fichiers ou les problèmes de licence. Consultez le `MhtSaveOptions` paramètres également.

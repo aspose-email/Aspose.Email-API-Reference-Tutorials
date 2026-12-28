@@ -146,7 +146,7 @@ R : Oui, mais assurez-vous que la mémoire et la bande passante de votre serveur
 A : Surveillez attentivement l'utilisation de la mémoire. Utilisez les options de réglage du ramasse-miettes Java pour optimiser la gestion des ressources lors du traitement de volumes importants d'e-mails.
 
 **Q : Existe-t-il des protocoles de cryptage alternatifs pris en charge par Aspose.Email ?**
-: Outre TLS, vous pouvez configurer le client pour SSL ou des paramètres de cryptage personnalisés selon vos besoins.
+Outre TLS, vous pouvez configurer le client pour SSL ou des paramètres de cryptage personnalisés selon vos besoins.
 ## Ressources
 - **Documentation:** [Documentation par e-mail Aspose](https://reference.aspose.com/email/java/)
 - **Télécharger:** [Communiqués de presse d'Aspose](https://releases.aspose.com/email/java/)

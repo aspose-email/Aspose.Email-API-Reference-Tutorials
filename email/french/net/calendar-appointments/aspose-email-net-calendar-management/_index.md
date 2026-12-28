@@ -173,7 +173,7 @@ R : EWS est une API Web qui vous permet d’interagir par programmation avec le
 R : Assurez-vous que vos identifiants sont corrects et que vous disposez des autorisations nécessaires. Vérifiez également la connectivité réseau et les paramètres du pare-feu.
 
 **Q : Puis-je déléguer l’accès au calendrier à plusieurs utilisateurs à la fois ?**
-: Oui, vous pouvez parcourir une liste d’utilisateurs et appliquer le processus de délégation à chacun d’eux à tour de rôle.
+Oui, vous pouvez parcourir une liste d’utilisateurs et appliquer le processus de délégation à chacun d’eux à tour de rôle.
 
 **Q : Quels formats Aspose.Email prend-il en charge pour les messages électroniques ?**
 R : Il prend en charge différents formats, notamment EML, MSG et PST. Pour les invitations de calendrier, les formats MAPI et TNEF sont couramment utilisés.

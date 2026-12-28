@@ -157,7 +157,7 @@ Les prochaines étapes incluent l’expérimentation de différents types de req
 
 ## Section FAQ
 **Q : Puis-je utiliser Aspose.Email gratuitement ?**
-: Oui, vous pouvez commencer par un essai gratuit et demander une licence temporaire pour un accès complet aux fonctionnalités pendant le développement.
+Oui, vous pouvez commencer par un essai gratuit et demander une licence temporaire pour un accès complet aux fonctionnalités pendant le développement.
 
 **Q : Quels sont les encodages pris en charge dans les requêtes IMAP ?**
 R : Aspose.Email prend en charge divers encodages, notamment UTF-8, pour gérer efficacement les caractères internationaux.

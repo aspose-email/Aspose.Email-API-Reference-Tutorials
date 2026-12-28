@@ -175,7 +175,7 @@ R : Aspose.Email est principalement une bibliothèque .NET, mais elle fournit �
 R : Assurez-vous que votre environnement de développement prend en charge les applications .NET. Aucune autre limitation spécifique au système d'exploitation n'est applicable.
 
 **Q : Existe-t-il une limite à la taille des fichiers PST que je peux créer ?**
-: Bien que techniquement volumineux, il est conseillé de conserver des tailles de fichiers PST individuelles gérables (par exemple, inférieures à 50 Go) pour des raisons de performances.
+Bien que techniquement volumineux, il est conseillé de conserver des tailles de fichiers PST individuelles gérables (par exemple, inférieures à 50 Go) pour des raisons de performances.
 
 **Q : Aspose.Email peut-il s'intégrer à d'autres clients de messagerie ?**
 R : Oui, Aspose.Email prend en charge différents formats et peut fonctionner avec des clients de messagerie populaires comme Outlook.

@@ -138,7 +138,7 @@ Prêt à implémenter cette solution dans vos projets ? Essayez dès aujourd'hu
 ## Section FAQ
 
 **Q : Qu'est-ce qu'Aspose.Email pour .NET ?**
-: Il s’agit d’une bibliothèque qui simplifie le traitement des e-mails, y compris l’intégration avec Microsoft Exchange Server via EWS.
+Il s’agit d’une bibliothèque qui simplifie le traitement des e-mails, y compris l’intégration avec Microsoft Exchange Server via EWS.
 
 **Q : Comment gérer les erreurs d’authentification lors de l’utilisation d’EWS ?**
 R : Vérifiez vos identifiants et assurez-vous que vos utilisateurs disposent des autorisations nécessaires pour accéder au serveur. Vérifiez également la connectivité réseau.

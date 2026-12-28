@@ -157,7 +157,7 @@ R : Il s’agit d’une bibliothèque conçue pour simplifier les tâches de ges
 A : Utilisez le `SmtpClient` classe et configurez-le avec les détails de votre serveur de messagerie.
 
 **Q : Puis-je envoyer des e-mails de manière asynchrone ?**
-: Oui, Aspose.Email prend en charge l’envoi d’e-mails asynchrones pour de meilleures performances.
+Oui, Aspose.Email prend en charge l’envoi d’e-mails asynchrones pour de meilleures performances.
 
 **Q : Que se passe-t-il si mes informations d’identification SMTP sont incorrectes ?**
 R : L’application va générer une exception, qui doit être gérée de manière appropriée.

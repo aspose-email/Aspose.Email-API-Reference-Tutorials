@@ -154,7 +154,7 @@ Prêt à aller plus loin ? Essayez d'implémenter cette solution dans vos proje
 ## Section FAQ
 
 **Q1: Qu'est-ce qu'Aspose.Email pour Java ?**  
-: C'est une bibliothèque qui fournit des outils pour la manipulation des e-mails, y compris la gestion des fichiers PST.
+C'est une bibliothèque qui fournit des outils pour la manipulation des e-mails, y compris la gestion des fichiers PST.
 
 **Q2: Comment obtenir une licence pour Aspose.Email ?**  
 Vous pouvez obtenir un essai gratuit ou acheter une licence complète auprès du [Site Web d'Aspose](https://purchase.aspose.com/buy).

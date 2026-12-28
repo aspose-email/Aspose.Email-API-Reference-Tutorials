@@ -129,7 +129,7 @@ Prêt à appliquer ces techniques à votre projet ? Essayez-les dès aujourd'hu
 
 ## Section FAQ
 **Q : Quel est le principal avantage de la modification de la classe de conteneur d’un dossier dans les fichiers PST Outlook ?**
-: Il permet une gestion et une catégorisation personnalisées des e-mails, utiles pour des applications spécifiques ou des exigences de conformité.
+Il permet une gestion et une catégorisation personnalisées des e-mails, utiles pour des applications spécifiques ou des exigences de conformité.
 
 **Q : Puis-je modifier la classe de conteneur de plusieurs dossiers à la fois ?**
 R : Oui, parcourez les sous-dossiers et appliquez les modifications à chacun d’eux à l’aide d’une boucle dans votre code C#.

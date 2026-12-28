@@ -122,7 +122,7 @@ Découvrez d'autres fonctionnalités d'Aspose.Email en consultant le [documentat
 
 ## Section FAQ
 **Q : Puis-je créer plusieurs listes de distribution dans un seul fichier PST ?**
-: Oui, vous pouvez ajouter autant de listes de distribution que nécessaire dans un seul fichier PST.
+Oui, vous pouvez ajouter autant de listes de distribution que nécessaire dans un seul fichier PST.
 
 **Q : Aspose.Email est-il compatible avec toutes les versions de .NET ?**
 R : Il prend en charge divers frameworks .NET. Vérifiez le [section compatibilité](https://reference.aspose.com/email/net/) pour plus de détails.

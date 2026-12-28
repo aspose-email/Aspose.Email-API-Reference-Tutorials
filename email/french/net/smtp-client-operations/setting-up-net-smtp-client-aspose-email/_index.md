@@ -146,7 +146,7 @@ Les prochaines étapes pourraient inclure l’exploration de fonctionnalités pl
 
 ## Section FAQ
 **Q : Puis-je utiliser Aspose.Email sur n’importe quelle plateforme .NET ?**
-: Oui, il prend en charge divers environnements .NET, notamment .NET Framework, .NET Core et Xamarin.
+Oui, il prend en charge divers environnements .NET, notamment .NET Framework, .NET Core et Xamarin.
 
 **Q : Quelles sont les erreurs courantes lors de la configuration de SMTP ?**
 R : Les problèmes courants incluent des informations de serveur incorrectes ou des restrictions réseau. Assurez-vous que vos configurations correspondent à celles de votre fournisseur de messagerie.
