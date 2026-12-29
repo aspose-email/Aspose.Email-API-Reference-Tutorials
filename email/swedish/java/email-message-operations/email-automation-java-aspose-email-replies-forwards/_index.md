@@ -233,60 +233,35 @@ Prova att implementera dessa lösningar i dina projekt redan idag och upplev ök
 
 ## Vanliga frågor
 
-**Q: Does Aspose.Email support parsing MSG files larger than 200 MB?**  
-A: Yes, the library can parse MSG files up to 500 MB while keeping memory usage low.  
+**Stöder Aspose.Email parsning av MSG‑filer större än 200 MB?**  
+Ja, biblioteket kan parsna MSG‑filer upp till 500 MB samtidigt som minnesanvändningen hålls låg.
 
-**Q: Stöder Aspose.Email parsning av MSG‑filer större än 200 MB?**  
-A: Ja, biblioteket kan parsna MSG‑filer upp till 500 MB samtidigt som minnesanvändningen hålls låg.
+**Kan jag vidarebefordra ett e‑mail till flera mottagare i ett anrop?**  
+Absolut – `ForwardMessageBuilder.setForwardTo(List<String>)` accepterar en samling adresser.
 
-**Q: Can I forward an email to multiple recipients in one call?**  
-A: Absolutely – `ForwardMessageBuilder.setForwardTo(List<String>)` accepts a collection of addresses.  
+**Finns det ett sätt att lägga till ett eget header‑fält i det vidarebefordrade meddelandet?**  
+Använd `MapiMessage.getHeaders().add("X-Custom-Header", "Value")` innan du sparar.
 
-**Q: Kan jag vidarebefordra ett e‑mail till flera mottagare i ett anrop?**  
-A: Absolut – `ForwardMessageBuilder.setForwardTo(List<String>)` accepterar en samling adresser.
+**Fungerar biblioteket i Linux‑behållare?**  
+Ja, Aspose.Email för Java är fullt kompatibelt med Docker, Kubernetes och andra containerplattformar.
 
-**Q: Is there a way to add a custom header to the forwarded message?**  
-A: Use `MapiMessage.getHeaders().add("X-Custom-Header", "Value")` before saving.  
+**Hur loggar jag bearbetningstiden för varje MSG‑fil?**  
+Omge inläs‑process‑spara‑sekvensen med `System.nanoTime()` eller ett loggningsramverk som SLF4J.
 
-**Q: Finns det ett sätt att lägga till ett eget header‑fält i det vidarebefordrade meddelandet?**  
-A: Använd `MapiMessage.getHeaders().add("X-Custom-Header", "Value")` innan du sparar.
-
-**Q: Does the library work on Linux containers?**  
-A: Yes, Aspose.Email for Java is fully compatible with Docker, Kubernetes, and other container platforms.  
-
-**Q: Fungerar biblioteket i Linux‑behållare?**  
-A: Ja, Aspose.Email för Java är fullt kompatibelt med Docker, Kubernetes och andra containerplattformar.
-
-**Q: How do I log the processing time for each MSG file?**  
-A: Wrap the load‑process‑save sequence with `System.nanoTime()` or a logging framework like SLF4J.  
-
-**Q: Hur loggar jag bearbetningstiden för varje MSG‑fil?**  
-A: Omge inläs‑process‑spara‑sekvensen med `System.nanoTime()` eller ett loggningsramverk som SLF4J.
-
-**Q: What is Aspose.Email for Java?**  
-A: A powerful library that enables developers to manage email messages programmatically, including creating, modifying, and sending emails.  
 **Vad är Aspose.Email för Java?**  
-- Ett kraftfullt bibliotek som gör det möjligt för utvecklare att programmässigt hantera e‑postmeddelanden, inklusive att skapa, modifiera och skicka e‑mail.
+Ett kraftfullt bibliotek som gör det möjligt för utvecklare att programmässigt hantera e‑postmeddelanden, inklusive att skapa, modifiera och skicka e‑mail.
 
-**Q: How do I handle attachments when replying or forwarding messages?**  
-A: The `MapiMessage` class provides methods to access and manipulate message attachments. Use these methods to include or modify attachments as needed.  
 **Hur hanterar jag bilagor när jag svarar eller vidarebefordrar meddelanden?**  
-- Klassen `MapiMessage` erbjuder metoder för att komma åt och manipulera meddelandebilagor. Använd dessa metoder för att inkludera eller ändra bilagor efter behov.
+Klassen `MapiMessage` erbjuder metoder för att komma åt och manipulera meddelandebilagor. Använd dessa metoder för att inkludera eller ändra bilagor efter behov.
 
-**Q: Can I customize the reply text further?**  
-A: Yes, you can use HTML tags within the `setResponseText` method to format your replies creatively.  
 **Kan jag anpassa svarstexten ytterligare?**  
-- Ja, du kan använda HTML‑taggar i `setResponseText`‑metoden för att kreativt formatera dina svar.
+Ja, du kan använda HTML‑taggar i `setResponseText`‑metoden för att kreativt formatera dina svar.
 
-**Q: What if my Java version is different from JDK 16?**  
-A: Ensure that you specify the correct `<classifier>` in your Maven dependency or download a compatible JAR file for your Java version.  
 **Vad händer om min Java‑version skiljer sig från JDK 16?**  
-- Se till att du anger rätt `<classifier>` i ditt Maven‑beroende eller ladda ner en kompatibel JAR‑fil för din Java‑version.
+Se till att du anger rätt `<classifier>` i ditt Maven‑beroende eller ladda ner en kompatibel JAR‑fil för din Java‑version.
 
-**Q: Are there any limitations with the free trial license?**  
-A: The free trial provides full access to all features but may include watermarks or have time restrictions without purchase.  
 **Finns det några begränsningar med den kostnadsfria provlicensen?**  
-- Den kostnadsfria provlicensen ger full åtkomst till alla funktioner men kan innehålla vattenstämplar eller ha tidsbegränsningar utan köp.
+Den kostnadsfria provlicensen ger full åtkomst till alla funktioner men kan innehålla vattenstämplar eller ha tidsbegränsningar utan köp.
 
 ## Resurser
 - [Aspose.Email-dokumentation](https://reference.aspose.com/email/java/)
