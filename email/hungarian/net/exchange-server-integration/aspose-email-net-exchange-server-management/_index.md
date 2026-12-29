@@ -122,19 +122,19 @@ Az Aspose.Email .NET és az EWS kliens együttes használatával megtanulta, hog
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan oldhatom meg az Exchange kiszolgálóval kapcsolatos kapcsolódási problémákat?**  
+**Hogyan oldhatom meg az Exchange kiszolgálóval kapcsolatos kapcsolódási problémákat?**  
 Győződjön meg a hitelesítő adatok és az URL-címek helyességéről, és ellenőrizze a hálózati kapcsolatot.
 
-**2. kérdés: Az Aspose.Email képes kezelni az Exchange Server más aspektusait?**  
+**Az Aspose.Email képes kezelni az Exchange Server más aspektusait?**  
 Igen, támogatja a különféle műveleteket, például az üzenetkezelést és a naptár elérését.
 
-**3. kérdés: Lehetséges ez a megoldás integrálni harmadik féltől származó alkalmazásokkal?**  
+**Lehetséges ez a megoldás integrálni harmadik féltől származó alkalmazásokkal?**  
 Természetesen, feltéve, hogy API-kon vagy webszolgáltatásokon keresztül tudnak kommunikálni.
 
-**4. kérdés: Milyen korlátai vannak az ingyenes próbalicencnek?**  
+**Milyen korlátai vannak az ingyenes próbalicencnek?**  
 Az ingyenes próbaverzióknak lehetnek funkciókorlátozásai vagy használati korlátai.
 
-**5. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű terjesztési listákat?**  
+**Hogyan kezelhetem hatékonyan a nagyméretű terjesztési listákat?**  
 A lapozás és a kötegelt feldolgozás alkalmazása jobb erőforrás-kezelést tesz lehetővé.
 
 ## Erőforrás

@@ -140,19 +140,19 @@ Az Aspose.Email további funkcióinak megismeréséhez érdemes áttanulmányozn
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezeljem a kivételeket az EWS kliens inicializálásakor?**  
+**Hogyan kezeljem a kivételeket az EWS kliens inicializálásakor?**  
 A try-catch blokkok segítségével hatékonyan kezelheti a kivételeket, és értelmes hibaüzeneteket biztosíthat.
 
-**2. kérdés: Működhet az Aspose.Email nem Microsoft levelezőszerverekkel?**  
+**Működhet az Aspose.Email nem Microsoft levelezőszerverekkel?**  
 Elsősorban Microsoft Exchange-hez készült, de harmadik féltől származó kiterjesztések vagy alternatívák is elérhetők lehetnek más platformokhoz.
 
-**3. kérdés: Mi az egységes üzenetküldési konfiguráció?**  
+**Mi az egységes üzenetküldési konfiguráció?**  
 Az egységes üzenetküldés (UM) konfigurációja lehetővé teszi a hang- és e-mail-szolgáltatások integrációját, olyan funkciókat engedélyezve, mint a hangposta e-mailbe konvertálása.
 
-**4. kérdés: Hogyan optimalizálhatom az Aspose.Email teljesítményét egy nagyméretű alkalmazásban?**  
+**Hogyan optimalizálhatom az Aspose.Email teljesítményét egy nagyméretű alkalmazásban?**  
 Kövesse a memóriakezelés ajánlott gyakorlatát, és fontolja meg az aszinkron feldolgozást a betöltési idők csökkentése érdekében.
 
-**5. kérdés: Milyen előnyei vannak az Aspose.Email használatának más könyvtárakkal szemben?**  
+**Milyen előnyei vannak az Aspose.Email használatának más könyvtárakkal szemben?**  
 Átfogó támogatást nyújt az Exchange-specifikus funkciókhoz, beleértve a zökkenőmentes naptár- és névjegyintegrációt.
 
 ## Erőforrás

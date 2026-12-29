@@ -221,11 +221,11 @@ Készségeid további fejlesztéséhez érdemes lehet az Aspose.Email további f
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Email Java-hoz?**
-A1: Az Aspose.Email for Java egy robusztus függvénytár, amely e-mail-feldolgozási képességeket biztosít Java alkalmazásokon belül, lehetővé téve a zökkenőmentes integrációt a különböző levelezőszerverekkel.
+**Mi az Aspose.Email Java-hoz?**  
+A: Az Aspose.Email for Java egy robusztus függvénytár, amely e-mail-feldolgozási képességeket biztosít Java alkalmazásokon belül, lehetővé téve a zökkenőmentes integrációt a különböző levelezőszerverekkel.
 
-**2. kérdés: Hogyan menthetem el az Exchange üzeneteket EML formátumban az Aspose.Email használatával?**
-A2: Használja a `saveMessage` módszer a `IEWSClient` osztály az üzenetek EML formátumban történő mentéséhez az üzenet URI-jának és a kimeneti útvonalnak a megadásával.
+**Hogyan menthetem el az Exchange üzeneteket EML formátumban az Aspose.Email használatával?**  
+A: Használja a `saveMessage` módszer a `IEWSClient` osztály az üzenetek EML formátumban történő mentéséhez az üzenet URI-jának és a kimeneti útvonalnak a megadásával.
 
-**3. kérdés: Használhatom az Aspose.Emailt nem Microsoft levelezőszerverekhez?**
-A3: Igen, az Aspose.Email több protokollt is támogat, beleértve az IMAP-ot, a POP3-at, az SMTP-t és egyebeket, így sokoldalúan használható különféle levelezőrendszerekhez.
+**Használhatom az Aspose.Emailt nem Microsoft levelezőszerverekhez?**  
+A: Igen, az Aspose.Email több protokollt is támogat, beleértve az IMAP-ot, a POP3-at, az SMTP-t és egyebeket, így sokoldalúan használható különféle levelezőrendszerekhez.

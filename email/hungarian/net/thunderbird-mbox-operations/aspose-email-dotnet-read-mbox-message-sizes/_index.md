@@ -134,20 +134,20 @@ A következő lépések közé tartozik további funkciók kipróbálása, mint 
 
 ## GYIK szekció
 
-**1. kérdés: Mi az az MBOX fájl?**
-A1: Az MBOX fájl egyetlen fájlban tárolja az e-mail üzeneteket, amelyet általában archiválási célokra használnak.
+**Mi az az MBOX fájl?**  
+A: Az MBOX fájl egyetlen fájlban tárolja az e-mail üzeneteket, amelyet általában archiválási célokra használnak.
 
-**2. kérdés: Hogyan kezelhetem a nagy MBOX fájlokat az Aspose.Email segítségével?**
-A2: Kötegelt formában dolgozza fel őket, és aszinkron műveleteket használjon a teljesítmény fenntartása érdekében.
+**Hogyan kezelhetem a nagy MBOX fájlokat az Aspose.Email segítségével?**  
+A: Kötegelt formában dolgozza fel őket, és aszinkron műveleteket használjon a teljesítmény fenntartása érdekében.
 
-**3. kérdés: Olvashatok MBOX fájlokat a felhőalapú tárhelyről?**
-A3: Igen, először le kell tölteni a fájlt, vagy egy kompatibilis stream objektumot kell használni.
+**Olvashatok MBOX fájlokat a felhőalapú tárhelyről?**  
+A: Igen, először le kell tölteni a fájlt, vagy egy kompatibilis stream objektumot kell használni.
 
-**4. kérdés: Mit tegyek, ha az alkalmazásom összeomlik az MBOX feldolgozása közben?**
-A4: Gondoskodjon a megfelelő kivételkezelésről, és ellenőrizze az erőforrások megsemmisítését minden művelet után.
+**Mit tegyek, ha az alkalmazásom összeomlik az MBOX feldolgozása közben?**  
+A: Gondoskodjon a megfelelő kivételkezelésről, és ellenőrizze az erőforrások megsemmisítését minden művelet után.
 
-**5. kérdés: Hogyan integrálható az Aspose.Email más .NET alkalmazásokkal?**
-A5: Kiterjedt API-jának köszönhetően zökkenőmentes adatcserét és e-mail-kezelést tesz lehetővé a platformok között.
+**Hogyan integrálható az Aspose.Email más .NET alkalmazásokkal?**  
+A: Kiterjedt API-jának köszönhetően zökkenőmentes adatcserét és e-mail-kezelést tesz lehetővé a platformok között.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose Email .NET-hez](https://reference.aspose.com/email/net/)

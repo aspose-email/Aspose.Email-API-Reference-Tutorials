@@ -174,16 +174,21 @@ Untuk memastikan kinerja yang optimal:
 Anda telah berhasil menyiapkan Aspose.Email untuk Java, terhubung dengan Exchange Server, dan membuat permintaan rapat. Keterampilan ini membuka banyak kemungkinan untuk meningkatkan efisiensi komunikasi organisasi Anda. Terus jelajahi fitur-fitur Aspose.Email lainnya dengan merujuk ke [dokumentasi](https://reference.aspose.com/email/java/).
 
 ## Bagian FAQ (H2)
-1. **Apa itu Aspose.Email untuk Java?**
-   - Pustaka yang menyederhanakan otomatisasi email dan integrasi dengan protokol server seperti Exchange.
-2. **Bagaimana cara memperoleh lisensi untuk Aspose.Email?**
-   - Mengunjungi [Situs pembelian Aspose](https://purchase.aspose.com/buy) atau memperoleh lisensi sementara dari halaman yang sama.
-3. **Bisakah saya menggunakan Aspose.Email tanpa Exchange Server?**
-   - Ya, ia mendukung berbagai protokol email termasuk SMTP dan IMAP.
-4. **Apa saja masalah umum saat melakukan pengaturan `ExchangeClient`....**
-   - Kesalahan koneksi sering kali muncul karena URL server atau kredensial yang salah.
-5. **Bagaimana saya dapat mengoptimalkan kinerja dengan Aspose.Email?**
-   - Pembaruan rutin dan praktik pengkodean yang efisien membantu mempertahankan kinerja yang optimal.
+
+**Apa itu Aspose.Email untuk Java?**  
+Pustaka yang menyederhanakan otomatisasi email dan integrasi dengan protokol server seperti Exchange.
+
+**Bagaimana cara memperoleh lisensi untuk Aspose.Email?**  
+Mengunjungi [Situs pembelian Aspose](https://purchase.aspose.com/buy) atau memperoleh lisensi sementara dari halaman yang sama.
+
+**Bisakah saya menggunakan Aspose.Email tanpa Exchange Server?**  
+Ya, ia mendukung berbagai protokol email termasuk SMTP dan IMAP.
+
+**Apa saja masalah umum saat melakukan pengaturan `ExchangeClient`....**  
+Kesalahan koneksi sering kali muncul karena URL server atau kredensial yang salah.
+
+**Bagaimana saya dapat mengoptimalkan kinerja dengan Aspose.Email?**  
+Pembaruan rutin dan praktik pengkodean yang efisien membantu mempertahankan kinerja yang optimal.
 
 ## Sumber daya
 - [Dokumentasi](https://reference.aspose.com/email/java/)

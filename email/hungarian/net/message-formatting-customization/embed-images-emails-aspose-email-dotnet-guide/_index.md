@@ -165,19 +165,19 @@ További kutatás céljából érdemes lehet különböző képformátumokkal k�
 
 ## GYIK szekció
 
-**1. kérdés: Beágyazhatok több képet egyetlen e-mailbe?**
+**Beágyazhatok több képet egyetlen e-mailbe?**  
 Igen, több LinkedResource objektumot is hozzáadhatsz, mindegyiket egyedi ContentId azonosítóval, több kép beágyazásához.
 
-**2. kérdés: Milyen képformátumok támogatottak a beágyazáshoz?**
+**Milyen képformátumok támogatottak a beágyazáshoz?**  
 Az Aspose.Email támogatja a JPEG, PNG és GIF képformátumokat. Mindig ügyeljen a kompatibilitásra a célzott e-mail kliensekkel.
 
-**3. kérdés: Hogyan kezelhetem az e-mailekben található nagyméretű mellékleteket?**
+**Hogyan kezelhetem az e-mailekben található nagyméretű mellékleteket?**  
 Nagy fájlok esetén érdemes külső hivatkozásokat vagy felhőalapú tárolási megoldásokat használni az erőforrások tárolására a közvetlen beágyazás helyett.
 
-**4. kérdés: Használható ez a módszer HTML hírlevelekhez?**
+**Használható ez a módszer HTML hírlevelekhez?**  
 Abszolút! Ez a technika ideális vizuálisan meggyőző hírlevelek készítéséhez beágyazott képekkel és más médiával.
 
-**5. kérdés: Mi van, ha az e-mail kliensem nem jeleníti meg a beágyazott képeket?**
+**Mi van, ha az e-mail kliensem nem jeleníti meg a beágyazott képeket?**  
 Néhány kliens alapértelmezés szerint blokkolja a képeket. Győződjön meg arról, hogy a felhasználóknál engedélyezve van a képek megjelenítése, vagy adjon meg alternatív szöveges leírásokat.
 
 ## Erőforrás

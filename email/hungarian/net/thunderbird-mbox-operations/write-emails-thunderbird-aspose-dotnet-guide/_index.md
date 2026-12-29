@@ -141,19 +141,19 @@ A következő lépések közé tartozik az Aspose.Email további funkcióinak fe
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetem a nagy mbox fájlokat?**  
+**Hogyan kezelhetem a nagy mbox fájlokat?**  
 Használjon lapozási technikákat az e-mailek darabokban történő feldolgozásához a teljes fájl egyszerre történő betöltése helyett.
 
-**2. kérdés: Integrálhatom ezt más e-mail kliensekkel is a Thunderbirdön kívül?**  
+**Integrálhatom ezt más e-mail kliensekkel is a Thunderbirdön kívül?**  
 Igen, az Aspose.Email különféle tárolási formátumokat és klienseket támogat, így rendkívül sokoldalú.
 
-**3. kérdés: Mit tegyek, ha sérült az mbox fájlom?**  
+**Mit tegyek, ha sérült az mbox fájlom?**  
 Az Aspose.Email javítási funkcióival próbáld meg helyreállítani az mbox fájlt.
 
-**4. kérdés: Van-e korlátozás arra vonatkozóan, hogy hány e-mailt lehet egyszerre megírni?**  
+**Van-e korlátozás arra vonatkozóan, hogy hány e-mailt lehet egyszerre megírni?**  
 Nincs konkrét korlát, de vegye figyelembe a teljesítményre gyakorolt hatásokat, ha egyszerre nagy mennyiségeket ír.
 
-**5. kérdés: Hogyan biztosíthatom a beszélgetési szálak biztonságát e-mailek írása közben?**  
+**Hogyan biztosíthatom a beszélgetési szálak biztonságát e-mailek írása közben?**  
 Használjon szinkronizációs mechanizmusokat, például zárakat az mbox fájlhoz való egyidejű hozzáférés kezeléséhez.
 
 ## Erőforrás

@@ -153,19 +153,19 @@ Készen állsz a mélyebb elmélyülésre? Próbáld ki ezt a megoldást a proje
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Email Java-hoz?**  
+**Mi az Aspose.Email Java-hoz?**  
 Ez egy olyan könyvtár, amely eszközöket biztosít az e-mailek kezeléséhez, beleértve a PST fájlok kezelését is.
 
-**2. kérdés: Hogyan szerezhetek licencet az Aspose.Emailhez?**  
+**Hogyan szerezhetek licencet az Aspose.Emailhez?**  
 Ingyenes próbaverziót igényelhet, vagy teljes licencet vásárolhat a következő címen: [Aspose weboldal](https://purchase.aspose.com/buy).
 
-**3. kérdés: Használhatom az Aspose.Email-t más Java IDE-kkel az IntelliJ IDEA-n kívül?**  
+**Használhatom az Aspose.Email-t más Java IDE-kkel az IntelliJ IDEA-n kívül?**  
 Igen, kompatibilis minden olyan Java IDE-vel, amely támogatja a Maven függőségeket.
 
-**4. kérdés: Mi a célja egy mappa tárolóosztályának módosításának?**  
+**Mi a célja egy mappa tárolóosztályának módosításának?**  
 Segít az e-mail adatok hatékonyabb rendszerezésében és kezelésében a PST fájlokon belül.
 
-**5. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű PST fájlokat?**  
+**Hogyan kezelhetem hatékonyan a nagyméretű PST fájlokat?**  
 Kisebb tételekben dolgozza fel őket, és biztosítsa a megfelelő erőforrás-gazdálkodást a teljesítmény optimalizálása érdekében.
 
 ## Erőforrás

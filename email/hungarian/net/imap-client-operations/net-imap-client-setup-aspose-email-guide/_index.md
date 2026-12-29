@@ -149,20 +149,20 @@ következő lépések magukban foglalhatják az Aspose.Email könyvtár további
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Email .NET-hez való használatának fő előnye?**
-A1: Leegyszerűsíti az összetett e-mail műveleteket, lehetővé téve a fejlesztők számára az e-mailek hatékony kezelését egy robusztus API-n keresztül.
+**Mi az Aspose.Email .NET-hez való használatának fő előnye?**  
+Leegyszerűsíti az összetett e-mail műveleteket, lehetővé téve a fejlesztők számára az e-mailek hatékony kezelését egy robusztus API-n keresztül.
 
-**2. kérdés: Használhatom az Aspose.Emailt bármilyen IMAP-kiszolgálóhoz való csatlakozáshoz?**
-A2: Igen, a megfelelő szerveradatok konfigurálásával számos e-mail szolgáltatást támogat.
+**Használhatom az Aspose.Emailt bármilyen IMAP-kiszolgálóhoz való csatlakozáshoz?**  
+Igen, a megfelelő szerveradatok konfigurálásával számos e-mail szolgáltatást támogat.
 
-**3. kérdés: Hogyan kezeljem az IMAP-kiszolgálóhoz való csatlakozáskor fellépő hibákat?**
+**Hogyan kezeljem az IMAP-kiszolgálóhoz való csatlakozáskor fellépő hibákat?**  
 3. válasz: Győződjön meg arról, hogy a hitelesítő adatai helyesek, és hogy nincsenek hálózati korlátozások. A hibaelhárítás érdekében ellenőrizze a kódban található részletes hibaüzeneteket.
 
-**4. kérdés: Lehetséges egyszerre több mappából e-maileket menteni?**
-V4: Igen, az egyes mappák adatainak hozzáadásával a `ImapFolderInfoCollection` a biztonsági mentési művelet végrehajtása előtt.
+**Lehetséges egyszerre több mappából e-maileket menteni?**  
+Igen, az egyes mappák adatainak hozzáadásával a `ImapFolderInfoCollection` a biztonsági mentési művelet végrehajtása előtt.
 
-**5. kérdés: Mit tegyek, ha elfogy az alkalmazásom memóriája?**
-A5: Győződjön meg arról, hogy megfelelően selejtezi az objektumokat, és fontolja meg az adatkezelési logika optimalizálását.
+**Mit tegyek, ha elfogy az alkalmazásom memóriája?**  
+Győződjön meg arról, hogy megfelelően selejtezi az objektumokat, és fontolja meg az adatkezelési logika optimalizálását.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Email .NET dokumentációhoz](https://reference.aspose.com/email/net/)

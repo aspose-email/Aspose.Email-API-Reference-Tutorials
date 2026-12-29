@@ -144,20 +144,20 @@ A mélyebb megértés érdekében fedezd fel az Aspose.Email további funkcióit
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Email .NET-hez?**
-A1: Ez egy olyan könyvtár, amely megkönnyíti az e-mailek kezelését a .NET alkalmazásokban, beleértve a Gmaillel és más e-mail szolgáltatókkal való integrációt API-kon keresztül.
+**Mi az Aspose.Email .NET-hez?**  
+Ez egy olyan könyvtár, amely megkönnyíti az e-mailek kezelését a .NET alkalmazásokban, beleértve a Gmaillel és más e-mail szolgáltatókkal való integrációt API-kon keresztül.
 
-**2. kérdés: Hogyan kezdhetem el az OAuth2 hitelesítést?**
-A2: Kezdje azzal, hogy beállítja hitelesítő adatait a Google Developer Console-ban, és használja a következőt: `GoogleOAuthHelper` a tokenek megszerzésének kezelésére.
+**Hogyan kezdhetem el az OAuth2 hitelesítést?**  
+Kezdje azzal, hogy beállítja hitelesítő adatait a Google Developer Console-ban, és használja a következőt: `GoogleOAuthHelper` a tokenek megszerzésének kezelésére.
 
-**3. kérdés: Testreszabhatom a színpalettákat programozottan?**
+**Testreszabhatom a színpalettákat programozottan?**  
 3. válasz: Bár ez az útmutató a meglévő színek elérésére összpontosít, a naptárbeállításokat a Gmail API-n keresztül módosíthatja az egyéni palettakezeléshez.
 
-**4. kérdés: Milyen gyakori problémák merülhetnek fel a naptáradatok lekérésekor?**
+**Milyen gyakori problémák merülhetnek fel a naptáradatok lekérésekor?**  
 4. válasz: Gyakori kihívások a lejárt OAuth tokenek és a nem megfelelő jogosultságok. Győződjön meg arról, hogy az alkalmazásban engedélyezve vannak a szükséges hatókörök.
 
-**5. kérdés: Vannak-e korlátozások az Aspose.Email .NET-hez való használatára vonatkozóan?**
-V5: A könyvtár funkcionalitása függhet a Google által beállított API-kvótakorlátoktól, különösen próbakörnyezetben.
+**Vannak-e korlátozások az Aspose.Email .NET-hez való használatára vonatkozóan?**  
+A könyvtár funkcionalitása függhet a Google által beállított API-kvótakorlátoktól, különösen próbakörnyezetben.
 
 ## Erőforrás
 

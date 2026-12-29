@@ -141,20 +141,21 @@ Mostanra már alaposan ismernie kell a POP3-kiszolgálóhoz való csatlakozás �
 Tudásod további bővítéséhez fedezd fel az Aspose dokumentációjában található fejlettebb funkciókat, vagy integráld ezt a funkciót más rendszerekkel, például CRM szoftverekkel a munkafolyamatok egyszerűsítése érdekében.
 
 ## GYIK szekció
-**1. kérdés: Használhatom az Aspose.Email for .NET-et nem Windows platformokon?**
-V1: Igen, az Aspose.Email kompatibilis minden olyan platformmal, amely támogatja a .NET Core-t és a .NET Frameworköt.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagy mennyiségű e-mailt?**
+**Használhatom az Aspose.Email for .NET-et nem Windows platformokon?**  
+Igen, az Aspose.Email kompatibilis minden olyan platformmal, amely támogatja a .NET Core-t és a .NET Frameworköt.
+
+**Hogyan kezelhetem hatékonyan a nagy mennyiségű e-mailt?**  
 2. válasz: Az e-mail-lekérés logikájában valósítson meg lapozást, hogy az üzeneteket kötegekben, ne pedig egyszerre dolgozza fel.
 
-**3. kérdés: Van mód az e-mailek szűrésére mellékletek jelenléte alapján?**
-A3: Igen, használhatja a MailQueryBuilder `HasAttachments` tulajdonság a mellékleteket tartalmazó e-mailek belefoglalásához vagy kizárásához.
+**Van mód az e-mailek szűrésére mellékletek jelenléte alapján?**  
+Igen, használhatja a MailQueryBuilder `HasAttachments` tulajdonság a mellékleteket tartalmazó e-mailek belefoglalásához vagy kizárásához.
 
-**4. kérdés: Mi van, ha hitelesítési hibákba ütközöm a POP3-kiszolgálóhoz való csatlakozáskor?**
+**Mi van, ha hitelesítési hibákba ütközöm a POP3-kiszolgálóhoz való csatlakozáskor?**  
 4. válasz: Ellenőrizze a felhasználónevét és jelszavát. Győződjön meg arról, hogy a szerver támogatja a POP3-kapcsolatokat, és hogy minden szükséges tűzfalbeállítás megfelelően van konfigurálva.
 
-**5. kérdés: Hogyan bővíthetem ki ezt a megoldást IMAP-kiszolgálókra?**
-A5: Az Aspose.Email támogatja az IMAP integrációt is; lásd a dokumentációjukat a témában. [Aspose e-mail IMAP integráció](https://reference.aspose.com/email/net/imap-client).
+**Hogyan bővíthetem ki ezt a megoldást IMAP-kiszolgálókra?**  
+Az Aspose.Email támogatja az IMAP integrációt is; lásd a dokumentációjukat a témában. [Aspose e-mail IMAP integráció](https://reference.aspose.com/email/net/imap-client).
 
 ## Erőforrás
 - **Dokumentáció**Átfogó útmutatókat és API-referenciákat itt tekinthet meg: [Aspose dokumentáció](https://reference.aspose.com/email/net/)

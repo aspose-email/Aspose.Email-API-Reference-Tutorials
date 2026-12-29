@@ -116,19 +116,19 @@ Készen állsz a mélyebb elmélyülésre? Próbáld ki ezt a megoldást a köve
 
 ## GYIK szekció
 
-**1. kérdés: Mire használják az e-mailekben található alternatív szöveget?**
+**Mire használják az e-mailekben található alternatív szöveget?**  
 Az alternatív szöveg tartalék lehetőséget kínál, ha az e-mail fő tartalma nem jeleníthető meg megfelelően. Biztosítja, hogy a címzettek a levelezőprogram korlátaitól függetlenül megkapják a lényeges információkat.
 
-**2. kérdés: Szükségem van licencre az Aspose.Email for .NET használatához?**
+**Szükségem van licencre az Aspose.Email for .NET használatához?**  
 Igen, bár elkezdheti ingyenes próbaverzióval vagy ideiglenes licenccel, a folyamatban lévő projektekhez ajánlott teljes licencet vásárolni.
 
-**3. kérdés: Tartalmazhatnak-e az alternatív nézetek képeket vagy mellékleteket?**
+**Tartalmazhatnak-e az alternatív nézetek képeket vagy mellékleteket?**  
 Nem, az alternatív nézeteket jellemzően egyszerű szöveges tartalékként használják. Képek és mellékletek esetén érdemes beágyazott erőforrásokat használni, és gondoskodni a megfelelő kódolásról.
 
-**4. kérdés: Mi történik, ha nem állítok be alternatív nézetet az e-mailemben?**
+**Mi történik, ha nem állítok be alternatív nézetet az e-mailemben?**  
 Ha az elsődleges tartalom nem jelenik meg, a címzettek üres üzenetet láthatnak, vagy egyáltalán nem kapnak információt.
 
-**5. kérdés: Hogyan kezelhetek több alternatív nézetet?**
+**Hogyan kezelhetek több alternatív nézetet?**  
 Több alternatív nézetet is hozzáadhat a `MailMessage`, lehetővé téve a különböző tartaléklehetőségeket az adott körülményektől függően.
 
 ## Erőforrás

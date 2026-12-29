@@ -181,19 +181,19 @@ További kutatás céljából érdemes lehet további funkciókat integrálni, p
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetem a csatlakozási hibákat az Aspose.Email használatával?**  
+**Hogyan kezelhetem a csatlakozási hibákat az Aspose.Email használatával?**  
 Győződjön meg arról, hogy a szerver címe és a hitelesítő adatok helyesek. A kivételek szabályos kezelése érdekében implementáljon try-catch blokkokat a csatlakozási logika köré.
 
-**2. kérdés: Figyelhetek egyszerre több IMAP mappát?**  
+**Figyelhetek egyszerre több IMAP mappát?**  
 Igen, a különböző mappák figyelését a következő hívásával kezdheti el: `StartMonitoring` minden mappához.
 
-**3. kérdés: Mi van, ha az alkalmazásom nem kap azonnal e-mail értesítéseket?**  
+**Mi van, ha az alkalmazásom nem kap azonnal e-mail értesítéseket?**  
 Ellenőrizd a hálózati kapcsolatot, és győződj meg róla, hogy a szervered támogatja a valós idejű értesítési protokollokat, például az IDLE-t.
 
-**4. kérdés: Hogyan tehetem biztonságossá az SMTP-kapcsolatokat az Aspose.Email segítségével?**  
+**Hogyan tehetem biztonságossá az SMTP-kapcsolatokat az Aspose.Email segítségével?**  
 Használja az elérhető SSL/TLS beállításokat a `SmtpClient` konfiguráció a kommunikáció biztonságossá tételéhez.
 
-**5. kérdés: Van mód az e-mail-figyelés ideiglenes felfüggesztésére?**  
+**Van mód az e-mail-figyelés ideiglenes felfüggesztésére?**  
 Bár közvetlenül nem támogatott, a monitorozást szükség szerint leállíthatja és újraindíthatja a következővel: `StopMonitoring` és `StartMonitoring`.
 
 ## Erőforrás

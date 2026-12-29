@@ -138,20 +138,21 @@ Ebben az oktatóanyagban megtanultad, hogyan állíthatsz be és hitelesíthetsz
 Következő lépésként fedezze fel az Aspose.Email könyvtár speciális funkcióit, vagy integrálja más rendszerekkel a funkcionalitás további bővítése érdekében. Kísérletezzen, és igazítsa ezt a megoldást az Ön egyedi igényeihez.
 
 ## GYIK szekció
-**1. kérdés: Hogyan kezeljem a hitelesítési hibákat?**
-V1: Győződjön meg arról, hogy a hitelesítő adatai helyesek, és hogy a szerver URL-címe pontos. Ellenőrizze a hálózati kapcsolatot is.
 
-**2. kérdés: Az Aspose.Email .NET más e-mail kliensekkel is működik az Exchange-en kívül?**
-A2: Igen, az Aspose.Email különféle e-mail protokollokat támogat, mint például az IMAP, a POP3 és az SMTP.
+**Hogyan kezeljem a hitelesítési hibákat?**  
+Győződjön meg arról, hogy a hitelesítő adatai helyesek, és hogy a szerver URL-címe pontos. Ellenőrizze a hálózati kapcsolatot is.
 
-**3. kérdés: Milyen rendszerkövetelmények szükségesek az Aspose.Email .NET futtatásához?**
+**Az Aspose.Email .NET más e-mail kliensekkel is működik az Exchange-en kívül?**  
+Igen, az Aspose.Email különféle e-mail protokollokat támogat, mint például az IMAP, a POP3 és az SMTP.
+
+**Milyen rendszerkövetelmények szükségesek az Aspose.Email .NET futtatásához?**  
 3. válasz: A .NET keretrendszer kompatibilis verziójára van szükség. Győződjön meg arról, hogy a környezete megfelel ezeknek a specifikációknak.
 
-**4. kérdés: Hogyan oldhatom meg az Exchange Serverrel kapcsolatos kapcsolódási problémákat?**
-A4: Ellenőrizze a szerver elérhetőségét, ellenőrizze a tűzfal beállításait, és gondoskodjon a helyes konfigurációról a `ExchangeClient`.
+**Hogyan oldhatom meg az Exchange Serverrel kapcsolatos kapcsolódási problémákat?**  
+Ellenőrizze a szerver elérhetőségét, ellenőrizze a tűzfal beállításait, és gondoskodjon a helyes konfigurációról a `ExchangeClient`.
 
-**5. kérdés: Vannak-e korlátozások az Aspose.Email ingyenes használatára vonatkozóan?**
-V5: Az ingyenes verziónak lehetnek felhasználási korlátai; részletes információkért lásd a dokumentációt.
+**Vannak-e korlátozások az Aspose.Email ingyenes használatára vonatkozóan?**  
+Az ingyenes verziónak lehetnek felhasználási korlátai; részletes információkért lásd a dokumentációt.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Email .NET dokumentáció](https://reference.aspose.com/email/net/)

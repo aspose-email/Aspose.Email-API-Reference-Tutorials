@@ -144,19 +144,20 @@ Most már megtanulta, hogyan hozhat létre EWS klienst az Aspose.Email for .NET 
 Következő lépésként fedezze fel az Aspose.Email további funkcióit, például az e-mailek kezelését és a naptári események kezelését. Merüljön el mélyebben a dokumentációban, hogy további potenciális felhasználási lehetőségeket fedezhessen fel projektjeiben.
 
 ## GYIK szekció
-**1. kérdés: Mire használják az Aspose.Email for .NET-et?**
-A1: Ez egy átfogó könyvtár, amelyet e-mail műveletekhez terveztek, beleértve az e-mailek küldését, fogadását és kezelését különböző protokollokon, például az EWS-en keresztül.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű postafiókok biztonsági mentéseit?**
+**Mire használják az Aspose.Email for .NET-et?**  
+Ez egy átfogó könyvtár, amelyet e-mail műveletekhez terveztek, beleértve az e-mailek küldését, fogadását és kezelését különböző protokollokon, például az EWS-en keresztül.
+
+**Hogyan kezelhetem hatékonyan a nagyméretű postafiókok biztonsági mentéseit?**  
 2. válasz: Fontolja meg a biztonsági mentési folyamat kisebb feladatokra bontását, vagy párhuzamos feldolgozás használatát az erőforrások hatékony kezelése érdekében.
 
-**3. kérdés: Használható az Aspose.Email az Exchange-en kívül más levelezőrendszerekkel is?**
-A3: Igen, számos protokollt támogat, beleértve az IMAP-ot, a POP3-at és az SMTP-t, így sokoldalú e-mail-kezelési megoldásokat tesz lehetővé.
+**Használható az Aspose.Email az Exchange-en kívül más levelezőrendszerekkel is?**  
+Igen, számos protokollt támogat, beleértve az IMAP-ot, a POP3-at és az SMTP-t, így sokoldalú e-mail-kezelési megoldásokat tesz lehetővé.
 
-**4. kérdés: Mit tegyek, ha a biztonsági mentés félúton meghiúsul?**
+**Mit tegyek, ha a biztonsági mentés félúton meghiúsul?**  
 4. válasz: Ellenőrizze a naplókat a hálózati kapcsolattal vagy jogosultságokkal kapcsolatos hibák után. A folyamat utolsó sikeres ellenőrzőponttól való újraindítása megoldhatja az időszakos hibákat.
 
-**5. kérdés: Vannak-e korlátozások az Aspose.Email ingyenes próbaverziójával kapcsolatban?**
+**Vannak-e korlátozások az Aspose.Email ingyenes próbaverziójával kapcsolatban?**  
 5. válasz: A próbaverzió lehetővé teszi az összes funkció tesztelését, de vízjelet helyezhet el a kimeneti fájlokon, például a PST-ken. A teljes funkcionalitás érdekében érdemes lehet frissíteni.
 
 ## Erőforrás

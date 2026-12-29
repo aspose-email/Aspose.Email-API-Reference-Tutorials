@@ -174,16 +174,16 @@ Következő lépésként érdemes lehet megfontolni az Aspose.Email által kín�
 
 ## GYIK szekció
 
-**1. kérdés:** Mi a célja az Aspose.Email használatának Java-ban? 
-A1: Robusztus funkciókat biztosít az e-mailek programozott kezeléséhez Exchange szervereken.
+**Mi a célja az Aspose.Email használatának Java-ban?**  
+Robusztus funkciókat biztosít az e-mailek programozott kezeléséhez Exchange szervereken.
 
-**2. kérdés:** Hogyan állíthatok be fejlesztői környezetet az Aspose.Emailhez Java-ban? 
-A2: Telepítse a JDK-t, konfigurálja a Mavent a szükséges függőségekkel, és biztosítson hozzáférést egy Exchange-kiszolgálóhoz.
+**Hogyan állíthatok be fejlesztői környezetet az Aspose.Emailhez Java-ban?**  
+Telepítse a JDK-t, konfigurálja a Mavent a szükséges függőségekkel, és biztosítson hozzáférést egy Exchange-kiszolgálóhoz.
 
-**3. kérdés:** Módosíthatom a meglévő beérkezett üzenetek szabályait ezzel a könyvtárral? 
-A3: Igen, programozottan olvashatja, frissítheti és kezelheti a meglévő szabályokat.
+**Módosíthatom a meglévő beérkezett üzenetek szabályait ezzel a könyvtárral?**  
+Igen, programozottan olvashatja, frissítheti és kezelheti a meglévő szabályokat.
 
-**4. negyedév:** Milyen gyakori problémák merülhetnek fel az Exchange szerverekhez való csatlakozáskor? 
+**Milyen gyakori problémák merülhetnek fel az Exchange szerverekhez való csatlakozáskor?**  
 4. válasz: Gyakori problémák lehetnek a helytelen hitelesítő adatok vagy a hálózati konfigurációk. Győződjön meg arról, hogy a szerver adatai és a hitelesítés helyesek.
 
 **5. kérdés:** Hogyan kezeljem a kivételeket ezekben a folyamatokban? 

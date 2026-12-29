@@ -164,24 +164,19 @@ Az útmutató követésével megtanultad, hogyan használhatod az Aspose.Email f
 
 ## GYIK szekció
 
-**1. kérdés: Listázhatom az egyéni mappákból származó üzeneteket?**
-
+**Listázhatom az egyéni mappákból származó üzeneteket?**  
 Igen, használom `client.getMailboxInfo().getFolderUri("Custom Folder Name")` az URI lekéréséhez és az üzenetek hasonló listázásához.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagy postaládákat?**
-
+**Hogyan kezelhetem hatékonyan a nagy postaládákat?**  
 Kötegelt feldolgozás alkalmazása és az e-mailek szűrése meghatározott kritériumok alapján a lekérés előtt.
 
-**3. kérdés: Mi van, ha a kapcsolatom végrehajtás közben megszakad?**
-
+**Mi van, ha a kapcsolatom végrehajtás közben megszakad?**  
 Implementáljon exponenciális visszalépéssel rendelkező újrapróbálkozási logikát az átmeneti hálózati problémákkal szembeni robusztusság érdekében.
 
-**4. kérdés: Van mód az e-mail mellékletek letöltésére?**
-
+**Van mód az e-mail mellékletek letöltésére?**  
 Igen, az üzenetek listázása után használja `client.fetchAttachment(messageId)` minden melléklet azonosító szerinti lekéréséhez.
 
-**5. kérdés: Működhet az Aspose.Email felhőalapú Exchange-szolgáltatásokkal, például az Office 365-tel?**
-
+**Működhet az Aspose.Email felhőalapú Exchange-szolgáltatásokkal, például az Office 365-tel?**  
 Feltétlenül. Győződjön meg róla, hogy a szerver URL-címe frissült, és tükrözi a megfelelő Office 365 végpontot.
 
 ## Erőforrás

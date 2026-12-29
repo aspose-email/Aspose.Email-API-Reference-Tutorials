@@ -156,8 +156,9 @@ Az útmutató követésével egy robusztus keretrendszerrel rendelkezel az IMAP-
 - Fontolja meg más szolgáltatások vagy API-k integrálását a funkciók bővítése érdekében.
 
 ## GYIK szekció
-**1. kérdés: Használhatom az Aspose.Emailt Java-ban licenc nélkül?**
-V1: Igen, a program minden funkcióját kipróbálhatja egy ingyenes próbaverzió segítségével. A próbaidőszakon túli folyamatos használathoz érdemes lehet ideiglenes vagy állandó licencet vásárolni.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagy mennyiségű e-mail adatot?**
-A2: Optimalizálja a kódját e-mailek lapozásával és kötegelt feldolgozással a memória túlterhelésének elkerülése érdekében.
+**Használhatom az Aspose.Emailt Java-ban licenc nélkül?**  
+Igen, a program minden funkcióját kipróbálhatja egy ingyenes próbaverzió segítségével. A próbaidőszakon túli folyamatos használathoz érdemes lehet ideiglenes vagy állandó licencet vásárolni.
+
+**Hogyan kezelhetem hatékonyan a nagy mennyiségű e-mail adatot?**  
+Optimalizálja a kódját e-mailek lapozásával és kötegelt feldolgozással a memória túlterhelésének elkerülése érdekében.

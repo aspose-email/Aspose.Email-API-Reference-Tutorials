@@ -174,14 +174,15 @@ Ezzel az oktatóanyaggal megtanultad, hogyan kezelheted hatékonyan a Gmail-név
 - Kísérletezz további funkciók integrálásával, például e-mailek küldésével vagy naptárak kezelésével.
 
 ## GYIK szekció
-**1. kérdés: Hogyan kezelhetem a Gmail-névjegyek elérésekor fellépő hibákat?**
+
+**Hogyan kezelhetem a Gmail-névjegyek elérésekor fellépő hibákat?**  
 1. válasz: A kivételek kezeléséhez használjon try-catch blokkokat. Győződjön meg arról, hogy rendelkezik a szükséges jogosultságokkal a Google API konzolban.
 
-**2. kérdés: Használható az Aspose.Email a Gmailen kívül más e-mail szolgáltatásokhoz is?**
-A2: Igen, az Aspose.Email több protokollt is támogat, mint például az IMAP, a POP3 és az SMTP, így lehetővé teszi az integrációt a különféle e-mail szolgáltatásokkal.
+**Használható az Aspose.Email a Gmailen kívül más e-mail szolgáltatásokhoz is?**  
+Igen, az Aspose.Email több protokollt is támogat, mint például az IMAP, a POP3 és az SMTP, így lehetővé teszi az integrációt a különféle e-mail szolgáltatásokkal.
 
-**3. kérdés: Lehetséges a meglévő kapcsolatok frissítése az Aspose.Email használatával?**
-A3: Feltétlenül. Használd a `UpdateContact` módszer `IGmailClient` elérhetőségi adatok módosításához.
+**Lehetséges a meglévő kapcsolatok frissítése az Aspose.Email használatával?**  
+Feltétlenül. Használd a `UpdateContact` módszer `IGmailClient` elérhetőségi adatok módosításához.
 
-**4. kérdés: Milyen biztonsági vonatkozásai vannak az OAuth tokenek tárolásának?**
-A4: A hozzáférési és frissítési tokeneket biztonságosan, lehetőleg titkosítva kell tárolni a jogosulatlan hozzáférés megakadályozása érdekében.
+**Milyen biztonsági vonatkozásai vannak az OAuth tokenek tárolásának?**  
+A hozzáférési és frissítési tokeneket biztonságosan, lehetőleg titkosítva kell tárolni a jogosulatlan hozzáférés megakadályozása érdekében.

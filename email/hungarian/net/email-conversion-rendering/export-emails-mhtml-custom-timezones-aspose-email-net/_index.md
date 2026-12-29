@@ -136,16 +136,16 @@ Javasoljuk, hogy próbálja ki ezt a megoldást, és ossza meg tapasztalatait!
 
 ## GYIK szekció
 
-**1. kérdés:** Hogyan kezelhetem a nyári időszámításra való átállást egyéni időzónák beállításakor?
-A1: Használat `TimeZoneInfo` hogy szükség esetén automatikusan igazodjon a nyári időszámításhoz, biztosítva az e-mail időbélyegek pontosságát.
+**Hogyan kezelhetem a nyári időszámításra való átállást egyéni időzónák beállításakor?**  
+Használat `TimeZoneInfo` hogy szükség esetén automatikusan igazodjon a nyári időszámításhoz, biztosítva az e-mail időbélyegek pontosságát.
 
-**2. kérdés:** Az Aspose.Email tud MHTML formátumban exportálni mellékletekkel ellátott e-maileket?
-A2: Igen, az Aspose.Email támogatja az e-mailek mellékletekkel történő exportálását. Győződjön meg arról, hogy a mentési beállítások megfelelően vannak konfigurálva, hogy azok is szerepeljenek benne.
+**Az Aspose.Email tud MHTML formátumban exportálni mellékletekkel ellátott e-maileket?**  
+Igen, az Aspose.Email támogatja az e-mailek mellékletekkel történő exportálását. Győződjön meg arról, hogy a mentési beállítások megfelelően vannak konfigurálva, hogy azok is szerepeljenek benne.
 
-**3. kérdés:** Milyen rendszerkövetelmények vannak az Aspose.Email használatához?
-A3: .NET Framework vagy .NET Core/5+/6+ és kompatibilis környezet, például a Visual Studio szükséges hozzá.
+**Milyen rendszerkövetelmények vannak az Aspose.Email használatához?**  
+.NET Framework vagy .NET Core/5+/6+ és kompatibilis környezet, például a Visual Studio szükséges hozzá.
 
-**4. negyedév:** Van támogatás a nagyméretű e-mail kötegek kezeléséhez az Aspose.Email segítségével?
+**Van támogatás a nagyméretű e-mail kötegek kezeléséhez az Aspose.Email segítségével?**  
 4. válasz: Igen, a kötegelt feldolgozás támogatott. Optimalizálja a teljesítményt a memóriahasználat hatékony kezelésével.
 
 **5. kérdés:** Hogyan javíthatom ki az e-mail exportálás során fellépő hibákat?

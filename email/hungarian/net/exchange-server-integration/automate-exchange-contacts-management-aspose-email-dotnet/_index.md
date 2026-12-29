@@ -164,20 +164,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan törölhetők és kezelhet�
 A következő lépések magukban foglalhatják az Aspose.Email egyéb funkcióinak feltárását, vagy további rendszerekkel való integrálását a termelékenység további növelése érdekében.
 
 ## GYIK szekció
-**1. kérdés: Mi az Aspose.Email for .NET elsődleges célja?**
-A1: Leegyszerűsíti az e-mailek feldolgozását, beleértve a Microsoft Exchange Serverben lévő névjegyekhez való csatlakozást és azok kezelését az EWS-en keresztül.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagy mennyiségű kapcsolatfelvételt?**
-A2: Lapozás vagy kötegelt feldolgozás alkalmazása az erőforrások hatékony kezelése érdekében.
+**Mi az Aspose.Email for .NET elsődleges célja?**  
+Leegyszerűsíti az e-mailek feldolgozását, beleértve a Microsoft Exchange Serverben lévő névjegyekhez való csatlakozást és azok kezelését az EWS-en keresztül.
 
-**3. kérdés: Használhatom az Aspose.Email for .NET-et az Exchange Server különböző verzióival?**
-A3: Igen, támogatja a különböző verziókat, amennyiben azok EWS funkciókat biztosítanak.
+**Hogyan kezelhetem hatékonyan a nagy mennyiségű kapcsolatfelvételt?**  
+Lapozás vagy kötegelt feldolgozás alkalmazása az erőforrások hatékony kezelése érdekében.
 
-**4. kérdés: Mit tegyek, ha megszakad a kapcsolatom?**
+**Használhatom az Aspose.Email for .NET-et az Exchange Server különböző verzióival?**  
+Igen, támogatja a különböző verziókat, amennyiben azok EWS funkciókat biztosítanak.
+
+**Mit tegyek, ha megszakad a kapcsolatom?**  
 4. válasz: Ellenőrizze a szerver URL-címét és hitelesítő adatait. Győződjön meg arról, hogy a hálózati kapcsolat stabil.
 
-**5. kérdés: Hogyan bővíthetem ki ezt a funkciót, hogy más rendszerekkel integrálható legyen?**
-A5: Használja az Aspose.Email API-jait a kapcsolattartási adatok más alkalmazásokkal kompatibilis formátumokban történő exportálásához, vagy használjon köztes szoftvert az integrációhoz.
+**Hogyan bővíthetem ki ezt a funkciót, hogy más rendszerekkel integrálható legyen?**  
+Használja az Aspose.Email API-jait a kapcsolattartási adatok más alkalmazásokkal kompatibilis formátumokban történő exportálásához, vagy használjon köztes szoftvert az integrációhoz.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Email .NET dokumentáció](https://reference.aspose.com/email/net/)

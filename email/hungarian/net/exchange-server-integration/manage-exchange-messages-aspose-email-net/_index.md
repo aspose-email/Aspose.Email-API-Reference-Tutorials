@@ -174,20 +174,21 @@ Mostanra már alaposan ismernie kell az Exchange üzenetek kezelését az Aspose
 További kutatás céljából érdemes lehet ezeket a funkciókat nagyobb alkalmazásokba integrálni, vagy az Aspose.Email által kínált egyéb funkciókkal kísérletezni.
 
 ## GYIK szekció
-**1. kérdés: Mi az Aspose.Email .NET-hez?**
-A1: Ez egy olyan könyvtár, amely átfogó e-mail-feldolgozási képességeket biztosít, beleértve az Exchange-kiszolgálókkal való interakciót is.
 
-**2. kérdés: Hogyan kezeljem a hitelesítési hibákat Exchange-kiszolgálóhoz való csatlakozáskor?**
+**Mi az Aspose.Email .NET-hez?**  
+Ez egy olyan könyvtár, amely átfogó e-mail-feldolgozási képességeket biztosít, beleértve az Exchange-kiszolgálókkal való interakciót is.
+
+**Hogyan kezeljem a hitelesítési hibákat Exchange-kiszolgálóhoz való csatlakozáskor?**  
 2. válasz: Győződjön meg arról, hogy a hitelesítő adatok helyesek, és hogy a szerver URL-címe megfelel a várt formátumnak. Szükség esetén ellenőrizze a hálózati engedélyeket.
 
-**3. kérdés: Az Aspose.Email képes kezelni az e-mailekben található mellékleteket?**
-A3: Igen, támogatja az e-mail mellékletek kezelését, lehetővé téve azok mentését vagy szükség szerinti feldolgozását.
+**Az Aspose.Email képes kezelni az e-mailekben található mellékleteket?**  
+Igen, támogatja az e-mail mellékletek kezelését, lehetővé téve azok mentését vagy szükség szerinti feldolgozását.
 
-**4. kérdés: Milyen formátumokba menthetek e-maileket az Aspose.Email használatával?**
-A4: Az e-maileket különféle formátumokban mentheti, például EML-ben, MSG-ben és egyebekben.
+**Milyen formátumokba menthetek e-maileket az Aspose.Email használatával?**  
+Az e-maileket különféle formátumokban mentheti, például EML-ben, MSG-ben és egyebekben.
 
-**5. kérdés: Hogyan szerezhetek licencet az Aspose.Emailhez?**
-A5: Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) ideiglenes vagy állandó jogosítvány megszerzéséhez.
+**Hogyan szerezhetek licencet az Aspose.Emailhez?**  
+Látogatás [Az Aspose vásárlási oldala](https://purchase.aspose.com/buy) ideiglenes vagy állandó jogosítvány megszerzéséhez.
 
 ## Erőforrás
 - **Dokumentáció:** Az Aspose.Email Exchange-szel való használatáról részletes útmutatót a hivatalos dokumentumban talál. [Aspose dokumentáció](https://docs.aspose.com/email/net/).

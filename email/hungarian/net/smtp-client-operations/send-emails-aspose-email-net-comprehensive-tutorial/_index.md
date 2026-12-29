@@ -151,20 +151,20 @@ Készen állsz elküldeni az első automatizált e-mailedet? Kezdj bele még ma!
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan szerezhetek ideiglenes licencet az Aspose.Emailhez?**
-A1: Látogassa meg a [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) és kövesse a megadott utasításokat.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Emailhez?**  
+Látogassa meg a [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) és kövesse a megadott utasításokat.
 
-**2. kérdés: Használhatom az Aspose.Emailt más e-mail protokollokkal az EWS-en kívül?**
-A2: Igen, az Aspose.Email különféle protokollokat támogat, például az SMTP-t, az IMAP-ot és a POP3-at.
+**Használhatom az Aspose.Emailt más e-mail protokollokkal az EWS-en kívül?**  
+Igen, az Aspose.Email különféle protokollokat támogat, például az SMTP-t, az IMAP-ot és a POP3-at.
 
-**3. kérdés: Mi van, ha a szerverem kétfaktoros hitelesítést igényel?**
+**Mi van, ha a szerverem kétfaktoros hitelesítést igényel?**  
 3. válasz: Lehet, hogy alkalmazásspecifikus jelszót kell létrehoznia, vagy ennek megfelelően módosítania kell a hálózati beállításokat.
 
-**4. kérdés: Hogyan kezelhetem a nagyméretű e-mail mellékleteket az Aspose.Email segítségével?**
-A4: Használja a könyvtár beépített metódusait a mellékletek hatékony kezelésére, ügyelve a méretkorlátok betartására.
+**Hogyan kezelhetem a nagyméretű e-mail mellékleteket az Aspose.Email segítségével?**  
+Használja a könyvtár beépített metódusait a mellékletek hatékony kezelésére, ügyelve a méretkorlátok betartására.
 
-**5. kérdés: Van-e elérhető támogatás, ha problémákba ütközöm?**
-A5: Igen, látogassa meg a [Aspose fórum](https://forum.aspose.com/c/email/10) közösségi támogatásért, vagy vegye fel a kapcsolatot közvetlenül az ügyfélszolgálati csapatukkal.
+**Van-e elérhető támogatás, ha problémákba ütközöm?**  
+Igen, látogassa meg a [Aspose fórum](https://forum.aspose.com/c/email/10) közösségi támogatásért, vagy vegye fel a kapcsolatot közvetlenül az ügyfélszolgálati csapatukkal.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose e-mail dokumentáció](https://reference.aspose.com/email/net/)

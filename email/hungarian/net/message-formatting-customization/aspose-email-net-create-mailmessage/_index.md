@@ -151,19 +151,19 @@ A következő lépések magukban foglalhatják a speciális levelezési üzenetk
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezeljem a kivételeket a MailMessage konfigurálásakor?**  
+**Hogyan kezeljem a kivételeket a MailMessage konfigurálásakor?**  
 Használjon try-catch blokkokat a kritikus műveletek körül, és naplózza a hibákat elemzés céljából.
 
-**2. kérdés: Használható az Aspose.Email többszálú környezetben?**  
+**Használható az Aspose.Email többszálú környezetben?**  
 Igen, a szálak biztonságát a megosztott erőforrások megfelelő kezelésével kell biztosítani.
 
-**3. kérdés: Mi van, ha az e-mail címeim dinamikusan generálódnak?**  
+**Mi van, ha az e-mail címeim dinamikusan generálódnak?**  
 A dinamikusan lekért címek érvényesítése a MailMessage tulajdonságaihoz való hozzáadás előtt.
 
-**4. kérdés: Hogyan szabhatom testre az e-mail tárgyát vagy törzsét?**  
+**Hogyan szabhatom testre az e-mail tárgyát vagy törzsét?**  
 Használat `message.Subject` és `message.Body` tulajdonságok egyéni tartalom beállításához.
 
-**5. kérdés: Van-e korlátozás a címzettek számára a Címzett, Másolatot kap vagy Titkos másolat mezőkben?**  
+**Van-e korlátozás a címzettek számára a Címzett, Másolatot kap vagy Titkos másolat mezőkben?**  
 Bár az Aspose.Email nem szab szigorú korlátozásokat, tömeges e-mailek küldésekor vegye figyelembe a szerverkorlátozásokat.
 
 ## Erőforrás

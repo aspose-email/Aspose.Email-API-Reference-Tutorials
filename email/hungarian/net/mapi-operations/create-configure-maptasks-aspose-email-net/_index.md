@@ -114,19 +114,20 @@ Az Aspose.Email képességeinek további felfedezéséhez érdemes megfontolni a
 Készen állsz a kezdésre? Alkalmazd ezeket a technikákat a következő projektedben még ma!
 
 ## GYIK szekció
-**1. kérdés: Mi az a MapiTask és miért érdemes használni?**
-A1: A MapiTask egy Outlook-feladatot jelöl, amely lehetővé teszi a feladatok programozott kezelését olyan gazdag funkciókkal, mint a mellékletek, emlékeztetők és ismétlődési minták.
 
-**2. kérdés: Hogyan kezelhetem a kivételeket az Aspose.Email for .NET-ben?**
+**Mi az a MapiTask és miért érdemes használni?**  
+A MapiTask egy Outlook-feladatot jelöl, amely lehetővé teszi a feladatok programozott kezelését olyan gazdag funkciókkal, mint a mellékletek, emlékeztetők és ismétlődési minták.
+
+**Hogyan kezelhetem a kivételeket az Aspose.Email for .NET-ben?**  
 2. válasz: Használjon try-catch blokkokat a hibák rögzítésére és kezelésére az e-mailek vagy feladatok feldolgozása során, biztosítva ezzel az alkalmazás robusztusságát.
 
-**3. kérdés: Használhatom az Aspose.Emailt nem Windows platformokon?**
-V3: Igen, az Aspose.Email több platformon is kompatibilis a .NET Core-ral, így Windows, Linux és macOS környezetekben is használható.
+**Használhatom az Aspose.Emailt nem Windows platformokon?**  
+Igen, az Aspose.Email több platformon is kompatibilis a .NET Core-ral, így Windows, Linux és macOS környezetekben is használható.
 
-**4. kérdés: Vannak-e korlátozások az Aspose.Email for .NET ingyenes próbaverziójának használatára vonatkozóan?**
+**Vannak-e korlátozások az Aspose.Email for .NET ingyenes próbaverziójának használatára vonatkozóan?**  
 4. válasz: Az ingyenes próbaverzió teljes hozzáférést biztosít a funkciókhoz, de vízjelet alkalmaz az e-mailekre. Korlátozások nélküli éles használathoz érdemes licencet vásárolni.
 
-**5. kérdés: Hogyan integrálhatom a MapiTasks-et más rendszerekkel?**
+**Hogyan integrálhatom a MapiTasks-et más rendszerekkel?**  
 5. válasz: Használjon API-kat vagy adatexportálási/-importálási funkciókat a feladatkezelés külső adatbázisokkal, CRM-eszközökkel vagy projektmenedzsment szoftverekkel való összekapcsolásához.
 
 ## Erőforrás

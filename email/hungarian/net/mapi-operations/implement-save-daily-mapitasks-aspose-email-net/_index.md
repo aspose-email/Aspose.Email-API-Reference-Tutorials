@@ -194,17 +194,17 @@ Miért ne próbálná ki? Vezesse be ezeket a megoldásokat, és egyszerűsítse
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Email for .NET-et kereskedelmi projektjeimben?**
-V1: Igen, de licencet kell vásárolnia. Ingyenes próbaverzióval kezdheti.
+**Használhatom az Aspose.Email for .NET-et kereskedelmi projektjeimben?**  
+Igen, de licencet kell vásárolnia. Ingyenes próbaverzióval kezdheti.
 
-**2. kérdés: Hogyan kezeljem a kivételeket, amikor feladatokat MSG-fájlként mentek?**
-A2: Használjon try-catch blokkokat a fájl I/O kivételek kezelésére és az elérési út érvényességének biztosítására.
+**Hogyan kezeljem a kivételeket, amikor feladatokat MSG-fájlként mentek?**  
+Használjon try-catch blokkokat a fájl I/O kivételek kezelésére és az elérési út érvényességének biztosítására.
 
-**3. kérdés: Integrálható a MapiTasks más naptáralkalmazásokkal?**
+**Integrálható a MapiTasks más naptáralkalmazásokkal?**  
 3. válasz: Igen, .msg vagy .ics fájlként exportálva a legtöbb naptáralkalmazásba importálhatók.
 
-**4. kérdés: Lehetséges-e módosítani az ismétlődési mintát egy feladat létrehozása után?**
-A4: Természetesen. Frissítheted a `Recurrence` egy meglévő MapiTask tulajdonsága.
+**Lehetséges-e módosítani az ismétlődési mintát egy feladat létrehozása után?**  
+Természetesen. Frissítheted a `Recurrence` egy meglévő MapiTask tulajdonsága.
 
-**5. kérdés: Hogyan biztosíthatom a kompatibilitást a különböző .NET környezetek között?**
-A5: Teszteld a megvalósításodat minden célkörnyezetben, és szükség esetén használj feltételes fordítást.
+**Hogyan biztosíthatom a kompatibilitást a különböző .NET környezetek között?**  
+Teszteld a megvalósításodat minden célkörnyezetben, és szükség esetén használj feltételes fordítást.

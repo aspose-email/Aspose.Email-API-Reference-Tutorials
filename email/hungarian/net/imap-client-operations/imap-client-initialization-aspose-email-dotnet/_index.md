@@ -130,20 +130,21 @@ Ebben az oktatóanyagban megtanultad, hogyan inicializálhatsz és konfigurálha
 A következő lépések magukban foglalhatják az Aspose.Email egyéb funkcióinak felfedezését, vagy az e-mail protokollok mélyebb megismerését. Miért ne próbálná meg megvalósítani ezt a megoldást egy kisebb projektben, hogy működés közben is láthassa?
 
 ## GYIK szekció
-**1. kérdés: Mi az Aspose.Email .NET-hez?**
-A1: Ez egy olyan könyvtár, amely megkönnyíti az e-mail műveletek kezelését, és különféle protokollokat, például az IMAP-ot támogatja.
 
-**2. kérdés: Hogyan kezeljem a hitelesítés során fellépő hibákat?**
-A2: Ellenőrizze a hitelesítő adatait, és győződjön meg arról, hogy az IMAP-hozzáférés engedélyezve van a fiókbeállításaiban.
+**Mi az Aspose.Email .NET-hez?**  
+Ez egy olyan könyvtár, amely megkönnyíti az e-mail műveletek kezelését, és különféle protokollokat, például az IMAP-ot támogatja.
 
-**3. kérdés: Ingyenesen használhatom az Aspose.Emailt?**
+**Hogyan kezeljem a hitelesítés során fellépő hibákat?**  
+Ellenőrizze a hitelesítő adatait, és győződjön meg arról, hogy az IMAP-hozzáférés engedélyezve van a fiókbeállításaiban.
+
+**Ingyenesen használhatom az Aspose.Emailt?**  
 3. válasz: Igen, ingyenes próbaverzióval kezdheti. Bővített funkciókért érdemes licencet vásárolni.
 
-**4. kérdés: Lehetséges az almappákból származó e-mailek listázása az Aspose.Email használatával?**
-A4: Teljesen! A rekurzív jelző beállításával a `ListMessages`, az összes beágyazott mappából lekérheti az üzeneteket.
+**Lehetséges az almappákból származó e-mailek listázása az Aspose.Email használatával?**  
+Teljesen! A rekurzív jelző beállításával a `ListMessages`, az összes beágyazott mappából lekérheti az üzeneteket.
 
-**5. kérdés: Melyek az IMAP-kliensek néhány gyakori felhasználási módja a .NET-alkalmazásokban?**
-A5: Gyakori felhasználási módok közé tartozik az e-mail-szűrés, az automatizált válaszok és az integráció más üzleti szoftvermegoldásokkal.
+**Melyek az IMAP-kliensek néhány gyakori felhasználási módja a .NET-alkalmazásokban?**  
+Gyakori felhasználási módok közé tartozik az e-mail-szűrés, az automatizált válaszok és az integráció más üzleti szoftvermegoldásokkal.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Email .NET dokumentációhoz](https://reference.aspose.com/email/net/)

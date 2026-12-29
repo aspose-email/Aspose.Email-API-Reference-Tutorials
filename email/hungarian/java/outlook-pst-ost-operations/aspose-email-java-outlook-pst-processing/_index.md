@@ -202,19 +202,19 @@ Az útmutató követésével megtanultad, hogyan tölthetsz be és dolgozhatsz f
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű PST fájlokat?**
-A1: Használjon streaming technikákat és biztosítson hatékony memóriakezelést nagy fájlok feldolgozásához a rendszer erőforrásainak túlterhelése nélkül.
+**Hogyan kezelhetem hatékonyan a nagyméretű PST fájlokat?**  
+Használjon streaming technikákat és biztosítson hatékony memóriakezelést nagy fájlok feldolgozásához a rendszer erőforrásainak túlterhelése nélkül.
 
-**2. kérdés: Használható-e az Aspose.Email Java-hoz webes alkalmazásban?**
-A2: Igen, integrálható webes alkalmazásokba többek között servletek vagy Spring Boot keretrendszerek segítségével.
+**Használható-e az Aspose.Email Java-hoz webes alkalmazásban?**  
+Igen, integrálható webes alkalmazásokba többek között servletek vagy Spring Boot keretrendszerek segítségével.
 
-**3. kérdés: Hogyan kinyerhetem az e-mail mellékleteket a PST fájlokból?**
-A3: Használja a `MapiMessage` osztály a mellékletek programozott eléréséhez és mentéséhez.
+**Hogyan kinyerhetem az e-mail mellékleteket a PST fájlokból?**  
+Használja a `MapiMessage` osztály a mellékletek programozott eléréséhez és mentéséhez.
 
-**4. kérdés: Az Aspose.Email kompatibilis az Outlook PST fájlok összes verziójával?**
-A4: Igen, a PST fájlformátumok széles skáláját támogatja a különböző Outlook verziókban.
+**Az Aspose.Email kompatibilis az Outlook PST fájlok összes verziójával?**  
+Igen, a PST fájlformátumok széles skáláját támogatja a különböző Outlook verziókban.
 
-**5. kérdés: Milyen gyakori problémák merülnek fel a PST fájlok feldolgozása során?**
+**Milyen gyakori problémák merülnek fel a PST fájlok feldolgozása során?**  
 5. válasz: Előfordulhatnak olyan problémák, mint a sérült fájlok vagy a nem támogatott formátumok; gondoskodjon a megfelelő hibakezelésről és formátumérvényesítésről a kódban.
 
 ## Erőforrás

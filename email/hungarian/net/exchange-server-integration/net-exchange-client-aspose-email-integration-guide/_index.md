@@ -167,20 +167,20 @@ Készen áll alkalmazása fejlesztésére? Vezesse be ezeket a megoldásokat mé
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Email for .NET elsődleges célja?**
-A1: Zökkenőmentes e-mail-kezelést és interakciót tesz lehetővé az Exchange Server környezetekben .NET alkalmazásokon keresztül.
+**Mi az Aspose.Email for .NET elsődleges célja?**  
+Zökkenőmentes e-mail-kezelést és interakciót tesz lehetővé az Exchange Server környezetekben .NET alkalmazásokon keresztül.
 
-**2. kérdés: Hogyan kezeljem a hitelesítési hibákat egy ExchangeClient inicializálásakor?**
-A2: Győződjön meg arról, hogy a hitelesítő adatai helyesek, és ellenőrizze a hálózati engedélyeket a szerver eléréséhez.
+**Hogyan kezeljem a hitelesítési hibákat egy ExchangeClient inicializálásakor?**  
+Győződjön meg arról, hogy a hitelesítő adatai helyesek, és ellenőrizze a hálózati engedélyeket a szerver eléréséhez.
 
-**3. kérdés: Hatékonyan képes az Aspose.Email nagy mennyiségű e-mailt kezelni?**
-A3: Igen, az adat-visszakeresési műveletek optimalizálásával és az erőforrások hatékony kezelésével.
+**Hatékonyan képes az Aspose.Email nagy mennyiségű e-mailt kezelni?**  
+Igen, az adat-visszakeresési műveletek optimalizálásával és az erőforrások hatékony kezelésével.
 
-**4. kérdés: Az Exchange-en kívül más e-mail-kiszolgálók is támogatottak?**
-A4: Bár ez az útmutató az Exchange-re összpontosít, az Aspose.Email a POP3, IMAP és SMTP protokollokat is támogatja.
+**Az Exchange-en kívül más e-mail-kiszolgálók is támogatottak?**  
+Bár ez az útmutató az Exchange-re összpontosít, az Aspose.Email a POP3, IMAP és SMTP protokollokat is támogatja.
 
-**5. kérdés: Hogyan oldhatom meg az üzenetlistázással kapcsolatos problémákat?**
-V5: Ellenőrizze a mappa jogosultságait, és győződjön meg arról, hogy a megadott URI helyes.
+**Hogyan oldhatom meg az üzenetlistázással kapcsolatos problémákat?**  
+Ellenőrizze a mappa jogosultságait, és győződjön meg arról, hogy a megadott URI helyes.
 
 ## Erőforrás
 

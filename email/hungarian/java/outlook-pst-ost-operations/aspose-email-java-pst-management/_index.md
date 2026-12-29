@@ -184,19 +184,20 @@ Ebben az oktatóanyagban megtanultad, hogyan használhatod ki az Aspose.Email fo
 Készen állsz a kezdésre? Vezesd be ezeket a megoldásokat, és nézd meg, hogyan alakíthatják át az e-mail-kezelési folyamataidat!
 
 ## GYIK szekció
-**1. kérdés: Mi az a PST fájl, és miért érdemes használni?**
+
+**Mi az a PST fájl, és miért érdemes használni?**  
 V: A PST (Personal Storage Table) fájlt a Microsoft Outlook használja e-mailek, mellékletek, naptári események és egyéb adatok tárolására. Hasznos e-mailek biztonsági mentéséhez vagy kliensek közötti átviteléhez.
 
-**2. kérdés: Az Aspose.Email képes kezelni a nagyméretű PST fájlokat?**
+**Az Aspose.Email képes kezelni a nagyméretű PST fájlokat?**  
 V: Igen, az Aspose.Email hatékonyan kezeli a nagyméretű PST-fájlokat Unicode-támogatással, így ideális a kiterjedt e-mail archívumok számára.
 
-**3. kérdés: Hogyan oldhatom meg a kódomban előforduló fájlelérési útvonal hibákat?**
+**Hogyan oldhatom meg a kódomban előforduló fájlelérési útvonal hibákat?**  
 V: Győződjön meg arról, hogy a megadott könyvtárak léteznek, és az alkalmazás rendelkezik olvasási/írási engedéllyel ezeken a helyeken. Használjon try-catch blokkokat a kivételek szabályos kezeléséhez.
 
-**4. kérdés: Van mód arra, hogy egy meglévő PST fájlt új e-mailekkel frissítsek?**
+**Van mód arra, hogy egy meglévő PST fájlt új e-mailekkel frissítsek?**  
 V: Igen, az Aspose.Email funkcióival megnyithat egy meglévő PST fájlt, és új elemeket adhat hozzá anélkül, hogy a teljes fájlt újra kellene létrehoznia.
 
-**5. kérdés: Milyen gyakori problémák merülnek fel PST fájlok létrehozásakor?**
+**Milyen gyakori problémák merülnek fel PST fájlok létrehozásakor?**  
 V: Gyakori problémák lehetnek a helytelen fájlelérési utak, a nem megfelelő jogosultságok vagy a nem kezelt erőforrások, amelyek memóriaszivárgást okozhatnak. Mindig ellenőrizze az elérési utakat, és megfelelően szabaduljon meg az erőforrásoktól.
 
 ## Erőforrás

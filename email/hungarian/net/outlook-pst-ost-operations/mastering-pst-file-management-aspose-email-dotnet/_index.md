@@ -119,20 +119,21 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan állíthatja be és haszná
 Készen állsz a megvalósításra? Próbáld meg elolvasni az első PST fájlodat még ma!
 
 ## GYIK szekció (H2)
-**1. kérdés: Hogyan kezelhetem a nagy PST fájlokat anélkül, hogy elfogyna a memória?**
-A1: Az Aspose.Email beépített lehetőségeivel hatékonyan kezelheti az erőforrásokat inkrementális feldolgozási technikákkal.
 
-**2. kérdés: Olvashatok OST fájlokat az Aspose.Email for .NET segítségével?**
-A2: Igen, az Aspose.Email támogatja mind az OST, mind a PST fájlok olvasását és konvertálását.
+**Hogyan kezelhetem a nagy PST fájlokat anélkül, hogy elfogyna a memória?**  
+Az Aspose.Email beépített lehetőségeivel hatékonyan kezelheti az erőforrásokat inkrementális feldolgozási technikákkal.
 
-**3. kérdés: Melyek az Aspose.Email .NET-hez való használatának fő előnyei?**
-A3: Leegyszerűsíti az e-mail fájlok kezelését olyan hatékony funkciókkal, mint a konvertálás, a formátum-visszakeresés és a zökkenőmentes integrációs képességek.
+**Olvashatok OST fájlokat az Aspose.Email for .NET segítségével?**  
+Igen, az Aspose.Email támogatja mind az OST, mind a PST fájlok olvasását és konvertálását.
 
-**4. kérdés: Hogyan oldhatom meg a telepítés során felmerülő problémákat?**
+**Melyek az Aspose.Email .NET-hez való használatának fő előnyei?**  
+Leegyszerűsíti az e-mail fájlok kezelését olyan hatékony funkciókkal, mint a konvertálás, a formátum-visszakeresés és a zökkenőmentes integrációs képességek.
+
+**Hogyan oldhatom meg a telepítés során felmerülő problémákat?**  
 4. válasz: Győződjön meg arról, hogy minden függőség megfelelően telepítve van, és ellenőrizze a licencbeállításokat, ha korlátozásokat tapasztal.
 
-**5. kérdés: Vannak-e alternatívái az Aspose.Emailnek a PST fájlok .NET-ben történő kezelésére?**
-V5: Bár léteznek más könyvtárak is, az Aspose.Email átfogó funkciókat és robusztus támogatást kínál, vállalati felhasználási esetekre szabva.
+**Vannak-e alternatívái az Aspose.Emailnek a PST fájlok .NET-ben történő kezelésére?**  
+Bár léteznek más könyvtárak is, az Aspose.Email átfogó funkciókat és robusztus támogatást kínál, vállalati felhasználási esetekre szabva.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose e-mail dokumentáció](https://reference.aspose.com/email/net/)

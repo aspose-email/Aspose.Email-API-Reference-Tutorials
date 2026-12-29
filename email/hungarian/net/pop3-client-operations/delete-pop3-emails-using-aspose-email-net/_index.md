@@ -116,20 +116,21 @@ A következő lépések közé tartozik az Aspose.Email for .NET egyéb funkció
 Nyugodtan kísérletezz a kóddal, és igazítsd azt bonyolultabb helyzetekhez!
 
 ## GYIK szekció
-**1. kérdés: Hogyan kezeljem a hitelesítési hibákat?**
-V1: Ellenőrizze a felhasználónevét és jelszavát. Győződjön meg róla, hogy a szervere engedélyezi a POP3-kapcsolatokat.
 
-**2. kérdés: Ez a módszer törölheti az e-maileket egy megosztott szerveren lévő összes fiókból?**
-A2: Nem, győződjön meg arról, hogy a megfelelő postaládához csatlakozik a megfelelő hitelesítő adatokkal.
+**Hogyan kezeljem a hitelesítési hibákat?**  
+Ellenőrizze a felhasználónevét és jelszavát. Győződjön meg róla, hogy a szervere engedélyezi a POP3-kapcsolatokat.
 
-**3. kérdés: Mi történik, ha egy e-mail letöltése folyamatban van, miközben megpróbálom törölni?**
-A3: Az Aspose.Email az ilyen ütközéseket kecsesen kezeli; azonban egy rövid szünet utáni újrapróbálkozás segíthet.
+**Ez a módszer törölheti az e-maileket egy megosztott szerveren lévő összes fiókból?**  
+Nem, győződjön meg arról, hogy a megfelelő postaládához csatlakozik a megfelelő hitelesítő adatokkal.
 
-**4. kérdés: Hogyan integrálhatom ezt más rendszerekkel?**
+**Mi történik, ha egy e-mail letöltése folyamatban van, miközben megpróbálom törölni?**  
+Az Aspose.Email az ilyen ütközéseket kecsesen kezeli; azonban egy rövid szünet utáni újrapróbálkozás segíthet.
+
+**Hogyan integrálhatom ezt más rendszerekkel?**  
 4. válasz: API-k vagy üzenetsorok használatával indítsa el a törlési folyamatot külső alkalmazásokból.
 
-**5. kérdés: Vannak-e korlátozások az egyszerre törölhető e-mailek számára vonatkozóan?**
-V5: Bár az Aspose.Email hatékony, vegye figyelembe a szerverkorlátozásokat, és sok e-mail törlése esetén fontolja meg a kötegelt műveleteket.
+**Vannak-e korlátozások az egyszerre törölhető e-mailek számára vonatkozóan?**  
+Bár az Aspose.Email hatékony, vegye figyelembe a szerverkorlátozásokat, és sok e-mail törlése esetén fontolja meg a kötegelt műveleteket.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Email dokumentáció](https://reference.aspose.com/email/net/)

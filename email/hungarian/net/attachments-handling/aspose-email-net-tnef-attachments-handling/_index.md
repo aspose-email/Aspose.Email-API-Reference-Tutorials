@@ -164,20 +164,21 @@ Ebben az oktatóanyagban megtanultad, hogyan kezeld hatékonyan `MailMessage` TN
 Nyugodtan ossza meg visszajelzését, vagy tegyen fel kérdéseket a [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10).
 
 ## GYIK szekció
-**1. kérdés: Frissíthetem más e-mail formátumú mellékleteket?**
-V1: Igen, az Aspose.Email több formátumot is támogat, például az MSG-t és az EML-t. A kódot ennek megfelelően kell módosítani a különböző formátumokhoz.
 
-**2. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű mellékleteket?**
+**Frissíthetem más e-mail formátumú mellékleteket?**  
+Igen, az Aspose.Email több formátumot is támogat, például az MSG-t és az EML-t. A kódot ennek megfelelően kell módosítani a különböző formátumokhoz.
+
+**Hogyan kezelhetem hatékonyan a nagyméretű mellékleteket?**  
 2. válasz: A memóriahasználat csökkentése érdekében érdemes lehet csatolmányadatokat streamelni, különösen a nagyon nagy fájlok esetén.
 
-**3. kérdés: Van-e korlátozás a frissíthető mellékletek számára?**
-A3: Az Aspose.Email számos mellékletet kezel, de a teljesítményük a rendszer erőforrásaitól és a fájlméretektől függően változhat.
+**Van-e korlátozás a frissíthető mellékletek számára?**  
+Az Aspose.Email számos mellékletet kezel, de a teljesítményük a rendszer erőforrásaitól és a fájlméretektől függően változhat.
 
-**4. kérdés: Integrálhatom ezt a megoldást egy meglévő .NET projektbe?**
-A4: Igen, egyszerűen csak vegye fel az Aspose.Email könyvtárat függőségként a projektbe.
+**Integrálhatom ezt a megoldást egy meglévő .NET projektbe?**  
+Igen, egyszerűen csak vegye fel az Aspose.Email könyvtárat függőségként a projektbe.
 
-**5. kérdés: Mi van, ha az e-mailem nem képes mellékleteket tartalmaz?**
-V5: A jelenlegi implementáció a képfájlok frissítésére összpontosít. Kiterjeszthető más típusok kezelésére is a MIME-típusaik ellenőrzésével és ennek megfelelő frissítéssel.
+**Mi van, ha az e-mailem nem képes mellékleteket tartalmaz?**  
+A jelenlegi implementáció a képfájlok frissítésére összpontosít. Kiterjeszthető más típusok kezelésére is a MIME-típusaik ellenőrzésével és ennek megfelelő frissítéssel.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Email .NET-hez](https://reference.aspose.com/email/net/)

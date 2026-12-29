@@ -121,20 +121,21 @@ Ebben az oktatóanyagban megtanultad, hogyan lehet hatékonyan előre lekérni a
 Az Aspose.Email képességeinek további felfedezéséhez érdemes lehet további funkciókat is kipróbálni, például a mellékletek kezelését vagy az e-mailek ütemezését. Javasoljuk, hogy valósítsa meg a megoldást a projektjeiben, és nézze meg, hogyan egyszerűsítheti az e-mail-kezelési folyamatait.
 
 ## GYIK szekció
-**1. kérdés: Milyen rendszerkövetelmények vonatkoznak az Aspose.Email .NET-hez való használatához?**
+
+**Milyen rendszerkövetelmények vonatkoznak az Aspose.Email .NET-hez való használatához?**  
 1. válasz: Szüksége van a .NET Framework vagy a .NET Core kompatibilis verziójára, valamint egy Exchange-kiszolgálóhoz való hozzáférésre.
 
-**2. kérdés: Használhatom az Aspose.Emailt az Exchange különböző verzióival?**
-A2: Igen, az Aspose.Email a Microsoft Exchange Server különböző verzióit támogatja az EWS-en keresztül.
+**Használhatom az Aspose.Emailt az Exchange különböző verzióival?**  
+Igen, az Aspose.Email a Microsoft Exchange Server különböző verzióit támogatja az EWS-en keresztül.
 
-**3. kérdés: Hogyan oldhatom meg az Exchange kiszolgálóval kapcsolatos kapcsolódási problémákat?**
+**Hogyan oldhatom meg az Exchange kiszolgálóval kapcsolatos kapcsolódási problémákat?**  
 3. válasz: Ellenőrizze a hálózati beállításokat, győződjön meg a hitelesítő adatok helyességéről, és keressen rá a tűzfalkorlátozásokra.
 
-**4. kérdés: Milyen alternatívái vannak az üzenetméretek előzetes lehívásának?**
+**Milyen alternatívái vannak az üzenetméretek előzetes lehívásának?**  
 4. válasz: Alternatívák lehetnek a teljes üzenetek letöltése vagy az EWS szűrők használata az eredmények szűkítésére a részletek lekérése előtt.
 
-**5. kérdés: Alkalmas-e az Aspose.Email vállalati szintű alkalmazásokhoz?**
-V5: Igen, úgy tervezték, hogy hatékonyan kezeljen nagy mennyiségű e-mail adatot, és jól integrálható más rendszerekkel.
+**Alkalmas-e az Aspose.Email vállalati szintű alkalmazásokhoz?**  
+Igen, úgy tervezték, hogy hatékonyan kezeljen nagy mennyiségű e-mail adatot, és jól integrálható más rendszerekkel.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Email .NET dokumentáció](https://reference.aspose.com/email/net/)

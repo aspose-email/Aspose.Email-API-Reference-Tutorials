@@ -142,20 +142,21 @@ Az útmutató követésével megtanultad, hogyan használhatod az Aspose.Email f
 Készen állsz arra, hogy a .NET-es e-mail-kezelésedet a következő szintre emeld? Kezdd el alkalmazni ezeket a technikákat a projektjeidben még ma!
 
 ## GYIK szekció
-**1. kérdés: Mi az alapértelmezett port az SSL-t használó IMAP-kapcsolatokhoz?**
-V1: Az IMAP-kiszolgálókkal való SSL-kapcsolatok alapértelmezett portja a 993.
 
-**2. kérdés: Használhatom az Aspose.Emailt fizetős licenc nélkül?**
-A2: Igen, ingyenes próbaverzióval felfedezheti a funkcióit.
+**Mi az alapértelmezett port az SSL-t használó IMAP-kapcsolatokhoz?**  
+Az IMAP-kiszolgálókkal való SSL-kapcsolatok alapértelmezett portja a 993.
 
-**3. kérdés: Hogyan kezeljem a hitelesítési hibákat az Aspose.Emailben?**
+**Használhatom az Aspose.Emailt fizetős licenc nélkül?**  
+Igen, ingyenes próbaverzióval felfedezheti a funkcióit.
+
+**Hogyan kezeljem a hitelesítési hibákat az Aspose.Emailben?**  
 3. válasz: Győződjön meg arról, hogy a felhasználóneve és jelszava helyes. Ellenőrizze, hogy az IMAP-kiszolgáló igényel-e további beállításokat vagy konfigurációkat.
 
-**4. kérdés: Milyen titkosítási protokollokat támogat az Aspose.Email?**
-A4: Támogatja a TLS-t, amelyet általában a biztonságos e-mail kommunikációhoz használnak.
+**Milyen titkosítási protokollokat támogat az Aspose.Email?**  
+Támogatja a TLS-t, amelyet általában a biztonságos e-mail kommunikációhoz használnak.
 
-**5. kérdés: Hogyan optimalizálhatom a teljesítményt e-mailek lekérésekor?**
-A5: Csak a szükséges adatokat kérje le, szűrők segítségével szűkítse az eredményeket, és vegye figyelembe az aszinkron műveleteket.
+**Hogyan optimalizálhatom a teljesítményt e-mailek lekérésekor?**  
+Csak a szükséges adatokat kérje le, szűrők segítségével szűkítse az eredményeket, és vegye figyelembe az aszinkron műveleteket.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Email .NET referencia](https://reference.aspose.com/email/net/)

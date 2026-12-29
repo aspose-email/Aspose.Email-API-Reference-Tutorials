@@ -134,20 +134,21 @@ Ebben az oktatóanyagban megtanultad, hogyan hozhatsz létre új Outlook PST fá
 Készen állsz kipróbálni? Vezesd be a megoldást, és nézd meg, milyen zökkenőmentes lehet a PST fájlok kezelése az Aspose.Email segítségével!
 
 ## GYIK szekció
-**1. kérdés: Milyen rendszerkövetelmények szükségesek az Aspose.Email .NET használatához?**
+
+**Milyen rendszerkövetelmények szükségesek az Aspose.Email .NET használatához?**  
 1. válasz: Szüksége van egy kompatibilis .NET fejlesztői környezetre és egy IDE-hez, például a Visual Studio-hoz való hozzáférésre.
 
-**2. kérdés: Hogyan kezeljem a kivételeket PST fájlok létrehozásakor vagy módosításakor?**
-A2: Implementáljon try-catch blokkokat a kód köré a hibák, például a fájlhozzáférési problémák vagy az érvénytelen elérési utak szabályos kezelése érdekében.
+**Hogyan kezeljem a kivételeket PST fájlok létrehozásakor vagy módosításakor?**  
+Implementáljon try-catch blokkokat a kód köré a hibák, például a fájlhozzáférési problémák vagy az érvénytelen elérési utak szabályos kezelése érdekében.
 
-**3. kérdés: Létrehozhat az Aspose.Email 50 GB-nál nagyobb PST fájlokat?**
+**Létrehozhat az Aspose.Email 50 GB-nál nagyobb PST fájlokat?**  
 3. válasz: Igen, de győződjön meg arról, hogy elegendő lemezterülettel rendelkezik, és vegye figyelembe a teljesítményre gyakorolt hatásokat a nagyon nagy fájlok esetén.
 
-**4. kérdés: Mi történik, ha már létezik egy azonos nevű almappa?**
-A4: A `AddSubFolder` metódus nem ír felül egy meglévő mappát; kivételt dob. Ezt a hozzáadás előtt ellenőrizd.
+**Mi történik, ha már létezik egy azonos nevű almappa?**  
+A `AddSubFolder` metódus nem ír felül egy meglévő mappát; kivételt dob. Ezt a hozzáadás előtt ellenőrizd.
 
-**5. kérdés: Hogyan tudom tovább testreszabni a PST fájlok létrehozását?**
-V5: Az Aspose.Email dokumentációjában további beállításokat és módszereket találhat a PST fájlok testreszabásához az alapvető műveleteken túl.
+**Hogyan tudom tovább testreszabni a PST fájlok létrehozását?**  
+Az Aspose.Email dokumentációjában további beállításokat és módszereket találhat a PST fájlok testreszabásához az alapvető műveleteken túl.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Email .NET referencia](https://reference.aspose.com/email/net/)

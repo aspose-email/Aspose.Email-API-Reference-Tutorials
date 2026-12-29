@@ -168,20 +168,21 @@ Az útmutató követésével megtanultad, hogyan állíthatod be az Aspose.Email
 Fedezze fel az Aspose.Email további funkcióit a rendelkezésre álló kiterjedt dokumentáció segítségével. [itt](https://reference.aspose.com/email/java/).
 
 ## GYIK szekció
-**1. kérdés: Testreszabhatom a szavazási lehetőségeket az „Igen”, „Nem” és „Talán” lehetőségeken túl?**
-V1: Igen, beállíthat egyéni címkéket a szavazógombokhoz a következő használatával: `setVotingButtons()`.
 
-**2. kérdés: Hogyan oldhatom meg a beágyazott webkiszolgálóval (EWS) kapcsolatos kapcsolódási problémákat?**
+**Testreszabhatom a szavazási lehetőségeket az „Igen”, „Nem” és „Talán” lehetőségeken túl?**  
+Igen, beállíthat egyéni címkéket a szavazógombokhoz a következő használatával: `setVotingButtons()`.
+
+**Hogyan oldhatom meg a beágyazott webkiszolgálóval (EWS) kapcsolatos kapcsolódási problémákat?**  
 2. válasz: Ellenőrizze a hitelesítő adatok helyességét, és győződjön meg arról, hogy nincsenek hálózati korlátozások. További segítségért tekintse meg az Aspose fórumot.
 
-**3. kérdés: Az Aspose.Email kompatibilis a Java összes verziójával?**
-A3: Bár bizonyos JDK-kon tesztelték, mindig tekintse meg a [kompatibilitási útmutató](https://reference.aspose.com/email/java/) a részletekért.
+**Az Aspose.Email kompatibilis a Java összes verziójával?**  
+Bár bizonyos JDK-kon tesztelték, mindig tekintse meg a [kompatibilitási útmutató](https://reference.aspose.com/email/java/) a részletekért.
 
-**4. kérdés: Mi van, ha az e-mailjeim nem érkeznek meg?**
+**Mi van, ha az e-mailjeim nem érkeznek meg?**  
 4. válasz: Ellenőrizze az e-mail-kiszolgáló beállításait, és győződjön meg arról, hogy az EWS-kliens megfelelően van konfigurálva. Tekintse át a naplókat az esetleges hibaüzenetekért.
 
-**5. kérdés: Integrálhatom az Aspose.Emailt más rendszerekkel?**
-V5: Igen, integrálható különféle Java keretrendszerekkel és alkalmazásokkal a funkcionalitás javítása érdekében.
+**Integrálhatom az Aspose.Emailt más rendszerekkel?**  
+Igen, integrálható különféle Java keretrendszerekkel és alkalmazásokkal a funkcionalitás javítása érdekében.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose e-mail dokumentáció](https://reference.aspose.com/email/java/)

@@ -134,19 +134,20 @@ Az útmutató követésével megtanultad, hogyan csatlakozhatsz egy IMAP-kiszolg
 Próbálja meg megvalósítani a megoldást a projektjeiben még ma!
 
 ## GYIK szekció (H2)
-**1. kérdés: Hogyan kezeljem a hitelesítési hibákat az Aspose.Email használatával?**
+
+**Hogyan kezeljem a hitelesítési hibákat az Aspose.Email használatával?**  
 1. válasz: Győződjön meg arról, hogy a hitelesítő adatai helyesek, és hogy a szerver támogatja az SSL-t, ha a 993-as portot használja. Ha a problémák továbbra is fennállnak, ellenőrizze a hálózati kapcsolatot és a tűzfal beállításait.
 
-**2. kérdés: Használhatom az Aspose.Emailt nem IMAP e-mail protokollokhoz?**
-A2: Igen! Az Aspose.Email többek között a POP3 és SMTP protokollokat is támogatja.
+**Használhatom az Aspose.Emailt nem IMAP e-mail protokollokhoz?**  
+Igen! Az Aspose.Email többek között a POP3 és SMTP protokollokat is támogatja.
 
-**3. kérdés: Hogyan javíthatom a teljesítményt nagy postaládákkal való munka során?**
-A3: Szelektív lekérési technikákat alkalmazzon, hogy csak a szükséges adatokat kérje le, csökkentve ezzel a sávszélesség-felhasználást.
+**Hogyan javíthatom a teljesítményt nagy postaládákkal való munka során?**  
+Szelektív lekérési technikákat alkalmazzon, hogy csak a szükséges adatokat kérje le, csökkentve ezzel a sávszélesség-felhasználást.
 
-**4. kérdés: Van mód a funkciók tesztelésére licenc vásárlása nélkül?**
+**Van mód a funkciók tesztelésére licenc vásárlása nélkül?**  
 4. válasz: Igen, az Aspose ingyenes próbaverziókat kínál. A tesztelés idejére ideiglenes licencet kérhet a teljes funkcionalitás eléréséhez.
 
-**5. kérdés: Milyen gyakori buktatók vannak az IMAP és a C# használatakor?**
+**Milyen gyakori buktatók vannak az IMAP és a C# használatakor?**  
 5. válasz: Gyakori problémák a helytelen szerverbeállítások és a nem megfelelő kivételkezelés. Mindig ellenőrizze a kapcsolati paramétereket, és alkalmazzon robusztus hibakezelési logikát.
 
 ## Erőforrás

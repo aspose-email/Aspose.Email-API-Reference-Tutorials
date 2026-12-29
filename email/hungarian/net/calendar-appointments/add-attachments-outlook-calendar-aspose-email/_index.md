@@ -139,19 +139,19 @@ Az Aspose.Email képességeinek további felfedezéséhez érdemes kipróbálni 
 
 ## GYIK szekció
 
-**1. kérdés: Hozzáadhatok több mellékletet egyetlen eseményhez?**
+**Hozzáadhatok több mellékletet egyetlen eseményhez?**  
 Igen, a megvalósítási útmutatóban látható módon végigpörgetheti a fájlokat, és egyenként csatolhatja azokat.
 
-**2. kérdés: Milyen fájltípusok támogatottak a mellékletek esetén?**
+**Milyen fájltípusok támogatottak a mellékletek esetén?**  
 Az Outlook által támogatott összes elterjedt fájlformátum, például a PDF, DOCX, PPTX stb., használható mellékletként.
 
-**3. kérdés: Vannak-e korlátozások a mellékletek méretére vonatkozóan?**
+**Vannak-e korlátozások a mellékletek méretére vonatkozóan?**  
 Az Outlooknak saját korlátozásai vannak a naptáresemények és mellékletek maximális méretét illetően. Győződjön meg arról, hogy a fájljai megfelelnek ezeknek a korlátozásoknak.
 
-**4. kérdés: Hogyan kezeljem a kivételeket, ha a mellékletek hozzáadása sikertelen?**
+**Hogyan kezeljem a kivételeket, ha a mellékletek hozzáadása sikertelen?**  
 Implementáljon try-catch blokkokat a fájlműveletek köré, hogy szabályosan kezelje a hibákat, például a hiányzó fájlokat vagy az engedélyezési problémákat.
 
-**5. kérdés: Használható ez a funkció az Outlookon kívül más levelezőprogramokkal is?**
+**Használható ez a funkció az Outlookon kívül más levelezőprogramokkal is?**  
 Az Aspose.Email számos e-mail klienst támogat, de az egyes funkciók eltérőek lehetnek. A kliensspecifikus funkciókért tekintse meg a dokumentációt.
 
 ## Erőforrás

@@ -130,19 +130,19 @@ Ebben az oktatóanyagban megtanultad, hogyan állíthatsz be egy SMTP-klienst eg
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan tesztelhetem az SMTP kliens konfigurációját tényleges e-mailek küldése nélkül?**  
+**Hogyan tesztelhetem az SMTP kliens konfigurációját tényleges e-mailek küldése nélkül?**  
 Használj tesztelési környezetet vagy alternatív szervert a beállítások ellenőrzéséhez az éles indítás előtt.
 
-**2. kérdés: Milyen biztonsági következményei vannak egy adott IP-címhez való kötésnek?**  
+**Milyen biztonsági következményei vannak egy adott IP-címhez való kötésnek?**  
 Egy adott IP-címhez való kötés kiszámítható hálózati útvonalakat biztosít, és csökkenti a dinamikus IP-címváltozásokkal járó kockázatokat.
 
-**3. kérdés: Az Aspose.Email képes az SMTP-n kívül több e-mail protokollt is kezelni?**  
+**Az Aspose.Email képes az SMTP-n kívül több e-mail protokollt is kezelni?**  
 Igen, támogatja a POP3, IMAP4 és más protokollokat. Ellenőrizze [Az Aspose dokumentációja](https://reference.aspose.com/email/net/) további részletekért.
 
-**4. kérdés: Van mód az e-mail mellékletek kezelésére az Aspose.Email segítségével?**  
+**Van mód az e-mail mellékletek kezelésére az Aspose.Email segítségével?**  
 Az Aspose.Email robusztus metódusokat kínál a mellékletek kezelésére. Fedezze fel az API-t a mellékletkezelési funkciókhoz.
 
-**5. kérdés: Hogyan kezeljem a hibákat, amikor e-maileket küldök az Aspose.Email-en keresztül?**  
+**Hogyan kezeljem a hibákat, amikor e-maileket küldök az Aspose.Email-en keresztül?**  
 Hibakezelés implementálása try-catch blokkok használatával, és részletes üzenetek naplózása a hibaelhárításhoz.
 
 ## Erőforrás

@@ -147,20 +147,20 @@ Készen állsz az e-mailek optimalizálására? Próbáld ki még ma!
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan szerezhetek ideiglenes licencet az Aspose.Email for .NET-hez?**
-A1: Látogassa meg a [Aspose ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Email for .NET-hez?**  
+Látogassa meg a [Aspose ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) hogy kérjen egyet.
 
-**2. kérdés: Eltávolíthatok egyszerre több tulajdonságot az Aspose.Email segítségével?**
-A2: Igen, ciklus segítségével több tulajdonságot is iterálhat és távolíthat el.
+**Eltávolíthatok egyszerre több tulajdonságot az Aspose.Email segítségével?**  
+Igen, ciklus segítségével több tulajdonságot is iterálhat és távolíthat el.
 
-**3. kérdés: Milyen gyakori problémák merülnek fel a melléklettulajdonságok eltávolításakor?**
+**Milyen gyakori problémák merülnek fel a melléklettulajdonságok eltávolításakor?**  
 3. válasz: Gyakori problémák az érvénytelen tulajdonságazonosítók és a fájlhozzáférési hibák. Mindig ellenőrizze az elérési utakat és az azonosítókat.
 
-**4. kérdés: Hogyan kezeli az Aspose.Email for .NET a különböző e-mail formátumokat?**
-A4: Számos formátumot támogat, beleértve az MSG-t és az EML-t is, így sokoldalúan használható különféle alkalmazásokhoz.
+**Hogyan kezeli az Aspose.Email for .NET a különböző e-mail formátumokat?**  
+Számos formátumot támogat, beleértve az MSG-t és az EML-t is, így sokoldalúan használható különféle alkalmazásokhoz.
 
-**5. kérdés: Milyen előnyei vannak az Aspose.Email .NET-hez való használatának?**
-A5: Az előnyök közé tartozik az e-mail-feldolgozási funkciók robusztus támogatása, a nagy teljesítmény és a más rendszerekkel való egyszerű integráció.
+**Milyen előnyei vannak az Aspose.Email .NET-hez való használatának?**  
+Az előnyök közé tartozik az e-mail-feldolgozási funkciók robusztus támogatása, a nagy teljesítmény és a más rendszerekkel való egyszerű integráció.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose Email .NET referencia](https://reference.aspose.com/email/net/)

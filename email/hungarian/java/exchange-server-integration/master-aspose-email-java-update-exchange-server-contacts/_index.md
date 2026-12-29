@@ -122,20 +122,21 @@ Az alkalmazás optimalizálásához:
 Az útmutató követésével megtanultad, hogyan csatlakozhatsz, kérhetsz le és frissíthetsz névjegyeket egy Exchange szerveren az Aspose.Email for Java használatával. Ezekkel a készségekkel könnyedén integrálhatod a névjegykezelési funkciókat a Java alkalmazásaidba. Az Aspose.Email képességeinek további felfedezéséhez érdemes áttanulmányozni a kiterjedt dokumentációt, vagy kísérletezni a fejlettebb funkciókkal.
 
 ## GYIK szekció
-**1. kérdés: Mi a célja? `getMailboxInfo().getContactsUri()`?**
-A1: Lekéri az Exchange postaládában tárolt névjegyek eléréséhez szükséges URI-t.
 
-**2. kérdés: Frissíthetek egyszerre több elérhetőségi adatot?**
-A2: Igen, végigmehet a névjegyek listáján, és szükség szerint módosíthatja azt.
+**Mi a célja? `getMailboxInfo().getContactsUri()`?**  
+Lekéri az Exchange postaládában tárolt névjegyek eléréséhez szükséges URI-t.
 
-**3. kérdés: Hogyan kezeljem a hitelesítési hibákat csatlakozáskor?**
+**Frissíthetek egyszerre több elérhetőségi adatot?**  
+Igen, végigmehet a névjegyek listáján, és szükség szerint módosíthatja azt.
+
+**Hogyan kezeljem a hitelesítési hibákat csatlakozáskor?**  
 3. válasz: Győződjön meg arról, hogy a hitelesítő adatai helyesek, és hogy a szerver URL-címe pontos. Ha a problémák továbbra is fennállnak, ellenőrizze a hálózati kapcsolódási problémákat.
 
-**4. kérdés: Mit kell figyelembe vennem az Aspose.Email teljesítményének optimalizálásához?**
-A4: Figyelemmel kíséri az erőforrás-felhasználást, optimalizálja a memóriakezelést, és profilt készít az alkalmazásáról a szűk keresztmetszetek azonosítása érdekében.
+**Mit kell figyelembe vennem az Aspose.Email teljesítményének optimalizálásához?**  
+Figyelemmel kíséri az erőforrás-felhasználást, optimalizálja a memóriakezelést, és profilt készít az alkalmazásáról a szűk keresztmetszetek azonosítása érdekében.
 
-**5. kérdés: Vannak-e korlátozások a névjegyek frissítése során?**
-A5: Legyen tisztában az Exchange szerver által előírt sebességkorlátokkal, és a kivételeket szabályosan kezelje a kódjában.
+**Vannak-e korlátozások a névjegyek frissítése során?**  
+Legyen tisztában az Exchange szerver által előírt sebességkorlátokkal, és a kivételeket szabályosan kezelje a kódjában.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Email Java referencia](https://reference.aspose.com/email/java/)

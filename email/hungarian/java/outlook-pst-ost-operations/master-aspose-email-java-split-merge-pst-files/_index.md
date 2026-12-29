@@ -218,5 +218,6 @@ Az ebben az útmutatóban vázolt technikák elsajátításával most már képe
 Fedezze fel az Aspose.Email fejlettebb funkcióit, és fontolja meg más rendszerekkel való integrálását az átfogó adatmegoldások érdekében.
 
 ## GYIK szekció
-**1. kérdés: Hogyan biztosíthatom, hogy az egyesített PST fájl ne legyen sérült?**
-V1: Mindig ellenőrizze a forrás PST fájlokat az egyesítés előtt. Használja az Aspose.Email validációs eszközeit a hibák vagy sérülések ellenőrzéséhez.
+
+**Hogyan biztosíthatom, hogy az egyesített PST fájl ne legyen sérült?**  
+V: Mindig ellenőrizze a forrás PST fájlokat az egyesítés előtt. Használja az Aspose.Email validációs eszközeit a hibák vagy sérülések ellenőrzéséhez.

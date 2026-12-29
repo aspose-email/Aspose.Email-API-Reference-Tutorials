@@ -164,20 +164,20 @@ Kísérletezzen az Aspose.Email által kínált további funkciókkal, vagy vizs
 
 ## GYIK szekció
 
-**1. kérdés: Milyen rendszerkövetelmények vonatkoznak az Aspose.Email használatára?**
-V1: Győződjön meg róla, hogy a .NET Framework 4.5-ös vagy újabb verziója telepítve van a gépén.
+**Milyen rendszerkövetelmények vonatkoznak az Aspose.Email használatára?**  
+Győződjön meg róla, hogy a .NET Framework 4.5-ös vagy újabb verziója telepítve van a gépén.
 
-**2. kérdés: Olvashatok és írhatok MBOX fájlokat egyszerre az Aspose.Email segítségével?**
-A2: Bár lehetséges, az adatvesztés elkerülése érdekében ajánlott az olvasási és írási műveleteket külön kezelni.
+**Olvashatok és írhatok MBOX fájlokat egyszerre az Aspose.Email segítségével?**  
+Bár lehetséges, az adatvesztés elkerülése érdekében ajánlott az olvasási és írási műveleteket külön kezelni.
 
-**3. kérdés: Hogyan biztosítja az Aspose.Email az e-mailek védelmét az MBOX fájlok kezelésekor?**
-A3: A könyvtár helyben, a rendszeren dolgozza fel az e-maileket, biztosítva, hogy minden adat bizalmas maradjon, kivéve, ha azokat kifejezetten megosztják.
+**Hogyan biztosítja az Aspose.Email az e-mailek védelmét az MBOX fájlok kezelésekor?**  
+A könyvtár helyben, a rendszeren dolgozza fel az e-maileket, biztosítva, hogy minden adat bizalmas maradjon, kivéve, ha azokat kifejezetten megosztják.
 
-**4. kérdés: Az Aspose.Email támogatja az MBOX-on kívül más fájlformátumokat is?**
-A4: Igen, az Aspose.Email több formátumot is támogat, például a PST-t, MSG-t, EML-t és egyebeket.
+**Az Aspose.Email támogatja az MBOX-on kívül más fájlformátumokat is?**  
+Igen, az Aspose.Email több formátumot is támogat, például a PST-t, MSG-t, EML-t és egyebeket.
 
-**5. kérdés: Mit tegyek, ha hibákat tapasztalok üzenetek olvasása vagy írása közben?**
-A5: Ellenőrizze a [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10) hibaelhárítási tanácsadásért és közösségi támogatásért.
+**Mit tegyek, ha hibákat tapasztalok üzenetek olvasása vagy írása közben?**  
+Ellenőrizze a [Aspose Támogatási Fórum](https://forum.aspose.com/c/email/10) hibaelhárítási tanácsadásért és közösségi támogatásért.
 
 ## Erőforrás
 

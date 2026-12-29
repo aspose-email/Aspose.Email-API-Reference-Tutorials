@@ -144,19 +144,19 @@ Készen áll arra, hogy ezeket a megoldásokat megvalósítsa projektjében? Fed
 
 ## GYIK szekció
 
-**1. kérdés: Mi a .NET minimális verziója az Aspose.Email használatához?**  
+**Mi a .NET minimális verziója az Aspose.Email használatához?**  
 Legalább .NET Framework 4.5 vagy .NET Core 2.0.
 
-**2. kérdés: Hogyan kezeljem a hitelesítési hibákat Exchange-kiszolgálóhoz való csatlakozáskor?**  
+**Hogyan kezeljem a hitelesítési hibákat Exchange-kiszolgálóhoz való csatlakozáskor?**  
 Ellenőrizze a hitelesítő adatok és a domain pontosságát, valamint a hálózati kapcsolatot.
 
-**3. kérdés: Küldhetek melléklettel ellátott e-maileket az Aspose.Email for .NET használatával?**  
+**Küldhetek melléklettel ellátott e-maileket az Aspose.Email for .NET használatával?**  
 Igen, adjunk hozzá fájlokat a `Attachments` egy gyűjtemény `MailMessage`.
 
-**4. kérdés: Lehetséges ez a megoldás integrálni egy ASP.NET Core webes alkalmazásba?**  
+**Lehetséges ez a megoldás integrálni egy ASP.NET Core webes alkalmazásba?**  
 Teljesen! Ez a beállítás bármilyen .NET környezetben működik, beleértve az ASP.NET Core-t is.
 
-**5. kérdés: Hogyan kezelhetem a több címzettet e-mailek küldésekor?**  
+**Hogyan kezelhetem a több címzettet e-mailek küldésekor?**  
 Használjon pontosvesszővel elválasztott karakterláncot, vagy adja hozzá az egyes címzetteket a következővel: `msg.To.Add()` módszer.
 
 ## Erőforrás

@@ -134,20 +134,21 @@ Tudásod további bővítéséhez:
 Nyugodtan alkalmazd a tanultakat, és nézd meg, hogyan segítik elő a projektjeidet!
 
 ## GYIK szekció
-**1. kérdés: Mi az Aspose.Email Java-ban való használatának elsődleges célja?**
-A1: Az Aspose.Email for Java lehetővé teszi a fejlesztők számára, hogy programozottan kezeljék az e-mailekkel kapcsolatos feladatokat, beleértve az Outlook-névjegyek, e-mailek és naptárak létrehozását.
 
-**2. kérdés: Hogyan optimalizálhatom a memóriahasználatot több névjegy létrehozásakor?**
-A2: Gondoskodjon a hulladék eldobásáról `MapiContact` objektumok mentése után. Használjon hatékony adatstruktúrákat a névjegygyűjtemények kezeléséhez.
+**Mi az Aspose.Email Java-ban való használatának elsődleges célja?**  
+Az Aspose.Email for Java lehetővé teszi a fejlesztők számára, hogy programozottan kezeljék az e-mailekkel kapcsolatos feladatokat, beleértve az Outlook-névjegyek, e-mailek és naptárak létrehozását.
 
-**3. kérdés: Használható az Aspose.Email for Java az Outlookon kívül más levelezőprogramokkal is?**
-A3: Bár a Microsoft Outlookra van optimalizálva, számos funkció más levelezőrendszerekre is alkalmazható olyan szabványos formátumokon keresztül, mint a VCard és az EML.
+**Hogyan optimalizálhatom a memóriahasználatot több névjegy létrehozásakor?**  
+Gondoskodjon a hulladék eldobásáról `MapiContact` objektumok mentése után. Használjon hatékony adatstruktúrákat a névjegygyűjtemények kezeléséhez.
 
-**4. kérdés: Milyen előnyei vannak az Aspose.Email ideiglenes licencének használatának?**
+**Használható az Aspose.Email for Java az Outlookon kívül más levelezőprogramokkal is?**  
+Bár a Microsoft Outlookra van optimalizálva, számos funkció más levelezőrendszerekre is alkalmazható olyan szabványos formátumokon keresztül, mint a VCard és az EML.
+
+**Milyen előnyei vannak az Aspose.Email ideiglenes licencének használatának?**  
 4. válasz: Az ideiglenes licenc eltávolítja a próbaverzióban található korlátozásokat, így a tesztelési fázis alatt teljes hozzáférést biztosít az összes funkcióhoz.
 
-**5. kérdés: Hogyan integrálhatom az Aspose.Emailt a meglévő Java alkalmazásokkal?**
-A5: Használjon Maven vagy Gradle függőségeket az Aspose.Email projektbe való beépítéséhez. Integrálja funkcióit szükség szerint az alkalmazáslogikájába.
+**Hogyan integrálhatom az Aspose.Emailt a meglévő Java alkalmazásokkal?**  
+Használjon Maven vagy Gradle függőségeket az Aspose.Email projektbe való beépítéséhez. Integrálja funkcióit szükség szerint az alkalmazáslogikájába.
 
 ## Erőforrás
 - **Dokumentáció**Fedezze fel a [Aspose e-mail dokumentáció](https://reference.aspose.com/email/java/) részletes API-információkért.

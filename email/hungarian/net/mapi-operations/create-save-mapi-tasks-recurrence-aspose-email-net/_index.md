@@ -155,20 +155,20 @@ Most már megtanultad, hogyan hozhatsz létre és menthetsz ismétlődő MAPI fe
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetem a különböző időzónákat MAPI-feladatok létrehozásakor?**
-A1: A példában látható módon építse be az időzóna-eltolódásokat, biztosítva a dátum és az idő egységes ábrázolását a régiók között.
+**Hogyan kezelhetem a különböző időzónákat MAPI-feladatok létrehozásakor?**  
+A példában látható módon építse be az időzóna-eltolódásokat, biztosítva a dátum és az idő egységes ábrázolását a régiók között.
 
-**2. kérdés: Módosíthatom az ismétlődési mintát heti vagy havi értékre a napi helyett?**
-A2: Igen, módosítsa a `PatternType` ban `MapiCalendarDailyRecurrencePattern` az Ön igényeinek megfelelően, mint például `Weekly` vagy `Monthly`.
+**Módosíthatom az ismétlődési mintát heti vagy havi értékre a napi helyett?**  
+Igen, módosítsa a `PatternType` ban `MapiCalendarDailyRecurrencePattern` az Ön igényeinek megfelelően, mint például `Weekly` vagy `Monthly`.
 
-**3. kérdés: Mi van, ha a feladatom nem kerül mentésre megfelelően?**
-A3: Ellenőrizze, hogy a kimeneti könyvtár létezik-e és írható-e; a mentési művelet során ellenőrizze a kivételeket.
+**Mi van, ha a feladatom nem kerül mentésre megfelelően?**  
+Ellenőrizze, hogy a kimeneti könyvtár létezik-e és írható-e; a mentési művelet során ellenőrizze a kivételeket.
 
-**4. kérdés: Hogyan oldhatom meg az Aspose.Email telepítésével kapcsolatos hibákat?**
+**Hogyan oldhatom meg az Aspose.Email telepítésével kapcsolatos hibákat?**  
 4. válasz: Győződjön meg arról, hogy minden függőség telepítve van, és hogy a projekt egy kompatibilis .NET keretrendszer verziót céloz meg.
 
-**5. kérdés: Van-e elérhető támogatás, ha problémákba ütközöm?**
-V5: Igen, látogassa meg az Aspose fórumát segítségért, vagy tekintse meg a megoldások átfogó dokumentációját.
+**Van-e elérhető támogatás, ha problémákba ütközöm?**  
+Igen, látogassa meg az Aspose fórumát segítségért, vagy tekintse meg a megoldások átfogó dokumentációját.
 
 ## Erőforrás
 

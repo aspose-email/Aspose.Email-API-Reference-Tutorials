@@ -127,24 +127,19 @@ Az útmutató követésével megtanulta, hogyan csatlakoztathat egy Java-alkalma
 
 ## GYIK szekció
 
-**1. kérdés: Mi az EWS?**
-
+**Mi az EWS?**  
 Az EWS az Exchange Web Service rövidítése, egy webszolgáltatás, amely lehetővé teszi a fejlesztők számára a Microsoft Exchange szervereken lévő postaládák elérését.
 
-**2. kérdés: Hogyan kezelhetem a kétfaktoros hitelesítést az Aspose.Email és az EWS segítségével?**
-
+**Hogyan kezelhetem a kétfaktoros hitelesítést az Aspose.Email és az EWS segítségével?**  
 Kétfaktoros hitelesítést használó fiókok esetén előfordulhat, hogy alkalmazásspecifikus jelszót kell létrehoznia, vagy az OAuth 2.0-t kell használnia a hitelesítéshez.
 
-**3. kérdés: Több Exchange szerverhez is csatlakozhatok egyszerre?**
-
+**Több Exchange szerverhez is csatlakozhatok egyszerre?**  
 Igen, több példányt is létrehozhatsz `IEWSClient` objektumok ugyanazon alkalmazáson belüli különböző szerverekhez.
 
-**4. kérdés: Milyen gyakori problémák merülhetnek fel az Exchange Serverhez való EWS-sel való csatlakozáskor?**
-
+**Milyen gyakori problémák merülhetnek fel az Exchange Serverhez való EWS-sel való csatlakozáskor?**  
 Gyakori problémák lehetnek a helytelen szerver URL-címek, hálózati korlátozások vagy hitelesítési hibák.
 
-**5. kérdés: Hogyan kezelhetem a licenceket az Aspose.Emailben?**
-
+**Hogyan kezelhetem a licenceket az Aspose.Emailben?**  
 Szerezzen be egy licencfájlt innen: [Az Aspose vásárlási oldala](https://purchase.aspose.com/temporary-license/) és alkalmazd azt a dokumentációban leírtak szerint a pályázatodban.
 
 ## Erőforrás

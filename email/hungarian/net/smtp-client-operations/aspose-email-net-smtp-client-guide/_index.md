@@ -136,19 +136,20 @@ Most már megtanultad, hogyan hozhatsz létre és küldhetsz e-maileket az Aspos
 Fedezze fel az Aspose.Email fejlettebb funkcióit, vagy integrálja más rendszerekkel a továbbfejlesztett funkcionalitás érdekében. Látogassa meg a [hivatalos dokumentáció](https://reference.aspose.com/email/net/) további információkért és támogatásért, ha szükséges.
 
 ## GYIK szekció
-**1. kérdés: Használhatom az Aspose.Emailt HTML e-mailek küldésére?**
+
+**Használhatom az Aspose.Emailt HTML e-mailek küldésére?**  
 Igen, beállíthatja `message.IsBodyHtml = true` és ennek megfelelően formázd a tested.
 
-**2. kérdés: Milyen portokat használjak az SMTP-hez?**
+**Milyen portokat használjak az SMTP-hez?**  
 A gyakori portok az 587 (TLS) és a 465 (SSL).
 
-**3. kérdés: Hogyan kezeljem a nagyméretű mellékleteket?**
+**Hogyan kezeljem a nagyméretű mellékleteket?**  
 Fontolja meg a nagy fájlok felosztását vagy tömörítését csatolás előtt.
 
-**4. kérdés: Az Aspose.Email kompatibilis a .NET Core-ral?**
+**Az Aspose.Email kompatibilis a .NET Core-ral?**  
 Igen, támogatja a .NET Framework és a .NET Core alkalmazásokat.
 
-**5. kérdés: Küldhetek e-maileket több címzettnek?**
+**Küldhetek e-maileket több címzettnek?**  
 Feltétlenül. Használd `message.To.Add()` minden egyes címzett címéhez.
 
 ## Erőforrás

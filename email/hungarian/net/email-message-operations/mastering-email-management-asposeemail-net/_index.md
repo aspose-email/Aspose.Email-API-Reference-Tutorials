@@ -177,20 +177,21 @@ A teljesítmény optimalizálása az Aspose.Email .NET-tel történő használat
 Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan javíthatja az Aspose.Email for .NET az e-mail-kezelési képességeit. A következő lépéseket követve hatékonyan hozhat létre, fűzhet hozzá és kezelhet egyéni jelzőket az IMAP-postaládán belüli e-mailekben. Készen áll a következő lépésre? Kísérletezz az Aspose.Email integrálásával az alkalmazásaidba, hogy egyszerűsítsd az e-mail-munkafolyamataidat.
 
 ## GYIK szekció
-**1. kérdés: Hogyan szerezhetek ideiglenes licencet az Aspose.Emailhez?**
-A1: Látogassa meg a [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) és kövesse a megadott utasításokat a kéréséhez.
 
-**2. kérdés: Használhatom az Aspose.Emailt a Gmail IMAP szerverével?**
-A2: Igen, a bemutatóban bemutatott konfigurációkkal csatlakozhat a Gmail IMAP-kiszolgálójához.
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Emailhez?**  
+Látogassa meg a [ideiglenes licencoldal](https://purchase.aspose.com/temporary-license/) és kövesse a megadott utasításokat a kéréséhez.
 
-**3. kérdés: Milyen gyakori problémák merülnek fel az üzenetek hozzáfűzésekor?**
+**Használhatom az Aspose.Emailt a Gmail IMAP szerverével?**  
+Igen, a bemutatóban bemutatott konfigurációkkal csatlakozhat a Gmail IMAP-kiszolgálójához.
+
+**Milyen gyakori problémák merülnek fel az üzenetek hozzáfűzésekor?**  
 3. válasz: Győződjön meg arról, hogy a hitelesítő adatok és a gazdagép beállításai helyesek. Ellenőrizze a hálózati kapcsolódási problémákat vagy a helytelen portkonfigurációkat.
 
-**4. kérdés: Hogyan kezelhetem hatékonyan a nagy mennyiségű e-mailt?**
-A4: Fontolja meg a kötegelt feldolgozás bevezetését és az aszinkron módszerek használatát az erőforrások hatékony kezelése érdekében.
+**Hogyan kezelhetem hatékonyan a nagy mennyiségű e-mailt?**  
+Fontolja meg a kötegelt feldolgozás bevezetését és az aszinkron módszerek használatát az erőforrások hatékony kezelése érdekében.
 
-**5. kérdés: Hol találok részletesebb dokumentációt az Aspose.Emailről?**
-A5: Látogassa meg a [Aspose.Email .NET dokumentáció](https://reference.aspose.com/email/net/) átfogó útmutatókért és API-referenciákért.
+**Hol találok részletesebb dokumentációt az Aspose.Emailről?**  
+Látogassa meg a [Aspose.Email .NET dokumentáció](https://reference.aspose.com/email/net/) átfogó útmutatókért és API-referenciákért.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Email .NET dokumentáció](https://reference.aspose.com/email/net/)

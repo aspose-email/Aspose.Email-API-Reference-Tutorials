@@ -216,25 +216,25 @@ Att optimera prestanda är avgörande när du hanterar stora mängder e‑postda
 ## FAQ‑avsnitt
 
 **Q1: Vad är det bästa sättet att hantera ParseException i datumfilter?**  
-- **A:** Omslut alltid `sdf.parse()`‑anrop i try‑catch‑block för att hantera parsningsexceptioner på ett smidigt sätt.
+Omslut alltid `sdf.parse()`‑anrop i try‑catch‑block för att hantera parsningsexceptioner på ett smidigt sätt.
 
 **Q2: Kan jag använda Aspose.Email för Java med andra e‑postprotokoll än Exchange?**  
-- **A:** Ja, Aspose.Email stödjer olika protokoll inklusive IMAP och POP3. Se dokumentationen för detaljer.
+Ja, Aspose.Email stödjer olika protokoll inklusive IMAP och POP3. Se dokumentationen för detaljer.
 
 **Q3: Hur kan jag optimera frågeprestanda i stora brevlådor?**  
-- **A:** Optimera genom att så mycket som möjligt begränsa filtervillkoren och överväg att använda sidindelningsmekanismer.
+Optimera genom att så mycket som möjligt begränsa filtervillkoren och överväg att använda sidindelningsmekanismer.
 
 **Q4: Är det nödvändigt att köpa en licens omedelbart efter att ha provat den kostnadsfria provperioden?**  
-- **A:** Även om den kostnadsfria provperioden är utmärkt för utvärdering, låser ett licensköp upp alla funktioner utan begränsningar.
+Även om den kostnadsfria provperioden är utmärkt för utvärdering, låser ett licensköp upp alla funktioner utan begränsningar.
 
 **Q5: Hur integrerar jag Aspose.Email med andra Java‑applikationer?**  
-- **A:** Använd Aspose.Email som ett bibliotek i dina Java‑projekt. Det erbjuder enkel integration.
+Använd Aspose.Email som ett bibliotek i dina Java‑projekt. Det erbjuder enkel integration.
 
 **Q6: Kan jag kombinera mer än två villkor med OCH/ELLER‑logik?**  
-- **A:** Ja—kedja ytterligare villkor på samma `MailQueryBuilder` eller nästla ELLER‑anrop efter behov.
+Ja—kedja ytterligare villkor på samma `MailQueryBuilder` eller nästla ELLER‑anrop efter behov.
 
 **Q7: Fungerar skiftlägeskänslig filtrering även för ämnesraden?**  
-- **A:** Absolut. Skicka `true` till `contains`‑metoden för vilket fält du än vill matcha skiftlägeskänsligt.
+Absolut. Skicka `true` till `contains`‑metoden för vilket fält du än vill matcha skiftlägeskänsligt.
 
 **Senast uppdaterad:** 2026-04-11  
 **Testad med:** Aspose.Email för Java 25.4 (JDK 16)  

@@ -143,19 +143,19 @@ Ebben az oktatóanyagban azt tárgyaltuk, hogyan állíthat be követő jelzőke
 
 ## GYIK szekció
 
-**1. kérdés: Beállíthatok több követési jelzőt egyetlen üzenethez?**
-V1: Igen, szükség esetén több követést is konfigurálhat, bár a legtöbb használati esetben általában egy is elegendő.
+**Beállíthatok több követési jelzőt egyetlen üzenethez?**  
+Igen, szükség esetén több követést is konfigurálhat, bár a legtöbb használati esetben általában egy is elegendő.
 
-**2. kérdés: Hogyan kezeljem a hibákat a nyomonkövetési beállítások beállításakor?**
-A2: Implementáljon try-catch blokkokat a kivételek kezelésére és a kód robusztus hibakezelésének biztosítására.
+**Hogyan kezeljem a hibákat a nyomonkövetési beállítások beállításakor?**  
+Implementáljon try-catch blokkokat a kivételek kezelésére és a kód robusztus hibakezelésének biztosítására.
 
-**3. kérdés: Az Aspose.Email kompatibilis a .NET összes verziójával?**
-A3: Igen, a .NET verziók széles skáláját támogatja. A legfrissebb kompatibilitási információkat a hivatalos weboldalukon tekintheti meg.
+**Az Aspose.Email kompatibilis a .NET összes verziójával?**  
+Igen, a .NET verziók széles skáláját támogatja. A legfrissebb kompatibilitási információkat a hivatalos weboldalukon tekintheti meg.
 
-**4. kérdés: Milyen gyakori buktatók vannak az Aspose.Email utólagos használatával kapcsolatban?**
-A4: Az ütemezési problémák elkerülése érdekében győződjön meg arról, hogy a dátumformátumok és az időzónák helyesen vannak beállítva.
+**Milyen gyakori buktatók vannak az Aspose.Email utólagos használatával kapcsolatban?**  
+Az ütemezési problémák elkerülése érdekében győződjön meg arról, hogy a dátumformátumok és az időzónák helyesen vannak beállítva.
 
-**5. kérdés: Hogyan bővíthetem tovább ezt a funkciót?**
+**Hogyan bővíthetem tovább ezt a funkciót?**  
 5. válasz: Fedezze fel a további funkciókat, például az e-mail-mellékleteket, a HTML-tartalom támogatását vagy a más API-kkal való integrációt.
 
 ## Erőforrás

@@ -177,19 +177,19 @@ Készen állsz mélyebbre merülni? Próbáld ki ezeket az ötleteket egy valós
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezeljem a hitelesítési hibákat az Aspose.Email használatával?**
+**Hogyan kezeljem a hitelesítési hibákat az Aspose.Email használatával?**  
 1. válasz: Győződjön meg arról, hogy a hitelesítő adatai helyesek, és hogy rendelkeznek-e megfelelő engedélyekkel az Exchange-kiszolgálón.
 
-**2. kérdés: Frissíthetek egyszerre több névjegyet is?**
+**Frissíthetek egyszerre több névjegyet is?**  
 2. válasz: Igen, a hatékonyság érdekében kötegelt frissítési műveleteket is végezhet. Csoportosítsa a módosításokat, és lehetőség szerint egyetlen tranzakcióban hajtsa végre őket.
 
-**3. kérdés: Mi történik, ha nincs internetkapcsolat egy API-hívás során?**
+**Mi történik, ha nincs internetkapcsolat egy API-hívás során?**  
 3. válasz: A művelet sikertelen lesz. Az ideiglenes hálózati problémák kezelésére alkalmazzon újrapróbálkozási logikát.
 
-**4. kérdés: Vannak-e korlátozások a frissíthető kapcsolattartók számára vonatkozóan?**
-A4: Ez a szerver beállításaitól és az Aspose.Email konfigurációjától függ. Mindig ellenőrizd a dokumentációt a korlátokkal kapcsolatban.
+**Vannak-e korlátozások a frissíthető kapcsolattartók számára vonatkozóan?**  
+Ez a szerver beállításaitól és az Aspose.Email konfigurációjától függ. Mindig ellenőrizd a dokumentációt a korlátokkal kapcsolatban.
 
-**5. kérdés: Hogyan biztosíthatom az adatbiztonságot a névjegyek frissítésekor?**
+**Hogyan biztosíthatom az adatbiztonságot a névjegyek frissítésekor?**  
 5. válasz: Használjon biztonságos kapcsolatokat (HTTPS), és kövesse a hitelesítő adatok kezelésének ajánlott gyakorlatát.
 
 ## Erőforrás

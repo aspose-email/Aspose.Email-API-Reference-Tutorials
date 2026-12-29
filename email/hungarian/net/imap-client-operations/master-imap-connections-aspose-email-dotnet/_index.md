@@ -208,20 +208,20 @@ Készen állsz arra, hogy a gyakorlatban is alkalmazd a tanultakat? Látogass el
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetem az IMAP szerver időtúllépéseit az Aspose.Emailben?**
-A: Használjon időtúllépési paramétert inicializáláskor `ImapClient` hogy meg lehessen adni, mennyi ideig kell várni a válaszokra.
+**Hogyan kezelhetem az IMAP szerver időtúllépéseit az Aspose.Emailben?**  
+Használjon időtúllépési paramétert inicializáláskor `ImapClient` hogy meg lehessen adni, mennyi ideig kell várni a válaszokra.
 
-**2. kérdés: Használhatom az Aspose.Emailt a Gmail IMAP szerverével?**
-V: Igen, de győződjön meg arról, hogy engedélyezi a „Kevésbé biztonságos alkalmazáshozzáférés” beállítást, vagy OAuth 2.0 hitelesítő adatokat használ a hitelesítéshez.
+**Használhatom az Aspose.Emailt a Gmail IMAP szerverével?**  
+Igen, de győződjön meg arról, hogy engedélyezi a „Kevésbé biztonságos alkalmazáshozzáférés” beállítást, vagy OAuth 2.0 hitelesítő adatokat használ a hitelesítéshez.
 
-**3. kérdés: Milyen gyakori okai vannak az Aspose.Email kapcsolódási hibáinak?**
-V: Gyakori problémák lehetnek a helytelen gazdagépadatok, a hálózati kapcsolódási problémák vagy az érvénytelen bejelentkezési adatok.
+**Milyen gyakori okai vannak az Aspose.Email kapcsolódási hibáinak?**  
+Gyakori problémák lehetnek a helytelen gazdagépadatok, a hálózati kapcsolódási problémák vagy az érvénytelen bejelentkezési adatok.
 
-**4. kérdés: Hogyan szűrhetem az e-maileket méret alapján az Aspose.Email használatával?**
-V: Használja a `Size` ingatlan `MailQueryBuilder` a kívánt e-mail mérettartomány megadásához.
+**Hogyan szűrhetem az e-maileket méret alapján az Aspose.Email használatával?**  
+Használja a `Size` ingatlan `MailQueryBuilder` a kívánt e-mail mérettartomány megadásához.
 
-**5. kérdés: Lehetséges mellékleteket letölteni az Aspose.Email segítségével?**
-V: Igen, az üzenetek lekérése után használja a `DownloadAttachment()` a könyvtár által biztosított módszer.
+**Lehetséges mellékleteket letölteni az Aspose.Email segítségével?**  
+Igen, az üzenetek lekérése után használja a `DownloadAttachment()` a könyvtár által biztosított módszer.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose e-mail dokumentáció](https://reference.aspose.com/email/net/)

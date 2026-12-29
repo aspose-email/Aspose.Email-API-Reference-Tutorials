@@ -197,11 +197,11 @@ Ebben az oktatóanyagban azt vizsgáltuk meg, hogyan lehet OST fájlokat olvasni
 
 ## GYIK szekció
 
-**1. kérdés: Olvashatok OST fájlokat anélkül, hogy PST-vé konvertálnám őket?**
-V1: Igen, az Aspose.Email for Java segítségével közvetlenül elérheti és olvashatja az OST fájlok tartalmát.
+**Olvashatok OST fájlokat anélkül, hogy PST-vé konvertálnám őket?**  
+Igen, az Aspose.Email for Java segítségével közvetlenül elérheti és olvashatja az OST fájlok tartalmát.
 
-**2. kérdés: Milyen rendszerkövetelmények szükségesek a kód futtatásához?**
+**Milyen rendszerkövetelmények szükségesek a kód futtatásához?**  
 2. válasz: Győződjön meg arról, hogy a JDK 16-os vagy újabb verziója telepítve van egy kompatibilis IDE-vel, például IntelliJ IDEA-val vagy Eclipse-szel együtt.
 
-**3. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű OST fájlokat?**
-A3: Kötegelt feldolgozás, gondos memóriahasználat-kezelés, és ahol lehetséges, aszinkron műveletek megfontolása.
+**Hogyan kezelhetem hatékonyan a nagyméretű OST fájlokat?**  
+Kötegelt feldolgozás, gondos memóriahasználat-kezelés, és ahol lehetséges, aszinkron műveletek megfontolása.

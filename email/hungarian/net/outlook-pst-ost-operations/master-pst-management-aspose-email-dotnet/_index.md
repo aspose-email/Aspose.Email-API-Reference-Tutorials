@@ -210,5 +210,5 @@ Az Aspose.Email for .NET segítségével az Outlook PST fájlokban található a
 
 ## GYIK szekció
 
-**1. kérdés: Mi az Aspose.Email .NET-hez való használatának fő előnye?**
-A1: Robusztus funkciókat biztosít az e-mail adatok programozott kezeléséhez, rugalmasságot és hatékonyságot kínálva az Outlook PST fájlok kezelésében.
+**Mi az Aspose.Email .NET-hez való használatának fő előnye?**  
+A: Robusztus funkciókat biztosít az e-mail adatok programozott kezeléséhez, rugalmasságot és hatékonyságot kínálva az Outlook PST fájlok kezelésében.

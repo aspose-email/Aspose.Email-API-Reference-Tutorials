@@ -152,20 +152,20 @@ következő lépések közé tartozik az Aspose.Email további funkcióinak felt
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Emailt más programozási nyelvekkel?**
-V: Igen, az Aspose.Email támogatja a Javát és a C++-t is.
+**Használhatom az Aspose.Emailt más programozási nyelvekkel?**  
+Igen, az Aspose.Email támogatja a Javát és a C++-t is.
 
-**2. kérdés: Hogyan kezelhetem a mellékleteket e-mailekre válaszoláskor?**
-V: Használja a `AddAttachment` módszer a `MapiMessage`.
+**Hogyan kezelhetem a mellékleteket e-mailekre válaszoláskor?**  
+Használja a `AddAttachment` módszer a `MapiMessage`.
 
-**K3: Lehetséges egyszerre több üzenetre válaszolni?**
-A: Minden egyes üzenetet külön-külön kell feldolgoznia egy ciklus segítségével, és meg kell ismételnie ezeket a lépéseket.
+**Lehetséges egyszerre több üzenetre válaszolni?**  
+Minden egyes üzenetet külön-külön kell feldolgoznia egy ciklus segítségével, és meg kell ismételnie ezeket a lépéseket.
 
-**4. kérdés: Mi van, ha hibát tapasztalok az inicializálás során?**
-A: Győződjön meg róla, hogy minden függőség telepítve van, és ellenőrizze a .NET verziókompatibilitását.
+**Mi van, ha hibát tapasztalok az inicializálás során?**  
+Győződjön meg róla, hogy minden függőség telepítve van, és ellenőrizze a .NET verziókompatibilitását.
 
-**5. kérdés: Hogyan tudom tovább testreszabni a válaszaim HTML-tartalmát?**
-A: Használjon bármilyen érvényes HTML/CSS kódot a válasz tartalmának formázásához. `ResponseText`.
+**Hogyan tudom tovább testreszabni a válaszaim HTML-tartalmát?**  
+Használjon bármilyen érvényes HTML/CSS kódot a válasz tartalmának formázásához. `ResponseText`.
 
 ## Erőforrás
 

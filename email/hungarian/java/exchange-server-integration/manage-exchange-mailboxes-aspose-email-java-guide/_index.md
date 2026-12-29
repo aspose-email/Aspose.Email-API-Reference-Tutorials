@@ -174,20 +174,20 @@ Az Aspose.Email for Java és az EWS együttes használatával jelentősen javít
 
 ## GYIK szekció
 
-**1. kérdés: Mi az EWS, és miért érdemes használni?**
+**Mi az EWS, és miért érdemes használni?**  
 1. válasz: Az Exchange Web Services (EWS) egy olyan protokoll, amely programozott hozzáférést biztosít a Microsoft Exchange Server postaládáihoz. Ideális az alkalmazásokon belüli e-mail feladatok automatizálására.
 
-**2. kérdés: Hogyan kezeljem a hitelesítési hibákat a szerverhez való csatlakozáskor?**
+**Hogyan kezeljem a hitelesítési hibákat a szerverhez való csatlakozáskor?**  
 2. válasz: Győződjön meg arról, hogy a hitelesítő adatai helyesek, és rendelkezik a megfelelő jogosultságokkal. Ellenőrizze a hálózati kapcsolatot, és győződjön meg arról, hogy az Exchange-kiszolgáló URL-címe elérhető.
 
-**3. kérdés: Az Aspose.Email képes kezelni a postaládákat nagyméretű környezetekben?**
+**Az Aspose.Email képes kezelni a postaládákat nagyméretű környezetekben?**  
 3. válasz: Igen, kis- és nagyvállalati szintű postaláda-kezelésre egyaránt alkalmas, teljesítményoptimalizálási lehetőségekkel.
 
-**4. kérdés: Mi történik, ha egy üzenet törlése nem sikerül?**
+**Mi történik, ha egy üzenet törlése nem sikerül?**  
 4. válasz: Győződjön meg arról, hogy a kódja megfelelően kezeli a kivételeket. Ellenőrizze az engedélyeket, és erősítse meg, hogy az üzenet URI-ja helyes.
 
-**5. kérdés: Hogyan integrálhatom az Aspose.Email funkcióit a meglévő Java alkalmazásokba?**
-A5: Importálja az Aspose.Email fájlt függőségként, konfigurálja a licencével, és használja az API-ját az alkalmazás e-mail-kezelési képességeinek bővítéséhez.
+**Hogyan integrálhatom az Aspose.Email funkcióit a meglévő Java alkalmazásokba?**  
+Importálja az Aspose.Email fájlt függőségként, konfigurálja a licencével, és használja az API-ját az alkalmazás e-mail-kezelési képességeinek bővítéséhez.
 
 ## Erőforrás
 

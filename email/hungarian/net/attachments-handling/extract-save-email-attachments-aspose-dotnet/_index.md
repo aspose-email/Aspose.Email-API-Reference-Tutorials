@@ -171,20 +171,20 @@ Készen áll a megoldás megvalósítására? Merüljön el az alábbi források
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetem a sok melléklettel rendelkező nagy e-maileket?**
+**Hogyan kezelhetem a sok melléklettel rendelkező nagy e-maileket?**  
 1. válasz: Az alkalmazás válaszidejének fenntartása érdekében érdemes lehet a mellékleteket aszinkron módon vagy kötegekben feldolgozni.
 
-**2. kérdés: Mi a teendő, ha egy melléklet mentése sikertelen?**
+**Mi a teendő, ha egy melléklet mentése sikertelen?**  
 2. válasz: Győződjön meg arról, hogy rendelkezik írási jogosultságokkal és elegendő lemezterülettel. Ellenőrizze a kivételeket a folyamat során. `Save` működését, és naplózza azokat a hibaelhárítás érdekében.
 
-**3. kérdés: Használhatom az Aspose.Emailt más programozási nyelvekkel?**
-A3: Igen, az Aspose több platformhoz is kínál könyvtárakat, beleértve a Java, C++ és egyebeket.
+**Használhatom az Aspose.Emailt más programozási nyelvekkel?**  
+Igen, az Aspose több platformhoz is kínál könyvtárakat, beleértve a Java, C++ és egyebeket.
 
-**4. kérdés: Van mód az e-mail mellékletek megtekintésére mentés előtt?**
-A4: Használja a `Attachment` osztálytulajdonságok a metaadatok eléréséhez. A tényleges tartalom előnézete azonban a fájltípustól függően speciális kezelést igényelhet.
+**Van mód az e-mail mellékletek megtekintésére mentés előtt?**  
+Használja a `Attachment` osztálytulajdonságok a metaadatok eléréséhez. A tényleges tartalom előnézete azonban a fájltípustól függően speciális kezelést igényelhet.
 
-**5. kérdés: Hogyan kezelhetem az Aspose.Email licenceit?**
-A5: Látogatás [Az Aspose licencelési oldala](https://purchase.aspose.com/buy) részletes információkért és az ideiglenes engedély megvásárlásának vagy beszerzésének lehetőségeiért.
+**Hogyan kezelhetem az Aspose.Email licenceit?**  
+Látogatás [Az Aspose licencelési oldala](https://purchase.aspose.com/buy) részletes információkért és az ideiglenes engedély megvásárlásának vagy beszerzésének lehetőségeiért.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Email .NET dokumentáció](https://reference.aspose.com/email/net/)

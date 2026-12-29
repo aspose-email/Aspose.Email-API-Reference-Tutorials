@@ -128,20 +128,21 @@ Ez az oktatóanyag az Aspose.Email for .NET használatával Exchange szerverhez 
 Következő lépésként érdemes lehet megfontolni az Aspose.Email könyvtár egyéb funkcióinak felfedezését, vagy ezen funkciók integrálását nagyobb alkalmazásokba.
 
 ## GYIK szekció
-**1. kérdés: Használhatom az Aspose.Emailt a .NET-től eltérő verziókkal?**
-V1: Igen, az Aspose.Email több platformot is támogat, beleértve a Javát és a C++-t.
 
-**2. kérdés: Mi van, ha az Exchange-kiszolgálóm kétfaktoros hitelesítést igényel?**
+**Használhatom az Aspose.Emailt a .NET-től eltérő verziókkal?**  
+Igen, az Aspose.Email több platformot is támogat, beleértve a Javát és a C++-t.
+
+**Mi van, ha az Exchange-kiszolgálóm kétfaktoros hitelesítést igényel?**  
 2. válasz: Előfordulhat, hogy alkalmazásjelszót kell beállítani, vagy módosítani kell a csatlakozási módot a modern biztonsági protokollok támogatásához.
 
-**3. kérdés: Hogyan kezelhetem a hibákat az Exchange szerverhez való csatlakozáskor?**
+**Hogyan kezelhetem a hibákat az Exchange szerverhez való csatlakozáskor?**  
 3. válasz: Implementáljon try-catch blokkokat a kapcsolati logikája köré, és naplózza a kivételeket a hibaelhárítás érdekében.
 
-**4. kérdés: Lehetséges a Törölt elemek mappán kívüli mappák üzeneteinek listázása?**
-A4: Természetesen módosíthatja `client.MailboxInfo.DeletedItemsUri` különböző mappa URI-kra mutat.
+**Lehetséges a Törölt elemek mappán kívüli mappák üzeneteinek listázása?**  
+Természetesen módosíthatja `client.MailboxInfo.DeletedItemsUri` különböző mappa URI-kra mutat.
 
-**5. kérdés: Milyen licencköltségek kapcsolódnak az Aspose.Emailhez?**
-A5: Látogatás [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy) részletes árinformációkért az Ön igényei és felhasználási mennyisége alapján.
+**Milyen licencköltségek kapcsolódnak az Aspose.Emailhez?**  
+Látogatás [Aspose Vásárlási Oldal](https://purchase.aspose.com/buy) részletes árinformációkért az Ön igényei és felhasználási mennyisége alapján.
 
 ## Erőforrás
 - **Dokumentáció**További információkért látogasson el a következő oldalra: [Aspose dokumentáció](https://reference.aspose.com/email/net/).

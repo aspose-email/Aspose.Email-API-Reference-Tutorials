@@ -125,19 +125,20 @@ Ebben az oktatóanyagban megtanultad, hogyan tölthetsz be és jeleníthetsz meg
 A következő lépések közé tartozik a különböző típusú e-mailekkel való kísérletezés és az Aspose.Email által biztosított egyéb funkciók feltárása. Miért ne próbálná meg megvalósítani ezt a megoldást a következő projektjében?
 
 ## GYIK szekció
-**1. kérdés: Mi az a MAPI üzenet?**
+
+**Mi az a MAPI üzenet?**  
 A MAPI (Messaging Application Programming Interface) üzenet egy szabványos formátum, amelyet az e-mail üzenetekhez használnak, elsősorban a Microsoft Outlookhoz társítva.
 
-**2. kérdés: Használhatom az Aspose.Emailt IMAP-kiszolgálóról érkező e-mailek olvasására?**
+**Használhatom az Aspose.Emailt IMAP-kiszolgálóról érkező e-mailek olvasására?**  
 Igen, az Aspose.Email támogatja a különféle szerverekről, beleértve az IMAP protokollt használókat is, érkező e-mailek olvasását.
 
-**3. kérdés: Az Aspose.Email milyen formátumokat tud kezelni az .eml fájlokon kívül?**
+**Az Aspose.Email milyen formátumokat tud kezelni az .eml fájlokon kívül?**  
 Az Aspose.Email for .NET számos formátumot képes kezelni, beleértve a PST-t, az MSG-t és egyebeket.
 
-**4. kérdés: Hogyan kezelhetem az e-mail mellékleteket az Aspose.Email segítségével?**
+**Hogyan kezelhetem az e-mail mellékleteket az Aspose.Email segítségével?**  
 Használhatsz olyan módszereket, mint `msg.Attachments` az e-mail mellékletek eléréséhez és feldolgozásához.
 
-**5. kérdés: Van-e elérhető támogatás, ha problémákba ütközöm az Aspose.Email használata során?**
+**Van-e elérhető támogatás, ha problémákba ütközöm az Aspose.Email használata során?**  
 Igen, kérhet segítséget a hivatalos Aspose fórumokon vagy a támogatási csatornáikon keresztül.
 
 ## Erőforrás

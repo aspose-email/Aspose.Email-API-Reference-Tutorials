@@ -145,25 +145,20 @@ Következő lépésként érdemes lehet megfontolni az Aspose.Email által kín�
 
 ## GYIK szekció
 
-**1. kérdés: Csatlakozhatok az Exchange Server bármely verziójához az Aspose.Email használatával?**
-
+**Csatlakozhatok az Exchange Server bármely verziójához az Aspose.Email használatával?**  
 1. válasz: Igen, az EWS kliens támogatja a Microsoft Exchange Server különböző, az EWS-sel kompatibilis verzióit.
 
-**2. kérdés: Mi történik, ha a hitelesítő adataim helytelenek?**
-
+**Mi történik, ha a hitelesítő adataim helytelenek?**  
 2. válasz: A kapcsolat sikertelen lesz. A sikeres hitelesítéshez győződjön meg arról, hogy a felhasználóneve, jelszava és domainje pontos.
 
-**3. kérdés: Ingyenesen használható az Aspose.Email for .NET?**
-
+**Ingyenesen használható az Aspose.Email for .NET?**  
 3. válasz: Bár elérhető egy ingyenes próbaverzió, a hosszú távú, értékelési korlátozások nélküli használathoz licencvásárlás szükséges.
 
-**4. kérdés: Hogyan kezelhetem a hálózati hibákat a csatlakozás során?**
+**Hogyan kezelhetem a hálózati hibákat a csatlakozás során?**  
+Az átmeneti hálózati problémák hatékony kezelése érdekében implementáljon újrapróbálkozási logikát és kivételkezelést az alkalmazásában.
 
-A4: Az átmeneti hálózati problémák hatékony kezelése érdekében implementáljon újrapróbálkozási logikát és kivételkezelést az alkalmazásában.
-
-**5. kérdés: Használható az Aspose.Email az Exchange-en kívül más e-mail szolgáltatásokkal is?**
-
-V5: Igen, az Aspose.Email több protokollt is támogat, mint például az IMAP, a POP3 és az SMTP, így szélesebb körű e-mail szolgáltatáskompatibilitást biztosít.
+**Használható az Aspose.Email az Exchange-en kívül más e-mail szolgáltatásokkal is?**  
+Igen, az Aspose.Email több protokollt is támogat, mint például az IMAP, a POP3 és az SMTP, így szélesebb körű e-mail szolgáltatáskompatibilitást biztosít.
 
 ## Erőforrás
 

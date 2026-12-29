@@ -144,19 +144,19 @@ Készen állsz arra, hogy továbbfejleszd a képességeidet? Vezesd be ezt a meg
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Emailt .NET-hez Linuxon?**  
+**Használhatom az Aspose.Emailt .NET-hez Linuxon?**  
 Igen, az Aspose.Email kompatibilis a többplatformos környezetekkel, mint például a .NET Core.
 
-**2. kérdés: Lehetséges a hangjegyek színeinek dinamikus módosítása a tartalom alapján?**  
+**Lehetséges a hangjegyek színeinek dinamikus módosítása a tartalom alapján?**  
 Természetesen! Logikailag beállíthatod a jegyzetek színtulajdonságát a tartalmuk vagy más kritériumok alapján.
 
-**3. kérdés: Hogyan kezelhetem hatékonyan a nagyméretű PST fájlokat?**  
+**Hogyan kezelhetem hatékonyan a nagyméretű PST fájlokat?**  
 A memóriahasználat hatékony kezelése érdekében érdemes lehet darabolási műveleteket és folyamatos átviteli technikákat alkalmazni.
 
-**4. kérdés: Az Aspose.Email képes egyszerre több PST fájlt létrehozni?**  
+**Az Aspose.Email képes egyszerre több PST fájlt létrehozni?**  
 Igen, de ajánlott minden fájlhoz külön szálakat vagy folyamatokat használni az erőforrás-versengés elkerülése érdekében.
 
-**5. kérdés: Hol találok további forrásokat az Aspose.Email oldalon?**  
+**Hol találok további forrásokat az Aspose.Email oldalon?**  
 Fedezze fel a [Aspose dokumentáció](https://reference.aspose.com/email/net/) és [Közösségi fórum](https://forum.aspose.com/c/email/10) átfogó útmutatókért és támogatásért.
 
 ## Erőforrás

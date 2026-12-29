@@ -144,20 +144,20 @@ Készen áll a következő lépésre? Próbálja ki ezeket a megoldásokat, és 
 
 ## GYIK szekció
 
-**1. kérdés: Mi a minimális JDK verzió, amire szükség van az Aspose.Email 25.4-hez?**
-V1: Az Aspose.Email ezen verziójával való kompatibilitási okok miatt JDK 16 vagy újabb verzió szükséges.
+**Mi a minimális JDK verzió, amire szükség van az Aspose.Email 25.4-hez?**  
+Az Aspose.Email ezen verziójával való kompatibilitási okok miatt JDK 16 vagy újabb verzió szükséges.
 
-**2. kérdés: Alkalmazhatok ideiglenes licencet éles környezetben?**
-A2: Az ideiglenes licenc használható értékelési célokra, de nem teljes körű termelési használatra szánták. Szükség esetén érdemes lehet kereskedelmi licencet vásárolni.
+**Alkalmazhatok ideiglenes licencet éles környezetben?**  
+Az ideiglenes licenc használható értékelési célokra, de nem teljes körű termelési használatra szánták. Szükség esetén érdemes lehet kereskedelmi licencet vásárolni.
 
-**3. kérdés: Hogyan oldhatom meg a licencelési problémákat az Aspose.Email használatával?**
-A3: Győződjön meg arról, hogy a helyes elérési út vagy adatfolyam van megadva, és hogy az alkalmazás rendelkezik a szükséges engedélyekkel a hozzáféréshez.
+**Hogyan oldhatom meg a licencelési problémákat az Aspose.Email használatával?**  
+Győződjön meg arról, hogy a helyes elérési út vagy adatfolyam van megadva, és hogy az alkalmazás rendelkezik a szükséges engedélyekkel a hozzáféréshez.
 
-**4. kérdés: Milyen gyakori integrációs forgatókönyvek vannak az Aspose.Email számára Java alkalmazásokban?**
-A4: A gyakori integrációk közé tartoznak az e-mail automatizáló rendszerek, az ügyfélszolgálati platformok és a vállalati szoftvermegoldások.
+**Milyen gyakori integrációs forgatókönyvek vannak az Aspose.Email számára Java alkalmazásokban?**  
+A gyakori integrációk közé tartoznak az e-mail automatizáló rendszerek, az ügyfélszolgálati platformok és a vállalati szoftvermegoldások.
 
-**5. kérdés: Hol találok további példákat az Aspose.Email funkcióinak használatára?**
-A5: Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/email/java/) átfogó útmutatókért és példakódrészletekért.
+**Hol találok további példákat az Aspose.Email funkcióinak használatára?**  
+Látogassa meg a [Aspose dokumentáció](https://reference.aspose.com/email/java/) átfogó útmutatókért és példakódrészletekért.
 
 ## Erőforrás
 - **Dokumentáció**Részletes útmutatók itt: [Aspose Email Java referencia](https://reference.aspose.com/email/java/).

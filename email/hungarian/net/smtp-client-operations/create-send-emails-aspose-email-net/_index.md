@@ -160,20 +160,20 @@ Készen állsz kipróbálni ezeknek az elképzeléseknek a megvalósítását? L
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezeljem az e-mail küldési hibákat az Aspose.Email segítségével?**
-A1: Használj egy try-catch blokkot a `client.Send(message);` hívás a kivételek elkapására. Naplózza ezeket a hibákat további elemzés és hibaelhárítás céljából.
+**Hogyan kezeljem az e-mail küldési hibákat az Aspose.Email segítségével?**  
+A: Használj egy try-catch blokkot a `client.Send(message);` hívás a kivételek elkapására. Naplózza ezeket a hibákat további elemzés és hibaelhárítás céljából.
 
-**2. kérdés: Küldhetek aszinkron módon e-maileket az Aspose.Email használatával?**
-A2: Igen, használhatsz aszinkron metódusokat, például `SendAsync()` az alkalmazások válaszidejének javítása érdekében.
+**Küldhetek aszinkron módon e-maileket az Aspose.Email használatával?**  
+A: Igen, használhatsz aszinkron metódusokat, például `SendAsync()` az alkalmazások válaszidejének javítása érdekében.
 
-**3. kérdés: Milyen előnyei vannak a HTML használatának az e-mail törzsében?**
-A3: A HTML lehetővé teszi az e-mailek stílusokkal és linkekkel való formázását, így azok vonzóbbak lesznek, mint a sima szöveg.
+**Milyen előnyei vannak a HTML használatának az e-mail törzsében?**  
+A: A HTML lehetővé teszi az e-mailek stílusokkal és linkekkel való formázását, így azok vonzóbbak lesznek, mint a sima szöveg.
 
-**4. kérdés: Hogyan adhatok mellékleteket az e-mailjeimhez?**
-A4: Használat `message.Attachments.Add(new Attachment("file_path"));` fájlokat is belefoglalhat az e-mail tartalmába.
+**Hogyan adhatok mellékleteket az e-mailjeimhez?**  
+A: Használat `message.Attachments.Add(new Attachment("file_path"));` fájlokat is belefoglalhat az e-mail tartalmába.
 
-**5. kérdés: Hol kaphatok támogatást az Aspose.Email problémáival kapcsolatban?**
-A5: Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/email/10) közösségi és szakmai támogatásért.
+**Hol kaphatok támogatást az Aspose.Email problémáival kapcsolatban?**  
+A: Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/email/10) közösségi és szakmai támogatásért.
 
 ## Erőforrás
 - **Dokumentáció**Fedezze fel az átfogó útmutatókat a következő címen: [Aspose dokumentáció](https://reference.aspose.com/email/net/)

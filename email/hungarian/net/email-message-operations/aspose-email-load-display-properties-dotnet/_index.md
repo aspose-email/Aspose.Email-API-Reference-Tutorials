@@ -127,20 +127,20 @@ Fedezze fel a további lehetőségeket a megoldás más rendszerekkel való inte
 
 ## GYIK szekció
 
-**1. kérdés: Be tudok tölteni más e-mail formátumokat is az EML-en kívül?**
-V1: Igen, az Aspose.Email számos formátumot támogat, beleértve az MSG-t, az MHT-t és egyebeket. Használjon megfelelő módszereket a különböző fájltípusok kezeléséhez.
+**Be tudok tölteni más e-mail formátumokat is az EML-en kívül?**  
+Igen, az Aspose.Email számos formátumot támogat, beleértve az MSG-t, az MHT-t és egyebeket. Használjon megfelelő módszereket a különböző fájltípusok kezeléséhez.
 
-**2. kérdés: Mi van, ha a licencem a fejlesztés során lejár?**
-A2: Ideiglenes engedélyhosszabbítást bármikor kérhet a következő címen: [Aspose weboldal](https://purchase.aspose.com/temporary-license/).
+**Mi van, ha a licencem a fejlesztés során lejár?**  
+Ideiglenes engedélyhosszabbítást bármikor kérhet a következő címen: [Aspose weboldal](https://purchase.aspose.com/temporary-license/).
 
-**3. kérdés: Hogyan oldhatom meg az e-mailek betöltésével kapcsolatos hibákat?**
+**Hogyan oldhatom meg az e-mailek betöltésével kapcsolatos hibákat?**  
 3. válasz: Ellenőrizze a fájlelérési utakat, és győződjön meg arról, hogy érvényes e-mail fájlokat használ. A konkrét hibaüzenetekért tekintse meg az Aspose dokumentációját vagy fórumait.
 
-**4. kérdés: Vannak-e korlátozások az ingyenes próbaverziónak?**
+**Vannak-e korlátozások az ingyenes próbaverziónak?**  
 4. válasz: A próbaverzió teljes hozzáférést biztosít az összes funkcióhoz, de a vízjelek a kimeneti fájlokhoz kerülnek hozzáadásra, kivéve, ha licencet alkalmaz.
 
-**5. kérdés: Automatizálhatom az e-mail-feldolgozási feladatokat ezzel a könyvtárral?**
-V5: Teljesen biztos! Az Aspose.Email hatékonyan képes kezelni a kötegelt műveleteket, így ideális az ismétlődő e-mailekkel kapcsolatos feladatok automatizálására.
+**Automatizálhatom az e-mail-feldolgozási feladatokat ezzel a könyvtárral?**  
+Teljesen biztos! Az Aspose.Email hatékonyan képes kezelni a kötegelt műveleteket, így ideális az ismétlődő e-mailekkel kapcsolatos feladatok automatizálására.
 
 ## Erőforrás
 

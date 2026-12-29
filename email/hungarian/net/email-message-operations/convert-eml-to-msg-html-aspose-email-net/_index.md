@@ -109,19 +109,19 @@ További információkért érdemes lehet az Aspose.Email egyéb funkcióit is m
 
 ## GYIK szekció
 
-**1. kérdés: Mi a különbség az EML és az MSG formátumok között?**  
+**Mi a különbség az EML és az MSG formátumok között?**  
 Az EML fájlokat jellemzően egyéni e-mail üzenetekhez használják, míg az MSG formátum a Microsoft Outlookra jellemző, és további metaadatokat tartalmaz.
 
-**2. kérdés: Hogyan biztosíthatom, hogy a HTML formázás megmaradjon a konvertálás során?**  
+**Hogyan biztosíthatom, hogy a HTML formázás megmaradjon a konvertálás során?**  
 Készlet `ForcedRtfBodyForAppointment` hamisnak lenni a `MapiConversionOptions`.
 
-**3. kérdés: Az Aspose.Email képes-e a mellékletek kezelésére az EML-MSG konvertálás során?**  
+**Az Aspose.Email képes-e a mellékletek kezelésére az EML-MSG konvertálás során?**  
 Igen, zökkenőmentesen támogatja az e-mail mellékletek konvertálását.
 
-**4. kérdés: Mi van, ha a konvertált e-mailek sérültnek tűnnek?**  
+**Mi van, ha a konvertált e-mailek sérültnek tűnnek?**  
 Ellenőrizze, hogy a megfelelő fájlelérési utakat használja-e, és hogy megfelelően állította-e be a beállításokat.
 
-**5. kérdés: Hogyan szerezhetek ideiglenes licencet az Aspose.Emailhez?**  
+**Hogyan szerezhetek ideiglenes licencet az Aspose.Emailhez?**  
 Látogassa meg a [Ideiglenes engedély](https://purchase.aspose.com/temporary-license/) oldalt egy igényléshez.
 
 ## Erőforrás

@@ -140,20 +140,21 @@ Az Aspose.Email képességeinek további felfedezéséhez érdemes alaposabban �
 Készen állsz a megoldás megvalósítására? Próbáld ki a következő projektedben!
 
 ## GYIK szekció
-**1. kérdés: Hogyan telepíthetem az Aspose.Email for .NET programot a rendszeremre?**
+
+**Hogyan telepíthetem az Aspose.Email for .NET programot a rendszeremre?**  
 1. válasz: Telepítheti a .NET CLI, a Csomagkezelő vagy a NuGet Csomagkezelő felhasználói felületén keresztül az „Aspose.Email” kifejezésre keresve.
 
-**2. kérdés: Konvertálhatok egyszerre több VCF fájlt ezzel a módszerrel?**
-A2: Igen, módosíthatja a kódot, hogy hatékonyan kezelje több VCF-fájl kötegelt feldolgozását.
+**Konvertálhatok egyszerre több VCF fájlt ezzel a módszerrel?**  
+Igen, módosíthatja a kódot, hogy hatékonyan kezelje több VCF-fájl kötegelt feldolgozását.
 
-**3. kérdés: Milyen gyakori problémák merülnek fel a VCF MHTML-be konvertálása során?**
+**Milyen gyakori problémák merülnek fel a VCF MHTML-be konvertálása során?**  
 3. válasz: Győződjön meg a fájlelérési utak és jogosultságok helyességéről. Ellenőrizze a nem támogatott kapcsolattartó mezőket, amelyek konverziós hibákat okozhatnak.
 
-**4. kérdés: Az Aspose.Email szabadon használható éles környezetben?**
+**Az Aspose.Email szabadon használható éles környezetben?**  
 4. válasz: Bár van ingyenes próbaverzió, éles környezetben teljes licencet kell vásárolni az összes funkció és támogatás eléréséhez.
 
-**5. kérdés: Hogyan kezelhetem a nagy VCF-fájlokat memóriaproblémák nélkül?**
-A5: Használjon adatfolyamokat és hatékony adatkezelési technikákat a nagyobb adathalmazok zökkenőmentes kezeléséhez.
+**Hogyan kezelhetem a nagy VCF-fájlokat memóriaproblémák nélkül?**  
+Használjon adatfolyamokat és hatékony adatkezelési technikákat a nagyobb adathalmazok zökkenőmentes kezeléséhez.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose.Email .NET dokumentáció](https://reference.aspose.com/email/net/)

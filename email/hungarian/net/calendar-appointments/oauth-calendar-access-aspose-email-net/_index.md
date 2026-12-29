@@ -149,20 +149,21 @@ Ez az oktatóanyag felvértezte Önt az OAuth hitelesítés megvalósításához
 További kutatás céljából érdemes lehet ezeket a funkciókat nagyobb rendszerekbe integrálni, vagy az Aspose.Email által kínált további lehetőségeket is megvizsgálni.
 
 ## GYIK szekció
-**1. kérdés: Mi az OAuth 2.0?**
-A1: Az OAuth 2.0 egy olyan jogosultságkezelési keretrendszer, amely lehetővé teszi harmadik féltől származó alkalmazások számára, hogy jelszavak felfedése nélkül hozzáférjenek a felhasználói adatokhoz.
 
-**2. kérdés: Hogyan frissíthetek egy lejárt tokent az Aspose.Email használatával?**
-A2: Használja a `GoogleOAuthHelper.RefreshAccessToken(refreshToken)` Az Aspose.Email által biztosított metódus.
+**Mi az OAuth 2.0?**  
+Az OAuth 2.0 egy olyan jogosultságkezelési keretrendszer, amely lehetővé teszi harmadik féltől származó alkalmazások számára, hogy jelszavak felfedése nélkül hozzáférjenek a felhasználói adatokhoz.
 
-**3. kérdés: Kezelhetem több felhasználó naptárát az Aspose.Email segítségével?**
-V3: Igen, egy különálló inicializálásával `IGmailClient` példány minden felhasználóhoz a hozzájuk tartozó hozzáférési tokenekkel.
+**Hogyan frissíthetek egy lejárt tokent az Aspose.Email használatával?**  
+Használja a `GoogleOAuthHelper.RefreshAccessToken(refreshToken)` Az Aspose.Email által biztosított metódus.
 
-**4. kérdés: Milyen gyakori problémákkal kell szembenézni az OAuth hitelesítés során?**
+**Kezelhetem több felhasználó naptárát az Aspose.Email segítségével?**  
+Igen, egy különálló inicializálásával `IGmailClient` példány minden felhasználóhoz a hozzájuk tartozó hozzáférési tokenekkel.
+
+**Milyen gyakori problémákkal kell szembenézni az OAuth hitelesítés során?**  
 4. válasz: Gyakori problémák lehetnek az érvénytelen hitelesítő adatok vagy a lejárt tokenek. Győződjön meg arról, hogy az ügyfél-azonosító és a titkos kód helyes, és szükség szerint frissítse a tokeneket.
 
-**5. kérdés: Hogyan korlátozhatom a naptár elérését csak bizonyos eseményekre?**
-A5: Szabályok definiálása a következő használatával: `AccessControlRule` a korlátozni kívánt eseményekre vonatkozó konkrét hatókörökkel.
+**Hogyan korlátozhatom a naptár elérését csak bizonyos eseményekre?**  
+Szabályok definiálása a következő használatával: `AccessControlRule` a korlátozni kívánt eseményekre vonatkozó konkrét hatókörökkel.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose.Email .NET dokumentációhoz](https://reference.aspose.com/email/net/)

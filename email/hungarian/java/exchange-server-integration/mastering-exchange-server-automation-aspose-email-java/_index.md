@@ -182,20 +182,20 @@ Nyugodtan kísérletezzen különböző konfigurációkkal és optimalizálások
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezeljem a hitelesítési hibákat?**
+**Hogyan kezeljem a hitelesítési hibákat?**  
 1. válasz: Győződjön meg arról, hogy a helyes hitelesítő adatokat adta meg az Exchange-kiszolgálóhoz. Ellenőrizze a hálózati kapcsolatot is.
 
-**2. kérdés: Archiválhatok e-maileket a Beérkezett üzenetek mappáján kívül más mappákból is?**
+**Archiválhatok e-maileket a Beérkezett üzenetek mappáján kívül más mappákból is?**  
 2. válasz: Igen, módosítsa a postaláda URI-ját úgy, hogy más mappákra, például az Elküldött elemekre vagy a Piszkozatok mappára mutasson.
 
-**3. kérdés: Mi van, ha a licencem használat közben lejár?**
-A3: A működés korlátozott lehet; fontolja meg engedélye megújítását a következőn keresztül: [Aspose vásárlás](https://purchase.aspose.com/buy).
+**Mi van, ha a licencem használat közben lejár?**  
+A működés korlátozott lehet; fontolja meg engedélye megújítását a következőn keresztül: [Aspose vásárlás](https://purchase.aspose.com/buy).
 
-**4. kérdés: Vannak-e korlátozások az Aspose.Email for Java használatában?**
+**Vannak-e korlátozások az Aspose.Email for Java használatában?**  
 4. válasz: Bár rendkívül sokoldalú, egyes funkciókhoz fizetős verzió szükséges. Tekintse át a következőt: [dokumentáció](https://reference.aspose.com/email/java/) a részletekért.
 
-**K5: Hol kérhetek segítséget, ha problémákba ütközöm?**
-A5: Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/email/10) hogy kapcsolatba léphessenek a közösségi szakértőkkel és támogatást kaphassanak.
+**Hol kérhetek segítséget, ha problémákba ütközöm?**  
+Látogassa meg a [Aspose Fórum](https://forum.aspose.com/c/email/10) hogy kapcsolatba léphessenek a közösségi szakértőkkel és támogatást kaphassanak.
 
 ## Erőforrás
 

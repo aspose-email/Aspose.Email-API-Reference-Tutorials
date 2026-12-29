@@ -145,20 +145,20 @@ Készen áll a továbblépésre? Implementálja ezeket a megoldásokat egy való
 
 ## GYIK szekció
 
-**1. kérdés: Mire van szükségem az Aspose.Email for Java használatának elkezdéséhez?**
-V1: Szükséged lesz Mavenre, JDK 16+-ra és Exchange-kiszolgálóhoz való hozzáférésre. Töltsd le a könyvtárat Mavenen keresztül a fent látható módon.
+**Mire van szükségem az Aspose.Email for Java használatának elkezdéséhez?**  
+Szükséged lesz Mavenre, JDK 16+-ra és Exchange-kiszolgálóhoz való hozzáférésre. Töltsd le a könyvtárat Mavenen keresztül a fent látható módon.
 
-**2. kérdés: Hogyan kezelhetem a hitelesítési hibákat az inicializálás során? `ExchangeClient`?**
-A2: Győződjön meg arról, hogy a hitelesítő adatai helyesek, és rendelkezik a szükséges engedélyekkel az Exchange-kiszolgálón.
+**Hogyan kezelhetem a hitelesítési hibákat az inicializálás során? `ExchangeClient`?**  
+Győződjön meg arról, hogy a hitelesítő adatai helyesek, és rendelkezik a szükséges engedélyekkel az Exchange-kiszolgálón.
 
-**3. kérdés: Az Aspose.Email for Java képes több fiókból származó e-maileket kezelni?**
-A3: Igen, különálló `ExchangeClient` példányokat minden fiókhoz, kezelheti az e-maileket a különböző fiókokban.
+**Az Aspose.Email for Java képes több fiókból származó e-maileket kezelni?**  
+Igen, különálló `ExchangeClient` példányokat minden fiókhoz, kezelheti az e-maileket a különböző fiókokban.
 
-**4. kérdés: Lehetséges-e az üzenetek szűrése a beérkezett üzenetek listájában?**
-A4: Bár a közvetlen szűrés nem érhető el a következőben: `listMessages`, szükség esetén szűrőket alkalmazzon az üzenet részleteinek lekérése után.
+**Lehetséges-e az üzenetek szűrése a beérkezett üzenetek listájában?**  
+Bár a közvetlen szűrés nem érhető el a következőben: `listMessages`, szükség esetén szűrőket alkalmazzon az üzenet részleteinek lekérése után.
 
-**5. kérdés: Mit tegyek, ha memóriaproblémákat tapasztalok nagy mennyiségű e-mail adat esetén?**
-A5: Optimalizálja a kódját az erőforrások hatékony kezelésével, például a streamek lezárásával és az objektumhasználat optimalizálásával a memóriaigény minimalizálása érdekében.
+**Mit tegyek, ha memóriaproblémákat tapasztalok nagy mennyiségű e-mail adat esetén?**  
+Optimalizálja a kódját az erőforrások hatékony kezelésével, például a streamek lezárásával és az objektumhasználat optimalizálásával a memóriaigény minimalizálása érdekében.
 
 ## Erőforrás
 - **Dokumentáció:** [Aspose e-mail dokumentáció](https://reference.aspose.com/email/java/)

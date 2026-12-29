@@ -159,19 +159,19 @@ Készen állsz a biztonságos e-mailezés megvalósítására? Merülj el az Asp
 
 ## GYIK szekció
 
-**1. kérdés: Használhatom az Aspose.Emailt más SMTP-kiszolgálókkal is a Gmailen kívül?**
+**Használhatom az Aspose.Emailt más SMTP-kiszolgálókkal is a Gmailen kívül?**  
 Igen, beállíthatja `SmtpClient` különböző SMTP-kiszolgálókkal a kiszolgáló címének, portjának és biztonsági beállításainak megfelelő módosításával.
 
-**2. kérdés: Mi történik, ha az e-mail küldése sikertelen?**
+**Mi történik, ha az e-mail küldése sikertelen?**  
 A kivételek kezelésére try-catch blokkokat kell implementálni. Gyakori problémák lehetnek a helytelen hitelesítő adatok vagy a hálózati problémák.
 
-**3. kérdés: Hogyan védhetem meg az alkalmazásomban található bizalmas adatokat, például a jelszavakat?**
+**Hogyan védhetem meg az alkalmazásomban található bizalmas adatokat, például a jelszavakat?**  
 A bizalmas információkat biztonságosan tárolhatja titkosítási módszerek és környezeti változók használatával, ahelyett, hogy azokat fixen beprogramozná az alkalmazásába.
 
-**4. kérdés: Lehetséges melléklettel ellátott e-maileket küldeni?**
+**Lehetséges melléklettel ellátott e-maileket küldeni?**  
 Igen, az Aspose.Email támogatja a mellékletek hozzáadását. Használja `MailMessage.Attachments.Add()` módszer fájlok beillesztésére.
 
-**5. kérdés: Használhatom az Aspose.Emailt tömeges e-mail küldéshez?**
+**Használhatom az Aspose.Emailt tömeges e-mail küldéshez?**  
 Természetesen! Beállíthatja és végigvezetheti a címzettek vagy üzenetek listáját, hogy hatékonyan küldhessen tömegesen e-maileket.
 
 ## Erőforrás

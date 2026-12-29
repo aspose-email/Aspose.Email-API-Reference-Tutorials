@@ -118,20 +118,20 @@ A következő lépések közé tartozik az Aspose.Email fejlettebb funkcióinak 
 
 ## GYIK szekció
 
-**1. kérdés: Hogyan kezelhetem hatékonyan a nagy MBOX fájlokat?**
-A1: Optimalizálja a memóriahasználatot az erőforrás-elosztás monitorozásával és hatékony adatstruktúrák használatával.
+**Hogyan kezelhetem hatékonyan a nagy MBOX fájlokat?**  
+A: Optimalizálja a memóriahasználatot az erőforrás-elosztás monitorozásával és hatékony adatstruktúrák használatával.
 
-**2. kérdés: Számolhatom az üzeneteket több MBOX fájlban egyszerre?**
-A2: Igen, hozz létre külön `MboxrdStorageReader` példányokat minden fájlhoz, és összesítse az eredményeket.
+**Számolhatom az üzeneteket több MBOX fájlban egyszerre?**  
+A: Igen, hozz létre külön `MboxrdStorageReader` példányokat minden fájlhoz, és összesítse az eredményeket.
 
-**3. kérdés: Mi van, ha az MBOX fájlom nem érhető el?**
-A3: Győződjön meg a fájl elérési útjának megfelelő engedélyeiről, és ellenőrizze, hogy a fájl létezik-e a megadott helyen.
+**Mi van, ha az MBOX fájlom nem érhető el?**  
+A: Győződjön meg a fájl elérési útjának megfelelő engedélyeiről, és ellenőrizze, hogy a fájl létezik-e a megadott helyen.
 
-**4. kérdés: Vannak-e alternatívái az Aspose.Emailnek ehhez a feladathoz?**
-A4: Bár léteznek más könyvtárak is, az Aspose.Email robusztus támogatást nyújt, amelyet kifejezetten a Java nyelven történő e-mail-feldolgozáshoz szabtak testre.
+**Vannak-e alternatívái az Aspose.Emailnek ehhez a feladathoz?**  
+A: Bár léteznek más könyvtárak is, az Aspose.Email robusztus támogatást nyújt, amelyet kifejezetten a Java nyelven történő e-mail-feldolgozáshoz szabtak testre.
 
-**5. kérdés: Hogyan bővíthetem tovább ezt a funkciót?**
-A5: Fedezze fel a(z) `MboxrdStorageReader` az üzenetek tartalmának kinyerésére és elemzésére.
+**Hogyan bővíthetem tovább ezt a funkciót?**  
+A: Fedezze fel a(z) `MboxrdStorageReader` az üzenetek tartalmának kinyerésére és elemzésére.
 
 ## Erőforrás
 - **Dokumentáció**: [Aspose e-mail Java dokumentációhoz](https://reference.aspose.com/email/java/)

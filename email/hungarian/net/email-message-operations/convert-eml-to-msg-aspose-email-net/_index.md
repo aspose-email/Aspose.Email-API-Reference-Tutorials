@@ -153,20 +153,20 @@ Készen állsz alkalmazni ezeket a készségeket? Látogass el [Aspose dokument�
 
 ## GYIK szekció
 
-**1. kérdés: Mi az EML MSG-vé konvertálásának fő előnye?**
-A1: Az EML MSG-vé konvertálása biztosítja az Outlookkal való kompatibilitást, megkönnyítve a zökkenőmentes e-mail-kezelést a platformok között.
+**Mi az EML MSG-vé konvertálásának fő előnye?**  
+Az EML MSG-vé konvertálása biztosítja az Outlookkal való kompatibilitást, megkönnyítve a zökkenőmentes e-mail-kezelést a platformok között.
 
-**2. kérdés: Szükségem van kereskedelmi licencre az Aspose.Emailhez?**
-A2: A teszteléshez elegendő egy ideiglenes vagy ingyenes próbalicenc; azonban az éles használathoz kereskedelmi licenc szükséges.
+**Szükségem van kereskedelmi licencre az Aspose.Emailhez?**  
+A teszteléshez elegendő egy ideiglenes vagy ingyenes próbalicenc; azonban az éles használathoz kereskedelmi licenc szükséges.
 
-**3. kérdés: Konvertálhatok egyszerre több EML fájlt?**
-A3: Igen, kötegelt feldolgozást kell alkalmazni a többszörös konverziók hatékony kezelése érdekében.
+**Konvertálhatok egyszerre több EML fájlt?**  
+Igen, kötegelt feldolgozást kell alkalmazni a többszörös konverziók hatékony kezelése érdekében.
 
-**4. kérdés: Vannak-e korlátozások a nagyméretű e-mailek konvertálásakor?**
-A4: A nagyméretű mellékletek növelhetik a konverziós időt; győződjön meg arról, hogy elegendő memória és erőforrás áll rendelkezésre.
+**Vannak-e korlátozások a nagyméretű e-mailek konvertálásakor?**  
+A nagyméretű mellékletek növelhetik a konverziós időt; győződjön meg arról, hogy elegendő memória és erőforrás áll rendelkezésre.
 
-**5. kérdés: Hogyan kezeli az Aspose.Email a különböző karakterkódolásokat?**
-V5: Az olyan kódolási beállítások megadásával, mint az Unicode, az Aspose.Email biztosítja a karakterek pontos ábrázolását a konvertálás során.
+**Hogyan kezeli az Aspose.Email a különböző karakterkódolásokat?**  
+Az olyan kódolási beállítások megadásával, mint az Unicode, az Aspose.Email biztosítja a karakterek pontos ábrázolását a konvertálás során.
 
 ## Erőforrás
 
