@@ -72,23 +72,7 @@ weight: 1
 
 让我们准备好您的开发环境。
 
-## 常见问题
-
-**Q: 什么是 Aspose.Email for Java？**  
-A: 它是一个 Java 库，可通过 POP3、IMAP、SMTP 和 Exchange 服务器以编程方式访问电子邮件、日历和任务数据。
-
-**Q: 如何高效处理拥有数百万条项目的邮箱？**  
-A: 使用分页 (`client.listMessages(pageSize, pageNumber)`) 并批量处理项目，以保持低内存消耗。
-
-**Q: 这是否适用于 Exchange Online（Office 365）？**  
-A: 是的——Aspose.Email 通过相同的 EWS 端点支持 Exchange Online；只需使用 Office 365 URL 和相应的 OAuth 凭据。
-
-**Q: 连接 Exchange 时常见的错误有哪些？**  
-A: 常见错误包括 `401 Unauthorized`（凭据错误）、`404 Not Found`（EWS URL 不正确）以及 TLS 握手失败（Java 安全设置过时）。
-
-**Q: 在哪里可以获取用于测试的临时许可证？**  
-A: 访问 [temporary license](https://purchase.aspose.com/temporary-license/) 页面并按照快速请求流程操作。
-
+## 常见问题快速解答
 - **ExchangeClient 的作用是什么？** 它提供了一个高级 API，用于与 Exchange Web Services (EWS) 通信以执行邮箱操作。  
 - **需要哪个版本的 Aspose？** 版本 25.4 或更高版本支持最新的 Exchange 功能。  
 - **开发是否需要许可证？** 免费试用可用于测试；生产环境需要永久许可证。  
@@ -255,6 +239,23 @@ System.out.println("Inbox URI: " + inboxUri);
 您现在已经了解如何 **initialize exchangeclient java**，连接到 Exchange 服务器，并使用 Aspose.Email for Java 检索完整的邮箱信息。这些步骤为高级邮件自动化、分析和合规解决方案奠定了基础。接下来，探索消息检索、文件夹同步或日历集成，以扩展应用程序的功能。
 
 **行动号召：** 将此代码集成到您的服务层，立即开始自信地自动化邮箱管理。
+
+## 常见问题
+
+**Q: 什么是 Aspose.Email for Java？**  
+A: 它是一个 Java 库，可通过 POP3、IMAP、SMTP 和 Exchange 服务器以编程方式访问电子邮件、日历和任务数据。
+
+**Q: 如何高效处理拥有数百万条项目的邮箱？**  
+A: 使用分页 (`client.listMessages(pageSize, pageNumber)`) 并批量处理项目，以保持低内存消耗。
+
+**Q: 这是否适用于 Exchange Online（Office 365）？**  
+A: 是的——Aspose.Email 通过相同的 EWS 端点支持 Exchange Online；只需使用 Office 365 URL 和相应的 OAuth 凭据。
+
+**Q: 连接 Exchange 时常见的错误有哪些？**  
+A: 常见错误包括 `401 Unauthorized`（凭据错误）、`404 Not Found`（EWS URL 不正确）以及 TLS 握手失败（Java 安全设置过时）。
+
+**Q: 在哪里可以获取用于测试的临时许可证？**  
+A: 访问 [temporary license](https://purchase.aspose.com/temporary-license/) 页面并按照快速请求流程操作。
 
 ## 资源
 

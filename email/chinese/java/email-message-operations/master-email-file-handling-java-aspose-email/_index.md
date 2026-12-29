@@ -24,23 +24,7 @@ weight: 1
 
 让我们一起逐步完成以下步骤。
 
-## 常见问题
-
-**Q: 使用 Aspose.Email for Java 的主要优势是什么？**  
-A: 它提供对多种邮件格式的全面支持，实现无缝转换和高保真处理。
-
-**Q: 如何高效处理非常大的 EML 文件？**  
-A: 使用流式 API，及时释放对象，并在必要时增大 JVM 堆内存。
-
-**Q: 能否将邮件转换为除 MapiMessage 之外的其他格式？**  
-A: 可以，Aspose.Email 还支持 MSG、PST、EMLX 等多种格式。
-
-**Q: 一次可以处理多少封邮件？**  
-A: 受系统资源限制；通过优化内存使用和多线程可实现更大规模。
-
-**Q: 转换失败时该怎么办？**  
-A: 检查异常信息，确认文件完整性，并确保引用了正确版本的 Aspose.Email。
-
+## 常见问题快速解答
 - **哪个库可以在 Java 中处理 EML 文件？** Aspose.Email for Java  
 - **可以将 EML 转换为 MapiMessage 吗？** 可以，只需一次 API 调用  
 - **是否支持 Unicode 格式？** 完全支持——使用 `MapiConversionOptions.getUnicodeFormat()`  
@@ -155,6 +139,23 @@ MapiMessage msg = MapiMessage.fromMailMessage(eml, options);
 - **释放资源**：处理完毕后调用 `msg.dispose()`。  
 - **并行处理**：使用 Java 的 `ExecutorService` 并发转换多个 EML 文件。  
 - **监控 JVM**：根据批量大小调整 `-Xmx` 参数。
+
+## 常见问题
+
+**Q: 使用 Aspose.Email for Java 的主要优势是什么？**  
+A: 它提供对多种邮件格式的全面支持，实现无缝转换和高保真处理。
+
+**Q: 如何高效处理非常大的 EML 文件？**  
+A: 使用流式 API，及时释放对象，并在必要时增大 JVM 堆内存。
+
+**Q: 能否将邮件转换为除 MapiMessage 之外的其他格式？**  
+A: 可以，Aspose.Email 还支持 MSG、PST、EMLX 等多种格式。
+
+**Q: 一次可以处理多少封邮件？**  
+A: 受系统资源限制；通过优化内存使用和多线程可实现更大规模。
+
+**Q: 转换失败时该怎么办？**  
+A: 检查异常信息，确认文件完整性，并确保引用了正确版本的 Aspose.Email。
 
 ## 结论
 

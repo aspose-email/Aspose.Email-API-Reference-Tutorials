@@ -61,20 +61,7 @@ weight: 1
 ## はじめに
 Microsoft Exchange サーバーを利用する組織にとって、効率的なメール管理は極めて重要です。このチュートリアルでは、**connect exchange server java** を Aspose.Email と組み合わせて使用し、受信トレイのメッセージを一覧表示し、特定の条件に一致するメールを削除する方法を学びます。以下の手順は、基本的な Java の知識と Exchange メールボックスへのアクセス権があることを前提としています。
 
-## FAQ
-
-**Q: このコードを Spring Boot アプリケーションで使用できますか？**  
-A: はい。同じ Maven 依存関係を追加し、Spring のサービス Bean 内で `ExchangeClient` をインスタンス化するだけです。
-
-**Q: Aspose.Email は OAuth 認証をサポートしていますか？**  
-A: サポートしています。`ExchangeClient.setCredentials(new OAuthCredentials(token))` を使用して、最新の認証フローで接続してください。
-
-**Q: 未読メッセージだけを一覧表示するには？**  
-A: `client.listMessages(client.getInboxFolder(), MessageQueryBuilder.unread())` を呼び出して未読アイテムを取得します。
-
-**Q: Aspose.Email が扱える最大メールボックスサイズは？**  
-A: ライブラリは 10 GB を超えるメールボックスでも動作し、全体を RAM にロードせずページ単位でメッセージを処理します。
-
+## よくある質問
 - **必要なライブラリは何ですか？** Aspose.Email for Java（v25.4 以降）。  
 - **ライブラリはどう追加しますか？** 「Aspose.Email の Maven 依存関係」セクションに示された Maven 依存関係を含めます。  
 - **メッセージを削除できますか？** はい – `ExchangeClient.deleteMessage(messageId)` を使用します。  
@@ -133,6 +120,20 @@ public class ConnectToExchangeServer {
 - **認証失敗** – ドメイン、ユーザー名、パスワードを再確認してください。HTTPS を使用し、アカウントに Exchange Web Services (EWS) の権限があることを確認します。  
 - **タイムアウトエラー** – 大容量メールボックスの場合、クライアントのタイムアウトプロパティ (`client.setTimeout(60000)`) を増やしてください。  
 - **大きな添付ファイル** – メモリに全体をロードせず、添付ファイルの内容をストリーミングして `OutOfMemoryError` を回避してください。
+
+## FAQ
+
+**Q: このコードを Spring Boot アプリケーションで使用できますか？**  
+A: はい。同じ Maven 依存関係を追加し、Spring のサービス Bean 内で `ExchangeClient` をインスタンス化するだけです。
+
+**Q: Aspose.Email は OAuth 認証をサポートしていますか？**  
+A: サポートしています。`ExchangeClient.setCredentials(new OAuthCredentials(token))` を使用して、最新の認証フローで接続してください。
+
+**Q: 未読メッセージだけを一覧表示するには？**  
+A: `client.listMessages(client.getInboxFolder(), MessageQueryBuilder.unread())` を呼び出して未読アイテムを取得します。
+
+**Q: Aspose.Email が扱える最大メールボックスサイズは？**  
+A: ライブラリは 10 GB を超えるメールボックスでも動作し、全体を RAM にロードせずページ単位でメッセージを処理します。
 
 ---
 
