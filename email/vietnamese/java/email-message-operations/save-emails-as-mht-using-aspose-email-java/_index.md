@@ -265,9 +265,9 @@ Khám phá, triển khai và biến đổi cách xử lý email của bạn vớ
 
 ---
 
-**Last Updated:** 2026-09-22  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-09-22  
+**Kiểm tra với:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Tác giả:** Aspose  
 
 ---
 

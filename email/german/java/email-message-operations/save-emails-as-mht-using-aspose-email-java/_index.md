@@ -268,9 +268,9 @@ Entdecken, implementieren und transformieren Sie noch heute Ihre E‑Mail‑Vera
 
 ---
 
-**Last Updated:** 2026-09-22  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-09-22  
+**Getestet mit:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Autor:** Aspose  
 
 ---
 

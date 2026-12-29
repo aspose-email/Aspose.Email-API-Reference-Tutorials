@@ -267,9 +267,9 @@ Jelajahi, terapkan, dan transformasikan penanganan email Anda dengan Aspose.Emai
 
 ---
 
-**Last Updated:** 2026-09-22  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-09-22  
+**Diuji Dengan:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Penulis:** Aspose  
 
 ---
 
