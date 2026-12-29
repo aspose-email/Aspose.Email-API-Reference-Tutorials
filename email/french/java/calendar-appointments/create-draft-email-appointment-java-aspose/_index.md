@@ -34,7 +34,7 @@ schemas:
   - name: Save the Draft Request
     text: Convert your message and attachment into a `MapiMessage` and save. `MapiMessage`
       is the Outlook .msg format representation used to persist email items as .msg
-      files. CODE_BLOCK_PLACEHOLDER_6_END **Why?** Saving it in `.msg` format allows
+      files. **Why?** Saving it in `.msg` format allows
       for easy integration with Microsoft Outlook or other email cli
   type: HowTo
 - questions:
@@ -196,7 +196,6 @@ mapiMsg.save(dataDir + "DraftAppointmentRequest.msg");
 ### Étape 4 : Enregistrer la demande de brouillon
 Convertissez votre message et la pièce jointe en un `MapiMessage` et enregistrez‑le. `MapiMessage` est la représentation du format Outlook .msg utilisée pour persister les éléments e‑mail en tant que fichiers .msg.
 
-CODE_BLOCK_PLACEHOLDER_6_END
 **Pourquoi ?** L’enregistrer au format `.msg` permet une intégration facile avec Microsoft Outlook ou d’autres clients de messagerie qui supportent ce format, ce qui permet effectivement **save draft outlook msg**.
 
 ## Conseils de dépannage

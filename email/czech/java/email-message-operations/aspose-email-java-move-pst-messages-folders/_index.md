@@ -27,14 +27,6 @@ schemas:
   steps:
   - name: Access predefined folders
     text: '- **Inbox folder**: - **Deleted Items folder**:'
-  - name: Move all subfolders
-    text: CODE_BLOCK_PLACEHOLDER_15_END
-  - name: Access source and destination folders
-    text: CODE_BLOCK_PLACEHOLDER_17_END
-  - name: Get a specific subfolder from the Inbox
-    text: CODE_BLOCK_PLACEHOLDER_18_END
-  - name: Move all contents of the subfolder
-    text: CODE_BLOCK_PLACEHOLDER_19_END
   type: HowTo
 - questions:
   - answer: A PST (Personal Storage Table) file is Outlook’s proprietary format for
@@ -194,21 +186,15 @@ subfolder.moveContents(deletedItems);
 ```
 
 #### Krok 2: Přesun všech podadresářů
-CODE_BLOCK_PLACEHOLDER_15_END
 
 ### Přesun veškerého obsahu podadresáře do jiné složky v PST
 `moveAllContents` (vlastní smyčka používající `moveItem`) může přesunout každou zprávu uvnitř podadresáře.
 
-CODE_BLOCK_PLACEHOLDER_16_END
-
 #### Krok 1: Přístup ke zdrojové a cílové složce
-CODE_BLOCK_PLACEHOLDER_17_END
 
 #### Krok 2: Získání konkrétního podadresáře ze složky Doručená pošta
-CODE_BLOCK_PLACEHOLDER_18_END
 
 #### Krok 3: Přesun veškerého obsahu podadresáře
-CODE_BLOCK_PLACEHOLDER_19_END
 
 ## Praktické aplikace
 Přesun pst složek a zpráv je užitečný pro:

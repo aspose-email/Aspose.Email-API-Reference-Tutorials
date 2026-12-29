@@ -25,14 +25,6 @@ schemas:
   steps:
   - name: Access predefined folders
     text: '- **Inbox folder**: - **Deleted Items folder**:'
-  - name: Move all subfolders
-    text: CODE_BLOCK_PLACEHOLDER_15_END
-  - name: Access source and destination folders
-    text: CODE_BLOCK_PLACEHOLDER_17_END
-  - name: Get a specific subfolder from the Inbox
-    text: CODE_BLOCK_PLACEHOLDER_18_END
-  - name: Move all contents of the subfolder
-    text: CODE_BLOCK_PLACEHOLDER_19_END
   type: HowTo
 - questions:
   - answer: A PST (Personal Storage Table) file is Outlook’s proprietary format for
@@ -190,21 +182,15 @@ subfolder.moveContents(deletedItems);
 ```
 
 #### 步骤 2：移动所有子文件夹
-CODE_BLOCK_PLACEHOLDER_15_END
 
 ### 将子文件夹的所有内容移动到 PST 中的另一个文件夹
 `moveAllContents`（使用 `moveItem` 的自定义循环）可以重新定位子文件夹内的所有邮件。
 
-CODE_BLOCK_PLACEHOLDER_16_END
-
 #### 步骤 1：访问源文件夹和目标文件夹
-CODE_BLOCK_PLACEHOLDER_17_END
 
 #### 步骤 2：从收件箱获取特定子文件夹
-CODE_BLOCK_PLACEHOLDER_18_END
 
 #### 步骤 3：移动子文件夹的所有内容
-CODE_BLOCK_PLACEHOLDER_19_END
 
 ## 实际应用
 移动 pst 文件夹和邮件的用途包括：

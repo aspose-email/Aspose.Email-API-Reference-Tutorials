@@ -28,14 +28,6 @@ schemas:
   steps:
   - name: Access predefined folders
     text: '- **Inbox folder**: - **Deleted Items folder**:'
-  - name: Move all subfolders
-    text: CODE_BLOCK_PLACEHOLDER_15_END
-  - name: Access source and destination folders
-    text: CODE_BLOCK_PLACEHOLDER_17_END
-  - name: Get a specific subfolder from the Inbox
-    text: CODE_BLOCK_PLACEHOLDER_18_END
-  - name: Move all contents of the subfolder
-    text: CODE_BLOCK_PLACEHOLDER_19_END
   type: HowTo
 - questions:
   - answer: A PST (Personal Storage Table) file is Outlook’s proprietary format for
@@ -193,21 +185,15 @@ subfolder.moveContents(deletedItems);
 ```
 
 #### Étape 2 : Déplacer tous les sous‑dossiers
-CODE_BLOCK_PLACEHOLDER_15_END
 
 ### Déplacer tout le contenu d’un sous‑dossier vers un autre dossier dans le PST
 `moveAllContents` (une boucle personnalisée utilisant `moveItem`) peut déplacer chaque message à l’intérieur d’un sous‑dossier.
 
-CODE_BLOCK_PLACEHOLDER_16_END
-
 #### Étape 1 : Accéder aux dossiers source et destination
-CODE_BLOCK_PLACEHOLDER_17_END
 
 #### Étape 2 : Obtenir un sous‑dossier spécifique de la Boîte de réception
-CODE_BLOCK_PLACEHOLDER_18_END
 
 #### Étape 3 : Déplacer tout le contenu du sous‑dossier
-CODE_BLOCK_PLACEHOLDER_19_END
 
 ## Applications pratiques
 Déplacer des dossiers et des messages pst est utile pour :

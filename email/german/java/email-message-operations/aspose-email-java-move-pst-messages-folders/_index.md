@@ -29,14 +29,6 @@ schemas:
   steps:
   - name: Access predefined folders
     text: '- **Inbox folder**: - **Deleted Items folder**:'
-  - name: Move all subfolders
-    text: CODE_BLOCK_PLACEHOLDER_15_END
-  - name: Access source and destination folders
-    text: CODE_BLOCK_PLACEHOLDER_17_END
-  - name: Get a specific subfolder from the Inbox
-    text: CODE_BLOCK_PLACEHOLDER_18_END
-  - name: Move all contents of the subfolder
-    text: CODE_BLOCK_PLACEHOLDER_19_END
   type: HowTo
 - questions:
   - answer: A PST (Personal Storage Table) file is Outlook’s proprietary format for
@@ -196,21 +188,15 @@ subfolder.moveContents(deletedItems);
 ```
 
 #### Schritt 2: Alle Unterordner verschieben
-CODE_BLOCK_PLACEHOLDER_15_END
 
 ### Den gesamten Inhalt eines Unterordners in einen anderen Ordner in PST verschieben
 `moveAllContents` (eine benutzerdefinierte Schleife mit `moveItem`) kann jede Nachricht innerhalb eines Unterordners verlegen.
 
-CODE_BLOCK_PLACEHOLDER_16_END
-
 #### Schritt 1: Zugriff auf Quell- und Zielordner
-CODE_BLOCK_PLACEHOLDER_17_END
 
 #### Schritt 2: Einen bestimmten Unterordner aus dem Posteingang abrufen
-CODE_BLOCK_PLACEHOLDER_18_END
 
 #### Schritt 3: Den gesamten Inhalt des Unterordners verschieben
-CODE_BLOCK_PLACEHOLDER_19_END
 
 ## Praktische Anwendungen
 Das Verschieben von PST-Ordnern und -Nachrichten ist nützlich für:

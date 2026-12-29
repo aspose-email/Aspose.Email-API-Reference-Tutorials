@@ -27,14 +27,6 @@ schemas:
   steps:
   - name: Access predefined folders
     text: '- **Inbox folder**: - **Deleted Items folder**:'
-  - name: Move all subfolders
-    text: CODE_BLOCK_PLACEHOLDER_15_END
-  - name: Access source and destination folders
-    text: CODE_BLOCK_PLACEHOLDER_17_END
-  - name: Get a specific subfolder from the Inbox
-    text: CODE_BLOCK_PLACEHOLDER_18_END
-  - name: Move all contents of the subfolder
-    text: CODE_BLOCK_PLACEHOLDER_19_END
   type: HowTo
 - questions:
   - answer: A PST (Personal Storage Table) file is Outlook’s proprietary format for
@@ -194,21 +186,15 @@ subfolder.moveContents(deletedItems);
 ```
 
 #### Krok 2: Move all subfolders
-CODE_BLOCK_PLACEHOLDER_15_END
 
 ### Przenieś całą zawartość podfolderu do innego folderu w PST
 `moveAllContents` (niestandardowa pętla używająca `moveItem`) może przenieść każdą wiadomość wewnątrz podfolderu.
 
-CODE_BLOCK_PLACEHOLDER_16_END
-
 #### Krok 1: Uzyskaj dostęp do folderów źródłowego i docelowego
-CODE_BLOCK_PLACEHOLDER_17_END
 
 #### Krok 2: Pobierz konkretny podfolder ze Skrzynki odbiorczej
-CODE_BLOCK_PLACEHOLDER_18_END
 
 #### Krok 3: Przenieś całą zawartość podfolderu
-CODE_BLOCK_PLACEHOLDER_19_END
 
 ## Praktyczne zastosowania
 Przenoszenie folderów i wiadomości pst jest przydatne do:

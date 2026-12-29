@@ -27,14 +27,6 @@ schemas:
   steps:
   - name: Access predefined folders
     text: '- **Inbox folder**: - **Deleted Items folder**:'
-  - name: Move all subfolders
-    text: CODE_BLOCK_PLACEHOLDER_15_END
-  - name: Access source and destination folders
-    text: CODE_BLOCK_PLACEHOLDER_17_END
-  - name: Get a specific subfolder from the Inbox
-    text: CODE_BLOCK_PLACEHOLDER_18_END
-  - name: Move all contents of the subfolder
-    text: CODE_BLOCK_PLACEHOLDER_19_END
   type: HowTo
 - questions:
   - answer: A PST (Personal Storage Table) file is Outlook’s proprietary format for
@@ -192,21 +184,15 @@ subfolder.moveContents(deletedItems);
 ```
 
 #### Adım 2: Tüm alt klasörleri taşıyın
-CODE_BLOCK_PLACEHOLDER_15_END
 
 ### PST içinde bir alt klasörün tüm içeriğini başka bir klasöre taşıma
 `moveAllContents` (`moveItem` kullanan özel bir döngü), bir alt klasör içindeki tüm mesajları yeniden konumlandırabilir.
 
-CODE_BLOCK_PLACEHOLDER_16_END
-
 #### Adım 1: Kaynak ve hedef klasörlere erişin
-CODE_BLOCK_PLACEHOLDER_17_END
 
 #### Adım 2: Gelen Kutusundan belirli bir alt klasör alın
-CODE_BLOCK_PLACEHOLDER_18_END
 
 #### Adım 3: Alt klasörün tüm içeriğini taşıyın
-CODE_BLOCK_PLACEHOLDER_19_END
 
 ## Pratik uygulamalar
 Moving pst klasörlerini ve mesajlarını taşımak aşağıdaki durumlar için faydalıdır:

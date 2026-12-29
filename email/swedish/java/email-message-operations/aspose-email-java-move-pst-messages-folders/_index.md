@@ -27,14 +27,6 @@ schemas:
   steps:
   - name: Access predefined folders
     text: '- **Inbox folder**: - **Deleted Items folder**:'
-  - name: Move all subfolders
-    text: CODE_BLOCK_PLACEHOLDER_15_END
-  - name: Access source and destination folders
-    text: CODE_BLOCK_PLACEHOLDER_17_END
-  - name: Get a specific subfolder from the Inbox
-    text: CODE_BLOCK_PLACEHOLDER_18_END
-  - name: Move all contents of the subfolder
-    text: CODE_BLOCK_PLACEHOLDER_19_END
   type: HowTo
 - questions:
   - answer: A PST (Personal Storage Table) file is Outlook’s proprietary format for
@@ -192,21 +184,15 @@ subfolder.moveContents(deletedItems);
 ```
 
 #### Steg 2: Flytta alla undermappar
-CODE_BLOCK_PLACEHOLDER_15_END
 
 ### Flytta allt innehåll i en undermapp till en annan mapp i PST
 `moveAllContents` (a custom loop using `moveItem`) can relocate every message inside a subfolder.
 
-CODE_BLOCK_PLACEHOLDER_16_END
-
 #### Steg 1: Åtkomst till käll- och destinationsmappar
-CODE_BLOCK_PLACEHOLDER_17_END
 
 #### Steg 2: Hämta en specifik undermapp från Inkorgen
-CODE_BLOCK_PLACEHOLDER_18_END
 
 #### Steg 3: Flytta allt innehåll i undermappen
-CODE_BLOCK_PLACEHOLDER_19_END
 
 ## Praktiska tillämpningar
 Moving pst folders and messages is useful for:

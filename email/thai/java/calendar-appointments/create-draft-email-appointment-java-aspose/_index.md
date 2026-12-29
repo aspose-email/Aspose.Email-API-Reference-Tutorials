@@ -32,7 +32,7 @@ schemas:
   - name: Save the Draft Request
     text: Convert your message and attachment into a `MapiMessage` and save. `MapiMessage`
       is the Outlook .msg format representation used to persist email items as .msg
-      files. CODE_BLOCK_PLACEHOLDER_6_END **Why?** Saving it in `.msg` format allows
+      files. **Why?** Saving it in `.msg` format allows
       for easy integration with Microsoft Outlook or other email cli
   type: HowTo
 - questions:
@@ -200,7 +200,6 @@ mapiMsg.save(dataDir + "DraftAppointmentRequest.msg");
 ### ขั้นตอนที่ 4: บันทึกคำขอร่าง
 แปลงข้อความและไฟล์แนบของคุณเป็น `MapiMessage` แล้วบันทึก `MapiMessage` เป็นรูปแบบ .msg ของ Outlook ที่ใช้เก็บรายการอีเมลเป็นไฟล์ .msg
 
-CODE_BLOCK_PLACEHOLDER_6_END
 **ทำไม?** การบันทึกเป็นรูปแบบ `.msg` ทำให้สามารถผสานรวมกับ Microsoft Outlook หรือไคลเอนต์อีเมลอื่น ๆ ที่รองรับรูปแบบนี้ได้ง่ายขึ้น, อย่างมีประสิทธิภาพ **save draft outlook msg**.
 
 ## เคล็ดลับการแก้ไขปัญหา

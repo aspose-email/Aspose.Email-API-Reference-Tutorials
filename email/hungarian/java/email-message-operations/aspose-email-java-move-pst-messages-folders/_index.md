@@ -27,14 +27,6 @@ schemas:
   steps:
   - name: Access predefined folders
     text: '- **Inbox folder**: - **Deleted Items folder**:'
-  - name: Move all subfolders
-    text: CODE_BLOCK_PLACEHOLDER_15_END
-  - name: Access source and destination folders
-    text: CODE_BLOCK_PLACEHOLDER_17_END
-  - name: Get a specific subfolder from the Inbox
-    text: CODE_BLOCK_PLACEHOLDER_18_END
-  - name: Move all contents of the subfolder
-    text: CODE_BLOCK_PLACEHOLDER_19_END
   type: HowTo
 - questions:
   - answer: A PST (Personal Storage Table) file is Outlook’s proprietary format for
@@ -194,21 +186,15 @@ subfolder.moveContents(deletedItems);
 ```
 
 #### 2. lépés: Move all subfolders
-CODE_BLOCK_PLACEHOLDER_15_END
 
 ### Egy alcsoport összes tartalmának áthelyezése egy másik mappába a PST-ben
 `moveAllContents` (egy egyedi ciklus a `moveItem` használatával) képes áthelyezni minden üzenetet egy alcsoporton belül.
 
-CODE_BLOCK_PLACEHOLDER_16_END
-
 #### 1. lépés: Forrás- és célmappák elérése
-CODE_BLOCK_PLACEHOLDER_17_END
 
 #### 2. lépés: Egy adott alcsoport lekérése a Beérkezett üzenetek mappából
-CODE_BLOCK_PLACEHOLDER_18_END
 
 #### 3. lépés: Az alcsoport összes tartalmának áthelyezése
-CODE_BLOCK_PLACEHOLDER_19_END
 
 ## Gyakorlati alkalmazások
 Moving pst folders and messages is useful for:

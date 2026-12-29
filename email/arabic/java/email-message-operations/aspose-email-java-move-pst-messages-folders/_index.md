@@ -27,14 +27,6 @@ schemas:
   steps:
   - name: Access predefined folders
     text: '- **Inbox folder**: - **Deleted Items folder**:'
-  - name: Move all subfolders
-    text: CODE_BLOCK_PLACEHOLDER_15_END
-  - name: Access source and destination folders
-    text: CODE_BLOCK_PLACEHOLDER_17_END
-  - name: Get a specific subfolder from the Inbox
-    text: CODE_BLOCK_PLACEHOLDER_18_END
-  - name: Move all contents of the subfolder
-    text: CODE_BLOCK_PLACEHOLDER_19_END
   type: HowTo
 - questions:
   - answer: A PST (Personal Storage Table) file is Outlook’s proprietary format for
@@ -192,21 +184,15 @@ subfolder.moveContents(deletedItems);
 ```
 
 #### الخطوة 2: نقل جميع المجلدات الفرعية
-CODE_BLOCK_PLACEHOLDER_15_END
 
 ### نقل جميع محتويات مجلد فرعي إلى مجلد آخر في PST
 `moveAllContents` (حلقة مخصصة تستخدم `moveItem`) يمكنها نقل كل رسالة داخل مجلد فرعي.
 
-CODE_BLOCK_PLACEHOLDER_16_END
-
 #### الخطوة 1: الوصول إلى المجلدات المصدر والوجهة
-CODE_BLOCK_PLACEHOLDER_17_END
 
 #### الخطوة 2: الحصول على مجلد فرعي محدد من مجلد الوارد
-CODE_BLOCK_PLACEHOLDER_18_END
 
 #### الخطوة 3: نقل جميع محتويات المجلد الفرعي
-CODE_BLOCK_PLACEHOLDER_19_END
 
 ## التطبيقات العملية
 نقل مجلدات pst والرسائل مفيد لـ:

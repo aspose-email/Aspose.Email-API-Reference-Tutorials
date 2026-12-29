@@ -28,14 +28,6 @@ schemas:
   steps:
   - name: Access predefined folders
     text: '- **Inbox folder**: - **Deleted Items folder**:'
-  - name: Move all subfolders
-    text: CODE_BLOCK_PLACEHOLDER_15_END
-  - name: Access source and destination folders
-    text: CODE_BLOCK_PLACEHOLDER_17_END
-  - name: Get a specific subfolder from the Inbox
-    text: CODE_BLOCK_PLACEHOLDER_18_END
-  - name: Move all contents of the subfolder
-    text: CODE_BLOCK_PLACEHOLDER_19_END
   type: HowTo
 - questions:
   - answer: A PST (Personal Storage Table) file is Outlook’s proprietary format for
@@ -195,21 +187,15 @@ subfolder.moveContents(deletedItems);
 ```
 
 #### Passo 2: Spostare tutte le sottocartelle
-CODE_BLOCK_PLACEHOLDER_15_END
 
 ### Spostare tutti i contenuti di una sottocartella in un'altra cartella del PST
 `moveAllContents` (un ciclo personalizzato che utilizza `moveItem`) può riallocare ogni messaggio all'interno di una sottocartella.
 
-CODE_BLOCK_PLACEHOLDER_16_END
-
 #### Passo 1: Accedere alle cartelle di origine e destinazione
-CODE_BLOCK_PLACEHOLDER_17_END
 
 #### Passo 2: Ottenere una sottocartella specifica dalla Posta in arrivo
-CODE_BLOCK_PLACEHOLDER_18_END
 
 #### Passo 3: Spostare tutti i contenuti della sottocartella
-CODE_BLOCK_PLACEHOLDER_19_END
 
 ## Applicazioni pratiche
 Spostare cartelle e messaggi pst è utile per:

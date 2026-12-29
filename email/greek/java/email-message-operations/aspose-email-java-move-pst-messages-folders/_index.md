@@ -29,14 +29,6 @@ schemas:
   steps:
   - name: Access predefined folders
     text: '- **Inbox folder**: - **Deleted Items folder**:'
-  - name: Move all subfolders
-    text: CODE_BLOCK_PLACEHOLDER_15_END
-  - name: Access source and destination folders
-    text: CODE_BLOCK_PLACEHOLDER_17_END
-  - name: Get a specific subfolder from the Inbox
-    text: CODE_BLOCK_PLACEHOLDER_18_END
-  - name: Move all contents of the subfolder
-    text: CODE_BLOCK_PLACEHOLDER_19_END
   type: HowTo
 - questions:
   - answer: A PST (Personal Storage Table) file is Outlook’s proprietary format for
@@ -194,20 +186,15 @@ subfolder.moveContents(deletedItems);
 ```
 
 #### Βήμα 2: Μετακίνηση όλων των υποφακέλων
-CODE_BLOCK_PLACEHOLDER_15_END
 
 ### Μετακίνηση όλου του περιεχομένου ενός υποφακέλου σε άλλο φάκελο στο PST
 `moveAllContents` (ένας προσαρμοσμένος βρόχος που χρησιμοποιεί το `moveItem`) μπορεί να μεταφέρει κάθε μήνυμα μέσα σε έναν υποφάκελο.
-CODE_BLOCK_PLACEHOLDER_16_END
 
 #### Βήμα 1: Πρόσβαση στους φακέλους προέλευσης και προορισμού
-CODE_BLOCK_PLACEHOLDER_17_END
 
 #### Βήμα 2: Λήψη συγκεκριμένου υποφακέλου από το Inbox
-CODE_BLOCK_PLACEHOLDER_18_END
 
 #### Βήμα 3: Μετακίνηση όλου του περιεχομένου του υποφακέλου
-CODE_BLOCK_PLACEHOLDER_19_END
 
 ## Πρακτικές εφαρμογές
 Η μετακίνηση φακέλων pst και μηνυμάτων είναι χρήσιμη για:

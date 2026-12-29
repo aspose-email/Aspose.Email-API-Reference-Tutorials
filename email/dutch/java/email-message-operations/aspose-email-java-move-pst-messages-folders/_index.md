@@ -27,14 +27,6 @@ schemas:
   steps:
   - name: Access predefined folders
     text: '- **Inbox folder**: - **Deleted Items folder**:'
-  - name: Move all subfolders
-    text: CODE_BLOCK_PLACEHOLDER_15_END
-  - name: Access source and destination folders
-    text: CODE_BLOCK_PLACEHOLDER_17_END
-  - name: Get a specific subfolder from the Inbox
-    text: CODE_BLOCK_PLACEHOLDER_18_END
-  - name: Move all contents of the subfolder
-    text: CODE_BLOCK_PLACEHOLDER_19_END
   type: HowTo
 - questions:
   - answer: A PST (Personal Storage Table) file is Outlook’s proprietary format for
@@ -194,21 +186,15 @@ subfolder.moveContents(deletedItems);
 ```
 
 #### Stap 2: Verplaats alle submappen
-CODE_BLOCK_PLACEHOLDER_15_END
 
 ### Verplaats alle inhoud van een submap naar een andere map in PST
 `moveAllContents` (een aangepaste lus met `moveItem`) kan elk bericht binnen een submap verplaatsen.
 
-CODE_BLOCK_PLACEHOLDER_16_END
-
 #### Stap 1: Toegang tot bron- en doelmappen
-CODE_BLOCK_PLACEHOLDER_17_END
 
 #### Stap 2: Haal een specifieke submap op uit de Inbox
-CODE_BLOCK_PLACEHOLDER_18_END
 
 #### Stap 3: Verplaats alle inhoud van de submap
-CODE_BLOCK_PLACEHOLDER_19_END
 
 ## Praktische toepassingen
 Verplaatsen van pst‑mappen en -berichten is nuttig voor:

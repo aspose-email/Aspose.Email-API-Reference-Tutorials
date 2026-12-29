@@ -26,14 +26,6 @@ schemas:
   steps:
   - name: Access predefined folders
     text: '- **Inbox folder**: - **Deleted Items folder**:'
-  - name: Move all subfolders
-    text: CODE_BLOCK_PLACEHOLDER_15_END
-  - name: Access source and destination folders
-    text: CODE_BLOCK_PLACEHOLDER_17_END
-  - name: Get a specific subfolder from the Inbox
-    text: CODE_BLOCK_PLACEHOLDER_18_END
-  - name: Move all contents of the subfolder
-    text: CODE_BLOCK_PLACEHOLDER_19_END
   type: HowTo
 - questions:
   - answer: A PST (Personal Storage Table) file is Outlook’s proprietary format for
@@ -191,21 +183,15 @@ subfolder.moveContents(deletedItems);
 ```
 
 #### 步驟 2：移動所有子資料夾
-CODE_BLOCK_PLACEHOLDER_15_END
 
 ### 將子資料夾的所有內容移動至 PST 中的另一個資料夾
 `moveAllContents`（使用 `moveItem` 的自訂迴圈）可重新定位子資料夾內的所有訊息。
 
-CODE_BLOCK_PLACEHOLDER_16_END
-
 #### 步驟 1：存取來源與目標資料夾
-CODE_BLOCK_PLACEHOLDER_17_END
 
 #### 步驟 2：從收件匣取得特定子資料夾
-CODE_BLOCK_PLACEHOLDER_18_END
 
 #### 步驟 3：移動子資料夾的所有內容
-CODE_BLOCK_PLACEHOLDER_19_END
 
 ## 實務應用
 Moving pst folders and messages is useful for:
