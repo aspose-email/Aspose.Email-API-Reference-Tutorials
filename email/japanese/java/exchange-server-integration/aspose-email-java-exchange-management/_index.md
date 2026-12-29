@@ -61,7 +61,7 @@ weight: 1
 ## はじめに
 Microsoft Exchange サーバーを利用する組織にとって、効率的なメール管理は極めて重要です。このチュートリアルでは、**connect exchange server java** を Aspose.Email と組み合わせて使用し、受信トレイのメッセージを一覧表示し、特定の条件に一致するメールを削除する方法を学びます。以下の手順は、基本的な Java の知識と Exchange メールボックスへのアクセス権があることを前提としています。
 
-## よくある質問
+## クイック回答
 - **必要なライブラリは何ですか？** Aspose.Email for Java（v25.4 以降）。  
 - **ライブラリはどう追加しますか？** 「Aspose.Email の Maven 依存関係」セクションに示された Maven 依存関係を含めます。  
 - **メッセージを削除できますか？** はい – `ExchangeClient.deleteMessage(messageId)` を使用します。  
