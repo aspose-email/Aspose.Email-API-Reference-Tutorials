@@ -256,9 +256,9 @@ Aspose.Email for Java, tüm belgeyi belleğe yüklemeden 500 MB'a kadar dosyal
 
 Aspose.Email for Java ile e-posta işleme süreçlerinizi keşfedin, uygulayın ve dönüştürün!
 
-**Last Updated:** 2026-09-22  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-09-22  
+**Test Edilen Versiyon:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Yazar:** Aspose  
 
 ## İlgili Eğitimler
 

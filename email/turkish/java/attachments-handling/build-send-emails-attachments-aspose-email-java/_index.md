@@ -273,9 +273,9 @@ You now have a complete, production‑ready workflow for **send HTML email java*
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Email 25.4 (JDK 16)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-07-22  
+**Test Edilen Versiyon:** Aspose.Email 25.4 (JDK 16)  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

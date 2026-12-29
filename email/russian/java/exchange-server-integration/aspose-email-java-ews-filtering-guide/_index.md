@@ -216,9 +216,9 @@ A: Да — передайте `SortDirection` и свойство, по кот�
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Email for Java 24.10  
-**Author:** Aspose
+**Последнее обновление:** 2026-07-17  
+**Тестировано с:** Aspose.Email for Java 24.10  
+**Автор:** Aspose
 
 ## Связанные руководства
 

@@ -270,9 +270,9 @@ System.out.println("Inbox URI: " + inboxUri);
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested with:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**Τελευταία Ενημέρωση:** 2026-09-27  
+**Δοκιμάστηκε με:** Aspose.Email for Java 25.4  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

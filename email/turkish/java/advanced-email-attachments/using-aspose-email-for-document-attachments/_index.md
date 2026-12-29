@@ -128,9 +128,9 @@ Bu rehberde **java ile e-posta gönderme** ve tek ya da birden fazla belge eki e
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose
+**Son Güncelleme:** 2026-05-18  
+**Test Edilen Versiyon:** Aspose.Email for Java 24.12  
+**Yazar:** Aspose
 
 ```java
 import com.aspose.email.Attachment;

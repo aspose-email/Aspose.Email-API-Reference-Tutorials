@@ -170,9 +170,9 @@ A: The library imposes no inherent size limit; you must respect the maximum mess
 
 ---
 
-**Last Updated:** 2026-08-27  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-08-27  
+**Kiểm tra với:** Aspose.Email for Java 24.12  
+**Tác giả:** Aspose  
 
 ## Related Tutorials
 

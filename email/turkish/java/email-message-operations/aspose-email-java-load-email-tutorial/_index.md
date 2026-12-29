@@ -215,9 +215,9 @@ Artık Aspose.Email for Java kullanarak **e-posta mesajlarını nasıl yükleyec
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-06-03  
+**Test Edilen Versiyon:** Aspose.Email for Java 24.12  
+**Yazar:** Aspose  
 
 **Resources**
 - **Dokümantasyon**: [Aspose Email Documentation](https://reference.aspose.com/email/java/)

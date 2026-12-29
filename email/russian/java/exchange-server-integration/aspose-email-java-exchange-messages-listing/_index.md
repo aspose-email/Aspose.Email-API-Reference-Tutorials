@@ -264,7 +264,7 @@ void listMessagesFromSubFolders(IEWSClient client, ExchangeFolderInfo folder) {
 
 ---
 
-**Last Updated:** 2026-10-02  
+**Последнее обновление:** 2026-10-02  
 **Тестировано с:** Aspose.Email for Java 25.4  
 **Автор:** Aspose
 

@@ -211,9 +211,9 @@ Masz teraz solidne, gotowe do produkcji podejście do **ładowania i parsowania 
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Email 24.10 for Java  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-06-23  
+**Testowano z:** Aspose.Email 24.10 for Java  
+**Autor:** Aspose
 
 ```xml
 <dependency>

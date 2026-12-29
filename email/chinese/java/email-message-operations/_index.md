@@ -154,9 +154,9 @@ A: 当然可以。`MailMessage` 对象会保留 `DateSent` 和 `DateReceived` �
 **Q: 生产环境有哪些许可证选项？**  
 A: Aspose 提供永久、订阅和临时许可证；临时许可证足以满足评估和短期项目的需求。
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Email for Java 24.12 (latest stable)  
-**Author:** Aspose
+**最后更新：** 2026-05-23  
+**测试环境：** Aspose.Email for Java 24.12 (latest stable)  
+**作者：** Aspose
 
 ## 相关教程
 

@@ -205,9 +205,9 @@ A: Használja az e‑mail szolgáltatója vagy a szervezete IT osztálya által 
 
 ---
 
-**Last Updated:** 2026-10-07  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-07  
+**Tesztelve:** Aspose.Email for Java 24.12  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 

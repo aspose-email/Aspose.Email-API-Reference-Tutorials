@@ -264,9 +264,9 @@ A: 단일 개발자 또는 서버 라이선스로 해당 머신에 무제한 배
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**마지막 업데이트:** 2026-07-03  
+**테스트 환경:** Aspose.Email for Java 24.9  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

@@ -230,9 +230,9 @@ A: Estendi la condizione del ciclo: `if (msg.getSubject().contains("Invoice") &&
 **Q: Aspose.Email supporta cassette postali grandi senza degrado delle prestazioni?**  
 A: Sì. La libreria elabora cassette postali con **oltre 200.000 messaggi** usando paginazione lato server, mantenendo l'uso di memoria del client sotto **50 MB**.
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-07-17  
+**Testato con:** Aspose.Email for Java 24.12  
+**Autore:** Aspose  
 
 ```java
    import com.aspose.email.EWSClient;

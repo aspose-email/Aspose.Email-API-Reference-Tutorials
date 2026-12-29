@@ -201,9 +201,9 @@ A: Lihat dokumentasi resmi yang ditautkan di bawah.
 
 ---
 
-**Last Updated:** 2026-08-27  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-08-27  
+**Diuji Dengan:** Aspose.Email for Java 25.4 (jdk16)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

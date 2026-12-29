@@ -154,9 +154,9 @@ A: もちろんです。`MailMessage` オブジェクトは `DateSent` と `Date
 **Q: 本番環境で利用できるライセンス形態は？**  
 A: Aspose は永久ライセンス、サブスクリプション、そして一時ライセンスを提供しています。評価や短期プロジェクトには一時ライセンスで十分です。
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Email for Java 24.12 (latest stable)  
-**Author:** Aspose
+**最終更新日:** 2026-05-23  
+**テスト環境:** Aspose.Email for Java 24.12 (latest stable)  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

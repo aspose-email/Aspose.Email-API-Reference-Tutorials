@@ -286,9 +286,9 @@ Anda kini mengetahui **cara membuat file iCalendar Java**, mengatur status peser
 
 ---
 
-**Last Updated:** 2026-09-12  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-12  
+**Diuji Dengan:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

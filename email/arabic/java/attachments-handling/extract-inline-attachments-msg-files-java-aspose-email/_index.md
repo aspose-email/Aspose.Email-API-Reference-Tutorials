@@ -262,9 +262,9 @@ static void SaveAttachment(MapiAttachment attachment, String fileName) throws IO
 ## الموارد
 - **التوثيق:** [توثيق Aspose Email](https://docs.aspose.com/email/java/)
 
-**Last Updated:** 2026-09-02  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**آخر تحديث:** 2026-09-02  
+**تم الاختبار مع:** Aspose.Email for Java 25.4 (JDK 16)  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

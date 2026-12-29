@@ -229,9 +229,9 @@ A: Ναι. Η βιβλιοθήκη επεξεργάζεται γραμματοκ
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**Τελευταία Ενημέρωση:** 2026-07-17  
+**Δοκιμάστηκε με:** Aspose.Email for Java 24.12  
+**Συγγραφέας:** Aspose  
 
 ```java
    import com.aspose.email.EWSClient;

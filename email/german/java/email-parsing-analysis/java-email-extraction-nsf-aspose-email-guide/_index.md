@@ -253,9 +253,9 @@ Sie haben nun eine vollständige, produktionsbereite Roadmap für **how to extra
 
 ---  
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Email 25.4 for Java  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-06-13  
+**Getestet mit:** Aspose.Email 25.4 for Java  
+**Autor:** Aspose  
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/java/)

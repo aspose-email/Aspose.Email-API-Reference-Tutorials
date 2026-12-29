@@ -206,6 +206,6 @@ O: Możesz pobrać domyślną listę kategorii za pomocą metody `FollowUpManage
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-03-28  
+**Testowano z:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
+**Autor:** Aspose

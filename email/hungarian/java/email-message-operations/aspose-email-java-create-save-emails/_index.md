@@ -248,9 +248,9 @@ A: Az Aspose.Email for Java támogatja a JDK 8-tól a JDK 21-ig terjedő ver
 
 ---
 
-**Last Updated:** 2026-05-28  
-**Tested With:** Aspose.Email for Java v25.4  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-05-28  
+**Tesztelve:** Aspose.Email for Java v25.4  
+**Szerző:** Aspose  
 
 ## Erőforrások
 - **Documentation**: [Aspose Email Java Documentation](https://reference.aspose.com/email/java/)

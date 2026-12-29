@@ -187,9 +187,9 @@ Para continuar aprendendo, visite a [Aspose Documentation](https://reference.asp
 
 ---
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.Email 25.4 (JDK 16)  
-**Author:** Aspose  
+**Última atualização:** 2026-07-27  
+**Testado com:** Aspose.Email 25.4 (JDK 16)  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

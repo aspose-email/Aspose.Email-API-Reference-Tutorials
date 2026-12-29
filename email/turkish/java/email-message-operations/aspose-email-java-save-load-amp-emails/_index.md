@@ -201,9 +201,9 @@ C: Maven `<dependency>` girişinizdeki sürüm numarasını en son sürüme değ
 
 ---
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**Son Güncelleme:** 2026-08-16  
+**Test Edilen Versiyon:** Aspose.Email for Java 25.4  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

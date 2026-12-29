@@ -278,9 +278,9 @@ A: ขีดจำกัดขึ้นอยู่กับการตั้�
 
 ---
 
-**Last Updated:** 2026-10-07  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-10-07  
+**ทดสอบด้วย:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 

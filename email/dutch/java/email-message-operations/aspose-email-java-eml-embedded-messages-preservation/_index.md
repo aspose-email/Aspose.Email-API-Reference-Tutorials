@@ -204,9 +204,9 @@ A: Zorg ervoor dat de inhoudsstroom van de bijlage toegankelijk is en werk bij n
 
 ---
 
-**Last Updated:** 2026-05-28  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-05-28  
+**Getest met:** Aspose.Email for Java 24.9  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

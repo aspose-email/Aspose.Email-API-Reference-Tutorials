@@ -190,6 +190,6 @@ Chúng tôi hy vọng hướng dẫn này giúp bạn khai thác sức mạnh c�
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-03-23  
+**Kiểm tra với:** Aspose.Email for Java 25.4 (jdk16)  
+**Tác giả:** Aspose

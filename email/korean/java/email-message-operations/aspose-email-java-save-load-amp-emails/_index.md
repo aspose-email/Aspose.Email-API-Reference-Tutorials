@@ -197,9 +197,9 @@ A: Maven `<dependency>` 항목의 버전 번호를 최신 릴리스로 변경하
 
 ---
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**마지막 업데이트:** 2026-08-16  
+**테스트 환경:** Aspose.Email for Java 25.4  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

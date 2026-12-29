@@ -204,6 +204,6 @@ R9: Puoi recuperare l'elenco delle categorie predefinite tramite il metodo `Foll
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-03-28  
+**Testato con:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
+**Autore:** Aspose

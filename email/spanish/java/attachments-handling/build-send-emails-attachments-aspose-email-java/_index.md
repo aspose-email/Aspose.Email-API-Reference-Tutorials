@@ -269,9 +269,9 @@ Ahora tienes un flujo de trabajo completo y listo para producción para **send H
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Email 25.4 (JDK 16)  
-**Author:** Aspose
+**Última actualización:** 2026-07-22  
+**Probado con:** Aspose.Email 25.4 (JDK 16)  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

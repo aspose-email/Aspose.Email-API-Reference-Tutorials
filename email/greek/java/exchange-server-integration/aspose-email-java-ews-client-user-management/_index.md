@@ -237,9 +237,9 @@ ExchangeMessageInfoCollection messInfoColl3 = client1.listMessages(folder);
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.Email for Java 23.10  
-**Author:** Aspose
+**Τελευταία Ενημέρωση:** 2026-07-08  
+**Δοκιμάστηκε με:** Aspose.Email for Java 23.10  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

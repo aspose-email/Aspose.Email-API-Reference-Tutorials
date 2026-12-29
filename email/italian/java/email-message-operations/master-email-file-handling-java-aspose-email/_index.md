@@ -177,6 +177,6 @@ Sperimenta con l'esempio e osserva le tue capacità di gestione delle email deco
 - [Forum di supporto Aspose](https://forum.aspose.com/c/email/10)
 
 ---
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.Email 25.4 (JDK 16)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-03-07  
+**Testato con:** Aspose.Email 25.4 (JDK 16)  
+**Autore:** Aspose

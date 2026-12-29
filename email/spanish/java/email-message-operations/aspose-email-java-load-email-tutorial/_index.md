@@ -217,9 +217,9 @@ Ahora sabe **cómo cargar correos** usando Aspose.Email para Java, desde la conf
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**Última actualización:** 2026-06-03  
+**Probado con:** Aspose.Email for Java 24.12  
+**Autor:** Aspose  
 
 **Resources**
 - **Documentación**: [Aspose Email Documentation](https://reference.aspose.com/email/java/)

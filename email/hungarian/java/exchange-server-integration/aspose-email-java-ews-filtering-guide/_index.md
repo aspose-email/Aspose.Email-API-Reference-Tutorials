@@ -216,9 +216,9 @@ A: Igen – adja át egy `SortDirection`‑t és a rendezni kívánt tulajdonsá
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Email for Java 24.10  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-07-17  
+**Tesztelve:** Aspose.Email for Java 24.10  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

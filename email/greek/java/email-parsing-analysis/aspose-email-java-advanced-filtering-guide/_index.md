@@ -236,6 +236,6 @@ ExchangeClient client = new ExchangeClient("YOUR_DOCUMENT_DIRECTORY", "username"
 **Q7: Λειτουργεί το φιλτράρισμα με ευαισθησία πεζών-κεφαλαίων και για τη γραμμή θέματος;**  
 - **A:** Απόλυτα. Περνάτε `true` στη μέθοδο `contains` για οποιοδήποτε πεδίο θέλετε να ταιριάζει με ευαισθησία πεζών-κεφαλαίων.
 
-**Last Updated:** 2026-04-11  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose  
+**Τελευταία Ενημέρωση:** 2026-04-11  
+**Δοκιμάστηκε με:** Aspose.Email for Java 25.4 (JDK 16)  
+**Συγγραφέας:** Aspose  

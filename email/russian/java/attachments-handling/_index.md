@@ -196,9 +196,9 @@ A: При использовании `Attachment.save()` библиотека а
 - [Как извлечь вложения из EML‑файлов с помощью Aspose.Email for Java — полное руководство](manage-eml-attachments-aspose-email-java/)
 - [Извлечение вложений Java — использование Aspose.Email для PST‑файлов – пошаговое руководство](extract-email-attachments-pst-aspose-java/)
 
-**Last Updated:** 2026-12-17  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**Последнее обновление:** 2026-12-17  
+**Тестировано с:** Aspose.Email for Java 24.9  
+**Автор:** Aspose
 
 ```java
 // Example: Extract attachments from a PST file

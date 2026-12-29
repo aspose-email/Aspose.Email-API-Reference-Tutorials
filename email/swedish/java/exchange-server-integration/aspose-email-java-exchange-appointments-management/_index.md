@@ -267,9 +267,9 @@ Denna guide har visat hur du **manage exchange appointments java** med Aspose.Em
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.Email for Java 24.11  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-10-02  
+**Testad med:** Aspose.Email for Java 24.11  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

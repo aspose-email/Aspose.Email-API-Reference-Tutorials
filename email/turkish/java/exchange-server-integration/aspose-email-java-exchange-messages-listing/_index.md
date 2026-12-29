@@ -260,9 +260,9 @@ Artık Aspose.Email for Java kullanarak **how to connect exchange** ve ortak kla
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**Son Güncelleme:** 2026-10-02  
+**Test Edilen Versiyon:** Aspose.Email for Java 25.4  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

@@ -255,9 +255,9 @@ A: बिल्कुल – यहाँ दिखाए गए कदम क�
 
 ---
 
-**Last updated:** 2026-09-17  
-**Tested with:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-09-17  
+**परीक्षित संस्करण:** Aspose.Email for Java 25.4 (JDK 16)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

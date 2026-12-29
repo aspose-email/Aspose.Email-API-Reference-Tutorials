@@ -229,9 +229,9 @@ A: `SaveOptions` を使用して各 `MailMessage` を EML、JSON、または XML
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**最終更新日:** 2026-06-18  
+**テスト環境:** Aspose.Email for Java 25.4  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

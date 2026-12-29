@@ -260,9 +260,9 @@ A: Otaczaj operacje blokami try‑catch i loguj szczegółowe informacje o błę
 
 ---
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-07-27  
+**Testowano z:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

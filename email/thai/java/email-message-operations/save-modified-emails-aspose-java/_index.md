@@ -162,9 +162,9 @@ message.save(dataDir + "ModifiedEmail_out.eml", SaveOptions.getDefaultEml());
 
 ---
 
-**Last Updated:** 2026-09-22  
-**Tested with:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-09-22  
+**ทดสอบด้วย:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

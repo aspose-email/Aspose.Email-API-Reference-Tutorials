@@ -268,9 +268,9 @@ A: Tak, obiekty `Appointment` udostępniają czasy rozpoczęcia i zakończenia z
 
 ---
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-16  
+**Testowano z:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Autor:** Aspose
 
 ```xml
 <dependency>

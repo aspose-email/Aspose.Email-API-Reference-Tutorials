@@ -209,9 +209,9 @@ A: [Aspose のドキュメント](https://reference.aspose.com/email/java/) と�
 
 Unlock the potential of email processing in your Java applications with Aspose.Email!
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose
+**最終更新日:** 2026-06-08  
+**テスト環境:** Aspose.Email for Java 24.12  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

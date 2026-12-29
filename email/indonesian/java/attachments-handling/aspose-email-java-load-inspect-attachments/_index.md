@@ -187,9 +187,9 @@ Untuk terus belajar, kunjungi [Aspose Documentation](https://reference.aspose.co
 
 ---
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.Email 25.4 (JDK 16)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-07-27  
+**Diuji Dengan:** Aspose.Email 25.4 (JDK 16)  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

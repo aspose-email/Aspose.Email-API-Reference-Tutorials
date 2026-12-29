@@ -203,6 +203,6 @@ A9: Je kunt de standaardcategoriënlijst ophalen via de `FollowUpManager.getAllC
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-03-28  
+**Getest met:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
+**Auteur:** Aspose

@@ -281,9 +281,9 @@ Pronto para implementar? Comece com a dependência Maven, carregue um e‑mail d
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**Última atualização:** 2026-06-13  
+**Testado com:** Aspose.Email for Java 24.12  
+**Autor:** Aspose  
 
 ## Tutoriais Relacionados
 

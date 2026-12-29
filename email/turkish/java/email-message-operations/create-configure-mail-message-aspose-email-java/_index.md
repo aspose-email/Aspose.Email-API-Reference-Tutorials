@@ -225,9 +225,9 @@ C: Topluluk uzmanları ve Aspose ekibinden yardım almak için [Aspose forumunu]
 
 ---
 
-**Last Updated:** 2026-08-21  
-**Tested With:** Aspose.Email 25.4 for Java  
-**Author:** Aspose
+**Son Güncelleme:** 2026-08-21  
+**Test Edilen Versiyon:** Aspose.Email 25.4 for Java  
+**Yazar:** Aspose
 
 ## İlgili Eğitimler
 

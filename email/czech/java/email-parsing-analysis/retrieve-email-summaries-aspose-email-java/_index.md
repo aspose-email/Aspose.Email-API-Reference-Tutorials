@@ -193,9 +193,9 @@ A: Sledujte metriky výkonu, povolte sdílení připojení a udržujte knihovnu 
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Email for Java 24.11  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-06-23  
+**Testováno s:** Aspose.Email for Java 24.11  
+**Autor:** Aspose
 
 ## Související tutoriály
 

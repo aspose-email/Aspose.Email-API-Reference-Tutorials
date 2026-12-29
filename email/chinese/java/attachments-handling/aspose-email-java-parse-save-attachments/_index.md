@@ -188,6 +188,6 @@ A: After extracting the attachment bytes, use JDBC or an ORM to store the binary
 
 ---
 
-**Last Updated:** 2026-02-11  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose  
+**最后更新：** 2026-02-11  
+**测试环境：** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**作者：** Aspose  

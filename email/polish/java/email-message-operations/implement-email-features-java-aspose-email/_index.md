@@ -186,9 +186,9 @@ Odp: Sprawdź reguły zapory sieciowej, potwierdź dostępność portu SMTP i po
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-06-18  
+**Testowano z:** Aspose.Email for Java 25.4  
+**Autor:** Aspose  
 
 ## Zasoby
 - [Dokumentacja](https://reference.aspose.com/email/java/)

@@ -265,9 +265,9 @@ Ora disponi di una soluzione completa, end‑to‑end, per **creare un invito al
 
 ---
 
-**Last Updated:** 2026-09-17  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-09-17  
+**Testato con:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

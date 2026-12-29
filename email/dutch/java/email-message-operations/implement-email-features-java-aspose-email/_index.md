@@ -186,9 +186,9 @@ A: Controleer de netwerk‑firewallregels, bevestig de toegankelijkheid van de S
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-06-18  
+**Getest met:** Aspose.Email for Java 25.4  
+**Auteur:** Aspose  
 
 ## Bronnen
 - [Documentatie](https://reference.aspose.com/email/java/)

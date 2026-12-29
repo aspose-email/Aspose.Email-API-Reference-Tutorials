@@ -356,9 +356,9 @@ TNEF (Transport Neutral Encapsulation Format) เป็นคอนเทนเ�
 
 ---
 
-**Last updated:** 2026-10-28  
-**Tested with:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-10-28  
+**ทดสอบด้วย:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

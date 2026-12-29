@@ -263,9 +263,9 @@ Nyní máte kompletní řešení od začátku do konce pro **vytvoření pozván
 
 ---
 
-**Last Updated:** 2026-09-17  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-09-17  
+**Testováno s:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
+**Autor:** Aspose
 
 ## Související tutoriály
 

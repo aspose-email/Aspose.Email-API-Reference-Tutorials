@@ -253,9 +253,9 @@ MailMessage htmlMailMessage = MailMessage.load("YOUR_DOCUMENT_DIRECTORY/test.htm
 
 ---
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-08-16  
+**테스트 환경:** Aspose.Email for Java 25.4 (JDK 16)  
+**작성자:** Aspose  
 
 ## 관련 튜토리얼
 

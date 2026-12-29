@@ -297,8 +297,8 @@ A: Aspose biedt een speciaal supportforum, uitgebreide documentatie en e‑mailo
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.Email for Java 24.10  
+**Laatst bijgewerkt:** 2026-06-08  
+**Getest met:** Aspose.Email for Java 24.10  
 **Auteur:** Aspose
 
 ## Gerelateerde tutorials

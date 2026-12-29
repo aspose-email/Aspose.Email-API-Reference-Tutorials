@@ -213,9 +213,9 @@ Anda kini memiliki pendekatan solid dan siap produksi untuk **memuat dan mengura
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Email 24.10 for Java  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-06-23  
+**Diuji Dengan:** Aspose.Email 24.10 for Java  
+**Penulis:** Aspose
 
 ```xml
 <dependency>

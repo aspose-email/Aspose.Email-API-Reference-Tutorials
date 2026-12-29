@@ -255,9 +255,9 @@ MailMessage htmlMailMessage = MailMessage.load("YOUR_DOCUMENT_DIRECTORY/test.htm
 **P:** *Czy mogę odczytywać zaszyfrowane lub chronione hasłem e‑maile?*  
 **O:** Tak. Użyj przeciążenia `MailMessage.load`, które przyjmuje argument hasła, aby odszyfrować chronione wiadomości.
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-08-16  
+**Testowano z:** Aspose.Email for Java 25.4 (JDK 16)  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

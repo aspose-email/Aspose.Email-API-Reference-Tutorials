@@ -276,9 +276,9 @@ A: Aspose offre un forum di supporto dedicato, documentazione dettagliata e supp
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.Email for Java 24.10  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-06-08  
+**Testato con:** Aspose.Email for Java 24.10  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

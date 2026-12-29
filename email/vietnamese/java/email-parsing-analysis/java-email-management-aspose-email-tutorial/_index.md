@@ -211,9 +211,9 @@ Bạn đã có một quy trình sẵn sàng cho môi trường sản xuất đ�
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Email 24.10 for Java  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-06-23  
+**Kiểm tra với:** Aspose.Email 24.10 for Java  
+**Tác giả:** Aspose
 
 ```xml
 <dependency>

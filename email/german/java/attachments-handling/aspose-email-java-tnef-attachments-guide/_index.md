@@ -253,9 +253,9 @@ A8: Absolut. Durchlaufen Sie die Dateien, wenden Sie die oben gezeigten Konverti
 
 ---
 
-**Last Updated:** 2026-11-03  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-11-03  
+**Getestet mit:** Aspose.Email for Java 25.4 (JDK 16)  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

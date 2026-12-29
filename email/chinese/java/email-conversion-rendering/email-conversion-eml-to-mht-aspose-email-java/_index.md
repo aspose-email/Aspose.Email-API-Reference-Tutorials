@@ -212,9 +212,9 @@ A: 请确认您的 Aspose.Email 版本为 25.4 或更新；旧版本可能不支
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**最后更新：** 2026-05-23  
+**测试环境：** Aspose.Email for Java 25.4  
+**作者：** Aspose
 
 ```java
 MhtSaveOptions opt = SaveOptions.getDefaultMhtml();

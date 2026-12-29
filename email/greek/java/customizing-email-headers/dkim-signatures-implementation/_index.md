@@ -134,6 +134,6 @@ A: Δεν υπάρχει ενσωματωμένο όριο· τα όρια επ�
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.Email for Java 24.12 (latest)  
-**Author:** Aspose  
+**Τελευταία Ενημέρωση:** 2026-04-05  
+**Δοκιμάστηκε με:** Aspose.Email for Java 24.12 (latest)  
+**Συγγραφέας:** Aspose  

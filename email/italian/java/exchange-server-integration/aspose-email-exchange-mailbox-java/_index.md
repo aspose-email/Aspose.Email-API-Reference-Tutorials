@@ -268,9 +268,9 @@ Seguendo questa guida hai ora una solida base per **asp email exchange integrati
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-07-03  
+**Testato con:** Aspose.Email for Java 24.9  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

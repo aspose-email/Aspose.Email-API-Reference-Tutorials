@@ -232,9 +232,9 @@ for (String item : items) {
 **Ε: Πού μπορώ να λάβω βοήθεια αν αντιμετωπίσω προβλήματα;**  
 Α: Δημοσιεύστε ερωτήσεις στο επίσημο [Aspose forum](https://forum.aspose.com/c/email/10), όπου το προσωπικό και τα μέλη της κοινότητας απαντούν γρήγορα.
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**Τελευταία Ενημέρωση:** 2026-07-08  
+**Δοκιμάστηκε με:** Aspose.Email for Java 24.9  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

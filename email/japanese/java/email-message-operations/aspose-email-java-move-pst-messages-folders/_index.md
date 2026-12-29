@@ -258,9 +258,9 @@ A: After calling `moveItem` or `moveSubfolders`, query the destination folder wi
 
 ---
 
-**Last Updated:** 2026-08-11  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose  
+**最終更新日:** 2026-08-11  
+**テスト環境:** Aspose.Email for Java 25.4 (JDK 16)  
+**作者:** Aspose  
 
 ## 関連チュートリアル
 

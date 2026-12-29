@@ -264,9 +264,9 @@ A: แน่นอน. `MailMessage.load` สามารถอ่าน EML, MS
 
 สำรวจ, นำไปใช้, และเปลี่ยนแปลงการจัดการอีเมลของคุณด้วย Aspose.Email for Java วันนี้!
 
-**Last Updated:** 2026-09-22  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-09-22  
+**ทดสอบด้วย:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**ผู้เขียน:** Aspose  
 
 ## บทเรียนที่เกี่ยวข้อง
 

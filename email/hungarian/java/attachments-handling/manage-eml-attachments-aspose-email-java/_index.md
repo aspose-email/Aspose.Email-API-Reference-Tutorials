@@ -262,9 +262,9 @@ A: Látogassa meg az [Aspose vásárlási oldalát](https://purchase.aspose.com/
 
 ---
 
-**Last Updated:** 2026-09-02  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-09-02  
+**Tesztelve:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Szerző:** Aspose
 
 ## Kapcsolódó bemutatók
 

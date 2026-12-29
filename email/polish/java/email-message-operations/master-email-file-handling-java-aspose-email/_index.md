@@ -175,6 +175,6 @@ Poeksperymentuj z przykładem i zobacz, jak rosną Twoje możliwości obsługi w
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
 
 ---
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.Email 25.4 (JDK 16)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-03-07  
+**Testowano z:** Aspose.Email 25.4 (JDK 16)  
+**Autor:** Aspose

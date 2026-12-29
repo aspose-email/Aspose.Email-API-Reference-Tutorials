@@ -245,9 +245,9 @@ System.out.println("HtmlBodyText: " + message.getHtmlBodyText());
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**آخر تحديث:** 2026-06-03  
+**تم الاختبار مع:** Aspose.Email for Java 25.4  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

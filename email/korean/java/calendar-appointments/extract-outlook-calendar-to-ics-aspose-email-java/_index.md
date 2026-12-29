@@ -190,6 +190,6 @@ A: 항목을 청크 단위로 처리하고, 병렬 스트림을 고려하며, `P
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-03-23  
+**테스트 환경:** Aspose.Email for Java 25.4 (jdk16)  
+**작성자:** Aspose

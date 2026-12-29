@@ -251,9 +251,9 @@ Podle tohoto průvodce nyní víte **jak používat exchange web services java**
 
 ---
 
-**Last Updated:** 2026-09-17  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-09-17  
+**Testováno s:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
+**Autor:** Aspose
 
 ```xml
     <dependency>

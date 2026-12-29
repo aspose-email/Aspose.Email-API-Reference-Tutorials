@@ -150,6 +150,6 @@ A: 가능합니다. 다만 제공업체의 전송 제한을 확인하고, 제한
 
 ---
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.Email for Java 24.11 (latest)  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-03-31  
+**테스트 환경:** Aspose.Email for Java 24.11 (latest)  
+**작성자:** Aspose  

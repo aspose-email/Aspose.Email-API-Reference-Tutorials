@@ -243,9 +243,9 @@ A: 이미지 경로가 정확한지 확인하고, HTML 참조와 일치하는 Co
 
 ---
 
-**Last Updated:** 2026-06-08  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose
+**마지막 업데이트:** 2026-06-08  
+**테스트 환경:** Aspose.Email for Java 24.12  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

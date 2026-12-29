@@ -265,9 +265,9 @@ A: 기본 Exchange 서버는 최대 500명의 참석자 제한을 두고 있으�
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.Email for Java 24.11  
-**Author:** Aspose
+**마지막 업데이트:** 2026-10-02  
+**테스트 환경:** Aspose.Email for Java 24.11  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

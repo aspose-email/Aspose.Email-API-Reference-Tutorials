@@ -259,9 +259,9 @@ Zapoznaj się dalej z tymi zasobami i skontaktuj się z wsparciem w razie potrze
 
 ---
 
-**Last Updated:** 2026-08-21  
-**Tested With:** Aspose.Email 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-08-21  
+**Testowano z:** Aspose.Email 25.4 (jdk16 classifier)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

@@ -252,9 +252,9 @@ Az Exchange szerveren lévő időpontok dátum szerinti szűrése az Aspose.Emai
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-07-17  
+**Tesztelve:** Aspose.Email for Java 25.4 (JDK 16)  
+**Szerző:** Aspose
 
 ## Kapcsolódó tutorialok
 

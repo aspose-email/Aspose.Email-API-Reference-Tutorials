@@ -242,9 +242,9 @@ Ora disponi di un metodo solido e pronto per la produzione per **parse ics file 
 
 ---
 
-**Last Updated:** 2026-10-07  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-10-07  
+**Testato con:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

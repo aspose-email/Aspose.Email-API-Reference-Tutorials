@@ -199,9 +199,9 @@ J: Ubah nomor versi pada entri `<dependency>` Maven Anda ke rilis terbaru dan ba
 
 ---
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.Email untuk Java 25.4  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-08-16  
+**Diuji Dengan:** Aspose.Email untuk Java 25.4  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

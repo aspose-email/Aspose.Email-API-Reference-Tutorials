@@ -307,9 +307,9 @@ C: Mesaj koleksiyonunuzu döngüye alıp her `MapiMessage` üzerinde `FollowUpMa
 
 ---
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-07-27  
+**Test Edilen Versiyon:** Aspose.Email for Java 25.4 (JDK 16)  
+**Yazar:** Aspose  
 
 ## Related Tutorials
 

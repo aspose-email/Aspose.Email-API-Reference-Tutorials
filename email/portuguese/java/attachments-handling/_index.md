@@ -197,9 +197,9 @@ R: Quando você usa `Attachment.save()`, a biblioteca cuida da liberação autom
 
 ---
 
-**Last Updated:** 2026-12-17  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**Última atualização:** 2026-12-17  
+**Testado com:** Aspose.Email for Java 24.9  
+**Autor:** Aspose
 
 ```java
 // Example: Extract attachments from a PST file

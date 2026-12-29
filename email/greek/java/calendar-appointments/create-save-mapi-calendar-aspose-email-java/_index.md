@@ -277,9 +277,9 @@ license.setLicense("path_to_your_license.lic");
 
 ---
 
-**Last updated:** 2026-09-17  
-**Tested with:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Τελευταία Ενημέρωση:** 2026-09-17  
+**Δοκιμάστηκε με:** Aspose.Email for Java 25.4 (JDK 16)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

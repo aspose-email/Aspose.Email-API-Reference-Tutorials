@@ -213,9 +213,9 @@ Du har nu ett robust, produktionsklart tillvägagångssätt för **laddning och 
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Email 24.10 for Java  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-06-23  
+**Testad med:** Aspose.Email 24.10 for Java  
+**Författare:** Aspose
 
 ```xml
 <dependency>

@@ -174,9 +174,9 @@ Aspose.Email for Java **50+ ईमेल प्रोटोकॉल** का �
 
 ---
 
-**Last Updated:** 2026-08-06  
-**Tested With:** Aspose.Email for Java 23.12 (latest at time of writing)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-08-06  
+**परीक्षित संस्करण:** Aspose.Email for Java 23.12 (latest at time of writing)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

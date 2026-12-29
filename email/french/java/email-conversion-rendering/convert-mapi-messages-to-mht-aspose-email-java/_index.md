@@ -248,9 +248,9 @@ Vous disposez maintenant d’un flux de travail complet, prêt pour la productio
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Email for Java 25.4 (classifier `jdk16`)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-06-18  
+**Testé avec :** Aspose.Email for Java 25.4 (classifier `jdk16`)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

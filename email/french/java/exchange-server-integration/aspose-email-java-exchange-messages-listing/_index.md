@@ -262,9 +262,9 @@ Vous disposez maintenant d'une recette complète et prête pour la production po
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-10-02  
+**Testé avec :** Aspose.Email for Java 25.4  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

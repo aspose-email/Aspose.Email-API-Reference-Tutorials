@@ -287,9 +287,9 @@ A: Посетите [официальную документацию](https://re
 
 ---
 
-**Last Updated:** 2026-09-12  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Последнее обновление:** 2026-09-12  
+**Тестировано с:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Автор:** Aspose
 
 ## Связанные руководства
 

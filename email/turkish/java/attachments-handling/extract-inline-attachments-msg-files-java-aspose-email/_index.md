@@ -264,9 +264,9 @@ C: Aşağıda verilen resmi Aspose dokümantasyonuna bakın.
 
 ---
 
-**Last Updated:** 2026-09-02  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-09-02  
+**Test Edilen Versiyon:** Aspose.Email for Java 25.4 (JDK 16)  
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

@@ -248,9 +248,9 @@ Aspose.Email for Java를 사용하여 날짜별로 Exchange 서버 약속을 필
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-07-17  
+**테스트 환경:** Aspose.Email for Java 25.4 (JDK 16)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

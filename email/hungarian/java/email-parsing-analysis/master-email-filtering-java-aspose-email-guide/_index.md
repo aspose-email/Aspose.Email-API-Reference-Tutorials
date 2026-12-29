@@ -346,9 +346,9 @@ V: Egy ideiglenes licenc eltávolítja a kiértékelési vízjelet és a korlát
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-06-23  
+**Tesztelve:** Aspose.Email for Java 24.9  
+**Szerző:** Aspose
 
 ## Kapcsolódó útmutatók
 

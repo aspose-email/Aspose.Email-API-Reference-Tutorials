@@ -222,9 +222,9 @@ A: ขยายเงื่อนไขในลูป: `if (msg.getSubject().co
 **Q: Does Aspose.Email support large mailboxes without performance degradation?**  
 A: ใช่. ไลบรารีประมวลผลกล่องจดหมายที่มี **200,000+ ข้อความ** ด้วยการแบ่งหน้าแบบเซิร์ฟเวอร์, ทำให้การใช้หน่วยความจำของไคลเอนต์อยู่ต่ำกว่า **50 MB**.
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-07-17  
+**ทดสอบด้วย:** Aspose.Email for Java 24.12  
+**ผู้เขียน:** Aspose  
 
 ```java
    import com.aspose.email.EWSClient;

@@ -344,9 +344,9 @@ queryBuilder.hasNoFlags(ImapMessageFlags.keyword("custom2"));
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-06-23  
+**ทดสอบด้วย:** Aspose.Email for Java 24.9  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

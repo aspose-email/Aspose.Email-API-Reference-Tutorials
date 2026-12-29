@@ -234,9 +234,9 @@ A5: Rozhodně – při dávkovém zpracování a včasném uvolňování zdrojů
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-05-23  
+**Testováno s:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

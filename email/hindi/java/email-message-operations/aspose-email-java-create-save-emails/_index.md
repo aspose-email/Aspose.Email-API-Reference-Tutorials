@@ -246,9 +246,9 @@ Aspose.Email for Java वास्तविक‑दुनिया के प�
 **प्र: कौन से जावा संस्करण आधिकारिक रूप से समर्थित हैं?**  
 जवाब: Aspose.Email for Java JDK 8 से लेकर JDK 21 तक समर्थन करता है; सर्वोत्तम प्रदर्शन के लिए JDK 16+ अनुशंसित है।
 
-**Last Updated:** 2026-05-28  
-**Tested With:** Aspose.Email for Java v25.4  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-05-28  
+**परीक्षित संस्करण:** Aspose.Email for Java v25.4  
+**लेखक:** Aspose  
 
 ## संसाधन
 - **डॉक्यूमेंटेशन**: [Aspose Email Java डॉक्यूमेंटेशन](https://reference.aspose.com/email/java/)

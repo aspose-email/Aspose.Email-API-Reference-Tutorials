@@ -205,9 +205,9 @@ A: Até **2 GB** por arquivo sem degradação de desempenho, graças às APIs 
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**Última atualização:** 2026-05-18  
+**Testado com:** Aspose.Email for Java 25.4  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

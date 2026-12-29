@@ -358,9 +358,9 @@ Có — khi lưu với `PreserveTnefAttachments`, Outlook có thể đọc phầ
 
 ---
 
-**Last updated:** 2026-10-28  
-**Tested with:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-10-28  
+**Kiểm tra với:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Tác giả:** Aspose
 
 ## Các hướng dẫn liên quan
 

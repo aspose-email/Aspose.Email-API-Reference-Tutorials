@@ -249,9 +249,9 @@ A: ตรวจสอบข้อมูลประจำตัวอีกค�
 
 โดยการทำตามคู่มือนี้, คุณจะรู้ **how to use exchange web services java** กับ Aspose.Email สำหรับ Java เพื่อเชื่อมต่อ, สร้าง, เพิ่ม, และดึงอีเมลบน Exchange Server. นำรูปแบบเหล่านี้ไปใช้เพื่ออัตโนมัติกระบวนการอีเมลของคุณและเพิ่มประสิทธิภาพการทำงาน.
 
-**Last Updated:** 2026-09-17  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-09-17  
+**ทดสอบด้วย:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
+**ผู้เขียน:** Aspose
 
 ```xml
     <dependency>

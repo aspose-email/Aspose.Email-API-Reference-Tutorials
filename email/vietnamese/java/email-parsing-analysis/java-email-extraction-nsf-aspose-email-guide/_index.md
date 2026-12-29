@@ -254,9 +254,9 @@ Bạn hiện đã có một lộ trình hoàn chỉnh, sẵn sàng cho sản xu�
 
 ---  
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Email 25.4 for Java  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-06-13  
+**Kiểm tra với:** Aspose.Email 25.4 for Java  
+**Tác giả:** Aspose  
 
 ## Tài nguyên
 - [Tài liệu](https://reference.aspose.com/email/java/)

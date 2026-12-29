@@ -151,6 +151,6 @@ Choosing the right SMTP server is the cornerstone of a reliable **send email jav
 
 ---
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.Email for Java 24.11 (latest)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-03-31  
+**Getestet mit:** Aspose.Email for Java 24.11 (latest)  
+**Autor:** Aspose  

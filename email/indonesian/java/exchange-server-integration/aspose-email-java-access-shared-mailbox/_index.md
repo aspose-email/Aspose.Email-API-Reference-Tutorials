@@ -233,9 +233,9 @@ A: Ajukan pertanyaan di [Aspose forum](https://forum.aspose.com/c/email/10) resm
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-07-08  
+**Diuji Dengan:** Aspose.Email for Java 24.9  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

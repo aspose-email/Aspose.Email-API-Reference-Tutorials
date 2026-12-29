@@ -203,9 +203,9 @@ R : Non. Aspose.Email fonctionne indépendamment d’Outlook ; il communique
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.Email for Java 24.10  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-10-02  
+**Testé avec :** Aspose.Email for Java 24.10  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

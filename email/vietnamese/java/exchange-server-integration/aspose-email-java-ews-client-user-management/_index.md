@@ -238,9 +238,9 @@ A: Lưu chúng trong các tệp cấu hình được mã hoá hoặc sử dụng
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.Email for Java 23.10  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-07-08  
+**Kiểm tra với:** Aspose.Email for Java 23.10  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

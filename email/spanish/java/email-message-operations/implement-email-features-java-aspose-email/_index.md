@@ -186,9 +186,9 @@ A continuación, explora temas avanzados como el manejo de adjuntos, autenticaci
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose  
+**Última actualización:** 2026-06-18  
+**Probado con:** Aspose.Email for Java 25.4  
+**Autor:** Aspose  
 
 ## Recursos
 - [Documentación](https://reference.aspose.com/email/java/)

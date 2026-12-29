@@ -231,9 +231,9 @@ A5: 絕對適合——只要批次處理並及時釋放資源，該函式庫每�
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose  
+**最後更新：** 2026-05-23  
+**測試環境：** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**作者：** Aspose  
 
 ## 相關教學
 

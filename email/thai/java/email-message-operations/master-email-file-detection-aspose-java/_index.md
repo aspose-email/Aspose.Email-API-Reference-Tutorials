@@ -199,9 +199,9 @@ A: Refer to the official docs linked below.
 
 ---
 
-**Last Updated:** 2026-08-27  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-08-27  
+**ทดสอบด้วย:** Aspose.Email for Java 25.4 (jdk16)  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 

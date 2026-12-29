@@ -205,9 +205,9 @@ A: Up to **2 GB** per file without performance degradation, thanks to streamin
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-05-18  
+**ทดสอบด้วย:** Aspose.Email for Java 25.4  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 

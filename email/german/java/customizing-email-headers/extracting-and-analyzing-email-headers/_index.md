@@ -139,6 +139,6 @@ Dieses **Tutorial zur Analyse von E‑Mail‑Headern** hat Ihnen gezeigt, wie ma
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.Email for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-04-05  
+**Getestet mit:** Aspose.Email for Java 23.12 (latest at time of writing)  
+**Autor:** Aspose  

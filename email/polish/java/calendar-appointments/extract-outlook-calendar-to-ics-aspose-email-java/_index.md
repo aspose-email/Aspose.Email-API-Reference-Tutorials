@@ -192,6 +192,6 @@ Mamy nadzieję, że ten samouczek pomoże Ci wykorzystać moc Aspose.Email dla J
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-03-23  
+**Testowano z:** Aspose.Email for Java 25.4 (jdk16)  
+**Autor:** Aspose

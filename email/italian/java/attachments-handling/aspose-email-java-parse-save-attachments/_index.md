@@ -190,6 +190,6 @@ R: Dopo aver estratto i byte dell'allegato, utilizza JDBC o un ORM per memorizza
 
 ---
 
-**Last Updated:** 2026-02-11  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose  
+**Ultimo aggiornamento:** 2026-02-11  
+**Testato con:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Autore:** Aspose  

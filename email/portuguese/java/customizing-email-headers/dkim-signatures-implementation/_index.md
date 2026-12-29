@@ -133,6 +133,6 @@ Agora você sabe **como assinar email** com DKIM usando Aspose.Email para Java, 
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.Email for Java 24.12 (latest)  
-**Author:** Aspose  
+**Última atualização:** 2026-04-05  
+**Testado com:** Aspose.Email for Java 24.12 (latest)  
+**Autor:** Aspose  

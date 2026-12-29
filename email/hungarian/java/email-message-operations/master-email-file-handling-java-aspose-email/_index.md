@@ -178,6 +178,6 @@ Kísérletezz a példával, és figyeld, ahogy e‑mail kezelési képességeid 
 - [Aspose támogatói fórum](https://forum.aspose.com/c/email/10)
 
 ---
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.Email 25.4 (JDK 16)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-03-07  
+**Tesztelve:** Aspose.Email 25.4 (JDK 16)  
+**Szerző:** Aspose

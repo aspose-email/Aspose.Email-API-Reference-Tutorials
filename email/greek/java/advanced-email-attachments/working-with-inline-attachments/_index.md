@@ -127,9 +127,9 @@ A: Ναι, λειτουργεί με οποιονδήποτε διακομιστ
 
 ---
 
-**Last Updated:** 2026-10-23  
-**Tested With:** Aspose.Email for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Τελευταία Ενημέρωση:** 2026-10-23  
+**Δοκιμάστηκε με:** Aspose.Email for Java 24.12 (latest at time of writing)  
+**Συγγραφέας:** Aspose  
 
 ```java
 // Import necessary classes

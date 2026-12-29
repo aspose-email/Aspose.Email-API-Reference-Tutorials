@@ -172,9 +172,9 @@ A: はい。`<img>` タグに `width`/`height` 属性を追加します。例: `
 **Q: 埋め込み画像にサイズ制限はありますか？**  
 A: 厳密な SMTP の制限はありませんが、ほとんどのメールプロバイダーは総メールサイズを 5 MB 未満に保つことを推奨しています。画像サイズを最適化すれば、この制限内に収めやすくなります。
 
-**Last Updated:** 2026-12-12  
-**Tested with:** Aspose.Email for Java 24.11 (執筆時点の最新)  
-**Author:** Aspose
+**最終更新日:** 2026-12-12  
+**テスト環境:** Aspose.Email for Java 24.11 (執筆時点の最新)  
+**作者:** Aspose
 
 ## Related tutorials
 - [Aspose.Email を使用したメール添付サイズ制限管理](/email/java/advanced-email-attachments/managing-large-attachments/)

@@ -287,9 +287,9 @@ Vous savez maintenant **comment créer un fichier iCalendar Java**, définir le 
 
 ---
 
-**Last Updated:** 2026-09-12  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-09-12  
+**Testé avec :** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

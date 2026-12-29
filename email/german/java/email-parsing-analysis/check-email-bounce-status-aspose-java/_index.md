@@ -281,9 +281,9 @@ Bereit zur Implementierung? Beginnen Sie mit der Maven-Abhängigkeit, laden Sie 
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-06-13  
+**Getestet mit:** Aspose.Email for Java 24.12  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

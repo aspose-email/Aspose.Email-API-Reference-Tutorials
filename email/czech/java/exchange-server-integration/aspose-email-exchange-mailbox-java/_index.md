@@ -265,9 +265,9 @@ Postupováním podle tohoto průvodce získáte pevný základ pro **asp email e
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-07-03  
+**Testováno s:** Aspose.Email for Java 24.9  
+**Autor:** Aspose
 
 ## Související tutoriály
 

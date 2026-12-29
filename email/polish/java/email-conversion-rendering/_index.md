@@ -104,6 +104,6 @@ A: Deszyfrowanie musi zostać wykonane przed wczytaniem; Aspose.Email może odcz
 **Q: Jak działa „convert email attachments” w tle?**  
 A: API kopiuje każdy strumień załącznika do kolekcji załączników docelowego formatu, zapewniając brak utraty danych.
 
-**Last Updated:** 2026-04-11  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-04-11  
+**Testowano z:** Aspose.Email for Java 24.12  
+**Autor:** Aspose  

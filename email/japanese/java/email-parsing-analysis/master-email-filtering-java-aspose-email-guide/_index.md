@@ -340,9 +340,9 @@ A: 一時ライセンスは評価ウォーターマークと制限を除去し�
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**最終更新日:** 2026-06-23  
+**テスト環境:** Aspose.Email for Java 24.9  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

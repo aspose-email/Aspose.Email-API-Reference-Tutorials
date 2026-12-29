@@ -233,9 +233,9 @@ A: Stellen Sie Fragen im offiziellen [Aspose forum](https://forum.aspose.com/c/e
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-07-08  
+**Getestet mit:** Aspose.Email for Java 24.9  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

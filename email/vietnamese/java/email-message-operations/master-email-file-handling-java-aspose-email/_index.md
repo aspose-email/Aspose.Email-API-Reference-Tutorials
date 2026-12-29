@@ -177,6 +177,6 @@ Thử nghiệm với mẫu và chứng kiến khả năng xử lý email của b
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
 
 ---
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.Email 25.4 (JDK 16)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-03-07  
+**Kiểm tra với:** Aspose.Email 25.4 (JDK 16)  
+**Tác giả:** Aspose

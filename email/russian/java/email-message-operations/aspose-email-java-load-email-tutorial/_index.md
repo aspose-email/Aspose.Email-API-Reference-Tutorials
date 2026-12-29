@@ -216,9 +216,9 @@ A: The official documentation and sample projects are available at the links bel
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**Последнее обновление:** 2026-06-03  
+**Тестировано с:** Aspose.Email for Java 24.12  
+**Автор:** Aspose  
 
 **Resources**
 - **Documentation**: [Aspose Email Documentation](https://reference.aspose.com/email/java/)

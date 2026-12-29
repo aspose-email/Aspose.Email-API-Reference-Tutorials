@@ -259,9 +259,9 @@ Jelajahi sumber daya ini lebih lanjut dan hubungi dukungan bila diperlukan. Sela
 
 ---
 
-**Last Updated:** 2026-08-21  
-**Tested With:** Aspose.Email 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-08-21  
+**Diuji Dengan:** Aspose.Email 25.4 (jdk16 classifier)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

@@ -212,9 +212,9 @@ Vous savez maintenant **comment charger des messages électroniques** avec Aspos
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**Dernière mise à jour :** 2026-06-03  
+**Testé avec :** Aspose.Email for Java 24.12  
+**Auteur :** Aspose  
 
 **Ressources**
 - **Documentation** : [Aspose Email Documentation](https://reference.aspose.com/email/java/)

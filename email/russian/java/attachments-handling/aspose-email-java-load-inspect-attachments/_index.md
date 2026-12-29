@@ -187,9 +187,9 @@ boolean isEmbedded = eml.getAttachments().get_Item(0).isEmbeddedMessage();
 
 ---
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.Email 25.4 (JDK 16)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-07-27  
+**Тестировано с:** Aspose.Email 25.4 (JDK 16)  
+**Автор:** Aspose  
 
 ## Related Tutorials
 

@@ -204,9 +204,9 @@ A: ตรวจสอบให้แน่ใจว่าสตรีมเน�
 
 ---
 
-**Last Updated:** 2026-05-28  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-05-28  
+**ทดสอบด้วย:** Aspose.Email for Java 24.9  
+**ผู้เขียน:** Aspose
 
 ## บทเรียนที่เกี่ยวข้อง
 

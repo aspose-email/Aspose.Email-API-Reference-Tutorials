@@ -306,9 +306,9 @@ A: Durchlaufen Sie Ihre Nachrichten‑Sammlung und rufen Sie `FollowUpManager.cl
 
 ---
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-07-27  
+**Getestet mit:** Aspose.Email for Java 25.4 (JDK 16)  
+**Autor:** Aspose  
 
 ## Verwandte Tutorials
 

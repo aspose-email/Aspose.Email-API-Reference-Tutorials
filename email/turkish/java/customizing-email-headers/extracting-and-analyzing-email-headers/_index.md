@@ -137,6 +137,6 @@ Bu **e-posta başlığı analiz öğreticisi**, **e-posta mesajını yükleme**,
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.Email for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
+**Son Güncelleme:** 2026-04-05  
+**Test Edilen Versiyon:** Aspose.Email for Java 23.12 (latest at time of writing)  
+**Yazar:** Aspose  

@@ -267,9 +267,9 @@ public class FetchMessageDetails {
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**Τελευταία Ενημέρωση:** 2026-07-03  
+**Δοκιμάστηκε με:** Aspose.Email for Java 24.9  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

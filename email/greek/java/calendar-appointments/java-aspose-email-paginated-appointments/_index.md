@@ -263,9 +263,9 @@ while (page != null && page.getItems() != null) {
 **Ε: Το Aspose.Email διαχειρίζεται αυτόματα τις μετατροπές ζώνης ώρας;**  
 Α: Ναι, τα αντικείμενα `Appointment` εκθέτουν τις ώρες έναρξης και λήξης με πλήρη πληροφορία ζώνης ώρας, και το SDK μπορεί να τις μετατρέψει στη τοπική ζώνη ώρας όπως απαιτείται.
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Τελευταία Ενημέρωση:** 2026-08-16  
+**Δοκιμάστηκε με:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Συγγραφέας:** Aspose
 
 ```xml
 <dependency>

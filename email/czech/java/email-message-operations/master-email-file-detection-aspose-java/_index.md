@@ -199,9 +199,9 @@ A: Odkazujte na oficiální dokumentaci uvedenou níže.
 
 ---
 
-**Last Updated:** 2026-08-27  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-08-27  
+**Testováno s:** Aspose.Email for Java 25.4 (jdk16)  
+**Autor:** Aspose
 
 ## Související tutoriály
 

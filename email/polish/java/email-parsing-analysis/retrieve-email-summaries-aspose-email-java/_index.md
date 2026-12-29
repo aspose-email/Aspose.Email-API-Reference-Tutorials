@@ -194,9 +194,9 @@ A: Monitor performance metrics, enable connection pooling, and keep the library 
 - **Licencja tymczasowa:** [Request Here](https://purchase.aspose.com/temporary-license/)
 - **Forum wsparcia:** [Ask Questions](https://forum.aspose.com/c/email/10)
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Email for Java 24.11  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-06-23  
+**Testowano z:** Aspose.Email for Java 24.11  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

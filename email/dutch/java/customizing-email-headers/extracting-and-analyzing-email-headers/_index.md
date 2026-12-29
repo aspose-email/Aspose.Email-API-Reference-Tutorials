@@ -139,6 +139,6 @@ Deze **e‑mailheader‑analyse‑tutorial** heeft je laten zien hoe je een **e�
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.Email for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-04-05  
+**Getest met:** Aspose.Email for Java 23.12 (latest at time of writing)  
+**Auteur:** Aspose  

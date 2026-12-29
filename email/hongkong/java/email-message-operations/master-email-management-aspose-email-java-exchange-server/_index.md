@@ -250,9 +250,9 @@ A: 再次確認認證資訊，確保帳號未被鎖定，並確認 Exchange 伺�
 
 ---
 
-**Last Updated:** 2026-09-17  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**最後更新：** 2026-09-17  
+**測試環境：** Aspose.Email for Java 25.4 (JDK 16 classifier)  
+**作者：** Aspose
 
 ```xml
     <dependency>

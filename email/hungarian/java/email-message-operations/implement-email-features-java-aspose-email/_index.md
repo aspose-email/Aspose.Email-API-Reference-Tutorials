@@ -187,9 +187,9 @@ A: Ellenőrizze a hálózati tűzfalszabályokat, erősítse meg az SMTP port el
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-06-18  
+**Tesztelve:** Aspose.Email for Java 25.4  
+**Szerző:** Aspose  
 
 ## Erőforrások
 - [Dokumentáció](https://reference.aspose.com/email/java/)

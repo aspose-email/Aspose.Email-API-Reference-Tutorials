@@ -212,9 +212,9 @@ Most már tudja, **hogyan töltsünk be e‑mail** üzeneteket az Aspose.Email f
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-06-03  
+**Tesztelve:** Aspose.Email for Java 24.12  
+**Szerző:** Aspose  
 
 **Resources**
 - **Dokumentáció**: [Aspose Email Documentation](https://reference.aspose.com/email/java/)

@@ -169,7 +169,7 @@ A: हाँ। `MapiMessage.fromFile("appointment.msg")` से Outlook आइ�
 - [Free Support](https://forum.aspose.com/)
 - [Temporary License](https://purchase.aspose.com/temporary-license/)
 
-**Last Updated:** 2026-09-12  
+**अंतिम अपडेट:** 2026-09-12  
 **परीक्षण किया गया:** Aspose.Email for Java (latest release)  
 **लेखक:** Aspose
 

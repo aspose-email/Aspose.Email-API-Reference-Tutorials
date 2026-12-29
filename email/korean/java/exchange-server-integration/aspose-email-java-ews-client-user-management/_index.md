@@ -238,9 +238,9 @@ A: 암호화된 구성 파일에 저장하거나 Azure Key Vault / AWS Secrets M
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.Email for Java 23.10  
-**Author:** Aspose
+**마지막 업데이트:** 2026-07-08  
+**테스트 환경:** Aspose.Email for Java 23.10  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

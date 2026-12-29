@@ -252,9 +252,9 @@ Menyaring janji temu server Exchange berdasarkan tanggal menggunakan Aspose.Emai
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-07-17  
+**Diuji Dengan:** Aspose.Email for Java 25.4 (JDK 16)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

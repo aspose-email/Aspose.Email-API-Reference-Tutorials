@@ -198,6 +198,6 @@ A: Crea un `SmtpClient` (o `SmtpTransport` in Java), imposta `Host`, `Port` (di 
 **Q: È possibile convertire un'email in PDF con gli allegati incorporati?**  
 A: Assolutamente. Usa `MailMessage.Save("output.pdf", SaveOptions.CreateSaveOptions(SaveFormat.Pdf))`. Gli allegati vengono renderizzati come icone o inline a seconda delle opzioni di salvataggio scelte.
 
-**Last Updated:** 2026-12-12  
-**Tested With:** Aspose.Email 24.11 for .NET & Java  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-12-12  
+**Testato con:** Aspose.Email 24.11 for .NET & Java  
+**Autore:** Aspose

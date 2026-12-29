@@ -177,6 +177,6 @@ MapiMessage msg = MapiMessage.fromMailMessage(eml, options);
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
 
 ---
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.Email 25.4 (JDK 16)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-03-07  
+**ทดสอบด้วย:** Aspose.Email 25.4 (JDK 16)  
+**ผู้เขียน:** Aspose

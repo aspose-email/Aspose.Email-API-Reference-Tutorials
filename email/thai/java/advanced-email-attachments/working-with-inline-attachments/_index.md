@@ -134,9 +134,9 @@ A: ได้, ทำงานกับเซิร์ฟเวอร์ SMTP, IM
 
 ---
 
-**Last Updated:** 2026-10-23  
-**Tested With:** Aspose.Email for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-10-23  
+**ทดสอบด้วย:** Aspose.Email for Java 24.12 (latest at time of writing)  
+**ผู้เขียน:** Aspose  
 
 ```java
 // Import necessary classes

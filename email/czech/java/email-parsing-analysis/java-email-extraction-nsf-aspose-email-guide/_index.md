@@ -251,9 +251,9 @@ Nyní máte kompletní, produkčně připravenou roadmapu pro **how to extract n
 
 ---  
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Email 25.4 for Java  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-06-13  
+**Testováno s:** Aspose.Email 25.4 for Java  
+**Autor:** Aspose  
 
 ## Zdroje
 - [Dokumentace](https://reference.aspose.com/email/java/)

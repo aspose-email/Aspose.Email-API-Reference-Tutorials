@@ -213,9 +213,9 @@ A: Stellen Sie sicher, dass Ihre Aspose.Email‑Version 25.4 oder neuer ist; äl
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-05-23  
+**Getestet mit:** Aspose.Email for Java 25.4  
+**Autor:** Aspose
 
 ```java
 MhtSaveOptions opt = SaveOptions.getDefaultMhtml();

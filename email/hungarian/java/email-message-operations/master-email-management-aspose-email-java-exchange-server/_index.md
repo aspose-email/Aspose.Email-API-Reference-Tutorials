@@ -251,9 +251,9 @@ A leírás követésével most már tudod, **hogyan használjuk az exchange web 
 
 ---
 
-**Last Updated:** 2026-09-17  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-09-17  
+**Tesztelve:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
+**Szerző:** Aspose
 
 ```xml
     <dependency>

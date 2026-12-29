@@ -260,9 +260,9 @@ Explore these resources further and reach out for support if needed. Happy codin
 
 ---
 
-**Last Updated:** 2026-08-21  
-**Tested With:** Aspose.Email 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-08-21  
+**Testé avec :** Aspose.Email 25.4 (jdk16 classifier)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

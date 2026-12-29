@@ -279,9 +279,9 @@ Aby zgłębić temat, sprawdź oficjalną [documentation](https://reference.aspo
 
 ---
 
-**Last updated:** 2026-09-17  
-**Tested with:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-09-17  
+**Testowano z:** Aspose.Email for Java 25.4 (JDK 16)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

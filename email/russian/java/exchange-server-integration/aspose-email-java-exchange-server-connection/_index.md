@@ -202,9 +202,9 @@ A: Нет. Aspose.Email работает независимо от Outlook; он
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.Email for Java 24.10  
-**Author:** Aspose
+**Последнее обновление:** 2026-10-02  
+**Тестировано с:** Aspose.Email for Java 24.10  
+**Автор:** Aspose
 
 ## Связанные руководства
 

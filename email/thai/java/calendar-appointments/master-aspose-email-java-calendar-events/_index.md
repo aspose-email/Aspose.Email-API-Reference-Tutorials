@@ -286,8 +286,8 @@ A: ใช่, คุณสามารถส่งออกเป็น iCalenda
 A: ด้วยรูปแบบ Unicode (`FileFormatVersion.Unicode`), ไฟล์ PST สามารถขยายได้ถึง 2 TB, จำกัดเพียงโดยพื้นที่ดิสก์ที่มีอยู่.
 
 ---
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**อัปเดตล่าสุด:** 2026-08-01  
+**ทดสอบด้วย:** Aspose.Email for Java 25.4 (jdk16 classifier)  
 **ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง

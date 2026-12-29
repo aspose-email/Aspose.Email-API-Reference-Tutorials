@@ -267,9 +267,9 @@ Ce guide a démontré comment **gérer les rendez-vous Exchange java** en utilis
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.Email for Java 24.11  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-10-02  
+**Testé avec :** Aspose.Email for Java 24.11  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

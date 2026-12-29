@@ -260,9 +260,9 @@ A: Wrap operations in try‑catch blocks and log detailed error information for 
 
 ---
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Última atualização:** 2026-07-27  
+**Testado com:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

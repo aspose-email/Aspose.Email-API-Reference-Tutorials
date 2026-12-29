@@ -257,9 +257,9 @@ A: Java 8 or later; the library is fully compatible with Java 11, 17, and ne
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.Email for Java 24.11  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-06-28  
+**Testowano z:** Aspose.Email for Java 24.11  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

@@ -260,9 +260,9 @@ A: Verkrijg het publieke certificaat van de ontvanger en roep `mailMessage.encry
 * ### [E‑mailbeveiliging verkennen met Aspose.Email voor Java](./exploring-email-security/)
     Ontdek diepgaand hoe je e‑mailbeveiliging verbetert met **Aspose.Email voor Java**. Verken stap‑voor‑stap‑tutorials en best practices voor het implementeren van veilige e‑mailoplossingen in je Java‑applicaties.
 
-**Last Updated:** 2026-10-12  
-**Tested With:** Aspose.Email for Java 24.11  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-10-12  
+**Getest met:** Aspose.Email for Java 24.11  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

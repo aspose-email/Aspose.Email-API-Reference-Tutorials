@@ -176,9 +176,9 @@ A: जबकि कोई सख्त SMTP सीमा नहीं है, �
 
 ---
 
-**Last Updated:** 2026-12-12  
-**Tested with:** Aspose.Email for Java 24.11 (latest at time of writing)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-12-12  
+**परीक्षित संस्करण:** Aspose.Email for Java 24.11 (latest at time of writing)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

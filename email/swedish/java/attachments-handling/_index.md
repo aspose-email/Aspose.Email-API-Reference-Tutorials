@@ -197,9 +197,9 @@ A: När du använder `Attachment.save()` hanterar biblioteket strömavslut autom
 
 ---
 
-**Last Updated:** 2026-12-17  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-12-17  
+**Testad med:** Aspose.Email for Java 24.9  
+**Författare:** Aspose
 
 ```java
 // Example: Extract attachments from a PST file

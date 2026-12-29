@@ -253,9 +253,9 @@ import com.aspose.email.*;
 
 ---  
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Email 25.4 for Java  
-**Author:** Aspose  
+**Τελευταία Ενημέρωση:** 2026-06-13  
+**Δοκιμάστηκε με:** Aspose.Email 25.4 for Java  
+**Συγγραφέας:** Aspose  
 
 ## Πόροι
 - [Documentation](https://reference.aspose.com/email/java/)

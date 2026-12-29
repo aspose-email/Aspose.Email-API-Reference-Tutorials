@@ -203,6 +203,6 @@ A: Anda dapat mengambil daftar kategori default melalui metode `FollowUpManager.
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-03-28  
+**Diuji Dengan:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
+**Penulis:** Aspose

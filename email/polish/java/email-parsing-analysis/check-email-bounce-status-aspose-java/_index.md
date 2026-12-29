@@ -280,9 +280,9 @@ Gotowy do wdrożenia? Zacznij od zależności Maven, załaduj przykładową wiad
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-06-13  
+**Testowano z:** Aspose.Email for Java 24.12  
+**Autor:** Aspose  
 
 ## Powiązane samouczki
 

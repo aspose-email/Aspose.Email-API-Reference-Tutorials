@@ -230,9 +230,9 @@ A: Rozszerz warunek pętli: `if (msg.getSubject().contains("Invoice") && msg.get
 **Q: Czy Aspose.Email obsługuje duże skrzynki bez degradacji wydajności?**  
 A: Tak. Biblioteka przetwarza skrzynki z **200 000+ wiadomości** używając stronicowania po stronie serwera, utrzymując zużycie pamięci klienta poniżej **50 MB**.
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**Ostatnia aktualizacja:** 2026-07-17  
+**Testowano z:** Aspose.Email for Java 24.12  
+**Autor:** Aspose  
 
 ```java
    import com.aspose.email.EWSClient;

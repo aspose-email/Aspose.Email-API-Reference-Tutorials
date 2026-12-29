@@ -172,7 +172,7 @@ A: Igen—engedélyezze a naplózást a `client.setLogEnabled(true)` hívásáva
 **Q: Támogatja az Aspose.Email a 25 MB-nál nagyobb mellékletek küldését?**  
 A: A könyvtár nem szab meg saját méretkorlátot; be kell tartania az SMTP szolgáltatója által meghatározott maximális üzenetméretet, amely a legtöbb szolgáltatásnál általában 25 MB.
 
-**Last Updated:** 2026-08-27  
+**Utoljára frissítve:** 2026-08-27  
 **Tesztelve:** Aspose.Email for Java 24.12  
 **Szerző:** Aspose  
 

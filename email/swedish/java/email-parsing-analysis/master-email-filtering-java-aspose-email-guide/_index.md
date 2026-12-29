@@ -343,9 +343,9 @@ A: En tillfällig licens tar bort utvärderingsvattenstämpeln och begränsninga
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-06-23  
+**Testad med:** Aspose.Email for Java 24.9  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

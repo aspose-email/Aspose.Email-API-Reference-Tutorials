@@ -210,9 +210,9 @@ A: Xử lý danh bạ theo lô, sử dụng I/O bất đồng bộ, và tái s�
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-05-23  
+**Kiểm tra với:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
+**Tác giả:** Aspose
 
 ## Hướng Dẫn Liên Quan
 

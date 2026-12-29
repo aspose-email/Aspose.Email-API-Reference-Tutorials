@@ -259,9 +259,9 @@ A: Sí, pero asegúrate de que cada hilo trabaje con su propia instancia de `Mai
 
 ---
 
-**Last Updated:** 2026-08-21  
-**Tested With:** Aspose.Email 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Última actualización:** 2026-08-21  
+**Probado con:** Aspose.Email 25.4 (jdk16 classifier)  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

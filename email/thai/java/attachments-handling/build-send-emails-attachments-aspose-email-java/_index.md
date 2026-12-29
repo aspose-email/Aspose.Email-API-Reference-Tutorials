@@ -271,9 +271,9 @@ Aspose.Email สำหรับ Java มีประโยชน์ในหล�
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Email 25.4 (JDK 16)  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-07-22  
+**ทดสอบด้วย:** Aspose.Email 25.4 (JDK 16)  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

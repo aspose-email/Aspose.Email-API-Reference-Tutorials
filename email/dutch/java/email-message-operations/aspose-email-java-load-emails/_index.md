@@ -253,9 +253,9 @@ MailMessage htmlMailMessage = MailMessage.load("YOUR_DOCUMENT_DIRECTORY/test.htm
 **Q:** *Kan ik versleutelde of met wachtwoord beschermde e‑mails lezen?*  
 **A:** Ja. Gebruik de overload van `MailMessage.load` die een wachtwoordparameter accepteert om beschermde berichten te ontsleutelen.
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-08-16  
+**Getest met:** Aspose.Email for Java 25.4 (JDK 16)  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

@@ -273,9 +273,9 @@ Je hebt nu een volledige, productie‑klare workflow voor **HTML‑e‑mail verz
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Email 25.4 (JDK 16)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-07-22  
+**Getest met:** Aspose.Email 25.4 (JDK 16)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

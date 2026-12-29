@@ -264,9 +264,9 @@ A: Ja, `Appointment`‑objecten bieden start‑ en eindtijden met volledige tijd
 
 ---
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-08-16  
+**Getest met:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Auteur:** Aspose
 
 ```xml
 <dependency>

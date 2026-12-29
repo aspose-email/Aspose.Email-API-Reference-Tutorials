@@ -191,6 +191,6 @@ Doufáme, že vám tento tutoriál pomůže využít sílu Aspose.Email pro Java
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-03-23  
+**Testováno s:** Aspose.Email for Java 25.4 (jdk16)  
+**Autor:** Aspose

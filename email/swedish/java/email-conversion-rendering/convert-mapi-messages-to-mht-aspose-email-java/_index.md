@@ -248,9 +248,9 @@ Du har nu ett komplett, produktionsklart arbetsflöde för att **konvertera msg 
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Email for Java 25.4 (classifier `jdk16`)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-06-18  
+**Testad med:** Aspose.Email for Java 25.4 (classifier `jdk16`)  
+**Författare:** Aspose
 
 ## Relaterade handledningar
 

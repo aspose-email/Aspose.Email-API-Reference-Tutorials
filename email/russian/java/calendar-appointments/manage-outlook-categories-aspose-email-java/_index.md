@@ -202,6 +202,6 @@ A9: Вы можете получить список категорий по ум
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Последнее обновление:** 2026-03-28  
+**Тестировано с:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
+**Автор:** Aspose

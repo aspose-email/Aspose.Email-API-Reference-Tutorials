@@ -248,9 +248,9 @@ U hebt nu geleerd hoe u **read eml file** kunt **lezen**, het kunt laden in een 
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-06-03  
+**Getest met:** Aspose.Email for Java 25.4  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

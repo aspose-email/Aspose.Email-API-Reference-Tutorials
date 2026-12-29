@@ -280,7 +280,7 @@ Artık Aspose.Email for Java kullanarak **create calendar folder java** uygulama
 
 ---
 
-**Last Updated:** 2026-10-07  
+**Son Güncelleme:** 2026-10-07  
 **Test Edilen:** Aspose.Email for Java 25.4 (jdk16 classifier)  
 **Yazar:** Aspose
 

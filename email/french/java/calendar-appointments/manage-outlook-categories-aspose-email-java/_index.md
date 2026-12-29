@@ -203,6 +203,6 @@ A9: Vous pouvez récupérer la liste des catégories par défaut via la méthode
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-03-28  
+**Testé avec :** Aspose.Email for Java 25.4 (JDK 16 classifier)  
+**Auteur :** Aspose

@@ -190,6 +190,6 @@ A: アイテムをチャンク単位で処理し、並列ストリームの利�
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16)  
-**Author:** Aspose
+**最終更新日:** 2026-03-23  
+**テスト環境:** Aspose.Email for Java 25.4 (jdk16)  
+**作者:** Aspose

@@ -196,9 +196,9 @@ A: Monitoree métricas de rendimiento, habilite el agrupamiento de conexiones y 
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Email for Java 24.11  
-**Author:** Aspose
+**Última actualización:** 2026-06-23  
+**Probado con:** Aspose.Email for Java 24.11  
+**Autor:** Aspose
 
 ## Tutoriales Relacionados
 

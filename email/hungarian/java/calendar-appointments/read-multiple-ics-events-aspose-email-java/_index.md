@@ -244,9 +244,9 @@ Most már egy stabil, termelésre kész módszered van a **parse ics file java**
 
 ---
 
-**Last Updated:** 2026-10-07  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-07  
+**Tesztelve:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

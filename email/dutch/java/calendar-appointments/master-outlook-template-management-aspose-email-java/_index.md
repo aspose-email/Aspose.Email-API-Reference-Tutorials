@@ -235,9 +235,9 @@ A5: Absoluut — wanneer je batchverwerking toepast en resources tijdig vrijgeef
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose  
+**Laatst bijgewerkt:** 2026-05-23  
+**Getest met:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Auteur:** Aspose  
 
 ## Gerelateerde tutorials
 

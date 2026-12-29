@@ -251,9 +251,9 @@ A: Absolutely – the steps shown here are a core part of any Aspose.Email Java 
 
 ---
 
-**Last updated:** 2026-09-17  
-**Tested with:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Последнее обновление:** 2026-09-17  
+**Тестировано с:** Aspose.Email for Java 25.4 (JDK 16)  
+**Автор:** Aspose
 
 ## Связанные руководства
 

@@ -201,9 +201,9 @@ A: No. Aspose.Email operates independently of Outlook; it communicates directly 
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.Email for Java 24.10  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-10-02  
+**Testato con:** Aspose.Email for Java 24.10  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

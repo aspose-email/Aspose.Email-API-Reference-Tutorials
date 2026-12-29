@@ -191,6 +191,6 @@ A: Обрабатывайте элементы порциями, рассмот�
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16)  
-**Author:** Aspose
+**Последнее обновление:** 2026-03-23  
+**Тестировано с:** Aspose.Email for Java 25.4 (jdk16)  
+**Автор:** Aspose

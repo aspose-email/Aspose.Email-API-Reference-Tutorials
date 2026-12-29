@@ -343,9 +343,9 @@ A: Dočasná licence odstraňuje vodoznak a omezení zkušební verze; plná lic
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-06-23  
+**Testováno s:** Aspose.Email for Java 24.9  
+**Autor:** Aspose
 
 ## Související tutoriály
 

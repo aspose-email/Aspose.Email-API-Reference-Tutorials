@@ -280,9 +280,9 @@ Készen áll a megvalósításra? Kezdje a Maven függőséggel, töltse be egy 
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**Utoljára frissítve:** 2026-06-13  
+**Tesztelve:** Aspose.Email for Java 24.12  
+**Szerző:** Aspose  
 
 ## Kapcsolódó oktatóanyagok
 

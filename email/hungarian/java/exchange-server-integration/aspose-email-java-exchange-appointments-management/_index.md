@@ -267,9 +267,9 @@ Ez az útmutató bemutatta, hogyan **manage exchange appointments java** haszná
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.Email for Java 24.11  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-10-02  
+**Tesztelve:** Aspose.Email for Java 24.11  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

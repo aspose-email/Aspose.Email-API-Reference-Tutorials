@@ -280,9 +280,9 @@ Vous disposez maintenant d’un exemple complet, de bout en bout, de la façon d
 
 ---
 
-**Last Updated:** 2026-10-07  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-10-07  
+**Testé avec :** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

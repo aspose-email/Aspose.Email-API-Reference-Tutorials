@@ -271,9 +271,9 @@ client.cancelAppointment(fetchedAppointment);
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.Email for Java 24.11  
-**Author:** Aspose
+**آخر تحديث:** 2026-10-02  
+**تم الاختبار مع:** Aspose.Email for Java 24.11  
+**المؤلف:** Aspose
 
 ## الدروس ذات الصلة
 

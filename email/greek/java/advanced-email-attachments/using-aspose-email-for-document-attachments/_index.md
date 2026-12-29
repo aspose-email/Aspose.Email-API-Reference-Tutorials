@@ -128,9 +128,9 @@ weight: 16
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose
+**Τελευταία Ενημέρωση:** 2026-05-18  
+**Δοκιμάστηκε με:** Aspose.Email for Java 24.12  
+**Συγγραφέας:** Aspose
 
 ```java
 import com.aspose.email.Attachment;

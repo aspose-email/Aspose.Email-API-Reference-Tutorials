@@ -253,9 +253,9 @@ A: 將 `.lic` 檔案放入 classpath，並如前所示呼叫 `License.setLicense
 
 ---  
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Email 25.4 for Java  
-**Author:** Aspose  
+**最後更新：** 2026-06-13  
+**測試環境：** Aspose.Email 25.4 for Java  
+**作者：** Aspose  
 
 ## 資源
 - [Documentation](https://reference.aspose.com/email/java/)

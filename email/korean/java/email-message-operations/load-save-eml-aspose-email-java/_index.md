@@ -257,9 +257,9 @@ A: 예, 각 스레드가 자체 `MailMessage` 인스턴스를 사용하고, 공�
 
 ---
 
-**Last Updated:** 2026-08-21  
-**Tested With:** Aspose.Email 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-08-21  
+**테스트 환경:** Aspose.Email 25.4 (jdk16 classifier)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

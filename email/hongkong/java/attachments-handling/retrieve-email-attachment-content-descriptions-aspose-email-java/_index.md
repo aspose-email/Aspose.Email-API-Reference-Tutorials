@@ -156,9 +156,9 @@ String description = msg.getAttachments().get_Item(0).getHeaders().get_Item("Con
 
 ---
 
-**Last Updated:** 2026-09-07  
-**Tested With:** Aspose.Email 25.4 for Java (JDK 16 classifier)  
-**Author:** Aspose
+**最後更新：** 2026-09-07  
+**測試環境：** Aspose.Email 25.4 for Java (JDK 16 classifier)  
+**作者：** Aspose
 
 ## 相關教學
 

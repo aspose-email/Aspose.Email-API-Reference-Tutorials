@@ -247,9 +247,9 @@ Aspose.Email를 사용할 때 다음 최적화 팁을 기억하세요:
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**마지막 업데이트:** 2026-06-03  
+**테스트 환경:** Aspose.Email for Java 25.4  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

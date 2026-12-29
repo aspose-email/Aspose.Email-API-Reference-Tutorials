@@ -265,9 +265,9 @@ C: Evet, `Appointment` nesneleri tam zaman dilimi bilgisiyle başlangıç ve bit
 
 ---
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Son Güncelleme:** 2026-08-16  
+**Test Edilen Versiyon:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Yazar:** Aspose
 
 ```xml
 <dependency>

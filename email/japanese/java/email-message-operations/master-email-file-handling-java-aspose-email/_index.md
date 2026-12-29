@@ -176,6 +176,6 @@ Java で **メール処理の自動化** を実現するための完全な本番
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
 
 ---
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.Email 25.4 (JDK 16)  
-**Author:** Aspose
+**最終更新日:** 2026-03-07  
+**テスト環境:** Aspose.Email 25.4 (JDK 16)  
+**作者:** Aspose

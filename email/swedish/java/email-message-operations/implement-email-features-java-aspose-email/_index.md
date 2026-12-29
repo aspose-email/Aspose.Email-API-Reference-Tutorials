@@ -186,9 +186,9 @@ A: Verifiera nätverksbrandväggsregler, bekräfta åtkomst till SMTP‑porten o
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-06-18  
+**Testad med:** Aspose.Email for Java 25.4  
+**Författare:** Aspose  
 
 ## Resurser
 - [Documentation](https://reference.aspose.com/email/java/)

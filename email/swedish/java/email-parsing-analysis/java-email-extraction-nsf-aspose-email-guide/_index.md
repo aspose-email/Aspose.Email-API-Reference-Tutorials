@@ -252,9 +252,9 @@ Du har nu en komplett, produktionsklar färdplan för **how to extract nsf**‑f
 
 ---  
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Email 25.4 for Java  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-06-13  
+**Testad med:** Aspose.Email 25.4 for Java  
+**Författare:** Aspose  
 
 ## Resurser
 - [Dokumentation](https://reference.aspose.com/email/java/)

@@ -252,7 +252,7 @@ A: Aspose.Email för Java stöder JDK 8 till JDK 21; JDK 16+ rekommenderas
 
 **Senast uppdaterad:** 2026-05-28  
 **Testat med:** Aspose.Email for Java v25.4  
-**Author:** Aspose  
+**Författare:** Aspose  
 
 ## Resurser
 - **Dokumentation**: [Aspose Email Java Documentation](https://reference.aspose.com/email/java/)

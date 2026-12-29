@@ -281,9 +281,9 @@ Připraveno k implementaci? Začněte s Maven závislostí, načtěte ukázkový
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-06-13  
+**Testováno s:** Aspose.Email for Java 24.12  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

@@ -230,9 +230,9 @@ A: Určitě. Jakmile máte objekt `MailMessage`, můžete použít jakékoli API
 
 ---
 
-**Last Updated:** 2026-09-07  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-09-07  
+**Testováno s:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
+**Autor:** Aspose
 
 ## Související tutoriály
 

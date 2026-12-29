@@ -233,9 +233,9 @@ A: 公式の [Aspose フォーラム](https://forum.aspose.com/c/email/10) で�
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**最終更新日:** 2026-07-08  
+**テスト環境:** Aspose.Email for Java 24.9  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

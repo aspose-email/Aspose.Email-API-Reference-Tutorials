@@ -255,9 +255,9 @@ A: En permanent licens tar bort utvärderingsgränser och krävs för kommersiel
 **Q: Hanterar Aspose.Email tidszonskonverteringar automatiskt?**  
 A: Ja, `Appointment`‑objekt exponerar start‑ och sluttider med full tidszonsinformation, och SDK:n kan konvertera dem till lokal tidszon vid behov.
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Senast uppdaterad:** 2026-08-16  
+**Testad med:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Författare:** Aspose
 
 ```xml
 <dependency>

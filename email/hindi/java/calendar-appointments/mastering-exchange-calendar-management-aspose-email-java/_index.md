@@ -280,9 +280,9 @@ A: सीमाएँ एक्सचेंज सर्वर कॉन्फ�
 
 ---
 
-**Last Updated:** 2026-10-07  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-10-07  
+**परीक्षित संस्करण:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

@@ -228,9 +228,9 @@ A: Amplie a condição do loop: `if (msg.getSubject().contains("Invoice") && msg
 **Q: O Aspose.Email suporta caixas de correio grandes sem degradação de desempenho?**  
 A: Sim. A biblioteca processa caixas com **200.000+ mensagens** usando paginação no servidor, mantendo o uso de memória do cliente abaixo de **50 MB**.
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**Última atualização:** 2026-07-17  
+**Testado com:** Aspose.Email for Java 24.12  
+**Autor:** Aspose  
 
 ```java
    import com.aspose.email.EWSClient;

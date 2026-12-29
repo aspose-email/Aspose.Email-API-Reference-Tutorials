@@ -257,9 +257,9 @@ A: Igen, de ügyeljen arra, hogy minden szál a saját `MailMessage` példányá
 
 Fedezze fel ezeket az erőforrásokat, és vegye fel a kapcsolatot a támogatással, ha szüksége van segítségre. Boldog kódolást!
 
-**Last Updated:** 2026-08-21  
-**Tested With:** Aspose.Email 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-08-21  
+**Tesztelve:** Aspose.Email 25.4 (jdk16 classifier)  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

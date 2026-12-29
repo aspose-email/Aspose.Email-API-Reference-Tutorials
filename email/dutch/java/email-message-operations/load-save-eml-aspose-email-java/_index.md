@@ -259,9 +259,9 @@ Verken deze bronnen verder en neem contact op voor ondersteuning indien nodig. V
 
 ---
 
-**Last Updated:** 2026-08-21  
-**Tested With:** Aspose.Email 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-08-21  
+**Getest met:** Aspose.Email 25.4 (jdk16 classifier)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

@@ -251,9 +251,9 @@ import com.aspose.email.*;
 
 ---  
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Email 25.4 for Java  
-**Author:** Aspose  
+**آخر تحديث:** 2026-06-13  
+**تم الاختبار مع:** Aspose.Email 25.4 for Java  
+**المؤلف:** Aspose  
 
 ## الموارد
 - [الوثائق](https://reference.aspose.com/email/java/)

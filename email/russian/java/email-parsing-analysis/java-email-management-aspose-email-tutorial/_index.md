@@ -214,9 +214,9 @@ A: Да, используйте `MailMessage.save("output.pdf", SaveOptions.crea
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Email 24.10 for Java  
-**Author:** Aspose
+**Последнее обновление:** 2026-06-23  
+**Тестировано с:** Aspose.Email 24.10 for Java  
+**Автор:** Aspose
 
 ```xml
 <dependency>

@@ -295,9 +295,9 @@ A: 첨부 파일이 정확히 추가되었는지 확인하고, 서식 문제를 
 
 ---
 
-**Last Updated:** 2026-10-28  
-**Tested With:** Aspose.Email 25.4 for Java (JDK 16)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-10-28  
+**테스트 환경:** Aspose.Email 25.4 for Java (JDK 16)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

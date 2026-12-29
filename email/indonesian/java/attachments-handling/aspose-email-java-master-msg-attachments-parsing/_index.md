@@ -296,9 +296,9 @@ A: Pastikan lampiran ditambahkan dengan benar dan periksa adanya masalah format.
 
 ---
 
-**Last Updated:** 2026-10-28  
-**Tested With:** Aspose.Email 25.4 for Java (JDK 16)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-10-28  
+**Diuji Dengan:** Aspose.Email 25.4 for Java (JDK 16)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

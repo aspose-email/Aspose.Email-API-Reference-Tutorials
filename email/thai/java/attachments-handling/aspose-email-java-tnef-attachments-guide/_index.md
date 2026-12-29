@@ -255,9 +255,9 @@ A8: มีแน่นอน. วนลูปผ่านไฟล์, ใช้
 
 ---
 
-**Last Updated:** 2026-11-03  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-11-03  
+**ทดสอบด้วย:** Aspose.Email for Java 25.4 (JDK 16)  
+**ผู้เขียน:** Aspose  
 
 ## บทแนะนำที่เกี่ยวข้อง
 

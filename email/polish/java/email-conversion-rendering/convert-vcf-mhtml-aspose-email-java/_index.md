@@ -210,9 +210,9 @@ A: Przetwarzaj kontakty w partiach, używaj asynchronicznego I/O i ponownie wyko
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-05-23  
+**Testowano z:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

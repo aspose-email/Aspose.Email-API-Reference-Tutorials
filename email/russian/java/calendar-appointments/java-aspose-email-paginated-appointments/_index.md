@@ -266,9 +266,9 @@ while (page != null && page.getItems() != null) {
 
 ---
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Последнее обновление:** 2026-08-16  
+**Тестировано с:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Автор:** Aspose
 
 ```xml
 <dependency>

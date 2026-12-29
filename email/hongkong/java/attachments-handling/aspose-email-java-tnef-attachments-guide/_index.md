@@ -254,9 +254,9 @@ A8: 當然可以。迴圈處理檔案，套用上述轉換步驟，並儲存每�
 
 ---
 
-**Last Updated:** 2026-11-03  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose  
+**最後更新：** 2026-11-03  
+**測試環境：** Aspose.Email for Java 25.4 (JDK 16)  
+**作者：** Aspose  
 
 ## 相關教學
 

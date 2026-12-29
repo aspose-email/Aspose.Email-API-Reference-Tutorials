@@ -215,9 +215,9 @@ You now know **how to load email** messages using Aspose.Email for Java, from se
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-06-03  
+**Kiểm tra với:** Aspose.Email for Java 24.12  
+**Tác giả:** Aspose  
 
 **Resources**
 - **Documentation**: [Aspose Email Documentation](https://reference.aspose.com/email/java/)

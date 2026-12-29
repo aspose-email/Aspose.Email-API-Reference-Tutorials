@@ -120,9 +120,9 @@ A: Aspose nabízí trvalé, předplatné a dočasné licence; dočasná licence 
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Email for Java 24.12 (latest stable)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-05-23  
+**Testováno s:** Aspose.Email for Java 24.12 (latest stable)  
+**Autor:** Aspose
 
 ## Související tutoriály
 

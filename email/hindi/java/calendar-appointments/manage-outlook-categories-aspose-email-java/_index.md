@@ -204,6 +204,6 @@ A9: आप `FollowUpManager.getAllCategories()` मेथड के माध्
 
 ---
 
-**Last Updated:** 2026-03-28  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-03-28  
+**परीक्षित संस्करण:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
+**लेखक:** Aspose

@@ -201,9 +201,9 @@ A: Ανατρέξτε στην επίσημη τεκμηρίωση που συν
 
 ---
 
-**Last Updated:** 2026-08-27  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16)  
-**Author:** Aspose
+**Τελευταία Ενημέρωση:** 2026-08-27  
+**Δοκιμάστηκε με:** Aspose.Email for Java 25.4 (jdk16)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

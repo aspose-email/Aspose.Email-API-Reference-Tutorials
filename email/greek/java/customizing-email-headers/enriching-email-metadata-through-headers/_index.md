@@ -113,6 +113,6 @@ message.save("path/to/modified/email.eml");
 
 ---
 
-**Last Updated:** 2026-04-02  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**Τελευταία Ενημέρωση:** 2026-04-02  
+**Δοκιμάστηκε με:** Aspose.Email for Java 24.12  
+**Συγγραφέας:** Aspose  

@@ -212,9 +212,9 @@ A: 예, `MailMessage.save("output.pdf", SaveOptions.createSaveOptions(SaveOption
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Email 24.10 for Java  
-**Author:** Aspose
+**마지막 업데이트:** 2026-06-23  
+**테스트 환경:** Aspose.Email 24.10 for Java  
+**작성자:** Aspose
 
 ```xml
 <dependency>

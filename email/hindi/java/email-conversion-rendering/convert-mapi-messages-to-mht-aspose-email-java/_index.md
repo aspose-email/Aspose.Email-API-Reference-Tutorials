@@ -246,9 +246,9 @@ You now have a complete, production‑ready workflow to **convert msg to mht** u
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Email for Java 25.4 (classifier `jdk16`)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-06-18  
+**परीक्षित संस्करण:** Aspose.Email for Java 25.4 (classifier `jdk16`)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

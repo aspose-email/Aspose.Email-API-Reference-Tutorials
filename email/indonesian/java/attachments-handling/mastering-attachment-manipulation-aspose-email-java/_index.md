@@ -276,9 +276,9 @@ Untuk memperdalam pemahaman, coba lampirkan format email berbeda dan tinjau [Dok
 
 ---
 
-**Last Updated:** 2026-09-07  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-07  
+**Diuji Dengan:** Aspose.Email for Java 25.4 (JDK 16)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

@@ -191,6 +191,6 @@ A: Procese los elementos en bloques, considere flujos paralelos y asegúrese de 
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16)  
-**Author:** Aspose
+**Última actualización:** 2026-03-23  
+**Probado con:** Aspose.Email for Java 25.4 (jdk16)  
+**Autor:** Aspose

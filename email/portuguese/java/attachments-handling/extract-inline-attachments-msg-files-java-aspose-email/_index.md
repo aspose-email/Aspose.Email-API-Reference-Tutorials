@@ -265,9 +265,9 @@ A: Consulte a documentação oficial da Aspose vinculada abaixo.
 
 ---
 
-**Last Updated:** 2026-09-02  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Última atualização:** 2026-09-02  
+**Testado com:** Aspose.Email for Java 25.4 (JDK 16)  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

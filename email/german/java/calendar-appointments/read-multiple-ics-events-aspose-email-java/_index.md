@@ -240,9 +240,9 @@ Sie verfügen nun über eine solide, produktionsreife Methode zum **parse ics fi
 - **Kostenlose Testversion:** Beginnen Sie mit einer Testversion unter [Aspose Free Trial](https://releases.aspose.com/email/java/)  
 - **Temporäre Lizenz:** Fordern Sie einen erweiterten Testschlüssel über [Temporary License Request](https://purchase.aspose.com/temporary-license/) an  
 
-**Last Updated:** 2026-10-07  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-10-07  
+**Getestet mit:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

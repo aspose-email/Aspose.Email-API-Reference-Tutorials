@@ -197,9 +197,9 @@ A: Quando usi `Attachment.save()`, la libreria gestisce automaticamente la chius
 
 ---
 
-**Last Updated:** 2026-12-17  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-12-17  
+**Testato con:** Aspose.Email for Java 24.9  
+**Autore:** Aspose
 
 ```java
 // Example: Extract attachments from a PST file

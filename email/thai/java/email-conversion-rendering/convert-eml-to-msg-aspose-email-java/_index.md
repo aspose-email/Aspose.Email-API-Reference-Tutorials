@@ -250,9 +250,9 @@ mapiMessage.save(outDir + "converted.msg");
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-06-18  
+**ทดสอบด้วย:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
+**ผู้เขียน:** Aspose  
 
 ```xml
 <dependency>

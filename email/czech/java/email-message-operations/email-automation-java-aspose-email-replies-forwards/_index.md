@@ -268,9 +268,9 @@ A: Obalte sekvenci načtení‑zpracování‑uložení pomocí `System.nanoTime
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Email for Java 24.10  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-06-03  
+**Testováno s:** Aspose.Email for Java 24.10  
+**Autor:** Aspose
 
 ## Související tutoriály
 

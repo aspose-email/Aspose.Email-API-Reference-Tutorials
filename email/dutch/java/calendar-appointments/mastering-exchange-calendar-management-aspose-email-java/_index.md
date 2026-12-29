@@ -280,9 +280,9 @@ U heeft nu een volledig, end‑to‑end voorbeeld van hoe u **create calendar fo
 
 ---
 
-**Last Updated:** 2026-10-07  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-10-07  
+**Getest met:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

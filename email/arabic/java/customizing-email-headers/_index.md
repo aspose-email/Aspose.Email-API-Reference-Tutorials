@@ -108,6 +108,6 @@ weight: 16
 
 ---
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**آخر تحديث:** 2026-03-31  
+**تم الاختبار مع:** Aspose.Email for Java 24.12  
+**المؤلف:** Aspose  

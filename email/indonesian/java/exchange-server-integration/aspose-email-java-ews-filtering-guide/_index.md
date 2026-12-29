@@ -216,9 +216,9 @@ A: Yes—pass a `SortDirection` and the property you want to sort on (e.g., `Dat
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Email for Java 24.10  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-07-17  
+**Diuji Dengan:** Aspose.Email for Java 24.10  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

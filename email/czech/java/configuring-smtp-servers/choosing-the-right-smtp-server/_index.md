@@ -151,6 +151,6 @@ Výběr správného SMTP serveru je základem spolehlivé implementace **send em
 
 ---
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.Email for Java 24.11 (latest)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-03-31  
+**Testováno s:** Aspose.Email for Java 24.11 (latest)  
+**Autor:** Aspose  

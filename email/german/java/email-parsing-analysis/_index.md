@@ -58,5 +58,5 @@ Erfahren Sie, wie Sie mit Aspose.Email für Java E‑Mail‑Zusammenfassungen ef
 
 ---
 
-**Last Updated:** 2026-03-09  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-03-09  
+**Autor:** Aspose

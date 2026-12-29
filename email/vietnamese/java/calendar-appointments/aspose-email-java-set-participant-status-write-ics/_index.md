@@ -286,9 +286,9 @@ Bây giờ bạn đã biết **cách tạo tệp iCalendar Java**, đặt trạn
 
 ---
 
-**Last Updated:** 2026-09-12  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-12  
+**Kiểm tra với:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

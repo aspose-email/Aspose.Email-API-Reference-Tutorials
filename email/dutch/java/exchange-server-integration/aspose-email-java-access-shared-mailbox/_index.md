@@ -233,7 +233,7 @@ A: Plaats vragen op het officiële [Aspose forum](https://forum.aspose.com/c/ema
 
 ---
 
-**Last Updated:** 2026-07-08  
+**Laatst bijgewerkt:** 2026-07-08  
 **Getest met:** Aspose.Email for Java 24.9  
 **Auteur:** Aspose
 

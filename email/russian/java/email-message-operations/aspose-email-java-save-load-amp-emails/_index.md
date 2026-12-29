@@ -201,9 +201,9 @@ if (savedMsg instanceof AmpMessage) {
 
 ---
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**Последнее обновление:** 2026-08-16  
+**Тестировано с:** Aspose.Email for Java 25.4  
+**Автор:** Aspose
 
 ## Связанные руководства
 

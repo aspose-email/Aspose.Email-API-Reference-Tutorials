@@ -258,9 +258,9 @@ A: Μετά την κλήση του `moveItem` ή `moveSubfolders`, ελέγξ�
 
 ---
 
-**Last Updated:** 2026-08-11  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose  
+**Τελευταία Ενημέρωση:** 2026-08-11  
+**Δοκιμάστηκε με:** Aspose.Email for Java 25.4 (JDK 16)  
+**Συγγραφέας:** Aspose  
 
 ## Σχετικά Μαθήματα
 

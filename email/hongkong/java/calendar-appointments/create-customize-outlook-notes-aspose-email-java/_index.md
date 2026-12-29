@@ -258,9 +258,9 @@ A: 將操作包在 try‑catch 區塊，並記錄詳細錯誤資訊以便除錯�
 
 ---
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**最後更新：** 2026-07-27  
+**測試環境：** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**作者：** Aspose
 
 ## 相關教學
 

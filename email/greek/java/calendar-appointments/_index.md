@@ -172,9 +172,9 @@ A: Ναι. Φορτώστε το στοιχείο Outlook με `MapiMessage.from
 
 ---
 
-**Last Updated:** 2026-09-12  
-**Tested With:** Aspose.Email for Java (latest release)  
-**Author:** Aspose
+**Τελευταία Ενημέρωση:** 2026-09-12  
+**Δοκιμάστηκε με:** Aspose.Email for Java (latest release)  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Tutorials
 

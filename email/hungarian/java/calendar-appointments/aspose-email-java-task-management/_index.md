@@ -283,9 +283,9 @@ Használja ki az Aspose.Email for Java erejét, és egyszerűsítse az Exchange 
 
 ---
 
-**Last Updated:** 2026-09-12  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-09-12  
+**Tesztelve:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

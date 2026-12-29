@@ -245,9 +245,9 @@ A: आधिकारिक खरीद पेज पर जाएँ – द�
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.Email for Java 23.12 (latest at time of writing)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-06-28  
+**परीक्षित संस्करण:** Aspose.Email for Java 23.12 (latest at time of writing)  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल
 

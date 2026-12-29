@@ -239,9 +239,9 @@ Filtering Exchange server appointments by date using Aspose.Email for Java simpl
 
 ---
 
-**Last Updated:** 2026-07-17  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-07-17  
+**Testé avec :** Aspose.Email for Java 25.4 (JDK 16)  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

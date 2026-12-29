@@ -162,9 +162,9 @@ A: Lakukan loop melalui daftar path file, muat setiap pesan, terapkan modifikasi
 
 ---
 
-**Last Updated:** 2026-09-22  
-**Tested with:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-09-22  
+**Diuji Dengan:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

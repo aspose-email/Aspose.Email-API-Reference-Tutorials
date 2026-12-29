@@ -260,9 +260,9 @@ A: Uzyskaj publiczny certyfikat odbiorcy i wywołaj `mailMessage.encrypt(publicC
 * ### [Badanie bezpieczeństwa e‑mail z Aspose.Email dla Javy](./exploring-email-security/)
     Discover in-depth how to enhance email security with **Aspose.Email for Java**. Explore step‑by‑step tutorials and best practices for implementing secure email solutions in your Java applications.
 
-**Last Updated:** 2026-10-12  
-**Tested With:** Aspose.Email for Java 24.11  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-10-12  
+**Testowano z:** Aspose.Email for Java 24.11  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

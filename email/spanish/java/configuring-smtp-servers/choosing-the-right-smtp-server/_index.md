@@ -154,6 +154,6 @@ Elegir el servidor SMTP adecuado es la piedra angular de una implementación fia
 
 ---
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.Email for Java 24.11 (latest)  
-**Author:** Aspose  
+**Última actualización:** 2026-03-31  
+**Probado con:** Aspose.Email for Java 24.11 (latest)  
+**Autor:** Aspose  

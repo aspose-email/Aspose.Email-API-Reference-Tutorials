@@ -281,9 +281,9 @@ Siap untuk diimplementasikan? Mulailah dengan dependensi Maven, muat email conto
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-06-13  
+**Diuji Dengan:** Aspose.Email for Java 24.12  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

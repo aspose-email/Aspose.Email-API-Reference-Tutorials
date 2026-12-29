@@ -257,9 +257,9 @@ A: Setelah memanggil `moveItem` atau `moveSubfolders`, query folder tujuan denga
 
 ---
 
-**Last Updated:** 2026-08-11  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-08-11  
+**Diuji Dengan:** Aspose.Email for Java 25.4 (JDK 16)  
+**Penulis:** Aspose  
 
 ## Tutorial Terkait
 

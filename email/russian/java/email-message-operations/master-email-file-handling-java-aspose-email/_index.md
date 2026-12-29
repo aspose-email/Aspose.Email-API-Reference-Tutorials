@@ -177,6 +177,6 @@ A: Проверьте сообщение исключения, убедитес�
 - [Aspose Support Forum](https://forum.aspose.com/c/email/10)
 
 ---
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.Email 25.4 (JDK 16)  
-**Author:** Aspose
+**Последнее обновление:** 2026-03-07  
+**Тестировано с:** Aspose.Email 25.4 (JDK 16)  
+**Автор:** Aspose

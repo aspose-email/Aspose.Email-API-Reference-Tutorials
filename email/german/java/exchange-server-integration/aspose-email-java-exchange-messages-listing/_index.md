@@ -264,9 +264,9 @@ Sie haben nun ein vollständiges, produktionsreifes Rezept für **how to connect
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-10-02  
+**Getestet mit:** Aspose.Email for Java 25.4  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

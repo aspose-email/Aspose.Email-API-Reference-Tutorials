@@ -120,9 +120,9 @@ A: Aspose स्थायी, सब्सक्रिप्शन, और अ�
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Email for Java 24.12 (latest stable)  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-05-23  
+**परीक्षित संस्करण:** Aspose.Email for Java 24.12 (latest stable)  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल्स
 

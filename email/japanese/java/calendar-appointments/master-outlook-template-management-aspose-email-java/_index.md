@@ -229,9 +229,9 @@ A5: はい、バッチ処理とリソースの即時解放を行えば、ライ�
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose  
+**最終更新日:** 2026-05-23  
+**テスト環境:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**作者:** Aspose  
 
 ## 関連チュートリアル
 

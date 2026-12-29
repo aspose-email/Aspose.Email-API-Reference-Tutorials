@@ -58,5 +58,5 @@ Aspose.Email for Java kullanarak sıralama numarası veya benzersiz kimlik ile e
 
 ---
 
-**Last Updated:** 2026-03-09  
-**Author:** Aspose
+**Son Güncelleme:** 2026-03-09  
+**Yazar:** Aspose

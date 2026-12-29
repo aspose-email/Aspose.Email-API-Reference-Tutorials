@@ -279,9 +279,9 @@ Aspose.Email for Java gücünü benimseyin ve Exchange görev yönetiminizi bug�
 
 ---
 
-**Last Updated:** 2026-09-12  
+**Son Güncelleme:** 2026-09-12  
 **Test Edilen Versiyon:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Yazar:** Aspose
 
 ## İlgili Öğreticiler
 

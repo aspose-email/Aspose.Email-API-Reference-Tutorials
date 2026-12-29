@@ -267,9 +267,9 @@ Aspose.Email for Java **50+** इनपुट और आउटपुट फॉ�
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**अंतिम अपडेट:** 2026-07-03  
+**परीक्षित संस्करण:** Aspose.Email for Java 24.9  
+**लेखक:** Aspose
 
 ## संबंधित ट्यूटोरियल
 

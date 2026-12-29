@@ -265,9 +265,9 @@ A: बिल्कुल। `MailMessage.load` EML, MSG और अन्य स�
 
 Aspose.Email for Java के साथ अपने ईमेल हैंडलिंग को आज ही खोजें, लागू करें और रूपांतरित करें!
 
-**Last Updated:** 2026-09-22  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-09-22  
+**परीक्षित संस्करण:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**लेखक:** Aspose  
 
 ## संबंधित ट्यूटोरियल
 

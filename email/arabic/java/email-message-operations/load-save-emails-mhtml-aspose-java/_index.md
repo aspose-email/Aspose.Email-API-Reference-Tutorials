@@ -294,9 +294,9 @@ for (File file : folder.listFiles((dir, name) -> name.toLowerCase().endsWith(".m
 
 ---
 
-**Last Updated:** 2026-08-27  
-**Tested With:** Aspose.Email للـ Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**آخر تحديث:** 2026-08-27  
+**تم الاختبار مع:** Aspose.Email للـ Java 25.4 (jdk16 classifier)  
+**المؤلف:** Aspose
 
 ## دروس ذات صلة
 

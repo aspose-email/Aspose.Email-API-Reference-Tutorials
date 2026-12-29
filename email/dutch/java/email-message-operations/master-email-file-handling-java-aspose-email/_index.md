@@ -175,6 +175,6 @@ Experimenteer met het voorbeeld en zie hoe je e‑mailverwerkingsmogelijkheden g
 - [Aspose Supportforum](https://forum.aspose.com/c/email/10)
 
 ---
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.Email 25.4 (JDK 16)  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-03-07  
+**Getest met:** Aspose.Email 25.4 (JDK 16)  
+**Auteur:** Aspose

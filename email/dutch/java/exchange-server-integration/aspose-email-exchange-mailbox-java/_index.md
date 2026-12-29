@@ -265,9 +265,9 @@ Door deze gids te volgen heeft u nu een solide basis voor **asp email exchange i
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-07-03  
+**Getest met:** Aspose.Email for Java 24.9  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

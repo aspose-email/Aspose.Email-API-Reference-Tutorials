@@ -298,9 +298,9 @@ A: Dolgozd fel a fájlokat kötegekben, minden `MailMessage`‑t a mentés után
 
 ---
 
-**Last Updated:** 2026-08-27  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-08-27  
+**Tesztelve:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

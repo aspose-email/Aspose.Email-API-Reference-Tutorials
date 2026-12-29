@@ -262,9 +262,9 @@ Agora você tem uma receita completa e pronta para produção de **como conectar
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**Última atualização:** 2026-10-02  
+**Testado com:** Aspose.Email for Java 25.4  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

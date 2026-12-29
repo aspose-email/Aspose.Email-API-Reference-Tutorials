@@ -127,9 +127,9 @@ A: 是 – 此函式庫提供簽署與加密訊息（包括其附件）的 API�
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose
+**最後更新：** 2026-05-18  
+**測試環境：** Aspose.Email for Java 24.12  
+**作者：** Aspose
 
 ```java
 import com.aspose.email.Attachment;

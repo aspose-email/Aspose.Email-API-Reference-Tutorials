@@ -280,9 +280,9 @@ A: Да, Aspose.Email платформенно‑независима и без 
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**Последнее обновление:** 2026-06-13  
+**Тестировано с:** Aspose.Email for Java 24.12  
+**Автор:** Aspose  
 
 ## Связанные руководства
 

@@ -233,9 +233,9 @@ A: 公式の Aspose Email フォーラムでコミュニティの助けを求め
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**最終更新日:** 2026-06-13  
+**テスト環境:** Aspose.Email for Java 25.4  
+**作者:** Aspose
 
 ```java
             System.out.println("Response time: " + 

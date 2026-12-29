@@ -313,9 +313,9 @@ A: 例は Aspose.Email 23.10 for Java で検証されています。
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Email 23.10 for Java  
-**Author:** Aspose
+**最終更新日:** 2026-06-23  
+**テスト環境:** Aspose.Email 23.10 for Java  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

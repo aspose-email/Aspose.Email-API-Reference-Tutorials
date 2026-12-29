@@ -140,9 +140,9 @@ A: लाइब्रेरी 10 GB से बड़े मेलबॉक्
 
 ---
 
-**Last updated:** 2026-09-27  
-**Tested with:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-09-27  
+**परीक्षित संस्करण:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**लेखक:** Aspose  
 
 ```java
 // Import Aspose.Email classes

@@ -214,9 +214,9 @@ Anda kini tahu **how to load email** menggunakan Aspose.Email untuk Java, mulai 
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**Terakhir Diperbarui:** 2026-06-03  
+**Diuji Dengan:** Aspose.Email for Java 24.12  
+**Penulis:** Aspose  
 
 **Resources**
 - **Documentation**: [Aspose Email Documentation](https://reference.aspose.com/email/java/)

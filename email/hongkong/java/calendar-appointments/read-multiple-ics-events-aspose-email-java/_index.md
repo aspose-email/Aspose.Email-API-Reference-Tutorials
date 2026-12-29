@@ -241,9 +241,9 @@ while (reader.nextEvent()) {
 
 ---
 
-**Last Updated:** 2026-10-07  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**最後更新：** 2026-10-07  
+**測試環境：** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**作者：** Aspose
 
 ## 相關教學
 

@@ -262,9 +262,9 @@ A: 透過設定 `Logger.setLevel(Level.INFO)` 並將輸出導向檔案或監控�
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**最後更新：** 2026-10-02  
+**測試環境：** Aspose.Email for Java 25.4  
+**作者：** Aspose
 
 ## 相關教學
 

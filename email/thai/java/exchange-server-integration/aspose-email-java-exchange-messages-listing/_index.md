@@ -263,9 +263,9 @@ A: เปิดการบันทึกในตัวของ Aspose.Email 
 
 ---
 
-**Last Updated:** 2026-10-02  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**อัปเดตล่าสุด:** 2026-10-02  
+**ทดสอบด้วย:** Aspose.Email for Java 25.4  
+**ผู้เขียน:** Aspose
 
 ## บทแนะนำที่เกี่ยวข้อง
 

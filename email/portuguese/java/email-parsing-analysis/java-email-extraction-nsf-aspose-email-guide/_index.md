@@ -252,9 +252,9 @@ Você agora tem um roteiro completo e pronto para produção para **how to extra
 
 ---  
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Email 25.4 for Java  
-**Author:** Aspose  
+**Última atualização:** 2026-06-13  
+**Testado com:** Aspose.Email 25.4 for Java  
+**Autor:** Aspose  
 
 ## Recursos
 - [Documentação](https://reference.aspose.com/email/java/)

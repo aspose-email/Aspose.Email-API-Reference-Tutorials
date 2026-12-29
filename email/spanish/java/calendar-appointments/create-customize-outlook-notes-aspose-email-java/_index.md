@@ -260,9 +260,9 @@ R: Envuelve las operaciones en bloques try‑catch y registra información detal
 
 ---
 
-**Last Updated:** 2026-07-27  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Última actualización:** 2026-07-27  
+**Probado con:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

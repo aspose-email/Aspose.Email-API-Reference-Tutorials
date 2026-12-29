@@ -286,9 +286,9 @@ A: 임시 라이선스로 평가 제한을 해제할 수 있지만, 프로덕션
 
 ---
 
-**Last Updated:** 2026-09-12  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-12  
+**테스트 환경:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

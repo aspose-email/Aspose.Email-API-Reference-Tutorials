@@ -148,9 +148,9 @@ A: Java 8 oder höher; die Bibliothek ist vollständig kompatibel mit Java 1
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.Email for Java 24.11  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-06-28  
+**Getestet mit:** Aspose.Email for Java 24.11  
+**Autor:** Aspose
 
 ## Verwandte Tutorials
 

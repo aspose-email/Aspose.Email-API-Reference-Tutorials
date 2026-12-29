@@ -228,9 +228,9 @@ for (Attachment attachment : eml.getAttachments()) {
 
 ---
 
-**Last Updated:** 2026-09-07  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**最后更新：** 2026-09-07  
+**测试环境：** Aspose.Email for Java 25.4 (JDK 16 classifier)  
+**作者：** Aspose
 
 ## 相关教程
 

@@ -176,6 +176,6 @@ Experimentujte se vzorkem a sledujte, jak vaše schopnosti v manipulaci s e‑ma
 - [Fórum podpory Aspose](https://forum.aspose.com/c/email/10)
 
 ---
-**Last Updated:** 2026-03-07  
-**Tested With:** Aspose.Email 25.4 (JDK 16)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-03-07  
+**Testováno s:** Aspose.Email 25.4 (JDK 16)  
+**Autor:** Aspose

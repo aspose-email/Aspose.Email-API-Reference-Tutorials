@@ -267,9 +267,9 @@ Al seguir esta guía ahora tienes una base sólida para **asp email exchange int
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**Última actualización:** 2026-07-03  
+**Probado con:** Aspose.Email for Java 24.9  
+**Autor:** Aspose
 
 ## Tutoriales relacionados
 

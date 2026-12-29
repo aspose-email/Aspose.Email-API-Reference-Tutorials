@@ -241,9 +241,9 @@ Az alkalmazásod reszponzív maradása nagy postafiókok kezelésekor:
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.Email for Java 23.10  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-07-08  
+**Tesztelve:** Aspose.Email for Java 23.10  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

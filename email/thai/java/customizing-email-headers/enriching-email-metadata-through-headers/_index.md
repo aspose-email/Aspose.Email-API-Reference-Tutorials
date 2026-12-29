@@ -114,6 +114,6 @@ A: สำรวจเอกสารอย่างเป็นทางกา�
 
 ---
 
-**Last Updated:** 2026-04-02  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-04-02  
+**ทดสอบด้วย:** Aspose.Email for Java 24.12  
+**ผู้เขียน:** Aspose  

@@ -160,9 +160,9 @@ A: 파일 경로 목록을 반복하면서 각 메시지를 로드하고 수정�
 
 ---
 
-**Last Updated:** 2026-09-22  
-**Tested with:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-22  
+**테스트 환경:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

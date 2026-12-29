@@ -277,9 +277,9 @@ Bạn đã học cách **export Outlook calendar PST** bằng cách tạo các �
 
 ---
 
-**Last updated:** 2026-09-17  
-**Tested with:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-09-17  
+**Kiểm tra với:** Aspose.Email for Java 25.4 (JDK 16)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

@@ -129,9 +129,9 @@ A: Да — библиотека включает API для подписи и �
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose
+**Последнее обновление:** 2026-05-18  
+**Тестировано с:** Aspose.Email for Java 24.12  
+**Автор:** Aspose
 
 ```java
 import com.aspose.email.Attachment;

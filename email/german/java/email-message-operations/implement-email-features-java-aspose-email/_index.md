@@ -186,9 +186,9 @@ A: Überprüfen Sie die Firewall‑Regeln, stellen Sie die Erreichbarkeit des SM
 
 ---
 
-**Last Updated:** 2026-06-18  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-06-18  
+**Getestet mit:** Aspose.Email for Java 25.4  
+**Autor:** Aspose  
 
 ## Ressourcen
 - [Dokumentation](https://reference.aspose.com/email/java/)

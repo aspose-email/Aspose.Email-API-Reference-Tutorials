@@ -292,9 +292,9 @@ A: 使用 Unicode 格式（`FileFormatVersion.Unicode`）时，PST 文件可增�
 
 ---
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose  
+**最后更新：** 2026-08-01  
+**测试环境：** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**作者：** Aspose  
 
 ## 相关教程
 

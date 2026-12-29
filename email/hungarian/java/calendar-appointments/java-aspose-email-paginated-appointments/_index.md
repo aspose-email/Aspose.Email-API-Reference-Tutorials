@@ -266,9 +266,9 @@ A: Igen, a `Appointment` objektumok teljes időzóna információval jelenítik 
 
 ---
 
-**Last Updated:** 2026-08-16  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-08-16  
+**Tesztelve:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Szerző:** Aspose
 
 ```xml
 <dependency>

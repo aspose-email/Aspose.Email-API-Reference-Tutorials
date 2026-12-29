@@ -251,9 +251,9 @@ A: Aspose.Email for Java รองรับ JDK 8 ถึง JDK 21; แน�
 
 ---
 
-**Last Updated:** 2026-05-28  
-**Tested With:** Aspose.Email for Java v25.4  
-**Author:** Aspose  
+**อัปเดตล่าสุด:** 2026-05-28  
+**ทดสอบด้วย:** Aspose.Email for Java v25.4  
+**ผู้เขียน:** Aspose  
 
 ## Resources
 - **Documentation**: [Aspose Email Java Documentation](https://reference.aspose.com/email/java/)

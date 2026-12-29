@@ -167,9 +167,9 @@ A: Yes—enable logging by calling `client.setLogEnabled(true)`; the library wil
 **Q: Does Aspose.Email support sending attachments larger than 25 MB?**  
 A: The library imposes no inherent size limit; you must respect the maximum message size of your SMTP provider, which is typically 25 MB for most services.
 
-**Last Updated:** 2026-08-27  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-08-27  
+**Testad med:** Aspose.Email for Java 24.12  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 

@@ -254,9 +254,9 @@ A8: 当然。遍历文件，应用上面展示的转换步骤，并保存每个�
 
 ---
 
-**Last Updated:** 最后更新：2026-11-03  
-**Tested With:** 已测试：Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** 作者：Aspose  
+**最后更新：** 最后更新：2026-11-03  
+**测试环境：** 已测试：Aspose.Email for Java 25.4 (JDK 16)  
+**作者：** 作者：Aspose  
 
 ## Related Tutorials
 

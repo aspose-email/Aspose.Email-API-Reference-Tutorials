@@ -222,9 +222,9 @@ A5: Absolut — när du batch‑processar och frigör resurser snabbt kan biblio
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Email för Java 25.4 (jdk16 classifier)  
-**Author:** Aspose  
+**Senast uppdaterad:** 2026-05-23  
+**Testad med:** Aspose.Email för Java 25.4 (jdk16 classifier)  
+**Författare:** Aspose  
 
 ## Relaterade handledningar
 - [Automate Outlook MSG Creation in Java with Aspose.Email: A Complete Guide](/email/java/mapi-operations/automate-outlook-msg-creation-aspose-email-java/)

@@ -250,9 +250,9 @@ A8: もちろんです。ファイルをループし、上記の変換手順を�
 
 ---
 
-**Last Updated:** 2026-11-03  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose  
+**最終更新日:** 2026-11-03  
+**テスト環境:** Aspose.Email for Java 25.4 (JDK 16)  
+**作者:** Aspose  
 
 ## 関連チュートリアル
 

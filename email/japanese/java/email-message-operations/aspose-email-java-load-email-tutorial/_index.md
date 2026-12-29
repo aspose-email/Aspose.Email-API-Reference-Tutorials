@@ -215,9 +215,9 @@ Aspose.Email for Java を使用して **メールの読み込み** 方法を、�
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**最終更新日:** 2026-06-03  
+**テスト環境:** Aspose.Email for Java 24.12  
+**作者:** Aspose  
 
 **Resources**
 - **Documentation**: [Aspose Email Documentation](https://reference.aspose.com/email/java/)

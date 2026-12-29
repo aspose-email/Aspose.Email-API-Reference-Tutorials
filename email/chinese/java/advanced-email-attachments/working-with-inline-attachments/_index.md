@@ -131,9 +131,9 @@ A: 是的，它可与任何 SMTP、IMAP 或 POP3 服务器配合使用。只需�
 
 ---
 
-**Last Updated:** 2026-10-23  
-**Tested With:** Aspose.Email for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**最后更新：** 2026-10-23  
+**测试环境：** Aspose.Email for Java 24.12 (latest at time of writing)  
+**作者：** Aspose  
 
 ```java
 // Import necessary classes

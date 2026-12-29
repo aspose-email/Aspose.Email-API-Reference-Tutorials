@@ -238,9 +238,9 @@ A: Absolutamente. Empacote o código em um JAR, configure um job cron e assegure
 
 Aproveite o poder do Aspose.Email para Java e revolucione a forma como você lida com anexos de e‑mail!
 
-**Last Updated:** 2026-09-02  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Última atualização:** 2026-09-02  
+**Testado com:** Aspose.Email for Java 25.4 (JDK 16)  
+**Autor:** Aspose
 
 ## Tutoriais relacionados
 

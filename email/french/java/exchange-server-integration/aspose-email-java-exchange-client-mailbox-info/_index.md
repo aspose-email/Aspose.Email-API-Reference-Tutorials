@@ -272,9 +272,9 @@ R : Consultez la page [licence temporaire](https://purchase.aspose.com/tempora
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested with:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-09-27  
+**Testé avec :** Aspose.Email for Java 25.4  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

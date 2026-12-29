@@ -251,9 +251,9 @@ A: 자격 증명을 다시 확인하고 계정이 잠겨 있지 않은지 확인
 
 ---
 
-**Last Updated:** 2026-09-17  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
-**Author:** Aspose
+**마지막 업데이트:** 2026-09-17  
+**테스트 환경:** Aspose.Email for Java 25.4 (JDK 16 classifier)  
+**작성자:** Aspose
 
 ```xml
     <dependency>

@@ -275,9 +275,9 @@ Nyní máte kompletní, připravený workflow pro **send HTML email java**, při
 
 ---
 
-**Last Updated:** 2026-07-22  
-**Tested With:** Aspose.Email 25.4 (JDK 16)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-07-22  
+**Testováno s:** Aspose.Email 25.4 (JDK 16)  
+**Autor:** Aspose
 
 ## Související tutoriály
 

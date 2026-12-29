@@ -231,9 +231,9 @@ for (String item : items) {
 
 ---
 
-**Last Updated:** 2026-07-08  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**마지막 업데이트:** 2026-07-08  
+**테스트 환경:** Aspose.Email for Java 24.9  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

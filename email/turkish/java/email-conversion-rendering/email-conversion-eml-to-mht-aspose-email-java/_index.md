@@ -212,9 +212,9 @@ C: Aspose.Email sürümünüzün 25.4 veya daha yeni olduğundan emin olun; eski
 
 ---
 
-**Last Updated:** 2026-05-23  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**Son Güncelleme:** 2026-05-23  
+**Test Edilen Versiyon:** Aspose.Email for Java 25.4  
+**Yazar:** Aspose
 
 ```java
 MhtSaveOptions opt = SaveOptions.getDefaultMhtml();

@@ -190,6 +190,6 @@ Wir hoffen, dieses Tutorial hilft Ihnen, die Leistungsfähigkeit von Aspose.Emai
 
 ---
 
-**Last Updated:** 2026-03-23  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16)  
-**Author:** Aspose
+**Zuletzt aktualisiert:** 2026-03-23  
+**Getestet mit:** Aspose.Email for Java 25.4 (jdk16)  
+**Autor:** Aspose

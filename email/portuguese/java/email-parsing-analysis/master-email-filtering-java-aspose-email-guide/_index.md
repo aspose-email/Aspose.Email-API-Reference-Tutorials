@@ -341,9 +341,9 @@ A: Uma licença temporária remove a marca d'água de avaliação e os limites; 
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**Última atualização:** 2026-06-23  
+**Testado com:** Aspose.Email for Java 24.9  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

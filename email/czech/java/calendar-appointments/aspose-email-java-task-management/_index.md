@@ -280,9 +280,9 @@ Využijte sílu Aspose.Email pro Java a zjednodušte dnes správu úkolů v Exch
 
 ---
 
-**Last Updated:** 2026-09-12  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-09-12  
+**Testováno s:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Autor:** Aspose
 
 ## Související tutoriály
 

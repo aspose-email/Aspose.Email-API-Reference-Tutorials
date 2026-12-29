@@ -268,9 +268,9 @@ A: Bezoek de [temporary license](https://purchase.aspose.com/temporary-license/)
 - **Gratis proefversie:** Probeer Aspose.Email met een gratis proefversie op [Aspose Free Trials](https://releases.aspose.com/email/java/).  
 - **Ondersteuning:** Neem contact op via het officiële Aspose‑ondersteuningsportaal voor persoonlijke hulp.
 
-**Last Updated:** 2026-09-27  
-**Tested with:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**Laatst bijgewerkt:** 2026-09-27  
+**Getest met:** Aspose.Email for Java 25.4  
+**Auteur:** Aspose
 
 ## Gerelateerde tutorials
 

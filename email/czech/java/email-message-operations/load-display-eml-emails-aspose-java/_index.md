@@ -249,9 +249,9 @@ Nyní jste se naučili, jak **read eml file**, načíst jej do objektu `MailMess
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**Poslední aktualizace:** 2026-06-03  
+**Testováno s:** Aspose.Email for Java 25.4  
+**Autor:** Aspose
 
 ## Související tutoriály
 

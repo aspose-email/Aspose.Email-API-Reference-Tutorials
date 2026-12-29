@@ -267,9 +267,9 @@ En suivant ce guide, vous disposez désormais d’une base solide pour **asp ema
 
 ---
 
-**Last Updated:** 2026-07-03  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**Dernière mise à jour :** 2026-07-03  
+**Testé avec :** Aspose.Email for Java 24.9  
+**Auteur :** Aspose
 
 ## Tutoriels associés
 

@@ -262,7 +262,7 @@ R: Sì, gli oggetti `Appointment` espongono gli orari di inizio e fine con infor
 
 ---
 
-**Last Updated:** 2026-08-16  
+**Ultimo aggiornamento:** 2026-08-16  
 **Testato con:** Aspose.Email for Java 25.4 (jdk16 classifier)  
 **Autore:** Aspose
 

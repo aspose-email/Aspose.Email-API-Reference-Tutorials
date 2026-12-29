@@ -249,9 +249,9 @@ Você aprendeu agora como **read eml file**, carregá‑lo em um objeto `MailMes
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**Última atualização:** 2026-06-03  
+**Testado com:** Aspose.Email for Java 25.4  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

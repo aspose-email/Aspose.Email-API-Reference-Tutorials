@@ -205,9 +205,9 @@ A: Χρησιμοποιήστε τις ρυθμίσεις SMTP που παρέχ
 
 ---
 
-**Last Updated:** 2026-10-07  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose
+**Τελευταία Ενημέρωση:** 2026-10-07  
+**Δοκιμάστηκε με:** Aspose.Email for Java 24.12  
+**Συγγραφέας:** Aspose
 
 ## Σχετικά Μαθήματα
 

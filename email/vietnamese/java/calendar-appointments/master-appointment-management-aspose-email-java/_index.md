@@ -243,9 +243,9 @@ A: Chắc chắn – nó được thiết kế cho môi trường doanh nghiệp
 
 ---
 
-**Last Updated:** 2026-08-01  
-**Tested With:** Aspose.Email 25.4 for Java (JDK 16)  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-08-01  
+**Kiểm tra với:** Aspose.Email 25.4 for Java (JDK 16)  
+**Tác giả:** Aspose
 
 ## Hướng dẫn liên quan
 

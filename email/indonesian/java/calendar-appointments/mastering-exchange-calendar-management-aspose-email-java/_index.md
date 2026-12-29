@@ -280,9 +280,9 @@ Anda kini memiliki contoh lengkap end‑to‑end tentang cara **create calendar 
 
 ---
 
-**Last Updated:** 2026-10-07  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-10-07  
+**Diuji Dengan:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

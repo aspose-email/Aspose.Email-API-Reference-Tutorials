@@ -258,9 +258,9 @@ Prozkoumejte, implementujte a transformujte své zpracování e‑mailů s Aspos
 
 ---
 
-**Last Updated:** 2026-09-22  
-**Tested With:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose  
+**Poslední aktualizace:** 2026-09-22  
+**Testováno s:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**Autor:** Aspose  
 
 ## Související tutoriály
 

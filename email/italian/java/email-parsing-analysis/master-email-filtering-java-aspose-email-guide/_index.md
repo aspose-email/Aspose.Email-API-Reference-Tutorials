@@ -343,9 +343,9 @@ A: Una licenza temporanea rimuove il watermark di valutazione e i limiti; una li
 
 ---
 
-**Last Updated:** 2026-06-23  
-**Tested With:** Aspose.Email for Java 24.9  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-06-23  
+**Testato con:** Aspose.Email for Java 24.9  
+**Autore:** Aspose
 
 ## Tutorial correlati
 

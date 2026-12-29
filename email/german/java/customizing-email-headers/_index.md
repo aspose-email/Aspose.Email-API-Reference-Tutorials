@@ -109,6 +109,6 @@ A: Technisch gibt es keine, aber halten Sie die Gesamtabmessungen vernünftig (u
 
 ---
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**Zuletzt aktualisiert:** 2026-03-31  
+**Getestet mit:** Aspose.Email for Java 24.12  
+**Autor:** Aspose  

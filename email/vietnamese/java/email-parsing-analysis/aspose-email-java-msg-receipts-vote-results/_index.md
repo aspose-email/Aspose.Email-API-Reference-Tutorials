@@ -234,9 +234,9 @@ A: Liên hệ qua Aspose Email Forum chính thức để nhận trợ giúp cộ
 
 ---
 
-**Last Updated:** 2026-06-13  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**Cập nhật lần cuối:** 2026-06-13  
+**Kiểm tra với:** Aspose.Email for Java 25.4  
+**Tác giả:** Aspose
 
 ```java
             System.out.println("Response time: " + 

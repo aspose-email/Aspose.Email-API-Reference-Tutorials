@@ -151,6 +151,6 @@ public class EmailSender {
 
 ---
 
-**Last Updated:** 2026-03-31  
-**Tested With:** Aspose.Email for Java 24.11 (latest)  
-**Author:** Aspose  
+**अंतिम अपडेट:** 2026-03-31  
+**परीक्षित संस्करण:** Aspose.Email for Java 24.11 (latest)  
+**लेखक:** Aspose  

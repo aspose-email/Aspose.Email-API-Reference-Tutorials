@@ -144,9 +144,9 @@ A: Aspose.Email trasmette i messaggi in streaming, quindi è possibile scaricare
 **Q: Quale versione di Java è richiesta?**  
 A: Java 8 o successiva; la libreria è pienamente compatibile con Java 11, 17 e le versioni LTS più recenti.
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.Email for Java 24.11  
-**Author:** Aspose
+**Ultimo aggiornamento:** 2026-06-28  
+**Testato con:** Aspose.Email for Java 24.11  
+**Autore:** Aspose
 
 ## Tutorial correlati
 - [Connettiti a Exchange Server usando Aspose.Email per Java: Guida completa](/email/java/exchange-server-integration/connect-exchange-server-aspose-email-java/)

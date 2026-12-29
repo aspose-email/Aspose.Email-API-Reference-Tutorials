@@ -105,6 +105,6 @@ A: The API copies each attachment stream into the target format’s attachment c
 
 ---
 
-**Last Updated:** 2026-04-11  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**마지막 업데이트:** 2026-04-11  
+**테스트 환경:** Aspose.Email for Java 24.12  
+**작성자:** Aspose  

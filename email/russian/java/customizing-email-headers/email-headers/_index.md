@@ -105,6 +105,6 @@ String sender = message.getHeaders().get("From");
 
 ---
 
-**Last Updated:** 2026-04-02  
-**Tested With:** Aspose.Email for Java 24.11 (2024‑2026)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-04-02  
+**Тестировано с:** Aspose.Email for Java 24.11 (2024‑2026)  
+**Автор:** Aspose  

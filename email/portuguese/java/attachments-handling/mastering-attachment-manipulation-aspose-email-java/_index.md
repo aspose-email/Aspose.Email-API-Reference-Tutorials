@@ -276,9 +276,9 @@ Para aprofundar seu entendimento, tente anexar diferentes formatos de e‑mail e
 
 ---
 
-**Last Updated:** 2026-09-07  
-**Tested With:** Aspose.Email for Java 25.4 (JDK 16)  
-**Author:** Aspose
+**Última atualização:** 2026-09-07  
+**Testado com:** Aspose.Email for Java 25.4 (JDK 16)  
+**Autor:** Aspose
 
 ## Tutoriais Relacionados
 

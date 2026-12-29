@@ -133,9 +133,9 @@ Al aprovechar Aspose.Email para Java, puedes gestionar eficientemente las preocu
 
 ---
 
-**Last Updated:** 2026-10-23  
-**Tested With:** Aspose.Email for Java 24.12  
-**Author:** Aspose  
+**Última actualización:** 2026-10-23  
+**Probado con:** Aspose.Email for Java 24.12  
+**Autor:** Aspose  
 
 ## Tutoriales relacionados
 

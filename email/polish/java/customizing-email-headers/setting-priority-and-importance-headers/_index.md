@@ -143,9 +143,9 @@ O: Użyj `mailMessage.getAttachments().add(new Attachment("filePath"))`. Bibliot
 
 ---
 
-**Last Updated:** 2026-05-18  
-**Tested With:** Aspose.Email for Java 24.11  
-**Author:** Aspose
+**Ostatnia aktualizacja:** 2026-05-18  
+**Testowano z:** Aspose.Email for Java 24.11  
+**Autor:** Aspose
 
 ## Powiązane samouczki
 

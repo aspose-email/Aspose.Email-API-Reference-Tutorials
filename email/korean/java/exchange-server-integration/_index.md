@@ -256,9 +256,9 @@ A: Java 8 이상; 라이브러리는 Java 11, 17 및 최신 LTS 릴리스와
 
 ---
 
-**Last Updated:** 2026-06-28  
-**Tested With:** Aspose.Email for Java 24.11  
-**Author:** Aspose
+**마지막 업데이트:** 2026-06-28  
+**테스트 환경:** Aspose.Email for Java 24.11  
+**작성자:** Aspose
 
 ## 관련 튜토리얼
 

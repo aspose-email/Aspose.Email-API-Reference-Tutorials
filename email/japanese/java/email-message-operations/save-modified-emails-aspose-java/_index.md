@@ -160,9 +160,9 @@ A: ファイルパスのリストをループし、各メッセージをロー�
 
 ---
 
-**Last Updated:** 2026-09-22  
-**Tested with:** Aspose.Email for Java 25.4 (jdk16 classifier)  
-**Author:** Aspose
+**最終更新日:** 2026-09-22  
+**テスト環境:** Aspose.Email for Java 25.4 (jdk16 classifier)  
+**作者:** Aspose
 
 ## 関連チュートリアル
 

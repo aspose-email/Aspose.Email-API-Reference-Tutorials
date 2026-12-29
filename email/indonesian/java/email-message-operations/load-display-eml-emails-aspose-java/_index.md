@@ -247,9 +247,9 @@ Anda kini telah mempelajari cara **membaca file eml**, memuatnya ke dalam objek 
 
 ---
 
-**Last Updated:** 2026-06-03  
-**Tested With:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**Terakhir Diperbarui:** 2026-06-03  
+**Diuji Dengan:** Aspose.Email for Java 25.4  
+**Penulis:** Aspose
 
 ## Tutorial Terkait
 

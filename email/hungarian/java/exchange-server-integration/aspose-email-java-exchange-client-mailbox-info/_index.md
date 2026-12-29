@@ -270,9 +270,9 @@ A: Látogassa meg a [temporary license](https://purchase.aspose.com/temporary-li
 
 ---
 
-**Last Updated:** 2026-09-27  
-**Tested with:** Aspose.Email for Java 25.4  
-**Author:** Aspose
+**Utoljára frissítve:** 2026-09-27  
+**Tesztelve:** Aspose.Email for Java 25.4  
+**Szerző:** Aspose
 
 ## Kapcsolódó oktatóanyagok
 

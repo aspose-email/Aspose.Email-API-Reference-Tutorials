@@ -307,7 +307,7 @@ A: Projděte kolekci zpráv a pro každou `MapiMessage` zavolejte `FollowUpManag
 
 ---
 
-**Last Updated:** 2026-07-27  
+**Poslední aktualizace:** 2026-07-27  
 **Testováno s:** Aspose.Email for Java 25.4 (JDK 16)  
 **Autor:** Aspose  
 

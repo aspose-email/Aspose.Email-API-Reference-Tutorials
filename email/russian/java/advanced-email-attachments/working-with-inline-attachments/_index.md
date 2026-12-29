@@ -134,9 +134,9 @@ A: Да, он работает с любым сервером SMTP, IMAP или 
 
 ---
 
-**Last Updated:** 2026-10-23  
-**Tested With:** Aspose.Email for Java 24.12 (latest at time of writing)  
-**Author:** Aspose  
+**Последнее обновление:** 2026-10-23  
+**Тестировано с:** Aspose.Email for Java 24.12 (latest at time of writing)  
+**Автор:** Aspose  
 
 ```java
 // Import necessary classes

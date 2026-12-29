@@ -129,6 +129,6 @@ A: Hoàn toàn. Nó cung cấp một API toàn diện để tạo, gửi, nhận
 
 ---
 
-**Last Updated:** 2026-04-05  
-**Tested With:** Aspose.Email for Java 24.11 (latest at time of writing)  
-**Author:** Aspose  
+**Cập nhật lần cuối:** 2026-04-05  
+**Kiểm tra với:** Aspose.Email for Java 24.11 (latest at time of writing)  
+**Tác giả:** Aspose  

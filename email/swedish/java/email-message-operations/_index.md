@@ -159,7 +159,7 @@ Learn how to efficiently load and process EML files using Aspose.Email for Java.
 
 **Senast uppdaterad:** 2026-05-23  
 **Testad med:** Aspose.Email for Java 24.12 (latest stable)  
-**Author:** Aspose
+**Författare:** Aspose
 
 ## Relaterade handledningar
 
