@@ -1,24 +1,25 @@
 ---
-date: 2026-10-23
-description: Découvrez comment gérer la limite de taille des pièces jointes d'email,
-  créer des pièces jointes d'email en Java et télécharger des pièces jointes d'email
-  en Java à l'aide d'Aspose.Email for Java.
-keywords:
-- email attachment size limit
-- zip multiple attachments
-- create email attachment java
-lastmod: 2026-10-23
-linktitle: Gestion de la limite de taille des pièces jointes d'email avec Aspose.Email
-og_description: Découvrez comment gérer la limite de taille des pièces jointes d'email
-  avec Aspose.Email for Java — créer, envoyer et télécharger des pièces jointes volumineuses
+date: 2026-12-28
+description: Apprenez comment envoyer de grandes email attachments avec Aspose.Email
+  pour Java, gérer les size limits, compresser les files et télécharger les attachments
   efficacement.
+images:
+- /java/advanced-email-attachments/managing-large-attachments/og-image.png
+keywords:
+- send large email attachments
+- email attachment size limit
+- compress email attachments
+lastmod: 2026-12-28
+linktitle: Gestion des size limits des email attachments avec Aspose.Email
+og_description: Envoyez de grandes email attachments avec Aspose.Email pour Java—gérez
+  les attachment size limits, stream les files, compressez les data, et téléchargez
+  les attachments sans memory issues.
 og_image_alt: Guide showing how to handle large email attachments with Aspose.Email
   in Java
-og_title: Gestion de la limite de taille des pièces jointes d'email avec Aspose.Email
-  for Java
+og_title: Comment envoyer de grandes email attachments avec Aspose.Email
 schemas:
 - author: Aspose
-  dateModified: '2026-10-23'
+  dateModified: '2026-12-28'
   description: Learn how to handle email attachment size limit, create email attachment
     java, and download email attachment java using Aspose.Email for Java.
   headline: Email attachment size limit management with Aspose.Email
@@ -45,99 +46,84 @@ tags:
 - email attachment size limit
 - Aspose.Email
 - Java email handling
-title: Gestion de la limite de taille des pièces jointes d'email avec Aspose.Email
+title: Comment envoyer de grandes email attachments avec Aspose.Email
 url: /fr/java/advanced-email-attachments/managing-large-attachments/
 weight: 11
 ---
 
-# Gestion de la limite de taille des pièces jointes d'email avec Aspose.Email
+# Comment envoyer de grandes pièces jointes d'email avec Aspose.Email
 
-Gérer la **limite de taille des pièces jointes d'email** peut être délicat, surtout lorsque vous devez envoyer ou recevoir de gros fichiers dans des applications Java. Dans ce tutoriel, nous parcourrons la création, l'envoi et le téléchargement de grosses pièces jointes d'email avec Aspose.Email pour Java, tout en maintenant la taille des pièces jointes sous contrôle. À la fin, vous saurez comment créer des objets **create email attachment java**, diffuser efficacement de gros fichiers, et **download email attachment java** sans épuiser la mémoire.
+Dans ce tutoriel, vous apprendrez comment **envoyer de grandes pièces jointes d'email** en utilisant Aspose.Email pour Java tout en respectant les limites de taille habituelles des pièces jointes. Vous verrez comment créer des objets de pièce jointe, diffuser des fichiers volumineux sans épuiser la mémoire, et télécharger les pièces jointes reçues en toute sécurité. À la fin, vous serez capable de gérer des fichiers jusqu'à **2 Go**, de les compresser **jusqu'à 70 %**, et de garder vos applications réactives.
 
 ## Réponses rapides
-- **Quelle est la limite de taille des pièces jointes d'email ?** La plupart des serveurs de messagerie limitent les pièces jointes entre 10 Mo et 25 Mo, bien que les services premium autorisent jusqu'à 50 Mo.  
-- **Aspose.Email peut‑il gérer de gros fichiers ?** Oui – il diffuse les données, vous ne chargez jamais le fichier entier en RAM.  
-- **Ai‑je besoin d’une licence ?** Un essai gratuit suffit pour les tests ; une licence commerciale est requise pour une utilisation en production.  
+- **Quelle est la limite de taille typique d'une pièce jointe d'email ?** La plupart des serveurs de messagerie acceptent 10 Mo – 25 Mo ; les services premium peuvent autoriser jusqu'à 50 Mo.  
+- **Aspose.Email peut‑il diffuser des fichiers plus grands que la limite ?** Oui – il diffuse les données, ainsi vous ne chargez jamais le fichier complet en RAM.  
+- **Ai‑je besoin d’une licence pour la production ?** Un essai gratuit suffit pour les tests ; une licence commerciale est requise pour les déploiements en production.  
 - **Quelle version de Java est requise ?** Java 8 ou supérieure.  
-- **Une configuration SMTP est‑elle nécessaire ?** Absolument – vous devez fournir l'hôte, le nom d'utilisateur et le mot de passe.
+- **La configuration SMTP est‑elle obligatoire ?** Oui – vous devez fournir l'hôte, le nom d'utilisateur et le mot de passe du serveur SMTP.
 
-## Qu'est-ce qu'une limite de taille de pièce jointe d'email ?
-La limite de taille des pièces jointes d'email est la taille maximale de fichier qu'un serveur de messagerie acceptera ou délivrera. La plupart des fournisseurs appliquent des limites allant de 10 Mo à 25 Mo, les services premium atteignant 50 Mo ou plus. Dépasser ce seuil entraîne des échecs de livraison, des rebonds, ou vous oblige à recourir à des méthodes de transfert alternatives telles que des liens de stockage cloud. Connaître la limite vous permet de concevoir des stratégies de secours et de garder vos messages conformes.
+## Quelle est la limite de taille d'une pièce jointe d'email ?
 
-## Pourquoi gérer les grosses pièces jointes avec Aspose.Email ?
-Aspose.Email diffuse les données des pièces jointes, évitant les erreurs OutOfMemory même pour des fichiers allant jusqu'à **2 Go**. Il offre également une compression intégrée qui peut réduire les documents typiques de **jusqu'à 70 %**, et fonctionne de la même manière sous Windows, Linux et macOS. L'API vous permet de créer, envoyer et télécharger des pièces jointes avec quelques lignes de code Java, réduisant considérablement le temps de développement.
+La limite de taille d'une pièce jointe d'email est la taille maximale de fichier qu'un serveur de messagerie accepte ou délivre. La plupart des fournisseurs appliquent des limites allant de 10 Mo à 25 Mo, les services premium pouvant atteindre 50 Mo ou plus. Dépasser ce seuil entraîne des échecs de livraison ou des rebonds, vous obligeant à utiliser des alternatives comme des liens de stockage cloud.
+
+## Pourquoi gérer de grandes pièces jointes avec Aspose.Email ?
+
+Aspose.Email diffuse les données des pièces jointes, évitant le **OutOfMemoryError** même pour des fichiers jusqu'à **2 Go**. Il offre également une compression intégrée pouvant réduire les documents typiques **jusqu'à 70 %**, et fonctionne sous Windows, Linux et macOS sans dépendances spécifiques à la plateforme. L'API vous permet de créer, envoyer et télécharger des pièces jointes avec seulement quelques instructions Java, réduisant considérablement le temps de développement.
 
 ## Prérequis
-
 - [Aspose.Email for Java](https://releases.aspose.com/email/java/) – téléchargez et ajoutez le JAR à votre projet.  
 - Environnement de développement Java 8+.  
 - Accès à un serveur SMTP pour l'envoi d'emails.
 
-## Étape 1 : créer un email avec une grosse pièce jointe (create email attachment java)
+## Comment envoyer de grandes pièces jointes d'email avec Aspose.Email
 
-`MailMessage` est l'objet de niveau supérieur qui représente un message email, incluant son sujet, son corps et ses pièces jointes.  
-`Attachment` représente un fichier unique attaché à un `MailMessage`. Les deux classes sont légères et supportent le streaming.
+Pour envoyer une grande pièce jointe, ouvrez le fichier en tant qu'`InputStream`, créez une `Attachment` à partir de ce flux, ajoutez‑la à un `MailMessage`, puis invoquez `SmtpClient.send`. Comme Aspose.Email diffuse les données pendant la transaction SMTP, le fichier complet ne réside jamais en mémoire, vous permettant de transmettre des fichiers de plusieurs centaines de mégaoctets sans épuiser la RAM.
 
-La classe `MailMessage` est le conteneur d'Aspose.Email pour toutes les parties du message, tandis que la classe `Attachment` contient les données binaires et les métadonnées de chaque fichier que vous attachez.
+`MailMessage` est l'objet de haut niveau d'Aspose.Email qui représente un email complet, incluant l'objet, le corps et les pièces jointes.  
+`Attachment` est la classe qui contient les données binaires et les métadonnées de chaque fichier que vous joignez.  
+`SmtpClient` gère le protocole SMTP de bas niveau, l'authentification, la négociation TLS et la transmission du message.
 
-Tout d'abord, nous allons créer un `MailMessage` et y attacher un gros PDF. Le code (affiché dans la source originale) crée un `MailMessage`, charge le PDF via un `InputStream`, et ajoute l'`Attachment` à la collection `Attachments` du message. Cette approche garantit que le fichier n'est jamais entièrement chargé en mémoire.
+## Comment recevoir et télécharger de grandes pièces jointes d'email avec Aspose.Email
 
-> **Astuce :** Si le fichier dépasse les limites habituelles, envisagez de le compresser d'abord ou de le diviser en parties plus petites en utilisant les méthodes de `AttachmentCollection`.
+Pour récupérer de grandes pièces jointes, récupérez le `MailMessage` entrant et parcourez sa collection `Attachments`, en écrivant chaque pièce dans un `OutputStream` tel qu'un flux de fichier. En diffusant chaque pièce jointe directement sur le disque, la bibliothèque évite de charger le fichier complet en mémoire, permettant un traitement sûr de fichiers très volumineux sans provoquer d'OutOfMemoryError.
 
-## Comment envoyer une grosse pièce jointe d'email avec Aspose.Email
-
-Aspose.Email diffuse la pièce jointe pendant la transaction SMTP, de sorte que le fichier complet ne réside jamais en mémoire. Chargez votre gros fichier dans un `InputStream`, attachez‑le à un `MailMessage`, et appelez `SmtpClient.send`. La classe `SmtpClient` gère le protocole SMTP de bas niveau, l'authentification et la négociation TLS.
-
-`SmtpClient` est le composant qui se connecte à un serveur SMTP, s'authentifie et transmet le message encodé en MIME. Il prend en charge TLS, OAuth et les ports personnalisés.
-
-Remplacez l'hôte SMTP, le nom d'utilisateur et le mot de passe par vos propres identifiants. L'API gère automatiquement l'encodage MIME et le streaming, vous permettant d'envoyer des fichiers de plusieurs centaines de mégaoctets sans atteindre les limites de mémoire.
-
-## Étape 3 : recevoir et télécharger la pièce jointe (download email attachment java)
-
-Lorsque le destinataire reçoit le message, vous pouvez avoir besoin d'extraire le gros fichier. La classe `MailMessage` fournit une collection `Attachments` que vous pouvez parcourir. Pour chaque `Attachment`, vous pouvez appeler `save` avec un `OutputStream` afin d'écrire le fichier directement sur le disque, évitant ainsi le tamponnage complet en mémoire.
-
-Les objets `Attachment` exposent des propriétés telles que `getName()` et `getContentId()` qui vous permettent d'identifier le fichier correct lorsqu'il y a plusieurs pièces jointes.
-
-La boucle vérifie le nom de chaque pièce jointe, garantissant que vous ne téléchargez que le fichier prévu. Cette approche fonctionne même lorsque l'email contient plusieurs pièces jointes.
+`Attachment` représente un fichier unique attaché à un email, contenant ses données binaires et ses métadonnées associées.  
+Les objets `Attachment` exposent des propriétés telles que `getName()` et `getContentId()` qui vous permettent d'identifier le bon fichier lorsque plusieurs pièces jointes sont présentes. Utilisez `attachment.save(outputStream)` pour écrire le fichier sur le disque de manière efficace.
 
 ## Problèmes courants et solutions
 
 | Problème | Cause | Solution |
 |----------|-------|----------|
-| **La pièce jointe dépasse la limite du serveur** | Fichier plus grand que la taille autorisée | Compresser le fichier ou le diviser en utilisant `AttachmentCollection` |
-| **OutOfMemoryError** | Fichier entier chargé en mémoire | Utiliser les API de streaming (`Attachment(String name, InputStream stream)`) |
-| **Échec d'authentification** | Identifiants SMTP incorrects | Vérifier l'hôte, le nom d'utilisateur, le mot de passe, et activer TLS si nécessaire |
-| **Pièce jointe non téléchargée** | Incohérence de nom | Utiliser `attachment.getContentId()` ou vérifier le type MIME |
+| **La pièce jointe dépasse la limite du serveur** | Fichier plus grand que la taille autorisée | Compressez le fichier ou divisez‑le en utilisant `AttachmentCollection` |
+| **OutOfMemoryError** | Fichier entier chargé en mémoire | Utilisez les constructeurs de diffusion `new Attachment(String name, InputStream stream)` |
+| **Échec d'authentification** | Identifiants SMTP incorrects | Vérifiez l'hôte, le nom d'utilisateur, le mot de passe, et activez TLS si nécessaire |
+| **La pièce jointe n'est pas téléchargée** | Incohérence de nom | Utilisez `attachment.getContentId()` ou vérifiez le type MIME avant d'enregistrer |
 
 ## Questions fréquemment posées
 
-**Q : Comment puis‑je réduire la taille d’une grosse pièce jointe ?**  
+**Q : Comment puis‑je réduire la taille d'une grande pièce jointe ?**  
 R : Utilisez les constructeurs `Attachment` qui acceptent un `java.io.InputStream` et compressez les données avant de les ajouter au message.
 
 **Q : Existe‑t‑il une limite stricte imposée par Aspose.Email ?**  
 R : Non. La limite est définie par le serveur de messagerie que vous utilisez ; Aspose.Email se contente de diffuser les données.
 
 **Q : Puis‑je envoyer plusieurs grosses pièces jointes dans un même email ?**  
-R : Oui, mais faites attention à la taille cumulative ; envisagez de les compresser dans une archive unique.
+R : Oui, mais soyez attentif à la taille cumulée ; envisagez de les compresser dans une archive unique.
 
 **Q : Aspose.Email prend‑il en charge l'envoi asynchrone ?**  
-R : La bibliothèque fournit des API synchrones ; vous pouvez encapsuler les appels dans un thread séparé ou utiliser `CompletableFuture` pour un comportement asynchrone.
+R : La bibliothèque propose des API synchrones ; vous pouvez encapsuler les appels dans un thread séparé ou utiliser `CompletableFuture` pour un comportement asynchrone.
 
 **Q : Que faire si le serveur du destinataire rejette la pièce jointe ?**  
 R : Proposez un lien de téléchargement (par ex., vers un bucket de stockage cloud) comme solution de secours dans le corps de l'email.
 
-**Q : Comment surveiller la taille d’une pièce jointe avant l’envoi ?**  
-R : Appelez `new File("path/to/file").length()` et comparez-la à la limite connue du serveur.
-
-## Conclusion
-
-En tirant parti d'Aspose.Email pour Java, vous pouvez gérer efficacement les préoccupations liées à la **limite de taille des pièces jointes d'email**, créer des objets **create email attachment java**, et télécharger des fichiers **download email attachment java** sans rencontrer de restrictions de mémoire ou côté serveur. Appliquez les techniques de streaming et de compression présentées ici pour garder vos applications robustes et vos utilisateurs satisfaits.
+**Q : Comment surveiller la taille d'une pièce jointe avant l'envoi ?**  
+R : Appelez `new File("path/to/file").length()` et comparez‑la à la limite connue du serveur.
 
 ---
 
-**Dernière mise à jour :** 2026-10-23  
-**Testé avec :** Aspose.Email for Java 24.12  
-**Auteur :** Aspose  
+**Dernière mise à jour :** 2026-12-28  
+**Testé avec :** Aspose.Email for Java 24.12  
+**Auteur :** Aspose  
 
 ## Tutoriels associés
 

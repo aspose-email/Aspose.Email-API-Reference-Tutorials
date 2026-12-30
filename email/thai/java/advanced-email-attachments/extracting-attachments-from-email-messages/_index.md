@@ -1,31 +1,31 @@
 ---
-date: 2026-10-23
-description: เรียนรู้วิธีบันทึกไฟล์แนบอีเมลโดยใช้ Aspose Email for Java คู่มือแบบขั้นตอนต่อขั้นตอนนี้แสดงวิธีดึงไฟล์จากข้อความ
+date: 2026-12-28
+description: เรียนรู้วิธีบันทึกไฟล์แนบโดยใช้ Aspose Email for Java คู่มือขั้นตอนต่อขั้นตอนนี้แสดงการดึงไฟล์จากข้อความประเภท
   MSG หรือ EML และจัดเก็บลงในโฟลเดอร์
+images:
+- /java/advanced-email-attachments/extracting-attachments-from-email-messages/og-image.png
 keywords:
-- save email attachments
+- how to save attachments
 - how to extract attachments
+- save attachments to folder
 - extract attachments to folder
-- extract msg attachments
 - read msg file java
-lastmod: 2026-10-23
+lastmod: 2026-12-28
 linktitle: การดึงไฟล์แนบจากข้อความอีเมลใน Aspose.Email
-og_description: เรียนรู้วิธีบันทึกไฟล์แนบอีเมลโดยใช้ Aspose Email for Java คู่มือแบบขั้นตอนต่อขั้นตอนนี้แสดงวิธีดึงไฟล์จากข้อความ
-  MSG หรือ EML และจัดเก็บลงในโฟลเดอร์
+og_description: เรียนรู้วิธีบันทึกไฟล์แนบด้วย Aspose Email for Java คู่มือนี้จะพาคุณผ่านขั้นตอนการดึงไฟล์จากข้อความประเภท
+  MSG หรือ EML และบันทึกลงในโฟลเดอร์ด้วยเพียงไม่กี่บรรทัดของ code
 og_image_alt: 'Developer guide: save email attachments with Aspose Email for Java'
-og_title: วิธีบันทึกไฟล์แนบอีเมลด้วย Aspose Email for Java
+og_title: วิธีบันทึกไฟล์แนบด้วย Aspose Email for Java
 schemas:
 - author: Aspose
-  dateModified: '2026-10-23'
-  description: Learn how to save email attachments using Aspose Email for Java. This
-    step‑by‑step guide shows extracting files from MSG or EML messages and storing
-    them to a folder.
-  headline: How to save email attachments with Aspose Email for Java
+  dateModified: '2026-12-28'
+  description: Learn how to save attachments using Aspose Email for Java. This step‑by‑step
+    guide shows extracting files from MSG or EML messages and storing them to a folder.
+  headline: How to save attachments with Aspose Email for Java
   type: TechArticle
-- description: Learn how to save email attachments using Aspose Email for Java. This
-    step‑by‑step guide shows extracting files from MSG or EML messages and storing
-    them to a folder.
-  name: How to save email attachments with Aspose Email for Java
+- description: Learn how to save attachments using Aspose Email for Java. This step‑by‑step
+    guide shows extracting files from MSG or EML messages and storing them to a folder.
+  name: How to save attachments with Aspose Email for Java
   steps:
   - name: create a Java project
     text: Start a new Maven, Gradle, or plain IDE project. No special configuration
@@ -67,50 +67,94 @@ tags:
 - Java email processing
 - msg extraction
 - save attachments
-title: วิธีบันทึกไฟล์แนบอีเมลด้วย Aspose Email for Java
+title: วิธีบันทึกไฟล์แนบด้วย Aspose Email for Java
 url: /th/java/advanced-email-attachments/extracting-attachments-from-email-messages/
 weight: 13
 ---
 
-# วิธีบันทึกไฟล์แนบอีเมลด้วย Aspose Email for Java
+# วิธีบันทึกไฟล์แนบด้วย Aspose Email for Java
 
-เมื่อคุณต้องการ **บันทึกไฟล์แนบอีเมล** จากไฟล์ MSG หรือ EML, Aspose Email for Java ทำให้การทำงานนี้ง่ายดาย ใน **บทแนะนำ Aspose Email** นี้เราจะพาคุณผ่านทุกขั้นตอนที่จำเป็นเพื่อ **ดึงและบันทึกไฟล์แนบอีเมล** จากไฟล์ MSG หรือ EML อย่างเป็นขั้นเป็นตอน เมื่อจบคู่มือคุณจะมีโปรแกรม Java ที่พร้อมรันซึ่งดึงไฟล์แนบทั้งหมดออกจากข้อความและบันทึกลงดิสก์
+เมื่อคุณต้องการ **บันทึกไฟล์แนบของอีเมล** จากไฟล์ MSG หรือ EML คู่มือฉบับนี้จะแสดง **วิธีบันทึกไฟล์แนบ** โดยใช้ Aspose Email for Java ทำให้งานเป็นเรื่องง่าย เมื่อจบบทเรียนคุณจะมีโปรแกรม Java ที่พร้อมรันซึ่งดึงไฟล์แนบทั้งหมดจากข้อความและเก็บไว้ในโฟลเดอร์ที่คุณเลือก
 
-## คำตอบสั้น
-- **ต้องใช้ไลบรารีอะไร?** Aspose Email for Java (ดาวน์โหลดจากเว็บไซต์อย่างเป็นทางการ).  
-- **รองรับรูปแบบไฟล์อะไรบ้าง?** MSG, EML, MIME, และรูปแบบเพิ่มเติมกว่า 30 รูปแบบ.  
-- **ต้องมีลิขสิทธิ์สำหรับการพัฒนาหรือไม่?** ทดลองใช้ฟรีสำหรับการทดสอบ; ต้องมีลิขสิทธิ์เชิงพาณิชย์สำหรับการใช้งานจริง.  
+## คำตอบอย่างรวดเร็ว
+- **ต้องการไลบรารีอะไร?** Aspose Email for Java (ดาวน์โหลดจากเว็บไซต์ทางการ).  
+- **รูปแบบไฟล์ที่รองรับคืออะไร?** MSG, EML, MIME, และรูปแบบเพิ่มเติมกว่า 30 รูปแบบ.  
+- **ต้องการไลเซนส์สำหรับการพัฒนาหรือไม่?** การทดลองใช้ฟรีทำงานสำหรับการทดสอบ; จำเป็นต้องมีไลเซนส์เชิงพาณิชย์สำหรับการใช้งานจริง.  
 - **ต้องใช้บรรทัดโค้ดกี่บรรทัด?** น้อยกว่า 20 บรรทัดเพื่อบันทึกไฟล์แนบทั้งหมด.  
-- **สามารถรันบนระบบปฏิบัติการใดก็ได้หรือไม่?** ได้ – Java เป็นแบบข้ามแพลตฟอร์ม, ดังนั้นโค้ดทำงานบน Windows, Linux, และ macOS.
+- **สามารถรันบนระบบปฏิบัติการใดก็ได้หรือไม่?** ได้ – Java เป็นแบบข้ามแพลตฟอร์ม ดังนั้นโค้ดทำงานบน Windows, Linux, และ macOS.
 
-## “การดึงไฟล์แนบอีเมล” คืออะไร?
-การดึงไฟล์แนบอีเมลหมายถึงการอ่านไฟล์อีเมล, ค้นหาไฟล์ที่แนบแต่ละไฟล์ (PDF, รูปภาพ, เอกสาร ฯลฯ), และเขียนไฟล์เหล่านั้นลงในโฟลเดอร์บนคอมพิวเตอร์หรือเซิร์ฟเวอร์ของคุณ การทำเช่นนี้มีประโยชน์สำหรับการจัดเก็บ, การทำเหมืองข้อมูล, หรือการป้อนไฟล์แนบเข้าสู่กระบวนการทำงานต่อไป
+## “การดึงไฟล์แนบของอีเมล” คืออะไร
+การดึงไฟล์แนบของอีเมลหมายถึงการอ่านไฟล์อีเมล, ค้นหาไฟล์ที่แนบแต่ละไฟล์ (PDF, รูปภาพ, เอกสาร ฯลฯ) และเขียนไฟล์เหล่านั้นลงในโฟลเดอร์บนคอมพิวเตอร์หรือเซิร์ฟเวอร์ของคุณ สิ่งนี้มีประโยชน์สำหรับการเก็บถาวร, การทำเหมืองข้อมูล, หรือการส่งไฟล์แนบเข้าสู่กระบวนการทำงานต่อไป
 
-## ทำไมต้องใช้ Aspose Email for Java เพื่อบันทึกไฟล์แนบอีเมล?
-Aspose Email รองรับ **รูปแบบอินพุตและเอาต์พุตกว่า 50 รูปแบบ** — รวมถึง MSG, EML, และ MIME ดิบ — และสามารถประมวลผลข้อความหลายร้อยหน้าโดยไม่ต้องโหลดไฟล์ทั้งหมดเข้าสู่หน่วยความจำ ไลบรารีเป็น Java แท้, ไม่ต้องการ **การพึ่งพาเนทีฟภายนอก**, และสามารถโหลดข้อความขนาดใหญ่ถึง 500 MB ได้ภายในสองวินาทีบนฮาร์ดแวร์มาตรฐาน ทำให้เป็นตัวเลือกประสิทธิภาพสูงสำหรับการดึงข้อมูลระดับองค์กร
+## วิธีบันทึกไฟล์แนบจากข้อความอีเมล
+`MailMessage` class แทนข้อความอีเมลที่โหลดเข้าสู่หน่วยความจำ โหลดอีเมลด้วย `MailMessage.load`, ดึงไฟล์แนบผ่าน `message.getAttachments()`, และเรียกเมธอด `save` ของแต่ละไฟล์แนบพร้อมโฟลเดอร์เป้าหมาย รูปแบบสามขั้นตอนนี้ทำงานกับไฟล์ MSG, EML, และไฟล์ MIME ดิบ และรับประกันว่าไฟล์ทั้งหมดจะถูกเขียนอย่างถูกต้อง
 
 ## วิธีดึงไฟล์แนบจากไฟล์ msg
-ด้านล่างนี้คุณจะพบขั้นตอนสั้น ๆ ที่ครอบคลุมทุกอย่างตั้งแต่การตั้งค่าโปรเจคจนถึงการบันทึกไฟล์แนบแต่ละไฟล์ลงดิสก์
+`MailMessage` class เป็นคลาสหลักของ Aspose.Email ที่แทนข้อความอีเมลเดี่ยวในหน่วยความจำ  
+`Attachment` class เป็นอ็อบเจ็กต์ระดับบนของ Aspose Email ที่จำลองไฟล์ที่แนบแต่ละไฟล์ หลังจากโหลดข้อความแล้ว คุณเพียงวนลูปผ่านคอลเลกชันของไฟล์แนบและบันทึกแต่ละไฟล์
 
-### คำตอบโดยตรง
-คลาส `MailMessage` เป็นคลาสหลักใน Aspose.Email ที่จำลองอีเมลและอนุญาตให้โหลดจากรูปแบบ MSG, EML หรือ MIME  
-คลาส `Attachment` แทนไฟล์ที่แนบกับอีเมลและให้เมธอดเพื่อเข้าถึงเนื้อหาและบันทึกลงดิสก์  
+> **เคล็ดลับ:** ใช้ `message.getAttachments().size()` เพื่อตรวจสอบว่าข้อความมีไฟล์แนบจริงหรือไม่ก่อนเข้าสู่ลูป
 
-เพื่อดึงไฟล์แนบจากไฟล์ MSG, โหลดข้อความด้วย `MailMessage.load`, ดึงคอลเลกชันไฟล์แนบผ่าน `message.getAttachments()`, แล้ววนลูปผ่านแต่ละอ็อบเจกต์ `Attachment` โดยเรียกเมธอด `save` พร้อมโฟลเดอร์ปลายทางที่ต้องการ วิธีการสามขั้นตอนนี้จัดการไฟล์แนบจำนวนใดก็ได้อย่างมีประสิทธิภาพ
+## วิธีบันทึกไฟล์แนบลงในโฟลเดอร์
+ระบุเส้นทางไดเรกทอรีที่สามารถเขียนได้และส่งผ่านไปยังเมธอด `save` ของแต่ละอ็อบเจ็กต์ `Attachment` ไลบรารีจะสร้างไฟล์ด้วยชื่อเดิมของมัน, รักษานามสกุลและประเภทเนื้อหา, ดังนั้นคุณไม่ต้องทำขั้นตอนการแปลงเพิ่มเติม วิธีนี้ทำงานกับจำนวนไฟล์แนบใด ๆ และรักษาเมทาดาต้าเดิมของไฟล์
 
-### ข้อกำหนดเบื้องต้น
+## ข้อกำหนดเบื้องต้น
 1. **สภาพแวดล้อมการพัฒนา Java** – ติดตั้ง JDK 8 หรือสูงกว่า.  
-2. **Aspose Email for Java** – ดาวน์โหลดไลบรารีจาก [download Aspose Email for Java](https://releases.aspose.com/email/java/) แล้วเพิ่มเข้าในโปรเจคของคุณ.  
+2. **Aspose Email for Java** – ดาวน์โหลดไลบรารีจาก [download Aspose Email for Java](https://releases.aspose.com/email/java/) และเพิ่มลงในโปรเจคของคุณ.  
 3. **ข้อความอีเมล** – ไฟล์ MSG หรือ EML ที่มีไฟล์แนบหนึ่งไฟล์หรือหลายไฟล์.
 
-### ขั้นตอนที่ 1: สร้างโปรเจค Java
-เริ่มโปรเจคใหม่ด้วย Maven, Gradle หรือ IDE ธรรมดา ไม่ต้องการการตั้งค่าพิเศษใด ๆ นอกจากโครงสร้างโปรเจค Java มาตรฐาน
+## ขั้นตอนที่ 1: สร้างโปรเจค Java
+เริ่มโปรเจคใหม่ด้วย Maven, Gradle, หรือ IDE ธรรมดา ไม่จำเป็นต้องกำหนดค่าพิเศษนอกจากโครงสร้างโปรเจค Java มาตรฐาน
 
-### ขั้นตอนที่ 2: เพิ่มไลบรารี Aspose Email
-วางไฟล์ JAR ที่ดาวน์โหลดไว้ใน classpath ของโปรเจค หากใช้ Maven ให้เพิ่ม dependency ตามที่แสดงในเอกสารอย่างเป็นทางการ (JAR เดียวกันถูกอ้างอิงในลิงก์ด้านบน)
+## ขั้นตอนที่ 2: เพิ่มไลบรารี Aspose Email
+วางไฟล์ JAR ที่ดาวน์โหลดไว้ใน classpath ของโปรเจค หากคุณใช้ Maven ให้เพิ่ม dependency ตามที่แสดงในเอกสารอย่างเป็นทางการ (JAR เดียวกันถูกอ้างอิงโดยลิงก์ข้างต้น).
 
-### ขั้นตอนที่ 3: เขียนโค้ดการดึงไฟล์แนบ
-คลาส `MailMessage` เป็นอ็อบเจกต์ระดับบนของ Aspose Email ที่แทนไฟล์อีเมลเดียวในหน่วยความจำ คลาส `Attachment` จำลองไฟล์ที่แนบแต่ละไฟล์ หลังจากโหลดข้อความแล้วคุณเพียงแค่วนลูปผ่านคอลเลกชันไฟล์แนบและบันทึกแต่ละไฟล์
+## ขั้นตอนที่ 3: เขียนโค้ดการดึงไฟล์แนบ
+`MailMessage` เป็นคลาสหลักของ Aspose.Email ที่แทนข้อความอีเมลเดี่ยวในหน่วยความจำ.  
+`Attachment` จำลองไฟล์ที่แนบแต่ละไฟล์และให้เมธอด `save` เพื่อเขียนเนื้อหาไปยังดิสก์ หลังจากโหลดข้อความแล้ว ให้วนลูปผ่าน `message.getAttachments()` และเรียก `attachment.save(outputFolder)` สำหรับแต่ละรายการ.
+
+## ขั้นตอนที่ 4: คอมไพล์และรัน
+รันโปรแกรมจาก IDE หรือบรรทัดคำสั่ง หากทุกอย่างตั้งค่าอย่างถูกต้อง ไฟล์แนบจะปรากฏในโฟลเดอร์ที่คุณระบุ.
+
+## ปัญหาทั่วไปและการแก้ไขปัญหา
+
+| Issue | Reason | Solution |
+|-------|--------|----------|
+| **ไม่มีไฟล์แนบถูกบันทึก** | เส้นทางไฟล์ผิดหรือข้อความไม่มีไฟล์แนบ | ตรวจสอบเส้นทางข้อความและตรวจสอบ `message.getAttachments().size()` ก่อนเข้าสู่ลูป. |
+| **การเข้าถึงถูกปฏิเสธเมื่อบันทึก** | สิทธิ์ของโฟลเดอร์ปลายทาง | เลือกโฟลเดอร์ที่กระบวนการ Java มีสิทธิ์เขียน, หรือรันโปรแกรมด้วยสิทธิ์ระดับสูง. |
+| **รูปแบบไฟล์ไม่รองรับ** | ใช้เวอร์ชัน Aspose Email เก่ากว่า | อัปเดตเป็นรุ่นล่าสุดของ Aspose Email for Java. |
+
+## คำถามที่พบบ่อย
+
+**ถาม: ฉันจะดาวน์โหลด Aspose Email for Java ได้อย่างไร?**  
+ตอบ: คุณสามารถดาวน์โหลด Aspose Email for Java จากเว็บไซต์ที่ [download Aspose Email for Java](https://releases.aspose.com/email/java/).
+
+**ถาม: ฉันสามารถใช้ Aspose Email for Java ในโครงการเชิงพาณิชย์ของฉันได้หรือไม่?**  
+ตอบ: ได้, Aspose Email for Java สามารถใช้ได้ทั้งในโครงการส่วนบุคคลและเชิงพาณิชย์ ตรวจสอบรายละเอียดไลเซนส์บนเว็บไซต์สำหรับข้อมูลเพิ่มเติม.
+
+**ถาม: มีเอกสารสำหรับ Aspose Email for Java หรือไม่?**  
+ตอบ: แน่นอน! คุณสามารถพบเอกสารสำหรับ Aspose Email for Java ที่ [Aspose Email for Java documentation](https://reference.aspose.com/email/java/).
+
+**ถาม: Aspose Email for Java รองรับรูปแบบอีเมลอะไรบ้าง?**  
+ตอบ: Aspose Email for Java รองรับรูปแบบอีเมลหลายประเภท รวมถึง MSG, EML, และอื่น ๆ ดูเอกสารสำหรับรายการรูปแบบที่รองรับทั้งหมด.
+
+**ถาม: ฉันจะได้รับการสนับสนุนสำหรับ Aspose Email for Java ได้จากที่ไหน?**  
+ตอบ: สำหรับความช่วยเหลือทางเทคนิคหรือสอบถามใด ๆ คุณสามารถติดต่อทีมสนับสนุนของ Aspose ผ่านช่องทางสนับสนุนของพวกเขา.
+
+## สรุป
+การบันทึกไฟล์แนบของอีเมลเป็นงานทั่วไปในแอปพลิเคชันการประมวลผลอีเมล, และด้วย Aspose Email for Java คุณสามารถทำได้ด้วยเพียงไม่กี่บรรทัดของโค้ด ไม่ว่าคุณจะต้อง **บันทึกไฟล์แนบจากไฟล์ MSG** หรือทำการดึงไฟล์แนบเป็นจำนวนมากจากหลายพันข้อความ, ไลบรารีนี้ให้โซลูชันที่เชื่อถือได้และข้ามแพลตฟอร์ม ผสานส่วนโค้ดนี้เข้ากับโปรเจค Java ที่มีอยู่ของคุณและเริ่มจัดการไฟล์แนบได้ทันที.
+
+---
+
+**อัปเดตล่าสุด:** 2026-12-28  
+**ทดสอบด้วย:** Aspose.Email for Java 24.11 (รุ่นล่าสุด ณ เวลาที่เขียน)  
+**ผู้เขียน:** Aspose
+
+## บทแนะนำที่เกี่ยวข้อง
+
+- [ดึงไฟล์แนบของอีเมล Java ด้วย Aspose.Email – คู่มือเต็ม](/email/java/attachments-handling/)
+- [ดึงไฟล์แนบแบบอินไลน์จากไฟล์ Msg Java Aspose Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
+- [Aspose Email Java Master การแยกวิเคราะห์ไฟล์แนบ Msg](/email/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/)
 
 ```java
 import com.aspose.email.MailMessage;
@@ -129,48 +173,3 @@ public class ExtractAttachments {
     }
 }
 ```
-
-> **เคล็ดลับ:** ใช้ `message.getAttachments().size()` เพื่อตรวจสอบว่าข้อความมีไฟล์แนบจริงก่อนเข้าสู่ลูป.
-
-### ขั้นตอนที่ 4: คอมไพล์และรัน
-รันโปรแกรมจาก IDE หรือบรรทัดคำสั่ง หากทุกอย่างตั้งค่าอย่างถูกต้อง ไฟล์แนบจะปรากฏในโฟลเดอร์ที่คุณระบุ
-
-## ปัญหาทั่วไปและการแก้ไข
-
-| ปัญหา | สาเหตุ | วิธีแก้ |
-|-------|--------|----------|
-| **ไม่มีการบันทึกไฟล์แนบ** | เส้นทางไฟล์ผิดหรือข้อความไม่มีไฟล์แนบ | ตรวจสอบเส้นทางไฟล์ข้อความและตรวจสอบ `message.getAttachments().size()` ก่อนลูป. |
-| **Access denied when saving** | สิทธิ์ของโฟลเดอร์ปลายทาง | เลือกโฟลเดอร์ที่กระบวนการ Java มีสิทธิ์เขียน, หรือรันโปรแกรมด้วยสิทธิ์ระดับสูง. |
-| **Unsupported file format** | ใช้เวอร์ชัน Aspose Email เก่า | อัปเดตเป็นรุ่นล่าสุดของ Aspose Email for Java. |
-
-## คำถามที่พบบ่อย
-
-**ถาม: ฉันจะดาวน์โหลด Aspose Email for Java ได้อย่างไร?**  
-ตอบ: คุณสามารถดาวน์โหลด Aspose Email for Java จากเว็บไซต์ที่ [download Aspose Email for Java](https://releases.aspose.com/email/java/).
-
-**ถาม: ฉันสามารถใช้ Aspose Email for Java ในโครงการเชิงพาณิชย์ของฉันได้หรือไม่?**  
-ตอบ: ได้, Aspose Email for Java สามารถใช้ได้ทั้งในโครงการส่วนบุคคลและเชิงพาณิชย์. ตรวจสอบรายละเอียดลิขสิทธิ์บนเว็บไซต์สำหรับข้อมูลเพิ่มเติม.
-
-**ถาม: มีเอกสารประกอบสำหรับ Aspose Email for Java หรือไม่?**  
-ตอบ: แน่นอน! คุณสามารถพบเอกสารสำหรับ Aspose Email for Java ที่ [Aspose Email for Java documentation](https://reference.aspose.com/email/java/).
-
-**ถาม: Aspose Email for Java รองรับรูปแบบอีเมลอะไรบ้าง?**  
-ตอบ: Aspose Email for Java รองรับรูปแบบอีเมลหลายรูปแบบ, รวมถึง MSG, EML, และอื่น ๆ. ดูเอกสารสำหรับรายการรูปแบบที่รองรับทั้งหมด.
-
-**ถาม: ฉันจะรับการสนับสนุนสำหรับ Aspose Email for Java ได้จากที่ไหน?**  
-ตอบ: สำหรับความช่วยเหลือทางเทคนิคหรือสอบถามใด ๆ, คุณสามารถติดต่อทีมสนับสนุนของ Aspose ผ่านช่องทางสนับสนุนของพวกเขา.
-
-## สรุป
-การบันทึกไฟล์แนบอีเมลเป็นงานทั่วไปในแอปพลิเคชันการประมวลผลอีเมล, และด้วย Aspose Email for Java คุณสามารถทำได้ด้วยไม่กี่บรรทัดของโค้ด ไม่ว่าคุณจะต้อง **บันทึกไฟล์แนบจากไฟล์ MSG** หรือทำการดึงข้อมูลจำนวนมากจากหลายพันข้อความ, ไลบรารีนี้ให้โซลูชันที่เชื่อถือได้และข้ามแพลตฟอร์ม ผสานสคริปต์นี้เข้ากับโปรเจค Java ของคุณและเริ่มจัดการไฟล์แนบได้ทันที
-
----
-
-**อัปเดตล่าสุด:** 2026-10-23  
-**ทดสอบกับ:** Aspose.Email for Java 24.11 (รุ่นล่าสุด ณ เวลาที่เขียน)  
-**ผู้เขียน:** Aspose
-
-## บทแนะนำที่เกี่ยวข้อง
-
-- [ดึงไฟล์แนบอีเมล Java ด้วย Aspose.Email – คู่มือเต็ม](/email/java/attachments-handling/)
-- [ดึงไฟล์แนบแบบอินไลน์จากไฟล์ Msg Java Aspose Email](/email/java/attachments-handling/extract-inline-attachments-msg-files-java-aspose-email/)
-- [Aspose Email Java Master การแยกวิเคราะห์ไฟล์แนบ Msg](/email/java/attachments-handling/aspose-email-java-master-msg-attachments-parsing/)

@@ -1,21 +1,25 @@
 ---
-date: 2026-10-23
-description: Aspose.Email for Java kullanarak e-posta ek boyutu sınırını nasıl yöneteceğinizi,
-  Java'da e-posta eki oluşturmayı ve Java'da e-posta ekini indirmeyi öğrenin.
+date: 2026-12-28
+description: Aspose.Email for Java ile büyük e-posta eklerini nasıl göndereceğinizi
+  öğrenin, boyut sınırlamalarını yönetin, dosyaları compress edin ve ekleri verimli
+  bir şekilde indirin.
+images:
+- /java/advanced-email-attachments/managing-large-attachments/og-image.png
 keywords:
+- send large email attachments
 - email attachment size limit
-- zip multiple attachments
-- create email attachment java
-lastmod: 2026-10-23
-linktitle: Aspose.Email ile e-posta ek boyutu sınırı yönetimi
-og_description: Aspose.Email for Java kullanarak e-posta ek boyutu sınırını nasıl
-  yöneteceğinizi—büyük ekleri verimli bir şekilde oluşturun, gönderin ve indirin.
+- compress email attachments
+lastmod: 2026-12-28
+linktitle: Aspose.Email ile e-posta eki boyut sınırı yönetimi
+og_description: Aspose.Email for Java ile büyük e-posta eklerini gönderin—ek boyut
+  sınırlarını yönetin, dosyaları stream edin, verileri compress edin ve bellek sorunları
+  olmadan ekleri indirin.
 og_image_alt: Guide showing how to handle large email attachments with Aspose.Email
   in Java
-og_title: Aspose.Email for Java ile e-posta ek boyutu sınırı yönetimi
+og_title: Aspose.Email ile büyük e-posta eklerini nasıl gönderilir
 schemas:
 - author: Aspose
-  dateModified: '2026-10-23'
+  dateModified: '2026-12-28'
   description: Learn how to handle email attachment size limit, create email attachment
     java, and download email attachment java using Aspose.Email for Java.
   headline: Email attachment size limit management with Aspose.Email
@@ -42,27 +46,29 @@ tags:
 - email attachment size limit
 - Aspose.Email
 - Java email handling
-title: Aspose.Email ile e-posta ek boyutu sınırı yönetimi
+title: Aspose.Email ile büyük e-posta eklerini nasıl gönderilir
 url: /tr/java/advanced-email-attachments/managing-large-attachments/
 weight: 11
 ---
 
-# Aspose.Email ile e-posta ek boyutu sınırı yönetimi
+# Büyük e-posta eklerini Aspose.Email ile nasıl gönderilir
 
-Managing **email attachment size limit** can be tricky, especially when you need to send or receive big files in Java applications. In this tutorial we’ll walk through creating, sending, and downloading large email attachments with Aspose.Email for Java, while keeping the attachment size under control. By the end you’ll know how to **create email attachment java** objects, stream large files efficiently, and **download email attachment java** files without exhausting memory.
+Bu öğreticide, Java için Aspose.Email kullanarak **büyük e-posta eklerini göndermeyi** öğreneceksiniz ve tipik e-posta ek boyutu sınırları içinde kalacaksınız. Ek nesnelerini nasıl oluşturacağınızı, büyük dosyaları belleği tüketmeden akıtacağınızı ve alınan ekleri güvenli bir şekilde indireceğinizi göreceksiniz. Sonunda **2 GB**'a kadar dosyaları işleyebilecek, **%70'e kadar** sıkıştırabilecek ve uygulamalarınızın yanıt vermesini sağlayabileceksiniz.
 
 ## Hızlı cevaplar
-- **What is the email attachment size limit?** Çoğu posta sunucusu ekleri 10 MB ile 25 MB arasında sınırlar, ancak premium hizmetler 50 MB'a kadar izin verir.  
-- **Can Aspose.Email handle large files?** Evet – verileri akıtarak dosyanın tamamını RAM'e yüklemezsiniz.  
-- **Do I need a license?** Ücretsiz deneme testi için çalışır; üretim kullanımı için ticari lisans gereklidir.  
-- **Which Java version is required?** Java 8 veya üzeri.  
-- **Is SMTP configuration needed?** Kesinlikle – host, kullanıcı adı ve şifre sağlamalısınız.
+- **Tipik e-posta ek boyutu sınırı nedir?** Çoğu posta sunucusu 10 MB – 25 MB kabul eder; premium hizmetler 50 MB'a kadar izin verebilir.  
+- **Aspose.Email, sınırdan büyük dosyaları akıtabilir mi?** Evet – verileri akıtarak, tüm dosyayı RAM'e yüklemezsiniz.  
+- **Üretim için lisansa ihtiyacım var mı?** Ücretsiz deneme testi için çalışır; üretim dağıtımları için ticari lisans gereklidir.  
+- **Hangi Java sürümü gereklidir?** Java 8 veya üzeri.  
+- **SMTP yapılandırması zorunlu mu?** Evet – SMTP sunucusu için host, kullanıcı adı ve şifre sağlamalısınız.
 
 ## E-posta ek boyutu sınırı nedir?
-E-posta ek boyutu sınırı, bir posta sunucusunun kabul edeceği veya teslim edeceği maksimum dosya boyutudur. Çoğu sağlayıcı 10 MB ile 25 MB arasında sınırlar uygular, premium hizmetler 50 MB veya daha fazlasına ulaşabilir. Bu eşiği aşmak teslim hatalarına, geri dönüşlere neden olur veya bulut depolama bağlantıları gibi alternatif aktarım yöntemlerine yönlendirir. Sınırı bilmek, geri dönüş stratejileri tasarlamanıza ve mesajlarınızın uyumlu kalmasına yardımcı olur.
 
-## Neden büyük ekleri Aspose.Email ile yönetmelisiniz?
-Aspose.Email ek verilerini akıtarak **2 GB**'a kadar dosyalarda OutOfMemory hatalarını önler. Ayrıca tipik belgeleri **%70'e kadar** küçültebilen yerleşik sıkıştırma sunar ve Windows, Linux ve macOS'ta aynı şekilde çalışır. API, sadece birkaç Java ifadesiyle ekleri oluşturmanıza, göndermenize ve indirmenize olanak tanır, geliştirme süresini büyük ölçüde azaltır.
+E-posta ek boyutu sınırı, bir posta sunucusunun kabul edeceği veya teslim edeceği maksimum dosya boyutudur. Çoğu sağlayıcı 10 MB ile 25 MB arasında sınırlar uygular, premium hizmetler 50 MB veya daha fazlasına ulaşabilir. Bu eşiği aşmak, teslim hatalarına veya geri dönüşlere neden olur ve bulut depolama bağlantıları gibi alternatifler kullanmanızı zorunlu kılar.
+
+## Büyük ekleri Aspose.Email ile neden yönetmeliyiz?
+
+Aspose.Email, ek verilerini akıtarak **OutOfMemoryError** hatasını **2 GB**'a kadar dosyalar için önler. Ayrıca tipik belgeleri **%70'e kadar** küçültebilen yerleşik sıkıştırma sunar ve Windows, Linux ve macOS'ta platform‑özel bağımlılıklar olmadan çalışır. API, sadece birkaç Java ifadesiyle ekleri oluşturmanıza, göndermenize ve indirmenize olanak tanır ve geliştirme süresini büyük ölçüde kısaltır.
 
 ## Önkoşullar
 
@@ -70,77 +76,61 @@ Aspose.Email ek verilerini akıtarak **2 GB**'a kadar dosyalarda OutOfMemory h
 - Java 8+ geliştirme ortamı.  
 - E-posta göndermek için bir SMTP sunucusuna erişim.
 
-## Adım 1: büyük bir ek ile e-posta oluşturma (create email attachment java)
+## Aspose.Email ile büyük e-posta eklerini nasıl gönderilir
 
-`MailMessage` bir e-posta mesajını temsil eden üst‑seviye nesnedir; konu, gövde ve ekleri içerir.  
-`Attachment` bir `MailMessage`'a eklenen tek bir dosyayı temsil eder. Her iki sınıf da hafiftir ve akıtmayı (streaming) destekler.
+Büyük bir ek göndermek için, dosyayı `InputStream` olarak açın, o akıştan bir `Attachment` oluşturun, `MailMessage`'a ekleyin ve ardından `SmtpClient.send` metodunu çağırın. Aspose.Email, SMTP işlemi sırasında verileri akıttığı için tam dosya hiçbir zaman bellekte bulunmaz; bu da RAM'i tüketmeden yüzlerce megabayt büyüklüğündeki dosyaları iletebilmenizi sağlar.
 
-`MailMessage` sınıfı, Aspose.Email'in tüm mesaj bölümleri için konteyneridir, `Attachment` sınıfı ise eklediğiniz her dosyanın ikili verisini ve meta verilerini tutar.
+`MailMessage` Aspose.Email'in tam bir e-postayı temsil eden üst‑seviye nesnesidir; konu, gövde ve ekleri içerir.  
+`Attachment` eklediğiniz her dosyanın ikili verisini ve meta verilerini tutan sınıftır.  
+`SmtpClient` düşük‑seviye SMTP protokolünü, kimlik doğrulamayı, TLS müzakeresini ve mesaj iletimini yönetir.
 
-İlk olarak, bir `MailMessage` oluşturacağız ve büyük bir PDF ekleyeceğiz. Orijinal kaynaktaki kod, bir `MailMessage` oluşturur, PDF'yi bir `InputStream` aracılığıyla yükler ve `Attachment`'ı mesajın `Attachments` koleksiyonuna ekler. Bu yaklaşım, dosyanın tamamen belleğe yüklenmesini engeller.
+## Aspose.Email ile büyük e-posta eklerini nasıl alır ve indirirsiniz
 
-> **Pro tip:** Dosya tipik sınırları aşarsa, önce sıkıştırmayı veya `AttachmentCollection` yöntemlerini kullanarak daha küçük parçalara bölmeyi düşünün.
+Büyük ekleri almak için, gelen `MailMessage`'ı alın ve `Attachments` koleksiyonunu döngüyle gezerek her birini dosya akışı gibi bir `OutputStream`'e yazın. Her eki doğrudan diske akıtarak, kütüphane tüm dosyayı belleğe yüklemekten kaçınır; bu da OutOfMemoryError oluşturmadan çok büyük dosyaların güvenli bir şekilde işlenmesini sağlar.
 
-## Aspose.Email ile büyük e-posta ekini nasıl gönderilir
-
-Aspose.Email, SMTP işlemi sırasında eki akıtarak tüm dosyanın bellekte bulunmasını engeller. Büyük dosyanızı bir `InputStream`'e yükleyin, bir `MailMessage`'a ekleyin ve `SmtpClient.send`'i çağırın. `SmtpClient` sınıfı düşük seviyeli SMTP protokolünü, kimlik doğrulamayı ve TLS anlaşmasını yönetir.
-
-`SmtpClient`, bir SMTP sunucusuna bağlanan, kimlik doğrulaması yapan ve MIME kodlu mesajı ileten bileşendir. TLS, OAuth ve özel portları destekler.
-
-SMTP host, kullanıcı adı ve şifreyi kendi kimlik bilgilerinizle değiştirin. API, MIME kodlamasını ve akıtmayı otomatik olarak yönetir, böylece bellek sınırlarına takılmadan yüzlerce megabaytlık dosyaları gönderebilirsiniz.
-
-## Adım 3: eki al ve indir (download email attachment java)
-
-Alıcı mesajı aldığında, büyük dosyayı çıkarmanız gerekebilir. `MailMessage` sınıfı, üzerinde döngü kurabileceğiniz bir `Attachments` koleksiyonu sağlar. Her bir `Attachment` için, dosyayı doğrudan diske yazmak üzere bir `OutputStream` ile `save` metodunu çağırabilirsiniz; bu da tam bellek tamponlamasından kaçınır.
-
-`Attachment` nesneleri, birden fazla ek bulunduğunda doğru dosyayı tanımlamanızı sağlayan `getName()` ve `getContentId()` gibi özellikler sunar.
-
-Döngü, her ekin adını kontrol eder ve yalnızca hedef dosyayı indirmenizi sağlar. Bu yaklaşım, e-posta birden fazla ek içerdiğinde bile çalışır.
+Attachment, e-postaya eklenen tek bir dosyayı temsil eder; ikili veri ve ilgili meta verileri içerir.  
+`Attachment` nesneleri, birden fazla ek bulunduğunda doğru dosyayı tanımlamanızı sağlayan `getName()` ve `getContentId()` gibi özellikler sunar. Dosyayı diske verimli bir şekilde yazmak için `attachment.save(outputStream)` kullanın.
 
 ## Yaygın sorunlar ve çözümler
 
 | Sorun | Neden | Çözüm |
 |-------|-------|-----|
-| **Attachment exceeds server limit** | İzin verilen boyuttan daha büyük dosya | Dosyayı sıkıştırın veya `AttachmentCollection` kullanarak bölün. |
-| **OutOfMemoryError** | Tüm dosya belleğe yüklendi | Akış API'lerini kullanın (`Attachment(String name, InputStream stream)`) |
-| **Authentication failure** | Yanlış SMTP kimlik bilgileri | Host, kullanıcı adı, şifreyi doğrulayın ve gerekirse TLS'yi etkinleştirin. |
-| **Attachment not downloaded** | İsim eşleşmemesi | `attachment.getContentId()` kullanın veya MIME tipini kontrol edin. |
+| **Ek sunucu sınırını aşıyor** | İzin verilen boyuttan büyük dosya | Dosyayı sıkıştırın veya `AttachmentCollection` kullanarak bölün |
+| **OutOfMemoryError** | Tüm dosya belleğe yüklendi | Akış yapıcılarını kullanın `new Attachment(String name, InputStream stream)` |
+| **Kimlik doğrulama hatası** | Yanlış SMTP kimlik bilgileri | Host, kullanıcı adı, şifreyi doğrulayın ve gerekirse TLS'yi etkinleştirin |
+| **Ek indirilemedi** | İsim eşleşmesi yok | `attachment.getContentId()` kullanın veya kaydetmeden önce MIME tipini kontrol edin |
 
 ## Sıkça Sorulan Sorular
 
-**Q: Büyük bir ekin boyutunu nasıl küçültebilirim?**  
-A: `Attachment` yapıcılarını, bir `java.io.InputStream` kabul edecek şekilde kullanın ve mesaj eklemeden önce veriyi sıkıştırın.
+**Q:** Büyük bir ekin boyutunu nasıl küçültebilirim?  
+**A:** `Attachment` yapıcılarını `java.io.InputStream` kabul eden şekilde kullanın ve mesaj eklemeden önce veriyi sıkıştırın.
 
-**Q: Aspose.Email tarafından zorunlu bir sınır var mı?**  
-A: Hayır. Sınır, kullandığınız posta sunucusu tarafından belirlenir; Aspose.Email sadece veriyi akıtır.
+**Q:** Aspose.Email tarafından zorunlu bir sınır var mı?  
+**A:** Hayır. Sınır, kullandığınız posta sunucusu tarafından belirlenir; Aspose.Email sadece verileri akıtır.
 
-**Q: Tek bir e-postada birden fazla büyük ek gönderebilir miyim?**  
-A: Evet, ancak toplam boyuta dikkat edin; bunları tek bir arşive ziplemeyi düşünün.
+**Q:** Tek bir e-postada birden fazla büyük ek gönderebilir miyim?  
+**A:** Evet, ancak toplam boyuta dikkat edin; bunları tek bir arşive ziplemeyi düşünün.
 
-**Q: Aspose.Email asenkron gönderimi destekliyor mu?**  
-A: Kütüphane senkron API'ler sunar; çağrıları ayrı bir iş parçacığına sarabilir veya asenkron davranış için `CompletableFuture` kullanabilirsiniz.
+**Q:** Aspose.Email asenkron gönderimi destekliyor mu?  
+**A:** Kütüphane senkron API'ler sunar; çağrıları ayrı bir iş parçacığında sarabilir veya asenkron davranış için `CompletableFuture` kullanabilirsiniz.
 
-**Q: Alıcının sunucusu eki reddederse ne olur?**  
-A: E-posta gövdesinde bir geri dönüş olarak indirme bağlantısı (ör. bir bulut depolama kovası) sunun.
+**Q:** Alıcının sunucusu eki reddederse ne olur?  
+**A:** E-posta gövdesinde bir indirme bağlantısı (örneğin bir bulut depolama bölmesi) sunarak yedekleme yapın.
 
-**Q: Göndermeden önce bir ekin boyutunu nasıl izlerim?**  
-A: `new File("path/to/file").length()` çağrısı yapın ve bilinen sunucu sınırıyla karşılaştırın.
-
-## Sonuç
-
-Aspose.Email for Java'ı kullanarak, **manage email attachment size limit** endişelerini verimli bir şekilde yönetebilir, **create email attachment java** nesnelerini oluşturabilir ve **download email attachment java** dosyalarını belleğe ya da sunucu‑tarafı kısıtlamalarına takılmadan indirebilirsiniz. Burada gösterilen akış ve sıkıştırma tekniklerini uygulayarak uygulamalarınızı sağlam tutun ve kullanıcılarınızı mutlu edin.
+**Q:** Göndermeden önce bir ekin boyutunu nasıl izlerim?  
+**A:** `new File("path/to/file").length()` metodunu çağırın ve bilinen sunucu sınırıyla karşılaştırın.
 
 ---
 
-**Son Güncelleme:** 2026-10-23  
-**Test Edilen:** Aspose.Email for Java 24.12  
+**Son Güncelleme:** 2026-12-28  
+**Test Edilen Versiyon:** Aspose.Email for Java 24.12  
 **Yazar:** Aspose  
 
 ## İlgili öğreticiler
 
 - [Aspose.Email kullanarak Java ile E-posta Gönderme ve Ek Ekleme](/email/java/advanced-email-attachments/using-aspose-email-for-document-attachments/)
 - [Aspose.Email for Java kullanarak E-posta Mesajlarından Ekleri Çıkarma](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-- [Aspose.Email for Java kullanarak Gömülü Görselle E-posta Gönderme](/email/java/advanced-email-attachments/working-with-inline-attachments/)
+- [Aspose.Email for Java kullanarak Gömülü Görselli E-posta Gönderme](/email/java/advanced-email-attachments/working-with-inline-attachments/)
 
 ```java
 // Import the required Aspose.Email classes

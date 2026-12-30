@@ -1,23 +1,24 @@
 ---
-date: 2026-10-23
-description: Dowiedz się, jak obsługiwać limit rozmiaru email attachment, tworzyć
-  email attachment w Java oraz pobierać email attachment w Java przy użyciu Aspose.Email
-  for Java.
+date: 2026-12-28
+description: Dowiedz się, jak wysyłać duże załączniki e-mail przy użyciu Aspose.Email
+  dla Java, zarządzać limitami rozmiaru, kompresować pliki i efektywnie pobierać załączniki.
+images:
+- /java/advanced-email-attachments/managing-large-attachments/og-image.png
 keywords:
+- send large email attachments
 - email attachment size limit
-- zip multiple attachments
-- create email attachment java
-lastmod: 2026-10-23
-linktitle: Zarządzanie limitem rozmiaru email attachment przy użyciu Aspose.Email
-og_description: Dowiedz się, jak zarządzać limitem rozmiaru email attachment przy
-  użyciu Aspose.Email for Java — tworzyć, wysyłać i pobierać duże attachments efektywnie.
+- compress email attachments
+lastmod: 2026-12-28
+linktitle: Zarządzanie limitem rozmiaru załączników e-mail przy użyciu Aspose.Email
+og_description: Wysyłaj duże załączniki e-mail przy użyciu Aspose.Email dla Java —
+  zarządzaj limitami rozmiaru załączników, strumieniuj pliki, kompresuj dane i pobieraj
+  załączniki bez problemów z pamięcią.
 og_image_alt: Guide showing how to handle large email attachments with Aspose.Email
   in Java
-og_title: Zarządzanie limitem rozmiaru email attachment przy użyciu Aspose.Email for
-  Java
+og_title: Jak wysyłać duże załączniki e-mail przy użyciu Aspose.Email
 schemas:
 - author: Aspose
-  dateModified: '2026-10-23'
+  dateModified: '2026-12-28'
   description: Learn how to handle email attachment size limit, create email attachment
     java, and download email attachment java using Aspose.Email for Java.
   headline: Email attachment size limit management with Aspose.Email
@@ -44,29 +45,29 @@ tags:
 - email attachment size limit
 - Aspose.Email
 - Java email handling
-title: Zarządzanie limitem rozmiaru email attachment przy użyciu Aspose.Email
+title: Jak wysyłać duże załączniki e-mail przy użyciu Aspose.Email
 url: /pl/java/advanced-email-attachments/managing-large-attachments/
 weight: 11
 ---
 
-# Zarządzanie limitem rozmiaru załączników e‑mail przy użyciu Aspose.Email
+# Jak wysyłać duże załączniki e‑mail przy użyciu Aspose.Email
 
-Zarządzanie **email attachment size limit** może być trudne, szczególnie gdy musisz wysyłać lub odbierać duże pliki w aplikacjach Java. W tym samouczku przeprowadzimy Cię przez tworzenie, wysyłanie i pobieranie dużych załączników e‑mail przy użyciu Aspose.Email dla Java, jednocześnie kontrolując rozmiar załącznika. Po zakończeniu będziesz wiedział, jak **create email attachment java** obiekty, strumieniować duże pliki efektywnie oraz **download email attachment java** pliki bez wyczerpywania pamięci.
+W tym samouczku dowiesz się, jak **wysyłać duże załączniki e‑mail** przy użyciu Aspose.Email dla Javy, pozostając w typowych limitach rozmiaru załączników. Zobaczysz, jak tworzyć obiekty załączników, strumieniować ogromne pliki bez wyczerpywania pamięci oraz bezpiecznie pobierać otrzymane załączniki. Po zakończeniu będziesz w stanie obsługiwać pliki do **2 GB**, kompresować je **do 70 %** i utrzymywać responsywność aplikacji.
 
 ## Szybkie odpowiedzi
-- **What is the email attachment size limit?** Większość serwerów pocztowych ogranicza załączniki do 10 MB‑25 MB, choć usługi premium pozwalają na do 50 MB.  
-- **Can Aspose.Email handle large files?** Tak – strumieniuje dane, więc nigdy nie ładujesz całego pliku do RAM.  
-- **Do I need a license?** Bezpłatna wersja próbna działa do testów; licencja komercyjna jest wymagana w środowisku produkcyjnym.  
-- **Which Java version is required?** Java 8 lub wyższa.  
-- **Is SMTP configuration needed?** Zdecydowanie – musisz podać host, nazwę użytkownika i hasło.
+- **Jaki jest typowy limit rozmiaru załącznika e‑mail?** Większość serwerów pocztowych akceptuje 10 MB – 25 MB; usługi premium mogą pozwalać do 50 MB.  
+- **Czy Aspose.Email może strumieniować pliki większe niż limit?** Tak – strumieniuje dane, więc nigdy nie ładujesz całego pliku do RAM.  
+- **Czy potrzebna jest licencja do produkcji?** Darmowa wersja próbna działa do testów; licencja komercyjna jest wymagana w środowiskach produkcyjnych.  
+- **Jaka wersja Javy jest wymagana?** Java 8 lub wyższa.  
+- **Czy konfiguracja SMTP jest obowiązkowa?** Tak – musisz podać host, nazwę użytkownika i hasło do serwera SMTP.
 
-## Czym jest limit rozmiaru załącznika e‑mail?
+## Co to jest limit rozmiaru załącznika e‑mail?
 
-Limit rozmiaru załącznika e‑mail to maksymalny rozmiar pliku, który serwer pocztowy zaakceptuje lub dostarczy. Większość dostawców wymusza limity od 10 MB do 25 MB, a usługi premium sięgają 50 MB lub więcej. Przekroczenie tego progu powoduje niepowodzenia dostawy, odrzuty lub zmusza do użycia alternatywnych metod transferu, takich jak linki do przechowywania w chmurze. Znajomość limitu pozwala projektować strategie awaryjne i utrzymywać wiadomości zgodne z wymogami.
+Limit rozmiaru załącznika e‑mail to maksymalny rozmiar pliku, który serwer pocztowy zaakceptuje lub dostarczy. Większość dostawców wymusza limity od 10 MB do 25 MB, a usługi premium mogą sięgać 50 MB lub więcej. Przekroczenie tego progu powoduje niepowodzenia dostawy lub odrzuty (bounce‑backs), zmuszając do użycia alternatyw, takich jak linki do przechowywania w chmurze.
 
 ## Dlaczego zarządzać dużymi załącznikami przy użyciu Aspose.Email?
 
-Aspose.Email strumieniuje dane załącznika, zapobiegając błędom OutOfMemory nawet przy plikach do **2 GB**. Oferuje także wbudowaną kompresję, która może zmniejszyć typowe dokumenty **do 70 %**, i działa tak samo na Windows, Linux i macOS. API pozwala tworzyć, wysyłać i pobierać załączniki za pomocą kilku instrukcji Java, dramatycznie skracając czas rozwoju.
+Aspose.Email strumieniuje dane załączników, zapobiegając **OutOfMemoryError** nawet przy plikach do **2 GB**. Oferuje także wbudowaną kompresję, która może zmniejszyć typowe dokumenty **do 70 %**, i działa na Windows, Linux oraz macOS bez zależności specyficznych dla platformy. API pozwala tworzyć, wysyłać i pobierać załączniki przy użyciu kilku instrukcji Java, znacząco skracając czas rozwoju.
 
 ## Wymagania wstępne
 
@@ -74,41 +75,29 @@ Aspose.Email strumieniuje dane załącznika, zapobiegając błędom OutOfMemory 
 - Środowisko programistyczne Java 8+.  
 - Dostęp do serwera SMTP do wysyłania poczty.
 
-## Krok 1: utwórz e‑mail z dużym załącznikiem (create email attachment java)
+## Jak wysyłać duże załączniki e‑mail przy użyciu Aspose.Email
 
-`MailMessage` jest obiektem najwyższego poziomu reprezentującym wiadomość e‑mail, w tym jej temat, treść i załączniki.  
-`Attachment` reprezentuje pojedynczy plik dołączony do `MailMessage`. Obie klasy są lekkie i obsługują strumieniowanie.
+Aby wysłać duży załącznik, otwórz plik jako `InputStream`, utwórz `Attachment` z tego strumienia, dodaj go do `MailMessage`, a następnie wywołaj `SmtpClient.send`. Ponieważ Aspose.Email strumieniuje dane podczas transakcji SMTP, pełny plik nigdy nie znajduje się w pamięci, co pozwala przesyłać pliki o rozmiarze setek megabajtów bez wyczerpywania RAM.
 
-Klasa `MailMessage` jest kontenerem Aspose.Email dla wszystkich części wiadomości, natomiast klasa `Attachment` przechowuje dane binarne i metadane każdego dołączanego pliku.
+`MailMessage` jest obiektem najwyższego poziomu w Aspose.Email, który reprezentuje pełny e‑mail, w tym temat, treść i załączniki.  
+`Attachment` to klasa przechowująca dane binarne i metadane każdego dołączanego pliku.  
+`SmtpClient` obsługuje protokół SMTP niskiego poziomu, uwierzytelnianie, negocjację TLS oraz transmisję wiadomości.
 
-Najpierw zbudujemy `MailMessage` i dołączymy duży PDF. Kod (pokazany w oryginalnym źródle) tworzy `MailMessage`, ładuje PDF za pomocą `InputStream` i dodaje `Attachment` do kolekcji `Attachments` wiadomości. Takie podejście zapewnia, że plik nigdy nie jest w pełni ładowany do pamięci.
+## Jak odbierać i pobierać duże załączniki e‑mail przy użyciu Aspose.Email
 
-> **Pro tip:** Jeśli plik przekracza typowe limity, rozważ najpierw jego kompresję lub podzielenie na mniejsze części przy użyciu metod `AttachmentCollection`.
+Aby pobrać duże załączniki, pobierz przychodzący `MailMessage` i iteruj po jego kolekcji `Attachments`, zapisując każdy z nich do `OutputStream`, np. strumienia pliku. Strumieniując każdy załącznik bezpośrednio na dysk, biblioteka unika ładowania całego pliku do pamięci, umożliwiając bezpieczne przetwarzanie bardzo dużych plików bez wywoływania OutOfMemoryError.
 
-## Jak wysłać duży załącznik e‑mail przy użyciu Aspose.Email
-
-Aspose.Email strumieniuje załącznik podczas transakcji SMTP, więc cały plik nigdy nie znajduje się w pamięci. Załaduj duży plik do `InputStream`, dołącz go do `MailMessage` i wywołaj `SmtpClient.send`. Klasa `SmtpClient` obsługuje niskopoziomowy protokół SMTP, uwierzytelnianie i negocjację TLS.
-
-`SmtpClient` jest komponentem, który łączy się z serwerem SMTP, uwierzytelnia i przesyła wiadomość zakodowaną MIME. Obsługuje TLS, OAuth i niestandardowe porty.
-
-Zastąp host SMTP, nazwę użytkownika i hasło własnymi danymi uwierzytelniającymi. API automatycznie obsługuje kodowanie MIME i strumieniowanie, umożliwiając wysyłanie plików o wielkości kilku setek megabajtów bez przekraczania limitów pamięci.
-
-## Krok 3: odbierz i pobierz załącznik (download email attachment java)
-
-Gdy odbiorca otrzyma wiadomość, może być konieczne wyodrębnienie dużego pliku. Klasa `MailMessage` udostępnia kolekcję `Attachments`, po której możesz iterować. Dla każdego `Attachment` możesz wywołać `save` z `OutputStream`, aby zapisać plik bezpośrednio na dysk, ponownie unikając pełnego buforowania w pamięci.
-
-Obiekty `Attachment` udostępniają właściwości takie jak `getName()` i `getContentId()`, które pozwalają zidentyfikować właściwy plik, gdy obecnych jest wiele załączników.
-
-Pętla sprawdza nazwę każdego załącznika, zapewniając, że pobierasz tylko zamierzony plik. To podejście działa nawet, gdy e‑mail zawiera wiele załączników.
+Załącznik reprezentuje pojedynczy plik dołączony do e‑maila, zawierający jego dane binarne oraz powiązane metadane.  
+`Attachment` udostępnia właściwości takie jak `getName()` i `getContentId()`, które pozwalają zidentyfikować właściwy plik, gdy obecnych jest wiele załączników. Użyj `attachment.save(outputStream)`, aby efektywnie zapisać plik na dysku.
 
 ## Typowe problemy i rozwiązania
 
 | Problem | Przyczyna | Rozwiązanie |
 |-------|-------|-----|
-| **Załącznik przekracza limit serwera** | Plik większy niż dozwolony rozmiar | Skompresuj plik lub podziel go używając `AttachmentCollection` |
-| **OutOfMemoryError** | Cały plik wczytany do pamięci | Użyj API strumieniowych (`Attachment(String name, InputStream stream)`) |
-| **Błąd uwierzytelniania** | Nieprawidłowe dane uwierzytelniające SMTP | Sprawdź host, nazwę użytkownika, hasło i włącz TLS, jeśli wymagane |
-| **Załącznik nie został pobrany** | Niezgodność nazwy | Użyj `attachment.getContentId()` lub sprawdź typ MIME |
+| **Załącznik przekracza limit serwera** | Plik większy niż dozwolony rozmiar | Skompresuj plik lub podziel go przy użyciu `AttachmentCollection` |
+| **OutOfMemoryError** | Cały plik ładowany do pamięci | Użyj konstruktorów strumieniowych `new Attachment(String name, InputStream stream)` |
+| **Błąd uwierzytelniania** | Nieprawidłowe dane uwierzytelniające SMTP | Sprawdź host, nazwę użytkownika, hasło i włącz TLS, jeśli jest wymagane |
+| **Załącznik nie został pobrany** | Niezgodność nazwy | Użyj `attachment.getContentId()` lub sprawdź typ MIME przed zapisem |
 
 ## Najczęściej zadawane pytania
 
@@ -116,35 +105,31 @@ Pętla sprawdza nazwę każdego załącznika, zapewniając, że pobierasz tylko 
 A: Użyj konstruktorów `Attachment`, które przyjmują `java.io.InputStream` i skompresuj dane przed dodaniem ich do wiadomości.
 
 **Q: Czy Aspose.Email narzuca sztywny limit?**  
-A: Nie. Limit jest określany przez używany serwer pocztowy; Aspose.Email po prostu strumieniuje dane.
+A: Nie. Limit jest określony przez używany serwer pocztowy; Aspose.Email po prostu strumieniuje dane.
 
 **Q: Czy mogę wysłać wiele dużych załączników w jednej wiadomości?**  
-A: Tak, ale zwróć uwagę na łączny rozmiar; rozważ spakowanie ich do jednego archiwum.
+A: Tak, ale pamiętaj o łącznym rozmiarze; rozważ spakowanie ich do jednego archiwum.
 
 **Q: Czy Aspose.Email obsługuje wysyłanie asynchroniczne?**  
-A: Biblioteka udostępnia API synchroniczne; możesz opakować wywołania w osobnym wątku lub użyć `CompletableFuture` do zachowań asynchronicznych.
+A: Biblioteka udostępnia API synchroniczne; możesz owinąć wywołania w osobny wątek lub użyć `CompletableFuture` do zachowań asynchronicznych.
 
 **Q: Co zrobić, jeśli serwer odbiorcy odrzuci załącznik?**  
-A: Zaproponuj link do pobrania (np. do koszyka w chmurze) jako alternatywę w treści e‑maila.
+A: Zaproponuj link do pobrania (np. do zasobnika w chmurze) jako alternatywę w treści e‑maila.
 
 **Q: Jak monitorować rozmiar załącznika przed wysłaniem?**  
 A: Wywołaj `new File("path/to/file").length()` i porównaj go z znanym limitem serwera.
 
-## Podsumowanie
-
-Korzystając z Aspose.Email dla Java, możesz efektywnie **manage email attachment size limit** problemy, **create email attachment java** obiekty oraz **download email attachment java** pliki, nie napotykając ograniczeń pamięci ani po stronie serwera. Zastosuj techniki strumieniowania i kompresji przedstawione tutaj, aby Twoje aplikacje były solidne, a użytkownicy zadowoleni.
-
 ---
 
-**Ostatnia aktualizacja:** 2026-10-23  
+**Ostatnia aktualizacja:** 2026-12-28  
 **Testowano z:** Aspose.Email for Java 24.12  
 **Autor:** Aspose  
 
 ## Powiązane samouczki
 
 - [Wyślij e‑mail z załącznikiem Java przy użyciu Aspose.Email](/email/java/advanced-email-attachments/using-aspose-email-for-document-attachments/)
-- [Jak wyodrębnić załączniki e‑mail z wiadomości przy użyciu Aspose.Email dla Java](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
-- [Jak wysłać e‑mail z osadzonym obrazem przy użyciu Aspose.Email dla Java](/email/java/advanced-email-attachments/working-with-inline-attachments/)
+- [Jak wyodrębnić załączniki e‑mail z wiadomości e‑mail przy użyciu Aspose.Email dla Javy](/email/java/advanced-email-attachments/extracting-attachments-from-email-messages/)
+- [Jak wysłać e‑mail z osadzonym obrazem przy użyciu Aspose.Email dla Javy](/email/java/advanced-email-attachments/working-with-inline-attachments/)
 
 ```java
 // Import the required Aspose.Email classes
